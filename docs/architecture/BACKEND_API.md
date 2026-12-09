@@ -154,10 +154,23 @@ All need PostgreSQL and `Authorization: Bearer <token>`. Errors use the same `{"
 |---|---|---|---|
 | `POST` | `/v1/api/character/create` | `{"name","visageId"}` | The character, as in `info`. One character per account; all seven attributes start at level 1 with 0 XP. |
 | `GET` | `/v1/api/character/info` | — | `{"character", "attributes":[{"attribute","level","xp","levelXp","nextLevelXp"}], "stats", "combatVersion"}`. `stats` is derived from attribute levels only (no gear yet). |
+| `POST` | `/v1/api/character/profile` | `{"weapon","relic"}`, both optional | The combat profile for that loadout (below). |
+| `POST` | `/v1/api/battle/preview` | `{"monsterId","weapon","relic"}` | How a fight would go (below). Fights and records nothing. |
 | `GET` | `/v1/api/battle/zones` | — | All 12 catalog zones in difficulty order, with `active` marking the ones that can be fought. |
 | `POST` | `/v1/api/battle/monsters` | `{"zoneId"}` | The active zone's monsters with their full combat profile. Rates are percentages (accuracy `92` = 92%). |
 | `POST` | `/v1/api/battle/fight` | `{"monsterId","weapon","relic","requestId"}` | One resolved encounter (below). |
 | `GET` | `/v1/api/battle/history` | — | The latest fights, newest first (`Battle.HistoryLimit`, default 20). |
+
+**Combat profile** (`POST /v1/api/character/profile`): what the character fights with, and why.
+- `loadout`: `weapon` (default `heavy_melee`), `relic`, the basic `attackSkill`, its `channel`, `attackPower` (that channel's attack), and the `weaponAttribute`/`relicAttribute` the loadout trains.
+- `attributes`: the seven tracks as in `info`, plus `perLevel` (what one level adds, e.g. Strength `{"meleeAttack":2,"armorPenetration":0.05}`) and `trainedBy` (`weapon` or `relic` for this loadout).
+- `stats`: the 20 derived stats (every `info` stat except the generic `attack`), each `{"stat","group","unit","value","cap","capped","sources":[{"source","value"}]}`. `group` is `offense`, `defense` or `utility`; `unit` is `flat`, `percent`, `perSecond` or `multiplier`. A source is `base`, an attribute name, `gear` (always absent until gear is persisted) or `cap` (the negative amount a cap removed). Sources always add up to `value`; a percentage bonus shows as the points it adds where it applies in the formula (Agility's attack-speed bonus, for example). `value` equals the stat in `info` and in a fight.
+
+**Battle preview** (`POST /v1/api/battle/preview`): uses the same stats as a fight.
+- `odds.player` / `odds.monster`: `maxHp`; `attack` — the weapon attack or the monster's basic attack against the other side's unbuffed stats: `hitChance`, `critChance` (after critical resistance; 0 if the skill cannot crit), `mitigation`, `damage` and `critDamage` of one hit, `expectedDamage` per attack (misses included), `attacksPerSecond`, `expectedDps`; `secondsToDefeatOpponent` (opponent max HP ÷ expected DPS, or null). The monster side lists its `specialSkills`, which the odds leave out.
+- `simulation`: 200 fights through the real encounter loop, monster abilities included, with seeds 1–200, so the same profile and monster always give the same numbers: `wins`, `losses`, `timeouts`, `winRate`, `averageWinSeconds`, `averagePlayerHpLeftOnWin`, `averageLossSeconds`. Measured worst case over the whole catalog: about 30 ms.
+- `xpOnWin`: the XP split a win would award at the current levels; `playerStats`; `monster`; `combatVersion`.
+- It ignores whether a fight is in progress and writes nothing.
 
 **Fight rules (implementation of the combat design and monster catalog):**
 - **Loadout:** gear isn't persisted yet, so the request names it. `weapon` is `heavy_melee` (default), `dagger_light`, `ranged` or `magic`. It sets the damage channel and the trained attribute (Strength, Agility, Dexterity, Intelligence). `relic` is empty, `vitality`, `wisdom` or `luck`.
@@ -166,7 +179,7 @@ All need PostgreSQL and `Authorization: Bearer <token>`. Errors use the same `{"
 - **XP:** a win awards the monster's `base_xp`, split 75% to the weapon attribute and 25% to the relic (100% weapon without a relic) by `AllocateCombatXP`. A capped track's share goes to the other track or to mastery XP. Levels follow `data/content/xp_curve.json`, capped at 99. Losses and timeouts award nothing, and nothing is lost.
 - **Pacing:** a fight occupies the character for its simulated duration (`battle.finishesAt`). Another fight before then is refused with `409 battle_in_progress`. Fights for one character are serialised by locking its attribute rows.
 - **Idempotency:** repeating a `requestId` returns the recorded fight (`"replayed": true`) and awards nothing new. Its event log is rebuilt from the stored seed and attribute snapshot. Reusing a `requestId` for a different monster or loadout is `409 battle_request_conflict`.
-- **Response:** `battle` (summary and `finishesAt`), `loadout`, `monster`, `playerMaxHp`/`monsterMaxHp`, `xp`, `levelUps`, current `attributes`, and `events`. `events` is the hit-by-hit log, each entry with `t`, `actor`, `skillId`, `hit`, `critical`, `damage`, `absorbed`, `effects`, and both sides' HP afterwards. A normal-monster fight is about 20–35 events, roughly 5 KB.
+- **Response:** `battle` (summary and `finishesAt`), `loadout`, `monster`, `playerStats` (the stats fought with, rebuilt from the snapshot on a replay), `playerMaxHp`/`monsterMaxHp`, `xp`, `levelUps`, current `attributes`, and `events`. `events` is the hit-by-hit log, each entry with `t`, `actor`, `skillId`, `hit`, `critical`, `damage`, `absorbed`, `effects`, and both sides' HP afterwards. A normal-monster fight is about 20–35 events, roughly 5 KB.
 - **Storage:** each fight is one `character_battles` row (seed, outcome, HP left, XP, loadout and attribute snapshots, combat and monster balance versions) plus one `battle_resolved` `character_events` row. The hit log is not stored.
 
 | Code | HTTP | When |

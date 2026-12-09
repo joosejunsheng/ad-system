@@ -26,7 +26,7 @@ Combat XP uses one encounter result and one allocation function: 75% to the equi
 
 Configurable level-one bases are Attack 100, Maximum HP 1000, Defense 100, Magic Resistance 100, Attack Speed 1.0, Accuracy 95%, Crit Chance 5%, Crit Damage 150%, Evasion 5%, and zero penetration/critical resistance. With all seven attributes at level 1, the expected baseline is Melee/Ranged/Magic Attack 102, Max HP 1020, Defense/MR 102, Attack Speed 1.004, Accuracy 95.1%, Crit Chance 5.1%, Crit Damage 150.5%, Evasion 5.05%, and penetration/critical resistance 0.05%.
 
-The engine applies base + attribute contributions exactly once, then equipment/buff flat and percentage modifiers. Typed attacks are Attack plus their channel's attribute contribution. The implementation is in `ad-backend/internal/combat/config.go`; its defaults are mirrored in `data/balance/combat_system.json`.
+The engine applies base + attribute contributions exactly once, then equipment/buff flat and percentage modifiers. Typed attacks are Attack plus their channel's attribute contribution. `Config.Breakdown` explains each derived stat as additive sources (base, each attribute, gear, cap) and is tested to match `Derive`; `POST /v1/api/character/profile` serves it. The implementation is in `ad-backend/internal/combat/config.go`; its defaults are mirrored in `data/balance/combat_system.json`.
 
 ## Damage pipeline
 
@@ -43,7 +43,7 @@ The engine applies base + attribute contributions exactly once, then equipment/b
 9. Round final damage and enforce the configured minimum.
 10. Calculate Lifesteal from actual post-mitigation damage.
 
-The resolver uses a seeded random source so a battle can be replayed and audited. `ad-backend/internal/combat/pve.go` provides a deterministic player-versus-enemy encounter loop with attack-speed scheduling, HP/lifesteal, an event log and an attack limit. `ad-backend/internal/combat/monster.go` fights a player against a catalog monster, including the monster ability library. Since 2026-12-09 it is served by `POST /v1/api/battle/fight`, with persistent attribute tracks and battle records (see [BACKEND_API.md](../architecture/BACKEND_API.md#character-and-battle-routes)).
+The resolver uses a seeded random source so a battle can be replayed and audited. `ad-backend/internal/combat/pve.go` provides a deterministic player-versus-enemy encounter loop with attack-speed scheduling, HP/lifesteal, an event log and an attack limit. `ad-backend/internal/combat/monster.go` fights a player against a catalog monster, including the monster ability library. `ExpectedAttack` (in `odds.go`) averages one attack over the same pipeline's hit and critical rolls, and `EstimateMatchup` runs the encounter loop with fixed seeds; `POST /v1/api/battle/preview` serves both. Since 2026-12-09 it is served by `POST /v1/api/battle/fight`, with persistent attribute tracks and battle records (see [BACKEND_API.md](../architecture/BACKEND_API.md#character-and-battle-routes)).
 
 ## Secondary stats and exclusions
 
