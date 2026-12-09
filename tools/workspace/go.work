@@ -5,4 +5,4 @@ use (
 	./ad-framework
 )
 
-replace github.com/joosejunsheng/ad-framework v0.1.0 => ./ad-framework
+replace github.com/joosejunsheng/ad-framework v0.2.0 => ./ad-framework

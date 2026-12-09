@@ -1,22 +1,20 @@
 # Go API backend
 
-Status: local playable idle slice plus email/password accounts, characters with combat attributes, and single PvE fights against the monster catalog, 2026-12-09 (Asia/Singapore). Authenticated game identity (game routes accepting account sessions), multiplayer, payments, marketplace transactions, equipment persistence and deployment are not implemented.
+Status: local playable idle slice plus email/password accounts, characters with combat attributes, and single PvE fights against the monster catalog, 2026-12-09 (Asia/Singapore). Since 2026-12-09 the idle game routes require an account session and keep their state in PostgreSQL; the SQLite store is gone. Multiplayer, payments, marketplace transactions, equipment persistence and deployment are not implemented.
 
 ## Runtime shape
 
 ```text
 ad-frontend/src/domain/gameGateway.ts
-        │ HttpGameGateway (temporary X-Player-ID)
+        │ HttpGameGateway (Authorization: Bearer <session token>)
         ▼
 ad-backend/cmd/server ── config (etc/backend.yaml) → svc.ServiceContext → rest.Server
 ad-backend/internal/handler/routes.go ── route table only
-        ├── internal/handler/game ── game routes → internal/store
+        ├── internal/handler/game → internal/logic/game ── idle actions on the logged-in character (PostgreSQL)
         ├── internal/handler/account → internal/logic/account ── accounts, sessions (PostgreSQL)
         ├── internal/handler/character|battle → internal/logic/character|battle ── characters, fights (PostgreSQL)
         │       └── internal/combat (engine) + internal/content (monsters.json, xp_curve.json)
-        ├── internal/store ── SQLite GameStore port (current demo state)
-        │       ▼
-        │    internal/domain ── pure timestamp settlement rules
+        │       └── internal/domain ── pure timestamp settlement rules
                 ▼
 ad-framework/ (separate Go module `framework`, laid out like intersoft2/framework)
         ├── lib/init/database ── databaseinit.NewDatabaseClient (process-wide client)
@@ -31,28 +29,35 @@ No single service owns the PostgreSQL schema. It lives in the `ad-framework/` mo
 
 The server owns authoritative action settlement. The client may animate a countdown, but it cannot submit a reward quantity. Every mutation settles the current action before applying its requested change.
 
-The game handlers depend on the `store.GameStore` interface (held in `svc.ServiceContext`), not on SQLite. The current `SQLiteStore` adapter is opened with `store.OpenSQLite`; a PostgreSQL game-state adapter must preserve atomic settlement and `(characterID, requestID)` idempotency without changing domain rules. `HttpGameGateway` connects the React client to these endpoints for the local demo player; it is not an authenticated production integration.
+The game logic (`internal/logic/game`) runs every mutation through one helper, `mutate`, which opens one database transaction and inside it:
+
+1. locks the logged-in account's character row (`SELECT … FOR UPDATE`), so two requests for one character run one after the other;
+2. if the request carries an ID and `idempotency_operations` already holds it, returns the stored response unchanged;
+3. loads gold, skills, stacks and the active action, applies the pure `internal/domain` rule with the server time, and writes only the difference: gold and item changes through the append-only wallet and inventory ledgers, changed skill rows, a settlement batch on the action run that earned the cycles, and the action run and active-action rows;
+4. stores the response under the request ID.
+
+Any error rolls everything back. Without the row lock, eight concurrent settlements credited 20 cycles for 10 cycles of work in the integration test; with it they credit 10.
 
 Layout follows intersoft2's `micro-gamesdk` (no proto):
 - `internal/rest.Server` owns the router, the `http.Server`, CORS and graceful shutdown.
 - `internal/handler/routes.go` only declares route groups with `server.AddRoutes(rest.WithMiddlewares(...), rest.WithPrefix(...))`.
 - Each endpoint is an `XxxHandler(svcCtx)` in `internal/handler/<area>`; account endpoints call an `XxxLogic` in `internal/logic/account` and use `internal/types`.
 
-To add an endpoint, write its handler (plus logic and types for account-style endpoints) and add one `rest.Route` entry in `routes.go`. The game routes still use the development `X-Player-ID`; they do not yet accept account session tokens.
+To add an endpoint, write its handler (plus logic and types for account-style endpoints) and add one `rest.Route` entry in `routes.go`. All game routes use the same `Authorization: Bearer` session as the account routes; the old development `X-Player-ID` header is gone.
 
 ## Local development
 
 ```sh
-cd backend
+cd ad-backend
 GOCACHE=/private/tmp/aetherdungeon-go-cache go run ./cmd/server   # -f etc/backend.yaml is the default
 ```
 
-`etc/backend.yaml` holds the non-secret settings: host/port (default `http://127.0.0.1:8787`), request timeout, the SQLite game-save path, session TTL, CORS origins and the rate limit. Unknown keys are rejected. The old `AETHERDUNGEON_ADDR` / `AETHERDUNGEON_DB` variables are replaced by this file.
+`etc/backend.yaml` holds the non-secret settings: host/port (default `http://127.0.0.1:8787`), request timeout, session TTL, CORS origins and the rate limit. Unknown keys are rejected. The old `AETHERDUNGEON_ADDR` / `AETHERDUNGEON_DB` variables are replaced by this file.
 
-PostgreSQL is needed for the account routes and for `cmd/migrate`. Without `AETHERDUNGEON_POSTGRES_DSN` the server still runs the game routes, and the account routes answer `503 service_unavailable`. Variables can be exported or placed in `ad-backend/.env`, which both commands load; shell values win, and `.env` is git-ignored. See [ad-backend/.env.example](https://github.com/joosejunsheng/ad-backend/blob/main/.env.example).
+PostgreSQL is needed for the account routes and for `cmd/migrate`. PostgreSQL is needed for every game, account, character and battle route; without `AETHERDUNGEON_POSTGRES_DSN` the server still starts, those routes answer `503 service_unavailable` and `/readyz` reports not ready. Variables can be exported or placed in `ad-backend/.env`, which both commands load; shell values win, and `.env` is git-ignored. See [ad-backend/.env.example](https://github.com/joosejunsheng/ad-backend/blob/main/.env.example).
 
 ```sh
-cd backend
+cd ad-backend
 cp .env.example .env   # fill in the Supabase connection strings, or a local DSN
 go run ./cmd/migrate
 go run ./cmd/server
@@ -97,21 +102,21 @@ At startup, the server only opens the configured store and never issues DDL. Run
 | `character_events` | Compact player-facing/audit feed for major mutations and settlements. |
 | `idempotency_operations` | Committed mutation responses keyed by character and request ID. |
 
-Registration creates only `accounts` + `account_credentials` rows and a session. Nothing currently writes characters: the earlier starter-character seeding (skills, stack items, attributes, starter gold and ledger rows, creation event) was removed with the old `/v1/accounts` endpoint and needs a character-creation endpoint. `account_sessions` stores login sessions as SHA-256 token hashes; `accounts.status` is limited to `active`, `suspended`, `banned`.
+Registration creates only `accounts` + `account_credentials` rows and a session. `POST /v1/api/character/create` then creates the character with its seven attribute tracks and the starter grants (a proposal, not a confirmed balance decision): 150 gold, all ten skills at level 1, and 18 Copper Ore, 12 Willow Log and 2 Quartz. Each grant writes a ledger entry with reason `starter_grant` and operation ID `character_created`. `characters` also holds the idle summary shown in the game state (`last_message`, `completed_cycles`). `character_active_actions.action_run_id` points at the `character_action_runs` row of the running action (a composite foreign key, so it must belong to the same character). `account_sessions` stores login sessions as SHA-256 token hashes; `accounts.status` is limited to `active`, `suspended`, `banned`.
 
-PostgreSQL guards the structural invariants already known: email uniqueness is case-insensitive; wallet and stack balances cannot be negative; ledger deltas cannot be zero; wallet/inventory ledgers and settlement batches reject updates/deletes; ledger operation keys are idempotent at the appropriate character scope; idempotency records must reference a real character; action request IDs are unique per character; settlement sequence numbers are unique per action run; and composite foreign keys ensure settlement batches and equipped instances belong to the same character as their parent action/slot. Account and character deletion is restricted: auditable history is retained rather than cascade-deleted. Migration verifies index ownership, uniqueness and definitions plus ownership constraints and triggers after installing them, so a same-named but incompatible database object fails closed. These guards do not replace the future settlement transaction: it must update the projection, append ledger entries, add a settlement batch/event and persist idempotency atomically.
+PostgreSQL guards the structural invariants already known: email uniqueness is case-insensitive; wallet and stack balances cannot be negative; ledger deltas cannot be zero; wallet/inventory ledgers and settlement batches reject updates/deletes; ledger operation keys are idempotent at the appropriate character scope; idempotency records must reference a real character; action request IDs are unique per character; settlement sequence numbers are unique per action run; and composite foreign keys ensure settlement batches and equipped instances belong to the same character as their parent action/slot. Account and character deletion is restricted: auditable history is retained rather than cascade-deleted. Migration verifies index ownership, uniqueness and definitions plus ownership constraints and triggers after installing them, so a same-named but incompatible database object fails closed. The game settlement transaction described above relies on these guards: a bug that tried to double-credit or rewrite history would fail on a constraint and roll back.
 
 ## Endpoints
 
 | Method | Path | Purpose |
 |---|---|---|
 | `GET` | `/healthz` | Process health; does not require the database. |
-| `GET` | `/readyz` | SQLite game-store readiness check. |
-| `GET` | `/v1/game/state` | Settles and returns the temporary demo-player state. |
-| `POST` | `/v1/game/actions/start` | Settles, then starts one skill action. |
-| `POST` | `/v1/game/actions/stop` | Settles, then stops the current action. |
-| `POST` | `/v1/game/actions/settle` | Settles unpaid cycles without changing the action. |
-| `PATCH` | `/v1/profile/visage` | Settles, then changes the selected demo-player visage. |
+| `GET` | `/readyz` | PostgreSQL readiness check. |
+| `GET` | `/v1/game/state` | Bearer. Settles and returns the logged-in character's state. |
+| `POST` | `/v1/game/actions/start` | Bearer. Settles, then starts one skill action. |
+| `POST` | `/v1/game/actions/stop` | Bearer. Settles, then stops the current action. |
+| `POST` | `/v1/game/actions/settle` | Bearer. Settles unpaid cycles without changing the action. |
+| `PATCH` | `/v1/profile/visage` | Bearer. Settles, then changes the character's visage. |
 | `POST` | `/v1/api/account/check_email` | `{"email"}` → `{"email","exists"}`. Rate-limited. |
 | `POST` | `/v1/api/account/register` | `{"email","password"}` → session. Rate-limited. Creates an `active` account; no character. |
 | `POST` | `/v1/api/account/login` | `{"email","password"}` → session. Rate-limited. |
@@ -196,7 +201,7 @@ Mutation body fields:
 {"skillId":"mining","requestId":"client-generated-operation-id"}
 ```
 
-The visage endpoint uses `visageId` instead of `skillId`. `Idempotency-Key` takes precedence over the body `requestId`. A repeated request for the same player and operation ID returns the originally committed mutation response; reward credits and checkpoints are not duplicated.
+The visage endpoint uses `visageId` instead of `skillId`. `Idempotency-Key` takes precedence over the body `requestId`. Request IDs are at most 128 characters (else `400 game_invalid_request_id`). Without a character the game routes answer `404 character_not_found`; an unknown skill is `400 game_unknown_skill`; an invalid visage is `400 character_invalid_visage`. A repeated request for the same character and operation ID returns the originally committed mutation response; reward credits and checkpoints are not duplicated.
 
 ## Settlement contract
 
@@ -204,9 +209,10 @@ The visage endpoint uses `visageId` instead of `skillId`. `Idempotency-Key` take
 - Effective settlement time is `min(server_now, endsAt)`.
 - New cycles are `floor((effective_time - startedAt) / skill_duration) - credited_cycles`.
 - The eight-hour deadline is never extended by reads, reconnects or repeated settlement calls.
-- State, inventory, skill XP, credited cycles and the idempotency record commit in one SQLite transaction.
+- Wallet and inventory ledger entries, stack and skill projections, the settlement batch, action run and active-action rows and the idempotency record commit in one PostgreSQL transaction that holds the character row lock.
+- A settlement batch covers `[startedAt + previously credited cycles × duration, + new cycles × duration)` of its run; its sequence numbers start at 0 per run.
 - Shared world-boss deadlines and notifications are intentionally outside this personal-action transaction; they will use durable jobs later.
 
 ## Deliberate non-goals in this slice
 
-There is no login/session service, email verification, password-reset flow, rate limiting, CSRF policy, account/alt-limit policy, authenticated character-selection middleware, marketplace, guild operation, combat encounter replay, equipment mutation, or payment integration yet. Registration is not safe to expose publicly until the authentication and abuse-prevention pieces are implemented.
+There is no email verification, password-reset flow, CSRF policy, account/alt-limit policy, marketplace, guild operation, combat encounter replay, equipment mutation, `character_events` writes for idle actions, or payment integration yet. Rate limiting covers only check-email, register and login, in memory per process. Registration is not safe to expose publicly until the abuse-prevention pieces are implemented.

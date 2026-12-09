@@ -15,7 +15,7 @@ This folder contains the product requirements and proposed level 1–150 content
 - [Latest combat system design](gameplay/COMBAT_SYSTEM_DESIGN.md): authoritative seven-attribute, three-channel model and Go/PvE implementation contract (v1.1, 2026-12-08).
 - [Legacy combat prototype specification](gameplay/COMBAT_STATS.md): superseded Python combat-first formulas and historical UI proposals.
 - [Frontend architecture](architecture/FRONTEND_ARCHITECTURE.md): React/Vite structure, local idle gateway, dashboard pages and Go API seam.
-- [Backend API](architecture/BACKEND_API.md): Go/SQLite endpoints, timestamp settlement, transactions and local runbook.
+- [Backend API](architecture/BACKEND_API.md): Go/PostgreSQL endpoints, timestamp settlement, transactions and local runbook.
 - [Story programme](content/STORY.md): three-year conversation-based release structure.
 - [Encounter catalogue](catalogue/encounters/README.md): final supplied monster and World Boss content, schema and activation boundary.
 - [Legacy boss proposal](catalogue/encounters/BOSSES_LEGACY.md): superseded 36-spawn schedule and hidden-drop proposal.

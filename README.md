@@ -78,7 +78,7 @@ Task status and evidence live in [PROGRESS.md](PROGRESS.md). These phases descri
 1. **P1-01 — Starting content.** Define the first region's resources, enemies, gold sources, starter inventory, recipes, and one quest chain. Connect every required material to an accessible source.
 2. **P1-02 — Balance contracts.** Specify combat/food behaviour, production timing, XP, enhancement odds, item costs, and recipe unlocks. Keep provisional values clearly marked and estimate their progression impact.
 3. **P1-03 — State and transactions.** Model characters, independent skill XP, stacks, unique gear instances, active actions, recipe knowledge, quests, currency, and ownership. Define atomic updates and retry behaviour.
-4. **P1-04 — Architecture choice.** Select the client/server stack, transactional storage, local setup, content-loading approach, deployment path, and tests after checking current documentation. React/Vite and the first Go/SQLite API slice are implemented and connected for the local demo player; authentication, deployment and production operations remain open. Record reasons and trade-offs; avoid extra services without a demonstrated need.
+4. **P1-04 — Architecture choice.** Select the client/server stack, transactional storage, local setup, content-loading approach, deployment path, and tests after checking current documentation. React/Vite and the Go/PostgreSQL API are implemented and connected through account sessions; deployment and production operations remain open. Record reasons and trade-offs; avoid extra services without a demonstrated need.
 5. **P1-05 — Interface and art brief.** Plan the activity panel, offline summary, inventory, equipment, crafting, enhancement, and story journal. Establish a consistent original art direction before generating bulk assets.
 
 ### Implementation approach
@@ -123,7 +123,7 @@ Resolve decisions when their dependent phase approaches: blueprint trading, mark
 | [docs/gameplay/COMBAT_SYSTEM_DESIGN.md](docs/gameplay/COMBAT_SYSTEM_DESIGN.md) | Latest authoritative combat attributes, damage pipeline, XP affinity and Go/PvE contract |
 | [docs/gameplay/COMBAT_STATS.md](docs/gameplay/COMBAT_STATS.md) | Superseded combat-first prototype specification and historical proposals |
 | [docs/architecture/FRONTEND_ARCHITECTURE.md](docs/architecture/FRONTEND_ARCHITECTURE.md) | React/Vite frontend boundaries, supplied UI ports, Attribute/inventory sheets, and Go API seam |
-| [docs/architecture/BACKEND_API.md](docs/architecture/BACKEND_API.md) | Go API endpoints, timestamp settlement, SQLite transactions, and local runbook |
+| [docs/architecture/BACKEND_API.md](docs/architecture/BACKEND_API.md) | Go API endpoints, timestamp settlement, PostgreSQL transactions, and local runbook |
 | [docs/gameplay/QUESTS.md](docs/gameplay/QUESTS.md) | Proposed quest DAG data model and validation rules |
 | [docs/catalogue/encounters/README.md](docs/catalogue/encounters/README.md) | Final monster catalog and World Boss system |
 | [docs/content/STORY.md](docs/content/STORY.md) | Three-year conversation-based story-production structure |
@@ -174,11 +174,11 @@ npm install
 npm run dev
 ```
 
-In another terminal, start the Go API below. The frontend defaults to the API at `http://127.0.0.1:8787`; copy `ad-frontend/.env.example` to `ad-frontend/.env.local` to change it. Use `VITE_GAME_API_MODE=local` for the localStorage adapter. Open http://127.0.0.1:5173/ and use “Begin Journey”, “Playground” or “Enter the playground” to open the `#play` gameplay page. Idle skill XP, gathered stacks, action start/stop and visage choice now persist in the Go/SQLite demo player. Inventory gear remains a frontend presentation slice. See [docs/architecture/FRONTEND_ARCHITECTURE.md](docs/architecture/FRONTEND_ARCHITECTURE.md) for the boundary and migration notes.
+In another terminal, start the Go API below. The frontend defaults to the API at `http://127.0.0.1:8787`; copy `ad-frontend/.env.example` to `ad-frontend/.env.local` to change it. Use `VITE_GAME_API_MODE=local` for the localStorage adapter. Open http://127.0.0.1:5173/ and use “Begin Journey”, “Playground” or “Enter the playground” to open the `#play` gameplay page. The client asks you to sign in or create an account, then to create a character; idle skill XP, gathered stacks, action start/stop and visage choice persist on that character in PostgreSQL. Inventory gear remains a frontend presentation slice. See [docs/architecture/FRONTEND_ARCHITECTURE.md](docs/architecture/FRONTEND_ARCHITECTURE.md) for the boundary and migration notes.
 
 ## Run the Go API foundation
 
-The current personal-action slice lives in `ad-backend/` and uses SQLite for local authoritative demo state. It also serves the account routes under `/v1/api/account` when `AETHERDUNGEON_POSTGRES_DSN` is set (see [BACKEND_API.md](docs/architecture/BACKEND_API.md)); settings are in `ad-backend/etc/backend.yaml`. `ad-backend/cmd/migrate` creates the shared identity/player-state schema through GORM when `AETHERDUNGEON_POSTGRES_DSN` points to PostgreSQL. The PostgreSQL models, client and migration live in the separate `ad-framework/` Go module (laid out like intersoft2's `framework`; see [ad-framework/README.md](https://github.com/joosejunsheng/ad-framework/blob/main/README.md)), so every backend service uses the same models through `database.Main()`:
+The Go API lives in `ad-backend/` and keeps all state in PostgreSQL: idle actions for the logged-in character, accounts under `/v1/api/account`, characters and battles. It needs `AETHERDUNGEON_POSTGRES_DSN` (see [BACKEND_API.md](docs/architecture/BACKEND_API.md)); settings are in `ad-backend/etc/backend.yaml`. `ad-backend/cmd/migrate` creates the shared identity/player-state schema through GORM when `AETHERDUNGEON_POSTGRES_DSN` points to PostgreSQL. The PostgreSQL models, client and migration live in the separate `ad-framework/` Go module (laid out like intersoft2's `framework`; see [ad-framework/README.md](https://github.com/joosejunsheng/ad-framework/blob/main/README.md)), so every backend service uses the same models through `database.Main()`:
 
 ```sh
 cd ../ad-backend
@@ -190,7 +190,7 @@ go run ./cmd/server
 
 Supabase is supported. Use the session pooler (or direct connection) with `sslmode=require` or stricter; the transaction pooler on port 6543 switches to the simple protocol automatically. Migration enables Row Level Security on every table so Supabase's public Data API cannot read or write game data. See [BACKEND_API.md § Supabase](docs/architecture/BACKEND_API.md#supabase).
 
-It listens on http://127.0.0.1:8787 by default. See [docs/architecture/BACKEND_API.md](docs/architecture/BACKEND_API.md) for the endpoint contract and the current development-only `X-Player-ID` identity.
+It listens on http://127.0.0.1:8787 by default. See [docs/architecture/BACKEND_API.md](docs/architecture/BACKEND_API.md) for the endpoint contract. Every game route needs the bearer session token from register or login.
 
 Checks for this repository (the code repositories run their own; see [Repositories](#repositories)):
 

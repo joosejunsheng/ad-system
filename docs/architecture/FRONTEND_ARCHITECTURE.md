@@ -23,9 +23,9 @@ src/app/App.tsx
         -> domain/game.ts (pure timestamp settlement rules)
 ```
 
-`LocalGameGateway` remains a deterministic localStorage adapter. The default `HttpGameGateway` uses the Go service and sends the development-only `X-Player-ID: demo` identity. The UI never awards progress from a client countdown; it asks the gateway to settle the timestamped action. Settlement polling is throttled to a 15-second interval while the displayed countdown updates locally.
+`LocalGameGateway` remains a deterministic localStorage adapter. The default `HttpGameGateway` uses the Go service through `domain/apiClient.ts`, which sends the saved session token as `Authorization: Bearer`. A 401 forgets the token and returns to the sign-in screen. `features/auth/AuthGate.tsx` wraps the app: sign in or create an account, then create the character (name and one of the six visages), then the game. `domain/accountApi.ts` holds the account and character calls; the landing navigation has a Sign out button. In local mode (`VITE_GAME_API_MODE=local`) there is no sign-in. The UI never awards progress from a client countdown; it asks the gateway to settle the timestamped action. Settlement polling is throttled to a 15-second interval while the displayed countdown updates locally.
 
-The HTTP adapter is implemented against the Go API's local demo-player contract:
+The HTTP adapter uses the Go API's game routes for the logged-in character:
 
 - `GET /v1/game/state`
 - `POST /v1/game/actions/start`
