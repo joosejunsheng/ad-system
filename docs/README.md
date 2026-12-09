@@ -16,6 +16,7 @@ This folder contains the product requirements and proposed level 1–150 content
 - [Legacy combat prototype specification](gameplay/COMBAT_STATS.md): superseded Python combat-first formulas and historical UI proposals.
 - [Frontend architecture](architecture/FRONTEND_ARCHITECTURE.md): React/Vite structure, local idle gateway, dashboard pages and Go API seam.
 - [Backend API](architecture/BACKEND_API.md): Go/PostgreSQL endpoints, timestamp settlement, transactions and local runbook.
+- [Combat Farm live progress](architecture/COMBAT_FARM_LIVE_PROGRESS.md): proposed random-encounter, bounded-feed and frontend-progress architecture.
 - [Story programme](content/STORY.md): three-year conversation-based release structure.
 - [Encounter catalogue](catalogue/encounters/README.md): final supplied monster and World Boss content, schema and activation boundary.
 - [Legacy boss proposal](catalogue/encounters/BOSSES_LEGACY.md): superseded 36-spawn schedule and hidden-drop proposal.
