@@ -16,12 +16,14 @@ The current milestone is **P3: complete the internal playable loop**, alongside 
 
 Since 2026-12-09 the project is four GitHub repositories, cloned side by side into one workspace folder (decision 46):
 
-| Repository | Contents | CI |
+| Repository | Contents | Local check |
 |---|---|---|
-| [ad-system](https://github.com/joosejunsheng/ad-system) (this one) | Product and system documentation, decisions, progress, canonical content (`data/`), content tools (`tools/`), the legacy Python prototype (`legacy/`). No service code. | Content and link validation, legacy prototype tests |
-| [ad-framework](https://github.com/joosejunsheng/ad-framework) | Shared Go module `github.com/joosejunsheng/ad-framework`: PostgreSQL models, client, migration, error codes | gofmt, vet, `go test -race` against PostgreSQL 16 (extended and simple protocol) |
-| [ad-backend](https://github.com/joosejunsheng/ad-backend) | Go API server and `cmd/migrate`; reads `../ad-system/data/content` at runtime | gofmt, vet, `go test -race` against PostgreSQL 16, Linux build artifact |
-| [ad-frontend](https://github.com/joosejunsheng/ad-frontend) | React/Vite client | typecheck, build, `dist` artifact |
+| [ad-system](https://github.com/joosejunsheng/ad-system) (this one) | Product and system documentation, decisions, progress, canonical content (`data/`), content tools (`tools/`), the legacy Python prototype (`legacy/`). No service code. | `python3 tools/validate_content.py` |
+| [ad-framework](https://github.com/joosejunsheng/ad-framework) | Shared Go module `github.com/joosejunsheng/ad-framework`: PostgreSQL models, client, migration, error codes | `go vet ./... && go test ./...` |
+| [ad-backend](https://github.com/joosejunsheng/ad-backend) | Go API server and `cmd/migrate`; reads `../ad-system/data/content` at runtime | `go vet ./... && go test ./... && go build ./...` |
+| [ad-frontend](https://github.com/joosejunsheng/ad-frontend) | React/Vite client | `npm run build` |
+
+There is no CI/CD for now (the user's decision, 2026-12-09): each repository only has to build and pass its checks locally.
 
 Local workspace:
 
@@ -31,9 +33,7 @@ for r in ad-system ad-framework ad-backend ad-frontend; do gh repo clone jooseju
 cp ad-system/tools/workspace/go.work .   # uses the local ad-framework instead of the tagged release
 ```
 
-ad-backend depends on a tagged ad-framework release (`require github.com/joosejunsheng/ad-framework vX.Y.Z`). With `go.work` in the workspace folder, local framework changes are used immediately; CI uses the tag. To release a framework change: merge it, tag `vX.Y.Z` in ad-framework, then bump the requirement in ad-backend (`GOPRIVATE=github.com/joosejunsheng/* go get github.com/joosejunsheng/ad-framework@vX.Y.Z`) and update the version in `go.work`'s `replace` line.
-
-Backend CI reads the private ad-framework and ad-system repositories with the `AD_READ_TOKEN` repository secret: a fine-grained personal access token with read-only Contents access to those two repositories.
+ad-backend depends on a tagged ad-framework release (`require github.com/joosejunsheng/ad-framework vX.Y.Z`). With `go.work` in the workspace folder, local framework changes are used immediately; without it, the tag is used. To release a framework change: merge it, tag `vX.Y.Z` in ad-framework, then bump the requirement in ad-backend (`GOPRIVATE=github.com/joosejunsheng/* go get github.com/joosejunsheng/ad-framework@vX.Y.Z`) and update the version in `go.work`'s `replace` line. Because the module is private, Go needs `GOPRIVATE=github.com/joosejunsheng/*` to fetch it (git uses the `gh` login).
 
 ## Product rules to preserve
 
