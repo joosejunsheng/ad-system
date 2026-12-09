@@ -1,0 +1,139 @@
+"""Validate proposed catalogue integrity; not a game or economy simulation."""
+import json
+from collections import Counter
+from datetime import time
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / 'data/content'
+def read(name): return json.loads((DATA/f'{name}.json').read_text())
+
+skills=read('skills'); resources=read('resources'); gear=read('equipment'); recipes=read('recipes'); bosses=read('bosses'); training=read('training'); schedule=read('boss_schedule'); curve=read('xp_curve')['levels']
+skill_ids={x['id'] for x in skills}
+assert len(skill_ids)==10 and 'starweaving' in skill_ids and all(x['min_level']==1 and x['max_level']==150 and x['independent_xp'] for x in skills)
+assert [x['level'] for x in curve]==list(range(1,151))
+assert curve[0]['cumulative_xp']==0 and all(b['cumulative_xp']>a['cumulative_xp'] for a,b in zip(curve,curve[1:]))
+items=resources+gear
+by_id={x['id']:x for x in items}; by_recipe={x['id']:x for x in recipes}; by_boss={x['id']:x for x in bosses}
+assert len(by_id)==len(items) and len(by_recipe)==len(recipes) and len(by_boss)==len(bosses)
+families=Counter(x['family'] for x in resources)
+assert len(families)==14 and all(n==26 for n in families.values())
+for family in families:
+    levels=[x['required_level'] for x in resources if x['family']==family]
+    assert levels==[1]+list(range(6,151,6))
+for r in resources:
+    assert r['required_skill'] in skill_ids and 1<=r['required_level']<=150
+    src=r['source']
+    if src['type']=='recipe': assert src['recipe_id'] in by_recipe
+    if src['type']=='boss_cache': assert src['boss_id'] in by_boss
+for r in recipes:
+    assert r['output_id'] in by_id and r['skill'] in skill_ids and 1<=r['required_level']<=150
+    for ingredient in r['inputs']:
+        assert ingredient['item_id'] in by_id and ingredient['quantity']>0
+        assert by_id[ingredient['item_id']]['required_level']<=r['required_level']
+    if r['method']=='instant' and r['skill'] in ['crafting','enhancing']: assert r['skill_xp']==0
+    if r['unlock']['type']=='boss_blueprint':
+        boss=by_boss[r['unlock']['boss_id']]
+        assert boss['combat_level']<r['required_level'] and r['id'] in boss['blueprint_pool']
+for e in gear:
+    assert e['equip_skill']=='combat' and 1<=e['equip_level']<=150
+    assert 1<=e['initial_min']<=e['initial_max']<=e['absolute_cap']
+    assert e['enhancement_attempts']>0 and e['enhancement_material'] in by_id
+    assert 1<=e['enhancement_skill_required']<=150
+    assert e['trade_policy'] in ['free','seal_eligible_bound']
+    src=e['source']
+    if src['type']=='recipe': assert by_recipe[src['recipe_id']]['output_id']==e['id']
+    else: assert by_boss[src['boss_id']]['hidden_drop']['item_id']==e['id']
+for b in bosses:
+    assert 1<=b['minimum_combat_level']==b['combat_level']<=150
+    assert b['hidden_drop']['item_id'] in by_id and 0<b['hidden_drop']['probability_per_eligible_clear']<1
+    for item in b['material_cache']: assert item['item_id'] in by_id
+    for rid in b['blueprint_pool']: assert by_recipe[rid]['unlock']['boss_id']==b['id']
+for t in training:
+    assert t['skill'] in ['crafting','enhancing'] and t['uses_primary_action_slot']
+    assert t['input_item'] in by_id and t['required_level']==by_id[t['input_item']]['required_level']
+    assert t['xp_per_action']>0 and t['base_action_seconds']>0
+# Starweaving constellations: valid targets and effects, milestone levels, and the per-skill bonus cap.
+stars=read('constellations'); cap=stars['bonus_cap_percent_per_skill_effect']; totals=Counter()
+assert len({c['id'] for c in stars['constellations']})==len(stars['constellations'])
+assert sum(c['required_level']==1 for c in stars['constellations'])>=3
+for c in stars['constellations']:
+    assert c['target_skill'] in skill_ids-{'starweaving'} and 1<=c['required_level']<=150 and c['required_level'] in [1]+list(range(6,151,6))
+    assert c['effect'] in stars['effects'] and (c['effect']!='yield' or c['target_skill'] in ['mining','woodcutting','fishing','herbalism'])
+    assert c['uses_primary_action_slot'] and c['bonus_permanent'] and c['ranks']>0 and c['cycles_per_rank']>0 and c['base_action_seconds']>0 and c['xp_per_action']>0 and c['per_rank_percent']>0
+    totals[(c['target_skill'],c['effect'])]+=c['per_rank_percent']*c['ranks']
+assert all(v<=cap+1e-9 for v in totals.values()), f'Constellation bonus over cap: {totals.most_common(1)}'
+# Detect ingredient cycles and validate that recipe input chains reach gather/cache sources.
+visiting=set(); done=set()
+def visit(item_id):
+    assert item_id not in visiting, f'Circular recipe at {item_id}'
+    if item_id in done: return
+    visiting.add(item_id)
+    src=by_id[item_id]['source']
+    if src['type']=='recipe':
+        for ingredient in by_recipe[src['recipe_id']]['inputs']: visit(ingredient['item_id'])
+    visiting.remove(item_id); done.add(item_id)
+for item_id in by_id: visit(item_id)
+slots=schedule['slots']
+assert schedule['spawns_per_day']==len(slots)==36
+minutes=[]
+for s in slots:
+    stamp=time.fromisoformat(s['spawn_utc'])
+    minutes.append(stamp.hour*60+stamp.minute)
+    assert s['day_zero_boss_id'] in by_boss
+    assert 0<s['entry_window_minutes']<s['resolution_minutes_after_spawn']<40
+assert minutes==list(range(0,1440,40))
+for d in range(26):
+    counts=Counter((s+d)%26+1 for s in range(36))
+    assert len(counts)==26 and sorted(counts.values())==[1]*16+[2]*10
+for s in range(36): assert len({(s+d)%26+1 for d in range(26)})==26
+# Resolve relative document links in generated Markdown and the project index.
+import re
+for path in (ROOT/'docs').rglob('*.md'):
+    for target in re.findall(r'\]\(([^)]+)\)',path.read_text()):
+        if '://' not in target and not target.startswith('#'):
+            assert (path.parent/target.split('#')[0]).exists(), f'Broken link: {path}: {target}'
+# Final supplied encounter content is kept beside the generated catalogue. It is
+# validated separately from the proposed level-150 economy so generator reruns
+# cannot silently replace it.
+monsters_catalog = read('monsters')
+monsters = monsters_catalog['monsters']
+monster_validation = read('monsters.validation')
+assert monster_validation['status'] == 'PASS' and monster_validation['monster_count'] == len(monsters)
+assert monsters_catalog['schema_version'] == '2.0' and monsters_catalog['monster_count'] == len(monsters) == 216
+assert Counter(m['rank'] for m in monsters) == Counter({'normal': 144, 'elite': 48, 'boss': 24})
+assert len({m['monster_id'] for m in monsters}) == len(monsters)
+assert len({m['zone_id'] for m in monsters}) == 12 and all(sum(m['zone_id'] == zone for m in monsters) == 18 for zone in {m['zone_id'] for m in monsters})
+for monster in monsters:
+    assert monster['solo_ready'] is True
+    if monster['rank'] == 'normal':
+        assert monster['coop_allowed'] is False
+        assert monster['party_hp_multiplier_per_extra_member'] == 0.0
+        assert monster['party_outgoing_damage_multiplier_per_extra_member'] == 0.0
+    else:
+        assert monster['coop_allowed'] is True
+        assert monster['party_hp_multiplier_per_extra_member'] == 0.6
+        assert monster['party_outgoing_damage_multiplier_per_extra_member'] == 0.06
+    assert monster['max_hp'] > 0 and monster['base_xp'] > 0 and monster['skills']
+
+world_bosses = read('world_bosses')
+assert world_bosses['schema_version'] == '3.0'
+assert world_bosses['starts_utc'] == ['00:00', '12:00']
+assert world_bosses['event_duration_minutes'] == 60 and world_bosses['rally_minutes'] == 5
+assert world_bosses['no_personal_scaling'] is True
+assert world_bosses['personal_scaling_rule'] is None
+assert world_bosses['integrity_rule'] is None and world_bosses['assault_power_rule'] is None
+assert 'no personal scaling' in world_bosses['design_model'].lower()
+assert len(world_bosses['bosses']) == 4 and len(world_bosses['tiers']) == 5
+assert sum(t['roll_weight'] for t in world_bosses['tiers']) == 100
+world_boss_ids = {b['world_boss_id'] for b in world_bosses['bosses']}
+assert len(world_boss_ids) == 4
+for boss in world_bosses['bosses']:
+    assert boss['personal_scaling'] is False and boss['qualification_percent'] == 0.0005
+    assert set(boss['phase_skills']).issubset(world_bosses['skills'])
+    assert boss['map_location'] == world_bosses['map_locations'][boss['world_boss_id']]
+for tier in world_bosses['tiers']:
+    assert tier['world_hp'] > 0 and tier['boss_stat_multiplier'] >= 1
+    assert set(tier['extra_war_caches']) == {'rank_1', 'rank_2_5', 'rank_6_10', 'rank_11_25', 'rank_26_50', 'rank_51_plus'}
+
+print(f'PASS: {len(skills)} independent 150-level skills; {len(resources)} resources in {len(families)} families; {len(gear)} equipment templates; {len(recipes)} recipes; {len(training)} training actions; {len(stars["constellations"])} constellations (bonus cap {cap}%); {len(bosses)} legacy proposed bosses; {len(monsters)} final catalog monsters; {len(world_bosses["bosses"])} World Bosses across {len(world_bosses["tiers"])} tiers. References, recipe acyclicity, caps, XP thresholds, encounter counts, and links validated.')

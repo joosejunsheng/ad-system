@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "schema_version": "2.0",
+  "monster_count": 216,
+  "rank_counts": {
+    "normal": 144,
+    "elite": 48,
+    "boss": 24
+  },
+  "zone_counts": {
+    "emberwood_fringe": 18,
+    "ironroot_quarry": 18,
+    "tideglass_coast": 18,
+    "thornwatch_marsh": 18,
+    "sunken_archive": 18,
+    "stormpeak_range": 18,
+    "obsidian_foundry": 18,
+    "moonveil_necropolis": 18,
+    "verdant_expanse": 18,
+    "crystal_rift": 18,
+    "voidborne_citadel": 18,
+    "astral_wastes": 18
+  },
+  "validation_rules": [
+    "unique monster IDs and unique display names per zone after normal-name simplification",
+    "12 normal + 4 elite + 2 bosses per zone",
+    "all normal monsters solo-only",
+    "all elite and boss monsters solo-ready and optional 2\u20136 player co-op",
+    "evasion <= 65%",
+    "critical resistance <= 25%",
+    "attack speed <= 1.20 attacks/sec",
+    "normal <= 2 skills; elite <= 3; boss <= 4",
+    "no heal, reflect, summon, lifesteal, percent-max-HP, or infinite effect",
+    "normal monsters have no more than one pressure tag; elites no more than two",
+    "no skill coefficient exceeds 1.60",
+    "party scaling uses 0.60 HP and 0.06 outgoing damage per extra player, up to six"
+  ],
+  "errors": []
+}

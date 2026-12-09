@@ -1,0 +1,52 @@
+{
+  "version": "combat-system-design-2026-12-08",
+  "status": "Authoritative attribute and PvE calculation parameters from Combat_System_Design.md. Numbers are configurable initial balance values.",
+  "attribute_level_min": 1,
+  "attribute_level_max": 99,
+  "base": {
+    "attack": 100,
+    "max_hp": 1000,
+    "defense": 100,
+    "magic_resistance": 100,
+    "attack_speed": 1.0,
+    "accuracy": 95,
+    "crit_chance": 5,
+    "crit_damage": 150,
+    "evasion": 5,
+    "armor_penetration": 0,
+    "magic_penetration": 0,
+    "crit_resistance": 0
+  },
+  "per_point": {
+    "strength": {"melee_attack": 2, "armor_penetration": 0.05},
+    "agility": {"attack_speed_percent": 0.4, "evasion_percent": 0.05, "dagger_skill_percent": 0.3},
+    "dexterity": {"ranged_attack": 2, "accuracy_percent": 0.1},
+    "intelligence": {"magic_attack": 2, "magic_penetration": 0.05},
+    "vitality": {"max_hp": 20, "defense": 2},
+    "wisdom": {"magic_resistance": 2, "crit_resistance": 0.05},
+    "luck": {"crit_chance": 0.1, "crit_damage": 0.5}
+  },
+  "caps": {
+    "hit_chance_min": 5,
+    "hit_chance_max": 100,
+    "crit_chance": 75,
+    "evasion": 70,
+    "penetration": 80,
+    "crit_resistance": 80,
+    "damage_reduction": 60,
+    "lifesteal": 20,
+    "attack_speed": 10
+  },
+  "mitigation_k": 1000,
+  "minimum_damage": 1,
+  "basic_attack_coefficient": 1.0,
+  "dagger_skill_per_agility_pct": 0.3,
+  "xp_split": {"weapon_skill_percent": 75, "relic_skill_percent": 25},
+  "weapon_affinity": {
+    "heavy_melee": "strength",
+    "dagger_light": "agility",
+    "ranged": "dexterity",
+    "magic": "intelligence"
+  },
+  "relic_attributes": ["vitality", "wisdom", "luck"]
+}

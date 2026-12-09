@@ -1,0 +1,63 @@
+{
+  "version": "2026-12-08",
+  "status": "Formulas, base values, conversion rates and caps are the user's combat specification (docs/COMBAT_STATS.md). They are initial balance parameters, not proven balance. Fields under 'proposed' and every monster are prototype proposals.",
+  "attributes": ["strength", "agility", "intelligence", "vitality", "dexterity", "luck", "wisdom"],
+  "attribute_base": 10,
+  "base": {
+    "physical_attack": 100, "magic_attack": 100, "max_hp": 1000, "defense": 100, "magic_resistance": 100,
+    "attack_speed": 1.0, "accuracy": 100, "crit_chance": 5, "crit_damage": 150, "evasion": 5,
+    "armor_penetration": 0, "magic_penetration": 0, "crit_resistance": 0, "proc_chance": 0,
+    "lifesteal": 0, "boss_damage": 0, "damage_reduction": 0, "cooldown_reduction": 0, "movement_speed": 100,
+    "physical_damage_bonus": 0, "magic_damage_bonus": 0
+  },
+  "per_point": {
+    "strength": {"physical_attack": 2, "armor_penetration": 0.1},
+    "agility": {"attack_speed": 0.01, "evasion": 0.1},
+    "intelligence": {"magic_attack": 2, "magic_penetration": 0.1},
+    "vitality": {"max_hp": 20, "defense": 2},
+    "dexterity": {"accuracy": 0.2, "crit_chance": 0.1},
+    "luck": {"crit_damage": 1, "proc_chance": 0.1},
+    "wisdom": {"magic_resistance": 2, "crit_resistance": 0.1}
+  },
+  "caps": {
+    "crit_chance": 75, "evasion": 50, "armor_penetration": 50, "magic_penetration": 50, "crit_resistance": 50,
+    "damage_reduction": 60, "cooldown_reduction": 40, "lifesteal": 20, "proc_chance": 50
+  },
+  "hit_chance_min": 5,
+  "hit_chance_max": 100,
+  "mitigation_constant": 1000,
+  "basic_attack_coefficient": 1.0,
+  "gear_stat_map": {"attack": "physical_attack"},
+  "proposed": {
+    "attribute_points_per_combat_level": 3,
+    "minimum_damage_per_hit": 1,
+    "respawn_seconds": 3,
+    "auto_eat_below_hp_percent": 50,
+    "max_attacks_per_encounter": 20000,
+    "dev_food_grant": {"item": "food_01", "quantity": 20}
+  },
+  "monster_defaults": {
+    "attack_type": "physical", "physical_attack": 0, "magic_attack": 0, "defense": 0, "magic_resistance": 0,
+    "attack_speed": 1.0, "accuracy": 100, "evasion": 0, "crit_chance": 0, "crit_damage": 150, "crit_resistance": 0,
+    "armor_penetration": 0, "magic_penetration": 0, "damage_reduction": 0, "lifesteal": 0,
+    "physical_damage_bonus": 0, "magic_damage_bonus": 0, "boss_damage": 0, "boss": false
+  },
+  "monsters": [
+    {"id": "mossrat", "name": "Mossrat", "level": 1, "region": "Hearthmeadow", "place": "Pantry Burrows",
+     "blurb": "Fat, bold and fond of other people's bread.",
+     "max_hp": 450, "physical_attack": 35, "defense": 20, "magic_resistance": 20, "attack_speed": 0.8, "accuracy": 95, "evasion": 2,
+     "xp": 6, "gold": [1, 1], "drops": [{"item": "hide_01", "chance": 0.15, "quantity": 1}]},
+    {"id": "thornback_boar", "name": "Thornback Boar", "level": 4, "region": "Hearthmeadow", "place": "Willow Thicket",
+     "blurb": "Bramble-backed and short of temper.",
+     "max_hp": 1000, "physical_attack": 42, "defense": 70, "magic_resistance": 40, "attack_speed": 0.7, "accuracy": 98, "evasion": 3, "crit_chance": 5,
+     "xp": 16, "gold": [1, 2], "drops": [{"item": "hide_01", "chance": 0.3, "quantity": 1}]},
+    {"id": "hollow_wisp", "name": "Hollow Wisp", "level": 8, "region": "Hearthmeadow", "place": "Old Well Hollow",
+     "blurb": "A cold light that hums like the well.",
+     "attack_type": "magic", "max_hp": 800, "magic_attack": 45, "defense": 170, "magic_resistance": 40, "attack_speed": 1.0, "accuracy": 100, "evasion": 15, "crit_chance": 5,
+     "xp": 28, "gold": [2, 3], "drops": [{"item": "gem_01", "chance": 0.08, "quantity": 1}]},
+    {"id": "bramble_warden", "name": "Bramble Warden", "level": 12, "region": "Hearthmeadow", "place": "Copper Hill Barrow",
+     "blurb": "Roots and old armour, guarding something it has forgotten.",
+     "max_hp": 2000, "physical_attack": 55, "defense": 150, "magic_resistance": 90, "attack_speed": 0.6, "accuracy": 102, "evasion": 4, "crit_chance": 10, "crit_resistance": 5,
+     "xp": 60, "gold": [4, 6], "drops": [{"item": "gem_01", "chance": 0.2, "quantity": 1}, {"item": "hide_01", "chance": 0.4, "quantity": 1}]}
+  ]
+}

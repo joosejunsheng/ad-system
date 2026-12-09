@@ -1,0 +1,520 @@
+# Project progress
+
+This file is the authoritative record of task status and completed work. Read it with [README.md](README.md) at the start of each work session. Update it after meaningful work, including unfinished work and failed verification. Use Asia/Singapore dates.
+
+Last updated: 2026-12-09.
+
+## Current handoff
+
+- **State:** since 2026-12-09 the project is four repositories in one workspace folder: ad-system (this one: docs, decisions, progress, content, tools, legacy Python prototype), ad-framework (shared Go module), ad-backend (Go API) and ad-frontend (React client), each with its own GitHub Actions CI (decision 46). Two playable local browser experiences coexist. The Python/SQLite client is **combat-first** (decision 29) and remains on the legacy combat model until migration. The new `ad-frontend/` React/Vite client follows the supplied landing-page HTML/CSS structure and routes to a Sanctuary-first gameplay dashboard with offline preview and six visage choices. Its play page includes the grouped sidebar, Attribute sheet and Inventory/Gear page. The default React gateway now reads and mutates demo-player state through the Go API; idle action settlement, skill XP, gathered stacks and visage changes persist in SQLite. Attribute values and equipment instances remain presentation data. The PostgreSQL account backbone now separates character identity from wallets/ledgers, stack projections, independent progress, equipment instances/slots, action history/settlement batches and events, but only registration writes its starter data. Email/password registration, login, check-email, logout and profile are served by `ad-backend/` under `/v1/api/account` with bearer sessions (the separate `micro-account` service was folded back in); the game API does not yet accept those sessions, nothing creates characters since registration stopped seeding one, and the PostgreSQL game store is absent. Characters (one per account, seven attribute tracks) and single server-resolved PvE fights against the active catalog zones are served under `/v1/api/character` and `/v1/api/battle`; gear, food, loot and the long Farm loop are not connected. Marketplace transactions, equipment persistence, payments and quest DAG runtime are absent.
+- **Current milestone:** P3 internal loop; P1 planning gaps remain.
+- **Next task:** persist gear (equipment instances and slots) so fights use real loadouts and stat bonuses, then build the timed idle Farm loop over repeated fights; make the game routes accept account sessions instead of `X-Player-ID`, then migrate the SQLite `GameStore` state behind the PostgreSQL character schema without breaking atomic settlement/idempotency. Then make Inventory server-backed through the same gear instances. The quest DAG and full scalable storyline remain outstanding.
+- **Latest art:** ten original transparent potion/flask SVGs in `ad-frontend/public/items/potions/`; contact sheet and ZIP in `docs/art/`. Art concepts only; inventory mapping remains a follow-up.
+- **In progress:** publishing the four repositories to GitHub (private). They are committed locally; creating the GitHub repos, pushing, tagging ad-framework `v0.1.0` and confirming CI wait on the user's `gh auth login`. The owner placeholder `joosejunsheng` in module paths, links and workflows is replaced with the real GitHub owner at that step.
+- **Blockers:** GitHub publication needs the user's `gh` login, and backend CI needs an `AD_READ_TOKEN` repository secret (fine-grained token, read-only Contents on ad-framework and ad-system) that the user creates. None for local development. The backend is connected to the Supabase project through `ad-backend/.env`, which holds only `AETHERDUNGEON_POSTGRES_DSN` (session pooler, `sslmode=require`; git-ignored, mode 600, value not recorded here). Supabase credentials were shared in chat on 2026-12-09; rotating the database password and API keys is recommended.
+- **Latest verification:** 2026-12-09 (repository split): in the new layout ad-framework and ad-backend vet clean, ad-backend's full `go test ./...` passes using the local framework through `go.work`, ad-frontend typechecks and builds, ad-system's content validator (including doc links) and the 36 legacy prototype tests pass. PostgreSQL integration tests were not rerun after the move (no local database running); CI runs them. Earlier (micro-account): framework, micro-account and backend vet/tests pass. Their PostgreSQL integration tests pass on local PostgreSQL 16 in both extended and simple-protocol modes. On Supabase, the migration added `account_sessions` (17/17 tables with RLS) and a live HTTP smoke test (check_email → register → duplicate 409 → login → profile → logout → 401) passed; the smoke account was deleted afterwards. Earlier: Go account unit/HTTP tests, full Go test suite, `go vet ./...`, and both server/migration builds pass. A disposable local PostgreSQL database was explicitly migrated through GORM and passed an integration test that checks every current table, case-insensitive database email uniqueness, composite equipment/action ownership foreign keys, per-character action idempotency, append-only ledger triggers, account/credential/character persistence, wallet gold + ledger, 10 skill rows, 3 stack rows + inventory ledger entries, 7 attribute rows and creation event; it also confirms opening the store itself runs no DDL. Test databases and smoke SQLite files were removed. Prior ad-frontend/content checks remain as recorded above.
+
+## Task status
+
+Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use `done` only when the deliverable and its applicable checks exist. A proposal is not an implemented feature.
+
+| ID | Task | Status | Evidence or remaining work |
+|---|---|---|---|
+| P0-01 | Save requirements and interview decisions | done | `docs/PRD.md`, `docs/DECISIONS.md` |
+| P0-02 | Draft independent level-150 content catalogue | done | `data/content/`, `docs/catalogue/INDEX.md`; values remain proposed |
+| P0-03 | Add content-integrity checks | done | `scripts/validate_content.py`; passed |
+| P0-04 | Write development plan and persistent tracking instructions | done | `README.md`, `PROGRESS.md`, `AGENTS.md` |
+| P1-01 | Specify first region, material/gold sources, and quest chain | planned | Must make the core loop feasible without mandatory world-boss attendance |
+| P1-02 | Define initial balance and gameplay contracts | in_progress | Latest combat contract is `docs/gameplay/COMBAT_SYSTEM_DESIGN.md`; Go derivation/resolution/PvE/XP scaffolds exist with configurable parameters. Final monster/World Boss content is imported and structurally validated; encounter simulation, food, costs, skill content and migration still need work |
+| P1-03 | Design persistent state and transactions | in_progress | Models, client and migration live in the `framework/` Go module (intersoft2 framework layout: `database.Main()`, `schema/maindb`, `schemamigrate`). The PostgreSQL/GORM backbone now separates character identity, wallet/inventory projections and ledgers, skills/attributes, unique-gear slots, action-run history and compact events; only registration writes starter state. Complete the PostgreSQL game-store migration, transactional equip/enhance/action settlement, session/authenticated-character middleware and encounter settlement contracts. |
+| P1-04 | Select and document architecture | in_progress | React/TypeScript/Vite frontend and Go/SQLite API are implemented and documented; the HTTP adapter works for a local demo player. Authentication, deployment and production operations remain |
+| P1-05 | Define interface and visual direction | in_progress | Supplied HTML/CSS structure is ported into `frontend/src`; six local visages, responsive gameplay HUD, Attribute page and Inventory/Gear page are wired. Server-owned equipment, quest and story screens remain |
+| P2 | Build persistent idle foundation | done | Local SQLite implementation; 19-test suite covers offline restart, boundaries, retry/concurrency, costs and Starweaving; production operations remain later work |
+| P3 | Complete internal gameplay loop | in_progress | Gathering, training, craft, equip, enhance, short quest and idle combat exist; combat-first client hides the skills; quest DAG and balance remain |
+| P4 | Prepare external playtest and marketplace | planned | Depends on P3 |
+| P5 | Expand economy and encounters | planned | Depends on playtest evidence |
+| P6 | Add guild cooperation | planned | Detailed ordering remains open |
+| P7 | Prepare release and monetisation | planned | Payments are not implemented or configured |
+| P8 | Operate ongoing story releases and expansions | planned | Cadence must be validated before commitment |
+
+## Work log
+
+### 2026-12-08 — Attribute page ported from supplied reference
+
+- Updated `frontend/src/features/dashboard/Dashboard.tsx` to keep the existing top HUD while replacing the dashboard sidebar with grouped Character, Adventure and Realm navigation. Added the requested full-square visage profile card with Health and Aether bars, active expedition status and online footer.
+- Added a new Attribute view using the supplied page's content structure: seven selectable primary attributes with XP bars, milestone detail for the selected attribute, and filterable Offense/Defense/Utility combat-stat groups. The view reuses the Aether Dungeon dusk-plum/amethyst/gold tokens and remains honest about demo values until per-attribute persistence is added.
+- Added scoped styles to `frontend/src/features/dashboard/dashboard.css`, updated [FRONTEND_ARCHITECTURE.md](docs/FRONTEND_ARCHITECTURE.md), [DECISIONS.md](docs/DECISIONS.md) decision 36, and this handoff.
+- Verification: `npm run typecheck` and `npm run build` passed. Browser verification at the local `#play` route confirmed desktop and 900px responsive layouts, Strength selection, Defense/All filters, the full-square profile and Health/Aether bars, with no console errors or warnings. No Go/Python runtime code changed.
+- Next: add per-attribute state to the Go/domain contract, then replace the Attribute sheet's demo levels and stat values with server-owned derived combat data.
+
+### 2026-12-08 — Latest combat system design adopted and Go PvE scaffolded
+
+- Recorded the user's supplied `Combat_System_Design.md` as the latest authority in decision 35 and added [docs/COMBAT_SYSTEM_DESIGN.md](docs/COMBAT_SYSTEM_DESIGN.md). The earlier `docs/COMBAT_STATS.md`, Python combat engine and `data/balance/combat.json` are explicitly marked legacy rather than silently merged.
+- Added `data/balance/combat_system.json` for the configurable 1–99 attribute model, level-one baseline, caps, mitigation constant, weapon affinities, relic attributes and 75/25 XP split.
+- Added `backend/internal/combat/` service scaffolding: independent 1–99 attribute validation and derived stat calculation, shared hit/crit/penetration/mitigation/damage pipeline, deterministic PvE encounter simulation, weapon affinity mapping and capped-track/relic XP allocation. It is not yet exposed through HTTP or persistent character state.
+- Updated `README.md`, `docs/PRD.md` and `docs/README.md` to point at the latest model and describe the migration boundary.
+- Verification: `gofmt -w internal/combat/*.go`; `python3 -m json.tool data/balance/combat_system.json`; `python3 scripts/validate_content.py`; and, from `backend/`, `GOCACHE=/private/tmp/aetherdungeon-go-cache GOSUMDB=off go test ./...` and `go vet ./...` all passed. A root-directory `go test ./...` invocation was also attempted and correctly failed because the Go module lives under `backend/`; no balance simulation or save migration was claimed.
+- Next: load combat configuration/content through the Go service, design character/gear persistence and migration, then add a server-owned encounter endpoint and balance simulations before replacing the legacy Python combat model.
+
+### 2026-12-05 — Requirements and initial content saved
+
+- Captured the design interview and subsequent content requests in the PRD and decision record.
+- Recorded the clarification that every skill independently spans levels 1–150.
+- Generated 364 resources/products across 14 families, 312 equipment templates including 26 hidden weapons, 468 recipes, 52 training actions, nine independent skill definitions, and 150 XP thresholds.
+- Drafted 26 world bosses and a proposed 36-spawn daily rotation, plus binding/trade-unlock rules and a three-year story-production structure.
+- Added the generator, content validator, and project-context instructions.
+- Verification: validator passed for levels, references, recipe acyclicity, caps, thresholds, links, and 26-day boss rotation coverage.
+- Limitation: content is draft design data. There is no implemented game, balanced economy, or generated art set.
+
+### 2026-12-05 — Development plan and ongoing tracking established
+
+- Expanded the root README into phases P0–P8 with a defined first playtest, dependencies, acceptance gates, and immediate planning tasks.
+- Created this file as the task-status and chronological work record.
+- Updated `AGENTS.md` to require reading and maintaining the plan, progress, and decisions across future work.
+- Linked the tracking files from the design library; recorded the user's ongoing documentation requirement in the decision log.
+- Verification: catalogue validation and local Markdown-link checks passed after the documentation changes.
+- Next: P1-01. No application implementation was started during this planning task.
+
+### 2026-12-05 — Idle timing architecture proposal recorded
+
+- Addressed the concern that offline actions need a distributed ticking timer for every player.
+- Added `docs/IDLE_TIMING.md` covering on-demand timestamp settlement, atomic rewards, local display countdowns, buff/combat boundaries, and separate shared-event jobs.
+- Linked the proposal from both README files and the decisions log. Framework/database selection remains open; P1-03 and P1-04 are not complete.
+- Verification: reviewed PostgreSQL documentation for locking and time semantics; local documentation links checked. No game code or runtime/load tests were added.
+- Next remains P1-01; the timing proposal informs later architecture work.
+
+### 2026-12-05 — Authoritative ore accounting and crash recovery clarified
+
+- Extended `docs/IDLE_TIMING.md` to distinguish pending earned rewards from persisted inventory balances; the backend calculates and commits both inventory changes and credited-progress checkpoints.
+- Documented durable action start, retry after lost acknowledgements, crash before/after settlement commit, and database recovery limitations.
+- Recorded continued personal-action accrual during application downtime as a proposal, not an implemented or user-confirmed policy.
+- Verification: reviewed the documented failure cases for atomic inventory/checkpoint updates. No executable implementation changed and no runtime recovery tests were run.
+- Next remains P1-01; architecture work remains a proposal.
+
+### 2026-12-05 — MMORPG HUD redesign proposed (mockup only)
+
+- The user asked to move the prototype UI away from the IdleMMO-like dashboard toward an MMORPG look, and to review a before/after template first.
+- Published a private before/after design canvas: the current screen next to a 1440×900 HUD mockup. The mockup has a full-screen world map with clickable gathering spots, a unit frame, a minimap, a quest tracker, a cast bar for the current activity, a hotkey action bar for the nine skills, a chat/system log, draggable Skills and Satchel windows, and a game menu (C/B/P/K/J/M).
+- The mockup uses existing prototype data (mining 5, woodcutting 6, Copper Ore at 10s/+8 XP, the Mara quest, the satchel contents). New location names (Copper Hills, Willow Wood, Dewmint Glade, Millbrook Bend, Mara's Forge, Hearth Kitchen, Stillwater Hut, Thornwood) are proposals, not canon.
+- Backed up the current UI to `prototype/legacy_ui_v0.1/` (index.html, style.css, app.js). This folder is not served.
+- Verification: none for runtime; no prototype code was changed. Mockup layout was checked by reasoning only, not rendered.
+- **Revision (same day):** the user said the full-screen map HUD was "too weird" and asked to rearrange the existing layout with the important things docked. That mockup was replaced by v2, a docked HUD that keeps the current look (dark green, serif, gold). It has a top bar (character, gold, menu with C/B/K/J hotkeys), a left skills dock with XP bars, a centre column (region scene with travel spots, the selected skill's actions, a tabbed message log), a right dock (quest, satchel grid, equipped weapon with enhance) and a bottom bar (current activity progress and Stop, skill hotkeys 1–8, XP). No floating windows over the map.
+- **Many quests (same day):** the user asked how the layout copes with many ongoing quests. The right-dock quest panel became a quest tracker: up to 5 pinned quests, the focused one expanded with its objectives and a turn-in button, the rest one line each with progress, and the list scrolls. A new "Quest log window (L)" artboard groups Story / Side / Daily, lets you pin or unpin, and shows the full objectives, rewards and NPC line. Quest names other than Chapter I are examples, not content. The prototype still has only one quest, so multi-quest support would need game-state work beyond the UI.
+- **Journal vs quest (same day):** explained to the user that the quest log is the to-do list and the journal is the permanent story record. Suggested merging them into one window with Quests and Story tabs; the user hasn't answered.
+- **Quest DAG (same day):** the user required quests to form a DAG, recorded as confirmed requirement 23 in `docs/DECISIONS.md`. Added a "Quest log · Map tab (quest DAG)" artboard. It shows quests as cards (done / active / ready / locked) with arrows from prerequisite to unlocked quest, an example of branching (one quest unlocks three) and joins ("needs both"), and a skill-level gate. The quest log detail now shows Requires and Unlocks, and the HUD tracker counts were made consistent. The prototype stores quest progress as a single integer (`quest` in `prototype/game.py`), so a quest-graph model plus a content check that rejects cycles will be needed (the validator already checks recipe acyclicity).
+- **Skill gates (same day):** the user confirmed that quests may also require individual skill levels (e.g. Mining 12) alongside prerequisite quests. Recorded in `docs/DECISIONS.md` item 23; the Map tab mockup already shows one such gate.
+- Next: get the user's feedback on v2, then implement it in `prototype/static/` with the server and game logic unchanged, and run `python3 -m unittest`.
+
+### 2026-12-05 — Docked HUD implemented in the prototype
+
+- The user approved mockup v2 ("Yes, build it"). Rewrote the browser client only; `prototype/game.py`, `prototype/server.py` and the API are unchanged. The previous client is kept in `prototype/legacy_ui_v0.1/`.
+- `prototype/static/index.html`: new frame of top bar, left skills dock, centre column, right dock, bottom bar, a non-modal window and the confirm dialog.
+- `prototype/static/style.css`: docked grid layout in the existing palette. Breakpoints at 1180px (slimmer docks, one action column, XP bar hidden) and 820px (stacked, scrolling page with a sticky bottom bar).
+- `prototype/static/app.js`:
+  - Rendering for the skill list with XP bars and the running skill marked; place buttons (proposed names); the selected skill's actions, including input counts for cooking and alchemy and a workshop link for crafting and enhancing; and the message log with All/Loot/Quest/System filters.
+  - Right dock: quest tracker, satchel grid with family icons and compact counts, and the equipped weapon with Enhance.
+  - Bottom bar: activity progress and Stop, hotkeys 1–8, and XP.
+  - Windows for Character, Workshop, Quests and Journal, plus the existing test-clock tools. Hotkeys: C/K/L/J, 1–8, and Esc.
+  - Command, retry, sync, confirmation and tick logic carried over unchanged.
+- Verification: `node --check prototype/static/app.js` passed. `python3 -m unittest tests.test_prototype` passed (15 tests, backend only; there are no UI tests). Checked in the in-app browser against the running dev-tools server at 1440×900 and 800×600: layout renders, hotkeys 1/K/C/L/Esc work, the log filter works, no console errors. Fixed one bug found there: log lines tagged `quest` picked up the quest-panel styles, so the log classes were renamed `kind-*`. No game actions were sent during the check, so start, stop, craft, equip, enhance and turn-in were not exercised through the new UI; their request code is unchanged.
+- Not done: the quest log's Map tab and multiple quests (they need a quest-graph model in `game.py` plus a validator cycle check); merging Journal into the quest window (suggested, not decided); self-hosted fonts (not needed, since the UI uses system fonts).
+- Next: a hands-on playtest of the new UI with real actions, then design the quest DAG data model (P1-01/P1-03).
+
+### 2026-12-05 — Quest DAG data model proposed
+
+- Wrote `docs/QUESTS.md`:
+  - **Structure:** quests are DAG nodes, with a short linear list of stages inside each quest. A quest needs all of its prerequisite quests plus any skill gates.
+  - **Content:** proposed `data/content/quests.json` shape, and seven objective types, each with its progress source. `gather`/`craft` use cumulative counters plus a baseline, so idle settlement and quest progress stay in one transaction.
+  - **Player state:** stores only facts; locked and available are derived. Server operations: accept, turn in, pin, abandon, all idempotent through the existing operations table.
+  - **Validation rules:** no cycles; references exist; gates within 1–150; items obtainable at the gated level; story quests never require dailies, boss drops or events; dailies are leaves; released quests can't gain new prerequisites.
+  - **Prototype mapping:** `quest` 0/1/2 maps onto the new model with the same behaviour. Six open decisions are listed for the user.
+- Linked from `docs/README.md` and the README project table; summarised as a proposal in `docs/DECISIONS.md`. P1-03 evidence updated.
+- Verification: documentation only. No code, content file or validator changed. Checked the proposal against confirmed decisions 4, 7, 14 and 23 and STORY.md content requirements.
+- Next: the user answers the open decisions in `docs/QUESTS.md`; then implement `quests.json` (Chapter I only), the validator checks, and the `game.py` quest state and operations, with tests.
+
+### 2026-12-05 — Quest graph defaults accepted
+
+- The user accepted the proposed defaults in `docs/QUESTS.md`: all-of prerequisites only; no mutually exclusive story branches; story quests auto-start; story may require a solo, non-daily side quest. Recorded as decision 24 in `docs/DECISIONS.md`; `docs/QUESTS.md` marked accordingly.
+- Still open (no default was proposed): daily reset time and time zone; whether story objectives prefer deliver or gather.
+- Verification: documentation only; no code changed.
+- Next: settle the two open points (or defer them, since neither blocks Chapter I), then implement `quests.json` with Chapter I, the validator checks, and quest state and operations in `game.py`, with tests.
+
+### 2026-12-05 — Starweaving skill added
+
+- The user asked to add Starweaving. Clarified with them:
+  - It trains like mining, using the one idle action slot.
+  - Levelling unlocks constellations that give permanent bonuses to idle-trained skills.
+  - It is in the first playtest.
+  Recorded as decision 25. Decisions 4 and 12, the PRD and the README playtest scope and P4 row now count nine non-combat skills.
+- Design: `docs/STARWEAVING.md` holds the confirmed rules and the proposed mechanics:
+  - Ranks come from completed study cycles, with yield, speed and XP effects and a 25% cap per skill and effect.
+  - Bonuses are snapshotted at action start and never touch crafting or enhancing rolls, caps, attempts or odds.
+  - Combat gets XP and speed rather than damage, which is still open.
+- Catalogue: `scripts/build_catalogue.py` adds `starweaving` to `skills.json` and generates `data/content/constellations.json` (28 constellations) and `docs/catalogue/constellations.md`, and the index count is updated. I first confirmed the generator reproduced the existing files byte for byte before changing it.
+- Validator: `scripts/validate_content.py` now expects 10 skills and checks constellation targets, effects (yield only for gathering), milestone levels, positive values and the bonus cap.
+- Prototype (`prototype/game.py`):
+  - Study actions for tier 1–2 constellations, rank progress in `constellations` and bonus calculation.
+  - Bonuses are applied as a rule snapshot at start. Fractional XP and yield are paid from cumulative totals (`xp_paid`, `yield_paid`); running actions from older saves fall back safely.
+  - Migration for older saves without Starweaving; `bonuses` and `constellations` are now in the state and catalogue APIs.
+- UI (`prototype/static/app.js`, `style.css`): Starweaving in the skills dock, hotkey 9, a Stargazer's Knoll place button, constellation rows with target, effect, rank and progress, a bonus summary, a "Celestial bonus" line on boosted skills, and Combat kept last.
+- Verification:
+  - `python3 scripts/validate_content.py` passed (10 skills, 28 constellations).
+  - `python3 -m unittest tests.test_prototype` passed: 19 tests, including 4 new ones for study progress and XP, rank bonus with cap and start snapshot, deterministic non-duplicated yield, and old-save migration.
+  - On a throwaway server (port 8791, temporary save, since deleted) in the in-app browser: started The Lantern-Bearer, advanced the test clock 1 hour, and got 120 cycles, Starweaving 5, rank 1 and Mining "yield +1%". No console errors.
+  - The user's own server on port 8765 was not restarted, so it still runs the old `game.py`. It needs a restart to serve Starweaving. The client now defaults the missing `bonuses`/`constellations` fields, so the page still loads against the old server; checked on port 8765, with no new console errors.
+- Next: restart the local server to play Starweaving; balance review of constellation numbers; then the quest DAG implementation.
+
+### 2026-12-06 — Local server restarted with Starweaving
+
+- At the user's request, stopped the old `python -m prototype.server --dev-tools` process (started 2026-12-05) and started the same command in a Terminal panel tab titled "aetherdungeon server", serving http://127.0.0.1:8765 from `.runtime/demo.sqlite3`.
+- Verification: the API returns Starweaving (level 1, migrated onto the existing save; inventory and gold unchanged) and the four tier 1–2 constellations. In the browser, hotkey 9 shows the three Study buttons with no console errors.
+
+### 2026-12-07 — Code status reviewed; Home now opens the profile
+
+- Reviewed current client, server, tests and design documents. Preserved Starweaving, the docked interface, legacy UI archive and existing save. Corrected outdated application-status claims in this handoff and README; documented startup/save paths and navigation.
+- `prototype/static/index.html`, `app.js`, `style.css`: Home is the default, with identity banner, aggregate levels/XP, independent skill cards, implemented combat-level/weapon-attack stats and permanent Starweaving bonuses. Combat gameplay is explicitly marked as upcoming. Clicking a skill opens Explore; Home stays the initial view even when the boot state contains an active action.
+- Added the supplied combat model to `docs/COMBAT_STATS.md` and the profile template: seven primary attributes, offensive/defensive/utility secondary stats, independent stats and invariants. The UI marks the sheet as planned and keeps the current server-owned values separate, so it does not invent combat calculations before the simulator exists.
+- Removed the permanent satchel/equipped panels. Inventory (B) contains named resource counts, equipment, equip/enhance controls and workshop access. Home (C), Explore (M), workshop/quest/journal hotkeys and the bottom idle dock remain accessible.
+- Recorded decision 26 and the presentation requirement in `docs/PRD.md`. Saved the actual preview at `docs/screenshots/profile-home.jpg`.
+- Verification: `node --check prototype/static/app.js`, `python3 -m unittest tests.test_prototype` (19 tests), and `python3 scripts/validate_content.py` all passed after the combat-sheet update. Browser: profile now visibly contains the planned attribute/stat sheet; no console errors. UI navigation only; equip/enhance/craft mutations were not exercised in this pass.
+- Remaining: combat, quest graph runtime, online accounts/economy and full storyline are not implemented. Next: starting chapter DAG and original narrative bible/episode outline with permanent secrets and unlock chains.
+
+### 2026-12-08 — Reference-HTML frontend and playable idle HUD
+
+- Added a separate `frontend/` React + TypeScript + Vite app with Zustand state and a future TanStack Query boundary. The local gateway settles timestamped actions and deep-merges old saves so adding the combat skill cannot crash an existing browser save.
+- Extracted the supplied HTML stylesheet into `frontend/src/reference-ui.css`, kept its section/class hierarchy in `frontend/src/app/App.tsx`, and added only small React integration rules. The landing page now uses Aether Dungeon copy while preserving the supplied dusk-plum, amethyst and gold visual system.
+- Copied the six user-provided portraits into `frontend/public/visages/visage-01.png` through `visage-06.png`. The HUD, visage showcase, offline chronometer, professions, realms and guild sections are interactive; mining/combat/alchemy are local demo actions and all six visage radios persist through the gateway.
+- Added [docs/FRONTEND_ARCHITECTURE.md](docs/FRONTEND_ARCHITECTURE.md), linked it from the design library and README, and recorded the user's strict supplied-UI requirement as decision 30. Saved the browser verification image at `docs/screenshots/frontend-reference-ui.jpg`.
+- Verification: `npm run typecheck` and `npm run build` pass in `frontend/`; the Python 36-test suite, JavaScript syntax check and content validator also pass. An initial root-level `npm` attempt failed because the package lives under `frontend/`, then the same checks passed from the correct directory. In-app browser: the reference structure rendered from an existing save, mining started and settled, and radio selection changed the live HUD from Visage 06 to Visage 01. A prior stale-save `undefined.level` failure was fixed in the gateway migration and defensive legacy skill rail; the verified post-fix flow produced no new runtime errors.
+- Remaining: connect a Go adapter and server-authoritative API, complete full gameplay screens, and preserve the Python combat prototype until the new client reaches feature parity. The three-year conversation storyline and quest DAG are still design/implementation work.
+
+### 2026-12-08 — Restored reference web fonts
+
+- The React entry document had preserved the CSS font variables but not the supplied HTML's Google Fonts `<link>` tags, so browsers fell back to Georgia/system sans/monospace. Added the exact `Cinzel Decorative`, `Cinzel`, `JetBrains Mono` and `Plus Jakarta Sans` preconnect/import tags to `frontend/index.html`.
+- Verification: the font declarations now match the supplied HTML; `npm run typecheck` and `npm run build` pass, and the reloaded browser visibly renders the Cinzel Decorative headline, Cinzel labels, Plus Jakarta Sans body copy and JetBrains Mono counters with no new console errors.
+
+### 2026-12-08 — Enter Playground gameplay room
+
+- Replaced the previously empty `#playground` anchor with a dedicated gameplay section in `frontend/src/app/App.tsx`. It keeps the supplied dusk-plum/gold UI language while expanding the mini-HUD into a three-column idle command center: adventure navigation, live action/progress controls and story field note, plus character, satchel and conversation cards.
+- Added responsive playground styles to `frontend/src/styles.css`; the navigation now exposes Playground and the existing “Enter the playground” button scrolls to a real destination.
+- Verification: frontend typecheck/build pass. In-app browser confirmed the anchor scroll, rendered the playground room, started “Hunt Dusk Wyverns” from the room, and reported no console errors. Screenshot saved at `docs/screenshots/playground-room.jpg`.
+
+### 2026-12-08 — Landing hero copy and live metrics matched to supplied reference
+
+- Updated the landing hero in `frontend/src/app/App.tsx` to use the supplied message: “No Fixed Classes. You Are What You Wield.” followed by the mythic-wyvern, starlight-steel and player-driven-realm description.
+- Replaced the CTA labels with “Begin Your Legend” and “Explore Offline Simulator”; the latter links to the existing chronometer. Updated hero buttons to use the UI sans font, title case and tighter tracking.
+- Removed the “Independent Disciplines”, “Classless Freedom” and “Offline Progression” highlights. Added the supplied live-realm treatment: `14,892 Players Online`, `6,418 Active Expeditions`, and `01:40:31 World Boss Countdown` in a bordered metric card.
+- Verification: frontend typecheck/build pass; in-app browser confirmed the new copy, labels and three metrics, with no console errors.
+
+### 2026-12-08 — In-game dashboard added from supplied reference
+
+- Added `frontend/src/features/dashboard/Dashboard.tsx` as a separate, reusable dashboard feature and `frontend/src/features/dashboard/dashboard.css` with prefixed tokens/classes to avoid collisions with the landing page. The `#playground` destination now renders the supplied dashboard pattern instead of the earlier compact command center.
+- Implemented Sanctuary as the default view with timestamp-settled offline progress, active idle-loop hero, combat duel stage for the current combat task, one-click action chips, all ten independent skill cards, daily bounty previews and the Dusk Wyvern world-boss card.
+- Added Combat & Zones with Hearthmeadow/Obsidian Spires content aligned to the combat docs, explicit seven primary attributes and tracked secondary stats; Skills & Gathering with all non-combat skills; Inventory & Gear with strict caps/enhancement language; honest Marketplace/Guild preview states; and a right rail with Activity Log / Realm Chat tabs and active buffs.
+- Replaced the old Playground component in the app shell while retaining the landing page and `LocalGameGateway` boundary. Added the dashboard screenshot at `docs/screenshots/dashboard-sanctuary.jpg`.
+- Verification: `npm run typecheck` and `npm run build` pass. In-app browser verified Sanctuary default, Combat & Zones, Skills & Gathering, Inventory & Gear, Realm Chat switching, and combat task controls; no console errors were reported.
+
+### 2026-12-08 — Dashboard moved to dedicated play page and Sanctuary combat loop animated
+
+- Removed the dashboard from the landing-page flow. The landing page now links `Begin Journey`, `Playground` and `Enter the playground` to `#play`; `Dashboard` renders only on that gameplay route and its brand link returns to `#top`.
+- Sanctuary now keeps the fighting idle loop visible when Combat is selected, with left/right HP values (`840 / 840` and `240 / 240`), timed HP deductions, hit shake, animated HP-bar transitions and floating damage/critical feedback modeled after the supplied dashboard HTML. These values are local presentation feedback; reward settlement remains timestamp-based and server-authoritative by design.
+- Updated `docs/FRONTEND_ARCHITECTURE.md` and decision 32 to record the separate-page requirement and presentation-only combat animation boundary.
+- Verification: `npm run typecheck` and `npm run build` pass after the routing and animation changes. Browser re-check confirmed the landing page is presentation-only (no gameplay HUD/dashboard), `Begin Journey`, `Playground` and `Enter the playground` resolve to `#play`, Sanctuary is the default play view, HP changes from `840 / 840` to `814 / 840` and `240 / 240` to `130 / 240`, and the critical floating damage state appears. Browser console had no warnings or errors. `node --check`, the Python 36-test suite and content validator also pass; the root-level `npm` check still fails by design because the package lives under `frontend/`.
+
+### 2026-12-08 — Go API foundation started
+
+- Added `backend/` as a Go 1.24 service with `modernc.org/sqlite`, a clean `cmd/server` entry point, structured `internal/domain`, `internal/store` and `internal/httpapi` packages, graceful shutdown, CORS for the local frontend, health/readiness endpoints and configurable address/database paths.
+- Implemented the frontend-aligned personal action contract: state loading, start, stop, settle and visage mutation. Timestamp settlement uses the eight-hour deadline, per-skill cycle rates, independent skill XP, inventory rewards and atomic SQLite writes. Repeated mutation requests with the same player/request ID replay the committed response without duplicating rewards.
+- Added [docs/BACKEND_API.md](docs/BACKEND_API.md), updated the frontend architecture seam, README runbook and decision 33. Authentication, the React HTTP adapter, combat encounter replay, equipment transactions, marketplace, guilds, payments and deployment remain intentionally out of this slice.
+- Added store and HTTP tests for seeded state, settlement, deadline capping, idempotency, endpoint status and JSON responses. `GOCACHE=/private/tmp/aetherdungeon-go-cache GOSUMDB=off go test ./...` passes. A local smoke check passed `/healthz`, `/readyz`, state loading and idempotent action start on `127.0.0.1:8787`.
+- Next: add the React HTTP gateway behind a runtime configuration switch, then replace the development `X-Player-ID` with authenticated identity and request middleware.
+
+### 2026-12-08 — SQLite moved behind a storage interface
+
+- Added `store.GameStore` as the persistence port consumed by `internal/httpapi`; the server no longer depends on the SQLite concrete type.
+- Renamed the concrete adapter to `SQLiteStore`, added `OpenSQLite`, kept `Open` and the `Store` alias for compatibility, and documented the Postgres replacement seam in [BACKEND_API.md](docs/BACKEND_API.md).
+- Verification: Go formatting, `go test ./...` and `go vet ./...` pass after the interface extraction.
+
+### 2026-12-08 — Combat-first client with idle monster combat
+
+- The user asked to simplify to a combat-only UI with idle monster combat. Their answers: build directly (no mockup), hide the other skills for now, and use their supplied **combat specification v1.0** as the authoritative stat model. Recorded as decisions 28 and 29.
+- `data/balance/combat.json` (new, hand-edited, not generator-owned) holds every base value, per-point conversion, cap and constant from the spec. It also holds clearly marked `proposed` values (3 attribute points per combat level, 50% auto-eat, 3 s respawn, minimum 1 damage, dev food grant) and four proposed Hearthmeadow monsters, tuned by simulation.
+- `prototype/combat.py` (new): the derived-stat layers (base + attributes once + gear, then caps), a basic attack in the spec's ten-step order, and seeded encounter simulation with auto-eat and lifesteal.
+- `prototype/game.py`:
+  - Added `fight_<monster>` actions and per-hunt snapshots of player, monster and food, with a secret seed stripped from the view.
+  - `settle_combat` credits finished encounters in order, with defeat, eight-hour and food handling.
+  - New `allocate`, `reset_attributes` and dev-only `grant_food` operations; `fighter`/`battle` view data; monsters, foods and combat config in the catalogue.
+  - Old saves migrate with `attributes={}`.
+- `scripts/build_catalogue.py`: food healing rescaled from `15+15·t` to `150+150·t` for the new 1,200-HP scale. Before editing, I confirmed the generator reproduced the existing files byte for byte; I then regenerated. Only food amounts changed.
+- Client:
+  - Backed up the docked skilling client to `prototype/legacy_ui_docked_v0.2/`.
+  - Rewrote `prototype/static/index.html` and `app.js`, and appended combat styles to `style.css`.
+  - Layout: hunting grounds on the left; animated arena (HP bars, damage numbers, swings), hunt setup (style, food, rewards) and battle/journal log in the centre; attribute allocation and full derived-stat sheet on the right; hunt status, 8-hour bar and combat XP at the bottom.
+- Docs: `docs/COMBAT_STATS.md` rewritten as v1.0 with the prototype proposals listed separately; `docs/DECISIONS.md` (27 marked partly superseded, 28, 29, proposal, open items); `docs/PRD.md`, `README.md`, `docs/README.md`.
+- Verification:
+  - `tests/test_combat.py` has 17 new tests: the level-1 table, spec examples, caps, hit floor, exact damage order with boss and crit, magic path, crit resistance, lifesteal cap, auto-eat, settlement, split-vs-single settlement equality, defeat keeps equipment, food use, eight-hour stop, level gates, allocation snapshot and reset, and the dev grant. All 36 tests pass, `node --check` passes and the validator passes.
+  - Browser check on a throwaway save, port 8791, since deleted: a live hunt settled 2 victories; +1 hour settled 133 victories until 20 broth ran out and defeat ended the hunt with gear kept; combat level 3 granted 6 points; allocation raised Physical Attack 120→122; tablet layout stacks; no console errors.
+- Findings for the user:
+  - With no HP regeneration, a hunt without food ends within minutes.
+  - At low levels the 1,000 mitigation constant makes Defense and Magic Resistance from Vitality and Wisdom weak next to HP: 33 Vitality is about 5.6% less damage but +55% HP.
+  - The Copper Sword (+6–12 PA) is small against 120 base PA. Equipment needs rescaling to the new stat model.
+- Remaining:
+  - The four requested balance simulations.
+  - A food source for non-dev saves.
+  - Weapon-defined attack type, accessories and affixes, and bosses using Boss Damage.
+  - Restoring the skills UI when wanted.
+  - The quest DAG and storyline.
+
+### 2026-12-08 — Ten original potion/flask SVG assets
+
+- Created ten distinct vector silhouettes with tinted liquid, glass reflections, corks, brass fittings and individual emblems in `frontend/public/items/potions/`, plus usage notes in its `README.md`. The names are proposed art labels; no gameplay effects or catalogue entries were introduced.
+- Added `docs/art/potion-flasks-contact-sheet.svg`, a rendered PNG preview, and `docs/art/potion-flasks-svg-pack.zip` containing all ten SVGs and usage notes.
+- Verification: all ten XML files parse; 256 × 256 viewBoxes, unique IDs, and local gradient/clip references checked; no embedded raster images, scripts or foreignObject elements. All ten rendered successfully at 64 × 64 with `rsvg-convert`; the full contact sheet was rendered and visually inspected for silhouettes, colour, layout and clipping. No runtime code changed, so application tests were not rerun. Git status was unavailable because this workspace has no Git repository.
+- Remaining/next: user art review, then map selected assets to inventory items when requested. No integration or gameplay functionality is claimed. Existing P3/backend next steps remain unchanged.
+
+### 2026-12-09 — Inventory and gear page added
+
+- Replaced the old three-card inventory placeholder in `frontend/src/features/dashboard/Dashboard.tsx` with a reference-shaped Inventory/Gear page: seven equipped slots, a 50-slot satchel, all-item filters, search, rarity sorting, selected-item actions, and rarity-coded item instances.
+- Added local drag interactions: satchel-to-satchel sorting, compatible gear-to-slot swaps, displacement of the old item back into the satchel, equipment-to-satchel removal, and requirement/incompatibility rejection with a short shake animation. The page keeps the existing top HUD and grouped Character/Adventure/Realm navigation.
+- Added scoped responsive styles in `frontend/src/features/dashboard/dashboard.css` and documented the demo-data boundary in `docs/architecture/FRONTEND_ARCHITECTURE.md` and decision 37. Server-owned unique gear, requirement checks and atomic inventory transactions remain future Go work.
+- Verification: `npm run typecheck` and `npm run build` pass. In-app browser showed the Inventory route, seven loadout squares, 50-slot grid, search/filter controls and item tooltips; satchel drag sorting reordered the first two items. No browser console errors or warnings were observed. A direct equipment drop was not claimed as browser-verified; the event handlers and requirement rejection path are present in the component.
+- Next: move inventory state behind the Go gateway and add server-authoritative equipment requirement/swap transactions.
+
+### 2026-12-09 — React gameplay client connected to the Go API
+
+- Added `HttpGameGateway` as the default frontend adapter, with configurable API URL, development-only demo identity, idempotency IDs, and API-backed state load, action start/stop/settlement, and visage updates. The localStorage gateway remains available through `VITE_GAME_API_MODE=local`; added `frontend/.env.example` and Vite env typings.
+- Added visible game-server error and reconnect handling in the React shell, and updated local run instructions and architecture notes. Idle settlement requests are throttled to 15 seconds while the countdown remains a client-side display; only Go settlement responses award XP or inventory.
+- Verified `npm run typecheck` and `npm run build`. Browser loaded the server-backed `#play` page and successfully started a Mining idle action with the eight-hour deadline. The API ran against temporary SQLite at `/private/tmp/aetherdungeon-mvp.sqlite`. No tests were added or run.
+- Not included in this playable slice: server-owned combat encounters, persistent gear/equipment swaps, persisted attribute sheet values, authentication, multiplayer, marketplace, or quest runtime. Some dashboard views remain presentation/demo content.
+- Next: connect the Go combat service to validated encounter content and expose a persisted PvE encounter flow; then add server-owned gear instances and atomic equip/enhance contracts.
+
+### 2026-12-09 — Final monster and World Boss catalog imported; Markdown reorganized
+
+- Imported the supplied final encounter files into `data/content/`: `monsters.json` (216 monsters), `monsters.csv`, `monsters.validation.json`, canonical `world_bosses.json`, and an untouched `world_bosses.source_v1.json` snapshot. The canonical World Boss copy normalizes the export's contradictory personal-scaling/AssaultPower wording to its own fixed shared-World-HP model; the source snapshot is retained for traceability.
+- Added readable encounter references under `docs/catalogue/encounters/`: `MONSTER_SYSTEM.md`, `MONSTER_CATALOG.md`, `WORLD_BOSS_SYSTEM.md`, `README.md`, and the superseded `BOSSES_LEGACY.md`. Decision 38 records the final 12-zone/216-monster and two-daily-World-Boss contract and supersedes the old 36-spawn proposal.
+- Reorganized supporting Markdown into `docs/architecture/`, `docs/gameplay/`, `docs/content/`, `docs/catalogue/tables/` and `docs/catalogue/encounters/`; retained `docs/README.md`, `docs/PRD.md`, and `docs/DECISIONS.md` as stable entry points. Updated README links, generated-catalogue references and moved-document links. Extended `scripts/validate_content.py` to validate encounter counts, solo/co-op rules, World Boss tiers, no-personal-scaling invariants and link integrity.
+- Verification: `python3 scripts/build_catalogue.py` completed; `python3 scripts/validate_content.py` passes with generated legacy content plus 216 final monsters and four World Bosses across five tiers. No runtime encounter loader or playtest activation is claimed yet.
+- Next: add a Go content loader and deterministic encounter simulation against the final catalog, then expose server-owned encounter snapshots to the frontend.
+
+### 2026-12-09 — PostgreSQL/GORM account-registration backbone
+
+- Added `backend/internal/accounts/` with GORM PostgreSQL models and migrations for `accounts`, `account_credentials`, `characters`, `character_skills`, `character_inventory_stacks`, `character_attribute_tracks`, `character_active_actions`, and `idempotency_operations`.
+- Added transactional account creation: normalized unique email, bcrypt password credential, one starter character, the current ten independent idle-skill rows, starter stack inventory, and all seven level-one combat-attribute rows. No credential is sent in API responses.
+- Added `POST /v1/accounts`, enabled only when `AETHERDUNGEON_POSTGRES_DSN` is configured and the explicit `go run ./cmd/migrate` development migration has run; the server itself never performs DDL. When Postgres is absent, the existing SQLite demo API remains runnable and registration returns an explicit unavailable response. Registration is intentionally not represented as login/authentication: it has no session, verified email, reset flow, rate limiting, or authenticated game identity yet.
+- Updated `cmd/server`, `go.mod`, `docs/architecture/BACKEND_API.md`, `README.md`, `docs/DECISIONS.md`, and this tracker with the Postgres seam, local runbook, schema boundary and unfinished work.
+- Verification: strict RED→GREEN tests covered registration validation/seed state, bcrypt's UTF-8 byte limit, credential JSON non-serialization, schema coverage, request-size/single-JSON-object enforcement, and a non-leaking HTTP registration response. `GOTOOLCHAIN=local go test ./...`, `go vet ./...`, and `go build ./cmd/server ./cmd/migrate` pass. A disposable local PostgreSQL database passed the explicit GORM migration/persistence integration test, including duplicate-email mapping; a live API smoke test returned `201` and a SQL readback found the account, character and ten skill rows. The disposable databases and smoke SQLite file were removed afterward.
+- Next: add login/session issuance and authenticated character middleware; migrate timestamp-settled state from the SQLite demo `GameStore` to the PostgreSQL character root before routing the frontend through accounts.
+
+### 2026-12-09 — Character state decoupled into projections, ledgers and durable history
+
+- Refactored the GORM `Character` model into an identity/ownership root: removed the embedded gold/message/cycle fields and added separate current-balance projections plus append-only audit data. Registration now creates `character_wallets`, `wallet_ledger_entries`, `character_inventory_stacks`, `inventory_ledger_entries`, independent skill and attribute rows, and a compact `account_created` character event in one transaction.
+- Added schema-ready tables/models for unique `equipment_instances`, `character_equipment_slots`, `character_action_runs`, and aggregated `action_settlement_batches`. The action-run model holds rules/loadout snapshots and a balance version; it is the future authoritative combat snapshot boundary. No fake equipment, combat report or settlement records are created during registration.
+- Kept `character_active_actions` as a hot current-action projection. It will be replaced/linked during the SQLite-to-PostgreSQL game-store migration rather than pretending the two stores are already integrated.
+- Updated [BACKEND_API.md](docs/architecture/BACKEND_API.md), README, decision 39, and this tracker with the schema roles and explicit boundary between current projections, immutable ledgers, and derived combat stats.
+- Verification: account unit tests, full Go suite, vet and both builds pass. A disposable PostgreSQL integration test confirmed all migrated tables plus account creation/audit state. A live registration smoke test returned `201`, and SQL readback confirmed `gold=150`, 10 skills, 3 current stacks, 3 inventory ledger rows, 7 attributes, one wallet ledger row and one event. Temporary databases/files were removed.
+- Next: implement authenticated identity and migrate the timestamp-settled `GameStore` to PostgreSQL; its settlement transaction must update current projections, ledgers, action-run batches, events and idempotency atomically.
+
+### 2026-12-09 — PostgreSQL integrity guards added to the character backbone
+
+- Added database-backed structural integrity guards on the GORM schema: case-insensitive email uniqueness; nonnegative balance/progression/attempt checks; nonzero ledger deltas; per-character ledger operation indexes; composite ownership foreign keys for equipment slots and action settlement batches; and per-character action-run request idempotency.
+- Added append-only PostgreSQL triggers for both wallet and inventory ledgers. The future game-store settlement transaction must still update projections, append ledger rows, write a settlement batch/event and save idempotency in one transaction; no runtime PostgreSQL settlement implementation is claimed.
+- Expanded the disposable PostgreSQL integration test to prove the database itself rejects case-variant account duplication, a mismatched settlement owner, cross-character equipment slots, global action-request collisions, and ledger mutation attempts.
+- Verification: `GOTOOLCHAIN=local go test ./...`, `go vet ./...`, and both Go command builds passed with a disposable PostgreSQL integration database. The integration run intentionally observed PostgreSQL constraint/trigger errors for invalid writes and treated them as success conditions. The temporary test database was removed afterward.
+- Next remains authenticated identity plus PostgreSQL `GameStore` settlement/equipment mutations using these guards.
+
+### 2026-12-09 — PostgreSQL state-guard review findings closed
+
+- Closed the independent schema review's blocking persistence findings in `backend/internal/accounts/`: settlement batches now have a per-action-run sequence unique index and an append-only trigger; idempotency rows must reference a real character; and migration validates expected index, foreign-key and trigger definitions after installing them instead of trusting same-named objects.
+- Wrapped GORM `AutoMigrate` and all PostgreSQL guard installation/validation in one transaction. A failed guard installation now rolls back the migration operation rather than leaving its partial upgrade committed.
+- Made the PostgreSQL integration test self-provision and remove its disposable `aetherdungeon_test_*` / `aetherdungeon_accounts_test` database, rerun migration to prove repeatability, and assert duplicate settlement sequence rejection, immutable settlement rows, orphan idempotency rejection, settlement ownership, equipment ownership, case-insensitive email uniqueness, per-character action request IDs, and immutable wallet/inventory ledgers.
+- Updated `docs/architecture/BACKEND_API.md` with the exact current integrity contract. The PostgreSQL runtime still does **not** implement game settlement or equipment mutation; only the persistence foundation and its database constraints exist.
+- Verification: `GOTOOLCHAIN=local go test ./...`, `go vet ./...`, and `go build ./cmd/server ./cmd/migrate` all passed. The integration test created, migrated, exercised and dropped its disposable PostgreSQL database during the full suite.
+- Next: implement authenticated identity and move SQLite `GameStore` mutations into a PostgreSQL transaction that updates projections, immutable ledgers, settlement batches/events and idempotency together.
+
+### 2026-12-09 — PostgreSQL review hardening follow-up
+
+- A second independent review found unsafe same-named index acceptance, migration races, destructive fixed-database integration setup, unscoped legacy-index deletion, and contradictory cascade-delete declarations. Fixed all in `backend/internal/accounts/`.
+- `Migrate` now takes a transaction-scoped PostgreSQL advisory lock before `AutoMigrate`; required unique indexes are catalog-checked for current-schema table ownership, `indisunique`, and expected columns/expressions. A malformed same-named index now fails migration rather than silently weakening email/action/settlement idempotency.
+- Legacy index cleanup now refuses to drop an index unless it belongs to its expected table. The PostgreSQL integration test now creates a UUID-named `aetherdungeon_test_*` database from the supplied connection settings and drops only that database after the test; no caller-selected database is dropped.
+- Changed modeled account/character relationships to `ON DELETE RESTRICT`, matching immutable financial/action history. The integration test verifies character deletion is rejected once history exists, two independent concurrent migration callers succeed, and a tampered non-unique settlement index makes migration fail.
+- Verification: `GOTOOLCHAIN=local go test ./...`, `go vet ./...`, and `go build ./cmd/server ./cmd/migrate` pass. The PostgreSQL integration test passes under the full suite using a fresh random disposable database.
+- Next remains unchanged: introduce authenticated identity, then replace the SQLite `GameStore` mutation path with a PostgreSQL transaction; do not expose schema-only equipment/settlement tables as live gameplay before that runtime work exists.
+
+### 2026-12-09 — PostgreSQL models extracted into the shared `aetherdungeon/shared` module (layout superseded by the next entry)
+
+- The user asked to move the database models out of `backend/internal/accounts` (Go `internal` rules meant combat and other packages or repos could not import them or open the same Postgres schema) into a separate shared repo. Created `shared/` as its own Go module, `aetherdungeon/shared` (decision 40):
+  - `shared/dbmodel/`: every GORM struct, moved unchanged from `accounts/models.go`, plus `All()`. `SchemaTables()` also moved here.
+  - `shared/pgdb/`: `Open`/`Close`/`Ping`, `Migrate` with all integrity guards (moved from `accounts/postgres.go`), `IsUniqueViolation`, `PruneIdempotencyBefore`, and the exported `AccountEmailUniqueIndex`/`SettlementBatchUniqueIndex` names.
+  - `shared/pgdb/pgtest/`: `NewDatabase`/`NewMigratedDB` disposable test databases for any service.
+  - `shared/README.md` covers usage and testing.
+- `backend/internal/accounts` now holds only the registration service and a slim `PostgresStore` built with `NewPostgresStore(*gorm.DB)`; `models.go` and `postgres_test.go` were removed. The schema and integrity-guard integration test moved to `shared/pgdb/migrate_integration_test.go`; the accounts integration test now covers registration only. `httpapi` uses `dbmodel.Account`; `cmd/server` opens one shared handle with `pgdb.Open`; `cmd/migrate` calls `pgdb.Migrate`. `backend/go.mod` requires `aetherdungeon/shared` through `replace aetherdungeon/shared => ../shared` (there is no git remote yet). The rebuilt `backend/server` binary includes the change.
+- **Pre-existing bug found and fixed:** `Migrate` failed on every fresh database with `check constraint check_wallet_gold_nonnegative is missing or has an unexpected definition`. It compared the source text `check (gold >= 0)` with PostgreSQL's rewritten `CHECK ((gold >= 0))`. The check-constraint guards were added after the last recorded passing integration run, so that run never covered them. Migration now compares the live constraint with the definition PostgreSQL produces for the same expression on a scratch temp copy of the table. A new integration assertion verifies that a weakened same-named check (`gold >= -100`) fails migration and that a dropped check is restored.
+- Verification (2026-12-09): `go vet ./...` and `go test ./...` pass in both `shared/` and `backend/`; `go build` passes for `cmd/server` and `cmd/migrate`. Against a throwaway local PostgreSQL 16 cluster (UTF-8) with `AETHERDUNGEON_TEST_POSTGRES_DSN`, `TestMigrateCreatesTheSharedSchemaWithIntegrityGuards` and `TestPostgresStorePersistsAuditableStarterState` pass. `go run ./cmd/migrate` ran twice against it and created 16 tables. Logged PostgreSQL errors in the test output are the expected rejections. No disposable databases remained; the cluster was stopped and deleted. Two earlier attempts failed only because the throwaway cluster was misconfigured (locale, then SQL_ASCII encoding), not because of the code.
+- Not done: `shared/` has no git repo or remote, so the module path is still local and consumers rely on `replace`. Combat does not use Postgres yet; it can now open `pgdb` and use `dbmodel`.
+- Next: unchanged (authenticated identity, then the PostgreSQL `GameStore`), now building on `shared/dbmodel` and `shared/pgdb`.
+
+### 2026-12-09 — Shared module restructured to follow the intersoft2 `framework` pattern
+
+- The user asked for the shared repo to behave like `~/Documents/intersoft2/framework` (decision 41, superseding 40's layout). Renamed `shared/` to `framework/` (module `framework`; `backend/go.mod` uses `replace framework => ../framework`) and mirrored that repo's structure:
+  - `lib/config/db.go`: `DatabaseConf` with pool settings and `Database{MainDb, MainDbReadonly}`.
+  - `lib/init/database` (`databaseinit`): `NewDatabaseClient` / `MustNewDatabaseClient`.
+  - `models/gorm/client`: the process-wide primary/replica client, plus `SetTestMainDB` in `test_helper.go`.
+  - `models/gorm/database`: `Main()` / `MainSlaveDB()`.
+  - `models/gorm/schema/maindb/`: the 16 tables split one file per table, with pointer-receiver `TableName()`. `AccountModel` (`Create` with `ErrAccountEmailTaken`, `GetById`) and `IdempotencyOperationModel` (`PruneBefore`) use the `I<X>Model` / `New<X>ModelWithCtx` pattern. The other tables have only their structs until a service needs queries.
+  - `models/gorm/schema/modelregistry`: the canonical model list. Its test fails when a maindb table is not registered.
+  - `models/gorm/schemamigrate`: the former `pgdb.Migrate` and its guards, unchanged apart from the moved constants.
+  - `models/gorm/gormutil`: `IsUniqueViolation` and SQLSTATE constants.
+  - `models/gorm/pgtest`: disposable test databases; `NewMigratedDB` also installs the database as `database.Main()`.
+  - `framework/README.md` documents usage.
+- Backend: `cmd/server` connects with `databaseinit.NewDatabaseClient` (optional `AETHERDUNGEON_POSTGRES_READONLY_DSN` replica) and builds `accounts.NewPostgresStore(database.Main())`. `accounts.PostgresStore.Create` delegates to `maindb.AccountModel` and maps its email error. `cmd/migrate` uses `databaseinit` plus `schemamigrate.Migrate(ctx, database.Main())`. `accounts`/`httpapi` use `maindb` types. The `backend/server` binary was rebuilt.
+- Verification (2026-12-09): `gofmt`, `go vet ./...` and `go test ./...` pass in `framework/` and `backend/`, and both commands build. On a disposable UTF-8 PostgreSQL 16 cluster:
+  - `TestMigrateCreatesTheMainSchemaWithIntegrityGuards` passes, now also covering `AccountModel.Create` duplicate classification and `GetById`.
+  - `TestPostgresStorePersistsAuditableStarterState` passes.
+  - `cmd/migrate` ran twice and created 16 tables.
+  - The rebuilt server registered an account over HTTP (201) and rejected a case-variant duplicate (409).
+  - No test databases were left; the cluster was deleted.
+- Not done: `framework/` has no git repo or remote. Combat still does not read PostgreSQL; it can now call `database.Main()` and `maindb` models. Unlike intersoft2, there is no report/agent database, go-zero `logx` or `schemaaudit`, because nothing here needs them yet.
+- Next: unchanged (authenticated identity, then a PostgreSQL `GameStore`), with new queries added as `maindb` model methods.
+
+### 2026-12-09 — Backend prepared to connect to Supabase PostgreSQL
+
+- The user asked for the backend to connect to Supabase Postgres (decision 42). No Supabase project credentials were provided, so the support was built and tested locally; it has **not** been run against a real Supabase project yet.
+- `framework/`:
+  - `config.DatabaseConf.PreferSimpleProtocol`, passed to the GORM/pgx driver, for transaction-mode poolers.
+  - All seven `jsonb` fields in `maindb` changed from `[]byte` to `json.RawMessage`. A local probe confirmed that under the simple protocol pgx sends `[]byte` as `bytea`, which fails with `invalid input syntax for type json`, while `json.RawMessage` works. Existing `[]byte(...)` assignments still compile.
+  - `schemamigrate.Migrate` now enables Row Level Security on every registered table and verifies `relrowsecurity` afterwards. Supabase's Data API (anon/authenticated roles) therefore cannot read or write game tables, while the table-owner backend connection is unaffected.
+  - A new integration assertion grants a Supabase-style API role full table privileges and proves it sees 0 rows in every table and cannot update accounts.
+- `backend/`:
+  - `internal/envfile` loads a git-ignored `backend/.env` without overriding shell variables.
+  - `internal/dbconfig` builds the framework config from env vars, adding a migration-specific DSN, an optional replica, simple protocol (automatic for port 6543), and capped pool sizes (default 10 open / 5 idle). It refuses Supabase-host DSNs without `sslmode=require` or stricter, and redacts DSNs from parse errors.
+  - `cmd/server` loads `.env`, connects through `dbconfig.ForServer()` and checks reachability with `SELECT 1` within 10 s. `cmd/migrate` uses `dbconfig.ForMigration()`.
+  - Added `backend/.env.example`. The root `.gitignore` now ignores `.env` and `.env.*` except `.env.example`. The `backend/server` binary was rebuilt.
+- Docs: Supabase section and env-variable table in `docs/architecture/BACKEND_API.md`, README run instructions, `framework/README.md`.
+- Verification (2026-12-09, local PostgreSQL 16 only):
+  - `go vet` and `go test` pass in both modules, including new `dbconfig` and `envfile` tests (pooler-mode detection, TLS refusal without leaking the password, migration DSN preference, pool overrides).
+  - Framework and backend PostgreSQL integration tests pass under both the extended protocol and `default_query_exec_mode=simple_protocol`.
+  - `cmd/migrate` ran twice from a `.env` with forced simple protocol; all 16 tables have RLS.
+  - The server registered an account (201), rejected a case-variant duplicate (409), and stored the event payload as a jsonb object.
+  - A Supabase-host DSN without `sslmode` was refused.
+  - No pgbouncer/Supavisor was available, so pooler behaviour was approximated by pgx's simple-protocol mode. The cluster and test databases were deleted.
+- Not done: no run against a real Supabase project. Certificate verification (`verify-full` with Supabase's CA) is documented but not configured. Supabase Auth and client-side Supabase access are not used.
+- Next: the user fills `backend/.env` with the project's session-pooler DSN, then `go run ./cmd/migrate` and `go run ./cmd/server` are verified against Supabase. After that, the main plan is unchanged.
+
+### 2026-12-09 — Supabase schema migrated and backend verified live
+
+- The user put the Supabase connection details in `backend/.env`, then asked to keep only what is needed. The file now contains just `AETHERDUNGEON_POSTGRES_DSN` (session pooler, port 5432, `sslmode=require`). The anon/publishable/secret/service-role keys, JWT secret and duplicate host/user/password values were removed, because nothing in the backend or frontend reads them. The file is git-ignored and mode 600; no secret is recorded in tracking files.
+- Ran `go run ./cmd/migrate` against the Supabase project (PostgreSQL 17.12) twice; both runs succeeded.
+- Catalog check: all 16 game tables exist, owned by `postgres`, with RLS enabled, no policies, and no other tables in `public`.
+- Smoke test inside one transaction that was rolled back, because the append-only ledgers mean committed test accounts could not be deleted:
+  - registration through `accounts.Service` and `PostgresStore` succeeded, and a case-variant duplicate returned `ErrEmailTaken`;
+  - with `SET LOCAL ROLE anon` and then `authenticated` (Supabase's Data API roles), 0 rows were visible across all 16 tables, and `UPDATE accounts` affected 0 rows;
+  - after rollback, `accounts` has 0 rows.
+- Started the rebuilt `backend/server` against Supabase: it connected, `/healthz` returned 200, and an invalid registration returned 422 without writing.
+- Not done: no real account has been committed to Supabase. The Data API was checked through its database roles, not over HTTP. The credentials pasted in chat have not been rotated.
+- Next: rotate the shared Supabase credentials when convenient, then continue with authenticated identity and the PostgreSQL `GameStore`.
+
+### 2026-12-09 — micro-account: email/password registration, login and check-email
+
+- The user asked for a registration and login module with an email-exists check, scaffolded like intersoft2 `micro-gamesdk` but without proto (decision 43). The user was unsure what account status should mean; Claude proposed `active` / `suspended` / `banned`, recorded as a proposal.
+- New `micro-account/` Go service (module `micro-account`, `replace framework => ../framework`):
+  - `microaccount.go` with `-f etc/micro_account.yaml` (Name, Host, Port 8790, Timeout, Session TTL 168h, CORS origins, RateLimit 20/min). Unknown YAML keys are rejected; the DSN comes from the environment or a git-ignored `.env`.
+  - `internal/{config,svc,handler/account,logic/account,types,middleware,common,rest,httpx}`. Handlers parse into `types`, call `NewXxxLogic(ctx, svcCtx).Xxx(req)` and write JSON. `rest.AddRoutes` mirrors go-zero route groups with middleware.
+  - Routes under `/v1/api/account`: `POST /check_email`, `/register`, `/login` (logging + per-IP rate limit), and `POST /logout`, `GET /profile` (logging + bearer auth). Also `GET /healthz`.
+  - Register creates an active account and its bcrypt credential plus a session in one transaction. Login uses the same error for an unknown email and a wrong password, runs a dummy bcrypt comparison for unknown emails, and reveals a non-active status only after a correct password.
+  - Errors are `{"error":{"code","message"}}`, using `framework/lib/consts/errormsg` codes; unknown errors become `system_error` without details. Request bodies are never logged.
+- `framework/`:
+  - `maindb.AccountSession` (`account_sessions`: SHA-256 `token_hash` with a unique index, user agent, IP, created/last-seen/expires/revoked) with `IAccountSessionModel`.
+  - `AccountModel.GetByEmailWithCredential` / `ExistsByEmail` (case-insensitive) and account status constants; `Account.PasswordHash` (transient) was removed.
+  - Registry entry, plus check constraints for account status, session lifetime and a 32-byte token hash.
+  - The env→`DatabaseConf` helpers moved from `backend/internal/dbconfig` to `framework/lib/config`, and `backend/internal/envfile` moved to `framework/lib/envfile`, so both services share them.
+- `backend/`: removed `internal/accounts` and the `/v1/accounts` endpoint. **Starter-character seeding is removed with it; nothing creates characters until a character-creation endpoint exists.** The two body-validation tests now target `/v1/game/actions/start`. `cmd/server` opens the shared PostgreSQL client only when configured; `cmd/migrate` uses the framework helpers. The binary was rebuilt.
+- Docs: `micro-account/README.md` (API contract, error codes, status, security notes), `framework/README.md`, `docs/architecture/BACKEND_API.md`, `README.md`, decisions 39 (marked partly superseded) and 43.
+- Verification (2026-12-09):
+  - `gofmt`, `go vet`, `go test` pass in all three modules. New unit tests cover email/password validation, token generation and bearer parsing, the rate limiter, config loading, and error mapping that never leaks internal errors.
+  - Local PostgreSQL 16, extended and simple-protocol modes: the framework session/account test and the micro-account HTTP flow pass. The flow covers check_email, weak password, register, case-variant duplicate, bad logins, login, profile, logout of one session only, and suspension blocking live tokens and login without leaking status on a wrong password; a separate test proves the 429 limit.
+  - The built service binary, run with `.env` and YAML, worked end to end with the CORS header present and no password text in logs.
+  - Supabase: `cmd/migrate` added `account_sessions` and the checks (17/17 tables with RLS). A live smoke test passed (check_email false → register → duplicate 409 → login 200 → profile 200 → logout → 401), and the smoke account, credential and sessions were deleted, leaving 0 accounts.
+- Not done: email verification, password reset/change, session listing, admin status changes, proxy-aware client IP, a distributed rate limit, a character-creation endpoint, and use of micro-account sessions in the game API. The frontend is not wired to micro-account.
+- Next: character creation for logged-in accounts, then game-API authentication with these sessions.
+
+### 2026-12-09 — micro-account: server separated from route table
+
+- The user asked not to mix the server with the router, keeping routes separate. Following go-zero/micro-gamesdk:
+  - New `internal/rest.Server` owns the `ServeMux`, the `http.Server` (timeouts from `RestConf`), CORS (`rest.WithCors` run option, which now answers preflight for every path), and SIGINT/SIGTERM graceful shutdown.
+  - Routes are added with `server.AddRoutes(rest.WithMiddlewares(ms, routes...), rest.WithPrefix(p))`.
+  - `internal/handler/routes.go` now only declares route groups (health; rate-limited check_email/login/register; authenticated logout/profile), with a `HealthHandler`.
+  - `microaccount.go` is reduced to: load `.env` and config → connect database → `svc.NewServiceContext` → `rest.MustNewServer` → `handler.RegisterHandlers` → `server.Start()`.
+  - `config.Config` embeds `rest.RestConf` inline (YAML keys unchanged), with `config.MustLoad`. Database setup moved to `svc.MustConnectDatabase`.
+  - Removed `middleware/cors_middleware.go` and the old `rest.AddRoutes(mux, ...)`.
+- Verification (2026-12-09): `gofmt`, `go vet`, `go test ./...` pass, including new `rest` tests (prefix, middleware order, CORS preflight, disallowed origin, conf validation). The HTTP integration tests pass on local PostgreSQL 16. The rebuilt binary served health, CORS preflight (204 with allow-origin), register, check_email, login, profile, logout → 401, and exited 0 on SIGTERM. API behaviour is unchanged, so Supabase was not re-run.
+- Next: unchanged (character creation, then game-API authentication with micro-account sessions).
+
+### 2026-12-09 — Account routes moved into backend; micro-account removed
+
+- The user said they don't need `micro-account` and asked for the routes in `backend/` (decision 44).
+- Moved into `backend/internal/`: `rest` (Server + route groups), `httpx`, `common`, `middleware` (logging, rate limit, bearer auth, new `RequireMiddleware`), `types`, `logic/account`, `handler/account`, `config`, `svc`. Imports were rewritten to `aetherdungeon/backend/...`. `micro-account/`, including its `.env`, was deleted.
+- The backend now uses the same server/route split:
+  - `cmd/server/main.go`: load `.env` and `etc/backend.yaml` → open the SQLite game store → `svc.ConnectDatabase()` (optional PostgreSQL) → `svc.NewServiceContext` → `rest.MustNewServer(..., rest.WithCors(...))` → `handler.RegisterHandlers` → `server.Start()`.
+  - `internal/handler/routes.go` is the only route table: `/healthz`, `/readyz`; account groups under `/v1/api/account`; game routes under `/v1` (`game/state`, `game/actions/start|stop|settle`, `PATCH profile/visage`) with request logging.
+  - Game handlers moved from `internal/httpapi` (deleted) into `internal/handler/game` as `XxxHandler(svcCtx)`. Paths, the 1 MiB body limit and the `invalid_request` / `unknown_skill` / `internal_error` responses are unchanged for the frontend. A double error write on an invalid start/visage body was fixed in passing.
+  - CORS now allows `Authorization`, `Idempotency-Key`, `X-Player-ID` and `GET/POST/PATCH/OPTIONS`.
+- Config: new `backend/etc/backend.yaml` (port 8787, timeout, `GameDatabase` path, session TTL, CORS, rate limit) replaces the `AETHERDUNGEON_ADDR` / `AETHERDUNGEON_DB` env vars. The DSN stays in `.env`. Without a DSN the game routes work and the account routes answer 503 `service_unavailable` (new `errormsg.ErrServiceUnavailable` in framework).
+- `go.mod` gains direct `yaml.v3`, `x/crypto`, `uuid` and `gorm` requirements, added offline.
+- Docs: `docs/architecture/BACKEND_API.md` (layout, config, account endpoint contract, error codes, status, security notes), `README.md`, decisions 39/43 annotated and 44 added.
+- Verification (2026-12-09):
+  - `gofmt`, `go vet`, `go test ./...` pass in backend, including new route-table tests: game flow, malformed bodies, the account 503 without Postgres, and CORS preflight with game headers.
+  - On local PostgreSQL 16, extended and simple-protocol modes, the framework suites and the backend account flow/rate-limit tests pass.
+  - The rebuilt binary on port 18787 (8787 was taken by an older `go run` backend the user started at 12:58, which was left running) served healthz, readyz, game state/start, CORS preflight 204, register → check_email true → login → profile → logout → 401, and exited 0 on SIGTERM, with no password text in logs. Without a DSN, game was 200 and check_email 503.
+  - Supabase: the same account flow passed (check_email false → register → duplicate 409 → login → profile → logout → 401), and the smoke account was deleted (0 accounts, 0 sessions). The schema was unchanged, so no migration was run.
+- Not done: the frontend is not wired to the account routes; game routes still use `X-Player-ID`. The running old backend on 8787 needs a restart to serve the account routes.
+- Next: character creation for logged-in accounts, then game-route authentication with account sessions.
+
+### 2026-12-09 — Characters and battle endpoints on the combat system
+
+- The user asked to study the repo docs and create battle endpoints following the combat system, mocking or migrating player attributes/stats and monsters (decision 45).
+- Studied: README, PROGRESS, docs/README, PRD, DECISIONS, COMBAT_SYSTEM_DESIGN, MONSTER_SYSTEM, encounters README, `data/content/monsters.json` (216 monsters, 13 abilities in use, no DoT, no monster crits), `xp_curve.json`, the `combat` package and the maindb schema (`character_attribute_tracks` already existed).
+- `framework/`:
+  - New `maindb.CharacterBattle` (`character_battles`): seed, outcome, duration, HP left, XP/mastery XP, loadout and attribute snapshots, combat and monster balance versions, a unique `(character_id, request_id)` and a recent-first index. Registered and FK'd to characters (RESTRICT).
+  - Check constraints `check_character_battle_outcome` and `check_character_battle_values` (won ⇔ monster at 0 HP, lost ⇔ player at 0 HP, no XP unless won); the unique index is verified by migration.
+  - Models: `CharacterModel` (CreateForAccount locks the account row; one character per account), `CharacterAttributeModel` (ListForUpdate, SaveProgress), `CharacterBattleModel`, `CharacterEventModel`.
+  - New errormsg codes for characters and battles.
+- `backend/`:
+  - `internal/combat/monster.go`: `MonsterProfile`, the 13-ability library with tunable effect numbers (`MonsterAbilityTuning`), `ValidateMonster` (effect text must match the library), and `SimulateMonsterEncounter` (zone K mitigation, cooldown/initial-delay specials, shield absorption, timed buffs and debuffs, phase rules, timeout).
+  - `internal/content`: loads `monsters.json` (fractions converted to percentages) and `xp_curve.json`, and validates every monster at start-up.
+  - Logic and handlers: `character` (create, info) and `battle` (zones, monsters, fight, history).
+  - Routes under `/v1/api/character` and `/v1/api/battle` (logging, database-required and bearer auth). `etc/backend.yaml` gains a `Battle` section; `AccountDBMiddleware` was renamed `DatabaseMiddleware`.
+- Docs: BACKEND_API (character and battle routes, fight rules, errors, config), COMBAT_SYSTEM_DESIGN, PRD, README, framework README, decision 45.
+- Verification (2026-12-09):
+  - `gofmt`, `go vet` and the unit tests pass in framework and backend. They cover determinism, HP bookkeeping, special-skill timing, shield absorption, enrage, timeout, the evasion cap, rejection of unknown or changed abilities, catalog and XP-curve loading, name and loadout rules, and the active-zone filter.
+  - A probe simulation (not a balance validation): a level-1 character with no gear beats all 12 Emberwood normals in 12–21s and loses to its elites, bosses and every zone-2 monster. At Strength/Vitality 20 it still loses to elites and bosses and wins only some zone-2 normals.
+  - Local PostgreSQL 16, extended and simple-protocol, with `-race`: the framework character/battle integration test passes, and the HTTP flow passes (no character → 404, create/duplicate/invalid, zones, inactive zone, invalid fights, win with 15/5 XP split, `battle_in_progress`, identical replay with no extra XP, request conflict, Strength level 2 after 7 wins, boss loss, history, rows and events).
+  - The built binary on port 18787: two simultaneous fights gave one fight and one `battle_in_progress`; responses are about 5.5 KB; no error logs.
+  - Supabase: migration added `character_battles` (18/18 tables with RLS) with its checks and FK. A live smoke test through the restarted backend on 8787 passed (create → monsters → fight won → replay → `battle_in_progress` → history → info XP), and all smoke rows were deleted (0 accounts/characters/battles/events).
+- Not done: gear and stat bonuses, food and HP between fights, loot drops, the long Farm loop, party scaling, World Bosses, balance simulations, and frontend wiring. Game routes still use `X-Player-ID`.
+- The backend was restarted in a new terminal tab (the earlier tab was closed) so it serves the new routes.
+
+### 2026-12-09 — Split the workspace into four repositories
+
+- The user asked to restructure the project into separate GitHub repositories: frontend and backend each with their own CI/CD, framework as a third code repository, and everything else (docs, Markdown, business and system material, no logic) in an `ad-system` repository. The user chose `ad-*` names, private repositories, logging in with the `gh` CLI, and keeping the Python content tools and legacy prototype in ad-system (decision 46).
+- Moves: `frontend/` → `ad-frontend/`, `backend/` → `ad-backend/`, `framework/` → `ad-framework/`; `docs/`, `data/`, `README.md`, `PROGRESS.md` and `AGENTS.md` → `ad-system/`, `scripts/` → `ad-system/tools/`, `prototype/` and `tests/` → `ad-system/legacy/`, `.runtime/` → `ad-system/.runtime/`. Removed the empty `frontend/untitled folder`, the built `backend/server` binary, `.DS_Store` files and Python caches. A snapshot of the pre-move folder (without `node_modules`, `dist` and the binary) was kept outside the project for the session.
+- Go modules: `framework` → `github.com/<owner>/ad-framework`, `aetherdungeon/backend` → `github.com/<owner>/ad-backend`. All imports were rewritten. ad-backend now requires ad-framework `v0.1.0` instead of `replace => ../framework`. A workspace `go.work` (template in `tools/workspace/go.work`) uses the local ad-framework; it also pins `v0.1.0` to the local folder, because Go otherwise tries to fetch that version's go.mod from GitHub.
+- Content path: the backend reads `../ad-system/data/content` (`Battle.ContentDir`), and the new `AETHERDUNGEON_CONTENT_DIR` env var overrides it. Tests locate the content through the new `internal/testenv` package.
+- Legacy prototype: `game.py`/`combat.py` resolve paths from the ad-system root; run it with `cd legacy && python3 -m prototype.server`.
+- CI, one GitHub Actions workflow per repository:
+  - ad-framework: gofmt, vet, `go test -race` against PostgreSQL 16 in extended and simple-protocol modes.
+  - ad-backend: checks out ad-system's `data/content` next to itself, fetches the private framework with `AD_READ_TOKEN`, runs gofmt, vet and `go test -race` against PostgreSQL 16, and uploads a Linux `server`/`migrate`/`etc` artifact on pushes to `main`.
+  - ad-frontend: `npm ci`, typecheck, build, `dist` artifact.
+  - ad-system: content and link validator, legacy tests.
+  - There is no deployment step yet, because no hosting target has been chosen.
+- Docs: a README "Repositories" section (layout, clone steps, framework release flow, CI secret), per-repo READMEs and AGENTS.md files pointing to ad-system, a workspace-root AGENTS.md, updated paths in current docs (README, docs/README, BACKEND_API, FRONTEND_ARCHITECTURE, COMBAT_SYSTEM_DESIGN, COMBAT_STATS, QUESTS), and decision 46. Historical entries in this file and the decision log keep their original paths.
+- Stopped the user's backend and Vite dev servers, which were running from the old paths.
+- Verification: see the handoff above. Each repository was initialised on `main`. A staged-content scan found no `.env` files, binaries or `node_modules`, and none of the real Supabase project reference or password; only fake fixtures in `postgres_env_test.go` matched credential patterns.
+- Not done yet: GitHub repository creation, push, the `v0.1.0` framework tag, the `AD_READ_TOKEN` secret, and a first green CI run on each repository.
+
+## How to maintain this file
+
+1. Before work, review the current handoff and relevant requirements. Mark only the task actually being worked on as `in_progress`.
+2. After meaningful work, update task status and append a dated entry with changes, file paths, verification results, and remaining work.
+3. Update the handoff so another session can continue without reconstructing the chat.
+4. If scope changes, update the README and decision log. Keep completed history; explain superseded decisions instead of erasing them.
+5. Do not record secrets, credentials, or personal account data. Do not mark generated proposals as implemented features.

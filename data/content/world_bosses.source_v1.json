@@ -1,0 +1,319 @@
+{
+  "schema_version": "3.0",
+  "event_duration_minutes": 60,
+  "rally_minutes": 5,
+  "kill_minutes_after_rally": 55,
+  "starts_utc": [
+    "00:00",
+    "12:00"
+  ],
+  "rotation": "(utc_date_ordinal * 2 + window_index) mod 4; show the next 7 days in the client calendar",
+  "entry_rule": "Players travel to the marked public boss map. Entry remains open until minute 50. Loadout and consumable budget lock on entering combat.",
+  "integrity_rule": null,
+  "assault_power_rule": null,
+  "personal_scaling_rule": "Boss DEF, MR, and outgoing damage use the player\u2019s highest unlocked zone band multiplied by the selected boss multipliers; global phase state is shared.",
+  "participation_rule": "Eligible contribution requires 5.0 AssaultPower or 5 minutes of continuous valid combat, whichever is reached first. No AFK presence reward.",
+  "reward_rule": "Kill: first successful World Boss per account per UTC day grants World Core Cache; later kills grant reduced War Cache. Flee: qualified contributors receive Flee Cache but no World Core.",
+  "flee_rule": "If World HP > 0 at 60:00, the boss flees and cannot be re-engaged until the next scheduled event.",
+  "bosses": [
+    {
+      "world_boss_id": "world_ashen_tyrant",
+      "name": "The Ashen Tyrant",
+      "family": "elemental",
+      "presentation": "A burning monarch that turns the sky red.",
+      "defense_multiplier": 1.1,
+      "magic_resistance_multiplier": 0.95,
+      "physical_damage_multiplier": 1.15,
+      "magic_damage_multiplier": 1.25,
+      "evasion": 0.05,
+      "crit_resistance": 0.12,
+      "phase_skills": [
+        "cinder_crush",
+        "ashfall",
+        "tyrant_enrage"
+      ],
+      "max_evasion": 0.08,
+      "max_crit_resistance": 0.2,
+      "personal_scaling": false,
+      "eligible_tiers": [
+        1,
+        2,
+        3
+      ],
+      "map_location": "Ashen Crater, Emberwood Fringe",
+      "caches": {
+        "world_core_cache": "Ashen Core Cache",
+        "war_cache": "Ashen War Cache",
+        "special_material": "Ember Core"
+      },
+      "qualification_percent": 0.0005
+    },
+    {
+      "world_boss_id": "world_grave_sovereign",
+      "name": "The Grave Sovereign",
+      "family": "undead",
+      "presentation": "A dead king marching beneath a black banner.",
+      "defense_multiplier": 1.25,
+      "magic_resistance_multiplier": 1.05,
+      "physical_damage_multiplier": 1.3,
+      "magic_damage_multiplier": 0.95,
+      "evasion": 0.02,
+      "crit_resistance": 0.18,
+      "phase_skills": [
+        "grave_cleave",
+        "soul_tithe",
+        "sovereign_guard"
+      ],
+      "max_evasion": 0.08,
+      "max_crit_resistance": 0.2,
+      "personal_scaling": false,
+      "eligible_tiers": [
+        2,
+        3,
+        4
+      ],
+      "map_location": "Kingsgrave Plaza, Moonveil Necropolis",
+      "caches": {
+        "world_core_cache": "Grave Core Cache",
+        "war_cache": "Grave War Cache",
+        "special_material": "Sovereign Bone"
+      },
+      "qualification_percent": 0.0005
+    },
+    {
+      "world_boss_id": "world_abyssal_maw",
+      "name": "The Abyssal Maw",
+      "family": "aberration",
+      "presentation": "A sea of teeth swallowing the horizon.",
+      "defense_multiplier": 0.95,
+      "magic_resistance_multiplier": 1.3,
+      "physical_damage_multiplier": 0.95,
+      "magic_damage_multiplier": 1.35,
+      "evasion": 0.08,
+      "crit_resistance": 0.15,
+      "phase_skills": [
+        "maw_bite",
+        "void_surge",
+        "hunger_enrage"
+      ],
+      "max_evasion": 0.08,
+      "max_crit_resistance": 0.2,
+      "personal_scaling": false,
+      "eligible_tiers": [
+        3,
+        4,
+        5
+      ],
+      "map_location": "Drowned Gate, Tideglass Coast",
+      "caches": {
+        "world_core_cache": "Abyss Core Cache",
+        "war_cache": "Abyss War Cache",
+        "special_material": "Abyss Pearl"
+      },
+      "qualification_percent": 0.0005
+    },
+    {
+      "world_boss_id": "world_worldbreaker",
+      "name": "The Worldbreaker",
+      "family": "construct",
+      "presentation": "A chained war engine built to end cities.",
+      "defense_multiplier": 1.35,
+      "magic_resistance_multiplier": 1.15,
+      "physical_damage_multiplier": 1.35,
+      "magic_damage_multiplier": 1.1,
+      "evasion": 0.0,
+      "crit_resistance": 0.2,
+      "phase_skills": [
+        "worldbreaker_slam",
+        "siege_nova",
+        "iron_will"
+      ],
+      "max_evasion": 0.08,
+      "max_crit_resistance": 0.2,
+      "personal_scaling": false,
+      "eligible_tiers": [
+        4,
+        5
+      ],
+      "map_location": "Siege Basin, Obsidian Foundry",
+      "caches": {
+        "world_core_cache": "Siege Core Cache",
+        "war_cache": "Siege War Cache",
+        "special_material": "Worldbreaker Gear"
+      },
+      "qualification_percent": 0.0005
+    }
+  ],
+  "skills": {
+    "cinder_crush": {
+      "channel": "physical",
+      "coefficient": 1.35,
+      "cooldown_s": 12,
+      "effect": "none"
+    },
+    "ashfall": {
+      "channel": "magic",
+      "coefficient": 1.45,
+      "cooldown_s": 16,
+      "effect": "fixed_4_tick_dot_total_1.20x_attack_no_xp_events"
+    },
+    "tyrant_enrage": {
+      "phase": "below_25%_global_integrity",
+      "effect": "outgoing_damage_+12%_nonstacking"
+    },
+    "grave_cleave": {
+      "channel": "physical",
+      "coefficient": 1.5,
+      "cooldown_s": 14,
+      "effect": "none"
+    },
+    "soul_tithe": {
+      "channel": "magic",
+      "coefficient": 1.3,
+      "cooldown_s": 18,
+      "effect": "player_magic_resistance_-10%_for_6s_nonstacking"
+    },
+    "sovereign_guard": {
+      "phase": "below_50%_global_integrity",
+      "effect": "self_crit_resistance_+10%_nonstacking"
+    },
+    "maw_bite": {
+      "channel": "physical",
+      "coefficient": 1.25,
+      "cooldown_s": 10,
+      "effect": "none"
+    },
+    "void_surge": {
+      "channel": "magic",
+      "coefficient": 1.55,
+      "cooldown_s": 15,
+      "effect": "none"
+    },
+    "hunger_enrage": {
+      "phase": "below_25%_global_integrity",
+      "effect": "outgoing_damage_+12%_nonstacking"
+    },
+    "worldbreaker_slam": {
+      "channel": "physical",
+      "coefficient": 1.55,
+      "cooldown_s": 14,
+      "effect": "none"
+    },
+    "siege_nova": {
+      "channel": "magic",
+      "coefficient": 1.45,
+      "cooldown_s": 18,
+      "effect": "none"
+    },
+    "iron_will": {
+      "phase": "below_50%_global_integrity",
+      "effect": "self_defense_+12%_nonstacking"
+    }
+  },
+  "design_model": "single public-map event with one fixed shared World HP bar; no personal scaling, World Integrity, or Assault Power",
+  "unlock_rule": "Clear either Emberwood boss to enter World Boss maps.",
+  "world_hp_rule": "The selected tier has one fixed shared World HP bar for the entire realm. Rally Shield damage does not reduce World HP. Main-raid damage reduces World HP directly.",
+  "contribution_rule": "Main-raid contribution is actual server-verified damage to World HP. It determines ranks #1\u2013#50.",
+  "no_personal_scaling": true,
+  "personal_band_scaling_rule": null,
+  "map_locations": {
+    "world_ashen_tyrant": "Ashen Crater, Emberwood Fringe",
+    "world_grave_sovereign": "Kingsgrave Plaza, Moonveil Necropolis",
+    "world_abyssal_maw": "Drowned Gate, Tideglass Coast",
+    "world_worldbreaker": "Siege Basin, Obsidian Foundry"
+  },
+  "realm_count": 1,
+  "qualification_minutes": 5,
+  "raid_minutes_after_qualification": 55,
+  "selection_rule": "At each spawn, randomly roll an eligible boss+tier using tier weights; announce the result 30 minutes early. Guarantee tier IV+ after 10 events without tier IV+; tier V has a 7-day cooldown.",
+  "tiers": [
+    {
+      "tier": 1,
+      "title": "Threat",
+      "size": "Large",
+      "world_hp": 60000000,
+      "roll_weight": 35,
+      "boss_stat_multiplier": 1.0,
+      "extra_war_caches": {
+        "rank_1": 12,
+        "rank_2_5": 8,
+        "rank_6_10": 5,
+        "rank_11_25": 3,
+        "rank_26_50": 2,
+        "rank_51_plus": 1
+      },
+      "minimum_readiness": "Ironroot Quarry-focused build"
+    },
+    {
+      "tier": 2,
+      "title": "Dread",
+      "size": "Huge",
+      "world_hp": 150000000,
+      "roll_weight": 30,
+      "boss_stat_multiplier": 1.2,
+      "extra_war_caches": {
+        "rank_1": 12,
+        "rank_2_5": 8,
+        "rank_6_10": 5,
+        "rank_11_25": 3,
+        "rank_26_50": 2,
+        "rank_51_plus": 1
+      },
+      "minimum_readiness": "Tideglass Coast-focused build"
+    },
+    {
+      "tier": 3,
+      "title": "Tyrant",
+      "size": "Massive",
+      "world_hp": 350000000,
+      "roll_weight": 20,
+      "boss_stat_multiplier": 1.45,
+      "extra_war_caches": {
+        "rank_1": 12,
+        "rank_2_5": 8,
+        "rank_6_10": 5,
+        "rank_11_25": 3,
+        "rank_26_50": 2,
+        "rank_51_plus": 1
+      },
+      "minimum_readiness": "Thornwatch Marsh-focused build"
+    },
+    {
+      "tier": 4,
+      "title": "Cataclysm",
+      "size": "Colossal",
+      "world_hp": 700000000,
+      "roll_weight": 10,
+      "boss_stat_multiplier": 1.75,
+      "extra_war_caches": {
+        "rank_1": 12,
+        "rank_2_5": 8,
+        "rank_6_10": 5,
+        "rank_11_25": 3,
+        "rank_26_50": 2,
+        "rank_51_plus": 1
+      },
+      "minimum_readiness": "Stormpeak Range-focused build"
+    },
+    {
+      "tier": 5,
+      "title": "World Ender",
+      "size": "Realm-scale",
+      "world_hp": 1200000000,
+      "roll_weight": 5,
+      "boss_stat_multiplier": 2.1,
+      "extra_war_caches": {
+        "rank_1": 12,
+        "rank_2_5": 8,
+        "rank_6_10": 5,
+        "rank_11_25": 3,
+        "rank_26_50": 2,
+        "rank_51_plus": 1
+      },
+      "minimum_readiness": "Obsidian Foundry-focused build"
+    }
+  ],
+  "qualification_rule": "During the first 5 minutes, deal Rally Shield damage >= 0.05% of the selected tier World HP. Qualified players automatically enter the main raid. Failed players stop and cannot rejoin that event, except one verified server-disconnect re-entry attempt during qualification.",
+  "rewards_rule": "Every qualified player receives boss+tier World Core Cache and War Cache on a kill, subject to one World Core Cache per account per UTC day. Ranks #1\u2013#50 receive extra War Caches; #51+ receives one Consolation War Cache. Flee grants qualified players tier/boss Flee Cache only.",
+  "readiness_rule": "Players may travel to every World Boss map, but each fixed tier has a visible readiness recommendation. Fixed boss stats and universal participation cannot both guarantee that low-progression builds qualify for Tier V."
+}

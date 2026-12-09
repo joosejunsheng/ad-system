@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101817"><title>Aetherdungeon · Hearthmeadow</title><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script></head>
+<body>
+<div class="hud">
+  <header class="topbar">
+    <div class="unit">
+      <a class="brand-mark" href="/" aria-label="Aetherdungeon home">A</a>
+      <span class="divider" aria-hidden="true"></span>
+      <div class="avatar" aria-hidden="true">W</div>
+      <div class="unit-name"><strong>Wanderer</strong><span id="total-level">Total level 10 · 10 skills</span></div>
+      <div class="gold" aria-label="Gold"><span class="gold-icon" aria-hidden="true">◈</span><strong id="gold">0</strong><span class="gold-label">GOLD</span></div>
+    </div>
+    <div class="zone"><span class="kicker">THE VERDANT REACH</span><span class="zone-name">Hearthmeadow</span></div>
+    <nav class="menu" aria-label="Game menu">
+      <button data-page="profile">Home <kbd>C</kbd></button>
+      <button data-page="explore">Explore <kbd>M</kbd></button>
+      <button data-window="inventory">Inventory <kbd>B</kbd></button>
+      <button data-window="workshop">Workshop <kbd>K</kbd></button>
+      <button data-window="quests">Quests <kbd>L</kbd></button>
+      <button data-window="journal">Journal <kbd>J</kbd></button>
+    </nav>
+  </header>
+
+  <aside class="dock-left" aria-label="Skills">
+    <div class="dock-head"><span class="kicker">SKILLS</span><span class="dock-note">EACH TO LV 150</span></div>
+    <nav id="skill-nav" aria-label="Skill list"></nav>
+    <div class="dock-foot">
+      <span class="kicker">LOCAL PROTOTYPE</span>
+      <span id="connection">Connecting…</span>
+      <button id="dev-button" class="link-button" data-window="dev" hidden>Prototype testing tools</button>
+    </div>
+  </aside>
+
+  <main class="center profile-mode">
+    <div id="error" class="error" role="alert" hidden></div>
+    <section id="profile-page" aria-label="Character profile"><p class="muted">Loading your profile…</p></section>
+    <section class="scene" aria-label="Hearthmeadow">
+      <div class="scene-text">
+        <span class="eyebrow">CHAPTER I · SMALL BEGINNINGS</span>
+        <h1>Hearthmeadow</h1>
+        <p>Old paths, quiet woods, and something waiting beneath the copper hills.</p>
+      </div>
+      <nav id="travel" class="travel" aria-label="Places in Hearthmeadow"></nav>
+    </section>
+    <section id="skill-panel" class="panel skill-panel" aria-live="polite"><p class="muted">Loading your saved adventure…</p></section>
+    <section class="panel log" aria-label="Message log">
+      <div class="log-tabs" role="tablist" id="log-tabs">
+        <button role="tab" data-log="all" aria-selected="true">All</button>
+        <button role="tab" data-log="loot" aria-selected="false">Loot</button>
+        <button role="tab" data-log="quest" aria-selected="false">Quest</button>
+        <button role="tab" data-log="system" aria-selected="false">System</button>
+        <span class="log-title">Trail notes</span>
+      </div>
+      <div id="history" class="log-lines"></div>
+    </section>
+  </main>
+
+  <aside class="dock-right" aria-label="Adventure overview">
+    <section id="quest" class="panel quest"></section>
+    <section id="adventure-summary" class="panel adventure-summary"></section>
+  </aside>
+
+  <footer class="bottombar">
+    <div id="activity" class="activity" aria-live="polite"></div>
+    <nav id="hotkeys" class="hotkeys" aria-label="Skill hotkeys"></nav>
+    <div id="xp" class="xp"></div>
+  </footer>
+</div>
+
+<section id="window" class="window" role="dialog" aria-labelledby="window-title" hidden>
+  <div class="window-head"><h2 id="window-title"></h2><button class="close" data-close aria-label="Close window">✕</button></div>
+  <div id="window-body" class="window-body"></div>
+</section>
+
+<div id="toast" role="status" hidden></div>
+<dialog id="confirm-dialog" aria-labelledby="confirm-title"><h2 id="confirm-title">Before you continue</h2><p id="confirm-text"></p><div class="dialog-actions"><button id="confirm-cancel" class="quiet" autofocus>Cancel</button><button id="confirm-accept" class="primary">Continue</button></div></dialog>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101a19"><title>Aetherdungeon · Hearthmeadow</title><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script></head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="/" aria-label="Aetherdungeon home"><span class="brand-mark">A</span><span>AETHER<span class="brand-bottom">DUNGEON</span></span></a>
+    <div class="profile"><div class="avatar">W</div><div><strong>Wanderer</strong><span>A new story begins</span></div></div>
+    <p class="nav-label">YOUR ADVENTURE</p>
+    <nav id="main-nav" aria-label="Main navigation"><button data-view="activities" class="nav-button active">◇ <span>Explore</span></button><button data-view="workshop" class="nav-button">⚒ <span>Workshop</span></button><button data-view="inventory" class="nav-button">▣ <span>Inventory</span></button><button data-view="journal" class="nav-button">▤ <span>Journal</span></button></nav>
+    <p class="nav-label">SKILLS <span>MAX LV. 150 EACH</span></p><nav id="skill-nav" aria-label="Skills"></nav>
+    <div class="sidebar-foot"><span class="small-label">LOCAL PROTOTYPE</span><p>Your adventure is saved<br>on this computer.</p><span id="connection">Connecting…</span></div>
+  </aside>
+  <div class="shell">
+    <header class="topbar"><div><span class="breadcrumb">THE VERDANT REACH</span><span class="location">Hearthmeadow</span></div><div class="top-right"><span class="gold-icon">◈</span><strong id="gold">0</strong><span class="gold-label">GOLD</span><span class="version">Prototype 0.1</span></div></header>
+    <main>
+      <div id="error" class="error" role="alert" hidden></div>
+      <section class="hero" aria-label="Hearthmeadow valley"><div class="hero-text"><span class="eyebrow">CHAPTER I · SMALL BEGINNINGS</span><h1>A little work.<br>A world of possibility.</h1><p>Old paths, quiet woods, and something waiting<br>beneath the copper hills.</p><span class="region-tag">◇ &nbsp; HEARTHMEADOW · STARTING REGION</span></div></section>
+      <div class="content-grid"><div class="main-column"><section id="activity-panel" class="panel activity-panel" aria-label="Current activity"><p class="muted">Loading your saved adventure…</p></section><section id="content" aria-live="polite"></section></div><aside class="right-column"><section id="quest" class="panel quest-panel"></section><section class="panel log-panel"><div class="section-kicker">TRAIL NOTES</div><h2>Your recent journey</h2><div id="history"></div></section><details id="dev-panel" class="panel dev-panel" hidden><summary>Prototype testing tools</summary><p>Advance this demo save’s clock to test offline progress. This is not a gameplay benefit.</p><div class="dev-buttons"><button data-advance="60">+1 minute</button><button data-advance="3600">+1 hour</button><button data-advance="28800">+8 hours</button></div></details></aside></div>
+      <footer>Every skill has a journey. Yours goes to level 150. <span>One activity · up to eight hours</span></footer>
+    </main>
+  </div><div id="toast" role="status" hidden></div>
+  <dialog id="confirm-dialog" aria-labelledby="confirm-title"><h2 id="confirm-title">Before you continue</h2><p id="confirm-text"></p><div class="gear-actions"><button id="confirm-cancel" class="quiet-button" autofocus>Cancel</button><button id="confirm-accept" class="primary">Continue</button></div></dialog>
+</body></html>

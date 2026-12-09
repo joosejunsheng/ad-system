@@ -1,0 +1,361 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="800" viewBox="0 0 1440 800"><rect width="1440" height="800" fill="#171421"/><text x="48" y="55" fill="#ead5a5" font-family="Georgia,serif" font-size="28">AETHERDUNGEON / THE APOTHECARY</text><text x="48" y="83" fill="#aaa0b7" font-family="sans-serif" font-size="14" letter-spacing="2">TEN ORIGINAL VECTOR FLASKS · ART CONCEPTS</text><rect x="40" y="108" width="264" height="308" rx="14" fill="#231e30" stroke="#47394f"/><g transform="translate(44 111)">
+<title id="p1-title">Ruby Heart</title><desc id="p1-desc">Original fantasy apothecary flask with heart seal, tinted glass, cork and antique brass. Transparent vector inventory artwork.</desc>
+<defs>
+ <linearGradient id="p1-glass" x1="0" y1="0" x2="1" y2=".6"><stop stop-color="#c5e6d8" stop-opacity=".75"/><stop offset=".25" stop-color="#789c9d" stop-opacity=".35"/><stop offset=".6" stop-color="#304c59" stop-opacity=".65"/><stop offset="1" stop-color="#9bbbbe" stop-opacity=".8"/></linearGradient>
+ <linearGradient id="p1-liquid" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#ff7581"/><stop offset=".35" stop-color="#b42348"/><stop offset="1" stop-color="#420e2d"/></linearGradient>
+ <linearGradient id="p1-gold"><stop stop-color="#654529"/><stop offset=".28" stop-color="#d5ad66"/><stop offset=".48" stop-color="#f4d998"/><stop offset=".7" stop-color="#a87d42"/><stop offset="1" stop-color="#634326"/></linearGradient>
+ <linearGradient id="p1-cork" x2=".7" y2="1"><stop stop-color="#c79862"/><stop offset=".5" stop-color="#90603f"/><stop offset="1" stop-color="#513729"/></linearGradient>
+ <clipPath id="p1-clip"><path d="M108 53 L148 53 L148 81 C149 94 186 94 195 129 C211 187 182 222 128 224 C74 222 45 187 61 129 C70 94 107 94 108 81 Z"/></clipPath>
+</defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+
+<path d="M108 53 L148 53 L148 81 C149 94 186 94 195 129 C211 187 182 222 128 224 C74 222 45 187 61 129 C70 94 107 94 108 81 Z" fill="url(#p1-glass)" stroke="#241e2b" stroke-width="6"/>
+<g clip-path="url(#p1-clip)">
+ <path d="M40 129 Q83 121 128 129 T216 129 V240 H40Z" fill="url(#p1-liquid)"/>
+ <ellipse cx="128" cy="129" rx="85" ry="7" fill="#ff7581" opacity=".5"/>
+ <path d="M66 181 Q85 224 128 218 Q167 221 190 183 L192 231 H64Z" fill="#420e2d" opacity=".35"/>
+ 
+ <path d="M80 124 Q68 150 78 177" fill="none" stroke="#f1fff0" stroke-width="9" opacity=".48"/>
+ <path d="M86 117L90 112 M82 187L85 192" fill="none" stroke="#f5fff1" stroke-width="5" opacity=".7"/>
+ <path d="M174 143 Q189 187 158 207" fill="none" stroke="#ff7581" stroke-width="3" opacity=".5"/>
+ <g fill="#ff7581" opacity=".6"><circle cx="155" cy="147" r="3"/><circle cx="102" cy="161" r="2"/><circle cx="150" cy="198" r="2"/></g>
+</g>
+<path d="M108 53 L148 53 L148 81 C149 94 186 94 195 129 C211 187 182 222 128 224 C74 222 45 187 61 129 C70 94 107 94 108 81 Z" fill="none" stroke="#d4e0c6" stroke-width="1.5" stroke-opacity=".55"/>
+<g transform="translate(128 52)">
+ <path d="M-17 0 L-20 -24 Q0 -31 20 -24 L17 0Z" fill="url(#p1-cork)" stroke="#342520" stroke-width="4"/>
+ <ellipse cy="-24" rx="20" ry="5" fill="#c19668" stroke="#513728" stroke-width="2"/>
+ <path d="M-11 -17L-9 -8 M4 -20L3 -14 M12 -12V-6" stroke="#4e3527" stroke-width="2" opacity=".65"/>
+ <path d="M-23 -1 Q0 -5 23 -1 L23 11 Q0 17 -23 11Z" fill="url(#p1-gold)" stroke="#493323" stroke-width="3"/>
+ <path d="M-19 2Q0 0 19 2" fill="none" stroke="#ffe2a3" stroke-width="2" opacity=".7"/>
+</g>
+<path d="M108 79 Q128 86 148 79" fill="none" stroke="#674b34" stroke-width="4"/>
+<path d="M113 83 Q104 113 120 145" fill="none" stroke="#b69b69" stroke-width="2"/>
+<circle cx="128" cy="167" r="26" fill="#30222a" stroke="url(#p1-gold)" stroke-width="4"/>
+<circle cx="128" cy="167" r="21" fill="#420e2d" stroke="#c8a365" stroke-width="1"/>
+<g fill="#e9cb8b" color="#e9cb8b"><path d="M128 182 C101 165 105 150 117 151 Q124 151 128 158 Q132 151 139 151 C151 150 155 165 128 182Z"/></g>
+<path d="M103 205 Q125 213 145 207" fill="none" stroke="#ff7581" stroke-width="2" opacity=".4"/>
+</g></g><text x="172" y="389" text-anchor="middle" fill="#e5d2ad" font-family="Georgia,serif" font-size="18">01 / Ruby Heart</text><rect x="320" y="108" width="264" height="308" rx="14" fill="#231e30" stroke="#47394f"/><g transform="translate(324 111)">
+<title id="p2-title">Azure Spire</title><desc id="p2-desc">Original fantasy apothecary flask with diamond seal, tinted glass, cork and antique brass. Transparent vector inventory artwork.</desc>
+<defs>
+ <linearGradient id="p2-glass" x1="0" y1="0" x2="1" y2=".6"><stop stop-color="#c5e6d8" stop-opacity=".75"/><stop offset=".25" stop-color="#789c9d" stop-opacity=".35"/><stop offset=".6" stop-color="#304c59" stop-opacity=".65"/><stop offset="1" stop-color="#9bbbbe" stop-opacity=".8"/></linearGradient>
+ <linearGradient id="p2-liquid" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#80e7ff"/><stop offset=".35" stop-color="#287cc7"/><stop offset="1" stop-color="#152a68"/></linearGradient>
+ <linearGradient id="p2-gold"><stop stop-color="#654529"/><stop offset=".28" stop-color="#d5ad66"/><stop offset=".48" stop-color="#f4d998"/><stop offset=".7" stop-color="#a87d42"/><stop offset="1" stop-color="#634326"/></linearGradient>
+ <linearGradient id="p2-cork" x2=".7" y2="1"><stop stop-color="#c79862"/><stop offset=".5" stop-color="#90603f"/><stop offset="1" stop-color="#513729"/></linearGradient>
+ <clipPath id="p2-clip"><path d="M114 50 L142 50 L146 109 L165 129 L161 213 Q128 230 95 213 L91 129 L110 109 Z"/></clipPath>
+</defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+
+<path d="M114 50 L142 50 L146 109 L165 129 L161 213 Q128 230 95 213 L91 129 L110 109 Z" fill="url(#p2-glass)" stroke="#241e2b" stroke-width="6"/>
+<g clip-path="url(#p2-clip)">
+ <path d="M40 143 Q83 135 128 143 T216 143 V240 H40Z" fill="url(#p2-liquid)"/>
+ <ellipse cx="128" cy="143" rx="85" ry="7" fill="#80e7ff" opacity=".5"/>
+ <path d="M66 181 Q85 224 128 218 Q167 221 190 183 L192 231 H64Z" fill="#152a68" opacity=".35"/>
+ <path d="M128 105 L94 146 L106 208 L128 221 L151 208 L163 146Z" fill="#80e7ff" opacity=".12"/><path d="M128 105V220 M76 128L128 146L182 128 M128 146L106 208 M128 146L151 208" fill="none" stroke="#80e7ff" stroke-opacity=".26" stroke-width="2"/>
+ <path d="M80 124 Q68 150 78 177" fill="none" stroke="#f1fff0" stroke-width="9" opacity=".48"/>
+ <path d="M86 117L90 112 M82 187L85 192" fill="none" stroke="#f5fff1" stroke-width="5" opacity=".7"/>
+ <path d="M174 143 Q189 187 158 207" fill="none" stroke="#80e7ff" stroke-width="3" opacity=".5"/>
+ <g fill="#80e7ff" opacity=".6"><circle cx="155" cy="161" r="3"/><circle cx="102" cy="175" r="2"/><circle cx="150" cy="198" r="2"/></g>
+</g>
+<path d="M114 50 L142 50 L146 109 L165 129 L161 213 Q128 230 95 213 L91 129 L110 109 Z" fill="none" stroke="#d4e0c6" stroke-width="1.5" stroke-opacity=".55"/>
+<g transform="translate(128 52)">
+ <path d="M-17 0 L-20 -24 Q0 -31 20 -24 L17 0Z" fill="url(#p2-cork)" stroke="#342520" stroke-width="4"/>
+ <ellipse cy="-24" rx="20" ry="5" fill="#c19668" stroke="#513728" stroke-width="2"/>
+ <path d="M-11 -17L-9 -8 M4 -20L3 -14 M12 -12V-6" stroke="#4e3527" stroke-width="2" opacity=".65"/>
+ <path d="M-23 -1 Q0 -5 23 -1 L23 11 Q0 17 -23 11Z" fill="url(#p2-gold)" stroke="#493323" stroke-width="3"/>
+ <path d="M-19 2Q0 0 19 2" fill="none" stroke="#ffe2a3" stroke-width="2" opacity=".7"/>
+</g>
+<path d="M108 79 Q128 86 148 79" fill="none" stroke="#674b34" stroke-width="4"/>
+<path d="M113 83 Q104 113 120 145" fill="none" stroke="#b69b69" stroke-width="2"/>
+<circle cx="128" cy="167" r="26" fill="#30222a" stroke="url(#p2-gold)" stroke-width="4"/>
+<circle cx="128" cy="167" r="21" fill="#152a68" stroke="#c8a365" stroke-width="1"/>
+<g fill="#e9cb8b" color="#e9cb8b"><path d="M128 149 L140 167 L128 186 L116 167 Z"/><path d="M128 155V179" fill="none" stroke="#fff3ce"/></g>
+<path d="M103 205 Q125 213 145 207" fill="none" stroke="#80e7ff" stroke-width="2" opacity=".4"/>
+</g></g><text x="452" y="389" text-anchor="middle" fill="#e5d2ad" font-family="Georgia,serif" font-size="18">02 / Azure Spire</text><rect x="600" y="108" width="264" height="308" rx="14" fill="#231e30" stroke="#47394f"/><g transform="translate(604 111)">
+<title id="p3-title">Verdant Dew</title><desc id="p3-desc">Original fantasy apothecary flask with leaf seal, tinted glass, cork and antique brass. Transparent vector inventory artwork.</desc>
+<defs>
+ <linearGradient id="p3-glass" x1="0" y1="0" x2="1" y2=".6"><stop stop-color="#c5e6d8" stop-opacity=".75"/><stop offset=".25" stop-color="#789c9d" stop-opacity=".35"/><stop offset=".6" stop-color="#304c59" stop-opacity=".65"/><stop offset="1" stop-color="#9bbbbe" stop-opacity=".8"/></linearGradient>
+ <linearGradient id="p3-liquid" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#c3f291"/><stop offset=".35" stop-color="#40996a"/><stop offset="1" stop-color="#124b44"/></linearGradient>
+ <linearGradient id="p3-gold"><stop stop-color="#654529"/><stop offset=".28" stop-color="#d5ad66"/><stop offset=".48" stop-color="#f4d998"/><stop offset=".7" stop-color="#a87d42"/><stop offset="1" stop-color="#634326"/></linearGradient>
+ <linearGradient id="p3-cork" x2=".7" y2="1"><stop stop-color="#c79862"/><stop offset=".5" stop-color="#90603f"/><stop offset="1" stop-color="#513729"/></linearGradient>
+ <clipPath id="p3-clip"><path d="M109 55 L147 55 L148 84 C159 109 195 133 194 172 C193 207 168 224 128 224 C88 224 63 207 62 172 C61 133 97 109 108 84 Z"/></clipPath>
+</defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+
+<path d="M109 55 L147 55 L148 84 C159 109 195 133 194 172 C193 207 168 224 128 224 C88 224 63 207 62 172 C61 133 97 109 108 84 Z" fill="url(#p3-glass)" stroke="#241e2b" stroke-width="6"/>
+<g clip-path="url(#p3-clip)">
+ <path d="M40 143 Q83 135 128 143 T216 143 V240 H40Z" fill="url(#p3-liquid)"/>
+ <ellipse cx="128" cy="143" rx="85" ry="7" fill="#c3f291" opacity=".5"/>
+ <path d="M66 181 Q85 224 128 218 Q167 221 190 183 L192 231 H64Z" fill="#124b44" opacity=".35"/>
+ 
+ <path d="M80 124 Q68 150 78 177" fill="none" stroke="#f1fff0" stroke-width="9" opacity=".48"/>
+ <path d="M86 117L90 112 M82 187L85 192" fill="none" stroke="#f5fff1" stroke-width="5" opacity=".7"/>
+ <path d="M174 143 Q189 187 158 207" fill="none" stroke="#c3f291" stroke-width="3" opacity=".5"/>
+ <g fill="#c3f291" opacity=".6"><circle cx="155" cy="161" r="3"/><circle cx="102" cy="175" r="2"/><circle cx="150" cy="198" r="2"/></g>
+</g>
+<path d="M109 55 L147 55 L148 84 C159 109 195 133 194 172 C193 207 168 224 128 224 C88 224 63 207 62 172 C61 133 97 109 108 84 Z" fill="none" stroke="#d4e0c6" stroke-width="1.5" stroke-opacity=".55"/>
+<g transform="translate(128 52)">
+ <path d="M-17 0 L-20 -24 Q0 -31 20 -24 L17 0Z" fill="url(#p3-cork)" stroke="#342520" stroke-width="4"/>
+ <ellipse cy="-24" rx="20" ry="5" fill="#c19668" stroke="#513728" stroke-width="2"/>
+ <path d="M-11 -17L-9 -8 M4 -20L3 -14 M12 -12V-6" stroke="#4e3527" stroke-width="2" opacity=".65"/>
+ <path d="M-23 -1 Q0 -5 23 -1 L23 11 Q0 17 -23 11Z" fill="url(#p3-gold)" stroke="#493323" stroke-width="3"/>
+ <path d="M-19 2Q0 0 19 2" fill="none" stroke="#ffe2a3" stroke-width="2" opacity=".7"/>
+</g>
+<path d="M108 79 Q128 86 148 79" fill="none" stroke="#674b34" stroke-width="4"/>
+<path d="M113 83 Q104 113 120 145" fill="none" stroke="#b69b69" stroke-width="2"/>
+<circle cx="128" cy="167" r="26" fill="#30222a" stroke="url(#p3-gold)" stroke-width="4"/>
+<circle cx="128" cy="167" r="21" fill="#124b44" stroke="#c8a365" stroke-width="1"/>
+<g fill="#e9cb8b" color="#e9cb8b"><path d="M113 181 Q106 152 144 150 Q150 180 113 181Z"/><path d="M112 184L138 157" fill="none" stroke="#fff3ce" stroke-width="2"/></g>
+<path d="M103 205 Q125 213 145 207" fill="none" stroke="#c3f291" stroke-width="2" opacity=".4"/>
+</g></g><text x="732" y="389" text-anchor="middle" fill="#e5d2ad" font-family="Georgia,serif" font-size="18">03 / Verdant Dew</text><rect x="880" y="108" width="264" height="308" rx="14" fill="#231e30" stroke="#47394f"/><g transform="translate(884 111)">
+<title id="p4-title">Amber Draught</title><desc id="p4-desc">Original fantasy apothecary flask with sun seal, tinted glass, cork and antique brass. Transparent vector inventory artwork.</desc>
+<defs>
+ <linearGradient id="p4-glass" x1="0" y1="0" x2="1" y2=".6"><stop stop-color="#c5e6d8" stop-opacity=".75"/><stop offset=".25" stop-color="#789c9d" stop-opacity=".35"/><stop offset=".6" stop-color="#304c59" stop-opacity=".65"/><stop offset="1" stop-color="#9bbbbe" stop-opacity=".8"/></linearGradient>
+ <linearGradient id="p4-liquid" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#ffe296"/><stop offset=".35" stop-color="#d88a29"/><stop offset="1" stop-color="#774025"/></linearGradient>
+ <linearGradient id="p4-gold"><stop stop-color="#654529"/><stop offset=".28" stop-color="#d5ad66"/><stop offset=".48" stop-color="#f4d998"/><stop offset=".7" stop-color="#a87d42"/><stop offset="1" stop-color="#634326"/></linearGradient>
+ <linearGradient id="p4-cork" x2=".7" y2="1"><stop stop-color="#c79862"/><stop offset=".5" stop-color="#90603f"/><stop offset="1" stop-color="#513729"/></linearGradient>
+ <clipPath id="p4-clip"><path d="M105 57 L151 57 L152 86 Q185 91 187 121 L187 199 Q187 218 167 220 L89 220 Q69 218 69 199 L69 121 Q71 91 104 86 Z"/></clipPath>
+</defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+<path d="M185 112 C226 103 226 161 189 164" fill="none" stroke="#36251f" stroke-width="16"/><path d="M186 112 C219 107 220 155 190 157" fill="none" stroke="#ad8045" stroke-width="7"/>
+<path d="M105 57 L151 57 L152 86 Q185 91 187 121 L187 199 Q187 218 167 220 L89 220 Q69 218 69 199 L69 121 Q71 91 104 86 Z" fill="url(#p4-glass)" stroke="#241e2b" stroke-width="6"/>
+<g clip-path="url(#p4-clip)">
+ <path d="M40 133 Q83 125 128 133 T216 133 V240 H40Z" fill="url(#p4-liquid)"/>
+ <ellipse cx="128" cy="133" rx="85" ry="7" fill="#ffe296" opacity=".5"/>
+ <path d="M66 181 Q85 224 128 218 Q167 221 190 183 L192 231 H64Z" fill="#774025" opacity=".35"/>
+ 
+ <path d="M80 124 Q68 150 78 177" fill="none" stroke="#f1fff0" stroke-width="9" opacity=".48"/>
+ <path d="M86 117L90 112 M82 187L85 192" fill="none" stroke="#f5fff1" stroke-width="5" opacity=".7"/>
+ <path d="M174 143 Q189 187 158 207" fill="none" stroke="#ffe296" stroke-width="3" opacity=".5"/>
+ <g fill="#ffe296" opacity=".6"><circle cx="155" cy="151" r="3"/><circle cx="102" cy="165" r="2"/><circle cx="150" cy="198" r="2"/></g>
+</g>
+<path d="M105 57 L151 57 L152 86 Q185 91 187 121 L187 199 Q187 218 167 220 L89 220 Q69 218 69 199 L69 121 Q71 91 104 86 Z" fill="none" stroke="#d4e0c6" stroke-width="1.5" stroke-opacity=".55"/>
+<g transform="translate(128 52)">
+ <path d="M-17 0 L-20 -24 Q0 -31 20 -24 L17 0Z" fill="url(#p4-cork)" stroke="#342520" stroke-width="4"/>
+ <ellipse cy="-24" rx="20" ry="5" fill="#c19668" stroke="#513728" stroke-width="2"/>
+ <path d="M-11 -17L-9 -8 M4 -20L3 -14 M12 -12V-6" stroke="#4e3527" stroke-width="2" opacity=".65"/>
+ <path d="M-23 -1 Q0 -5 23 -1 L23 11 Q0 17 -23 11Z" fill="url(#p4-gold)" stroke="#493323" stroke-width="3"/>
+ <path d="M-19 2Q0 0 19 2" fill="none" stroke="#ffe2a3" stroke-width="2" opacity=".7"/>
+</g>
+<path d="M108 79 Q128 86 148 79" fill="none" stroke="#674b34" stroke-width="4"/>
+<path d="M113 83 Q104 113 120 145" fill="none" stroke="#b69b69" stroke-width="2"/>
+<circle cx="128" cy="167" r="26" fill="#30222a" stroke="url(#p4-gold)" stroke-width="4"/>
+<circle cx="128" cy="167" r="21" fill="#774025" stroke="#c8a365" stroke-width="1"/>
+<g fill="#e9cb8b" color="#e9cb8b"><circle cx="128" cy="167" r="10"/><path d="M128 146V151 M128 183V188 M107 167H112 M144 167H149 M113 152L117 156 M139 178L143 182 M113 182L117 178 M139 156L143 152" fill="none" stroke="currentColor" stroke-width="3"/></g>
+<path d="M103 205 Q125 213 145 207" fill="none" stroke="#ffe296" stroke-width="2" opacity=".4"/>
+</g></g><text x="1012" y="389" text-anchor="middle" fill="#e5d2ad" font-family="Georgia,serif" font-size="18">04 / Amber Draught</text><rect x="1160" y="108" width="264" height="308" rx="14" fill="#231e30" stroke="#47394f"/><g transform="translate(1164 111)">
+<title id="p5-title">Violet Retort</title><desc id="p5-desc">Original fantasy apothecary flask with moon seal, tinted glass, cork and antique brass. Transparent vector inventory artwork.</desc>
+<defs>
+ <linearGradient id="p5-glass" x1="0" y1="0" x2="1" y2=".6"><stop stop-color="#c5e6d8" stop-opacity=".75"/><stop offset=".25" stop-color="#789c9d" stop-opacity=".35"/><stop offset=".6" stop-color="#304c59" stop-opacity=".65"/><stop offset="1" stop-color="#9bbbbe" stop-opacity=".8"/></linearGradient>
+ <linearGradient id="p5-liquid" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#e8aaff"/><stop offset=".35" stop-color="#9759c7"/><stop offset="1" stop-color="#462566"/></linearGradient>
+ <linearGradient id="p5-gold"><stop stop-color="#654529"/><stop offset=".28" stop-color="#d5ad66"/><stop offset=".48" stop-color="#f4d998"/><stop offset=".7" stop-color="#a87d42"/><stop offset="1" stop-color="#634326"/></linearGradient>
+ <linearGradient id="p5-cork" x2=".7" y2="1"><stop stop-color="#c79862"/><stop offset=".5" stop-color="#90603f"/><stop offset="1" stop-color="#513729"/></linearGradient>
+ <clipPath id="p5-clip"><path d="M145 47 L171 57 L153 107 C187 124 196 160 181 190 C160 231 96 237 70 200 C40 158 63 112 119 109 Z"/></clipPath>
+</defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+
+<path d="M145 47 L171 57 L153 107 C187 124 196 160 181 190 C160 231 96 237 70 200 C40 158 63 112 119 109 Z" fill="url(#p5-glass)" stroke="#241e2b" stroke-width="6"/>
+<g clip-path="url(#p5-clip)">
+ <path d="M40 145 Q83 137 128 145 T216 145 V240 H40Z" fill="url(#p5-liquid)"/>
+ <ellipse cx="128" cy="145" rx="85" ry="7" fill="#e8aaff" opacity=".5"/>
+ <path d="M66 181 Q85 224 128 218 Q167 221 190 183 L192 231 H64Z" fill="#462566" opacity=".35"/>
+ 
+ <path d="M80 124 Q68 150 78 177" fill="none" stroke="#f1fff0" stroke-width="9" opacity=".48"/>
+ <path d="M86 117L90 112 M82 187L85 192" fill="none" stroke="#f5fff1" stroke-width="5" opacity=".7"/>
+ <path d="M174 143 Q189 187 158 207" fill="none" stroke="#e8aaff" stroke-width="3" opacity=".5"/>
+ <g fill="#e8aaff" opacity=".6"><circle cx="155" cy="163" r="3"/><circle cx="102" cy="177" r="2"/><circle cx="150" cy="198" r="2"/></g>
+</g>
+<path d="M145 47 L171 57 L153 107 C187 124 196 160 181 190 C160 231 96 237 70 200 C40 158 63 112 119 109 Z" fill="none" stroke="#d4e0c6" stroke-width="1.5" stroke-opacity=".55"/>
+<g transform="translate(158 53) rotate(20)">
+ <path d="M-17 0 L-20 -24 Q0 -31 20 -24 L17 0Z" fill="url(#p5-cork)" stroke="#342520" stroke-width="4"/>
+ <ellipse cy="-24" rx="20" ry="5" fill="#c19668" stroke="#513728" stroke-width="2"/>
+ <path d="M-11 -17L-9 -8 M4 -20L3 -14 M12 -12V-6" stroke="#4e3527" stroke-width="2" opacity=".65"/>
+ <path d="M-23 -1 Q0 -5 23 -1 L23 11 Q0 17 -23 11Z" fill="url(#p5-gold)" stroke="#493323" stroke-width="3"/>
+ <path d="M-19 2Q0 0 19 2" fill="none" stroke="#ffe2a3" stroke-width="2" opacity=".7"/>
+</g>
+<path d="M108 79 Q128 86 148 79" fill="none" stroke="#674b34" stroke-width="4"/>
+<path d="M113 83 Q104 113 120 145" fill="none" stroke="#b69b69" stroke-width="2"/>
+<circle cx="128" cy="167" r="26" fill="#30222a" stroke="url(#p5-gold)" stroke-width="4"/>
+<circle cx="128" cy="167" r="21" fill="#462566" stroke="#c8a365" stroke-width="1"/>
+<g fill="#e9cb8b" color="#e9cb8b"><path d="M139 149 A19 19 0 1 0 145 181 A18 18 0 0 1 139 149Z"/></g>
+<path d="M103 205 Q125 213 145 207" fill="none" stroke="#e8aaff" stroke-width="2" opacity=".4"/>
+</g></g><text x="1292" y="389" text-anchor="middle" fill="#e5d2ad" font-family="Georgia,serif" font-size="18">05 / Violet Retort</text><rect x="40" y="438" width="264" height="308" rx="14" fill="#231e30" stroke="#47394f"/><g transform="translate(44 441)">
+<title id="p6-title">Frost Prism</title><desc id="p6-desc">Original fantasy apothecary flask with snow seal, tinted glass, cork and antique brass. Transparent vector inventory artwork.</desc>
+<defs>
+ <linearGradient id="p6-glass" x1="0" y1="0" x2="1" y2=".6"><stop stop-color="#c5e6d8" stop-opacity=".75"/><stop offset=".25" stop-color="#789c9d" stop-opacity=".35"/><stop offset=".6" stop-color="#304c59" stop-opacity=".65"/><stop offset="1" stop-color="#9bbbbe" stop-opacity=".8"/></linearGradient>
+ <linearGradient id="p6-liquid" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#e6ffff"/><stop offset=".35" stop-color="#62bfc7"/><stop offset="1" stop-color="#225774"/></linearGradient>
+ <linearGradient id="p6-gold"><stop stop-color="#654529"/><stop offset=".28" stop-color="#d5ad66"/><stop offset=".48" stop-color="#f4d998"/><stop offset=".7" stop-color="#a87d42"/><stop offset="1" stop-color="#634326"/></linearGradient>
+ <linearGradient id="p6-cork" x2=".7" y2="1"><stop stop-color="#c79862"/><stop offset=".5" stop-color="#90603f"/><stop offset="1" stop-color="#513729"/></linearGradient>
+ <clipPath id="p6-clip"><path d="M110 54 L146 54 L146 90 L186 125 L178 196 L149 224 L107 224 L78 196 L70 125 L110 90 Z"/></clipPath>
+</defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+
+<path d="M110 54 L146 54 L146 90 L186 125 L178 196 L149 224 L107 224 L78 196 L70 125 L110 90 Z" fill="url(#p6-glass)" stroke="#241e2b" stroke-width="6"/>
+<g clip-path="url(#p6-clip)">
+ <path d="M40 141 Q83 133 128 141 T216 141 V240 H40Z" fill="url(#p6-liquid)"/>
+ <ellipse cx="128" cy="141" rx="85" ry="7" fill="#e6ffff" opacity=".5"/>
+ <path d="M66 181 Q85 224 128 218 Q167 221 190 183 L192 231 H64Z" fill="#225774" opacity=".35"/>
+ <path d="M128 105 L94 146 L106 208 L128 221 L151 208 L163 146Z" fill="#e6ffff" opacity=".12"/><path d="M128 105V220 M76 128L128 146L182 128 M128 146L106 208 M128 146L151 208" fill="none" stroke="#e6ffff" stroke-opacity=".26" stroke-width="2"/>
+ <path d="M80 124 Q68 150 78 177" fill="none" stroke="#f1fff0" stroke-width="9" opacity=".48"/>
+ <path d="M86 117L90 112 M82 187L85 192" fill="none" stroke="#f5fff1" stroke-width="5" opacity=".7"/>
+ <path d="M174 143 Q189 187 158 207" fill="none" stroke="#e6ffff" stroke-width="3" opacity=".5"/>
+ <g fill="#e6ffff" opacity=".6"><circle cx="155" cy="159" r="3"/><circle cx="102" cy="173" r="2"/><circle cx="150" cy="198" r="2"/></g>
+</g>
+<path d="M110 54 L146 54 L146 90 L186 125 L178 196 L149 224 L107 224 L78 196 L70 125 L110 90 Z" fill="none" stroke="#d4e0c6" stroke-width="1.5" stroke-opacity=".55"/>
+<g transform="translate(128 52)">
+ <path d="M-17 0 L-20 -24 Q0 -31 20 -24 L17 0Z" fill="url(#p6-cork)" stroke="#342520" stroke-width="4"/>
+ <ellipse cy="-24" rx="20" ry="5" fill="#c19668" stroke="#513728" stroke-width="2"/>
+ <path d="M-11 -17L-9 -8 M4 -20L3 -14 M12 -12V-6" stroke="#4e3527" stroke-width="2" opacity=".65"/>
+ <path d="M-23 -1 Q0 -5 23 -1 L23 11 Q0 17 -23 11Z" fill="url(#p6-gold)" stroke="#493323" stroke-width="3"/>
+ <path d="M-19 2Q0 0 19 2" fill="none" stroke="#ffe2a3" stroke-width="2" opacity=".7"/>
+</g>
+<path d="M108 79 Q128 86 148 79" fill="none" stroke="#674b34" stroke-width="4"/>
+<path d="M113 83 Q104 113 120 145" fill="none" stroke="#b69b69" stroke-width="2"/>
+<circle cx="128" cy="167" r="26" fill="#30222a" stroke="url(#p6-gold)" stroke-width="4"/>
+<circle cx="128" cy="167" r="21" fill="#225774" stroke="#c8a365" stroke-width="1"/>
+<g fill="#e9cb8b" color="#e9cb8b"><path d="M128 147V187 M111 157L145 177 M111 177L145 157 M123 151L128 156L133 151 M123 183L128 178L133 183" fill="none" stroke="currentColor" stroke-width="3"/></g>
+<path d="M103 205 Q125 213 145 207" fill="none" stroke="#e6ffff" stroke-width="2" opacity=".4"/>
+</g></g><text x="172" y="719" text-anchor="middle" fill="#e5d2ad" font-family="Georgia,serif" font-size="18">06 / Frost Prism</text><rect x="320" y="438" width="264" height="308" rx="14" fill="#231e30" stroke="#47394f"/><g transform="translate(324 441)">
+<title id="p7-title">Ember Ampoule</title><desc id="p7-desc">Original fantasy apothecary flask with flame seal, tinted glass, cork and antique brass. Transparent vector inventory artwork.</desc>
+<defs>
+ <linearGradient id="p7-glass" x1="0" y1="0" x2="1" y2=".6"><stop stop-color="#c5e6d8" stop-opacity=".75"/><stop offset=".25" stop-color="#789c9d" stop-opacity=".35"/><stop offset=".6" stop-color="#304c59" stop-opacity=".65"/><stop offset="1" stop-color="#9bbbbe" stop-opacity=".8"/></linearGradient>
+ <linearGradient id="p7-liquid" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#ffe7a4"/><stop offset=".35" stop-color="#ee7f32"/><stop offset="1" stop-color="#9b2d3b"/></linearGradient>
+ <linearGradient id="p7-gold"><stop stop-color="#654529"/><stop offset=".28" stop-color="#d5ad66"/><stop offset=".48" stop-color="#f4d998"/><stop offset=".7" stop-color="#a87d42"/><stop offset="1" stop-color="#634326"/></linearGradient>
+ <linearGradient id="p7-cork" x2=".7" y2="1"><stop stop-color="#c79862"/><stop offset=".5" stop-color="#90603f"/><stop offset="1" stop-color="#513729"/></linearGradient>
+ <clipPath id="p7-clip"><path d="M113 49 L143 49 L143 101 C145 127 171 143 171 175 C171 197 150 220 128 233 C106 220 85 197 85 175 C85 143 111 127 113 101 Z"/></clipPath>
+</defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+
+<path d="M113 49 L143 49 L143 101 C145 127 171 143 171 175 C171 197 150 220 128 233 C106 220 85 197 85 175 C85 143 111 127 113 101 Z" fill="url(#p7-glass)" stroke="#241e2b" stroke-width="6"/>
+<g clip-path="url(#p7-clip)">
+ <path d="M40 150 Q83 142 128 150 T216 150 V240 H40Z" fill="url(#p7-liquid)"/>
+ <ellipse cx="128" cy="150" rx="85" ry="7" fill="#ffe7a4" opacity=".5"/>
+ <path d="M66 181 Q85 224 128 218 Q167 221 190 183 L192 231 H64Z" fill="#9b2d3b" opacity=".35"/>
+ 
+ <path d="M80 124 Q68 150 78 177" fill="none" stroke="#f1fff0" stroke-width="9" opacity=".48"/>
+ <path d="M86 117L90 112 M82 187L85 192" fill="none" stroke="#f5fff1" stroke-width="5" opacity=".7"/>
+ <path d="M174 143 Q189 187 158 207" fill="none" stroke="#ffe7a4" stroke-width="3" opacity=".5"/>
+ <g fill="#ffe7a4" opacity=".6"><circle cx="155" cy="168" r="3"/><circle cx="102" cy="182" r="2"/><circle cx="150" cy="198" r="2"/></g>
+</g>
+<path d="M113 49 L143 49 L143 101 C145 127 171 143 171 175 C171 197 150 220 128 233 C106 220 85 197 85 175 C85 143 111 127 113 101 Z" fill="none" stroke="#d4e0c6" stroke-width="1.5" stroke-opacity=".55"/>
+<g transform="translate(128 52)">
+ <path d="M-17 0 L-20 -24 Q0 -31 20 -24 L17 0Z" fill="url(#p7-cork)" stroke="#342520" stroke-width="4"/>
+ <ellipse cy="-24" rx="20" ry="5" fill="#c19668" stroke="#513728" stroke-width="2"/>
+ <path d="M-11 -17L-9 -8 M4 -20L3 -14 M12 -12V-6" stroke="#4e3527" stroke-width="2" opacity=".65"/>
+ <path d="M-23 -1 Q0 -5 23 -1 L23 11 Q0 17 -23 11Z" fill="url(#p7-gold)" stroke="#493323" stroke-width="3"/>
+ <path d="M-19 2Q0 0 19 2" fill="none" stroke="#ffe2a3" stroke-width="2" opacity=".7"/>
+</g>
+<path d="M108 79 Q128 86 148 79" fill="none" stroke="#674b34" stroke-width="4"/>
+<path d="M113 83 Q104 113 120 145" fill="none" stroke="#b69b69" stroke-width="2"/>
+<circle cx="128" cy="167" r="26" fill="#30222a" stroke="url(#p7-gold)" stroke-width="4"/>
+<circle cx="128" cy="167" r="21" fill="#9b2d3b" stroke="#c8a365" stroke-width="1"/>
+<g fill="#e9cb8b" color="#e9cb8b"><path d="M128 145 C136 159 147 162 142 177 Q130 194 116 178 C108 166 121 159 128 145Z"/><path d="M128 164 Q140 180 127 182 Q119 180 128 164" fill="#ffe8b0"/></g>
+<path d="M103 205 Q125 213 145 207" fill="none" stroke="#ffe7a4" stroke-width="2" opacity=".4"/>
+</g></g><text x="452" y="719" text-anchor="middle" fill="#e5d2ad" font-family="Georgia,serif" font-size="18">07 / Ember Ampoule</text><rect x="600" y="438" width="264" height="308" rx="14" fill="#231e30" stroke="#47394f"/><g transform="translate(604 441)">
+<title id="p8-title">Midnight Ink</title><desc id="p8-desc">Original fantasy apothecary flask with eye seal, tinted glass, cork and antique brass. Transparent vector inventory artwork.</desc>
+<defs>
+ <linearGradient id="p8-glass" x1="0" y1="0" x2="1" y2=".6"><stop stop-color="#c5e6d8" stop-opacity=".75"/><stop offset=".25" stop-color="#789c9d" stop-opacity=".35"/><stop offset=".6" stop-color="#304c59" stop-opacity=".65"/><stop offset="1" stop-color="#9bbbbe" stop-opacity=".8"/></linearGradient>
+ <linearGradient id="p8-liquid" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#b8accf"/><stop offset=".35" stop-color="#61517e"/><stop offset="1" stop-color="#28243e"/></linearGradient>
+ <linearGradient id="p8-gold"><stop stop-color="#654529"/><stop offset=".28" stop-color="#d5ad66"/><stop offset=".48" stop-color="#f4d998"/><stop offset=".7" stop-color="#a87d42"/><stop offset="1" stop-color="#634326"/></linearGradient>
+ <linearGradient id="p8-cork" x2=".7" y2="1"><stop stop-color="#c79862"/><stop offset=".5" stop-color="#90603f"/><stop offset="1" stop-color="#513729"/></linearGradient>
+ <clipPath id="p8-clip"><path d="M106 73 L150 73 L152 106 C174 109 195 124 196 143 L191 195 Q185 220 128 220 Q71 220 65 195 L60 143 C61 124 82 109 104 106 Z"/></clipPath>
+</defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+
+<path d="M106 73 L150 73 L152 106 C174 109 195 124 196 143 L191 195 Q185 220 128 220 Q71 220 65 195 L60 143 C61 124 82 109 104 106 Z" fill="url(#p8-glass)" stroke="#241e2b" stroke-width="6"/>
+<g clip-path="url(#p8-clip)">
+ <path d="M40 146 Q83 138 128 146 T216 146 V240 H40Z" fill="url(#p8-liquid)"/>
+ <ellipse cx="128" cy="146" rx="85" ry="7" fill="#b8accf" opacity=".5"/>
+ <path d="M66 181 Q85 224 128 218 Q167 221 190 183 L192 231 H64Z" fill="#28243e" opacity=".35"/>
+ 
+ <path d="M80 124 Q68 150 78 177" fill="none" stroke="#f1fff0" stroke-width="9" opacity=".48"/>
+ <path d="M86 117L90 112 M82 187L85 192" fill="none" stroke="#f5fff1" stroke-width="5" opacity=".7"/>
+ <path d="M174 143 Q189 187 158 207" fill="none" stroke="#b8accf" stroke-width="3" opacity=".5"/>
+ <g fill="#b8accf" opacity=".6"><circle cx="155" cy="164" r="3"/><circle cx="102" cy="178" r="2"/><circle cx="150" cy="198" r="2"/></g>
+</g>
+<path d="M106 73 L150 73 L152 106 C174 109 195 124 196 143 L191 195 Q185 220 128 220 Q71 220 65 195 L60 143 C61 124 82 109 104 106 Z" fill="none" stroke="#d4e0c6" stroke-width="1.5" stroke-opacity=".55"/>
+<g transform="translate(128 72)">
+ <path d="M-17 0 L-20 -24 Q0 -31 20 -24 L17 0Z" fill="url(#p8-cork)" stroke="#342520" stroke-width="4"/>
+ <ellipse cy="-24" rx="20" ry="5" fill="#c19668" stroke="#513728" stroke-width="2"/>
+ <path d="M-11 -17L-9 -8 M4 -20L3 -14 M12 -12V-6" stroke="#4e3527" stroke-width="2" opacity=".65"/>
+ <path d="M-23 -1 Q0 -5 23 -1 L23 11 Q0 17 -23 11Z" fill="url(#p8-gold)" stroke="#493323" stroke-width="3"/>
+ <path d="M-19 2Q0 0 19 2" fill="none" stroke="#ffe2a3" stroke-width="2" opacity=".7"/>
+</g>
+<path d="M108 79 Q128 86 148 79" fill="none" stroke="#674b34" stroke-width="4"/>
+<path d="M113 83 Q104 113 120 145" fill="none" stroke="#b69b69" stroke-width="2"/>
+<circle cx="128" cy="167" r="26" fill="#30222a" stroke="url(#p8-gold)" stroke-width="4"/>
+<circle cx="128" cy="167" r="21" fill="#28243e" stroke="#c8a365" stroke-width="1"/>
+<g fill="#e9cb8b" color="#e9cb8b"><path d="M106 167 Q128 145 150 167 Q128 189 106 167Z" fill="none" stroke="currentColor" stroke-width="3"/><path d="M128 155Q139 167 128 179Q117 167 128 155"/></g>
+<path d="M103 205 Q125 213 145 207" fill="none" stroke="#b8accf" stroke-width="2" opacity=".4"/>
+</g></g><text x="732" y="719" text-anchor="middle" fill="#e5d2ad" font-family="Georgia,serif" font-size="18">08 / Midnight Ink</text><rect x="880" y="438" width="264" height="308" rx="14" fill="#231e30" stroke="#47394f"/><g transform="translate(884 441)">
+<title id="p9-title">Rose Pilgrim</title><desc id="p9-desc">Original fantasy apothecary flask with flower seal, tinted glass, cork and antique brass. Transparent vector inventory artwork.</desc>
+<defs>
+ <linearGradient id="p9-glass" x1="0" y1="0" x2="1" y2=".6"><stop stop-color="#c5e6d8" stop-opacity=".75"/><stop offset=".25" stop-color="#789c9d" stop-opacity=".35"/><stop offset=".6" stop-color="#304c59" stop-opacity=".65"/><stop offset="1" stop-color="#9bbbbe" stop-opacity=".8"/></linearGradient>
+ <linearGradient id="p9-liquid" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#ffcad8"/><stop offset=".35" stop-color="#ce638c"/><stop offset="1" stop-color="#743353"/></linearGradient>
+ <linearGradient id="p9-gold"><stop stop-color="#654529"/><stop offset=".28" stop-color="#d5ad66"/><stop offset=".48" stop-color="#f4d998"/><stop offset=".7" stop-color="#a87d42"/><stop offset="1" stop-color="#634326"/></linearGradient>
+ <linearGradient id="p9-cork" x2=".7" y2="1"><stop stop-color="#c79862"/><stop offset=".5" stop-color="#90603f"/><stop offset="1" stop-color="#513729"/></linearGradient>
+ <clipPath id="p9-clip"><path d="M110 55 L146 55 L146 87 C182 98 193 125 190 165 C188 203 162 226 128 226 C94 226 68 203 66 165 C63 125 74 98 110 87 Z"/></clipPath>
+</defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+<path d="M85 103 Q45 113 56 155 M171 103 Q211 113 200 155" fill="none" stroke="#9c794a" stroke-width="8"/>
+<path d="M110 55 L146 55 L146 87 C182 98 193 125 190 165 C188 203 162 226 128 226 C94 226 68 203 66 165 C63 125 74 98 110 87 Z" fill="url(#p9-glass)" stroke="#241e2b" stroke-width="6"/>
+<g clip-path="url(#p9-clip)">
+ <path d="M40 136 Q83 128 128 136 T216 136 V240 H40Z" fill="url(#p9-liquid)"/>
+ <ellipse cx="128" cy="136" rx="85" ry="7" fill="#ffcad8" opacity=".5"/>
+ <path d="M66 181 Q85 224 128 218 Q167 221 190 183 L192 231 H64Z" fill="#743353" opacity=".35"/>
+ <path d="M78 119 Q94 165 82 194 M178 119 Q162 165 174 194" fill="none" stroke="#725039" stroke-width="9"/><path d="M80 197 Q128 222 176 197" fill="none" stroke="#b69156" stroke-width="8"/>
+ <path d="M80 124 Q68 150 78 177" fill="none" stroke="#f1fff0" stroke-width="9" opacity=".48"/>
+ <path d="M86 117L90 112 M82 187L85 192" fill="none" stroke="#f5fff1" stroke-width="5" opacity=".7"/>
+ <path d="M174 143 Q189 187 158 207" fill="none" stroke="#ffcad8" stroke-width="3" opacity=".5"/>
+ <g fill="#ffcad8" opacity=".6"><circle cx="155" cy="154" r="3"/><circle cx="102" cy="168" r="2"/><circle cx="150" cy="198" r="2"/></g>
+</g>
+<path d="M110 55 L146 55 L146 87 C182 98 193 125 190 165 C188 203 162 226 128 226 C94 226 68 203 66 165 C63 125 74 98 110 87 Z" fill="none" stroke="#d4e0c6" stroke-width="1.5" stroke-opacity=".55"/>
+<g transform="translate(128 52)">
+ <path d="M-17 0 L-20 -24 Q0 -31 20 -24 L17 0Z" fill="url(#p9-cork)" stroke="#342520" stroke-width="4"/>
+ <ellipse cy="-24" rx="20" ry="5" fill="#c19668" stroke="#513728" stroke-width="2"/>
+ <path d="M-11 -17L-9 -8 M4 -20L3 -14 M12 -12V-6" stroke="#4e3527" stroke-width="2" opacity=".65"/>
+ <path d="M-23 -1 Q0 -5 23 -1 L23 11 Q0 17 -23 11Z" fill="url(#p9-gold)" stroke="#493323" stroke-width="3"/>
+ <path d="M-19 2Q0 0 19 2" fill="none" stroke="#ffe2a3" stroke-width="2" opacity=".7"/>
+</g>
+<path d="M108 79 Q128 86 148 79" fill="none" stroke="#674b34" stroke-width="4"/>
+<path d="M113 83 Q104 113 120 145" fill="none" stroke="#b69b69" stroke-width="2"/>
+<circle cx="128" cy="167" r="26" fill="#30222a" stroke="url(#p9-gold)" stroke-width="4"/>
+<circle cx="128" cy="167" r="21" fill="#743353" stroke="#c8a365" stroke-width="1"/>
+<g fill="#e9cb8b" color="#e9cb8b"><path d="M128 151 C142 139 146 157 140 163 C159 165 146 183 136 177 C130 195 114 183 118 175 C100 174 108 155 119 159 Q116 148 128 151Z"/><circle cx="128" cy="167" r="5" fill="#fff0bd"/></g>
+<path d="M103 205 Q125 213 145 207" fill="none" stroke="#ffcad8" stroke-width="2" opacity=".4"/>
+</g></g><text x="1012" y="719" text-anchor="middle" fill="#e5d2ad" font-family="Georgia,serif" font-size="18">09 / Rose Pilgrim</text><rect x="1160" y="438" width="264" height="308" rx="14" fill="#231e30" stroke="#47394f"/><g transform="translate(1164 441)">
+<title id="p10-title">Gilded Aether</title><desc id="p10-desc">Original fantasy apothecary flask with star seal, tinted glass, cork and antique brass. Transparent vector inventory artwork.</desc>
+<defs>
+ <linearGradient id="p10-glass" x1="0" y1="0" x2="1" y2=".6"><stop stop-color="#c5e6d8" stop-opacity=".75"/><stop offset=".25" stop-color="#789c9d" stop-opacity=".35"/><stop offset=".6" stop-color="#304c59" stop-opacity=".65"/><stop offset="1" stop-color="#9bbbbe" stop-opacity=".8"/></linearGradient>
+ <linearGradient id="p10-liquid" x1=".2" y1="0" x2=".8" y2="1"><stop stop-color="#fff5b5"/><stop offset=".35" stop-color="#d0b65c"/><stop offset="1" stop-color="#6e6542"/></linearGradient>
+ <linearGradient id="p10-gold"><stop stop-color="#654529"/><stop offset=".28" stop-color="#d5ad66"/><stop offset=".48" stop-color="#f4d998"/><stop offset=".7" stop-color="#a87d42"/><stop offset="1" stop-color="#634326"/></linearGradient>
+ <linearGradient id="p10-cork" x2=".7" y2="1"><stop stop-color="#c79862"/><stop offset=".5" stop-color="#90603f"/><stop offset="1" stop-color="#513729"/></linearGradient>
+ <clipPath id="p10-clip"><path d="M108 55 L148 55 L148 87 L180 110 L192 169 L167 216 L128 230 L89 216 L64 169 L76 110 L108 87 Z"/></clipPath>
+</defs>
+<g stroke-linejoin="round" stroke-linecap="round">
+
+<path d="M108 55 L148 55 L148 87 L180 110 L192 169 L167 216 L128 230 L89 216 L64 169 L76 110 L108 87 Z" fill="url(#p10-glass)" stroke="#241e2b" stroke-width="6"/>
+<g clip-path="url(#p10-clip)">
+ <path d="M40 136 Q83 128 128 136 T216 136 V240 H40Z" fill="url(#p10-liquid)"/>
+ <ellipse cx="128" cy="136" rx="85" ry="7" fill="#fff5b5" opacity=".5"/>
+ <path d="M66 181 Q85 224 128 218 Q167 221 190 183 L192 231 H64Z" fill="#6e6542" opacity=".35"/>
+ <path d="M128 105 L94 146 L106 208 L128 221 L151 208 L163 146Z" fill="#fff5b5" opacity=".12"/><path d="M128 105V220 M76 128L128 146L182 128 M128 146L106 208 M128 146L151 208" fill="none" stroke="#fff5b5" stroke-opacity=".26" stroke-width="2"/><path d="M76 111L90 149L76 171L95 207L128 222L161 207L180 171L166 149L180 111 M90 149L110 142 M166 149L146 142" fill="none" stroke="url(#p10-gold)" stroke-width="7"/>
+ <path d="M80 124 Q68 150 78 177" fill="none" stroke="#f1fff0" stroke-width="9" opacity=".48"/>
+ <path d="M86 117L90 112 M82 187L85 192" fill="none" stroke="#f5fff1" stroke-width="5" opacity=".7"/>
+ <path d="M174 143 Q189 187 158 207" fill="none" stroke="#fff5b5" stroke-width="3" opacity=".5"/>
+ <g fill="#fff5b5" opacity=".6"><circle cx="155" cy="154" r="3"/><circle cx="102" cy="168" r="2"/><circle cx="150" cy="198" r="2"/></g>
+</g>
+<path d="M108 55 L148 55 L148 87 L180 110 L192 169 L167 216 L128 230 L89 216 L64 169 L76 110 L108 87 Z" fill="none" stroke="#d4e0c6" stroke-width="1.5" stroke-opacity=".55"/>
+<g transform="translate(128 52)">
+ <path d="M-17 0 L-20 -24 Q0 -31 20 -24 L17 0Z" fill="url(#p10-cork)" stroke="#342520" stroke-width="4"/>
+ <ellipse cy="-24" rx="20" ry="5" fill="#c19668" stroke="#513728" stroke-width="2"/>
+ <path d="M-11 -17L-9 -8 M4 -20L3 -14 M12 -12V-6" stroke="#4e3527" stroke-width="2" opacity=".65"/>
+ <path d="M-23 -1 Q0 -5 23 -1 L23 11 Q0 17 -23 11Z" fill="url(#p10-gold)" stroke="#493323" stroke-width="3"/>
+ <path d="M-19 2Q0 0 19 2" fill="none" stroke="#ffe2a3" stroke-width="2" opacity=".7"/>
+</g>
+<path d="M108 79 Q128 86 148 79" fill="none" stroke="#674b34" stroke-width="4"/>
+<path d="M113 83 Q104 113 120 145" fill="none" stroke="#b69b69" stroke-width="2"/>
+<circle cx="128" cy="167" r="26" fill="#30222a" stroke="url(#p10-gold)" stroke-width="4"/>
+<circle cx="128" cy="167" r="21" fill="#6e6542" stroke="#c8a365" stroke-width="1"/>
+<g fill="#e9cb8b" color="#e9cb8b"><path d="M128 145 L134 161 L151 167 L134 173 L128 191 L122 173 L105 167 L122 161Z"/></g>
+<path d="M103 205 Q125 213 145 207" fill="none" stroke="#fff5b5" stroke-width="2" opacity=".4"/>
+</g></g><text x="1292" y="719" text-anchor="middle" fill="#e5d2ad" font-family="Georgia,serif" font-size="18">10 / Gilded Aether</text></svg>

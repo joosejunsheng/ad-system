@@ -1,0 +1,8 @@
+go 1.24
+
+use (
+	./ad-backend
+	./ad-framework
+)
+
+replace github.com/joosejunsheng/ad-framework v0.1.0 => ./ad-framework

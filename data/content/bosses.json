@@ -1,0 +1,992 @@
+[
+  {
+    "id": "boss_01",
+    "name": "Mossback the Pantry Thief",
+    "combat_level": 1,
+    "minimum_combat_level": 1,
+    "region": "Hearthmeadow",
+    "theme": "A stolen household treasure conceals an older oath.",
+    "material_cache": [
+      {
+        "item_id": "gem_01",
+        "quantity": 1
+      },
+      {
+        "item_id": "hide_01",
+        "quantity": 2
+      },
+      {
+        "item_id": "ore_01",
+        "quantity": 3
+      }
+    ],
+    "hidden_drop": {
+      "item_id": "hidden_01",
+      "probability_per_eligible_clear": 0.005,
+      "pity": null
+    },
+    "blueprint_pool": [],
+    "blueprint_roll": {
+      "probability_any": 0,
+      "selection": "uniform_one_from_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "boss_02",
+    "name": "Bramblehorn",
+    "combat_level": 6,
+    "minimum_combat_level": 6,
+    "region": "Hearthmeadow",
+    "theme": "A local guardian has forgotten the people it protects.",
+    "material_cache": [
+      {
+        "item_id": "gem_02",
+        "quantity": 1
+      },
+      {
+        "item_id": "hide_02",
+        "quantity": 2
+      },
+      {
+        "item_id": "ore_02",
+        "quantity": 3
+      }
+    ],
+    "hidden_drop": {
+      "item_id": "hidden_02",
+      "probability_per_eligible_clear": 0.005,
+      "pity": null
+    },
+    "blueprint_pool": [],
+    "blueprint_roll": {
+      "probability_any": 0,
+      "selection": "uniform_one_from_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "boss_03",
+    "name": "The Orchard Howler",
+    "combat_level": 12,
+    "minimum_combat_level": 12,
+    "region": "Briarwood Hills",
+    "theme": "An ancient pact resurfaces through ordinary livelihoods.",
+    "material_cache": [
+      {
+        "item_id": "gem_03",
+        "quantity": 1
+      },
+      {
+        "item_id": "hide_03",
+        "quantity": 2
+      },
+      {
+        "item_id": "ore_03",
+        "quantity": 3
+      }
+    ],
+    "hidden_drop": {
+      "item_id": "hidden_03",
+      "probability_per_eligible_clear": 0.005,
+      "pity": null
+    },
+    "blueprint_pool": [
+      "recipe_gear_staff_04",
+      "recipe_gear_amulet_04"
+    ],
+    "blueprint_roll": {
+      "probability_any": 0.05,
+      "selection": "uniform_one_from_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "boss_04",
+    "name": "Warden of the Old Well",
+    "combat_level": 18,
+    "minimum_combat_level": 18,
+    "region": "Briarwood Hills",
+    "theme": "A stolen household treasure conceals an older oath.",
+    "material_cache": [
+      {
+        "item_id": "gem_04",
+        "quantity": 1
+      },
+      {
+        "item_id": "hide_04",
+        "quantity": 2
+      },
+      {
+        "item_id": "ore_04",
+        "quantity": 3
+      }
+    ],
+    "hidden_drop": {
+      "item_id": "hidden_04",
+      "probability_per_eligible_clear": 0.005,
+      "pity": null
+    },
+    "blueprint_pool": [
+      "recipe_gear_staff_05",
+      "recipe_gear_amulet_05"
+    ],
+    "blueprint_roll": {
+      "probability_any": 0.05,
+      "selection": "uniform_one_from_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "boss_05",
+    "name": "Reedcrown Stag",
+    "combat_level": 24,
+    "minimum_combat_level": 24,
+    "region": "Reedwater Marsh",
+    "theme": "A local guardian has forgotten the people it protects.",
+    "material_cache": [
+      {
+        "item_id": "gem_05",
+        "quantity": 1
+      },
+      {
+        "item_id": "hide_05",
+        "quantity": 2
+      },
+      {
+        "item_id": "ore_05",
+        "quantity": 3
+      }
+    ],
+    "hidden_drop": {
+      "item_id": "hidden_05",
+      "probability_per_eligible_clear": 0.005,
+      "pity": null
+    },
+    "blueprint_pool": [
+      "recipe_gear_sword_06",
+      "recipe_gear_axe_06",
+      "recipe_gear_dagger_06",
+      "recipe_gear_bow_06",
+      "recipe_gear_staff_06",
+      "recipe_gear_shield_06",
+      "recipe_gear_helm_06",
+      "recipe_gear_chest_06",
+      "recipe_gear_legs_06",
+      "recipe_gear_boots_06",
+      "recipe_gear_amulet_06"
+    ],
+    "blueprint_roll": {
+      "probability_any": 0.05,
+      "selection": "uniform_one_from_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "boss_06",
+    "name": "Mother of the Mire",
+    "combat_level": 30,
+    "minimum_combat_level": 30,
+    "region": "Reedwater Marsh",
+    "theme": "An ancient pact resurfaces through ordinary livelihoods.",
+    "material_cache": [
+      {
+        "item_id": "gem_06",
+        "quantity": 1
+      },
+      {
+        "item_id": "hide_06",
+        "quantity": 2
+      },
+      {
+        "item_id": "ore_06",
+        "quantity": 3
+      }
+    ],
+    "hidden_drop": {
+      "item_id": "hidden_06",
+      "probability_per_eligible_clear": 0.005,
+      "pity": null
+    },
+    "blueprint_pool": [
+      "recipe_gear_staff_07",
+      "recipe_gear_amulet_07"
+    ],
+    "blueprint_roll": {
+      "probability_any": 0.05,
+      "selection": "uniform_one_from_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "boss_07",
+    "name": "The Bellless Bear",
+    "combat_level": 36,
+    "minimum_combat_level": 36,
+    "region": "Cinderfall Pass",
+    "theme": "A stolen household treasure conceals an older oath.",
+    "material_cache": [
+      {
+        "item_id": "gem_07",
+        "quantity": 1
+      },
+      {
+        "item_id": "hide_07",
+        "quantity": 2
+      },
+      {
+        "item_id": "ore_07",
+        "quantity": 3
+      }
+    ],
+    "hidden_drop": {
+      "item_id": "hidden_07",
+      "probability_per_eligible_clear": 0.005,
+      "pity": null
+    },
+    "blueprint_pool": [
+      "recipe_gear_staff_08",
+      "recipe_gear_amulet_08"
+    ],
+    "blueprint_roll": {
+      "probability_any": 0.05,
+      "selection": "uniform_one_from_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "boss_08",
+    "name": "Cinderjaw",
+    "combat_level": 42,
+    "minimum_combat_level": 42,
+    "region": "Cinderfall Pass",
+    "theme": "A local guardian has forgotten the people it protects.",
+    "material_cache": [
+      {
+        "item_id": "gem_08",
+        "quantity": 1
+      },
+      {
+        "item_id": "hide_08",
+        "quantity": 2
+      },
+      {
+        "item_id": "ore_08",
+        "quantity": 3
+      }
+    ],
+    "hidden_drop": {
+      "item_id": "hidden_08",
+      "probability_per_eligible_clear": 0.005,
+      "pity": null
+    },
+    "blueprint_pool": [
+      "recipe_gear_sword_09",
+      "recipe_gear_axe_09",
+      "recipe_gear_dagger_09",
+      "recipe_gear_bow_09",
+      "recipe_gear_staff_09",
+      "recipe_gear_shield_09",
+      "recipe_gear_helm_09",
+      "recipe_gear_chest_09",
+      "recipe_gear_legs_09",
+      "recipe_gear_boots_09",
+      "recipe_gear_amulet_09"
+    ],
+    "blueprint_roll": {
+      "probability_any": 0.05,
+      "selection": "uniform_one_from_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "boss_09",
+    "name": "Keeper of the Drowned Gate",
+    "combat_level": 48,
+    "minimum_combat_level": 48,
+    "region": "Azure Basin",
+    "theme": "An ancient pact resurfaces through ordinary livelihoods.",
+    "material_cache": [
+      {
+        "item_id": "gem_09",
+        "quantity": 1
+      },
+      {
+        "item_id": "hide_09",
+        "quantity": 2
+      },
+      {
+        "item_id": "ore_09",
+        "quantity": 3
+      }
+    ],
+    "hidden_drop": {
+      "item_id": "hidden_09",
+      "probability_per_eligible_clear": 0.005,
+      "pity": null
+    },
+    "blueprint_pool": [
+      "recipe_gear_staff_10",
+      "recipe_gear_amulet_10"
+    ],
+    "blueprint_roll": {
+      "probability_any": 0.05,
+      "selection": "uniform_one_from_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "boss_10",
+    "name": "Ironhide Regent",
+    "combat_level": 54,
+    "minimum_combat_level": 54,
+    "region": "Azure Basin",
+    "theme": "A stolen household treasure conceals an older oath.",
+    "material_cache": [
+      {
+        "item_id": "gem_10",
+        "quantity": 1
+      },
+      {
+        "item_id": "hide_10",
+        "quantity": 2
+      },
+      {
+        "item_id": "ore_10",
+        "quantity": 3
+      }
+    ],
+    "hidden_drop": {
+      "item_id": "hidden_10",
+      "probability_per_eligible_clear": 0.005,
+      "pity": null
+    },
+    "blueprint_pool": [
+      "recipe_gear_staff_11",
+      "recipe_gear_amulet_11"
+    ],
+    "blueprint_roll": {
+      "probability_any": 0.05,
+      "selection": "uniform_one_from_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "boss_11",
+    "name": "The Amber Widow",
+    "combat_level": 60,
+    "minimum_combat_level": 60,
+    "region": "Amberfen",
+    "theme": "A local guardian has forgotten the people it protects.",
+    "material_cache": [
+      {
+        "item_id": "gem_11",
+        "quantity": 1
+      },
+      {
+        "item_id": "hide_11",
+        "quantity": 2
+      },
+      {
+        "item_id": "ore_11",
+        "quantity": 3
+      }
+    ],
+    "hidden_drop": {
+      "item_id": "hidden_11",
+      "probability_per_eligible_clear": 0.005,
+      "pity": null
+    },
+    "blueprint_pool": [
+      "recipe_gear_sword_12",
+      "recipe_gear_axe_12",
+      "recipe_gear_dagger_12",
+      "recipe_gear_bow_12",
+      "recipe_gear_staff_12",
+      "recipe_gear_shield_12",
+      "recipe_gear_helm_12",
+      "recipe_gear_chest_12",
+      "recipe_gear_legs_12",
+      "recipe_gear_boots_12",
+      "recipe_gear_amulet_12"
+    ],
+    "blueprint_roll": {
+      "probability_any": 0.05,
+      "selection": "uniform_one_from_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "boss_12",
+    "name": "The Laughing Hex",
+    "combat_level": 66,
+    "minimum_combat_level": 66,
+    "region": "Amberfen",
+    "theme": "An ancient pact resurfaces through ordinary livelihoods.",
+    "material_cache": [
+      {
+        "item_id": "gem_12",
+        "quantity": 1
+      },
+      {
+        "item_id": "hide_12",
+        "quantity": 2
+      },
+      {
+        "item_id": "ore_12",
+        "quantity": 3
+      }
+    ],
+    "hidden_drop": {
+      "item_id": "hidden_12",
+      "probability_per_eligible_clear": 0.005,
+      "pity": null
+    },
+    "blueprint_pool": [
+      "recipe_gear_staff_13",
+      "recipe_gear_amulet_13"
+    ],
+    "blueprint_roll": {
+      "probability_any": 0.05,
+      "selection": "uniform_one_from_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "boss_13",
+    "name": "The Nameless Shepherd",
+    "combat_level": 72,
+    "minimum_combat_level": 72,
+    "region": "Whispering Vale",
+    "theme": "A stolen household treasure conceals an older oath.",
+    "material_cache": [
+      {
+        "item_id": "gem_13",
+        "quantity": 1
+      },
+      {
+        "item_id": "hide_13",
+        "quantity": 2
+      },
+      {
+        "item_id": "ore_13",
+        "quantity": 3
+      }
+    ],
+    "hidden_drop": {
+      "item_id": "hidden_13",
+      "probability_per_eligible_clear": 0.005,
+      "pity": null
+    },
+    "blueprint_pool": [
+      "recipe_gear_staff_14",
+      "recipe_gear_amulet_14"
+    ],
+    "blueprint_roll": {
+      "probability_any": 0.05,
+      "selection": "uniform_one_from_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "boss_14",
+    "name": "Winterwing",
+    "combat_level": 78,
+    "minimum_combat_level": 78,
+    "region": "Whispering Vale",
+    "theme": "A local guardian has forgotten the people it protects.",
+    "material_cache": [
+      {
+        "item_id": "gem_14",
+        "quantity": 1
+      },
+      {
+        "item_id": "hide_14",
+        "quantity": 2
+      },
+      {
+        "item_id": "ore_14",
+        "quantity": 3
+      }
+    ],
+    "hidden_drop": {
+      "item_id": "hidden_14",
+      "probability_per_eligible_clear": 0.005,
+      "pity": null
+    },
+    "blueprint_pool": [
+      "recipe_gear_sword_15",
+      "recipe_gear_axe_15",
+      "recipe_gear_dagger_15",
+      "recipe_gear_bow_15",
+      "recipe_gear_staff_15",
+      "recipe_gear_shield_15",
+      "recipe_gear_helm_15",
+      "recipe_gear_chest_15",
+      "recipe_gear_legs_15",
+      "recipe_gear_boots_15",
+      "recipe_gear_amulet_15"
+    ],
+    "blueprint_roll": {
+      "probability_any": 0.05,
+      "selection": "uniform_one_from_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "boss_15",
+    "name": "The Furnace Pilgrim",
+    "combat_level": 84,
+    "minimum_combat_level": 84,
+    "region": "Frostfire March",
+    "theme": "An ancient pact resurfaces through ordinary livelihoods.",
+    "material_cache": [
+      {
+        "item_id": "gem_15",
+        "quantity": 1
+      },
+      {
+        "item_id": "hide_15",
+        "quantity": 2
+      },
+      {
+        "item_id": "ore_15",
+        "quantity": 3
+      }
+    ],
+    "hidden_drop": {
+      "item_id": "hidden_15",
+      "probability_per_eligible_clear": 0.005,
+      "pity": null
+    },
+    "blueprint_pool": [
+      "recipe_gear_staff_16",
+      "recipe_gear_amulet_16"
+    ],
+    "blueprint_roll": {
+      "probability_any": 0.05,
+      "selection": "uniform_one_from_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "boss_16",
+    "name": "Tempest Beak",
+    "combat_level": 90,
+    "minimum_combat_level": 90,
+    "region": "Frostfire March",
+    "theme": "A stolen household treasure conceals an older oath.",
+    "material_cache": [
+      {
+        "item_id": "gem_16",
+        "quantity": 1
+      },
+      {
+        "item_id": "hide_16",
+        "quantity": 2
+      },
+      {
+        "item_id": "ore_16",
+        "quantity": 3
+      }
+    ],
+    "hidden_drop": {
+      "item_id": "hidden_16",
+      "probability_per_eligible_clear": 0.005,
+      "pity": null
+    },
+    "blueprint_pool": [
+      "recipe_gear_staff_17",
+      "recipe_gear_amulet_17"
+    ],
+    "blueprint_roll": {
+      "probability_any": 0.05,
+      "selection": "uniform_one_from_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "boss_17",
+    "name": "The Moonbound Hunter",
+    "combat_level": 96,
+    "minimum_combat_level": 96,
+    "region": "Moonlit Coast",
+    "theme": "A local guardian has forgotten the people it protects.",
+    "material_cache": [
+      {
+        "item_id": "gem_17",
+        "quantity": 1
+      },
+      {
+        "item_id": "hide_17",
+        "quantity": 2
+      },
+      {
+        "item_id": "ore_17",
+        "quantity": 3
+      }
+    ],
+    "hidden_drop": {
+      "item_id": "hidden_17",
+      "probability_per_eligible_clear": 0.005,
+      "pity": null
+    },
+    "blueprint_pool": [
+      "recipe_gear_sword_18",
+      "recipe_gear_axe_18",
+      "recipe_gear_dagger_18",
+      "recipe_gear_bow_18",
+      "recipe_gear_staff_18",
+      "recipe_gear_shield_18",
+      "recipe_gear_helm_18",
+      "recipe_gear_chest_18",
+      "recipe_gear_legs_18",
+      "recipe_gear_boots_18",
+      "recipe_gear_amulet_18"
+    ],
+    "blueprint_roll": {
+      "probability_any": 0.05,
+      "selection": "uniform_one_from_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "boss_18",
+    "name": "Lion of the Empty Sun",
+    "combat_level": 102,
+    "minimum_combat_level": 102,
+    "region": "Moonlit Coast",
+    "theme": "An ancient pact resurfaces through ordinary livelihoods.",
+    "material_cache": [
+      {
+        "item_id": "gem_18",
+        "quantity": 1
+      },
+      {
+        "item_id": "hide_18",
+        "quantity": 2
+      },
+      {
+        "item_id": "ore_18",
+        "quantity": 3
+      }
+    ],
+    "hidden_drop": {
+      "item_id": "hidden_18",
+      "probability_per_eligible_clear": 0.005,
+      "pity": null
+    },
+    "blueprint_pool": [
+      "recipe_gear_staff_19",
+      "recipe_gear_amulet_19"
+    ],
+    "blueprint_roll": {
+      "probability_any": 0.05,
+      "selection": "uniform_one_from_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "boss_19",
+    "name": "The Dusk Librarian",
+    "combat_level": 108,
+    "minimum_combat_level": 108,
+    "region": "Twilight Highlands",
+    "theme": "A stolen household treasure conceals an older oath.",
+    "material_cache": [
+      {
+        "item_id": "gem_19",
+        "quantity": 1
+      },
+      {
+        "item_id": "hide_19",
+        "quantity": 2
+      },
+      {
+        "item_id": "ore_19",
+        "quantity": 3
+      }
+    ],
+    "hidden_drop": {
+      "item_id": "hidden_19",
+      "probability_per_eligible_clear": 0.005,
+      "pity": null
+    },
+    "blueprint_pool": [
+      "recipe_gear_staff_20",
+      "recipe_gear_amulet_20"
+    ],
+    "blueprint_roll": {
+      "probability_any": 0.05,
+      "selection": "uniform_one_from_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "boss_20",
+    "name": "Herald of First Light",
+    "combat_level": 114,
+    "minimum_combat_level": 114,
+    "region": "Twilight Highlands",
+    "theme": "A local guardian has forgotten the people it protects.",
+    "material_cache": [
+      {
+        "item_id": "gem_20",
+        "quantity": 1
+      },
+      {
+        "item_id": "hide_20",
+        "quantity": 2
+      },
+      {
+        "item_id": "ore_20",
+        "quantity": 3
+      }
+    ],
+    "hidden_drop": {
+      "item_id": "hidden_20",
+      "probability_per_eligible_clear": 0.005,
+      "pity": null
+    },
+    "blueprint_pool": [
+      "recipe_gear_sword_21",
+      "recipe_gear_axe_21",
+      "recipe_gear_dagger_21",
+      "recipe_gear_bow_21",
+      "recipe_gear_staff_21",
+      "recipe_gear_shield_21",
+      "recipe_gear_helm_21",
+      "recipe_gear_chest_21",
+      "recipe_gear_legs_21",
+      "recipe_gear_boots_21",
+      "recipe_gear_amulet_21"
+    ],
+    "blueprint_roll": {
+      "probability_any": 0.05,
+      "selection": "uniform_one_from_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "boss_21",
+    "name": "The Mouth Between",
+    "combat_level": 120,
+    "minimum_combat_level": 120,
+    "region": "Hollow Between",
+    "theme": "An ancient pact resurfaces through ordinary livelihoods.",
+    "material_cache": [
+      {
+        "item_id": "gem_21",
+        "quantity": 1
+      },
+      {
+        "item_id": "hide_21",
+        "quantity": 2
+      },
+      {
+        "item_id": "ore_21",
+        "quantity": 3
+      }
+    ],
+    "hidden_drop": {
+      "item_id": "hidden_21",
+      "probability_per_eligible_clear": 0.005,
+      "pity": null
+    },
+    "blueprint_pool": [
+      "recipe_gear_staff_22",
+      "recipe_gear_amulet_22"
+    ],
+    "blueprint_roll": {
+      "probability_any": 0.05,
+      "selection": "uniform_one_from_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "boss_22",
+    "name": "The Fallen Constellation",
+    "combat_level": 126,
+    "minimum_combat_level": 126,
+    "region": "Hollow Between",
+    "theme": "A stolen household treasure conceals an older oath.",
+    "material_cache": [
+      {
+        "item_id": "gem_22",
+        "quantity": 1
+      },
+      {
+        "item_id": "hide_22",
+        "quantity": 2
+      },
+      {
+        "item_id": "ore_22",
+        "quantity": 3
+      }
+    ],
+    "hidden_drop": {
+      "item_id": "hidden_22",
+      "probability_per_eligible_clear": 0.005,
+      "pity": null
+    },
+    "blueprint_pool": [
+      "recipe_gear_staff_23",
+      "recipe_gear_amulet_23"
+    ],
+    "blueprint_roll": {
+      "probability_any": 0.05,
+      "selection": "uniform_one_from_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "boss_23",
+    "name": "Varkhoss the Ancient",
+    "combat_level": 132,
+    "minimum_combat_level": 132,
+    "region": "Dragonspire",
+    "theme": "A local guardian has forgotten the people it protects.",
+    "material_cache": [
+      {
+        "item_id": "gem_23",
+        "quantity": 1
+      },
+      {
+        "item_id": "hide_23",
+        "quantity": 2
+      },
+      {
+        "item_id": "ore_23",
+        "quantity": 3
+      }
+    ],
+    "hidden_drop": {
+      "item_id": "hidden_23",
+      "probability_per_eligible_clear": 0.005,
+      "pity": null
+    },
+    "blueprint_pool": [
+      "recipe_gear_sword_24",
+      "recipe_gear_axe_24",
+      "recipe_gear_dagger_24",
+      "recipe_gear_bow_24",
+      "recipe_gear_staff_24",
+      "recipe_gear_shield_24",
+      "recipe_gear_helm_24",
+      "recipe_gear_chest_24",
+      "recipe_gear_legs_24",
+      "recipe_gear_boots_24",
+      "recipe_gear_amulet_24"
+    ],
+    "blueprint_roll": {
+      "probability_any": 0.05,
+      "selection": "uniform_one_from_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "boss_24",
+    "name": "The Unanswered Prayer",
+    "combat_level": 138,
+    "minimum_combat_level": 138,
+    "region": "Dragonspire",
+    "theme": "An ancient pact resurfaces through ordinary livelihoods.",
+    "material_cache": [
+      {
+        "item_id": "gem_24",
+        "quantity": 1
+      },
+      {
+        "item_id": "hide_24",
+        "quantity": 2
+      },
+      {
+        "item_id": "ore_24",
+        "quantity": 3
+      }
+    ],
+    "hidden_drop": {
+      "item_id": "hidden_24",
+      "probability_per_eligible_clear": 0.005,
+      "pity": null
+    },
+    "blueprint_pool": [
+      "recipe_gear_staff_25",
+      "recipe_gear_amulet_25"
+    ],
+    "blueprint_roll": {
+      "probability_any": 0.05,
+      "selection": "uniform_one_from_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "boss_25",
+    "name": "The Aether Coil",
+    "combat_level": 144,
+    "minimum_combat_level": 144,
+    "region": "Worldroot Crown",
+    "theme": "A stolen household treasure conceals an older oath.",
+    "material_cache": [
+      {
+        "item_id": "gem_25",
+        "quantity": 1
+      },
+      {
+        "item_id": "hide_25",
+        "quantity": 2
+      },
+      {
+        "item_id": "ore_25",
+        "quantity": 3
+      }
+    ],
+    "hidden_drop": {
+      "item_id": "hidden_25",
+      "probability_per_eligible_clear": 0.005,
+      "pity": null
+    },
+    "blueprint_pool": [
+      "recipe_gear_staff_26",
+      "recipe_gear_amulet_26"
+    ],
+    "blueprint_roll": {
+      "probability_any": 0.05,
+      "selection": "uniform_one_from_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "boss_26",
+    "name": "Guardian of the First Root",
+    "combat_level": 150,
+    "minimum_combat_level": 150,
+    "region": "Worldroot Crown",
+    "theme": "A local guardian has forgotten the people it protects.",
+    "material_cache": [
+      {
+        "item_id": "gem_26",
+        "quantity": 1
+      },
+      {
+        "item_id": "hide_26",
+        "quantity": 2
+      },
+      {
+        "item_id": "ore_26",
+        "quantity": 3
+      }
+    ],
+    "hidden_drop": {
+      "item_id": "hidden_26",
+      "probability_per_eligible_clear": 0.005,
+      "pity": null
+    },
+    "blueprint_pool": [],
+    "blueprint_roll": {
+      "probability_any": 0,
+      "selection": "uniform_one_from_pool"
+    },
+    "status": "proposed"
+  }
+]

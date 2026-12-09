@@ -1,0 +1,16 @@
+[
+  {
+    "id": "trade_writ",
+    "name": "Trade Writ",
+    "source": "real_money_shop",
+    "price": null,
+    "status": "proposed_policy_for_confirmed_paid_unlock_requirement",
+    "effect": "grant_one_successful_transfer_permission_on_seal_eligible_bound_instance",
+    "on_transfer": "consume_permission_and_bind_to_recipient",
+    "on_cancelled_listing": "permission_retained_on_item",
+    "restores_enhancement_attempts": false,
+    "changes_stats": false,
+    "bypasses_equip_requirements": false,
+    "tradable": false
+  }
+]

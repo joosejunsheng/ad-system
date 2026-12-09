@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#101817"><title>Aetherdungeon · Hearthmeadow</title><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script></head>
+<body>
+<div class="hud combat-hud">
+  <header class="topbar">
+    <div class="unit">
+      <a class="brand-mark" href="/" aria-label="Aetherdungeon home">A</a>
+      <span class="divider" aria-hidden="true"></span>
+      <div class="avatar" aria-hidden="true">W</div>
+      <div class="unit-name"><strong>Wanderer</strong><span id="combat-level">Combat level 1</span></div>
+      <div class="gold" aria-label="Gold"><span class="gold-icon" aria-hidden="true">◈</span><strong id="gold">0</strong><span class="gold-label">GOLD</span></div>
+    </div>
+    <div class="zone"><span class="kicker">THE VERDANT REACH</span><span class="zone-name">Hearthmeadow</span></div>
+    <nav class="menu" aria-label="Game menu">
+      <button data-window="inventory">Inventory <kbd>B</kbd></button>
+      <button data-log="journal">Journal <kbd>J</kbd></button>
+    </nav>
+  </header>
+
+  <aside class="dock-left" aria-label="Hunting grounds">
+    <div class="dock-head"><span class="kicker">HUNTING GROUNDS</span><span class="dock-note">KEYS 1–4</span></div>
+    <nav id="monster-list" aria-label="Monsters"></nav>
+    <div class="dock-foot">
+      <span class="kicker">LOCAL PROTOTYPE · COMBAT SLICE</span>
+      <span id="connection">Connecting…</span>
+      <button id="dev-button" class="link-button" data-window="dev" hidden>Prototype testing tools</button>
+    </div>
+  </aside>
+
+  <main class="center">
+    <div id="error" class="error" role="alert" hidden></div>
+    <section id="arena" class="panel arena" aria-label="Battle"></section>
+    <section id="hunt-setup" class="panel hunt-setup" aria-label="Hunt setup"></section>
+    <section class="panel log" aria-label="Battle log">
+      <div class="log-tabs" role="tablist" id="log-tabs">
+        <button role="tab" data-log="battle" aria-selected="true">Battle</button>
+        <button role="tab" data-log="journal" aria-selected="false">Journal</button>
+        <span class="log-title" id="log-title">This encounter</span>
+      </div>
+      <div id="history" class="log-lines"></div>
+    </section>
+  </main>
+
+  <aside class="dock-right" aria-label="Character">
+    <section id="attributes" class="panel sheet"></section>
+    <section id="stats" class="panel sheet"></section>
+  </aside>
+
+  <footer class="bottombar">
+    <div id="activity" class="activity" aria-live="polite"></div>
+    <div id="session" class="session"></div>
+    <div id="xp" class="xp"></div>
+  </footer>
+</div>
+
+<section id="window" class="window" role="dialog" aria-labelledby="window-title" hidden>
+  <div class="window-head"><h2 id="window-title"></h2><button class="close" data-close aria-label="Close window">✕</button></div>
+  <div id="window-body" class="window-body"></div>
+</section>
+
+<div id="toast" role="status" hidden></div>
+<dialog id="confirm-dialog" aria-labelledby="confirm-title"><h2 id="confirm-title">Before you continue</h2><p id="confirm-text"></p><div class="dialog-actions"><button id="confirm-cancel" class="quiet" autofocus>Cancel</button><button id="confirm-accept" class="primary">Continue</button></div></dialog>
+</body>
+</html>

@@ -1,0 +1,6710 @@
+[
+  {
+    "id": "ore_01",
+    "name": "Copper Ore",
+    "family": "ore",
+    "tier": 1,
+    "required_skill": "mining",
+    "required_level": 1,
+    "region": "Hearthmeadow",
+    "use": "Gather at a mineral seam; bars and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "mining",
+      "level": 1
+    },
+    "base_action_seconds": 10,
+    "xp_per_action": 8,
+    "output_per_action": 1
+  },
+  {
+    "id": "wood_01",
+    "name": "Willow Log",
+    "family": "wood",
+    "tier": 1,
+    "required_skill": "woodcutting",
+    "required_level": 1,
+    "region": "Hearthmeadow",
+    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "woodcutting",
+      "level": 1
+    },
+    "base_action_seconds": 10,
+    "xp_per_action": 8,
+    "output_per_action": 1
+  },
+  {
+    "id": "herb_01",
+    "name": "Dewmint",
+    "family": "herb",
+    "tier": 1,
+    "required_skill": "herbalism",
+    "required_level": 1,
+    "region": "Hearthmeadow",
+    "use": "Gather at a herb patch; alchemy and enhancement practice",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 1
+    },
+    "base_action_seconds": 10,
+    "xp_per_action": 8,
+    "output_per_action": 1
+  },
+  {
+    "id": "fish_01",
+    "name": "Pond Minnow",
+    "family": "fish",
+    "tier": 1,
+    "required_skill": "fishing",
+    "required_level": 1,
+    "region": "Hearthmeadow",
+    "use": "Catch at a fishing spot; food production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "fishing",
+      "level": 1
+    },
+    "base_action_seconds": 10,
+    "xp_per_action": 8,
+    "output_per_action": 1
+  },
+  {
+    "id": "gem_01",
+    "name": "Quartz",
+    "family": "gem",
+    "tier": 1,
+    "required_skill": "combat",
+    "required_level": 1,
+    "region": "Hearthmeadow",
+    "use": "Boss material cache; jewellery and enhancement",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_01",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "hide_01",
+    "name": "Mossrat Hide",
+    "family": "hide",
+    "tier": 1,
+    "required_skill": "combat",
+    "required_level": 1,
+    "region": "Hearthmeadow",
+    "use": "Boss material cache; leather production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_01",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "fibre_01",
+    "name": "Flax",
+    "family": "fibre",
+    "tier": 1,
+    "required_skill": "herbalism",
+    "required_level": 1,
+    "region": "Hearthmeadow",
+    "use": "Gather at a fibre patch; cloth production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 1
+    },
+    "base_action_seconds": 10,
+    "xp_per_action": 8,
+    "output_per_action": 1
+  },
+  {
+    "id": "bar_01",
+    "name": "Copper Bar",
+    "family": "bar",
+    "tier": 1,
+    "required_skill": "crafting",
+    "required_level": 1,
+    "region": "Hearthmeadow",
+    "use": "Instant refining; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_bar_01"
+    }
+  },
+  {
+    "id": "leather_01",
+    "name": "Mossrat Leather",
+    "family": "leather",
+    "tier": 1,
+    "required_skill": "crafting",
+    "required_level": 1,
+    "region": "Hearthmeadow",
+    "use": "Instant tanning; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_leather_01"
+    }
+  },
+  {
+    "id": "cloth_01",
+    "name": "Flax Cloth",
+    "family": "cloth",
+    "tier": 1,
+    "required_skill": "crafting",
+    "required_level": 1,
+    "region": "Hearthmeadow",
+    "use": "Instant weaving; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_cloth_01"
+    }
+  },
+  {
+    "id": "food_01",
+    "name": "Pond Minnow Broth",
+    "family": "food",
+    "tier": 1,
+    "required_skill": "cooking",
+    "required_level": 1,
+    "region": "Hearthmeadow",
+    "use": "Timed cooking; combat recovery food",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_food_01"
+    },
+    "base_action_seconds": 15,
+    "effect": {
+      "type": "restore_health",
+      "amount": 300
+    }
+  },
+  {
+    "id": "potion_01",
+    "name": "Dewmint Tonic",
+    "family": "potion",
+    "tier": 1,
+    "required_skill": "alchemy",
+    "required_level": 1,
+    "region": "Hearthmeadow",
+    "use": "Timed alchemy; temporary consumable",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_potion_01"
+    },
+    "base_action_seconds": 15,
+    "effect": {
+      "type": "attack_bonus",
+      "percent": 1.2,
+      "duration_seconds": 1800,
+      "stacking": "highest_only_per_effect"
+    }
+  },
+  {
+    "id": "craft_practice_01",
+    "name": "Copper Practice Assembly",
+    "family": "craft_practice",
+    "tier": 1,
+    "required_skill": "crafting",
+    "required_level": 1,
+    "region": "Hearthmeadow",
+    "use": "Instant preparation; consumed by idle crafting training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_craft_practice_01"
+    }
+  },
+  {
+    "id": "enhance_practice_01",
+    "name": "Dewmint Practice Matrix",
+    "family": "enhance_practice",
+    "tier": 1,
+    "required_skill": "enhancing",
+    "required_level": 1,
+    "region": "Hearthmeadow",
+    "use": "Instant preparation; consumed by idle enhancing training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_enhance_practice_01"
+    }
+  },
+  {
+    "id": "ore_02",
+    "name": "Tin Ore",
+    "family": "ore",
+    "tier": 2,
+    "required_skill": "mining",
+    "required_level": 6,
+    "region": "Hearthmeadow",
+    "use": "Gather at a mineral seam; bars and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "mining",
+      "level": 6
+    },
+    "base_action_seconds": 12,
+    "xp_per_action": 12,
+    "output_per_action": 1
+  },
+  {
+    "id": "wood_02",
+    "name": "Birch Log",
+    "family": "wood",
+    "tier": 2,
+    "required_skill": "woodcutting",
+    "required_level": 6,
+    "region": "Hearthmeadow",
+    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "woodcutting",
+      "level": 6
+    },
+    "base_action_seconds": 12,
+    "xp_per_action": 12,
+    "output_per_action": 1
+  },
+  {
+    "id": "herb_02",
+    "name": "Meadowleaf",
+    "family": "herb",
+    "tier": 2,
+    "required_skill": "herbalism",
+    "required_level": 6,
+    "region": "Hearthmeadow",
+    "use": "Gather at a herb patch; alchemy and enhancement practice",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 6
+    },
+    "base_action_seconds": 12,
+    "xp_per_action": 12,
+    "output_per_action": 1
+  },
+  {
+    "id": "fish_02",
+    "name": "Brook Perch",
+    "family": "fish",
+    "tier": 2,
+    "required_skill": "fishing",
+    "required_level": 6,
+    "region": "Hearthmeadow",
+    "use": "Catch at a fishing spot; food production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "fishing",
+      "level": 6
+    },
+    "base_action_seconds": 12,
+    "xp_per_action": 12,
+    "output_per_action": 1
+  },
+  {
+    "id": "gem_02",
+    "name": "Agate",
+    "family": "gem",
+    "tier": 2,
+    "required_skill": "combat",
+    "required_level": 6,
+    "region": "Hearthmeadow",
+    "use": "Boss material cache; jewellery and enhancement",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_02",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "hide_02",
+    "name": "Bramble Hare Hide",
+    "family": "hide",
+    "tier": 2,
+    "required_skill": "combat",
+    "required_level": 6,
+    "region": "Hearthmeadow",
+    "use": "Boss material cache; leather production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_02",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "fibre_02",
+    "name": "Nettle",
+    "family": "fibre",
+    "tier": 2,
+    "required_skill": "herbalism",
+    "required_level": 6,
+    "region": "Hearthmeadow",
+    "use": "Gather at a fibre patch; cloth production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 6
+    },
+    "base_action_seconds": 12,
+    "xp_per_action": 12,
+    "output_per_action": 1
+  },
+  {
+    "id": "bar_02",
+    "name": "Tin Bar",
+    "family": "bar",
+    "tier": 2,
+    "required_skill": "crafting",
+    "required_level": 6,
+    "region": "Hearthmeadow",
+    "use": "Instant refining; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_bar_02"
+    }
+  },
+  {
+    "id": "leather_02",
+    "name": "Bramble Hare Leather",
+    "family": "leather",
+    "tier": 2,
+    "required_skill": "crafting",
+    "required_level": 6,
+    "region": "Hearthmeadow",
+    "use": "Instant tanning; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_leather_02"
+    }
+  },
+  {
+    "id": "cloth_02",
+    "name": "Nettle Cloth",
+    "family": "cloth",
+    "tier": 2,
+    "required_skill": "crafting",
+    "required_level": 6,
+    "region": "Hearthmeadow",
+    "use": "Instant weaving; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_cloth_02"
+    }
+  },
+  {
+    "id": "food_02",
+    "name": "Brook Perch Skewers",
+    "family": "food",
+    "tier": 2,
+    "required_skill": "cooking",
+    "required_level": 6,
+    "region": "Hearthmeadow",
+    "use": "Timed cooking; combat recovery food",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_food_02"
+    },
+    "base_action_seconds": 17,
+    "effect": {
+      "type": "restore_health",
+      "amount": 450
+    }
+  },
+  {
+    "id": "potion_02",
+    "name": "Meadowleaf Elixir",
+    "family": "potion",
+    "tier": 2,
+    "required_skill": "alchemy",
+    "required_level": 6,
+    "region": "Hearthmeadow",
+    "use": "Timed alchemy; temporary consumable",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_potion_02"
+    },
+    "base_action_seconds": 17,
+    "effect": {
+      "type": "defence_bonus",
+      "percent": 1.4,
+      "duration_seconds": 1800,
+      "stacking": "highest_only_per_effect"
+    }
+  },
+  {
+    "id": "craft_practice_02",
+    "name": "Tin Practice Assembly",
+    "family": "craft_practice",
+    "tier": 2,
+    "required_skill": "crafting",
+    "required_level": 6,
+    "region": "Hearthmeadow",
+    "use": "Instant preparation; consumed by idle crafting training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_craft_practice_02"
+    }
+  },
+  {
+    "id": "enhance_practice_02",
+    "name": "Meadowleaf Practice Matrix",
+    "family": "enhance_practice",
+    "tier": 2,
+    "required_skill": "enhancing",
+    "required_level": 6,
+    "region": "Hearthmeadow",
+    "use": "Instant preparation; consumed by idle enhancing training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_enhance_practice_02"
+    }
+  },
+  {
+    "id": "ore_03",
+    "name": "Iron Ore",
+    "family": "ore",
+    "tier": 3,
+    "required_skill": "mining",
+    "required_level": 12,
+    "region": "Briarwood Hills",
+    "use": "Gather at a mineral seam; bars and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "mining",
+      "level": 12
+    },
+    "base_action_seconds": 14,
+    "xp_per_action": 16,
+    "output_per_action": 1
+  },
+  {
+    "id": "wood_03",
+    "name": "Pine Log",
+    "family": "wood",
+    "tier": 3,
+    "required_skill": "woodcutting",
+    "required_level": 12,
+    "region": "Briarwood Hills",
+    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "woodcutting",
+      "level": 12
+    },
+    "base_action_seconds": 14,
+    "xp_per_action": 16,
+    "output_per_action": 1
+  },
+  {
+    "id": "herb_03",
+    "name": "Bitterroot",
+    "family": "herb",
+    "tier": 3,
+    "required_skill": "herbalism",
+    "required_level": 12,
+    "region": "Briarwood Hills",
+    "use": "Gather at a herb patch; alchemy and enhancement practice",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 12
+    },
+    "base_action_seconds": 14,
+    "xp_per_action": 16,
+    "output_per_action": 1
+  },
+  {
+    "id": "fish_03",
+    "name": "River Trout",
+    "family": "fish",
+    "tier": 3,
+    "required_skill": "fishing",
+    "required_level": 12,
+    "region": "Briarwood Hills",
+    "use": "Catch at a fishing spot; food production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "fishing",
+      "level": 12
+    },
+    "base_action_seconds": 14,
+    "xp_per_action": 16,
+    "output_per_action": 1
+  },
+  {
+    "id": "gem_03",
+    "name": "Jasper",
+    "family": "gem",
+    "tier": 3,
+    "required_skill": "combat",
+    "required_level": 12,
+    "region": "Briarwood Hills",
+    "use": "Boss material cache; jewellery and enhancement",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_03",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "hide_03",
+    "name": "Grove Boar Hide",
+    "family": "hide",
+    "tier": 3,
+    "required_skill": "combat",
+    "required_level": 12,
+    "region": "Briarwood Hills",
+    "use": "Boss material cache; leather production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_03",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "fibre_03",
+    "name": "Hemp",
+    "family": "fibre",
+    "tier": 3,
+    "required_skill": "herbalism",
+    "required_level": 12,
+    "region": "Briarwood Hills",
+    "use": "Gather at a fibre patch; cloth production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 12
+    },
+    "base_action_seconds": 14,
+    "xp_per_action": 16,
+    "output_per_action": 1
+  },
+  {
+    "id": "bar_03",
+    "name": "Iron Bar",
+    "family": "bar",
+    "tier": 3,
+    "required_skill": "crafting",
+    "required_level": 12,
+    "region": "Briarwood Hills",
+    "use": "Instant refining; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_bar_03"
+    }
+  },
+  {
+    "id": "leather_03",
+    "name": "Grove Boar Leather",
+    "family": "leather",
+    "tier": 3,
+    "required_skill": "crafting",
+    "required_level": 12,
+    "region": "Briarwood Hills",
+    "use": "Instant tanning; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_leather_03"
+    }
+  },
+  {
+    "id": "cloth_03",
+    "name": "Hemp Cloth",
+    "family": "cloth",
+    "tier": 3,
+    "required_skill": "crafting",
+    "required_level": 12,
+    "region": "Briarwood Hills",
+    "use": "Instant weaving; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_cloth_03"
+    }
+  },
+  {
+    "id": "food_03",
+    "name": "River Trout Stew",
+    "family": "food",
+    "tier": 3,
+    "required_skill": "cooking",
+    "required_level": 12,
+    "region": "Briarwood Hills",
+    "use": "Timed cooking; combat recovery food",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_food_03"
+    },
+    "base_action_seconds": 19,
+    "effect": {
+      "type": "restore_health",
+      "amount": 600
+    }
+  },
+  {
+    "id": "potion_03",
+    "name": "Bitterroot Draught",
+    "family": "potion",
+    "tier": 3,
+    "required_skill": "alchemy",
+    "required_level": 12,
+    "region": "Briarwood Hills",
+    "use": "Timed alchemy; temporary consumable",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_potion_03"
+    },
+    "base_action_seconds": 19,
+    "effect": {
+      "type": "gather_yield_bonus",
+      "percent": 1.6,
+      "duration_seconds": 1800,
+      "stacking": "highest_only_per_effect"
+    }
+  },
+  {
+    "id": "craft_practice_03",
+    "name": "Iron Practice Assembly",
+    "family": "craft_practice",
+    "tier": 3,
+    "required_skill": "crafting",
+    "required_level": 12,
+    "region": "Briarwood Hills",
+    "use": "Instant preparation; consumed by idle crafting training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_craft_practice_03"
+    }
+  },
+  {
+    "id": "enhance_practice_03",
+    "name": "Bitterroot Practice Matrix",
+    "family": "enhance_practice",
+    "tier": 3,
+    "required_skill": "enhancing",
+    "required_level": 12,
+    "region": "Briarwood Hills",
+    "use": "Instant preparation; consumed by idle enhancing training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_enhance_practice_03"
+    }
+  },
+  {
+    "id": "ore_04",
+    "name": "Coalstone Ore",
+    "family": "ore",
+    "tier": 4,
+    "required_skill": "mining",
+    "required_level": 18,
+    "region": "Briarwood Hills",
+    "use": "Gather at a mineral seam; bars and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "mining",
+      "level": 18
+    },
+    "base_action_seconds": 16,
+    "xp_per_action": 20,
+    "output_per_action": 1
+  },
+  {
+    "id": "wood_04",
+    "name": "Oak Log",
+    "family": "wood",
+    "tier": 4,
+    "required_skill": "woodcutting",
+    "required_level": 18,
+    "region": "Briarwood Hills",
+    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "woodcutting",
+      "level": 18
+    },
+    "base_action_seconds": 16,
+    "xp_per_action": 20,
+    "output_per_action": 1
+  },
+  {
+    "id": "herb_04",
+    "name": "Honeybell",
+    "family": "herb",
+    "tier": 4,
+    "required_skill": "herbalism",
+    "required_level": 18,
+    "region": "Briarwood Hills",
+    "use": "Gather at a herb patch; alchemy and enhancement practice",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 18
+    },
+    "base_action_seconds": 16,
+    "xp_per_action": 20,
+    "output_per_action": 1
+  },
+  {
+    "id": "fish_04",
+    "name": "Silver Carp",
+    "family": "fish",
+    "tier": 4,
+    "required_skill": "fishing",
+    "required_level": 18,
+    "region": "Briarwood Hills",
+    "use": "Catch at a fishing spot; food production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "fishing",
+      "level": 18
+    },
+    "base_action_seconds": 16,
+    "xp_per_action": 20,
+    "output_per_action": 1
+  },
+  {
+    "id": "gem_04",
+    "name": "Carnelian",
+    "family": "gem",
+    "tier": 4,
+    "required_skill": "combat",
+    "required_level": 18,
+    "region": "Briarwood Hills",
+    "use": "Boss material cache; jewellery and enhancement",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_04",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "hide_04",
+    "name": "Hill Wolf Hide",
+    "family": "hide",
+    "tier": 4,
+    "required_skill": "combat",
+    "required_level": 18,
+    "region": "Briarwood Hills",
+    "use": "Boss material cache; leather production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_04",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "fibre_04",
+    "name": "Cotton",
+    "family": "fibre",
+    "tier": 4,
+    "required_skill": "herbalism",
+    "required_level": 18,
+    "region": "Briarwood Hills",
+    "use": "Gather at a fibre patch; cloth production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 18
+    },
+    "base_action_seconds": 16,
+    "xp_per_action": 20,
+    "output_per_action": 1
+  },
+  {
+    "id": "bar_04",
+    "name": "Coalstone Bar",
+    "family": "bar",
+    "tier": 4,
+    "required_skill": "crafting",
+    "required_level": 18,
+    "region": "Briarwood Hills",
+    "use": "Instant refining; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_bar_04"
+    }
+  },
+  {
+    "id": "leather_04",
+    "name": "Hill Wolf Leather",
+    "family": "leather",
+    "tier": 4,
+    "required_skill": "crafting",
+    "required_level": 18,
+    "region": "Briarwood Hills",
+    "use": "Instant tanning; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_leather_04"
+    }
+  },
+  {
+    "id": "cloth_04",
+    "name": "Cotton Cloth",
+    "family": "cloth",
+    "tier": 4,
+    "required_skill": "crafting",
+    "required_level": 18,
+    "region": "Briarwood Hills",
+    "use": "Instant weaving; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_cloth_04"
+    }
+  },
+  {
+    "id": "food_04",
+    "name": "Silver Carp Pie",
+    "family": "food",
+    "tier": 4,
+    "required_skill": "cooking",
+    "required_level": 18,
+    "region": "Briarwood Hills",
+    "use": "Timed cooking; combat recovery food",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_food_04"
+    },
+    "base_action_seconds": 21,
+    "effect": {
+      "type": "restore_health",
+      "amount": 750
+    }
+  },
+  {
+    "id": "potion_04",
+    "name": "Honeybell Essence",
+    "family": "potion",
+    "tier": 4,
+    "required_skill": "alchemy",
+    "required_level": 18,
+    "region": "Briarwood Hills",
+    "use": "Timed alchemy; temporary consumable",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_potion_04"
+    },
+    "base_action_seconds": 21,
+    "effect": {
+      "type": "healing_bonus",
+      "percent": 1.8,
+      "duration_seconds": 1800,
+      "stacking": "highest_only_per_effect"
+    }
+  },
+  {
+    "id": "craft_practice_04",
+    "name": "Coalstone Practice Assembly",
+    "family": "craft_practice",
+    "tier": 4,
+    "required_skill": "crafting",
+    "required_level": 18,
+    "region": "Briarwood Hills",
+    "use": "Instant preparation; consumed by idle crafting training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_craft_practice_04"
+    }
+  },
+  {
+    "id": "enhance_practice_04",
+    "name": "Honeybell Practice Matrix",
+    "family": "enhance_practice",
+    "tier": 4,
+    "required_skill": "enhancing",
+    "required_level": 18,
+    "region": "Briarwood Hills",
+    "use": "Instant preparation; consumed by idle enhancing training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_enhance_practice_04"
+    }
+  },
+  {
+    "id": "ore_05",
+    "name": "Silver Ore",
+    "family": "ore",
+    "tier": 5,
+    "required_skill": "mining",
+    "required_level": 24,
+    "region": "Reedwater Marsh",
+    "use": "Gather at a mineral seam; bars and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "mining",
+      "level": 24
+    },
+    "base_action_seconds": 18,
+    "xp_per_action": 24,
+    "output_per_action": 1
+  },
+  {
+    "id": "wood_05",
+    "name": "Maple Log",
+    "family": "wood",
+    "tier": 5,
+    "required_skill": "woodcutting",
+    "required_level": 24,
+    "region": "Reedwater Marsh",
+    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "woodcutting",
+      "level": 24
+    },
+    "base_action_seconds": 18,
+    "xp_per_action": 24,
+    "output_per_action": 1
+  },
+  {
+    "id": "herb_05",
+    "name": "Foxsage",
+    "family": "herb",
+    "tier": 5,
+    "required_skill": "herbalism",
+    "required_level": 24,
+    "region": "Reedwater Marsh",
+    "use": "Gather at a herb patch; alchemy and enhancement practice",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 24
+    },
+    "base_action_seconds": 18,
+    "xp_per_action": 24,
+    "output_per_action": 1
+  },
+  {
+    "id": "fish_05",
+    "name": "Redfin Bass",
+    "family": "fish",
+    "tier": 5,
+    "required_skill": "fishing",
+    "required_level": 24,
+    "region": "Reedwater Marsh",
+    "use": "Catch at a fishing spot; food production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "fishing",
+      "level": 24
+    },
+    "base_action_seconds": 18,
+    "xp_per_action": 24,
+    "output_per_action": 1
+  },
+  {
+    "id": "gem_05",
+    "name": "Citrine",
+    "family": "gem",
+    "tier": 5,
+    "required_skill": "combat",
+    "required_level": 24,
+    "region": "Reedwater Marsh",
+    "use": "Boss material cache; jewellery and enhancement",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_05",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "hide_05",
+    "name": "Reed Stag Hide",
+    "family": "hide",
+    "tier": 5,
+    "required_skill": "combat",
+    "required_level": 24,
+    "region": "Reedwater Marsh",
+    "use": "Boss material cache; leather production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_05",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "fibre_05",
+    "name": "River Reed",
+    "family": "fibre",
+    "tier": 5,
+    "required_skill": "herbalism",
+    "required_level": 24,
+    "region": "Reedwater Marsh",
+    "use": "Gather at a fibre patch; cloth production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 24
+    },
+    "base_action_seconds": 18,
+    "xp_per_action": 24,
+    "output_per_action": 1
+  },
+  {
+    "id": "bar_05",
+    "name": "Silver Bar",
+    "family": "bar",
+    "tier": 5,
+    "required_skill": "crafting",
+    "required_level": 24,
+    "region": "Reedwater Marsh",
+    "use": "Instant refining; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_bar_05"
+    }
+  },
+  {
+    "id": "leather_05",
+    "name": "Reed Stag Leather",
+    "family": "leather",
+    "tier": 5,
+    "required_skill": "crafting",
+    "required_level": 24,
+    "region": "Reedwater Marsh",
+    "use": "Instant tanning; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_leather_05"
+    }
+  },
+  {
+    "id": "cloth_05",
+    "name": "River Reed Cloth",
+    "family": "cloth",
+    "tier": 5,
+    "required_skill": "crafting",
+    "required_level": 24,
+    "region": "Reedwater Marsh",
+    "use": "Instant weaving; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_cloth_05"
+    }
+  },
+  {
+    "id": "food_05",
+    "name": "Redfin Bass Broth",
+    "family": "food",
+    "tier": 5,
+    "required_skill": "cooking",
+    "required_level": 24,
+    "region": "Reedwater Marsh",
+    "use": "Timed cooking; combat recovery food",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_food_05"
+    },
+    "base_action_seconds": 23,
+    "effect": {
+      "type": "restore_health",
+      "amount": 900
+    }
+  },
+  {
+    "id": "potion_05",
+    "name": "Foxsage Tonic",
+    "family": "potion",
+    "tier": 5,
+    "required_skill": "alchemy",
+    "required_level": 24,
+    "region": "Reedwater Marsh",
+    "use": "Timed alchemy; temporary consumable",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_potion_05"
+    },
+    "base_action_seconds": 23,
+    "effect": {
+      "type": "attack_bonus",
+      "percent": 2.0,
+      "duration_seconds": 1800,
+      "stacking": "highest_only_per_effect"
+    }
+  },
+  {
+    "id": "craft_practice_05",
+    "name": "Silver Practice Assembly",
+    "family": "craft_practice",
+    "tier": 5,
+    "required_skill": "crafting",
+    "required_level": 24,
+    "region": "Reedwater Marsh",
+    "use": "Instant preparation; consumed by idle crafting training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_craft_practice_05"
+    }
+  },
+  {
+    "id": "enhance_practice_05",
+    "name": "Foxsage Practice Matrix",
+    "family": "enhance_practice",
+    "tier": 5,
+    "required_skill": "enhancing",
+    "required_level": 24,
+    "region": "Reedwater Marsh",
+    "use": "Instant preparation; consumed by idle enhancing training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_enhance_practice_05"
+    }
+  },
+  {
+    "id": "ore_06",
+    "name": "Gold Ore",
+    "family": "ore",
+    "tier": 6,
+    "required_skill": "mining",
+    "required_level": 30,
+    "region": "Reedwater Marsh",
+    "use": "Gather at a mineral seam; bars and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "mining",
+      "level": 30
+    },
+    "base_action_seconds": 20,
+    "xp_per_action": 28,
+    "output_per_action": 1
+  },
+  {
+    "id": "wood_06",
+    "name": "Ash Log",
+    "family": "wood",
+    "tier": 6,
+    "required_skill": "woodcutting",
+    "required_level": 30,
+    "region": "Reedwater Marsh",
+    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "woodcutting",
+      "level": 30
+    },
+    "base_action_seconds": 20,
+    "xp_per_action": 28,
+    "output_per_action": 1
+  },
+  {
+    "id": "herb_06",
+    "name": "Riverbalm",
+    "family": "herb",
+    "tier": 6,
+    "required_skill": "herbalism",
+    "required_level": 30,
+    "region": "Reedwater Marsh",
+    "use": "Gather at a herb patch; alchemy and enhancement practice",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 30
+    },
+    "base_action_seconds": 20,
+    "xp_per_action": 28,
+    "output_per_action": 1
+  },
+  {
+    "id": "fish_06",
+    "name": "Marsh Eel",
+    "family": "fish",
+    "tier": 6,
+    "required_skill": "fishing",
+    "required_level": 30,
+    "region": "Reedwater Marsh",
+    "use": "Catch at a fishing spot; food production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "fishing",
+      "level": 30
+    },
+    "base_action_seconds": 20,
+    "xp_per_action": 28,
+    "output_per_action": 1
+  },
+  {
+    "id": "gem_06",
+    "name": "Garnet",
+    "family": "gem",
+    "tier": 6,
+    "required_skill": "combat",
+    "required_level": 30,
+    "region": "Reedwater Marsh",
+    "use": "Boss material cache; jewellery and enhancement",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_06",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "hide_06",
+    "name": "Marsh Crocodile Hide",
+    "family": "hide",
+    "tier": 6,
+    "required_skill": "combat",
+    "required_level": 30,
+    "region": "Reedwater Marsh",
+    "use": "Boss material cache; leather production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_06",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "fibre_06",
+    "name": "Marsh Silk",
+    "family": "fibre",
+    "tier": 6,
+    "required_skill": "herbalism",
+    "required_level": 30,
+    "region": "Reedwater Marsh",
+    "use": "Gather at a fibre patch; cloth production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 30
+    },
+    "base_action_seconds": 20,
+    "xp_per_action": 28,
+    "output_per_action": 1
+  },
+  {
+    "id": "bar_06",
+    "name": "Gold Bar",
+    "family": "bar",
+    "tier": 6,
+    "required_skill": "crafting",
+    "required_level": 30,
+    "region": "Reedwater Marsh",
+    "use": "Instant refining; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_bar_06"
+    }
+  },
+  {
+    "id": "leather_06",
+    "name": "Marsh Crocodile Leather",
+    "family": "leather",
+    "tier": 6,
+    "required_skill": "crafting",
+    "required_level": 30,
+    "region": "Reedwater Marsh",
+    "use": "Instant tanning; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_leather_06"
+    }
+  },
+  {
+    "id": "cloth_06",
+    "name": "Marsh Silk Cloth",
+    "family": "cloth",
+    "tier": 6,
+    "required_skill": "crafting",
+    "required_level": 30,
+    "region": "Reedwater Marsh",
+    "use": "Instant weaving; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_cloth_06"
+    }
+  },
+  {
+    "id": "food_06",
+    "name": "Marsh Eel Skewers",
+    "family": "food",
+    "tier": 6,
+    "required_skill": "cooking",
+    "required_level": 30,
+    "region": "Reedwater Marsh",
+    "use": "Timed cooking; combat recovery food",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_food_06"
+    },
+    "base_action_seconds": 25,
+    "effect": {
+      "type": "restore_health",
+      "amount": 1050
+    }
+  },
+  {
+    "id": "potion_06",
+    "name": "Riverbalm Elixir",
+    "family": "potion",
+    "tier": 6,
+    "required_skill": "alchemy",
+    "required_level": 30,
+    "region": "Reedwater Marsh",
+    "use": "Timed alchemy; temporary consumable",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_potion_06"
+    },
+    "base_action_seconds": 25,
+    "effect": {
+      "type": "defence_bonus",
+      "percent": 2.2,
+      "duration_seconds": 1800,
+      "stacking": "highest_only_per_effect"
+    }
+  },
+  {
+    "id": "craft_practice_06",
+    "name": "Gold Practice Assembly",
+    "family": "craft_practice",
+    "tier": 6,
+    "required_skill": "crafting",
+    "required_level": 30,
+    "region": "Reedwater Marsh",
+    "use": "Instant preparation; consumed by idle crafting training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_craft_practice_06"
+    }
+  },
+  {
+    "id": "enhance_practice_06",
+    "name": "Riverbalm Practice Matrix",
+    "family": "enhance_practice",
+    "tier": 6,
+    "required_skill": "enhancing",
+    "required_level": 30,
+    "region": "Reedwater Marsh",
+    "use": "Instant preparation; consumed by idle enhancing training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_enhance_practice_06"
+    }
+  },
+  {
+    "id": "ore_07",
+    "name": "Cobalt Ore",
+    "family": "ore",
+    "tier": 7,
+    "required_skill": "mining",
+    "required_level": 36,
+    "region": "Cinderfall Pass",
+    "use": "Gather at a mineral seam; bars and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "mining",
+      "level": 36
+    },
+    "base_action_seconds": 22,
+    "xp_per_action": 32,
+    "output_per_action": 1
+  },
+  {
+    "id": "wood_07",
+    "name": "Cedar Log",
+    "family": "wood",
+    "tier": 7,
+    "required_skill": "woodcutting",
+    "required_level": 36,
+    "region": "Cinderfall Pass",
+    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "woodcutting",
+      "level": 36
+    },
+    "base_action_seconds": 22,
+    "xp_per_action": 32,
+    "output_per_action": 1
+  },
+  {
+    "id": "herb_07",
+    "name": "Thornmoss",
+    "family": "herb",
+    "tier": 7,
+    "required_skill": "herbalism",
+    "required_level": 36,
+    "region": "Cinderfall Pass",
+    "use": "Gather at a herb patch; alchemy and enhancement practice",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 36
+    },
+    "base_action_seconds": 22,
+    "xp_per_action": 32,
+    "output_per_action": 1
+  },
+  {
+    "id": "fish_07",
+    "name": "Lake Salmon",
+    "family": "fish",
+    "tier": 7,
+    "required_skill": "fishing",
+    "required_level": 36,
+    "region": "Cinderfall Pass",
+    "use": "Catch at a fishing spot; food production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "fishing",
+      "level": 36
+    },
+    "base_action_seconds": 22,
+    "xp_per_action": 32,
+    "output_per_action": 1
+  },
+  {
+    "id": "gem_07",
+    "name": "Amethyst",
+    "family": "gem",
+    "tier": 7,
+    "required_skill": "combat",
+    "required_level": 36,
+    "region": "Cinderfall Pass",
+    "use": "Boss material cache; jewellery and enhancement",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_07",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "hide_07",
+    "name": "Cave Bear Hide",
+    "family": "hide",
+    "tier": 7,
+    "required_skill": "combat",
+    "required_level": 36,
+    "region": "Cinderfall Pass",
+    "use": "Boss material cache; leather production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_07",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "fibre_07",
+    "name": "Cave Floss",
+    "family": "fibre",
+    "tier": 7,
+    "required_skill": "herbalism",
+    "required_level": 36,
+    "region": "Cinderfall Pass",
+    "use": "Gather at a fibre patch; cloth production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 36
+    },
+    "base_action_seconds": 22,
+    "xp_per_action": 32,
+    "output_per_action": 1
+  },
+  {
+    "id": "bar_07",
+    "name": "Cobalt Bar",
+    "family": "bar",
+    "tier": 7,
+    "required_skill": "crafting",
+    "required_level": 36,
+    "region": "Cinderfall Pass",
+    "use": "Instant refining; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_bar_07"
+    }
+  },
+  {
+    "id": "leather_07",
+    "name": "Cave Bear Leather",
+    "family": "leather",
+    "tier": 7,
+    "required_skill": "crafting",
+    "required_level": 36,
+    "region": "Cinderfall Pass",
+    "use": "Instant tanning; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_leather_07"
+    }
+  },
+  {
+    "id": "cloth_07",
+    "name": "Cave Floss Cloth",
+    "family": "cloth",
+    "tier": 7,
+    "required_skill": "crafting",
+    "required_level": 36,
+    "region": "Cinderfall Pass",
+    "use": "Instant weaving; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_cloth_07"
+    }
+  },
+  {
+    "id": "food_07",
+    "name": "Lake Salmon Stew",
+    "family": "food",
+    "tier": 7,
+    "required_skill": "cooking",
+    "required_level": 36,
+    "region": "Cinderfall Pass",
+    "use": "Timed cooking; combat recovery food",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_food_07"
+    },
+    "base_action_seconds": 27,
+    "effect": {
+      "type": "restore_health",
+      "amount": 1200
+    }
+  },
+  {
+    "id": "potion_07",
+    "name": "Thornmoss Draught",
+    "family": "potion",
+    "tier": 7,
+    "required_skill": "alchemy",
+    "required_level": 36,
+    "region": "Cinderfall Pass",
+    "use": "Timed alchemy; temporary consumable",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_potion_07"
+    },
+    "base_action_seconds": 27,
+    "effect": {
+      "type": "gather_yield_bonus",
+      "percent": 2.4,
+      "duration_seconds": 1800,
+      "stacking": "highest_only_per_effect"
+    }
+  },
+  {
+    "id": "craft_practice_07",
+    "name": "Cobalt Practice Assembly",
+    "family": "craft_practice",
+    "tier": 7,
+    "required_skill": "crafting",
+    "required_level": 36,
+    "region": "Cinderfall Pass",
+    "use": "Instant preparation; consumed by idle crafting training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_craft_practice_07"
+    }
+  },
+  {
+    "id": "enhance_practice_07",
+    "name": "Thornmoss Practice Matrix",
+    "family": "enhance_practice",
+    "tier": 7,
+    "required_skill": "enhancing",
+    "required_level": 36,
+    "region": "Cinderfall Pass",
+    "use": "Instant preparation; consumed by idle enhancing training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_enhance_practice_07"
+    }
+  },
+  {
+    "id": "ore_08",
+    "name": "Nickel Ore",
+    "family": "ore",
+    "tier": 8,
+    "required_skill": "mining",
+    "required_level": 42,
+    "region": "Cinderfall Pass",
+    "use": "Gather at a mineral seam; bars and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "mining",
+      "level": 42
+    },
+    "base_action_seconds": 24,
+    "xp_per_action": 36,
+    "output_per_action": 1
+  },
+  {
+    "id": "wood_08",
+    "name": "Walnut Log",
+    "family": "wood",
+    "tier": 8,
+    "required_skill": "woodcutting",
+    "required_level": 42,
+    "region": "Cinderfall Pass",
+    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "woodcutting",
+      "level": 42
+    },
+    "base_action_seconds": 24,
+    "xp_per_action": 36,
+    "output_per_action": 1
+  },
+  {
+    "id": "herb_08",
+    "name": "Cinderfern",
+    "family": "herb",
+    "tier": 8,
+    "required_skill": "herbalism",
+    "required_level": 42,
+    "region": "Cinderfall Pass",
+    "use": "Gather at a herb patch; alchemy and enhancement practice",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 42
+    },
+    "base_action_seconds": 24,
+    "xp_per_action": 36,
+    "output_per_action": 1
+  },
+  {
+    "id": "fish_08",
+    "name": "Stone Catfish",
+    "family": "fish",
+    "tier": 8,
+    "required_skill": "fishing",
+    "required_level": 42,
+    "region": "Cinderfall Pass",
+    "use": "Catch at a fishing spot; food production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "fishing",
+      "level": 42
+    },
+    "base_action_seconds": 24,
+    "xp_per_action": 36,
+    "output_per_action": 1
+  },
+  {
+    "id": "gem_08",
+    "name": "Aquamarine",
+    "family": "gem",
+    "tier": 8,
+    "required_skill": "combat",
+    "required_level": 42,
+    "region": "Cinderfall Pass",
+    "use": "Boss material cache; jewellery and enhancement",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_08",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "hide_08",
+    "name": "Ash Jackal Hide",
+    "family": "hide",
+    "tier": 8,
+    "required_skill": "combat",
+    "required_level": 42,
+    "region": "Cinderfall Pass",
+    "use": "Boss material cache; leather production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_08",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "fibre_08",
+    "name": "Ashgrass",
+    "family": "fibre",
+    "tier": 8,
+    "required_skill": "herbalism",
+    "required_level": 42,
+    "region": "Cinderfall Pass",
+    "use": "Gather at a fibre patch; cloth production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 42
+    },
+    "base_action_seconds": 24,
+    "xp_per_action": 36,
+    "output_per_action": 1
+  },
+  {
+    "id": "bar_08",
+    "name": "Nickel Bar",
+    "family": "bar",
+    "tier": 8,
+    "required_skill": "crafting",
+    "required_level": 42,
+    "region": "Cinderfall Pass",
+    "use": "Instant refining; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_bar_08"
+    }
+  },
+  {
+    "id": "leather_08",
+    "name": "Ash Jackal Leather",
+    "family": "leather",
+    "tier": 8,
+    "required_skill": "crafting",
+    "required_level": 42,
+    "region": "Cinderfall Pass",
+    "use": "Instant tanning; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_leather_08"
+    }
+  },
+  {
+    "id": "cloth_08",
+    "name": "Ashgrass Cloth",
+    "family": "cloth",
+    "tier": 8,
+    "required_skill": "crafting",
+    "required_level": 42,
+    "region": "Cinderfall Pass",
+    "use": "Instant weaving; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_cloth_08"
+    }
+  },
+  {
+    "id": "food_08",
+    "name": "Stone Catfish Pie",
+    "family": "food",
+    "tier": 8,
+    "required_skill": "cooking",
+    "required_level": 42,
+    "region": "Cinderfall Pass",
+    "use": "Timed cooking; combat recovery food",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_food_08"
+    },
+    "base_action_seconds": 29,
+    "effect": {
+      "type": "restore_health",
+      "amount": 1350
+    }
+  },
+  {
+    "id": "potion_08",
+    "name": "Cinderfern Essence",
+    "family": "potion",
+    "tier": 8,
+    "required_skill": "alchemy",
+    "required_level": 42,
+    "region": "Cinderfall Pass",
+    "use": "Timed alchemy; temporary consumable",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_potion_08"
+    },
+    "base_action_seconds": 29,
+    "effect": {
+      "type": "healing_bonus",
+      "percent": 2.6,
+      "duration_seconds": 1800,
+      "stacking": "highest_only_per_effect"
+    }
+  },
+  {
+    "id": "craft_practice_08",
+    "name": "Nickel Practice Assembly",
+    "family": "craft_practice",
+    "tier": 8,
+    "required_skill": "crafting",
+    "required_level": 42,
+    "region": "Cinderfall Pass",
+    "use": "Instant preparation; consumed by idle crafting training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_craft_practice_08"
+    }
+  },
+  {
+    "id": "enhance_practice_08",
+    "name": "Cinderfern Practice Matrix",
+    "family": "enhance_practice",
+    "tier": 8,
+    "required_skill": "enhancing",
+    "required_level": 42,
+    "region": "Cinderfall Pass",
+    "use": "Instant preparation; consumed by idle enhancing training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_enhance_practice_08"
+    }
+  },
+  {
+    "id": "ore_09",
+    "name": "Chromite Ore",
+    "family": "ore",
+    "tier": 9,
+    "required_skill": "mining",
+    "required_level": 48,
+    "region": "Azure Basin",
+    "use": "Gather at a mineral seam; bars and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "mining",
+      "level": 48
+    },
+    "base_action_seconds": 26,
+    "xp_per_action": 40,
+    "output_per_action": 1
+  },
+  {
+    "id": "wood_09",
+    "name": "Yew Log",
+    "family": "wood",
+    "tier": 9,
+    "required_skill": "woodcutting",
+    "required_level": 48,
+    "region": "Azure Basin",
+    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "woodcutting",
+      "level": 48
+    },
+    "base_action_seconds": 26,
+    "xp_per_action": 40,
+    "output_per_action": 1
+  },
+  {
+    "id": "herb_09",
+    "name": "Bluecap",
+    "family": "herb",
+    "tier": 9,
+    "required_skill": "herbalism",
+    "required_level": 48,
+    "region": "Azure Basin",
+    "use": "Gather at a herb patch; alchemy and enhancement practice",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 48
+    },
+    "base_action_seconds": 26,
+    "xp_per_action": 40,
+    "output_per_action": 1
+  },
+  {
+    "id": "fish_09",
+    "name": "Bluegill Bream",
+    "family": "fish",
+    "tier": 9,
+    "required_skill": "fishing",
+    "required_level": 48,
+    "region": "Azure Basin",
+    "use": "Catch at a fishing spot; food production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "fishing",
+      "level": 48
+    },
+    "base_action_seconds": 26,
+    "xp_per_action": 40,
+    "output_per_action": 1
+  },
+  {
+    "id": "gem_09",
+    "name": "Sapphire",
+    "family": "gem",
+    "tier": 9,
+    "required_skill": "combat",
+    "required_level": 48,
+    "region": "Azure Basin",
+    "use": "Boss material cache; jewellery and enhancement",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_09",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "hide_09",
+    "name": "Lake Drake Hide",
+    "family": "hide",
+    "tier": 9,
+    "required_skill": "combat",
+    "required_level": 48,
+    "region": "Azure Basin",
+    "use": "Boss material cache; leather production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_09",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "fibre_09",
+    "name": "Blue Linen",
+    "family": "fibre",
+    "tier": 9,
+    "required_skill": "herbalism",
+    "required_level": 48,
+    "region": "Azure Basin",
+    "use": "Gather at a fibre patch; cloth production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 48
+    },
+    "base_action_seconds": 26,
+    "xp_per_action": 40,
+    "output_per_action": 1
+  },
+  {
+    "id": "bar_09",
+    "name": "Chromite Bar",
+    "family": "bar",
+    "tier": 9,
+    "required_skill": "crafting",
+    "required_level": 48,
+    "region": "Azure Basin",
+    "use": "Instant refining; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_bar_09"
+    }
+  },
+  {
+    "id": "leather_09",
+    "name": "Lake Drake Leather",
+    "family": "leather",
+    "tier": 9,
+    "required_skill": "crafting",
+    "required_level": 48,
+    "region": "Azure Basin",
+    "use": "Instant tanning; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_leather_09"
+    }
+  },
+  {
+    "id": "cloth_09",
+    "name": "Blue Linen Cloth",
+    "family": "cloth",
+    "tier": 9,
+    "required_skill": "crafting",
+    "required_level": 48,
+    "region": "Azure Basin",
+    "use": "Instant weaving; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_cloth_09"
+    }
+  },
+  {
+    "id": "food_09",
+    "name": "Bluegill Bream Broth",
+    "family": "food",
+    "tier": 9,
+    "required_skill": "cooking",
+    "required_level": 48,
+    "region": "Azure Basin",
+    "use": "Timed cooking; combat recovery food",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_food_09"
+    },
+    "base_action_seconds": 31,
+    "effect": {
+      "type": "restore_health",
+      "amount": 1500
+    }
+  },
+  {
+    "id": "potion_09",
+    "name": "Bluecap Tonic",
+    "family": "potion",
+    "tier": 9,
+    "required_skill": "alchemy",
+    "required_level": 48,
+    "region": "Azure Basin",
+    "use": "Timed alchemy; temporary consumable",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_potion_09"
+    },
+    "base_action_seconds": 31,
+    "effect": {
+      "type": "attack_bonus",
+      "percent": 2.8,
+      "duration_seconds": 1800,
+      "stacking": "highest_only_per_effect"
+    }
+  },
+  {
+    "id": "craft_practice_09",
+    "name": "Chromite Practice Assembly",
+    "family": "craft_practice",
+    "tier": 9,
+    "required_skill": "crafting",
+    "required_level": 48,
+    "region": "Azure Basin",
+    "use": "Instant preparation; consumed by idle crafting training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_craft_practice_09"
+    }
+  },
+  {
+    "id": "enhance_practice_09",
+    "name": "Bluecap Practice Matrix",
+    "family": "enhance_practice",
+    "tier": 9,
+    "required_skill": "enhancing",
+    "required_level": 48,
+    "region": "Azure Basin",
+    "use": "Instant preparation; consumed by idle enhancing training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_enhance_practice_09"
+    }
+  },
+  {
+    "id": "ore_10",
+    "name": "Titanium Ore",
+    "family": "ore",
+    "tier": 10,
+    "required_skill": "mining",
+    "required_level": 54,
+    "region": "Azure Basin",
+    "use": "Gather at a mineral seam; bars and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "mining",
+      "level": 54
+    },
+    "base_action_seconds": 28,
+    "xp_per_action": 44,
+    "output_per_action": 1
+  },
+  {
+    "id": "wood_10",
+    "name": "Ironwood Log",
+    "family": "wood",
+    "tier": 10,
+    "required_skill": "woodcutting",
+    "required_level": 54,
+    "region": "Azure Basin",
+    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "woodcutting",
+      "level": 54
+    },
+    "base_action_seconds": 28,
+    "xp_per_action": 44,
+    "output_per_action": 1
+  },
+  {
+    "id": "herb_10",
+    "name": "Silvernettle",
+    "family": "herb",
+    "tier": 10,
+    "required_skill": "herbalism",
+    "required_level": 54,
+    "region": "Azure Basin",
+    "use": "Gather at a herb patch; alchemy and enhancement practice",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 54
+    },
+    "base_action_seconds": 28,
+    "xp_per_action": 44,
+    "output_per_action": 1
+  },
+  {
+    "id": "fish_10",
+    "name": "Ironjaw Pike",
+    "family": "fish",
+    "tier": 10,
+    "required_skill": "fishing",
+    "required_level": 54,
+    "region": "Azure Basin",
+    "use": "Catch at a fishing spot; food production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "fishing",
+      "level": 54
+    },
+    "base_action_seconds": 28,
+    "xp_per_action": 44,
+    "output_per_action": 1
+  },
+  {
+    "id": "gem_10",
+    "name": "Ruby",
+    "family": "gem",
+    "tier": 10,
+    "required_skill": "combat",
+    "required_level": 54,
+    "region": "Azure Basin",
+    "use": "Boss material cache; jewellery and enhancement",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_10",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "hide_10",
+    "name": "Ironhide Bison Hide",
+    "family": "hide",
+    "tier": 10,
+    "required_skill": "combat",
+    "required_level": 54,
+    "region": "Azure Basin",
+    "use": "Boss material cache; leather production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_10",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "fibre_10",
+    "name": "Ironvine",
+    "family": "fibre",
+    "tier": 10,
+    "required_skill": "herbalism",
+    "required_level": 54,
+    "region": "Azure Basin",
+    "use": "Gather at a fibre patch; cloth production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 54
+    },
+    "base_action_seconds": 28,
+    "xp_per_action": 44,
+    "output_per_action": 1
+  },
+  {
+    "id": "bar_10",
+    "name": "Titanium Bar",
+    "family": "bar",
+    "tier": 10,
+    "required_skill": "crafting",
+    "required_level": 54,
+    "region": "Azure Basin",
+    "use": "Instant refining; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_bar_10"
+    }
+  },
+  {
+    "id": "leather_10",
+    "name": "Ironhide Bison Leather",
+    "family": "leather",
+    "tier": 10,
+    "required_skill": "crafting",
+    "required_level": 54,
+    "region": "Azure Basin",
+    "use": "Instant tanning; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_leather_10"
+    }
+  },
+  {
+    "id": "cloth_10",
+    "name": "Ironvine Cloth",
+    "family": "cloth",
+    "tier": 10,
+    "required_skill": "crafting",
+    "required_level": 54,
+    "region": "Azure Basin",
+    "use": "Instant weaving; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_cloth_10"
+    }
+  },
+  {
+    "id": "food_10",
+    "name": "Ironjaw Pike Skewers",
+    "family": "food",
+    "tier": 10,
+    "required_skill": "cooking",
+    "required_level": 54,
+    "region": "Azure Basin",
+    "use": "Timed cooking; combat recovery food",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_food_10"
+    },
+    "base_action_seconds": 33,
+    "effect": {
+      "type": "restore_health",
+      "amount": 1650
+    }
+  },
+  {
+    "id": "potion_10",
+    "name": "Silvernettle Elixir",
+    "family": "potion",
+    "tier": 10,
+    "required_skill": "alchemy",
+    "required_level": 54,
+    "region": "Azure Basin",
+    "use": "Timed alchemy; temporary consumable",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_potion_10"
+    },
+    "base_action_seconds": 33,
+    "effect": {
+      "type": "defence_bonus",
+      "percent": 3.0,
+      "duration_seconds": 1800,
+      "stacking": "highest_only_per_effect"
+    }
+  },
+  {
+    "id": "craft_practice_10",
+    "name": "Titanium Practice Assembly",
+    "family": "craft_practice",
+    "tier": 10,
+    "required_skill": "crafting",
+    "required_level": 54,
+    "region": "Azure Basin",
+    "use": "Instant preparation; consumed by idle crafting training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_craft_practice_10"
+    }
+  },
+  {
+    "id": "enhance_practice_10",
+    "name": "Silvernettle Practice Matrix",
+    "family": "enhance_practice",
+    "tier": 10,
+    "required_skill": "enhancing",
+    "required_level": 54,
+    "region": "Azure Basin",
+    "use": "Instant preparation; consumed by idle enhancing training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_enhance_practice_10"
+    }
+  },
+  {
+    "id": "ore_11",
+    "name": "Mithril Ore",
+    "family": "ore",
+    "tier": 11,
+    "required_skill": "mining",
+    "required_level": 60,
+    "region": "Amberfen",
+    "use": "Gather at a mineral seam; bars and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "mining",
+      "level": 60
+    },
+    "base_action_seconds": 30,
+    "xp_per_action": 48,
+    "output_per_action": 1
+  },
+  {
+    "id": "wood_11",
+    "name": "Amberwood Log",
+    "family": "wood",
+    "tier": 11,
+    "required_skill": "woodcutting",
+    "required_level": 60,
+    "region": "Amberfen",
+    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "woodcutting",
+      "level": 60
+    },
+    "base_action_seconds": 30,
+    "xp_per_action": 48,
+    "output_per_action": 1
+  },
+  {
+    "id": "herb_11",
+    "name": "Amberlotus",
+    "family": "herb",
+    "tier": 11,
+    "required_skill": "herbalism",
+    "required_level": 60,
+    "region": "Amberfen",
+    "use": "Gather at a herb patch; alchemy and enhancement practice",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 60
+    },
+    "base_action_seconds": 30,
+    "xp_per_action": 48,
+    "output_per_action": 1
+  },
+  {
+    "id": "fish_11",
+    "name": "Amber Koi",
+    "family": "fish",
+    "tier": 11,
+    "required_skill": "fishing",
+    "required_level": 60,
+    "region": "Amberfen",
+    "use": "Catch at a fishing spot; food production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "fishing",
+      "level": 60
+    },
+    "base_action_seconds": 30,
+    "xp_per_action": 48,
+    "output_per_action": 1
+  },
+  {
+    "id": "gem_11",
+    "name": "Amber",
+    "family": "gem",
+    "tier": 11,
+    "required_skill": "combat",
+    "required_level": 60,
+    "region": "Amberfen",
+    "use": "Boss material cache; jewellery and enhancement",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_11",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "hide_11",
+    "name": "Amber Manticore Hide",
+    "family": "hide",
+    "tier": 11,
+    "required_skill": "combat",
+    "required_level": 60,
+    "region": "Amberfen",
+    "use": "Boss material cache; leather production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_11",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "fibre_11",
+    "name": "Amber Silk",
+    "family": "fibre",
+    "tier": 11,
+    "required_skill": "herbalism",
+    "required_level": 60,
+    "region": "Amberfen",
+    "use": "Gather at a fibre patch; cloth production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 60
+    },
+    "base_action_seconds": 30,
+    "xp_per_action": 48,
+    "output_per_action": 1
+  },
+  {
+    "id": "bar_11",
+    "name": "Mithril Bar",
+    "family": "bar",
+    "tier": 11,
+    "required_skill": "crafting",
+    "required_level": 60,
+    "region": "Amberfen",
+    "use": "Instant refining; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_bar_11"
+    }
+  },
+  {
+    "id": "leather_11",
+    "name": "Amber Manticore Leather",
+    "family": "leather",
+    "tier": 11,
+    "required_skill": "crafting",
+    "required_level": 60,
+    "region": "Amberfen",
+    "use": "Instant tanning; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_leather_11"
+    }
+  },
+  {
+    "id": "cloth_11",
+    "name": "Amber Silk Cloth",
+    "family": "cloth",
+    "tier": 11,
+    "required_skill": "crafting",
+    "required_level": 60,
+    "region": "Amberfen",
+    "use": "Instant weaving; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_cloth_11"
+    }
+  },
+  {
+    "id": "food_11",
+    "name": "Amber Koi Stew",
+    "family": "food",
+    "tier": 11,
+    "required_skill": "cooking",
+    "required_level": 60,
+    "region": "Amberfen",
+    "use": "Timed cooking; combat recovery food",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_food_11"
+    },
+    "base_action_seconds": 35,
+    "effect": {
+      "type": "restore_health",
+      "amount": 1800
+    }
+  },
+  {
+    "id": "potion_11",
+    "name": "Amberlotus Draught",
+    "family": "potion",
+    "tier": 11,
+    "required_skill": "alchemy",
+    "required_level": 60,
+    "region": "Amberfen",
+    "use": "Timed alchemy; temporary consumable",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_potion_11"
+    },
+    "base_action_seconds": 35,
+    "effect": {
+      "type": "gather_yield_bonus",
+      "percent": 3.2,
+      "duration_seconds": 1800,
+      "stacking": "highest_only_per_effect"
+    }
+  },
+  {
+    "id": "craft_practice_11",
+    "name": "Mithril Practice Assembly",
+    "family": "craft_practice",
+    "tier": 11,
+    "required_skill": "crafting",
+    "required_level": 60,
+    "region": "Amberfen",
+    "use": "Instant preparation; consumed by idle crafting training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_craft_practice_11"
+    }
+  },
+  {
+    "id": "enhance_practice_11",
+    "name": "Amberlotus Practice Matrix",
+    "family": "enhance_practice",
+    "tier": 11,
+    "required_skill": "enhancing",
+    "required_level": 60,
+    "region": "Amberfen",
+    "use": "Instant preparation; consumed by idle enhancing training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_enhance_practice_11"
+    }
+  },
+  {
+    "id": "ore_12",
+    "name": "Adamant Ore",
+    "family": "ore",
+    "tier": 12,
+    "required_skill": "mining",
+    "required_level": 66,
+    "region": "Amberfen",
+    "use": "Gather at a mineral seam; bars and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "mining",
+      "level": 66
+    },
+    "base_action_seconds": 32,
+    "xp_per_action": 52,
+    "output_per_action": 1
+  },
+  {
+    "id": "wood_12",
+    "name": "Witchhazel Log",
+    "family": "wood",
+    "tier": 12,
+    "required_skill": "woodcutting",
+    "required_level": 66,
+    "region": "Amberfen",
+    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "woodcutting",
+      "level": 66
+    },
+    "base_action_seconds": 32,
+    "xp_per_action": 52,
+    "output_per_action": 1
+  },
+  {
+    "id": "herb_12",
+    "name": "Witchbloom",
+    "family": "herb",
+    "tier": 12,
+    "required_skill": "herbalism",
+    "required_level": 66,
+    "region": "Amberfen",
+    "use": "Gather at a herb patch; alchemy and enhancement practice",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 66
+    },
+    "base_action_seconds": 32,
+    "xp_per_action": 52,
+    "output_per_action": 1
+  },
+  {
+    "id": "fish_12",
+    "name": "Witchwater Loach",
+    "family": "fish",
+    "tier": 12,
+    "required_skill": "fishing",
+    "required_level": 66,
+    "region": "Amberfen",
+    "use": "Catch at a fishing spot; food production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "fishing",
+      "level": 66
+    },
+    "base_action_seconds": 32,
+    "xp_per_action": 52,
+    "output_per_action": 1
+  },
+  {
+    "id": "gem_12",
+    "name": "Opal",
+    "family": "gem",
+    "tier": 12,
+    "required_skill": "combat",
+    "required_level": 66,
+    "region": "Amberfen",
+    "use": "Boss material cache; jewellery and enhancement",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_12",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "hide_12",
+    "name": "Hex Panther Hide",
+    "family": "hide",
+    "tier": 12,
+    "required_skill": "combat",
+    "required_level": 66,
+    "region": "Amberfen",
+    "use": "Boss material cache; leather production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_12",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "fibre_12",
+    "name": "Witch Thread",
+    "family": "fibre",
+    "tier": 12,
+    "required_skill": "herbalism",
+    "required_level": 66,
+    "region": "Amberfen",
+    "use": "Gather at a fibre patch; cloth production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 66
+    },
+    "base_action_seconds": 32,
+    "xp_per_action": 52,
+    "output_per_action": 1
+  },
+  {
+    "id": "bar_12",
+    "name": "Adamant Bar",
+    "family": "bar",
+    "tier": 12,
+    "required_skill": "crafting",
+    "required_level": 66,
+    "region": "Amberfen",
+    "use": "Instant refining; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_bar_12"
+    }
+  },
+  {
+    "id": "leather_12",
+    "name": "Hex Panther Leather",
+    "family": "leather",
+    "tier": 12,
+    "required_skill": "crafting",
+    "required_level": 66,
+    "region": "Amberfen",
+    "use": "Instant tanning; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_leather_12"
+    }
+  },
+  {
+    "id": "cloth_12",
+    "name": "Witch Thread Cloth",
+    "family": "cloth",
+    "tier": 12,
+    "required_skill": "crafting",
+    "required_level": 66,
+    "region": "Amberfen",
+    "use": "Instant weaving; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_cloth_12"
+    }
+  },
+  {
+    "id": "food_12",
+    "name": "Witchwater Loach Pie",
+    "family": "food",
+    "tier": 12,
+    "required_skill": "cooking",
+    "required_level": 66,
+    "region": "Amberfen",
+    "use": "Timed cooking; combat recovery food",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_food_12"
+    },
+    "base_action_seconds": 37,
+    "effect": {
+      "type": "restore_health",
+      "amount": 1950
+    }
+  },
+  {
+    "id": "potion_12",
+    "name": "Witchbloom Essence",
+    "family": "potion",
+    "tier": 12,
+    "required_skill": "alchemy",
+    "required_level": 66,
+    "region": "Amberfen",
+    "use": "Timed alchemy; temporary consumable",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_potion_12"
+    },
+    "base_action_seconds": 37,
+    "effect": {
+      "type": "healing_bonus",
+      "percent": 3.4,
+      "duration_seconds": 1800,
+      "stacking": "highest_only_per_effect"
+    }
+  },
+  {
+    "id": "craft_practice_12",
+    "name": "Adamant Practice Assembly",
+    "family": "craft_practice",
+    "tier": 12,
+    "required_skill": "crafting",
+    "required_level": 66,
+    "region": "Amberfen",
+    "use": "Instant preparation; consumed by idle crafting training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_craft_practice_12"
+    }
+  },
+  {
+    "id": "enhance_practice_12",
+    "name": "Witchbloom Practice Matrix",
+    "family": "enhance_practice",
+    "tier": 12,
+    "required_skill": "enhancing",
+    "required_level": 66,
+    "region": "Amberfen",
+    "use": "Instant preparation; consumed by idle enhancing training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_enhance_practice_12"
+    }
+  },
+  {
+    "id": "ore_13",
+    "name": "Orichalcum Ore",
+    "family": "ore",
+    "tier": 13,
+    "required_skill": "mining",
+    "required_level": 72,
+    "region": "Whispering Vale",
+    "use": "Gather at a mineral seam; bars and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "mining",
+      "level": 72
+    },
+    "base_action_seconds": 34,
+    "xp_per_action": 56,
+    "output_per_action": 1
+  },
+  {
+    "id": "wood_13",
+    "name": "Silverbark Log",
+    "family": "wood",
+    "tier": 13,
+    "required_skill": "woodcutting",
+    "required_level": 72,
+    "region": "Whispering Vale",
+    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "woodcutting",
+      "level": 72
+    },
+    "base_action_seconds": 34,
+    "xp_per_action": 56,
+    "output_per_action": 1
+  },
+  {
+    "id": "herb_13",
+    "name": "Spiritreed",
+    "family": "herb",
+    "tier": 13,
+    "required_skill": "herbalism",
+    "required_level": 72,
+    "region": "Whispering Vale",
+    "use": "Gather at a herb patch; alchemy and enhancement practice",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 72
+    },
+    "base_action_seconds": 34,
+    "xp_per_action": 56,
+    "output_per_action": 1
+  },
+  {
+    "id": "fish_13",
+    "name": "Ghostfin",
+    "family": "fish",
+    "tier": 13,
+    "required_skill": "fishing",
+    "required_level": 72,
+    "region": "Whispering Vale",
+    "use": "Catch at a fishing spot; food production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "fishing",
+      "level": 72
+    },
+    "base_action_seconds": 34,
+    "xp_per_action": 56,
+    "output_per_action": 1
+  },
+  {
+    "id": "gem_13",
+    "name": "Spirit Pearl",
+    "family": "gem",
+    "tier": 13,
+    "required_skill": "combat",
+    "required_level": 72,
+    "region": "Whispering Vale",
+    "use": "Boss material cache; jewellery and enhancement",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_13",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "hide_13",
+    "name": "Spirit Elk Hide",
+    "family": "hide",
+    "tier": 13,
+    "required_skill": "combat",
+    "required_level": 72,
+    "region": "Whispering Vale",
+    "use": "Boss material cache; leather production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_13",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "fibre_13",
+    "name": "Spirit Cotton",
+    "family": "fibre",
+    "tier": 13,
+    "required_skill": "herbalism",
+    "required_level": 72,
+    "region": "Whispering Vale",
+    "use": "Gather at a fibre patch; cloth production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 72
+    },
+    "base_action_seconds": 34,
+    "xp_per_action": 56,
+    "output_per_action": 1
+  },
+  {
+    "id": "bar_13",
+    "name": "Orichalcum Bar",
+    "family": "bar",
+    "tier": 13,
+    "required_skill": "crafting",
+    "required_level": 72,
+    "region": "Whispering Vale",
+    "use": "Instant refining; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_bar_13"
+    }
+  },
+  {
+    "id": "leather_13",
+    "name": "Spirit Elk Leather",
+    "family": "leather",
+    "tier": 13,
+    "required_skill": "crafting",
+    "required_level": 72,
+    "region": "Whispering Vale",
+    "use": "Instant tanning; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_leather_13"
+    }
+  },
+  {
+    "id": "cloth_13",
+    "name": "Spirit Cotton Cloth",
+    "family": "cloth",
+    "tier": 13,
+    "required_skill": "crafting",
+    "required_level": 72,
+    "region": "Whispering Vale",
+    "use": "Instant weaving; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_cloth_13"
+    }
+  },
+  {
+    "id": "food_13",
+    "name": "Ghostfin Broth",
+    "family": "food",
+    "tier": 13,
+    "required_skill": "cooking",
+    "required_level": 72,
+    "region": "Whispering Vale",
+    "use": "Timed cooking; combat recovery food",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_food_13"
+    },
+    "base_action_seconds": 39,
+    "effect": {
+      "type": "restore_health",
+      "amount": 2100
+    }
+  },
+  {
+    "id": "potion_13",
+    "name": "Spiritreed Tonic",
+    "family": "potion",
+    "tier": 13,
+    "required_skill": "alchemy",
+    "required_level": 72,
+    "region": "Whispering Vale",
+    "use": "Timed alchemy; temporary consumable",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_potion_13"
+    },
+    "base_action_seconds": 39,
+    "effect": {
+      "type": "attack_bonus",
+      "percent": 3.6,
+      "duration_seconds": 1800,
+      "stacking": "highest_only_per_effect"
+    }
+  },
+  {
+    "id": "craft_practice_13",
+    "name": "Orichalcum Practice Assembly",
+    "family": "craft_practice",
+    "tier": 13,
+    "required_skill": "crafting",
+    "required_level": 72,
+    "region": "Whispering Vale",
+    "use": "Instant preparation; consumed by idle crafting training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_craft_practice_13"
+    }
+  },
+  {
+    "id": "enhance_practice_13",
+    "name": "Spiritreed Practice Matrix",
+    "family": "enhance_practice",
+    "tier": 13,
+    "required_skill": "enhancing",
+    "required_level": 72,
+    "region": "Whispering Vale",
+    "use": "Instant preparation; consumed by idle enhancing training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_enhance_practice_13"
+    }
+  },
+  {
+    "id": "ore_14",
+    "name": "Froststeel Ore",
+    "family": "ore",
+    "tier": 14,
+    "required_skill": "mining",
+    "required_level": 78,
+    "region": "Whispering Vale",
+    "use": "Gather at a mineral seam; bars and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "mining",
+      "level": 78
+    },
+    "base_action_seconds": 36,
+    "xp_per_action": 60,
+    "output_per_action": 1
+  },
+  {
+    "id": "wood_14",
+    "name": "Frostpine Log",
+    "family": "wood",
+    "tier": 14,
+    "required_skill": "woodcutting",
+    "required_level": 78,
+    "region": "Whispering Vale",
+    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "woodcutting",
+      "level": 78
+    },
+    "base_action_seconds": 36,
+    "xp_per_action": 60,
+    "output_per_action": 1
+  },
+  {
+    "id": "herb_14",
+    "name": "Frostlily",
+    "family": "herb",
+    "tier": 14,
+    "required_skill": "herbalism",
+    "required_level": 78,
+    "region": "Whispering Vale",
+    "use": "Gather at a herb patch; alchemy and enhancement practice",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 78
+    },
+    "base_action_seconds": 36,
+    "xp_per_action": 60,
+    "output_per_action": 1
+  },
+  {
+    "id": "fish_14",
+    "name": "Frost Char",
+    "family": "fish",
+    "tier": 14,
+    "required_skill": "fishing",
+    "required_level": 78,
+    "region": "Whispering Vale",
+    "use": "Catch at a fishing spot; food production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "fishing",
+      "level": 78
+    },
+    "base_action_seconds": 36,
+    "xp_per_action": 60,
+    "output_per_action": 1
+  },
+  {
+    "id": "gem_14",
+    "name": "Frost Diamond",
+    "family": "gem",
+    "tier": 14,
+    "required_skill": "combat",
+    "required_level": 78,
+    "region": "Whispering Vale",
+    "use": "Boss material cache; jewellery and enhancement",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_14",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "hide_14",
+    "name": "Frost Wyvern Hide",
+    "family": "hide",
+    "tier": 14,
+    "required_skill": "combat",
+    "required_level": 78,
+    "region": "Whispering Vale",
+    "use": "Boss material cache; leather production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_14",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "fibre_14",
+    "name": "Frost Flax",
+    "family": "fibre",
+    "tier": 14,
+    "required_skill": "herbalism",
+    "required_level": 78,
+    "region": "Whispering Vale",
+    "use": "Gather at a fibre patch; cloth production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 78
+    },
+    "base_action_seconds": 36,
+    "xp_per_action": 60,
+    "output_per_action": 1
+  },
+  {
+    "id": "bar_14",
+    "name": "Froststeel Bar",
+    "family": "bar",
+    "tier": 14,
+    "required_skill": "crafting",
+    "required_level": 78,
+    "region": "Whispering Vale",
+    "use": "Instant refining; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_bar_14"
+    }
+  },
+  {
+    "id": "leather_14",
+    "name": "Frost Wyvern Leather",
+    "family": "leather",
+    "tier": 14,
+    "required_skill": "crafting",
+    "required_level": 78,
+    "region": "Whispering Vale",
+    "use": "Instant tanning; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_leather_14"
+    }
+  },
+  {
+    "id": "cloth_14",
+    "name": "Frost Flax Cloth",
+    "family": "cloth",
+    "tier": 14,
+    "required_skill": "crafting",
+    "required_level": 78,
+    "region": "Whispering Vale",
+    "use": "Instant weaving; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_cloth_14"
+    }
+  },
+  {
+    "id": "food_14",
+    "name": "Frost Char Skewers",
+    "family": "food",
+    "tier": 14,
+    "required_skill": "cooking",
+    "required_level": 78,
+    "region": "Whispering Vale",
+    "use": "Timed cooking; combat recovery food",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_food_14"
+    },
+    "base_action_seconds": 41,
+    "effect": {
+      "type": "restore_health",
+      "amount": 2250
+    }
+  },
+  {
+    "id": "potion_14",
+    "name": "Frostlily Elixir",
+    "family": "potion",
+    "tier": 14,
+    "required_skill": "alchemy",
+    "required_level": 78,
+    "region": "Whispering Vale",
+    "use": "Timed alchemy; temporary consumable",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_potion_14"
+    },
+    "base_action_seconds": 41,
+    "effect": {
+      "type": "defence_bonus",
+      "percent": 3.8,
+      "duration_seconds": 1800,
+      "stacking": "highest_only_per_effect"
+    }
+  },
+  {
+    "id": "craft_practice_14",
+    "name": "Froststeel Practice Assembly",
+    "family": "craft_practice",
+    "tier": 14,
+    "required_skill": "crafting",
+    "required_level": 78,
+    "region": "Whispering Vale",
+    "use": "Instant preparation; consumed by idle crafting training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_craft_practice_14"
+    }
+  },
+  {
+    "id": "enhance_practice_14",
+    "name": "Frostlily Practice Matrix",
+    "family": "enhance_practice",
+    "tier": 14,
+    "required_skill": "enhancing",
+    "required_level": 78,
+    "region": "Whispering Vale",
+    "use": "Instant preparation; consumed by idle enhancing training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_enhance_practice_14"
+    }
+  },
+  {
+    "id": "ore_15",
+    "name": "Embersteel Ore",
+    "family": "ore",
+    "tier": 15,
+    "required_skill": "mining",
+    "required_level": 84,
+    "region": "Frostfire March",
+    "use": "Gather at a mineral seam; bars and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "mining",
+      "level": 84
+    },
+    "base_action_seconds": 38,
+    "xp_per_action": 64,
+    "output_per_action": 1
+  },
+  {
+    "id": "wood_15",
+    "name": "Emberash Log",
+    "family": "wood",
+    "tier": 15,
+    "required_skill": "woodcutting",
+    "required_level": 84,
+    "region": "Frostfire March",
+    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "woodcutting",
+      "level": 84
+    },
+    "base_action_seconds": 38,
+    "xp_per_action": 64,
+    "output_per_action": 1
+  },
+  {
+    "id": "herb_15",
+    "name": "Emberthorn",
+    "family": "herb",
+    "tier": 15,
+    "required_skill": "herbalism",
+    "required_level": 84,
+    "region": "Frostfire March",
+    "use": "Gather at a herb patch; alchemy and enhancement practice",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 84
+    },
+    "base_action_seconds": 38,
+    "xp_per_action": 64,
+    "output_per_action": 1
+  },
+  {
+    "id": "fish_15",
+    "name": "Ember Snapper",
+    "family": "fish",
+    "tier": 15,
+    "required_skill": "fishing",
+    "required_level": 84,
+    "region": "Frostfire March",
+    "use": "Catch at a fishing spot; food production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "fishing",
+      "level": 84
+    },
+    "base_action_seconds": 38,
+    "xp_per_action": 64,
+    "output_per_action": 1
+  },
+  {
+    "id": "gem_15",
+    "name": "Ember Topaz",
+    "family": "gem",
+    "tier": 15,
+    "required_skill": "combat",
+    "required_level": 84,
+    "region": "Frostfire March",
+    "use": "Boss material cache; jewellery and enhancement",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_15",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "hide_15",
+    "name": "Ember Salamander Hide",
+    "family": "hide",
+    "tier": 15,
+    "required_skill": "combat",
+    "required_level": 84,
+    "region": "Frostfire March",
+    "use": "Boss material cache; leather production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_15",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "fibre_15",
+    "name": "Ember Silk",
+    "family": "fibre",
+    "tier": 15,
+    "required_skill": "herbalism",
+    "required_level": 84,
+    "region": "Frostfire March",
+    "use": "Gather at a fibre patch; cloth production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 84
+    },
+    "base_action_seconds": 38,
+    "xp_per_action": 64,
+    "output_per_action": 1
+  },
+  {
+    "id": "bar_15",
+    "name": "Embersteel Bar",
+    "family": "bar",
+    "tier": 15,
+    "required_skill": "crafting",
+    "required_level": 84,
+    "region": "Frostfire March",
+    "use": "Instant refining; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_bar_15"
+    }
+  },
+  {
+    "id": "leather_15",
+    "name": "Ember Salamander Leather",
+    "family": "leather",
+    "tier": 15,
+    "required_skill": "crafting",
+    "required_level": 84,
+    "region": "Frostfire March",
+    "use": "Instant tanning; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_leather_15"
+    }
+  },
+  {
+    "id": "cloth_15",
+    "name": "Ember Silk Cloth",
+    "family": "cloth",
+    "tier": 15,
+    "required_skill": "crafting",
+    "required_level": 84,
+    "region": "Frostfire March",
+    "use": "Instant weaving; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_cloth_15"
+    }
+  },
+  {
+    "id": "food_15",
+    "name": "Ember Snapper Stew",
+    "family": "food",
+    "tier": 15,
+    "required_skill": "cooking",
+    "required_level": 84,
+    "region": "Frostfire March",
+    "use": "Timed cooking; combat recovery food",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_food_15"
+    },
+    "base_action_seconds": 43,
+    "effect": {
+      "type": "restore_health",
+      "amount": 2400
+    }
+  },
+  {
+    "id": "potion_15",
+    "name": "Emberthorn Draught",
+    "family": "potion",
+    "tier": 15,
+    "required_skill": "alchemy",
+    "required_level": 84,
+    "region": "Frostfire March",
+    "use": "Timed alchemy; temporary consumable",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_potion_15"
+    },
+    "base_action_seconds": 43,
+    "effect": {
+      "type": "gather_yield_bonus",
+      "percent": 4.0,
+      "duration_seconds": 1800,
+      "stacking": "highest_only_per_effect"
+    }
+  },
+  {
+    "id": "craft_practice_15",
+    "name": "Embersteel Practice Assembly",
+    "family": "craft_practice",
+    "tier": 15,
+    "required_skill": "crafting",
+    "required_level": 84,
+    "region": "Frostfire March",
+    "use": "Instant preparation; consumed by idle crafting training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_craft_practice_15"
+    }
+  },
+  {
+    "id": "enhance_practice_15",
+    "name": "Emberthorn Practice Matrix",
+    "family": "enhance_practice",
+    "tier": 15,
+    "required_skill": "enhancing",
+    "required_level": 84,
+    "region": "Frostfire March",
+    "use": "Instant preparation; consumed by idle enhancing training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_enhance_practice_15"
+    }
+  },
+  {
+    "id": "ore_16",
+    "name": "Stormsilver Ore",
+    "family": "ore",
+    "tier": 16,
+    "required_skill": "mining",
+    "required_level": 90,
+    "region": "Frostfire March",
+    "use": "Gather at a mineral seam; bars and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "mining",
+      "level": 90
+    },
+    "base_action_seconds": 40,
+    "xp_per_action": 68,
+    "output_per_action": 1
+  },
+  {
+    "id": "wood_16",
+    "name": "Stormcedar Log",
+    "family": "wood",
+    "tier": 16,
+    "required_skill": "woodcutting",
+    "required_level": 90,
+    "region": "Frostfire March",
+    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "woodcutting",
+      "level": 90
+    },
+    "base_action_seconds": 40,
+    "xp_per_action": 68,
+    "output_per_action": 1
+  },
+  {
+    "id": "herb_16",
+    "name": "Stormsage",
+    "family": "herb",
+    "tier": 16,
+    "required_skill": "herbalism",
+    "required_level": 90,
+    "region": "Frostfire March",
+    "use": "Gather at a herb patch; alchemy and enhancement practice",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 90
+    },
+    "base_action_seconds": 40,
+    "xp_per_action": 68,
+    "output_per_action": 1
+  },
+  {
+    "id": "fish_16",
+    "name": "Stormray",
+    "family": "fish",
+    "tier": 16,
+    "required_skill": "fishing",
+    "required_level": 90,
+    "region": "Frostfire March",
+    "use": "Catch at a fishing spot; food production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "fishing",
+      "level": 90
+    },
+    "base_action_seconds": 40,
+    "xp_per_action": 68,
+    "output_per_action": 1
+  },
+  {
+    "id": "gem_16",
+    "name": "Storm Tourmaline",
+    "family": "gem",
+    "tier": 16,
+    "required_skill": "combat",
+    "required_level": 90,
+    "region": "Frostfire March",
+    "use": "Boss material cache; jewellery and enhancement",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_16",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "hide_16",
+    "name": "Storm Roc Hide",
+    "family": "hide",
+    "tier": 16,
+    "required_skill": "combat",
+    "required_level": 90,
+    "region": "Frostfire March",
+    "use": "Boss material cache; leather production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_16",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "fibre_16",
+    "name": "Storm Floss",
+    "family": "fibre",
+    "tier": 16,
+    "required_skill": "herbalism",
+    "required_level": 90,
+    "region": "Frostfire March",
+    "use": "Gather at a fibre patch; cloth production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 90
+    },
+    "base_action_seconds": 40,
+    "xp_per_action": 68,
+    "output_per_action": 1
+  },
+  {
+    "id": "bar_16",
+    "name": "Stormsilver Bar",
+    "family": "bar",
+    "tier": 16,
+    "required_skill": "crafting",
+    "required_level": 90,
+    "region": "Frostfire March",
+    "use": "Instant refining; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_bar_16"
+    }
+  },
+  {
+    "id": "leather_16",
+    "name": "Storm Roc Leather",
+    "family": "leather",
+    "tier": 16,
+    "required_skill": "crafting",
+    "required_level": 90,
+    "region": "Frostfire March",
+    "use": "Instant tanning; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_leather_16"
+    }
+  },
+  {
+    "id": "cloth_16",
+    "name": "Storm Floss Cloth",
+    "family": "cloth",
+    "tier": 16,
+    "required_skill": "crafting",
+    "required_level": 90,
+    "region": "Frostfire March",
+    "use": "Instant weaving; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_cloth_16"
+    }
+  },
+  {
+    "id": "food_16",
+    "name": "Stormray Pie",
+    "family": "food",
+    "tier": 16,
+    "required_skill": "cooking",
+    "required_level": 90,
+    "region": "Frostfire March",
+    "use": "Timed cooking; combat recovery food",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_food_16"
+    },
+    "base_action_seconds": 45,
+    "effect": {
+      "type": "restore_health",
+      "amount": 2550
+    }
+  },
+  {
+    "id": "potion_16",
+    "name": "Stormsage Essence",
+    "family": "potion",
+    "tier": 16,
+    "required_skill": "alchemy",
+    "required_level": 90,
+    "region": "Frostfire March",
+    "use": "Timed alchemy; temporary consumable",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_potion_16"
+    },
+    "base_action_seconds": 45,
+    "effect": {
+      "type": "healing_bonus",
+      "percent": 4.2,
+      "duration_seconds": 1800,
+      "stacking": "highest_only_per_effect"
+    }
+  },
+  {
+    "id": "craft_practice_16",
+    "name": "Stormsilver Practice Assembly",
+    "family": "craft_practice",
+    "tier": 16,
+    "required_skill": "crafting",
+    "required_level": 90,
+    "region": "Frostfire March",
+    "use": "Instant preparation; consumed by idle crafting training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_craft_practice_16"
+    }
+  },
+  {
+    "id": "enhance_practice_16",
+    "name": "Stormsage Practice Matrix",
+    "family": "enhance_practice",
+    "tier": 16,
+    "required_skill": "enhancing",
+    "required_level": 90,
+    "region": "Frostfire March",
+    "use": "Instant preparation; consumed by idle enhancing training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_enhance_practice_16"
+    }
+  },
+  {
+    "id": "ore_17",
+    "name": "Mooniron Ore",
+    "family": "ore",
+    "tier": 17,
+    "required_skill": "mining",
+    "required_level": 96,
+    "region": "Moonlit Coast",
+    "use": "Gather at a mineral seam; bars and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "mining",
+      "level": 96
+    },
+    "base_action_seconds": 42,
+    "xp_per_action": 72,
+    "output_per_action": 1
+  },
+  {
+    "id": "wood_17",
+    "name": "Moonwillow Log",
+    "family": "wood",
+    "tier": 17,
+    "required_skill": "woodcutting",
+    "required_level": 96,
+    "region": "Moonlit Coast",
+    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "woodcutting",
+      "level": 96
+    },
+    "base_action_seconds": 42,
+    "xp_per_action": 72,
+    "output_per_action": 1
+  },
+  {
+    "id": "herb_17",
+    "name": "Moonpetal",
+    "family": "herb",
+    "tier": 17,
+    "required_skill": "herbalism",
+    "required_level": 96,
+    "region": "Moonlit Coast",
+    "use": "Gather at a herb patch; alchemy and enhancement practice",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 96
+    },
+    "base_action_seconds": 42,
+    "xp_per_action": 72,
+    "output_per_action": 1
+  },
+  {
+    "id": "fish_17",
+    "name": "Moon Carp",
+    "family": "fish",
+    "tier": 17,
+    "required_skill": "fishing",
+    "required_level": 96,
+    "region": "Moonlit Coast",
+    "use": "Catch at a fishing spot; food production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "fishing",
+      "level": 96
+    },
+    "base_action_seconds": 42,
+    "xp_per_action": 72,
+    "output_per_action": 1
+  },
+  {
+    "id": "gem_17",
+    "name": "Moonstone",
+    "family": "gem",
+    "tier": 17,
+    "required_skill": "combat",
+    "required_level": 96,
+    "region": "Moonlit Coast",
+    "use": "Boss material cache; jewellery and enhancement",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_17",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "hide_17",
+    "name": "Moon Lynx Hide",
+    "family": "hide",
+    "tier": 17,
+    "required_skill": "combat",
+    "required_level": 96,
+    "region": "Moonlit Coast",
+    "use": "Boss material cache; leather production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_17",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "fibre_17",
+    "name": "Moon Linen",
+    "family": "fibre",
+    "tier": 17,
+    "required_skill": "herbalism",
+    "required_level": 96,
+    "region": "Moonlit Coast",
+    "use": "Gather at a fibre patch; cloth production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 96
+    },
+    "base_action_seconds": 42,
+    "xp_per_action": 72,
+    "output_per_action": 1
+  },
+  {
+    "id": "bar_17",
+    "name": "Mooniron Bar",
+    "family": "bar",
+    "tier": 17,
+    "required_skill": "crafting",
+    "required_level": 96,
+    "region": "Moonlit Coast",
+    "use": "Instant refining; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_bar_17"
+    }
+  },
+  {
+    "id": "leather_17",
+    "name": "Moon Lynx Leather",
+    "family": "leather",
+    "tier": 17,
+    "required_skill": "crafting",
+    "required_level": 96,
+    "region": "Moonlit Coast",
+    "use": "Instant tanning; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_leather_17"
+    }
+  },
+  {
+    "id": "cloth_17",
+    "name": "Moon Linen Cloth",
+    "family": "cloth",
+    "tier": 17,
+    "required_skill": "crafting",
+    "required_level": 96,
+    "region": "Moonlit Coast",
+    "use": "Instant weaving; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_cloth_17"
+    }
+  },
+  {
+    "id": "food_17",
+    "name": "Moon Carp Broth",
+    "family": "food",
+    "tier": 17,
+    "required_skill": "cooking",
+    "required_level": 96,
+    "region": "Moonlit Coast",
+    "use": "Timed cooking; combat recovery food",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_food_17"
+    },
+    "base_action_seconds": 47,
+    "effect": {
+      "type": "restore_health",
+      "amount": 2700
+    }
+  },
+  {
+    "id": "potion_17",
+    "name": "Moonpetal Tonic",
+    "family": "potion",
+    "tier": 17,
+    "required_skill": "alchemy",
+    "required_level": 96,
+    "region": "Moonlit Coast",
+    "use": "Timed alchemy; temporary consumable",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_potion_17"
+    },
+    "base_action_seconds": 47,
+    "effect": {
+      "type": "attack_bonus",
+      "percent": 4.4,
+      "duration_seconds": 1800,
+      "stacking": "highest_only_per_effect"
+    }
+  },
+  {
+    "id": "craft_practice_17",
+    "name": "Mooniron Practice Assembly",
+    "family": "craft_practice",
+    "tier": 17,
+    "required_skill": "crafting",
+    "required_level": 96,
+    "region": "Moonlit Coast",
+    "use": "Instant preparation; consumed by idle crafting training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_craft_practice_17"
+    }
+  },
+  {
+    "id": "enhance_practice_17",
+    "name": "Moonpetal Practice Matrix",
+    "family": "enhance_practice",
+    "tier": 17,
+    "required_skill": "enhancing",
+    "required_level": 96,
+    "region": "Moonlit Coast",
+    "use": "Instant preparation; consumed by idle enhancing training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_enhance_practice_17"
+    }
+  },
+  {
+    "id": "ore_18",
+    "name": "Sunsteel Ore",
+    "family": "ore",
+    "tier": 18,
+    "required_skill": "mining",
+    "required_level": 102,
+    "region": "Moonlit Coast",
+    "use": "Gather at a mineral seam; bars and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "mining",
+      "level": 102
+    },
+    "base_action_seconds": 44,
+    "xp_per_action": 76,
+    "output_per_action": 1
+  },
+  {
+    "id": "wood_18",
+    "name": "Sunwood Log",
+    "family": "wood",
+    "tier": 18,
+    "required_skill": "woodcutting",
+    "required_level": 102,
+    "region": "Moonlit Coast",
+    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "woodcutting",
+      "level": 102
+    },
+    "base_action_seconds": 44,
+    "xp_per_action": 76,
+    "output_per_action": 1
+  },
+  {
+    "id": "herb_18",
+    "name": "Sunorchid",
+    "family": "herb",
+    "tier": 18,
+    "required_skill": "herbalism",
+    "required_level": 102,
+    "region": "Moonlit Coast",
+    "use": "Gather at a herb patch; alchemy and enhancement practice",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 102
+    },
+    "base_action_seconds": 44,
+    "xp_per_action": 76,
+    "output_per_action": 1
+  },
+  {
+    "id": "fish_18",
+    "name": "Sunscale Tuna",
+    "family": "fish",
+    "tier": 18,
+    "required_skill": "fishing",
+    "required_level": 102,
+    "region": "Moonlit Coast",
+    "use": "Catch at a fishing spot; food production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "fishing",
+      "level": 102
+    },
+    "base_action_seconds": 44,
+    "xp_per_action": 76,
+    "output_per_action": 1
+  },
+  {
+    "id": "gem_18",
+    "name": "Sunstone",
+    "family": "gem",
+    "tier": 18,
+    "required_skill": "combat",
+    "required_level": 102,
+    "region": "Moonlit Coast",
+    "use": "Boss material cache; jewellery and enhancement",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_18",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "hide_18",
+    "name": "Sun Lion Hide",
+    "family": "hide",
+    "tier": 18,
+    "required_skill": "combat",
+    "required_level": 102,
+    "region": "Moonlit Coast",
+    "use": "Boss material cache; leather production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_18",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "fibre_18",
+    "name": "Sun Cotton",
+    "family": "fibre",
+    "tier": 18,
+    "required_skill": "herbalism",
+    "required_level": 102,
+    "region": "Moonlit Coast",
+    "use": "Gather at a fibre patch; cloth production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 102
+    },
+    "base_action_seconds": 44,
+    "xp_per_action": 76,
+    "output_per_action": 1
+  },
+  {
+    "id": "bar_18",
+    "name": "Sunsteel Bar",
+    "family": "bar",
+    "tier": 18,
+    "required_skill": "crafting",
+    "required_level": 102,
+    "region": "Moonlit Coast",
+    "use": "Instant refining; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_bar_18"
+    }
+  },
+  {
+    "id": "leather_18",
+    "name": "Sun Lion Leather",
+    "family": "leather",
+    "tier": 18,
+    "required_skill": "crafting",
+    "required_level": 102,
+    "region": "Moonlit Coast",
+    "use": "Instant tanning; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_leather_18"
+    }
+  },
+  {
+    "id": "cloth_18",
+    "name": "Sun Cotton Cloth",
+    "family": "cloth",
+    "tier": 18,
+    "required_skill": "crafting",
+    "required_level": 102,
+    "region": "Moonlit Coast",
+    "use": "Instant weaving; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_cloth_18"
+    }
+  },
+  {
+    "id": "food_18",
+    "name": "Sunscale Tuna Skewers",
+    "family": "food",
+    "tier": 18,
+    "required_skill": "cooking",
+    "required_level": 102,
+    "region": "Moonlit Coast",
+    "use": "Timed cooking; combat recovery food",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_food_18"
+    },
+    "base_action_seconds": 49,
+    "effect": {
+      "type": "restore_health",
+      "amount": 2850
+    }
+  },
+  {
+    "id": "potion_18",
+    "name": "Sunorchid Elixir",
+    "family": "potion",
+    "tier": 18,
+    "required_skill": "alchemy",
+    "required_level": 102,
+    "region": "Moonlit Coast",
+    "use": "Timed alchemy; temporary consumable",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_potion_18"
+    },
+    "base_action_seconds": 49,
+    "effect": {
+      "type": "defence_bonus",
+      "percent": 4.6,
+      "duration_seconds": 1800,
+      "stacking": "highest_only_per_effect"
+    }
+  },
+  {
+    "id": "craft_practice_18",
+    "name": "Sunsteel Practice Assembly",
+    "family": "craft_practice",
+    "tier": 18,
+    "required_skill": "crafting",
+    "required_level": 102,
+    "region": "Moonlit Coast",
+    "use": "Instant preparation; consumed by idle crafting training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_craft_practice_18"
+    }
+  },
+  {
+    "id": "enhance_practice_18",
+    "name": "Sunorchid Practice Matrix",
+    "family": "enhance_practice",
+    "tier": 18,
+    "required_skill": "enhancing",
+    "required_level": 102,
+    "region": "Moonlit Coast",
+    "use": "Instant preparation; consumed by idle enhancing training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_enhance_practice_18"
+    }
+  },
+  {
+    "id": "ore_19",
+    "name": "Duskmetal Ore",
+    "family": "ore",
+    "tier": 19,
+    "required_skill": "mining",
+    "required_level": 108,
+    "region": "Twilight Highlands",
+    "use": "Gather at a mineral seam; bars and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "mining",
+      "level": 108
+    },
+    "base_action_seconds": 46,
+    "xp_per_action": 80,
+    "output_per_action": 1
+  },
+  {
+    "id": "wood_19",
+    "name": "Duskelm Log",
+    "family": "wood",
+    "tier": 19,
+    "required_skill": "woodcutting",
+    "required_level": 108,
+    "region": "Twilight Highlands",
+    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "woodcutting",
+      "level": 108
+    },
+    "base_action_seconds": 46,
+    "xp_per_action": 80,
+    "output_per_action": 1
+  },
+  {
+    "id": "herb_19",
+    "name": "Duskshade",
+    "family": "herb",
+    "tier": 19,
+    "required_skill": "herbalism",
+    "required_level": 108,
+    "region": "Twilight Highlands",
+    "use": "Gather at a herb patch; alchemy and enhancement practice",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 108
+    },
+    "base_action_seconds": 46,
+    "xp_per_action": 80,
+    "output_per_action": 1
+  },
+  {
+    "id": "fish_19",
+    "name": "Dusk Angler",
+    "family": "fish",
+    "tier": 19,
+    "required_skill": "fishing",
+    "required_level": 108,
+    "region": "Twilight Highlands",
+    "use": "Catch at a fishing spot; food production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "fishing",
+      "level": 108
+    },
+    "base_action_seconds": 46,
+    "xp_per_action": 80,
+    "output_per_action": 1
+  },
+  {
+    "id": "gem_19",
+    "name": "Dusk Onyx",
+    "family": "gem",
+    "tier": 19,
+    "required_skill": "combat",
+    "required_level": 108,
+    "region": "Twilight Highlands",
+    "use": "Boss material cache; jewellery and enhancement",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_19",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "hide_19",
+    "name": "Dusk Basilisk Hide",
+    "family": "hide",
+    "tier": 19,
+    "required_skill": "combat",
+    "required_level": 108,
+    "region": "Twilight Highlands",
+    "use": "Boss material cache; leather production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_19",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "fibre_19",
+    "name": "Dusk Thread",
+    "family": "fibre",
+    "tier": 19,
+    "required_skill": "herbalism",
+    "required_level": 108,
+    "region": "Twilight Highlands",
+    "use": "Gather at a fibre patch; cloth production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 108
+    },
+    "base_action_seconds": 46,
+    "xp_per_action": 80,
+    "output_per_action": 1
+  },
+  {
+    "id": "bar_19",
+    "name": "Duskmetal Bar",
+    "family": "bar",
+    "tier": 19,
+    "required_skill": "crafting",
+    "required_level": 108,
+    "region": "Twilight Highlands",
+    "use": "Instant refining; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_bar_19"
+    }
+  },
+  {
+    "id": "leather_19",
+    "name": "Dusk Basilisk Leather",
+    "family": "leather",
+    "tier": 19,
+    "required_skill": "crafting",
+    "required_level": 108,
+    "region": "Twilight Highlands",
+    "use": "Instant tanning; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_leather_19"
+    }
+  },
+  {
+    "id": "cloth_19",
+    "name": "Dusk Thread Cloth",
+    "family": "cloth",
+    "tier": 19,
+    "required_skill": "crafting",
+    "required_level": 108,
+    "region": "Twilight Highlands",
+    "use": "Instant weaving; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_cloth_19"
+    }
+  },
+  {
+    "id": "food_19",
+    "name": "Dusk Angler Stew",
+    "family": "food",
+    "tier": 19,
+    "required_skill": "cooking",
+    "required_level": 108,
+    "region": "Twilight Highlands",
+    "use": "Timed cooking; combat recovery food",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_food_19"
+    },
+    "base_action_seconds": 51,
+    "effect": {
+      "type": "restore_health",
+      "amount": 3000
+    }
+  },
+  {
+    "id": "potion_19",
+    "name": "Duskshade Draught",
+    "family": "potion",
+    "tier": 19,
+    "required_skill": "alchemy",
+    "required_level": 108,
+    "region": "Twilight Highlands",
+    "use": "Timed alchemy; temporary consumable",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_potion_19"
+    },
+    "base_action_seconds": 51,
+    "effect": {
+      "type": "gather_yield_bonus",
+      "percent": 4.8,
+      "duration_seconds": 1800,
+      "stacking": "highest_only_per_effect"
+    }
+  },
+  {
+    "id": "craft_practice_19",
+    "name": "Duskmetal Practice Assembly",
+    "family": "craft_practice",
+    "tier": 19,
+    "required_skill": "crafting",
+    "required_level": 108,
+    "region": "Twilight Highlands",
+    "use": "Instant preparation; consumed by idle crafting training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_craft_practice_19"
+    }
+  },
+  {
+    "id": "enhance_practice_19",
+    "name": "Duskshade Practice Matrix",
+    "family": "enhance_practice",
+    "tier": 19,
+    "required_skill": "enhancing",
+    "required_level": 108,
+    "region": "Twilight Highlands",
+    "use": "Instant preparation; consumed by idle enhancing training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_enhance_practice_19"
+    }
+  },
+  {
+    "id": "ore_20",
+    "name": "Dawnmetal Ore",
+    "family": "ore",
+    "tier": 20,
+    "required_skill": "mining",
+    "required_level": 114,
+    "region": "Twilight Highlands",
+    "use": "Gather at a mineral seam; bars and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "mining",
+      "level": 114
+    },
+    "base_action_seconds": 48,
+    "xp_per_action": 84,
+    "output_per_action": 1
+  },
+  {
+    "id": "wood_20",
+    "name": "Dawnbeech Log",
+    "family": "wood",
+    "tier": 20,
+    "required_skill": "woodcutting",
+    "required_level": 114,
+    "region": "Twilight Highlands",
+    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "woodcutting",
+      "level": 114
+    },
+    "base_action_seconds": 48,
+    "xp_per_action": 84,
+    "output_per_action": 1
+  },
+  {
+    "id": "herb_20",
+    "name": "Dawnclover",
+    "family": "herb",
+    "tier": 20,
+    "required_skill": "herbalism",
+    "required_level": 114,
+    "region": "Twilight Highlands",
+    "use": "Gather at a herb patch; alchemy and enhancement practice",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 114
+    },
+    "base_action_seconds": 48,
+    "xp_per_action": 84,
+    "output_per_action": 1
+  },
+  {
+    "id": "fish_20",
+    "name": "Dawn Sturgeon",
+    "family": "fish",
+    "tier": 20,
+    "required_skill": "fishing",
+    "required_level": 114,
+    "region": "Twilight Highlands",
+    "use": "Catch at a fishing spot; food production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "fishing",
+      "level": 114
+    },
+    "base_action_seconds": 48,
+    "xp_per_action": 84,
+    "output_per_action": 1
+  },
+  {
+    "id": "gem_20",
+    "name": "Dawn Zircon",
+    "family": "gem",
+    "tier": 20,
+    "required_skill": "combat",
+    "required_level": 114,
+    "region": "Twilight Highlands",
+    "use": "Boss material cache; jewellery and enhancement",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_20",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "hide_20",
+    "name": "Dawn Griffin Hide",
+    "family": "hide",
+    "tier": 20,
+    "required_skill": "combat",
+    "required_level": 114,
+    "region": "Twilight Highlands",
+    "use": "Boss material cache; leather production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_20",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "fibre_20",
+    "name": "Dawn Silk",
+    "family": "fibre",
+    "tier": 20,
+    "required_skill": "herbalism",
+    "required_level": 114,
+    "region": "Twilight Highlands",
+    "use": "Gather at a fibre patch; cloth production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 114
+    },
+    "base_action_seconds": 48,
+    "xp_per_action": 84,
+    "output_per_action": 1
+  },
+  {
+    "id": "bar_20",
+    "name": "Dawnmetal Bar",
+    "family": "bar",
+    "tier": 20,
+    "required_skill": "crafting",
+    "required_level": 114,
+    "region": "Twilight Highlands",
+    "use": "Instant refining; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_bar_20"
+    }
+  },
+  {
+    "id": "leather_20",
+    "name": "Dawn Griffin Leather",
+    "family": "leather",
+    "tier": 20,
+    "required_skill": "crafting",
+    "required_level": 114,
+    "region": "Twilight Highlands",
+    "use": "Instant tanning; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_leather_20"
+    }
+  },
+  {
+    "id": "cloth_20",
+    "name": "Dawn Silk Cloth",
+    "family": "cloth",
+    "tier": 20,
+    "required_skill": "crafting",
+    "required_level": 114,
+    "region": "Twilight Highlands",
+    "use": "Instant weaving; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_cloth_20"
+    }
+  },
+  {
+    "id": "food_20",
+    "name": "Dawn Sturgeon Pie",
+    "family": "food",
+    "tier": 20,
+    "required_skill": "cooking",
+    "required_level": 114,
+    "region": "Twilight Highlands",
+    "use": "Timed cooking; combat recovery food",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_food_20"
+    },
+    "base_action_seconds": 53,
+    "effect": {
+      "type": "restore_health",
+      "amount": 3150
+    }
+  },
+  {
+    "id": "potion_20",
+    "name": "Dawnclover Essence",
+    "family": "potion",
+    "tier": 20,
+    "required_skill": "alchemy",
+    "required_level": 114,
+    "region": "Twilight Highlands",
+    "use": "Timed alchemy; temporary consumable",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_potion_20"
+    },
+    "base_action_seconds": 53,
+    "effect": {
+      "type": "healing_bonus",
+      "percent": 5.0,
+      "duration_seconds": 1800,
+      "stacking": "highest_only_per_effect"
+    }
+  },
+  {
+    "id": "craft_practice_20",
+    "name": "Dawnmetal Practice Assembly",
+    "family": "craft_practice",
+    "tier": 20,
+    "required_skill": "crafting",
+    "required_level": 114,
+    "region": "Twilight Highlands",
+    "use": "Instant preparation; consumed by idle crafting training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_craft_practice_20"
+    }
+  },
+  {
+    "id": "enhance_practice_20",
+    "name": "Dawnclover Practice Matrix",
+    "family": "enhance_practice",
+    "tier": 20,
+    "required_skill": "enhancing",
+    "required_level": 114,
+    "region": "Twilight Highlands",
+    "use": "Instant preparation; consumed by idle enhancing training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_enhance_practice_20"
+    }
+  },
+  {
+    "id": "ore_21",
+    "name": "Voidiron Ore",
+    "family": "ore",
+    "tier": 21,
+    "required_skill": "mining",
+    "required_level": 120,
+    "region": "Hollow Between",
+    "use": "Gather at a mineral seam; bars and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "mining",
+      "level": 120
+    },
+    "base_action_seconds": 50,
+    "xp_per_action": 88,
+    "output_per_action": 1
+  },
+  {
+    "id": "wood_21",
+    "name": "Voidroot Log",
+    "family": "wood",
+    "tier": 21,
+    "required_skill": "woodcutting",
+    "required_level": 120,
+    "region": "Hollow Between",
+    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "woodcutting",
+      "level": 120
+    },
+    "base_action_seconds": 50,
+    "xp_per_action": 88,
+    "output_per_action": 1
+  },
+  {
+    "id": "herb_21",
+    "name": "Voidmoss",
+    "family": "herb",
+    "tier": 21,
+    "required_skill": "herbalism",
+    "required_level": 120,
+    "region": "Hollow Between",
+    "use": "Gather at a herb patch; alchemy and enhancement practice",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 120
+    },
+    "base_action_seconds": 50,
+    "xp_per_action": 88,
+    "output_per_action": 1
+  },
+  {
+    "id": "fish_21",
+    "name": "Void Eel",
+    "family": "fish",
+    "tier": 21,
+    "required_skill": "fishing",
+    "required_level": 120,
+    "region": "Hollow Between",
+    "use": "Catch at a fishing spot; food production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "fishing",
+      "level": 120
+    },
+    "base_action_seconds": 50,
+    "xp_per_action": 88,
+    "output_per_action": 1
+  },
+  {
+    "id": "gem_21",
+    "name": "Void Obsidian",
+    "family": "gem",
+    "tier": 21,
+    "required_skill": "combat",
+    "required_level": 120,
+    "region": "Hollow Between",
+    "use": "Boss material cache; jewellery and enhancement",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_21",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "hide_21",
+    "name": "Void Stalker Hide",
+    "family": "hide",
+    "tier": 21,
+    "required_skill": "combat",
+    "required_level": 120,
+    "region": "Hollow Between",
+    "use": "Boss material cache; leather production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_21",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "fibre_21",
+    "name": "Void Fibre",
+    "family": "fibre",
+    "tier": 21,
+    "required_skill": "herbalism",
+    "required_level": 120,
+    "region": "Hollow Between",
+    "use": "Gather at a fibre patch; cloth production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 120
+    },
+    "base_action_seconds": 50,
+    "xp_per_action": 88,
+    "output_per_action": 1
+  },
+  {
+    "id": "bar_21",
+    "name": "Voidiron Bar",
+    "family": "bar",
+    "tier": 21,
+    "required_skill": "crafting",
+    "required_level": 120,
+    "region": "Hollow Between",
+    "use": "Instant refining; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_bar_21"
+    }
+  },
+  {
+    "id": "leather_21",
+    "name": "Void Stalker Leather",
+    "family": "leather",
+    "tier": 21,
+    "required_skill": "crafting",
+    "required_level": 120,
+    "region": "Hollow Between",
+    "use": "Instant tanning; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_leather_21"
+    }
+  },
+  {
+    "id": "cloth_21",
+    "name": "Void Fibre Cloth",
+    "family": "cloth",
+    "tier": 21,
+    "required_skill": "crafting",
+    "required_level": 120,
+    "region": "Hollow Between",
+    "use": "Instant weaving; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_cloth_21"
+    }
+  },
+  {
+    "id": "food_21",
+    "name": "Void Eel Broth",
+    "family": "food",
+    "tier": 21,
+    "required_skill": "cooking",
+    "required_level": 120,
+    "region": "Hollow Between",
+    "use": "Timed cooking; combat recovery food",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_food_21"
+    },
+    "base_action_seconds": 55,
+    "effect": {
+      "type": "restore_health",
+      "amount": 3300
+    }
+  },
+  {
+    "id": "potion_21",
+    "name": "Voidmoss Tonic",
+    "family": "potion",
+    "tier": 21,
+    "required_skill": "alchemy",
+    "required_level": 120,
+    "region": "Hollow Between",
+    "use": "Timed alchemy; temporary consumable",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_potion_21"
+    },
+    "base_action_seconds": 55,
+    "effect": {
+      "type": "attack_bonus",
+      "percent": 5.2,
+      "duration_seconds": 1800,
+      "stacking": "highest_only_per_effect"
+    }
+  },
+  {
+    "id": "craft_practice_21",
+    "name": "Voidiron Practice Assembly",
+    "family": "craft_practice",
+    "tier": 21,
+    "required_skill": "crafting",
+    "required_level": 120,
+    "region": "Hollow Between",
+    "use": "Instant preparation; consumed by idle crafting training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_craft_practice_21"
+    }
+  },
+  {
+    "id": "enhance_practice_21",
+    "name": "Voidmoss Practice Matrix",
+    "family": "enhance_practice",
+    "tier": 21,
+    "required_skill": "enhancing",
+    "required_level": 120,
+    "region": "Hollow Between",
+    "use": "Instant preparation; consumed by idle enhancing training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_enhance_practice_21"
+    }
+  },
+  {
+    "id": "ore_22",
+    "name": "Astralite Ore",
+    "family": "ore",
+    "tier": 22,
+    "required_skill": "mining",
+    "required_level": 126,
+    "region": "Hollow Between",
+    "use": "Gather at a mineral seam; bars and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "mining",
+      "level": 126
+    },
+    "base_action_seconds": 52,
+    "xp_per_action": 92,
+    "output_per_action": 1
+  },
+  {
+    "id": "wood_22",
+    "name": "Starbough Log",
+    "family": "wood",
+    "tier": 22,
+    "required_skill": "woodcutting",
+    "required_level": 126,
+    "region": "Hollow Between",
+    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "woodcutting",
+      "level": 126
+    },
+    "base_action_seconds": 52,
+    "xp_per_action": 92,
+    "output_per_action": 1
+  },
+  {
+    "id": "herb_22",
+    "name": "Starflower",
+    "family": "herb",
+    "tier": 22,
+    "required_skill": "herbalism",
+    "required_level": 126,
+    "region": "Hollow Between",
+    "use": "Gather at a herb patch; alchemy and enhancement practice",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 126
+    },
+    "base_action_seconds": 52,
+    "xp_per_action": 92,
+    "output_per_action": 1
+  },
+  {
+    "id": "fish_22",
+    "name": "Starfin",
+    "family": "fish",
+    "tier": 22,
+    "required_skill": "fishing",
+    "required_level": 126,
+    "region": "Hollow Between",
+    "use": "Catch at a fishing spot; food production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "fishing",
+      "level": 126
+    },
+    "base_action_seconds": 52,
+    "xp_per_action": 92,
+    "output_per_action": 1
+  },
+  {
+    "id": "gem_22",
+    "name": "Astral Beryl",
+    "family": "gem",
+    "tier": 22,
+    "required_skill": "combat",
+    "required_level": 126,
+    "region": "Hollow Between",
+    "use": "Boss material cache; jewellery and enhancement",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_22",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "hide_22",
+    "name": "Star Wyrm Hide",
+    "family": "hide",
+    "tier": 22,
+    "required_skill": "combat",
+    "required_level": 126,
+    "region": "Hollow Between",
+    "use": "Boss material cache; leather production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_22",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "fibre_22",
+    "name": "Star Silk",
+    "family": "fibre",
+    "tier": 22,
+    "required_skill": "herbalism",
+    "required_level": 126,
+    "region": "Hollow Between",
+    "use": "Gather at a fibre patch; cloth production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 126
+    },
+    "base_action_seconds": 52,
+    "xp_per_action": 92,
+    "output_per_action": 1
+  },
+  {
+    "id": "bar_22",
+    "name": "Astralite Bar",
+    "family": "bar",
+    "tier": 22,
+    "required_skill": "crafting",
+    "required_level": 126,
+    "region": "Hollow Between",
+    "use": "Instant refining; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_bar_22"
+    }
+  },
+  {
+    "id": "leather_22",
+    "name": "Star Wyrm Leather",
+    "family": "leather",
+    "tier": 22,
+    "required_skill": "crafting",
+    "required_level": 126,
+    "region": "Hollow Between",
+    "use": "Instant tanning; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_leather_22"
+    }
+  },
+  {
+    "id": "cloth_22",
+    "name": "Star Silk Cloth",
+    "family": "cloth",
+    "tier": 22,
+    "required_skill": "crafting",
+    "required_level": 126,
+    "region": "Hollow Between",
+    "use": "Instant weaving; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_cloth_22"
+    }
+  },
+  {
+    "id": "food_22",
+    "name": "Starfin Skewers",
+    "family": "food",
+    "tier": 22,
+    "required_skill": "cooking",
+    "required_level": 126,
+    "region": "Hollow Between",
+    "use": "Timed cooking; combat recovery food",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_food_22"
+    },
+    "base_action_seconds": 57,
+    "effect": {
+      "type": "restore_health",
+      "amount": 3450
+    }
+  },
+  {
+    "id": "potion_22",
+    "name": "Starflower Elixir",
+    "family": "potion",
+    "tier": 22,
+    "required_skill": "alchemy",
+    "required_level": 126,
+    "region": "Hollow Between",
+    "use": "Timed alchemy; temporary consumable",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_potion_22"
+    },
+    "base_action_seconds": 57,
+    "effect": {
+      "type": "defence_bonus",
+      "percent": 5.4,
+      "duration_seconds": 1800,
+      "stacking": "highest_only_per_effect"
+    }
+  },
+  {
+    "id": "craft_practice_22",
+    "name": "Astralite Practice Assembly",
+    "family": "craft_practice",
+    "tier": 22,
+    "required_skill": "crafting",
+    "required_level": 126,
+    "region": "Hollow Between",
+    "use": "Instant preparation; consumed by idle crafting training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_craft_practice_22"
+    }
+  },
+  {
+    "id": "enhance_practice_22",
+    "name": "Starflower Practice Matrix",
+    "family": "enhance_practice",
+    "tier": 22,
+    "required_skill": "enhancing",
+    "required_level": 126,
+    "region": "Hollow Between",
+    "use": "Instant preparation; consumed by idle enhancing training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_enhance_practice_22"
+    }
+  },
+  {
+    "id": "ore_23",
+    "name": "Dragonite Ore",
+    "family": "ore",
+    "tier": 23,
+    "required_skill": "mining",
+    "required_level": 132,
+    "region": "Dragonspire",
+    "use": "Gather at a mineral seam; bars and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "mining",
+      "level": 132
+    },
+    "base_action_seconds": 54,
+    "xp_per_action": 96,
+    "output_per_action": 1
+  },
+  {
+    "id": "wood_23",
+    "name": "Dragonwood Log",
+    "family": "wood",
+    "tier": 23,
+    "required_skill": "woodcutting",
+    "required_level": 132,
+    "region": "Dragonspire",
+    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "woodcutting",
+      "level": 132
+    },
+    "base_action_seconds": 54,
+    "xp_per_action": 96,
+    "output_per_action": 1
+  },
+  {
+    "id": "herb_23",
+    "name": "Dragonbasil",
+    "family": "herb",
+    "tier": 23,
+    "required_skill": "herbalism",
+    "required_level": 132,
+    "region": "Dragonspire",
+    "use": "Gather at a herb patch; alchemy and enhancement practice",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 132
+    },
+    "base_action_seconds": 54,
+    "xp_per_action": 96,
+    "output_per_action": 1
+  },
+  {
+    "id": "fish_23",
+    "name": "Dragon Gar",
+    "family": "fish",
+    "tier": 23,
+    "required_skill": "fishing",
+    "required_level": 132,
+    "region": "Dragonspire",
+    "use": "Catch at a fishing spot; food production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "fishing",
+      "level": 132
+    },
+    "base_action_seconds": 54,
+    "xp_per_action": 96,
+    "output_per_action": 1
+  },
+  {
+    "id": "gem_23",
+    "name": "Dragon Garnet",
+    "family": "gem",
+    "tier": 23,
+    "required_skill": "combat",
+    "required_level": 132,
+    "region": "Dragonspire",
+    "use": "Boss material cache; jewellery and enhancement",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_23",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "hide_23",
+    "name": "Ancient Dragon Hide",
+    "family": "hide",
+    "tier": 23,
+    "required_skill": "combat",
+    "required_level": 132,
+    "region": "Dragonspire",
+    "use": "Boss material cache; leather production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_23",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "fibre_23",
+    "name": "Dragon Floss",
+    "family": "fibre",
+    "tier": 23,
+    "required_skill": "herbalism",
+    "required_level": 132,
+    "region": "Dragonspire",
+    "use": "Gather at a fibre patch; cloth production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 132
+    },
+    "base_action_seconds": 54,
+    "xp_per_action": 96,
+    "output_per_action": 1
+  },
+  {
+    "id": "bar_23",
+    "name": "Dragonite Bar",
+    "family": "bar",
+    "tier": 23,
+    "required_skill": "crafting",
+    "required_level": 132,
+    "region": "Dragonspire",
+    "use": "Instant refining; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_bar_23"
+    }
+  },
+  {
+    "id": "leather_23",
+    "name": "Ancient Dragon Leather",
+    "family": "leather",
+    "tier": 23,
+    "required_skill": "crafting",
+    "required_level": 132,
+    "region": "Dragonspire",
+    "use": "Instant tanning; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_leather_23"
+    }
+  },
+  {
+    "id": "cloth_23",
+    "name": "Dragon Floss Cloth",
+    "family": "cloth",
+    "tier": 23,
+    "required_skill": "crafting",
+    "required_level": 132,
+    "region": "Dragonspire",
+    "use": "Instant weaving; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_cloth_23"
+    }
+  },
+  {
+    "id": "food_23",
+    "name": "Dragon Gar Stew",
+    "family": "food",
+    "tier": 23,
+    "required_skill": "cooking",
+    "required_level": 132,
+    "region": "Dragonspire",
+    "use": "Timed cooking; combat recovery food",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_food_23"
+    },
+    "base_action_seconds": 59,
+    "effect": {
+      "type": "restore_health",
+      "amount": 3600
+    }
+  },
+  {
+    "id": "potion_23",
+    "name": "Dragonbasil Draught",
+    "family": "potion",
+    "tier": 23,
+    "required_skill": "alchemy",
+    "required_level": 132,
+    "region": "Dragonspire",
+    "use": "Timed alchemy; temporary consumable",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_potion_23"
+    },
+    "base_action_seconds": 59,
+    "effect": {
+      "type": "gather_yield_bonus",
+      "percent": 5.6,
+      "duration_seconds": 1800,
+      "stacking": "highest_only_per_effect"
+    }
+  },
+  {
+    "id": "craft_practice_23",
+    "name": "Dragonite Practice Assembly",
+    "family": "craft_practice",
+    "tier": 23,
+    "required_skill": "crafting",
+    "required_level": 132,
+    "region": "Dragonspire",
+    "use": "Instant preparation; consumed by idle crafting training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_craft_practice_23"
+    }
+  },
+  {
+    "id": "enhance_practice_23",
+    "name": "Dragonbasil Practice Matrix",
+    "family": "enhance_practice",
+    "tier": 23,
+    "required_skill": "enhancing",
+    "required_level": 132,
+    "region": "Dragonspire",
+    "use": "Instant preparation; consumed by idle enhancing training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_enhance_practice_23"
+    }
+  },
+  {
+    "id": "ore_24",
+    "name": "Godglass Ore",
+    "family": "ore",
+    "tier": 24,
+    "required_skill": "mining",
+    "required_level": 138,
+    "region": "Dragonspire",
+    "use": "Gather at a mineral seam; bars and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "mining",
+      "level": 138
+    },
+    "base_action_seconds": 56,
+    "xp_per_action": 100,
+    "output_per_action": 1
+  },
+  {
+    "id": "wood_24",
+    "name": "Godroot Log",
+    "family": "wood",
+    "tier": 24,
+    "required_skill": "woodcutting",
+    "required_level": 138,
+    "region": "Dragonspire",
+    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "woodcutting",
+      "level": 138
+    },
+    "base_action_seconds": 56,
+    "xp_per_action": 100,
+    "output_per_action": 1
+  },
+  {
+    "id": "herb_24",
+    "name": "Godtear",
+    "family": "herb",
+    "tier": 24,
+    "required_skill": "herbalism",
+    "required_level": 138,
+    "region": "Dragonspire",
+    "use": "Gather at a herb patch; alchemy and enhancement practice",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 138
+    },
+    "base_action_seconds": 56,
+    "xp_per_action": 100,
+    "output_per_action": 1
+  },
+  {
+    "id": "fish_24",
+    "name": "Sacred Marlin",
+    "family": "fish",
+    "tier": 24,
+    "required_skill": "fishing",
+    "required_level": 138,
+    "region": "Dragonspire",
+    "use": "Catch at a fishing spot; food production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "fishing",
+      "level": 138
+    },
+    "base_action_seconds": 56,
+    "xp_per_action": 100,
+    "output_per_action": 1
+  },
+  {
+    "id": "gem_24",
+    "name": "Divine Prism",
+    "family": "gem",
+    "tier": 24,
+    "required_skill": "combat",
+    "required_level": 138,
+    "region": "Dragonspire",
+    "use": "Boss material cache; jewellery and enhancement",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_24",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "hide_24",
+    "name": "Temple Chimera Hide",
+    "family": "hide",
+    "tier": 24,
+    "required_skill": "combat",
+    "required_level": 138,
+    "region": "Dragonspire",
+    "use": "Boss material cache; leather production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_24",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "fibre_24",
+    "name": "Sacred Linen",
+    "family": "fibre",
+    "tier": 24,
+    "required_skill": "herbalism",
+    "required_level": 138,
+    "region": "Dragonspire",
+    "use": "Gather at a fibre patch; cloth production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 138
+    },
+    "base_action_seconds": 56,
+    "xp_per_action": 100,
+    "output_per_action": 1
+  },
+  {
+    "id": "bar_24",
+    "name": "Godglass Bar",
+    "family": "bar",
+    "tier": 24,
+    "required_skill": "crafting",
+    "required_level": 138,
+    "region": "Dragonspire",
+    "use": "Instant refining; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_bar_24"
+    }
+  },
+  {
+    "id": "leather_24",
+    "name": "Temple Chimera Leather",
+    "family": "leather",
+    "tier": 24,
+    "required_skill": "crafting",
+    "required_level": 138,
+    "region": "Dragonspire",
+    "use": "Instant tanning; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_leather_24"
+    }
+  },
+  {
+    "id": "cloth_24",
+    "name": "Sacred Linen Cloth",
+    "family": "cloth",
+    "tier": 24,
+    "required_skill": "crafting",
+    "required_level": 138,
+    "region": "Dragonspire",
+    "use": "Instant weaving; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_cloth_24"
+    }
+  },
+  {
+    "id": "food_24",
+    "name": "Sacred Marlin Pie",
+    "family": "food",
+    "tier": 24,
+    "required_skill": "cooking",
+    "required_level": 138,
+    "region": "Dragonspire",
+    "use": "Timed cooking; combat recovery food",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_food_24"
+    },
+    "base_action_seconds": 61,
+    "effect": {
+      "type": "restore_health",
+      "amount": 3750
+    }
+  },
+  {
+    "id": "potion_24",
+    "name": "Godtear Essence",
+    "family": "potion",
+    "tier": 24,
+    "required_skill": "alchemy",
+    "required_level": 138,
+    "region": "Dragonspire",
+    "use": "Timed alchemy; temporary consumable",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_potion_24"
+    },
+    "base_action_seconds": 61,
+    "effect": {
+      "type": "healing_bonus",
+      "percent": 5.8,
+      "duration_seconds": 1800,
+      "stacking": "highest_only_per_effect"
+    }
+  },
+  {
+    "id": "craft_practice_24",
+    "name": "Godglass Practice Assembly",
+    "family": "craft_practice",
+    "tier": 24,
+    "required_skill": "crafting",
+    "required_level": 138,
+    "region": "Dragonspire",
+    "use": "Instant preparation; consumed by idle crafting training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_craft_practice_24"
+    }
+  },
+  {
+    "id": "enhance_practice_24",
+    "name": "Godtear Practice Matrix",
+    "family": "enhance_practice",
+    "tier": 24,
+    "required_skill": "enhancing",
+    "required_level": 138,
+    "region": "Dragonspire",
+    "use": "Instant preparation; consumed by idle enhancing training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_enhance_practice_24"
+    }
+  },
+  {
+    "id": "ore_25",
+    "name": "Aetherium Ore",
+    "family": "ore",
+    "tier": 25,
+    "required_skill": "mining",
+    "required_level": 144,
+    "region": "Worldroot Crown",
+    "use": "Gather at a mineral seam; bars and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "mining",
+      "level": 144
+    },
+    "base_action_seconds": 58,
+    "xp_per_action": 104,
+    "output_per_action": 1
+  },
+  {
+    "id": "wood_25",
+    "name": "Aetherbloom Log",
+    "family": "wood",
+    "tier": 25,
+    "required_skill": "woodcutting",
+    "required_level": 144,
+    "region": "Worldroot Crown",
+    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "woodcutting",
+      "level": 144
+    },
+    "base_action_seconds": 58,
+    "xp_per_action": 104,
+    "output_per_action": 1
+  },
+  {
+    "id": "herb_25",
+    "name": "Aetherlotus",
+    "family": "herb",
+    "tier": 25,
+    "required_skill": "herbalism",
+    "required_level": 144,
+    "region": "Worldroot Crown",
+    "use": "Gather at a herb patch; alchemy and enhancement practice",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 144
+    },
+    "base_action_seconds": 58,
+    "xp_per_action": 104,
+    "output_per_action": 1
+  },
+  {
+    "id": "fish_25",
+    "name": "Aether Skate",
+    "family": "fish",
+    "tier": 25,
+    "required_skill": "fishing",
+    "required_level": 144,
+    "region": "Worldroot Crown",
+    "use": "Catch at a fishing spot; food production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "fishing",
+      "level": 144
+    },
+    "base_action_seconds": 58,
+    "xp_per_action": 104,
+    "output_per_action": 1
+  },
+  {
+    "id": "gem_25",
+    "name": "Aether Crystal",
+    "family": "gem",
+    "tier": 25,
+    "required_skill": "combat",
+    "required_level": 144,
+    "region": "Worldroot Crown",
+    "use": "Boss material cache; jewellery and enhancement",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_25",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "hide_25",
+    "name": "Aether Serpent Hide",
+    "family": "hide",
+    "tier": 25,
+    "required_skill": "combat",
+    "required_level": 144,
+    "region": "Worldroot Crown",
+    "use": "Boss material cache; leather production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_25",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "fibre_25",
+    "name": "Aether Thread",
+    "family": "fibre",
+    "tier": 25,
+    "required_skill": "herbalism",
+    "required_level": 144,
+    "region": "Worldroot Crown",
+    "use": "Gather at a fibre patch; cloth production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 144
+    },
+    "base_action_seconds": 58,
+    "xp_per_action": 104,
+    "output_per_action": 1
+  },
+  {
+    "id": "bar_25",
+    "name": "Aetherium Bar",
+    "family": "bar",
+    "tier": 25,
+    "required_skill": "crafting",
+    "required_level": 144,
+    "region": "Worldroot Crown",
+    "use": "Instant refining; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_bar_25"
+    }
+  },
+  {
+    "id": "leather_25",
+    "name": "Aether Serpent Leather",
+    "family": "leather",
+    "tier": 25,
+    "required_skill": "crafting",
+    "required_level": 144,
+    "region": "Worldroot Crown",
+    "use": "Instant tanning; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_leather_25"
+    }
+  },
+  {
+    "id": "cloth_25",
+    "name": "Aether Thread Cloth",
+    "family": "cloth",
+    "tier": 25,
+    "required_skill": "crafting",
+    "required_level": 144,
+    "region": "Worldroot Crown",
+    "use": "Instant weaving; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_cloth_25"
+    }
+  },
+  {
+    "id": "food_25",
+    "name": "Aether Skate Broth",
+    "family": "food",
+    "tier": 25,
+    "required_skill": "cooking",
+    "required_level": 144,
+    "region": "Worldroot Crown",
+    "use": "Timed cooking; combat recovery food",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_food_25"
+    },
+    "base_action_seconds": 63,
+    "effect": {
+      "type": "restore_health",
+      "amount": 3900
+    }
+  },
+  {
+    "id": "potion_25",
+    "name": "Aetherlotus Tonic",
+    "family": "potion",
+    "tier": 25,
+    "required_skill": "alchemy",
+    "required_level": 144,
+    "region": "Worldroot Crown",
+    "use": "Timed alchemy; temporary consumable",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_potion_25"
+    },
+    "base_action_seconds": 63,
+    "effect": {
+      "type": "attack_bonus",
+      "percent": 6.0,
+      "duration_seconds": 1800,
+      "stacking": "highest_only_per_effect"
+    }
+  },
+  {
+    "id": "craft_practice_25",
+    "name": "Aetherium Practice Assembly",
+    "family": "craft_practice",
+    "tier": 25,
+    "required_skill": "crafting",
+    "required_level": 144,
+    "region": "Worldroot Crown",
+    "use": "Instant preparation; consumed by idle crafting training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_craft_practice_25"
+    }
+  },
+  {
+    "id": "enhance_practice_25",
+    "name": "Aetherlotus Practice Matrix",
+    "family": "enhance_practice",
+    "tier": 25,
+    "required_skill": "enhancing",
+    "required_level": 144,
+    "region": "Worldroot Crown",
+    "use": "Instant preparation; consumed by idle enhancing training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_enhance_practice_25"
+    }
+  },
+  {
+    "id": "ore_26",
+    "name": "Worldheart Ore",
+    "family": "ore",
+    "tier": 26,
+    "required_skill": "mining",
+    "required_level": 150,
+    "region": "Worldroot Crown",
+    "use": "Gather at a mineral seam; bars and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "mining",
+      "level": 150
+    },
+    "base_action_seconds": 60,
+    "xp_per_action": 108,
+    "output_per_action": 1
+  },
+  {
+    "id": "wood_26",
+    "name": "Worldtree Log",
+    "family": "wood",
+    "tier": 26,
+    "required_skill": "woodcutting",
+    "required_level": 150,
+    "region": "Worldroot Crown",
+    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "woodcutting",
+      "level": 150
+    },
+    "base_action_seconds": 60,
+    "xp_per_action": 108,
+    "output_per_action": 1
+  },
+  {
+    "id": "herb_26",
+    "name": "Worldseed",
+    "family": "herb",
+    "tier": 26,
+    "required_skill": "herbalism",
+    "required_level": 150,
+    "region": "Worldroot Crown",
+    "use": "Gather at a herb patch; alchemy and enhancement practice",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 150
+    },
+    "base_action_seconds": 60,
+    "xp_per_action": 108,
+    "output_per_action": 1
+  },
+  {
+    "id": "fish_26",
+    "name": "Worldsea Leviathan Fry",
+    "family": "fish",
+    "tier": 26,
+    "required_skill": "fishing",
+    "required_level": 150,
+    "region": "Worldroot Crown",
+    "use": "Catch at a fishing spot; food production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "fishing",
+      "level": 150
+    },
+    "base_action_seconds": 60,
+    "xp_per_action": 108,
+    "output_per_action": 1
+  },
+  {
+    "id": "gem_26",
+    "name": "Worldheart Diamond",
+    "family": "gem",
+    "tier": 26,
+    "required_skill": "combat",
+    "required_level": 150,
+    "region": "Worldroot Crown",
+    "use": "Boss material cache; jewellery and enhancement",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_26",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "hide_26",
+    "name": "Worldroot Behemoth Hide",
+    "family": "hide",
+    "tier": 26,
+    "required_skill": "combat",
+    "required_level": 150,
+    "region": "Worldroot Crown",
+    "use": "Boss material cache; leather production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "boss_cache",
+      "boss_id": "boss_26",
+      "quantity": 1
+    }
+  },
+  {
+    "id": "fibre_26",
+    "name": "Worldweave",
+    "family": "fibre",
+    "tier": 26,
+    "required_skill": "herbalism",
+    "required_level": 150,
+    "region": "Worldroot Crown",
+    "use": "Gather at a fibre patch; cloth production",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "gather",
+      "skill": "herbalism",
+      "level": 150
+    },
+    "base_action_seconds": 60,
+    "xp_per_action": 108,
+    "output_per_action": 1
+  },
+  {
+    "id": "bar_26",
+    "name": "Worldheart Bar",
+    "family": "bar",
+    "tier": 26,
+    "required_skill": "crafting",
+    "required_level": 150,
+    "region": "Worldroot Crown",
+    "use": "Instant refining; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_bar_26"
+    }
+  },
+  {
+    "id": "leather_26",
+    "name": "Worldroot Behemoth Leather",
+    "family": "leather",
+    "tier": 26,
+    "required_skill": "crafting",
+    "required_level": 150,
+    "region": "Worldroot Crown",
+    "use": "Instant tanning; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_leather_26"
+    }
+  },
+  {
+    "id": "cloth_26",
+    "name": "Worldweave Cloth",
+    "family": "cloth",
+    "tier": 26,
+    "required_skill": "crafting",
+    "required_level": 150,
+    "region": "Worldroot Crown",
+    "use": "Instant weaving; no crafting XP",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_cloth_26"
+    }
+  },
+  {
+    "id": "food_26",
+    "name": "Worldsea Leviathan Fry Skewers",
+    "family": "food",
+    "tier": 26,
+    "required_skill": "cooking",
+    "required_level": 150,
+    "region": "Worldroot Crown",
+    "use": "Timed cooking; combat recovery food",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_food_26"
+    },
+    "base_action_seconds": 65,
+    "effect": {
+      "type": "restore_health",
+      "amount": 4050
+    }
+  },
+  {
+    "id": "potion_26",
+    "name": "Worldseed Elixir",
+    "family": "potion",
+    "tier": 26,
+    "required_skill": "alchemy",
+    "required_level": 150,
+    "region": "Worldroot Crown",
+    "use": "Timed alchemy; temporary consumable",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_potion_26"
+    },
+    "base_action_seconds": 65,
+    "effect": {
+      "type": "defence_bonus",
+      "percent": 6.2,
+      "duration_seconds": 1800,
+      "stacking": "highest_only_per_effect"
+    }
+  },
+  {
+    "id": "craft_practice_26",
+    "name": "Worldheart Practice Assembly",
+    "family": "craft_practice",
+    "tier": 26,
+    "required_skill": "crafting",
+    "required_level": 150,
+    "region": "Worldroot Crown",
+    "use": "Instant preparation; consumed by idle crafting training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_craft_practice_26"
+    }
+  },
+  {
+    "id": "enhance_practice_26",
+    "name": "Worldseed Practice Matrix",
+    "family": "enhance_practice",
+    "tier": 26,
+    "required_skill": "enhancing",
+    "required_level": 150,
+    "region": "Worldroot Crown",
+    "use": "Instant preparation; consumed by idle enhancing training",
+    "trade_policy": "free",
+    "status": "proposed",
+    "source": {
+      "type": "recipe",
+      "recipe_id": "recipe_enhance_practice_26"
+    }
+  }
+]

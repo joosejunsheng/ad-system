@@ -1,0 +1,1 @@
+"""Local idle MMO prototype."""

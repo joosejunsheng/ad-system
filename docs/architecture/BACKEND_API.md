@@ -1,0 +1,212 @@
+# Go API backend
+
+Status: local playable idle slice plus email/password accounts, characters with combat attributes, and single PvE fights against the monster catalog, 2026-12-09 (Asia/Singapore). Authenticated game identity (game routes accepting account sessions), multiplayer, payments, marketplace transactions, equipment persistence and deployment are not implemented.
+
+## Runtime shape
+
+```text
+ad-frontend/src/domain/gameGateway.ts
+        │ HttpGameGateway (temporary X-Player-ID)
+        ▼
+ad-backend/cmd/server ── config (etc/backend.yaml) → svc.ServiceContext → rest.Server
+ad-backend/internal/handler/routes.go ── route table only
+        ├── internal/handler/game ── game routes → internal/store
+        ├── internal/handler/account → internal/logic/account ── accounts, sessions (PostgreSQL)
+        ├── internal/handler/character|battle → internal/logic/character|battle ── characters, fights (PostgreSQL)
+        │       └── internal/combat (engine) + internal/content (monsters.json, xp_curve.json)
+        ├── internal/store ── SQLite GameStore port (current demo state)
+        │       ▼
+        │    internal/domain ── pure timestamp settlement rules
+                ▼
+ad-framework/ (separate Go module `framework`, laid out like intersoft2/framework)
+        ├── lib/init/database ── databaseinit.NewDatabaseClient (process-wide client)
+        ├── models/gorm/database ── database.Main() / MainSlaveDB()
+        ├── models/gorm/schema/maindb ── one file per table + I<X>Model queries
+        └── models/gorm/schemamigrate ── Migrate + integrity guards
+                ▼
+            accounts + character state tables
+```
+
+No single service owns the PostgreSQL schema. It lives in the `ad-framework/` module (see [ad-framework/README.md](https://github.com/joosejunsheng/ad-framework/blob/main/README.md)). `cmd/server` connects once with `databaseinit.NewDatabaseClient` (optional replica via `AETHERDUNGEON_POSTGRES_READONLY_DSN`). Any package, including combat and settlement, then calls `database.Main()` and the `maindb` models (`maindb.NewAccountModelWithCtx(ctx, database.Main()).Create(...)`) instead of declaring its own structs or opening its own pool.
+
+The server owns authoritative action settlement. The client may animate a countdown, but it cannot submit a reward quantity. Every mutation settles the current action before applying its requested change.
+
+The game handlers depend on the `store.GameStore` interface (held in `svc.ServiceContext`), not on SQLite. The current `SQLiteStore` adapter is opened with `store.OpenSQLite`; a PostgreSQL game-state adapter must preserve atomic settlement and `(characterID, requestID)` idempotency without changing domain rules. `HttpGameGateway` connects the React client to these endpoints for the local demo player; it is not an authenticated production integration.
+
+Layout follows intersoft2's `micro-gamesdk` (no proto):
+- `internal/rest.Server` owns the router, the `http.Server`, CORS and graceful shutdown.
+- `internal/handler/routes.go` only declares route groups with `server.AddRoutes(rest.WithMiddlewares(...), rest.WithPrefix(...))`.
+- Each endpoint is an `XxxHandler(svcCtx)` in `internal/handler/<area>`; account endpoints call an `XxxLogic` in `internal/logic/account` and use `internal/types`.
+
+To add an endpoint, write its handler (plus logic and types for account-style endpoints) and add one `rest.Route` entry in `routes.go`. The game routes still use the development `X-Player-ID`; they do not yet accept account session tokens.
+
+## Local development
+
+```sh
+cd backend
+GOCACHE=/private/tmp/aetherdungeon-go-cache go run ./cmd/server   # -f etc/backend.yaml is the default
+```
+
+`etc/backend.yaml` holds the non-secret settings: host/port (default `http://127.0.0.1:8787`), request timeout, the SQLite game-save path, session TTL, CORS origins and the rate limit. Unknown keys are rejected. The old `AETHERDUNGEON_ADDR` / `AETHERDUNGEON_DB` variables are replaced by this file.
+
+PostgreSQL is needed for the account routes and for `cmd/migrate`. Without `AETHERDUNGEON_POSTGRES_DSN` the server still runs the game routes, and the account routes answer `503 service_unavailable`. Variables can be exported or placed in `ad-backend/.env`, which both commands load; shell values win, and `.env` is git-ignored. See [ad-backend/.env.example](https://github.com/joosejunsheng/ad-backend/blob/main/.env.example).
+
+```sh
+cd backend
+cp .env.example .env   # fill in the Supabase connection strings, or a local DSN
+go run ./cmd/migrate
+go run ./cmd/server
+```
+
+| Variable | Purpose |
+|---|---|
+| `AETHERDUNGEON_POSTGRES_DSN` | Server connection. Unset disables PostgreSQL features. |
+| `AETHERDUNGEON_POSTGRES_MIGRATE_DSN` | Optional migration connection (direct or session pooler); falls back to the server DSN. |
+| `AETHERDUNGEON_POSTGRES_READONLY_DSN` | Optional read replica for `database.MainSlaveDB()`. |
+| `AETHERDUNGEON_POSTGRES_SIMPLE_PROTOCOL` | `true`/`false`. Unset means on for port 6543 (transaction pooler), off otherwise. |
+| `AETHERDUNGEON_POSTGRES_MAX_OPEN_CONNS` / `_MAX_IDLE_CONNS` | Pool size, default 10 / 5, kept under Supabase pooler client limits. |
+
+### Supabase
+
+- **Server connection: use the session pooler** (`aws-0-<region>.pooler.supabase.com:5432`, user `postgres.<project-ref>`). It is IPv4-reachable and supports prepared statements. The direct host `db.<project-ref>.supabase.co:5432` also works, but it is IPv6-only unless the project has the IPv4 add-on.
+- **Transaction pooler (port 6543)** works too. It does not support prepared statements, so the backend switches pgx to the simple protocol for that port. `jsonb` columns are `json.RawMessage` because pgx sends `[]byte` as `bytea` under the simple protocol, which PostgreSQL rejects for `jsonb`. Run migrations through the session pooler or direct connection with `AETHERDUNGEON_POSTGRES_MIGRATE_DSN`.
+- **TLS:** a DSN for a `*.supabase.co` / `*.supabase.com` host must use `sslmode=require` or stricter. `prefer`, `allow`, `disable` or an unset `sslmode` would allow a plaintext fallback, so configuration is refused before connecting. `require` encrypts but does not verify the certificate; for verification, download the project's CA certificate and use `sslmode=verify-full&sslrootcert=<path>`.
+- **Data API exposure:** Supabase publishes the `public` schema over its HTTP Data API to anyone with the project's anon key. `schemamigrate.Migrate` therefore enables Row Level Security on every table and verifies it, with no policies. The `anon` and `authenticated` API roles see and change nothing. The backend connects as the table owner (`postgres`) and is unaffected. Do not add RLS policies or use the service-role key from clients without a reviewed access design.
+- The backend connects as `postgres`, which owns the tables it creates. A different role, or tables created by the Supabase dashboard, need their own ownership and RLS review.
+
+At startup, the server only opens the configured store and never issues DDL. Run `go run ./cmd/migrate` explicitly to invoke `schemamigrate.Migrate`: GORM `AutoMigrate` plus the project's PostgreSQL integrity guards in one database transaction, serialized with a transaction-scoped PostgreSQL advisory lock. It is suitable for the present local wiring only; replace it with reviewed, versioned migrations before deployment.
+
+## Account and character schema
+
+| Table | Responsibility |
+|---|---|
+| `accounts` | Durable human identity; normalized email is unique. |
+| `account_credentials` | One bcrypt password hash per account, separated from identity for future passkey/OAuth support. |
+| `characters` | Account-owned identity root: name, selected `visage_id`, lifecycle timestamps; it deliberately does not hold balances or derived combat stats. |
+| `character_wallets` | Current gold-balance projection, one row per character. |
+| `wallet_ledger_entries` | Append-only gold deltas with a transaction reason. |
+| `character_skills` | Independent 1–150 idle-skill XP tracks. |
+| `character_inventory_stacks` | Current stackable-item projection. |
+| `inventory_ledger_entries` | Append-only item quantity deltas with a transaction reason. |
+| `character_attribute_tracks` | Seven independent combat attributes with level and XP. |
+| `equipment_instances` | Unique rolled/enhanced/binding-aware gear instances; not stack inventory. |
+| `character_equipment_slots` | Current equipped-instance reference for each loadout slot. |
+| `character_active_actions` | Hot projection for the one currently running timestamped action. |
+| `character_action_runs` | Durable action history and rules/loadout snapshots at action start. |
+| `action_settlement_batches` | Aggregated settlement checkpoints; never one row per combat hit or idle cycle. |
+| `character_events` | Compact player-facing/audit feed for major mutations and settlements. |
+| `idempotency_operations` | Committed mutation responses keyed by character and request ID. |
+
+Registration creates only `accounts` + `account_credentials` rows and a session. Nothing currently writes characters: the earlier starter-character seeding (skills, stack items, attributes, starter gold and ledger rows, creation event) was removed with the old `/v1/accounts` endpoint and needs a character-creation endpoint. `account_sessions` stores login sessions as SHA-256 token hashes; `accounts.status` is limited to `active`, `suspended`, `banned`.
+
+PostgreSQL guards the structural invariants already known: email uniqueness is case-insensitive; wallet and stack balances cannot be negative; ledger deltas cannot be zero; wallet/inventory ledgers and settlement batches reject updates/deletes; ledger operation keys are idempotent at the appropriate character scope; idempotency records must reference a real character; action request IDs are unique per character; settlement sequence numbers are unique per action run; and composite foreign keys ensure settlement batches and equipped instances belong to the same character as their parent action/slot. Account and character deletion is restricted: auditable history is retained rather than cascade-deleted. Migration verifies index ownership, uniqueness and definitions plus ownership constraints and triggers after installing them, so a same-named but incompatible database object fails closed. These guards do not replace the future settlement transaction: it must update the projection, append ledger entries, add a settlement batch/event and persist idempotency atomically.
+
+## Endpoints
+
+| Method | Path | Purpose |
+|---|---|---|
+| `GET` | `/healthz` | Process health; does not require the database. |
+| `GET` | `/readyz` | SQLite game-store readiness check. |
+| `GET` | `/v1/game/state` | Settles and returns the temporary demo-player state. |
+| `POST` | `/v1/game/actions/start` | Settles, then starts one skill action. |
+| `POST` | `/v1/game/actions/stop` | Settles, then stops the current action. |
+| `POST` | `/v1/game/actions/settle` | Settles unpaid cycles without changing the action. |
+| `PATCH` | `/v1/profile/visage` | Settles, then changes the selected demo-player visage. |
+| `POST` | `/v1/api/account/check_email` | `{"email"}` → `{"email","exists"}`. Rate-limited. |
+| `POST` | `/v1/api/account/register` | `{"email","password"}` → session. Rate-limited. Creates an `active` account; no character. |
+| `POST` | `/v1/api/account/login` | `{"email","password"}` → session. Rate-limited. |
+| `POST` | `/v1/api/account/logout` | Bearer. Revokes this session only → `{"success":true}`. |
+| `GET` | `/v1/api/account/profile` | Bearer → `{"account":{...}}`. |
+
+### Account routes
+
+Session response (register and login log the account in):
+
+```json
+{"token":"<43 chars>","tokenType":"Bearer","expiresAt":"…","account":{"accountId":"<uuid>","email":"a@b.com","status":"active","createdAt":"…"}}
+```
+
+Send `Authorization: Bearer <token>` on logout and profile. Account errors are `{"error":{"code","message"}}` with codes from `ad-framework/lib/consts/errormsg`:
+
+| Code | HTTP | When |
+|---|---|---|
+| `invalid_param` | 400 | malformed JSON, unknown fields, body over 64 KiB |
+| `account_invalid_email` | 400 | not a single plain address, or over 320 bytes |
+| `account_invalid_password` | 400 | not 12–128 characters, or over 72 bytes (bcrypt limit) |
+| `account_email_taken` | 409 | email already registered, in any letter case |
+| `account_invalid_credentials` | 401 | wrong password or unknown email (same response for both) |
+| `account_disabled` | 403 | correct password but status is not `active` |
+| `unauthorized` | 401 | missing, unknown, expired or revoked token, or inactive account |
+| `too_many_requests` | 429 | over the per-IP limit (default 20 per minute) |
+| `service_unavailable` | 503 | PostgreSQL is not configured |
+| `system_error` | 500 | anything else; details are only logged |
+
+### Character and battle routes
+
+All need PostgreSQL and `Authorization: Bearer <token>`. Errors use the same `{"error":{"code","message"}}` shape.
+
+| Method | Path | Body | Returns |
+|---|---|---|---|
+| `POST` | `/v1/api/character/create` | `{"name","visageId"}` | The character, as in `info`. One character per account; all seven attributes start at level 1 with 0 XP. |
+| `GET` | `/v1/api/character/info` | — | `{"character", "attributes":[{"attribute","level","xp","levelXp","nextLevelXp"}], "stats", "combatVersion"}`. `stats` is derived from attribute levels only (no gear yet). |
+| `GET` | `/v1/api/battle/zones` | — | All 12 catalog zones in difficulty order, with `active` marking the ones that can be fought. |
+| `POST` | `/v1/api/battle/monsters` | `{"zoneId"}` | The active zone's monsters with their full combat profile. Rates are percentages (accuracy `92` = 92%). |
+| `POST` | `/v1/api/battle/fight` | `{"monsterId","weapon","relic","requestId"}` | One resolved encounter (below). |
+| `GET` | `/v1/api/battle/history` | — | The latest fights, newest first (`Battle.HistoryLimit`, default 20). |
+
+**Fight rules (implementation of the combat design and monster catalog):**
+- **Loadout:** gear isn't persisted yet, so the request names it. `weapon` is `heavy_melee` (default), `dagger_light`, `ranged` or `magic`. It sets the damage channel and the trained attribute (Strength, Agility, Dexterity, Intelligence). `relic` is empty, `vitality`, `wisdom` or `luck`.
+- **Resolution:** the server picks the seed and runs `combat.SimulateMonsterEncounter`. Both sides start at full HP and attack on their attack-speed schedule. Damage goes through the shared pipeline in `resolve.go`, using the zone's `K` as the mitigation constant. A fight is `won`, `lost` (player at 0 HP) or `timeout` (`Battle.MaxFightDuration`, default 10 minutes of fight time).
+- **Monster abilities:** all 13 used by the catalog run. Special skills fire on their initial delay and cooldown in place of a basic attack. `flicker_strike` gives +10 Evasion points for 5s (cap 65), `ward_pulse` +15% MR for 6s, `armor_sunder` −12% player Defense for 6s, and `short_barrier` a 6%-max-HP shield for 8s that replaces itself. The phase rules are `phase_enrage` (+12% outgoing below 35% HP) and `phase_ward` (+15% MR from 70% HP). The catalog's effect text is checked against this library at start-up, so a changed or unknown ability stops the server instead of being ignored.
+- **XP:** a win awards the monster's `base_xp`, split 75% to the weapon attribute and 25% to the relic (100% weapon without a relic) by `AllocateCombatXP`. A capped track's share goes to the other track or to mastery XP. Levels follow `data/content/xp_curve.json`, capped at 99. Losses and timeouts award nothing, and nothing is lost.
+- **Pacing:** a fight occupies the character for its simulated duration (`battle.finishesAt`). Another fight before then is refused with `409 battle_in_progress`. Fights for one character are serialised by locking its attribute rows.
+- **Idempotency:** repeating a `requestId` returns the recorded fight (`"replayed": true`) and awards nothing new. Its event log is rebuilt from the stored seed and attribute snapshot. Reusing a `requestId` for a different monster or loadout is `409 battle_request_conflict`.
+- **Response:** `battle` (summary and `finishesAt`), `loadout`, `monster`, `playerMaxHp`/`monsterMaxHp`, `xp`, `levelUps`, current `attributes`, and `events`. `events` is the hit-by-hit log, each entry with `t`, `actor`, `skillId`, `hit`, `critical`, `damage`, `absorbed`, `effects`, and both sides' HP afterwards. A normal-monster fight is about 20–35 events, roughly 5 KB.
+- **Storage:** each fight is one `character_battles` row (seed, outcome, HP left, XP, loadout and attribute snapshots, combat and monster balance versions) plus one `battle_resolved` `character_events` row. The hit log is not stored.
+
+| Code | HTTP | When |
+|---|---|---|
+| `character_not_found` | 404 | the account has no character yet |
+| `character_exists` | 409 | the account already has one |
+| `character_invalid_name` | 400 | not 3–24 letters, digits, single spaces, `'` or `-`, starting with a letter |
+| `character_invalid_visage` | 400 | not `visage-01` … `visage-06` |
+| `battle_zone_not_found` / `battle_monster_not_found` | 404 | unknown, or in a zone that isn't active |
+| `battle_invalid_loadout` | 400 | unknown weapon or relic |
+| `battle_invalid_request_id` | 400 | `requestId` missing or over 128 bytes |
+| `battle_request_conflict` | 409 | `requestId` reused for a different fight |
+| `battle_in_progress` | 409 | the previous fight's duration hasn't passed |
+
+**Config (`etc/backend.yaml` → `Battle`):** `ContentDir` (`../data/content`), `ActiveZones` (default only `emberwood_fringe`), `MaxFightDuration`, `HistoryLimit`.
+
+**Not built yet:** gear and its stat bonuses, food and HP carry-over between fights, the long idle Farm loop (repeated fights over hours), loot from `loot_profile`, party scaling, World Bosses, and the frontend wiring.
+
+**Account status** is `active`, `suspended` or `banned` (a database check). Registration creates `active` accounts. Only `active` accounts can log in or use their sessions, so suspending or banning an account stops its tokens immediately. A wrong password never reveals the status. There is no admin endpoint yet; an operator sets the status in the database.
+
+**Security notes:**
+- **Passwords:** bcrypt, cost 10. Unknown-email logins still run a bcrypt comparison, so timing doesn't reveal which emails exist.
+- **Tokens:** 32 random bytes. Only their SHA-256 is stored (`account_sessions.token_hash`). They expire after the TTL and are never extended; `last_seen_at` is updated at most once a minute.
+- **Email lookup:** `check_email` reveals whether an email is registered, which live sign-up feedback needs; it and register/login are rate-limited per client IP. The limiter is in memory per process and keys on the TCP peer address, so running behind a proxy needs a trusted-proxy rule in `middleware.ClientIP`.
+- **Logging:** request bodies are never logged.
+- **Not built yet:** email verification, password reset or change, and listing or revoking other sessions.
+
+
+Mutation body fields:
+
+```json
+{"skillId":"mining","requestId":"client-generated-operation-id"}
+```
+
+The visage endpoint uses `visageId` instead of `skillId`. `Idempotency-Key` takes precedence over the body `requestId`. A repeated request for the same player and operation ID returns the originally committed mutation response; reward credits and checkpoints are not duplicated.
+
+## Settlement contract
+
+- `startedAt` and `endsAt` are server timestamps in Unix milliseconds.
+- Effective settlement time is `min(server_now, endsAt)`.
+- New cycles are `floor((effective_time - startedAt) / skill_duration) - credited_cycles`.
+- The eight-hour deadline is never extended by reads, reconnects or repeated settlement calls.
+- State, inventory, skill XP, credited cycles and the idempotency record commit in one SQLite transaction.
+- Shared world-boss deadlines and notifications are intentionally outside this personal-action transaction; they will use durable jobs later.
+
+## Deliberate non-goals in this slice
+
+There is no login/session service, email verification, password-reset flow, rate limiting, CSRF policy, account/alt-limit policy, authenticated character-selection middleware, marketplace, guild operation, combat encounter replay, equipment mutation, or payment integration yet. Registration is not safe to expose publicly until the authentication and abuse-prevention pieces are implemented.
