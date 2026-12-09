@@ -39,6 +39,12 @@ Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use 
 
 ## Work log
 
+### 2026-12-09 — Combat Farm start-time rules freeze
+
+- **Confirmed requirement:** a Farm uses the exact combat/player state that existed when Start Farm was pressed. Mid-run buffs, potion use, equipment changes and live balance/content updates apply only to a subsequent Farm.
+- **ad-backend:** the active Farm rules JSON now persists the combat config, monster-ability tuning, XP thresholds and level cap. Settlement and current-encounter projection use those persisted values rather than reloading live combat content. Final XP application also uses the frozen curve/cap.
+- **Tests/verification:** added snapshot JSON and frozen-XP-threshold coverage; `gofmt`, `go test ./...`, `go vet ./...`, and `go build ./...` passed in `ad-backend`. Existing active Farms created before this data shape require a compatibility fallback before release.
+
 ### 2026-12-09 — Deterministic Combat Farm encounters and bounded backend feed
 
 - **ad-backend:** implemented zone-based Combat Farm starts. `zoneId` snapshots eligible normal and elite monster profiles plus their loot tables; the Farm derives the monster for every fight from the persisted Farm seed and encounter sequence. Automatic boss entry is excluded. Legacy `monsterId` starts remain supported as a fixed-monster fallback for compatibility.
