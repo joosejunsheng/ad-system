@@ -1,6 +1,6 @@
 # Go API backend
 
-Status: local playable idle slice plus email/password accounts, characters with combat attributes, and single PvE fights against the monster catalog, 2026-12-09 (Asia/Singapore). Since 2026-12-09 the idle game routes require an account session and keep their state in PostgreSQL; the SQLite store is gone. Multiplayer, payments, marketplace transactions, equipment persistence and deployment are not implemented.
+Status: local playable idle slice plus email/password accounts, characters with combat attributes, server-selected PvE fights and timestamp-settled combat Farms, 2026-12-09 (Asia/Singapore). Since 2026-12-09 the idle game routes require an account session and keep their state in PostgreSQL; the SQLite store is gone. Multiplayer, payments, marketplace transactions, equipment persistence and deployment are not implemented.
 
 ## Runtime shape
 
@@ -29,14 +29,14 @@ No single service owns the PostgreSQL schema. It lives in the `ad-framework/` mo
 
 The server owns authoritative action settlement. The client may animate a countdown, but it cannot submit a reward quantity. Every mutation settles the current action before applying its requested change.
 
-The game logic (`internal/logic/game`) runs every mutation through one helper, `mutate`, which opens one database transaction and inside it:
+The game logic (`internal/logic/game`) runs every idle mutation through one helper, `mutate`, which opens one database transaction and inside it:
 
-1. locks the logged-in account's character row (`SELECT … FOR UPDATE`), so two requests for one character run one after the other;
+1. takes the character's action-slot advisory lock, so idle/Farm transitions serialize without locking the character root row;
 2. if the request carries an ID and `idempotency_operations` already holds it, returns the stored response unchanged;
 3. loads gold, skills, stacks and the active action, applies the pure `internal/domain` rule with the server time, and writes only the difference: gold and item changes through the append-only wallet and inventory ledgers, changed skill rows, a settlement batch on the action run that earned the cycles, and the action run and active-action rows;
 4. stores the response under the request ID.
 
-Any error rolls everything back. Without the row lock, eight concurrent settlements credited 20 cycles for 10 cycles of work in the integration test; with it they credit 10.
+Any error rolls everything back. Combat uses a separate combat-slot advisory lock and locks attribute rows only while applying XP. Wallet, inventory and other independent grants do not wait on a character-root lock.
 
 Layout follows intersoft2's `micro-gamesdk` (no proto):
 - `internal/rest.Server` owns the router, the `http.Server`, CORS and graceful shutdown.
@@ -158,7 +158,7 @@ All need PostgreSQL and `Authorization: Bearer <token>`. Errors use the same `{"
 | `POST` | `/v1/api/battle/preview` | `{"monsterId","weapon","relic"}` | How a fight would go (below). Fights and records nothing. |
 | `GET` | `/v1/api/battle/zones` | — | All 12 catalog zones in difficulty order, with `active` marking the ones that can be fought. |
 | `POST` | `/v1/api/battle/monsters` | `{"zoneId"}` | The active zone's monsters with their full combat profile. Rates are percentages (accuracy `92` = 92%). |
-| `POST` | `/v1/api/battle/fight` | `{"monsterId","weapon","relic","requestId"}` | One resolved encounter (below). |
+| `POST` | `/v1/api/battle/fight` | `{"zoneId","weapon","relic","requestId"}` | One resolved encounter against a server-random monster from the active zone (below). |
 | `GET` | `/v1/api/battle/history` | — | The latest fights, newest first (`Battle.HistoryLimit`, default 20). |
 | `POST` | `/v1/api/battle/farm/start` | `{"monsterId","weapon","relic","requestId"}` | Starts a combat Farm (below). `requestId` optional. |
 | `POST` | `/v1/api/battle/farm/status` | `{}` | Credits the Farm's finished fights and reports it; `farm` is null when none is running. |
@@ -179,11 +179,12 @@ All need PostgreSQL and `Authorization: Bearer <token>`. Errors use the same `{"
 - **Loadout:** gear isn't persisted yet, so the request names it. `weapon` is `heavy_melee` (default), `dagger_light`, `ranged` or `magic`. It sets the damage channel and the trained attribute (Strength, Agility, Dexterity, Intelligence). `relic` is empty, `vitality`, `wisdom` or `luck`.
 - **Resolution:** the server picks the seed and runs `combat.SimulateMonsterEncounter`. Both sides start at full HP and attack on their attack-speed schedule. Damage goes through the shared pipeline in `resolve.go`, using the zone's `K` as the mitigation constant. A fight is `won`, `lost` (player at 0 HP) or `timeout` (`Battle.MaxFightDuration`, default 10 minutes of fight time).
 - **Monster abilities:** all 13 used by the catalog run. Special skills fire on their initial delay and cooldown in place of a basic attack. `flicker_strike` gives +10 Evasion points for 5s (cap 65), `ward_pulse` +15% MR for 6s, `armor_sunder` −12% player Defense for 6s, and `short_barrier` a 6%-max-HP shield for 8s that replaces itself. The phase rules are `phase_enrage` (+12% outgoing below 35% HP) and `phase_ward` (+15% MR from 70% HP). The catalog's effect text is checked against this library at start-up, so a changed or unknown ability stops the server instead of being ignored.
-- **XP:** a win awards the monster's `base_xp`, split 75% to the weapon attribute and 25% to the relic (100% weapon without a relic) by `AllocateCombatXP`. A capped track's share goes to the other track or to mastery XP. Levels follow `data/content/xp_curve.json`, capped at 99. Losses and timeouts award nothing, and nothing is lost.
-- **Pacing:** a fight occupies the character for its simulated duration (`battle.finishesAt`). Another fight before then is refused with `409 battle_in_progress`. Fights for one character are serialised by locking its attribute rows.
-- **Idempotency:** repeating a `requestId` returns the recorded fight (`"replayed": true`) and awards nothing new. Its event log is rebuilt from the stored seed and attribute snapshot. Reusing a `requestId` for a different monster or loadout is `409 battle_request_conflict`.
+- **Encounter selection:** `zoneId` must name an active zone. The server chooses one of that zone's normal, elite or boss monsters using a server-generated seed; the client cannot choose a specific monster. The selected monster and seed are stored in the battle row, so retries replay the same encounter.
+- **XP:** a win awards the monster's `base_xp`, represented and rounded to two decimal places, split 75% to the weapon attribute and 25% to the relic (100% weapon without a relic) by `AllocateCombatXP`. A capped track's share goes to the other track or to mastery XP. Levels follow `data/content/xp_curve.json`, capped at 99. Losses and timeouts award nothing, and nothing is lost.
+- **Pacing:** a fight occupies the character for its simulated duration (`battle.finishesAt`). Another fight before then is refused with `409 battle_in_progress`. Combat decisions use a combat-slot advisory lock; only the attribute rows being updated are locked, so unrelated wallet, inventory, gift and buff writes are not blocked by a character-root lock.
+- **Idempotency:** repeating a `requestId` returns the recorded fight (`"replayed": true`) and awards nothing new. Its event log is rebuilt from the stored seed and attribute snapshot. Reusing a `requestId` for a different zone or loadout is `409 battle_request_conflict`.
 - **Response:** `battle` (summary and `finishesAt`), `loadout`, `monster`, `playerStats` (the stats fought with, rebuilt from the snapshot on a replay), `playerMaxHp`/`monsterMaxHp`, `xp`, `levelUps`, current `attributes`, and `events`. `events` is the hit-by-hit log, each entry with `t`, `actor`, `skillId`, `hit`, `critical`, `damage`, `absorbed`, `effects`, and both sides' HP afterwards. A normal-monster fight is about 20–35 events, roughly 5 KB.
-- **Storage:** each fight is one `character_battles` row (seed, outcome, HP left, XP, loadout and attribute snapshots, combat and monster balance versions) plus one `battle_resolved` `character_events` row. The hit log is not stored.
+- **Storage:** each fight is one `character_battles` row (seed, selected monster, outcome, HP left, XP, loadout and attribute snapshots, combat and monster balance versions) plus one `battle_resolved` `character_events` row. The hit log is not stored. XP fields use PostgreSQL `numeric(20,2)`; the API uses two-decimal numeric values.
 
 | Code | HTTP | When |
 |---|---|---|
@@ -199,13 +200,13 @@ All need PostgreSQL and `Authorization: Bearer <token>`. Errors use the same `{"
 | `battle_farm_in_progress` | 409 | a manual fight while a Farm is running |
 | `battle_farm_not_found` | 404 | `farm/stop` with no Farm running |
 
-**Combat Farm** (`/v1/api/battle/farm/*`): the idle loop. The character fights one monster again and again for up to 8 hours, and is credited whenever it asks.
-- **No server timers.** Nothing runs between requests. Start fixes a plan: the stats, attack skill, monster profile, loot table, a random Farm seed, the respawn gap and the 8-hour deadline. It is stored as the run's `rules_snapshot`. Every later request replays the fights finished since the last checkpoint and credits them. Fight *n* uses seed `FightSeed(farmSeed, n)`, so the same fights come out however often, or rarely, the Farm is checked: settling every 7 seconds and once at the end credit the same fights, gold and items (unit-tested).
+**Combat Farm** (`/v1/api/battle/farm/*`): the idle loop. The character fights one monster again and again for up to 8 hours, and advances a pending aggregate whenever it asks.
+- **No server timers.** Nothing runs between requests. Start fixes a plan: the stats, attack skill, monster profile, loot table, a random Farm seed, the respawn gap and the 8-hour deadline. It is stored as the run's `rules_snapshot`. Every later request replays the fights finished since the last checkpoint and adds them to the pending aggregate. Fight *n* uses seed `FightSeed(farmSeed, n)`, so the same fights come out however often, or rarely, the Farm is checked.
 - **Timeline:** a fight starts at the checkpoint, lasts its simulated duration, then the respawn gap passes (`Battle.FarmRespawn`, default 2s) before the next. Only fights that have *finished* by now are credited. None finishing after the deadline (start + 8h) is credited.
 - **Each fight:** full HP, no food. A win gives the monster's XP (split as in a manual fight, at the levels reached so far, so levels gained mid-Farm count for XP but the fight stats stay those of the start) and rolls the monster's loot table: gold in its range and each drop by chance and quantity. A loss or timeout ends the Farm as `defeated` (nothing for that fight, nothing lost).
-- **Crediting:** one transaction under the character row lock. Gold and items go through the wallet and inventory ledgers (`reason_type = action_settlement`, `reason_id` = the run). XP goes to the attribute tracks. One `action_settlement_batches` row records the time covered, fights credited and the rewards. The active-action row holds the fight index (`credited_cycles`). One request credits at most 20,000 fights; 8 hours of Mossrat (about 4,700) took under 0.2 s in tests.
+- **Crediting:** polling advances only the timestamp checkpoint and a compact pending aggregate on `character_active_actions`; it does not append reward ledgers or mutate combat XP. At stop, deadline, defeat or replacement, one transaction applies the accumulated XP, one wallet delta and one inventory delta per item, then writes one `action_settlement_batches` row with queryable `kills`, `xp_granted`, `mastery_xp` and `gold_granted` columns plus the loot map in `loot_snapshot` JSON. The active-action row holds the checkpoint and pending aggregate. One request credits at most 20,000 fights; 8 hours of Mossrat (about 4,700) took under 0.2 s in tests.
 - **One action at a time:** a Farm uses the same action slot as idle skills (`skill_id = combat_farm`). Starting a Farm credits and replaces a running idle skill or Farm. Every idle-game request (`/v1/game/*`) credits a running Farm first. Starting an idle skill replaces it, and stopping stops it. Manual fights are refused while it runs; a Farm can't start while a manual fight is still in progress.
-- **Response** (all three): `farm` (`runId`, monster, `loadout`, `status` `active`/`finished`/`stopped`/`replaced`/`defeated`, `startedAt`, `endsAt`, `fightsCompleted`, `currentFightStartedAt`, `respawnSeconds`, `playerStats`), `settled` (what this call credited: `fights`, `wins`, `gold`, `items`, `xp`, `masteryXp`, `levelUps`, `endOutcome`), `totals` (the whole Farm, when it ended in this call), and the character's `gold` and `inventory` afterwards. `start` and `stop` with a `requestId` replay their recorded response.
+- **Response** (all three): `farm` (`runId`, monster, `loadout`, `status` `active`/`finished`/`stopped`/`replaced`/`defeated`, `startedAt`, `endsAt`, `fightsCompleted`, `currentFightStartedAt`, `respawnSeconds`, `playerStats`), `settled` (what this call added to the pending aggregate: `fights`, `wins`, `gold`, `items`, `xp`, `masteryXp`, `levelUps`, `endOutcome`), `totals` (the whole Farm when it ended or was replaced in this call), and the character's `gold` and `inventory` afterwards. While active, pending Farm rewards are not yet in those projections. `start` and `stop` with a `requestId` replay their recorded response.
 - **Loot tables** are in `data/content/loot_tables.json`, keyed by the monster's `loot_profile`. A monster whose profile has no table drops nothing; for now that is every catalog monster.
 - **Mock content:** with `Battle.MockMonsters: true` (on in `etc/backend.yaml`, for local development only), `data/content/mock_monsters.json` adds the always-open zone `training_grounds` with **Mossrat**, about 4 s per kill at level 1, and its loot table `training_grounds_mock_loot` (1–3 gold, Mossrat Hide always, Copper Ore 30%, Quartz 5%). Both are marked as test content, not balance.
 
@@ -237,7 +238,7 @@ The visage endpoint uses `visageId` instead of `skillId`. `Idempotency-Key` take
 - Effective settlement time is `min(server_now, endsAt)`.
 - New cycles are `floor((effective_time - startedAt) / skill_duration) - credited_cycles`.
 - The eight-hour deadline is never extended by reads, reconnects or repeated settlement calls.
-- Wallet and inventory ledger entries, stack and skill projections, the settlement batch, action run and active-action rows and the idempotency record commit in one PostgreSQL transaction that holds the character row lock.
+- Wallet and inventory ledger entries, stack and skill projections, the settlement batch, action run and active-action rows and the idempotency record commit in one PostgreSQL transaction. Idle mutations use the action-slot advisory lock; combat/Farm finalization also takes the combat-slot advisory lock and locks only the rows it updates.
 - A settlement batch covers `[startedAt + previously credited cycles × duration, + new cycles × duration)` of its run; its sequence numbers start at 0 per run.
 - Shared world-boss deadlines and notifications are intentionally outside this personal-action transaction; they will use durable jobs later.
 
