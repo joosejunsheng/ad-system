@@ -19,7 +19,7 @@
 
 ## 1. Design position
 
-The goal is not to copy another MMORPG’s monster mechanics. It is to keep the incentives that work and remove mechanics that become unfair or exploitable in a 10-hour idle game.
+The goal is not to copy another MMORPG’s monster mechanics. It is to keep the incentives that work and remove mechanics that become unfair or exploitable in an idle game whose actions run for up to 8 hours.
 
 - RuneScape’s independently advancing skill model supports permanent, action-linked progression rather than a generic character-level stat dump.[1]
 - Guild Wars demonstrates deliberate, restricted skill selection; this game translates that into a six-slot deterministic tactical bar rather than a manual action rotation.[2]
@@ -90,7 +90,7 @@ The progression goal is not that every normal dies at the same speed. Armor, war
 
 | Rank | Activity placement | Fight target | Counter budget | Skill limit |
 |---|---|---|---|---:|
-| Normal | 10-hour Open-Zone and Contract Farms | ~12–40 seconds | One pressure | 2 |
+| Normal | 8-hour Open-Zone and Contract Farms | ~12–40 seconds | One pressure | 2 |
 | Elite | Optional Farm event; Elite Delve; Dungeon | ~50–120 seconds solo | Two pressures | 3 |
 | Boss | Boss Expedition; Dungeon final; rare Contract objective | Up to 5 minutes solo | Two pressures + one phase rule | 4 |
 
@@ -100,7 +100,7 @@ A **pressure** is one meaningful demand on the player: high physical Defense, hi
 
 ## 4. Naming hierarchy
 
-The player sees normal enemies thousands of times in 10-hour Farms. Their names must communicate what they are immediately.
+The player sees normal enemies thousands of times across 8-hour Farms (one Farm is roughly 700–2,400 fights at 12–40 seconds each). Their names must communicate what they are immediately.
 
 | Rank | Naming rule | Examples |
 |---|---|---|
@@ -110,7 +110,7 @@ The player sees normal enemies thousands of times in 10-hour Farms. Their names 
 
 ## 5. Normal monster design
 
-Normals are solo-only. They exist to make a 10-hour Farm interesting without making it unsafe or opaque.
+Normals are solo-only. They exist to make an 8-hour Farm interesting without making it unsafe or opaque.
 
 | Archetype | What it tests | What it must not do |
 |---|---|---|
@@ -218,11 +218,11 @@ These are excluded because they either create exploit loops, make an idle loss u
 | DoT/proc loop farms XP | DoT/procs contribute to a defeat but never generate XP events. |
 | Evasion makes targets impossible | Evasion is capped at 65%; global player hit floor remains 5%. |
 | Boss self-healing creates unwinnable runs | No monster self-heal exists in v1. |
-| Barrier loops stall 10-hour Farm | Barrier is capped at 6% Max HP, lasts 8 seconds, and replaces itself. |
+| Barrier loops stall an 8-hour Farm | Barrier is capped at 6% Max HP, lasts 8 seconds, and replaces itself. |
 | Defense shred stacks forever | `armor_sunder` is −12%, 6 seconds, non-stacking. |
 | Crit build is deleted by bosses | Boss Critical Resistance is capped at 25%; catalog maximum is 16.4%. |
 | Party carries alts | 60% of equal-share damage threshold; no AFK reward. |
-| Offline retry loop wastes 10 hours | Farm checkpoint/safety rules stop after repeated deaths. |
+| Offline retry loop wastes the whole 8-hour run | Farm checkpoint/safety rules stop after repeated deaths. |
 | Old zones become best XP forever | Challenge multiplier reduces trivial-enemy reward efficiency. |
 | Client manipulates rewards | Server owns seed, session state, combat resolution, and idempotent reward ledger. |
 
@@ -299,8 +299,8 @@ This boss has mixed incoming pressure and a controlled phase, but it has neither
 
 | Activity | Monster selection rule |
 |---|---|
-| 10-hour Open-Zone Farm | Selects zone normals by configured weights; may offer eligible elites according to the player’s elite policy; never enters bosses. |
-| 10-hour Contract Farm | Raises the weight of the selected family; awards Contract tokens; may create named elite milestones; never makes non-contract monsters inaccessible. |
+| 8-hour Open-Zone Farm | Selects zone normals by configured weights; may offer eligible elites according to the player’s elite policy; never enters bosses. |
+| 8-hour Contract Farm | Raises the weight of the selected family; awards Contract tokens; may create named elite milestones; never makes non-contract monsters inaccessible. |
 | 10-minute Elite Delve | Selects 3–5 elites from the zone or a themed subset, then one mini-boss profile. |
 | 30-minute Dungeon | Selects curated normal packs, 2–4 elites, and a final zone boss or dungeon-specific boss. |
 | 5-minute Boss Expedition | Starts one named catalog boss; solo by default, optional party 2–6. |

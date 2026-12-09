@@ -39,6 +39,11 @@ Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use 
 
 ## Work log
 
+### 2026-12-09 — Combat Farms set to the 8-hour action limit
+
+- The user decided combat Farms use the same 8-hour limit as every other action (decision 49). `docs/catalogue/encounters/MONSTER_SYSTEM.md` (design position, rank table, naming, normal monsters, risk table, activity table) and `MONSTER_CATALOG.md` now say 8-hour Farms instead of 10-hour; the PRD combat paragraph and BACKEND_API's not-built list state the limit. No code, data or frontend text referred to 10 hours.
+- Still open for the Farm loop: loot tables for each `loot_profile` (none exist), the defeat rule (stop on the first defeat, as the PRD says, or after repeated deaths, as the handbook says), food and HP carry-over, and whether stats stay fixed from the Farm's start or update after level-ups.
+
 ### 2026-12-09 — Combat profile breakdown and battle preview
 
 - **ad-backend combat engine:** `Config.Breakdown` explains each derived stat as additive sources (base, each attribute, gear, cap) with its group, unit and cap. `ExpectedAttack` gives hit chance, critical chance, mitigation, normal and critical hit damage, expected damage per attack and expected DPS from the same pipeline as `ResolveAttack`; `EstimateMatchup` runs the real encounter loop with seeds 1..N without building the hit log. The weapon/relic loadout rules moved from `logic/battle` into `combat` (`Loadout`, `ParseLoadout`).

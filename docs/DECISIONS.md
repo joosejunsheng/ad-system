@@ -56,6 +56,8 @@ Recorded 2026-12-05, last updated 2026-12-09, Asia/Singapore. Confirmed means se
 
 48. **Combat profile and battle preview endpoints (user request, 2026-12-09).** The user asked for a profile breakdown endpoint, with the profile joined to the combat endpoints and whatever related pieces are needed. Implemented choices (not separately confirmed): `POST /v1/api/character/profile` returns the seven attributes with per-level values and which ones the requested loadout trains, plus every derived stat as additive sources (base, attribute, gear, cap); `POST /v1/api/battle/preview` returns per-attack expected damage both ways and 200 fixed-seed simulated fights, without fighting; fight responses include the stats fought with. Profile, preview and fight derive stats through one function that will also add gear bonuses. The weapon/relic loadout rules moved into the combat engine package. The damage resolver was split into roll-independent terms and rolls; 200,000 random attacks give byte-identical results before and after, so recorded fights replay unchanged.
 
+49. **Combat Farms use the same 8-hour limit (user decision, 2026-12-09).** The monster system handbook described 10-hour Open-Zone and Contract Farms, which conflicted with decision 2. The user decided both are 8 hours. The handbook and catalog overview now say 8-hour Farms; decision 2 stands unchanged for every action, combat included.
+
 ## Proposed implementation choices
 
 - 26 content unlock milestones per family, distinct from 150 skill levels.

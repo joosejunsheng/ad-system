@@ -4,7 +4,7 @@
 
 ## Naming convention
 
-- **Normals:** short, obvious names because players see them repeatedly in a 10-hour Farm: `Boar`, `Imp`, `Mole`, `Crab`, `Bat`, `Golem`.
+- **Normals:** short, obvious names because players see them repeatedly in an 8-hour Farm: `Boar`, `Imp`, `Mole`, `Crab`, `Bat`, `Golem`.
 - **Elites:** more distinct names because they are special encounters: `Smoldering Treant`, `Forge Warden`, `Eclipse Arbiter`.
 - **Bosses:** oppressive, memorable names with `The` treatment: `The Ashen Tyrant`, `The Quarry King`, `The Astral Devourer`.
 

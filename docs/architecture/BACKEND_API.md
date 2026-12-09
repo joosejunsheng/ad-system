@@ -196,7 +196,7 @@ All need PostgreSQL and `Authorization: Bearer <token>`. Errors use the same `{"
 
 **Config (`etc/backend.yaml` → `Battle`):** `ContentDir` (`../data/content`), `ActiveZones` (default only `emberwood_fringe`), `MaxFightDuration`, `HistoryLimit`.
 
-**Not built yet:** gear and its stat bonuses, food and HP carry-over between fights, the long idle Farm loop (repeated fights over hours), loot from `loot_profile`, party scaling, World Bosses, and the frontend wiring.
+**Not built yet:** gear and its stat bonuses, food and HP carry-over between fights, the idle Farm loop (repeated fights for up to 8 hours, like every action), loot from `loot_profile`, party scaling, World Bosses, and the frontend wiring.
 
 **Account status** is `active`, `suspended` or `banned` (a database check). Registration creates `active` accounts. Only `active` accounts can log in or use their sessions, so suspending or banning an account stops its tokens immediately. A wrong password never reveals the status. There is no admin endpoint yet; an operator sets the status in the database.
 
