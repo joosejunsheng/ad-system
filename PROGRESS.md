@@ -39,6 +39,15 @@ Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use 
 
 ## Work log
 
+### 2026-12-09 — Backend implementation and gameplay audit
+
+- Reviewed the canonical requirements (`README.md`, `PROGRESS.md`, `docs/PRD.md`, `docs/DECISIONS.md`), the combat contract, the backend API contract, `ad-backend/`, `ad-framework/`, and the React gateway boundary.
+- Confirmed implemented backend scope: PostgreSQL/Supabase account sessions; one-character creation; seven persistent combat attributes; wallet/inventory projections with append-only ledgers; timestamp-settled idle actions; deterministic combat profile/preview/single-fight/history endpoints; and an 8-hour timestamp-settled combat Farm with deterministic replay, XP, mock loot and action-slot replacement.
+- Confirmed gameplay gaps: gear/equipment ownership and stat bonuses, food and HP carry-over, catalog loot tables, crafting/equipment/enhancement runtime, quests, marketplace, World Bosses, party scaling and frontend combat/Farm wiring are not implemented. The API still accepts a requested weapon/relic directly, so it is a scaffold rather than an ownership-safe equipment system.
+- Findings requiring follow-up (no code change made in this audit): Farm request IDs are validated at 128 bytes but prefixed keys (`farm-start:`, `farm-stop:`) are stored in 128-byte database columns; a 128-byte request can therefore fail during persistence. A Farm that reaches its deadline remains in the active-action projection until another endpoint replaces/stops it, and a direct manual fight is still rejected while that stale Farm exists. Replayed battle responses rebuild `attributes` from current tracks, so replaying an old request after later fights does not return the original response shape. The legacy `combat` idle skill remains exposed alongside the new combat Farm despite the product's nine non-combat skill loops.
+- Verification: `python3 tools/validate_content.py` passed; `go test ./...`, `go vet ./...`, and `go build ./...` passed in `ad-framework`; `go vet ./...`, `go build ./...`, and the backend `go test ./...` passed after allowing the test server's local loopback listener. The first sandboxed backend test attempt failed only because IPv6 `httptest` binding was prohibited by the environment. No PostgreSQL integration run was available in this audit.
+- Next: fix the three runtime findings, remove or explicitly retire the legacy idle combat action, then wire the Farm to the frontend and add canonical monster loot before treating the internal combat loop as gameplay-complete.
+
 ### 2026-12-09 — Combat Farm loop (mock monster and loot)
 
 - The user asked for a loop that kills a monster every few seconds with realistic damage, and puts all items in the inventory when stopped. Built in ad-backend: `POST /v1/api/battle/farm/start`, `status` and `stop` (decision 50, contract in `docs/architecture/BACKEND_API.md`).
