@@ -160,8 +160,8 @@ All need PostgreSQL and `Authorization: Bearer <token>`. Errors use the same `{"
 | `POST` | `/v1/api/battle/monsters` | `{"zoneId"}` | The active zone's monsters with their full combat profile. Rates are percentages (accuracy `92` = 92%). |
 | `POST` | `/v1/api/battle/fight` | `{"zoneId","weapon","relic","requestId"}` | One resolved encounter against a server-random monster from the active zone (below). |
 | `GET` | `/v1/api/battle/history` | — | The latest fights, newest first (`Battle.HistoryLimit`, default 20). |
-| `POST` | `/v1/api/battle/farm/start` | `{"monsterId","weapon","relic","requestId"}` | Starts a combat Farm (below). `requestId` optional. |
-| `POST` | `/v1/api/battle/farm/status` | `{}` | Credits the Farm's finished fights and reports it; `farm` is null when none is running. |
+| `POST` | `/v1/api/battle/farm/start` | `{"zoneId","weapon","relic","requestId"}` | Starts a zone Farm with server-selected encounters (below). `monsterId` remains a legacy fixed-monster fallback. `requestId` optional. |
+| `POST` | `/v1/api/battle/farm/status` | `{"afterSequence"}` | Credits completed fights and returns bounded encounter/loot feed entries after the optional cursor; `farm` is null when none is running. |
 | `POST` | `/v1/api/battle/farm/stop` | `{"requestId"}` | Credits every finished fight, ends the Farm and returns its totals. |
 
 **Combat profile** (`POST /v1/api/character/profile`): what the character fights with, and why.

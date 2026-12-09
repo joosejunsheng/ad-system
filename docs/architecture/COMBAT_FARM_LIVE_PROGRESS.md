@@ -1,6 +1,6 @@
 # Combat Farm live-progress design
 
-**Status:** proposed architecture, 2026-12-09 (Asia/Singapore). It does not change a confirmed product decision until accepted.
+**Status:** partially implemented backend architecture, 2026-12-09 (Asia/Singapore). Zone-based deterministic encounters and the bounded PostgreSQL feed are implemented; React rendering/polling and optional SSE remain unfinished.
 
 ## Goal
 

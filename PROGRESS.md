@@ -39,6 +39,13 @@ Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use 
 
 ## Work log
 
+### 2026-12-09 — Deterministic Combat Farm encounters and bounded backend feed
+
+- **ad-backend:** implemented zone-based Combat Farm starts. `zoneId` snapshots eligible normal and elite monster profiles plus their loot tables; the Farm derives the monster for every fight from the persisted Farm seed and encounter sequence. Automatic boss entry is excluded. Legacy `monsterId` starts remain supported as a fixed-monster fallback for compatibility.
+- `FarmPlan.Advance` now returns compact completed-encounter results without hit logs. The Farm applies XP using the actual selected monster and retains the newest 64 compact monster/outcome/loot entries inside the durable active-action aggregate. `farm/status` accepts `afterSequence` and returns a cursorable feed, `serverNow`, and a current-encounter projection, so a frontend can recover after reload without Redis.
+- Tests: added deterministic weighted selection and selected-encounter advancement coverage. Verification in `ad-backend`: `go test ./...`, `go vet ./...`, `go build ./...` and `git diff --check` passed. Commit: `9f72c08 feat: add deterministic farm encounter feed`.
+- **Not done:** React has not yet been wired to start a Farm, poll this endpoint, or render the live feed; SSE/Redis are intentionally not implemented. The current integration suite did not execute a live PostgreSQL Farm scenario in this environment.
+
 ### 2026-12-09 — Proposed Combat Farm live-progress architecture
 
 - Audited the actual Farm, manual-fight, frontend gateway and API contracts. The audit found that the current manual fight chooses one random monster per request, but a Farm still snapshots one submitted `monsterId` and repeats it; it does not yet select a new random normal/elite/boss after every kill.
