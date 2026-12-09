@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "status": "proposed_unbalanced",
+  "note": "Loot table per monster loot_profile. Each defeated monster rolls every drop once: with probability `chance` it drops a uniform quantity from min to max, plus gold from min to max. A loot_profile without a table drops nothing. Only the mock profile exists so far; catalog profiles still need tables.",
+  "balance_version": "loot_tables_v1",
+  "loot_tables": {
+    "training_grounds_mock_loot": {
+      "gold": {"min": 1, "max": 3},
+      "drops": [
+        {"item": "Mossrat Hide", "chance": 1.0, "min": 1, "max": 1},
+        {"item": "Copper Ore", "chance": 0.3, "min": 1, "max": 2},
+        {"item": "Quartz", "chance": 0.05, "min": 1, "max": 1}
+      ]
+    }
+  }
+}

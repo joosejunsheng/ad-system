@@ -136,4 +136,19 @@ for tier in world_bosses['tiers']:
     assert tier['world_hp'] > 0 and tier['boss_stat_multiplier'] >= 1
     assert set(tier['extra_war_caches']) == {'rank_1', 'rank_2_5', 'rank_6_10', 'rank_11_25', 'rank_26_50', 'rank_51_plus'}
 
-print(f'PASS: {len(skills)} independent 150-level skills; {len(resources)} resources in {len(families)} families; {len(gear)} equipment templates; {len(recipes)} recipes; {len(training)} training actions; {len(stars["constellations"])} constellations (bonus cap {cap}%); {len(bosses)} legacy proposed bosses; {len(monsters)} final catalog monsters; {len(world_bosses["bosses"])} World Bosses across {len(world_bosses["tiers"])} tiers. References, recipe acyclicity, caps, XP thresholds, encounter counts, and links validated.')
+# Loot tables and development-only mock monsters.
+resource_names = {r['name'] for r in resources}
+loot_tables = read('loot_tables')['loot_tables']
+for profile, table in loot_tables.items():
+    assert 0 <= table['gold']['min'] <= table['gold']['max'], profile
+    for drop in table['drops']:
+        assert drop['item'] in resource_names, (profile, drop['item'])
+        assert 0 < drop['chance'] <= 1 and 1 <= drop['min'] <= drop['max'], (profile, drop)
+mock = read('mock_monsters')
+assert mock['monster_count'] == len(mock['monsters'])
+catalog_ids = {m['monster_id'] for m in monsters}
+for monster in mock['monsters']:
+    assert monster['monster_id'] not in catalog_ids and monster['zone_id'] not in {m['zone_id'] for m in monsters}, monster['monster_id']
+    assert monster['loot_profile'] in loot_tables, monster['loot_profile']
+
+print(f'PASS: {len(skills)} independent 150-level skills; {len(resources)} resources in {len(families)} families; {len(gear)} equipment templates; {len(recipes)} recipes; {len(training)} training actions; {len(stars["constellations"])} constellations (bonus cap {cap}%); {len(bosses)} legacy proposed bosses; {len(monsters)} final catalog monsters; {len(world_bosses["bosses"])} World Bosses across {len(world_bosses["tiers"])} tiers; {len(loot_tables)} loot table(s); {len(mock["monsters"])} mock monster(s). References, recipe acyclicity, caps, XP thresholds, encounter counts, and links validated.')

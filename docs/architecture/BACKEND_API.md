@@ -160,6 +160,9 @@ All need PostgreSQL and `Authorization: Bearer <token>`. Errors use the same `{"
 | `POST` | `/v1/api/battle/monsters` | `{"zoneId"}` | The active zone's monsters with their full combat profile. Rates are percentages (accuracy `92` = 92%). |
 | `POST` | `/v1/api/battle/fight` | `{"monsterId","weapon","relic","requestId"}` | One resolved encounter (below). |
 | `GET` | `/v1/api/battle/history` | — | The latest fights, newest first (`Battle.HistoryLimit`, default 20). |
+| `POST` | `/v1/api/battle/farm/start` | `{"monsterId","weapon","relic","requestId"}` | Starts a combat Farm (below). `requestId` optional. |
+| `POST` | `/v1/api/battle/farm/status` | `{}` | Credits the Farm's finished fights and reports it; `farm` is null when none is running. |
+| `POST` | `/v1/api/battle/farm/stop` | `{"requestId"}` | Credits every finished fight, ends the Farm and returns its totals. |
 
 **Combat profile** (`POST /v1/api/character/profile`): what the character fights with, and why.
 - `loadout`: `weapon` (default `heavy_melee`), `relic`, the basic `attackSkill`, its `channel`, `attackPower` (that channel's attack), and the `weaponAttribute`/`relicAttribute` the loadout trains.
@@ -193,10 +196,22 @@ All need PostgreSQL and `Authorization: Bearer <token>`. Errors use the same `{"
 | `battle_invalid_request_id` | 400 | `requestId` missing or over 128 bytes |
 | `battle_request_conflict` | 409 | `requestId` reused for a different fight |
 | `battle_in_progress` | 409 | the previous fight's duration hasn't passed |
+| `battle_farm_in_progress` | 409 | a manual fight while a Farm is running |
+| `battle_farm_not_found` | 404 | `farm/stop` with no Farm running |
 
-**Config (`etc/backend.yaml` → `Battle`):** `ContentDir` (`../data/content`), `ActiveZones` (default only `emberwood_fringe`), `MaxFightDuration`, `HistoryLimit`.
+**Combat Farm** (`/v1/api/battle/farm/*`): the idle loop. The character fights one monster again and again for up to 8 hours, and is credited whenever it asks.
+- **No server timers.** Nothing runs between requests. Start fixes a plan: the stats, attack skill, monster profile, loot table, a random Farm seed, the respawn gap and the 8-hour deadline. It is stored as the run's `rules_snapshot`. Every later request replays the fights finished since the last checkpoint and credits them. Fight *n* uses seed `FightSeed(farmSeed, n)`, so the same fights come out however often, or rarely, the Farm is checked: settling every 7 seconds and once at the end credit the same fights, gold and items (unit-tested).
+- **Timeline:** a fight starts at the checkpoint, lasts its simulated duration, then the respawn gap passes (`Battle.FarmRespawn`, default 2s) before the next. Only fights that have *finished* by now are credited. None finishing after the deadline (start + 8h) is credited.
+- **Each fight:** full HP, no food. A win gives the monster's XP (split as in a manual fight, at the levels reached so far, so levels gained mid-Farm count for XP but the fight stats stay those of the start) and rolls the monster's loot table: gold in its range and each drop by chance and quantity. A loss or timeout ends the Farm as `defeated` (nothing for that fight, nothing lost).
+- **Crediting:** one transaction under the character row lock. Gold and items go through the wallet and inventory ledgers (`reason_type = action_settlement`, `reason_id` = the run). XP goes to the attribute tracks. One `action_settlement_batches` row records the time covered, fights credited and the rewards. The active-action row holds the fight index (`credited_cycles`). One request credits at most 20,000 fights; 8 hours of Mossrat (about 4,700) took under 0.2 s in tests.
+- **One action at a time:** a Farm uses the same action slot as idle skills (`skill_id = combat_farm`). Starting a Farm credits and replaces a running idle skill or Farm. Every idle-game request (`/v1/game/*`) credits a running Farm first. Starting an idle skill replaces it, and stopping stops it. Manual fights are refused while it runs; a Farm can't start while a manual fight is still in progress.
+- **Response** (all three): `farm` (`runId`, monster, `loadout`, `status` `active`/`finished`/`stopped`/`replaced`/`defeated`, `startedAt`, `endsAt`, `fightsCompleted`, `currentFightStartedAt`, `respawnSeconds`, `playerStats`), `settled` (what this call credited: `fights`, `wins`, `gold`, `items`, `xp`, `masteryXp`, `levelUps`, `endOutcome`), `totals` (the whole Farm, when it ended in this call), and the character's `gold` and `inventory` afterwards. `start` and `stop` with a `requestId` replay their recorded response.
+- **Loot tables** are in `data/content/loot_tables.json`, keyed by the monster's `loot_profile`. A monster whose profile has no table drops nothing; for now that is every catalog monster.
+- **Mock content:** with `Battle.MockMonsters: true` (on in `etc/backend.yaml`, for local development only), `data/content/mock_monsters.json` adds the always-open zone `training_grounds` with **Mossrat**, about 4 s per kill at level 1, and its loot table `training_grounds_mock_loot` (1–3 gold, Mossrat Hide always, Copper Ore 30%, Quartz 5%). Both are marked as test content, not balance.
 
-**Not built yet:** gear and its stat bonuses, food and HP carry-over between fights, the idle Farm loop (repeated fights for up to 8 hours, like every action), loot from `loot_profile`, party scaling, World Bosses, and the frontend wiring.
+**Config (`etc/backend.yaml` → `Battle`):** `ContentDir` (`../data/content`), `ActiveZones` (default only `emberwood_fringe`), `MaxFightDuration`, `HistoryLimit`, `MockMonsters`, `FarmRespawn`.
+
+**Not built yet:** gear and its stat bonuses, food and HP carry-over between fights, loot tables for the catalog monsters, party scaling, World Bosses, and the frontend wiring.
 
 **Account status** is `active`, `suspended` or `banned` (a database check). Registration creates `active` accounts. Only `active` accounts can log in or use their sessions, so suspending or banning an account stops its tokens immediately. A wrong password never reveals the status. There is no admin endpoint yet; an operator sets the status in the database.
 

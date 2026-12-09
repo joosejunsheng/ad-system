@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "status": "mock_for_testing",
+  "note": "Development-only monsters, loaded when the backend sets Battle.MockMonsters. Tuned so a level-1 character kills one in about 4-5 seconds with the real combat engine. Not part of the 216-monster catalog or its balance.",
+  "balance_version": "mock_monsters_v1",
+  "monster_count": 1,
+  "monsters": [
+    {
+      "monster_id": "training_grounds_mock_01_mossrat",
+      "name": "Mossrat",
+      "zone_id": "training_grounds",
+      "zone_name": "Training Grounds",
+      "zone_k": 250,
+      "rank": "normal",
+      "family": "beast",
+      "counter_tags": [],
+      "max_hp": 260,
+      "physical_attack": 40,
+      "magic_attack": 5,
+      "defense": 90,
+      "magic_resistance": 60,
+      "accuracy": 0.85,
+      "evasion": 0.02,
+      "crit_chance": 0.02,
+      "crit_damage": 1.4,
+      "crit_resistance": 0.0,
+      "attack_speed": 0.8,
+      "base_xp": 6,
+      "solo_ready": true,
+      "coop_allowed": false,
+      "party_hp_multiplier_per_extra_member": 0.0,
+      "party_outgoing_damage_multiplier_per_extra_member": 0.0,
+      "skills": [
+        {"id": "basic_strike", "channel": "physical", "coefficient": 1.0, "cooldown_s": 0, "initial_delay_s": 0, "can_crit": false, "effect": "none"}
+      ],
+      "loot_profile": "training_grounds_mock_loot",
+      "balance_version": "mock_monsters_v1"
+    }
+  ]
+}
