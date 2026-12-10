@@ -45,6 +45,10 @@ Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use 
 - Added a PostgreSQL integration test for persisting an owned equipment instance and assigning it to the `weapon` slot. The test compiles and is automatically skipped locally because `AETHERDUNGEON_TEST_POSTGRES_DSN` is unset; it has not yet run against PostgreSQL.
 - **Not integrated yet:** there is no authoritative runtime mapping from proposed `equipment.json` templates to current combat weapon kinds/bonus fields. Do not infer one. The next slice must add an explicit validated mapping, a real acquisition grant/crafting path, equip/list API, and then resolve/snapshot equipped state inside Profile/Preview/Fight/Farm transactions.
 
+- **ad-backend:** implemented the approved first vertical slice. New characters receive an equipped bound common Copper Sword (`gear_sword_01`) with a validated +8 melee-attack roll. Profile, preview, manual fight and Farm start resolve the server-owned weapon, apply its combat bonus, and persist it with battle/Farm snapshots; weapon and relic values in request bodies no longer select combat styles.
+- Added focused unit coverage for the approved Copper Sword mapping and invalid roll/template rejection. `go test ./...`, `go vet ./...`, `go build ./...`, and `git diff --check` passed in `ad-backend`.
+- **Still incomplete:** no list/equip/unequip API or player-facing inventory integration exists yet. Existing characters without the new starter record fall back to unarmed heavy melee; a live PostgreSQL migration/integration run is still required.
+
 ### 2026-12-09 — Combat Farm start-time rules freeze
 
 - **Confirmed requirement:** a Farm uses the exact combat/player state that existed when Start Farm was pressed. Mid-run buffs, potion use, equipment changes and live balance/content updates apply only to a subsequent Farm.
