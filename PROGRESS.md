@@ -39,6 +39,12 @@ Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use 
 
 ## Work log
 
+### 2026-12-10 — Equipment persistence foundation (in progress)
+
+- **ad-framework:** added owner-scoped equipment-instance repository methods (`Create`, `List`, `LockOwned`) and character equipment-slot methods (`List`, atomic `Set`). The existing composite ownership foreign key and one-instance-per-slot uniqueness guard remain the database authority.
+- Added a PostgreSQL integration test for persisting an owned equipment instance and assigning it to the `weapon` slot. The test compiles and is automatically skipped locally because `AETHERDUNGEON_TEST_POSTGRES_DSN` is unset; it has not yet run against PostgreSQL.
+- **Not integrated yet:** there is no authoritative runtime mapping from proposed `equipment.json` templates to current combat weapon kinds/bonus fields. Do not infer one. The next slice must add an explicit validated mapping, a real acquisition grant/crafting path, equip/list API, and then resolve/snapshot equipped state inside Profile/Preview/Fight/Farm transactions.
+
 ### 2026-12-09 — Combat Farm start-time rules freeze
 
 - **Confirmed requirement:** a Farm uses the exact combat/player state that existed when Start Farm was pressed. Mid-run buffs, potion use, equipment changes and live balance/content updates apply only to a subsequent Farm.
