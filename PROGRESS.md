@@ -49,6 +49,9 @@ Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use 
 - Added focused unit coverage for the approved Copper Sword mapping and invalid roll/template rejection. `go test ./...`, `go vet ./...`, `go build ./...`, and `git diff --check` passed in `ad-backend`.
 - **Still incomplete:** no list/equip/unequip API or player-facing inventory integration exists yet. Existing characters without the new starter record fall back to unarmed heavy melee; a live PostgreSQL migration/integration run is still required.
 
+- **ad-backend:** added authenticated `GET /v1/api/character/equipment`, `POST /v1/api/character/equipment/equip`, and `POST /v1/api/character/equipment/unequip`. The first slice accepts the `weapon` slot only, verifies ownership under the combat-slot lock, accepts only the approved mapped Copper Sword template, and intentionally allows changes during a Farm because the active Farm has already frozen its loadout/stats.
+- Added PostgreSQL integration coverage for list → unequip → equip persistence. It compiles and skips locally without `AETHERDUNGEON_TEST_POSTGRES_DSN`; full Go test/vet/build checks pass locally.
+
 ### 2026-12-09 — Combat Farm start-time rules freeze
 
 - **Confirmed requirement:** a Farm uses the exact combat/player state that existed when Start Farm was pressed. Mid-run buffs, potion use, equipment changes and live balance/content updates apply only to a subsequent Farm.
