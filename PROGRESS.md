@@ -39,6 +39,14 @@ Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use 
 
 ## Work log
 
+### 2026-12-10 — Endpoint regression audit and combat accounting corrections
+
+- Added `docs/architecture/COMBAT_FOOD_AND_ENDPOINT_TEST_PLAN.md`: the executable-release test plan now documents the deterministic combat and food contracts plus success, authentication, parsing, availability, idempotency and durable-state cases for every registered HTTP endpoint.
+- PostgreSQL handler regression runs exposed stale expectations and a real Farm aggregation defect. Active Farm rewards are pending until finalization, no-relic Copper Sword XP routes completely to Strength, and a completed deadline Farm remains `finished` rather than being retrospectively marked `replaced`.
+- Fixed Farm XP being added twice during final aggregation after it had already been applied to the in-run virtual attribute state. Added a focused test that an encounter which does not finish by the settlement deadline does not consume reserved food, award XP, add loot, or increment fights.
+- Corrected fight-history request-ID generation so its retention test covers unique numeric IDs (`fight-0` through `fight-17`) rather than control characters; shortened a replay clock advance to retain an active session under the test's real session-expiry policy.
+- Verification: backend `go test -count=1 -p 1 ./...` (including PostgreSQL handler integrations), `go vet ./...`, `go build ./...`, and `git diff --check` passed against a generated disposable database that was dropped. The framework's focused full-schema/RLS PostgreSQL integration had already passed; its repeated full-suite disposable-DB run was not started because the tool approval window expired before executing it.
+
 ### 2026-12-10 — P0 food/Farm persistence release verified
 
 - Released `ad-framework` `v0.5.0` (food-loadout/battle-consumable schema and migration compatibility) and `v0.5.1` (safe inventory-ledger debits), then updated ad-backend to require `v0.5.1`.
