@@ -12,7 +12,7 @@ Last updated: 2026-12-10.
 - **Latest art:** ten original transparent potion/flask SVGs in `ad-frontend/public/items/potions/`; contact sheet and ZIP in `docs/art/`. Art concepts only; inventory mapping remains a follow-up.
 - **In progress:** none.
 - **Blockers:** none. The backend is connected to the Supabase project through `ad-backend/.env`, which holds only `AETHERDUNGEON_POSTGRES_DSN` (session pooler, `sslmode=require`; git-ignored, mode 600, value not recorded here). Supabase credentials were shared in chat on 2026-12-09; rotating the database password and API keys is recommended.
-- **Latest verification:** 2026-12-09: `gofmt` and `go test ./...` pass in ad-framework and ad-backend using the local `go.work` replacement; the backend suite required local loopback-listener permission for its `httptest` integration harness. The framework tests compile with combat XP as `numeric(20,2)`, and backend content tests cover float XP curve lookups. The current PostgreSQL integration tests were not exercised against a live database in this session, so migration behavior and Farm ledger cardinality still need a live PostgreSQL run. Earlier repository-split, account, frontend, content and local PostgreSQL checks remain recorded below.
+- **Latest verification:** 2026-12-10: ad-framework `v0.5.1` and ad-backend both pass `go test ./...`, `go vet ./...`, `go build ./...`, and `git diff --check` without the local `go.work` replacement. The live Supabase migration ran twice successfully from the published framework version; `character_food_loadouts`, `character_battles.consumables_snapshot jsonb NOT NULL DEFAULT '{}'`, and RLS on the new table were queried afterward. A generated disposable PostgreSQL database exercised food-loadout persistence and the authenticated Farm reserve → frozen configuration → unused-food return flow, then was dropped.
 
 ## Task status
 
@@ -39,13 +39,20 @@ Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use 
 
 ## Work log
 
+### 2026-12-10 — P0 food/Farm persistence release verified
+
+- Released `ad-framework` `v0.5.0` (food-loadout/battle-consumable schema and migration compatibility) and `v0.5.1` (safe inventory-ledger debits), then updated ad-backend to require `v0.5.1`.
+- The live database's old `check_character_battle_values` definition had PostgreSQL's legacy numeric casts. The migration now replaces only that migration-owned guard on `character_battles`; all other named integrity guards remain fail-closed. Running the migration twice against Supabase succeeded.
+- Live PostgreSQL coverage exposed an inventory implementation bug: a negative `INSERT ... ON CONFLICT` checked the negative candidate row before its conflict update. Inventory debits now use an atomic guarded `UPDATE` on an existing sufficient stack and append their ledger entry only after that update succeeds. The regression test covers debit-to-zero and rejected overdraft.
+- Verification: framework and backend full test/vet/build suites passed against the published `v0.5.1` module with `GOWORK=off`; a disposable database passed food-loadout persistence, inventory debit, and the Farm integration flow that reserves two equipped foods, preserves the 35% threshold after reconfiguration, and returns both unused foods at stop. The disposable database was dropped. No secrets were committed.
+
 ### 2026-12-10 — Equipped food and deterministic auto-heal
 
 - **Confirmed requirement:** players explicitly equip one healing food and choose their own auto-heal HP percentage; the server never auto-selects food. Healing potions are deferred. A Farm freezes its selected food, heal amount, reserved stock and threshold at Start Farm; later food-loadout changes do not alter it.
 - **ad-framework:** added `character_food_loadouts` (one owner-scoped row with food ID and threshold) and snapshot storage for manual-battle consumables.
 - **ad-backend:** loads canonical healing foods exclusively from `resources.json` entries with `family: food` and `effect.type: restore_health`; `food_01` is therefore valid, while `potion_01` is not. Added `GET`/`PUT /v1/api/character/food-loadout`.
 - Manual fights snapshot the selected food plan, automatically consume it only after an enemy hit reaches the configured threshold, debit actual consumption through the inventory ledger, and retain consumption in replay/history summaries. Farm start reserves the equipped food stack atomically, advances deterministically with the frozen stock, stops on defeat when stock is exhausted, reports consumption in encounter/settlement summaries, and returns unused reserved food once on stop/finish/replace/defeat.
-- Verification: focused deterministic sustain and Farm stock-carry tests pass; `go test ./...`, `go vet ./...`, `go build ./...`, and `git diff --check` passed in ad-backend. The new PostgreSQL handler integration test compiles but skips locally because `AETHERDUNGEON_TEST_POSTGRES_DSN` is unset, so live database reservation/refund behavior remains to be exercised.
+- Verification: focused deterministic sustain and Farm stock-carry tests pass; `go test ./...`, `go vet ./...`, `go build ./...`, and `git diff --check` passed in ad-backend. The PostgreSQL handler integration test subsequently passed against a generated disposable database, including food reservation, frozen configuration, and unused-food return.
 
 ### 2026-12-10 — Equipment persistence foundation (in progress)
 
@@ -55,7 +62,7 @@ Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use 
 
 - **ad-backend:** implemented the approved first vertical slice. New characters receive an equipped bound common Copper Sword (`gear_sword_01`) with a validated +8 melee-attack roll. Profile, preview, manual fight and Farm start resolve the server-owned weapon, apply its combat bonus, and persist it with battle/Farm snapshots; weapon and relic values in request bodies no longer select combat styles.
 - Added focused unit coverage for the approved Copper Sword mapping and invalid roll/template rejection. `go test ./...`, `go vet ./...`, `go build ./...`, and `git diff --check` passed in `ad-backend`.
-- **Still incomplete:** no list/equip/unequip API or player-facing inventory integration exists yet. Existing characters without the new starter record fall back to unarmed heavy melee; a live PostgreSQL migration/integration run is still required.
+- **Still incomplete:** no player-facing inventory integration exists yet. Existing characters without the new starter record fall back to unarmed heavy melee. The live PostgreSQL migration and the equipment/food persistence path have now been exercised; broader equipment acquisition/mapping remains separate work.
 
 - **ad-backend:** added authenticated `GET /v1/api/character/equipment`, `POST /v1/api/character/equipment/equip`, and `POST /v1/api/character/equipment/unequip`. The first slice accepts the `weapon` slot only, verifies ownership under the combat-slot lock, accepts only the approved mapped Copper Sword template, and intentionally allows changes during a Farm because the active Farm has already frozen its loadout/stats.
 - Added PostgreSQL integration coverage for list → unequip → equip persistence. It compiles and skips locally without `AETHERDUNGEON_TEST_POSTGRES_DSN`; full Go test/vet/build checks pass locally.
