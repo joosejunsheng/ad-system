@@ -2,7 +2,7 @@
 
 This file is the authoritative record of task status and completed work. Read it with [README.md](README.md) at the start of each work session. Update it after meaningful work, including unfinished work and failed verification. Use Asia/Singapore dates.
 
-Last updated: 2026-12-10.
+Last updated: 2026-12-11.
 
 ## Current handoff
 
@@ -12,7 +12,7 @@ Last updated: 2026-12-10.
 - **Latest art:** ten original transparent potion/flask SVGs in `ad-frontend/public/items/potions/`; contact sheet and ZIP in `docs/art/`. Art concepts only; inventory mapping remains a follow-up.
 - **In progress:** none.
 - **Blockers:** none. The backend is connected to the Supabase project through `ad-backend/.env`, which holds only `AETHERDUNGEON_POSTGRES_DSN` (session pooler, `sslmode=require`; git-ignored, mode 600, value not recorded here). Supabase credentials were shared in chat on 2026-12-09; rotating the database password and API keys is recommended.
-- **Latest verification:** 2026-12-10: ad-framework `v0.5.1` and ad-backend both pass `go test ./...`, `go vet ./...`, `go build ./...`, and `git diff --check` without the local `go.work` replacement. The live Supabase migration ran twice successfully from the published framework version; `character_food_loadouts`, `character_battles.consumables_snapshot jsonb NOT NULL DEFAULT '{}'`, and RLS on the new table were queried afterward. A generated disposable PostgreSQL database exercised food-loadout persistence and the authenticated Farm reserve → frozen configuration → unused-food return flow, then was dropped.
+- **Latest verification:** 2026-12-11: the framework and backend both pass `go test -count=1 -p 1 ./...`; framework/backend `go vet ./...` pass, backend `go build ./...` passes, and `git diff --check` passes in all changed repositories. Disposable-PostgreSQL handler coverage verifies combat metadata and manual battle cursor pages (stable no-duplicate traversal, owner isolation, malformed parameters and legacy no-query behavior). `python3 tools/validate_content.py` passes in ad-system. Earlier Farm report coverage remains recorded below.
 
 ## Task status
 
@@ -38,6 +38,24 @@ Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use 
 | P8 | Operate ongoing story releases and expansions | planned | Cadence must be validated before commitment |
 
 ## Work log
+
+### 2026-12-11 — Combat metadata and cursor-paginated manual history
+
+- **ad-framework:** added owner-scoped `CharacterBattle.ListBefore`, using the battle UUID cursor's durable `(created_at, id)` order. The UUID tie-breaker now makes same-time history order stable; foreign and missing cursors never return records.
+- **ad-backend:** added authenticated `GET /v1/api/battle/meta`, limited to UI-safe combat version, explicit live/deferred feature flags, manual/Farm timing, Farm respawn, history limits and request-ID cap. It does not expose config files, DSNs or other secrets. `GET /v1/api/battle/history` now accepts `limit` (1–100) and `beforeBattleId`, returns `limit` plus nullable `nextBeforeBattleId`, remains owner-scoped newest-first, and preserves its no-query legacy default. Malformed parameters return `invalid_param`; a missing or foreign cursor returns the indistinguishable `battle_not_found` 404.
+- **Docs/tests:** documented both contracts in `docs/architecture/BACKEND_API.md`. New disposable-PostgreSQL integration coverage first failed while `/battle/meta` was absent, then passed for metadata, pages without duplicates, owner isolation, invalid parameters and legacy history. Framework integration coverage first failed before the page query existed, then passed. No commit was made.
+
+### 2026-12-11 — Durable owner-scoped Combat Farm reports
+
+- **ad-framework:** added `CharacterActionRun.ListClosedByCharacterActionType`, constrained by character owner and action type, ordered by terminal time and excluding active runs; no migration was needed.
+- **ad-backend:** added `GET /v1/api/battle/farm/history?limit=&offset=` and `GET /v1/api/battle/farm/{runId}`. Terminal reports reconstruct only from durable `character_action_runs` plus `action_settlement_batches`: run metadata, frozen zone/loadout where present, and aggregate kills/XP/mastery/gold/loot. Owner mismatches and invalid IDs return the existing `battle_farm_not_found` 404. History excludes active runs. Detail first invokes the established authoritative Farm status settlement; if the Farm remains active, it returns an explicit `active` snapshot instead of a fabricated terminal report. Food reservation/consumption are exposed only from persisted snapshots, and no return count is exposed because the current durable settlement summary has no explicit returned-food field.
+- **Docs/tests:** registered static `/farm/history` before `/farm/{runId}` and documented the behavior in `docs/architecture/BACKEND_API.md`. New PostgreSQL integration coverage first failed before the routes existed, then passed for active detail, post-stop report, history pagination/empty page and foreign-owner 404. No commit was made.
+
+### 2026-12-11 — Manual battle snapshots, detail and active endpoints
+
+- **ad-framework:** `character_battles` now persists paired `monster_snapshot` and `rules_snapshot` JSONB values. The rules snapshot includes combat config, monster-ability tuning, XP thresholds and max fight duration. Migration defaults existing rows to the paired `{}` legacy marker and a PostgreSQL guard rejects half-snapshots.
+- **ad-backend:** new fights write immutable snapshots; request-ID replay, owner-scoped `GET /v1/api/battle/{battleId}`, and `GET /v1/api/battle/active` reconstruct from those snapshots. Only paired legacy `{}` rows use the deliberately narrow live catalog/config fallback. `active` is null once `finishesAt` passes. Added `battle_not_found` for invalid, missing or foreign battle IDs; static `/active` is registered before `/{battleId}`.
+- **Verification:** focused disposable-PostgreSQL integration coverage first failed on the missing active route, then passed after implementation. It verifies persisted snapshots, immutable replay/detail responses after replacing live catalog and combat config, owner isolation, expired active null and no added food debit ledger row on replay. Both repositories pass `go test -count=1 -p 1 ./...`, `go vet ./...`, `go build ./...`, and `git diff --check`. No commit was made.
 
 ### 2026-12-10 — Endpoint regression audit and combat accounting corrections
 
