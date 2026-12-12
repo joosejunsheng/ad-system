@@ -83,7 +83,13 @@ for i, level in enumerate(LEVELS):
             if method == 'idle_production': row['base_action_seconds'] = 15+2*i
         if family == 'food': row['effect'] = {'type': 'restore_health', 'amount': 150+150*t}  # HP scale of the 2026-12-08 combat spec (1,200 HP at level 1)
         if family == 'potion':
-            row['effect'] = {'type': ['attack_bonus','defence_bonus','gather_yield_bonus','healing_bonus'][i%4], 'percent': round(1+t*0.2,1), 'duration_seconds': 1800, 'stacking': 'highest_only_per_effect'}
+            # Potion 02 is the canonical direct-health potion. Direct-health
+            # consumables use the same automatic threshold path as food;
+            # every other potion remains a timed manual buff for a later slice.
+            if i == 1:
+                row['effect'] = {'type': 'restore_health', 'amount': 450}
+            else:
+                row['effect'] = {'type': ['attack_bonus','defence_bonus','gather_yield_bonus','healing_bonus'][i%4], 'percent': round(1+t*0.2,1), 'duration_seconds': 1800, 'stacking': 'highest_only_per_effect'}
         resources.append(row)
 
 training = []

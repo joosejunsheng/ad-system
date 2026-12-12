@@ -477,10 +477,8 @@
     },
     "base_action_seconds": 17,
     "effect": {
-      "type": "defence_bonus",
-      "percent": 1.4,
-      "duration_seconds": 1800,
-      "stacking": "highest_only_per_effect"
+      "type": "restore_health",
+      "amount": 450
     }
   },
   {
