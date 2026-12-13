@@ -305,7 +305,7 @@ This boss has mixed incoming pressure and a controlled phase, but it has neither
 | 30-minute Dungeon | Selects curated normal packs, 2–4 elites, and a final zone boss or dungeon-specific boss. |
 | 5-minute Boss Expedition | Starts one named catalog boss; solo by default, optional party 2–6. |
 
-A monster’s `loot_profile` is a table lookup, not hard-coded drop logic. Every activity and monster uses the same encounter reward pipeline.
+A monster’s `loot_profile` is a table lookup, not hard-coded drop logic. Loot entries use canonical resource IDs so combat rewards can feed server-authoritative inventory and recipes. Every activity and monster uses the same encounter reward pipeline; the currently active Emberwood Fringe normal and elite profiles are required to resolve at backend start-up.
 
 ---
 

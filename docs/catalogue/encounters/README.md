@@ -9,6 +9,7 @@ This directory is the canonical readable reference for player-versus-environment
 - `data/content/world_bosses.source_v1.json` — an untouched snapshot of the supplied export. The canonical copy normalizes two contradictory legacy fields in that export (`personal_scaling_rule` and the AssaultPower wording) to match its own final `no_personal_scaling`/fixed-World-HP model.
 - `data/content/monsters.csv` — tabular export of the monster catalog for balancing and review.
 - `data/content/monsters.validation.json` — the supplied validation report for the monster export.
+- `data/content/loot_tables.json` — canonical per-`loot_profile` reward tables. The active Emberwood Fringe normal and elite profiles are populated with canonical resource IDs; boss rewards remain a separate future contract.
 
 The JSON files are the runtime-oriented source for future Go content loading. The Markdown and CSV files are review formats; changing them does not change runtime content until the JSON is reconciled.
 
@@ -25,3 +26,7 @@ The JSON files are the runtime-oriented source for future Go content loading. Th
 - World Bosses are a separate public event with two starts per UTC day (`00:00` and `12:00`), not the former 36-spawn daily rotation.
 - World Boss contribution is server-verified damage to one fixed shared World HP bar. Personal scaling, World Integrity and Assault Power are not used by the final event model.
 - The supplied files are content canon, not proof that every zone, tier or reward is in the first external playtest. Activation remains an explicit release configuration decision.
+
+## Active first-region loot
+
+`emberwood_fringe` is the currently active backend zone. Its 12 normal monsters use `emberwood_fringe_normal_loot` (2–4 gold plus chances for `fish_01` and `herb_01`); its four elites use `emberwood_fringe_elite_loot` (8–12 gold plus `fish_01`, `herb_01`, and `herb_02`). These inputs reach the implemented `recipe_food_01`, `recipe_potion_01`, and `recipe_potion_02` craft path. The two catalog bosses deliberately have no table yet, because boss reward policy remains out of this starter slice.

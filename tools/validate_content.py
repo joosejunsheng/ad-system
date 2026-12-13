@@ -136,14 +136,40 @@ for tier in world_bosses['tiers']:
     assert tier['world_hp'] > 0 and tier['boss_stat_multiplier'] >= 1
     assert set(tier['extra_war_caches']) == {'rank_1', 'rank_2_5', 'rank_6_10', 'rank_11_25', 'rank_26_50', 'rank_51_plus'}
 
-# Loot tables and development-only mock monsters.
-resource_names = {r['name'] for r in resources}
+# Loot tables and development-only mock monsters. Loot must use canonical
+# resource IDs so combat rewards can be spent by server-authoritative recipes.
+resource_ids = {r['id'] for r in resources}
 loot_tables = read('loot_tables')['loot_tables']
 for profile, table in loot_tables.items():
     assert 0 <= table['gold']['min'] <= table['gold']['max'], profile
     for drop in table['drops']:
-        assert drop['item'] in resource_names, (profile, drop['item'])
+        assert drop['item'] in resource_ids, (profile, drop['item'])
         assert 0 < drop['chance'] <= 1 and 1 <= drop['min'] <= drop['max'], (profile, drop)
+
+# The currently active first-region backend zone is Emberwood Fringe. Its
+# normal and elite profiles are mandatory; bosses retain their separate future
+# reward contract and therefore are deliberately not required here.
+first_region_zone = 'emberwood_fringe'
+first_region_monsters = [m for m in monsters if m['zone_id'] == first_region_zone]
+assert first_region_monsters, first_region_zone
+for monster in first_region_monsters:
+    if monster['rank'] in {'normal', 'elite'}:
+        assert monster['loot_profile'] in loot_tables, (monster['monster_id'], monster['loot_profile'])
+
+# Every canonical ingredient for the implemented consumable craft slice has a
+# first-region combat source. This is reachability, not a balance assertion.
+implemented_consumable_recipe_ids = {'recipe_food_01', 'recipe_potion_01', 'recipe_potion_02'}
+consumable_ingredients = {
+    ingredient['item_id']
+    for recipe in recipes if recipe['id'] in implemented_consumable_recipe_ids
+    for ingredient in recipe['inputs']
+}
+first_region_loot_items = {
+    drop['item']
+    for monster in first_region_monsters if monster['rank'] in {'normal', 'elite'}
+    for drop in loot_tables[monster['loot_profile']]['drops']
+}
+assert consumable_ingredients <= first_region_loot_items, consumable_ingredients - first_region_loot_items
 mock = read('mock_monsters')
 assert mock['monster_count'] == len(mock['monsters'])
 catalog_ids = {m['monster_id'] for m in monsters}
