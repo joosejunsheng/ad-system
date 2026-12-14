@@ -2,7 +2,7 @@
 
 This file is the authoritative record of task status and completed work. Read it with [README.md](README.md) at the start of each work session. Update it after meaningful work, including unfinished work and failed verification. Use Asia/Singapore dates.
 
-Last updated: 2026-12-14.
+Last updated: 2026-12-15.
 
 ## Current handoff
 
@@ -10,7 +10,7 @@ Last updated: 2026-12-14.
 - **Current milestone:** P3 internal loop; P1 planning gaps remain.
 - **Next task:** wire the new server-authoritative consumable recipe list/craft path into the React Inventory surface, then replace the remaining reference/demo inventory equipment surface with server-owned equipment and inventory data/mutations. The quest DAG and full scalable storyline remain outstanding.
 - **Latest art:** ten original transparent potion/flask SVGs in `ad-frontend/public/items/potions/`; contact sheet and ZIP in `docs/art/`. Art concepts only; inventory mapping remains a follow-up.
-- **In progress:** none.
+- **In progress:** Inventory consumable Use, reports redesign, Combat healing picker and cursor-paged history are implemented and verified but not committed (see 2026-12-14/15 work logs); they sit on earlier uncommitted shop/starter-weapon/ServerInventory work. ad-framework has a new `ListClosedBefore` that needs a release tag and a `go.mod` bump in ad-backend.
 - **Blockers:** none. The backend is connected to the Supabase project through `ad-backend/.env`, which holds only `AETHERDUNGEON_POSTGRES_DSN` (session pooler, `sslmode=require`; git-ignored, mode 600, value not recorded here). Supabase credentials were shared in chat on 2026-12-09; rotating the database password and API keys is recommended.
 - **Latest verification:** 2026-12-13: `ad-frontend` passes its consumable-craft request contract test, `npm run typecheck` and `npm run build`; local-mode browser verification confirms the Inventory crafting panel is explicitly unavailable rather than simulated; canonical content validation passes; `ad-backend` passes disposable-PostgreSQL `go test -count=1 -p 1 ./...`, `go vet ./...` and `go build ./...`; `ad-framework` passes disposable-PostgreSQL `go test -count=1 -p 1 ./...` and `go vet ./...`; `git diff --check` passes in all changed repositories.
 
@@ -38,6 +38,36 @@ Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use 
 | P8 | Operate ongoing story releases and expansions | planned | Cadence must be validated before commitment |
 
 ## Work log
+
+### 2026-12-15 — Combat healing picker and cursor-paged Combat History
+
+- **ad-framework:** `CharacterActionRunModel.ListClosedBefore(characterID, actionType, beforeID, limit)` — owner-scoped keyset query after a terminal run in `stopped_at DESC NULLS LAST, id DESC` order; nil for a missing/foreign/active/other-type cursor. Covered in `action_run_integration_test.go`. Not tagged: ad-backend builds only through `go.work` until ad-framework is released (next tag after v0.5.6) and ad-backend's `go.mod` is bumped.
+- **ad-backend:** `GET /battle/farm/history` accepts `beforeRunId` and returns `nextBeforeRunId` (fetches limit+1); bad cursor → `invalid_param`, foreign/missing → `battle_farm_not_found`; legacy `offset` kept. Healing options now carry the canonical `name`. **Bug fix:** CORS `Access-Control-Allow-Methods` lacked `PUT`, so browsers could never save the healing loadout. New `farm_history_cursor_integration_test.go`; CORS and catalog tests extended.
+- **ad-frontend:** new `HealingLoadoutPicker` (+ css) replaces the hard-coded "Restore Potion" card on the Combat page; Combat History pages 10 at a time with Newer/Older; settlement pop-up names the equipped healing item instead of "Elixirs". `orderHealingOptions` helper is test-first.
+- **Tests/verification:** framework maindb tests pass; new backend tests pass; `go vet`/`go build` pass. The full backend suite has the same 6 pre-existing handler failures (starter kit/+5 sword expectations), no new ones. Frontend `npm test` 17/17, typecheck, build pass. Browser check against a throwaway local backend/DB: 27 healing items listed, equipping Silver Carp Pie saved on the server, live-run lock note shown, history page 1 = 10 runs, page 2 = 2 runs, Newer returns; mobile layout checked.
+- **Not committed.** The user's last message ended with an unfinished "In inventory" — clarify what they wanted there.
+
+### 2026-12-15 — Combat History, Activity Log and settlement pop-up redesign
+
+- **ad-frontend:** new `features/combat/CombatReports.tsx` (+ `combatReports.css`) with `CombatHistoryList`, `ActivityFeed` and `SettlementModal`, used by `CombatConsole` and the dashboard rail. Runs are colour-coded by outcome (gold completed, purple stopped early, red defeated) with an icon, outcome chip, zone name, kills/gold/XP, readable loot chips, relative time and duration. The pop-up has an outcome hero, KPI tiles, loot, per-monster kill bars, healing used/left, start→end times, Escape/backdrop close and a mobile layout. The Activity Log's fake `index × 4m ago` times and non-functional All/Loot/XP filter badges were replaced with real relative times. History reports now include healing consumed from the server's `food.consumed`. Fixed an app-wide gold-button hover that turned text gold-on-gold. Removed the superseded `farm-summary-*`/`dash-history-button` styles.
+- **Tests/verification:** test-first `combatReport.ts` helpers (item names, outcome tones, durations, relative times); `npm test` 16/16, `npm run typecheck`, `npm run build`, `git diff --check` pass. Browser check against a throwaway local backend/DB at 1440×900 and 390×800: history rows for completed/stopped/defeated runs, reopening reports from History and the Activity Log, live end-of-run pop-up with Elixirs left, Escape close.
+- **Not committed** (same uncommitted stack as 2026-12-14).
+
+### 2026-12-14 — Verified Combat continues with the browser closed
+
+- **Finding:** Combat (Farm) settlement is purely server-timestamp based; no client heartbeat is required. On the next status/stop request after any offline gap, the server replays every fight that finished by `min(now, start + 8h)` from the frozen snapshot and seed, then commits XP/gold/loot once when the run has ended. Nothing is written to attribute/wallet rows until the player returns, but the result is identical whenever they return. Healing running out does not end the run; the next lethal fight does (`defeated`). A timed attack tonic is frozen at Start, so its expiry mid-run does not weaken that run.
+- **Balance observation (not changed):** a fresh character with the 3 starter Meadowleaf Elixirs against the training Mossrat was defeated within about 4 minutes (~37–39 fights). With ample stock it reached the 8-hour limit at ~4,700 fights using ~685 Elixirs. Under the current proposed numbers an 8-hour idle run needs hundreds of potions.
+- **User decision (2026-12-14):** keep the current behaviour. A run continues after healing runs out and ends on the next defeat, as decision 58 already states; no safe stop at zero potions.
+- **Test:** added `ad-backend/internal/handler/farm_offline_integration_test.go` (`TestCombatKeepsEarningWhileNoClientIsConnected`): no requests for 3h then 10h, credited fights/XP, death after potions run out, 8-hour cap, no credit after end, and frozen tonic after expiry. Passes on disposable PostgreSQL. Not committed.
+
+### 2026-12-14 — Inventory consumable Use action
+
+- **ad-backend:** new `POST /v1/api/character/consumables/use` (`internal/logic/character/consumables.go`) and `GET /v1/api/character/health`. Direct-health items (`restore_health`, e.g. Meadowleaf Elixir) debit one stack item through the ledger (`consumable_use`) and raise persistent `character_combat_health` by the canonical amount, capped at derived max HP, in one combat-slot-locked transaction with owner-scoped idempotent replay. Full health → `consumable_health_full`, none owned → `consumable_not_owned` (both 409); live manual battle/Farm → existing `battle_in_progress`/`battle_farm_in_progress`. `potion_01` delegates to the existing timed-potion path. No framework change was needed.
+- **ad-frontend:** `ServerInventory` now shows a Health bar and a **Use** button for consumables next to the existing **Equip weapon** for weapons, previews the capped heal, disables at full health / none left, keeps the dialog open with the result when the last item is used, and refreshes the sidebar Health meter, game state and healing projections. Added inventory grid/health CSS (the grid classes had no styles). The dashboard seeds sidebar HP from `/character/health` outside Combat.
+- **Tests/verification:** test-first `consumableUse` helper test (failed while missing, then passes; `npm test` 13/13), `npm run typecheck`, `npm run build`. Backend unit tests for heal capping/projection and a disposable-PostgreSQL handler test (`TestInventoryUseRestoresPersistentHealthThroughLedger`: not-owned, non-consumable, full health, heal, replay, cap, ledger count, timed potion, Farm rejection) pass; `go vet ./...` and `go build ./...` pass. Browser check against a throwaway local DB/server: 200 → 650 → 1020 (capped +370) with the button then disabled, the timed tonic activated (confirmed via `/potions/active`), and the last Elixir 100 → 550 with "None left".
+- **Pre-existing failures, not caused by this change:** the full backend handler suite has 5 failing tests at the last commit (`51e0aca`) — stale expectations about starter stock/equipment — and a 6th (`TestCombatProfileAndPreview`) from the uncommitted +5 starter-weapon edit already in the working tree. These need their expectations reconciled.
+- **Not committed:** ad-backend and ad-frontend already held uncommitted work from earlier (shop weapons, single +5 starter sword, `ServerInventory` itself, Dashboard wiring) that this change builds on; committing needs the user's go-ahead because it would include that work.
+
 
 ### 2026-12-14 — Persistent Combat health and activity-locked equipment
 
