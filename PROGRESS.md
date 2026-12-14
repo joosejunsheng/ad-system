@@ -39,6 +39,13 @@ Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use 
 
 ## Work log
 
+### 2026-12-14 — First selectable Combat weapon set
+
+- **Server-owned set:** new characters now receive three bound common weapons—Copper Sword, Willow Bow and Willow Staff—while retaining the sword as their initial equipped weapon. The loadout resolver maps each owned instance to its authoritative melee/ranged/magic channel and matching flat rolled-stat bonus; malformed or unknown gear remains rejected.
+- **Legacy ownership and selection:** reading authenticated equipment idempotently persists any missing starter weapons for existing characters under the combat-slot lock, without overwriting an existing equipped weapon. The existing equip endpoint can select one for a later run; an already started Combat keeps its frozen snapshot.
+- **Combat UI:** the automatic Combat screen now loads actual equipment and presents the three starter weapons as themed selectable cards. Selection calls the server equipment endpoint—there is no client-side loadout or stat authority.
+- **Verification:** wrote a failing unit test for bow/staff resolution before mapping it; it now passes with the equipment resolver tests. Frontend `npm test` (6 tests), typecheck and production build pass. Backend character/game package tests, `go vet ./...`, `go build ./...` and diff checks pass. The disposable-PostgreSQL HTTP equipment test is present but skipped here because `AETHERDUNGEON_TEST_POSTGRES_DSN` is not configured.
+
 ### 2026-12-14 — Combat recovery loop and canonical live HP display
 
 - **Recovery:** the React Combat settlement modal now explains the terminal outcome, reports kills/gold/XP/loot/healing/remaining Restore Potions, and offers a themed `Craft Restore Potions` route into Inventory when the settled inventory has none. The same modal remains reusable from durable Combat History and the in-session Activity Log.
