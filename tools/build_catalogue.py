@@ -10,7 +10,6 @@ DOC = CATALOGUE / 'tables'
 DATA.mkdir(parents=True, exist_ok=True)
 DOC.mkdir(parents=True, exist_ok=True)
 
-LEVELS = [1] + list(range(6, 151, 6))
 ORE = 'Copper|Tin|Iron|Coalstone|Silver|Gold|Cobalt|Nickel|Chromite|Titanium|Mithril|Adamant|Orichalcum|Froststeel|Embersteel|Stormsilver|Mooniron|Sunsteel|Duskmetal|Dawnmetal|Voidiron|Astralite|Dragonite|Godglass|Aetherium|Worldheart'.split('|')
 WOOD = 'Willow|Birch|Pine|Oak|Maple|Ash|Cedar|Walnut|Yew|Ironwood|Amberwood|Witchhazel|Silverbark|Frostpine|Emberash|Stormcedar|Moonwillow|Sunwood|Duskelm|Dawnbeech|Voidroot|Starbough|Dragonwood|Godroot|Aetherbloom|Worldtree'.split('|')
 HERB = 'Dewmint|Meadowleaf|Bitterroot|Honeybell|Foxsage|Riverbalm|Thornmoss|Cinderfern|Bluecap|Silvernettle|Amberlotus|Witchbloom|Spiritreed|Frostlily|Emberthorn|Stormsage|Moonpetal|Sunorchid|Duskshade|Dawnclover|Voidmoss|Starflower|Dragonbasil|Godtear|Aetherlotus|Worldseed'.split('|')
@@ -24,6 +23,57 @@ HIDDEN = 'Pantry Keyblade|Briar Oath|Howl Between Leaves|Wellkeeper’s Promise|
 CONSTELLATIONS = 'The Lantern-Bearer|The Willow Crown|The Patient Heron|The Dewdrop Hare|The Iron Kettle|The Twin Vials|The Anvil Star|The Whetstone|The Shield-Maiden|The Deep Pick|The Felling Axe|The Silver Net|The Thorn Rose|The Hearth Ember|The Alembic|The Weaver’s Loom|The Burning Rune|The Wolf Rider|The Ore Serpent|The Elder Oak|The Leviathan|The Moon Garden|The Feast Table|The Philosopher’s Eye|The Forge Giant|The Crowned Gem|The Dragon Herald|The Worldroot'.split('|')
 assert all(len(v) == 26 for v in [ORE, WOOD, HERB, FISH, GEM, HIDE, FIBRE, BOSS_NAMES, HIDDEN]) and len(CONSTELLATIONS) == 28
 
+# 2026-12-15: 20 tiers under a level-99 cap. The old 26-tier list lost the
+# three regions Whispering Vale, Frostfire March and Twilight Highlands (old
+# tiers 13-16 and 19-20). Unlock gaps widen from 2-3 levels to 9; tier 20 opens
+# at 95 so 95-99 is the mastery stretch.
+MAX_LEVEL = 99
+LEVELS = [1, 3, 6, 9, 12, 16, 20, 24, 28, 32, 37, 42, 47, 52, 58, 64, 71, 78, 86, 95]
+REMOVED = {12, 13, 14, 15, 18, 19}
+KEEP = [i for i in range(26) if i not in REMOVED]
+ORE, WOOD, HERB, FISH, GEM, HIDE, FIBRE, BOSS_NAMES, HIDDEN = ([names[i] for i in KEEP] for names in (ORE, WOOD, HERB, FISH, GEM, HIDE, FIBRE, BOSS_NAMES, HIDDEN))
+REGIONS = [region for k, region in enumerate(REGIONS) if k not in (6, 7, 9)]
+CONSTELLATIONS = [name for k, name in enumerate(CONSTELLATIONS) if k < 3 or k - 2 not in REMOVED]
+TIERS = len(LEVELS)
+assert len(ORE) == TIERS == 20 and len(REGIONS) * 2 == TIERS and len(CONSTELLATIONS) == TIERS + 2
+
+# Idle actions of tier i earn 2,880 XP/hour at tier 1 and 15% more per tier,
+# whatever the action length, so every idle skill levels at the same pace.
+def idle_action(i, base_seconds):
+    raw = base_seconds + 1.6 * i
+    return round(raw), round(2880 * 1.15 ** i * raw / 3600)
+
+def gather_regions(family, i):
+    """Ores and logs are found in their home region and one neighbour, so a
+    region offers three or four of each instead of exactly two. Ores lean the
+    low tier forward and the high tier back; logs do the opposite."""
+    home = i // 2
+    first = i % 2 == 0
+    neighbour = (home + 1 if first else home - 1) if family == 'ore' else (home - 1 if first else home + 1)
+    return [REGIONS[home]] + ([REGIONS[neighbour]] if 0 <= neighbour < len(REGIONS) else [])
+
+def xp_curve():
+    """Cumulative XP per level. The time for each level (always gathering the
+    best unlocked tier) rises as level^1.5 and the fastest route to 99 is about
+    700 hours; XP per level is that time at the tier's XP/hour, rounded to three
+    significant figures and kept strictly increasing."""
+    rate = [xp * 3600 / seconds for seconds, xp in (idle_action(i, 10) for i in range(TIERS))]
+    tier_at = lambda level: max(t for t in range(TIERS) if LEVELS[t] <= level)
+    weights = [level ** 1.5 for level in range(1, MAX_LEVEL)]
+    scale = 700 / sum(weights)
+    def sig3(x):
+        step = 10 ** max(0, len(str(int(x))) - 3)
+        return int(round(x / step) * step)
+    need = [sig3(scale * w * rate[tier_at(level)]) for level, w in zip(range(1, MAX_LEVEL), weights)]
+    for k in range(1, len(need)):
+        if need[k] <= need[k - 1]:
+            need[k] = need[k - 1] + (10 if need[k - 1] < 10000 else 100)
+    cumulative = [0]
+    for n in need:
+        cumulative.append(cumulative[-1] + n)
+    hours = sum(n / rate[tier_at(level)] for level, n in zip(range(1, MAX_LEVEL), need))
+    return cumulative, hours
+
 def save(name, obj):
     (DATA / f'{name}.json').write_text(json.dumps(obj, indent=2, ensure_ascii=False) + '\n')
 
@@ -33,9 +83,14 @@ def table(headers, rows):
 def page(name, title, intro, headers, rows):
     (DOC / f'{name}.md').write_text(f'# {title}\n\n{intro}\n\n' + table(headers, rows))
 
-skills = [{'id': x, 'name': x.title(), 'min_level': 1, 'max_level': 150, 'independent_xp': True} for x in ['mining', 'woodcutting', 'fishing', 'cooking', 'herbalism', 'alchemy', 'crafting', 'enhancing', 'combat', 'starweaving']]
+skills = [{'id': x, 'name': x.title(), 'min_level': 1, 'max_level': MAX_LEVEL, 'independent_xp': True} for x in ['mining', 'woodcutting', 'fishing', 'cooking', 'herbalism', 'alchemy', 'crafting', 'enhancing', 'combat', 'starweaving']]
 save('skills', skills)
-save('xp_curve', {'status':'proposed_unbalanced','shared_curve_independent_skill_xp':True,'formula':'round(100 * (level - 1) ** 2.4)','levels':[{'level':level,'cumulative_xp':round(100*(level-1)**2.4)} for level in range(1,151)],'at_max_level':'display mastery level 150; excess XP grants no extra level or item cap'})
+curve, curve_hours = xp_curve()
+save('xp_curve', {'status': 'proposed', 'shared_curve_independent_skill_xp': True, 'max_level': MAX_LEVEL, 'max_xp': curve[-1],
+    'formula': 'time per level grows as level^1.5; XP per level = that time x XP/hour of the best tier unlocked at the level, 3 significant figures',
+    'fastest_hours_to_max': round(curve_hours), 'levels': [{'level': level, 'cumulative_xp': xp} for level, xp in enumerate(curve, start=1)],
+    'at_max_xp': 'XP stops at max_xp; further XP is discarded. Reaching it marks the skill Mastered and grants the mastery buff.',
+    'mastery': {'buff_id': 'mastery_placeholder', 'effect': None, 'status': 'placeholder'}})
 tiers = [{'tier': i+1, 'unlock_level': level, 'region': REGIONS[i//2], 'status': 'proposed'} for i, level in enumerate(LEVELS)]
 save('tiers', tiers)
 
@@ -67,7 +122,10 @@ for i, level in enumerate(LEVELS):
     for family, (name, skill, use) in families.items():
         row = {'id': rid(family,i), 'name': name, 'family': family, 'tier': t, 'required_skill': skill, 'required_level': level, 'region': REGIONS[i//2], 'use': use, 'trade_policy': 'free', 'status': 'proposed'}
         if family in ['ore','wood','herb','fish','fibre']:
-            row.update({'source': {'type': 'gather', 'skill': skill, 'level': level}, 'base_action_seconds': 10+2*i, 'xp_per_action': 8+4*i, 'output_per_action': 1})
+            seconds, xp = idle_action(i, 10)
+            row.update({'source': {'type': 'gather', 'skill': skill, 'level': level}, 'base_action_seconds': seconds, 'xp_per_action': xp, 'output_per_action': 1})
+            if family in ['ore', 'wood']:
+                row['regions'] = gather_regions(family, i)
         elif family in ['gem','hide']:
             row['source'] = {'type': 'boss_cache', 'boss_id': f'boss_{t:02}', 'quantity': 1}
         else:
@@ -78,9 +136,10 @@ for i, level in enumerate(LEVELS):
                 'enhance_practice': [(rid('herb',i),2),(rid('ore',i),1)],
             }[family]
             method = 'idle_production' if family in ['food','potion'] else 'instant'
-            r = recipe(row['id'], skill, level, inputs, method, 12+6*i if method == 'idle_production' else 0)
+            seconds, xp = idle_action(i, 15)
+            r = recipe(row['id'], skill, level, inputs, method, xp if method == 'idle_production' else 0)
             row['source'] = {'type': 'recipe', 'recipe_id': r}
-            if method == 'idle_production': row['base_action_seconds'] = 15+2*i
+            if method == 'idle_production': row['base_action_seconds'] = seconds
         if family == 'food': row['effect'] = {'type': 'restore_health', 'amount': 150+150*t}  # HP scale of the 2026-12-08 combat spec (1,200 HP at level 1)
         if family == 'potion':
             # Potion 02 is the canonical direct-health potion. Direct-health
@@ -95,7 +154,8 @@ for i, level in enumerate(LEVELS):
 training = []
 for i, level in enumerate(LEVELS):
     for skill, family in [('crafting','craft_practice'),('enhancing','enhance_practice')]:
-        training.append({'id': f'train_{skill}_{i+1:02}', 'skill': skill, 'required_level': level, 'input_item': rid(family,i), 'input_quantity': 1, 'base_action_seconds': 20+2*i, 'xp_per_action': 15+8*i, 'uses_primary_action_slot': True, 'status': 'proposed'})
+        seconds, xp = idle_action(i, 20)
+        training.append({'id': f'train_{skill}_{i+1:02}', 'skill': skill, 'required_level': level, 'input_item': rid(family,i), 'input_quantity': 1, 'base_action_seconds': seconds, 'xp_per_action': xp, 'uses_primary_action_slot': True, 'status': 'proposed'})
 save('training', training)
 
 # Starweaving: an idle skill whose study actions grant permanent, capped bonuses to other idle-trained skills.
@@ -112,7 +172,7 @@ for k, (name, target) in enumerate(zip(CONSTELLATIONS, TARGETS)):
     cycle = EFFECT_CYCLE[group]
     effect = cycle[(seen[target] + GATHER_OFFSET.get(target, 0)) % len(cycle)]
     seen[target] += 1
-    constellations.append({'id': f'const_{k+1:02}', 'name': name, 'tier': t+1, 'required_level': LEVELS[t], 'target_skill': target, 'effect': effect, 'per_rank_percent': round(1 + 0.08*k, 1), 'ranks': 5, 'cycles_per_rank': 120 + 40*t, 'base_action_seconds': 30 + 3*t, 'xp_per_action': 24 + 12*t, 'uses_primary_action_slot': True, 'bonus_permanent': True, 'status': 'proposed'})
+    constellations.append({'id': f'const_{k+1:02}', 'name': name, 'tier': t+1, 'required_level': LEVELS[t], 'target_skill': target, 'effect': effect, 'per_rank_percent': round(1 + 0.08*k, 1), 'ranks': 5, 'cycles_per_rank': 120 + 40*t, 'base_action_seconds': idle_action(t, 30)[0], 'xp_per_action': idle_action(t, 30)[1], 'uses_primary_action_slot': True, 'bonus_permanent': True, 'status': 'proposed'})
 save('constellations', {'status': 'proposed', 'bonus_cap_percent_per_skill_effect': BONUS_CAP_PERCENT, 'effects': {'yield': 'extra output per gathering cycle, carried fractionally so no randomness is involved', 'speed': 'shorter action cycle: seconds x (1 - bonus)', 'xp': 'more skill XP per cycle: XP x (1 + bonus)'}, 'rules': ['Bonuses apply only to idle training actions, never to instant crafting or enhancing rolls, item caps, attempts, or probabilities.', 'A running action keeps the bonuses it started with; new ranks apply from the next start.', 'Rank progress comes from completed study cycles of that constellation and is never lost.'], 'constellations': constellations})
 
 equipment = []
@@ -130,7 +190,7 @@ for i, level in enumerate(LEVELS):
         gated = t>=4 and (t%3==0 or kind in ['staff','amulet'])
         unlock={'type':'boss_blueprint','boss_id':f'boss_{t-1:02}','roll_policy':'use_boss_shared_blueprint_pool'} if gated else {'type':'skill_level'}
         recipe_id=recipe(item_id,'crafting',level,inputs,unlock=unlock)
-        equipment.append({'id':item_id,'name':f'{material} {kind.title()}','tier':t,'slot':kind,'equip_skill':'combat','equip_level':level,'primary_stat':stat,'initial_min':max(1,int(cap*.50)),'initial_max':int(cap*.80),'absolute_cap':cap,'enhancement_attempts':3+i//6,'enhancement_skill_required':level,'enhancement_material':rid('gem',i),'enhancement_material_quantity':1,'trade_policy':'seal_eligible_bound' if t>=21 else 'free','source':{'type':'recipe','recipe_id':recipe_id},'status':'proposed'})
+        equipment.append({'id':item_id,'name':f'{material} {kind.title()}','tier':t,'slot':kind,'equip_skill':'combat','equip_level':level,'primary_stat':stat,'initial_min':max(1,int(cap*.50)),'initial_max':int(cap*.80),'absolute_cap':cap,'enhancement_attempts':3+i//6,'enhancement_skill_required':level,'enhancement_material':rid('gem',i),'enhancement_material_quantity':1,'trade_policy':'seal_eligible_bound' if t>=15 else 'free','source':{'type':'recipe','recipe_id':recipe_id},'status':'proposed'})
     kind,stat,scale=types[i%5]
     cap=round(scale*t*1.15)
     equipment.append({'id':f'hidden_{t:02}','name':HIDDEN[i],'tier':t,'slot':kind,'equip_skill':'combat','equip_level':level,'primary_stat':stat,'initial_min':int(cap*.65),'initial_max':int(cap*.85),'absolute_cap':cap,'enhancement_attempts':4+i//6,'enhancement_skill_required':level,'enhancement_material':rid('gem',i),'enhancement_material_quantity':2,'trade_policy':'seal_eligible_bound','source':{'type':'hidden_boss_drop','boss_id':f'boss_{t:02}'},'status':'proposed'})
@@ -145,29 +205,31 @@ schedule=[]
 for slot in range(36):
     minute=slot*40
     # Day offset rotates ALL slots, so the same level is not always tied to the same clock time.
-    idx=slot%26
-    schedule.append({'slot':slot+1,'spawn_utc':f'{minute//60:02}:{minute%60:02}','day_zero_boss_id':f'boss_{idx+1:02}','daily_boss_index_formula':f'(({slot} + day_index) % 26) + 1','entry_window_minutes':20,'resolution_minutes_after_spawn':25,'status':'proposed'})
+    idx=slot%TIERS
+    schedule.append({'slot':slot+1,'spawn_utc':f'{minute//60:02}:{minute%60:02}','day_zero_boss_id':f'boss_{idx+1:02}','daily_boss_index_formula':f'(({slot} + day_index) % {TIERS}) + 1','entry_window_minutes':20,'resolution_minutes_after_spawn':25,'status':'proposed'})
 
 save('resources',resources)
 save('equipment',equipment)
 save('recipes',recipes)
 save('bosses',bosses)
-save('boss_schedule',{'timezone':'UTC','epoch':'2026-12-05','day_index_definition':'whole UTC calendar days since epoch, modulo rotation; convert to local time only for display','spawns_per_day':36,'rotation_days':26,'slots':schedule})
+save('boss_schedule',{'timezone':'UTC','epoch':'2026-12-05','day_index_definition':'whole UTC calendar days since epoch, modulo rotation; convert to local time only for display','spawns_per_day':36,'rotation_days':TIERS,'slots':schedule})
 save('trade_items',[{'id':'trade_writ','name':'Trade Writ','source':'real_money_shop','price':None,'status':'proposed_policy_for_confirmed_paid_unlock_requirement','effect':'grant_one_successful_transfer_permission_on_seal_eligible_bound_instance','on_transfer':'consume_permission_and_bind_to_recipient','on_cancelled_listing':'permission_retained_on_item','restores_enhancement_attempts':False,'changes_stats':False,'bypasses_equip_requirements':False,'tradable':False}])
 
 names={r['id']:r['name'] for r in resources+equipment}
 for family in sorted(set(r['family'] for r in resources)):
     group=[r for r in resources if r['family']==family]
-    page(family, family.replace('_',' ').title()+' catalogue','Proposed content. Each skill has 150 levels; these 26 entries mark unlock milestones. Source and level refer to the named skill, not total character level.', ['ID','Name','Skill level','Region','Use'], [(r['id'],r['name'],f"{r['required_skill']} {r['required_level']}",r['region'],r['use']) for r in group])
+    page(family, family.replace('_',' ').title()+' catalogue',f'Proposed content. Each skill has {MAX_LEVEL} levels; these {TIERS} entries mark unlock milestones. Source and level refer to the named skill, not total character level. Ores and logs list every region they are found in, home region first.', ['ID','Name','Skill level','Region','Use'], [(r['id'],r['name'],f"{r['required_skill']} {r['required_level']}",', '.join(r.get('regions',[r['region']])),r['use']) for r in group])
 page('equipment','Equipment and weapons','Proposed single-primary-stat templates. Initial min/max are baseline rolls; skill modifies the minimum and distribution but never the initial maximum or absolute cap. All enhancement gains remain inside the absolute cap. Armour uses combat-level equip requirements.', ['ID','Name','Combat level','Stat','Initial range','Absolute cap','Attempts','Trade policy','Source'], [(e['id'],e['name'],e['equip_level'],e['primary_stat'],f"{e['initial_min']}–{e['initial_max']}",e['absolute_cap'],e['enhancement_attempts'],e['trade_policy'],e['source'].get('recipe_id',e['source'].get('boss_id'))) for e in equipment])
 page('recipes','Production and equipment recipes','Proposed ingredients and unlocks. Instant crafting/enhancing preparation grants no skill XP. Boss blueprint entries reference a previous-tier encounter; they do not require the crafted output. Blueprint 5% is the chance of any blueprint from that boss pool, not 5% independently per recipe.', ['Recipe','Output','Skill level','Inputs','Method','Unlock'],[(r['id'],names[r['output_id']],f"{r['skill']} {r['required_level']}",', '.join(f"{x['quantity']} × {names[x['item_id']]}" for x in r['inputs']),r['method'],r['unlock'].get('boss_id','automatic at skill level')) for r in recipes])
 page('training','Crafting and enhancing training','Proposed balance. Each action consumes one practice material. Only one primary idle action can run; maximum session duration is eight hours.', ['ID','Skill level','Material','Seconds','XP'],[(r['id'],f"{r['skill']} {r['required_level']}",names[r['input_item']],r['base_action_seconds'],r['xp_per_action']) for r in training])
 page('constellations','Starweaving constellations','Proposed balance. Studying a constellation is an idle action in the one action slot. Each completed study cycle charts its stars; every rank adds a permanent bonus to the target skill. Total bonus per skill and effect is capped at '+str(BONUS_CAP_PERCENT)+'%. See ../../gameplay/STARWEAVING.md.', ['ID','Name','Starweaving level','Target skill','Effect','Per rank','Ranks','Cycles per rank','Seconds','XP'],[(c['id'],c['name'],c['required_level'],c['target_skill'],c['effect'],f"+{c['per_rank_percent']}%",c['ranks'],c['cycles_per_rank'],c['base_action_seconds'],c['xp_per_action']) for c in constellations])
-page('bosses','Legacy world bosses and hidden weapons','Superseded 26-boss proposal retained for history. The final supplied encounter contract is in ../encounters/README.md.', ['Boss ID','Name','Combat level','Region','Hidden weapon','Blueprints'],[(b['id'],b['name'],b['combat_level'],b['region'],names[b['hidden_drop']['item_id']],len(b['blueprint_pool'])) for b in bosses])
+page('bosses','Legacy world bosses and hidden weapons',f'Superseded {TIERS}-boss proposal retained for history. The final supplied encounter contract is in ../encounters/README.md.', ['Boss ID','Name','Combat level','Region','Hidden weapon','Blueprints'],[(b['id'],b['name'],b['combat_level'],b['region'],names[b['hidden_drop']['item_id']],len(b['blueprint_pool'])) for b in bosses])
 page('boss_schedule','Legacy daily world boss spawn slots','Superseded 36-spawn proposal retained for history. The final supplied World Boss contract is in ../encounters/README.md.', ['Slot','UTC spawn','Day zero boss','Daily rotation formula'],[(s['slot'],s['spawn_utc'],s['day_zero_boss_id'],s['daily_boss_index_formula']) for s in schedule])
-index = '# Content catalogue index\n\nGenerated economy tables are proposed and editable. Every individual skill has 150 levels; there are 26 item tiers, not 26 skill levels. The final supplied monster and World Boss encounter contract is indexed below but kept in `catalogue/encounters/`.\n\n'
+index = f'# Content catalogue index\n\nGenerated economy tables are proposed and editable. Every individual skill has {MAX_LEVEL} levels on one shared XP curve (fastest route to {MAX_LEVEL}: about {round(curve_hours)} hours); there are {TIERS} item tiers, not {TIERS} skill levels. The final supplied monster and World Boss encounter contract is indexed below but kept in `catalogue/encounters/`.\n\n'
 index += table(['Family','Entries','Catalogue'],[(f,len([r for r in resources if r['family']==f]),f'[{f}](tables/{f}.md)') for f in sorted(set(r['family'] for r in resources))])
-index += '\n' + table(['Content','Count','Catalogue'], [('Craftable equipment',286,'[Equipment](tables/equipment.md)'),('Hidden boss weapons',26,'[Equipment](tables/equipment.md)'),('All recipes',len(recipes),'[Recipes](tables/recipes.md)'),('Training actions',len(training),'[Training](tables/training.md)'),('Starweaving constellations',len(constellations),'[Constellations](tables/constellations.md)'),('Legacy proposed world bosses',26,'[Legacy bosses](tables/bosses.md)'),('Legacy daily boss spawns',36,'[Legacy schedule](tables/boss_schedule.md)'),('Final catalog monsters',216,'[Encounter catalogue](encounters/README.md)'),('Final World Bosses',4,'[World Boss system](encounters/WORLD_BOSS_SYSTEM.md)')])
-index += '\n## Per-skill milestones\n\n' + table(['Tier','Relevant skill level','Region'], [(t['tier'],t['unlock_level'],t['region']) for t in tiers])
+index += '\n' + table(['Content','Count','Catalogue'], [('Craftable equipment',len(types)*TIERS,'[Equipment](tables/equipment.md)'),('Hidden boss weapons',TIERS,'[Equipment](tables/equipment.md)'),('All recipes',len(recipes),'[Recipes](tables/recipes.md)'),('Training actions',len(training),'[Training](tables/training.md)'),('Starweaving constellations',len(constellations),'[Constellations](tables/constellations.md)'),('Legacy proposed world bosses',len(bosses),'[Legacy bosses](tables/bosses.md)'),('Legacy daily boss spawns',36,'[Legacy schedule](tables/boss_schedule.md)'),('Final catalog monsters',216,'[Encounter catalogue](encounters/README.md)'),('Active first-region loot profiles',2,'[Encounter catalogue](encounters/README.md#active-first-region-loot)'),('Final World Bosses',4,'[World Boss system](encounters/WORLD_BOSS_SYSTEM.md)')])
+index += '\n## Per-skill milestones\n\n' + table(['Tier','Relevant skill level','Home region','Ores found here','Logs found here'], [(t['tier'],t['unlock_level'],t['region'],', '.join(r['name'] for r in resources if r['family']=='ore' and t['region'] in r['regions']),', '.join(r['name'] for r in resources if r['family']=='wood' and t['region'] in r['regions'])) for t in tiers])
+xp_rows = [(level, f'{xp:,}', f'{curve[level]-xp:,}' if level < MAX_LEVEL else 'max') for level, xp in enumerate(curve, start=1)]
+index += f'\n## XP curve\n\nShared by every skill and combat attribute. XP stops at {curve[-1]:,} (level {MAX_LEVEL}); reaching it marks the skill Mastered (buff to be designed). Every idle action earns 2,880 XP/hour at tier 1 and 15% more per tier.\n\n' + table(['Level','Total XP','XP to next'], xp_rows)
 (CATALOGUE/'INDEX.md').write_text(index)
 print(json.dumps({'resources':len(resources),'equipment':len(equipment),'recipes':len(recipes),'bosses':len(bosses),'spawns_per_day':len(schedule),'independent_skills':len(skills)}))

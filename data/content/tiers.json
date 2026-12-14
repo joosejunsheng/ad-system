@@ -7,151 +7,115 @@
   },
   {
     "tier": 2,
-    "unlock_level": 6,
+    "unlock_level": 3,
     "region": "Hearthmeadow",
     "status": "proposed"
   },
   {
     "tier": 3,
-    "unlock_level": 12,
+    "unlock_level": 6,
     "region": "Briarwood Hills",
     "status": "proposed"
   },
   {
     "tier": 4,
-    "unlock_level": 18,
+    "unlock_level": 9,
     "region": "Briarwood Hills",
     "status": "proposed"
   },
   {
     "tier": 5,
-    "unlock_level": 24,
+    "unlock_level": 12,
     "region": "Reedwater Marsh",
     "status": "proposed"
   },
   {
     "tier": 6,
-    "unlock_level": 30,
+    "unlock_level": 16,
     "region": "Reedwater Marsh",
     "status": "proposed"
   },
   {
     "tier": 7,
-    "unlock_level": 36,
+    "unlock_level": 20,
     "region": "Cinderfall Pass",
     "status": "proposed"
   },
   {
     "tier": 8,
-    "unlock_level": 42,
+    "unlock_level": 24,
     "region": "Cinderfall Pass",
     "status": "proposed"
   },
   {
     "tier": 9,
-    "unlock_level": 48,
+    "unlock_level": 28,
     "region": "Azure Basin",
     "status": "proposed"
   },
   {
     "tier": 10,
-    "unlock_level": 54,
+    "unlock_level": 32,
     "region": "Azure Basin",
     "status": "proposed"
   },
   {
     "tier": 11,
-    "unlock_level": 60,
+    "unlock_level": 37,
     "region": "Amberfen",
     "status": "proposed"
   },
   {
     "tier": 12,
-    "unlock_level": 66,
+    "unlock_level": 42,
     "region": "Amberfen",
     "status": "proposed"
   },
   {
     "tier": 13,
-    "unlock_level": 72,
-    "region": "Whispering Vale",
+    "unlock_level": 47,
+    "region": "Moonlit Coast",
     "status": "proposed"
   },
   {
     "tier": 14,
-    "unlock_level": 78,
-    "region": "Whispering Vale",
+    "unlock_level": 52,
+    "region": "Moonlit Coast",
     "status": "proposed"
   },
   {
     "tier": 15,
-    "unlock_level": 84,
-    "region": "Frostfire March",
+    "unlock_level": 58,
+    "region": "Hollow Between",
     "status": "proposed"
   },
   {
     "tier": 16,
-    "unlock_level": 90,
-    "region": "Frostfire March",
+    "unlock_level": 64,
+    "region": "Hollow Between",
     "status": "proposed"
   },
   {
     "tier": 17,
-    "unlock_level": 96,
-    "region": "Moonlit Coast",
+    "unlock_level": 71,
+    "region": "Dragonspire",
     "status": "proposed"
   },
   {
     "tier": 18,
-    "unlock_level": 102,
-    "region": "Moonlit Coast",
+    "unlock_level": 78,
+    "region": "Dragonspire",
     "status": "proposed"
   },
   {
     "tier": 19,
-    "unlock_level": 108,
-    "region": "Twilight Highlands",
-    "status": "proposed"
-  },
-  {
-    "tier": 20,
-    "unlock_level": 114,
-    "region": "Twilight Highlands",
-    "status": "proposed"
-  },
-  {
-    "tier": 21,
-    "unlock_level": 120,
-    "region": "Hollow Between",
-    "status": "proposed"
-  },
-  {
-    "tier": 22,
-    "unlock_level": 126,
-    "region": "Hollow Between",
-    "status": "proposed"
-  },
-  {
-    "tier": 23,
-    "unlock_level": 132,
-    "region": "Dragonspire",
-    "status": "proposed"
-  },
-  {
-    "tier": 24,
-    "unlock_level": 138,
-    "region": "Dragonspire",
-    "status": "proposed"
-  },
-  {
-    "tier": 25,
-    "unlock_level": 144,
+    "unlock_level": 86,
     "region": "Worldroot Crown",
     "status": "proposed"
   },
   {
-    "tier": 26,
-    "unlock_level": 150,
+    "tier": 20,
+    "unlock_level": 95,
     "region": "Worldroot Crown",
     "status": "proposed"
   }

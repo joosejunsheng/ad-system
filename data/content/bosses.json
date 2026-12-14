@@ -35,8 +35,8 @@
   {
     "id": "boss_02",
     "name": "Bramblehorn",
-    "combat_level": 6,
-    "minimum_combat_level": 6,
+    "combat_level": 3,
+    "minimum_combat_level": 3,
     "region": "Hearthmeadow",
     "theme": "A local guardian has forgotten the people it protects.",
     "material_cache": [
@@ -68,8 +68,8 @@
   {
     "id": "boss_03",
     "name": "The Orchard Howler",
-    "combat_level": 12,
-    "minimum_combat_level": 12,
+    "combat_level": 6,
+    "minimum_combat_level": 6,
     "region": "Briarwood Hills",
     "theme": "An ancient pact resurfaces through ordinary livelihoods.",
     "material_cache": [
@@ -104,8 +104,8 @@
   {
     "id": "boss_04",
     "name": "Warden of the Old Well",
-    "combat_level": 18,
-    "minimum_combat_level": 18,
+    "combat_level": 9,
+    "minimum_combat_level": 9,
     "region": "Briarwood Hills",
     "theme": "A stolen household treasure conceals an older oath.",
     "material_cache": [
@@ -140,8 +140,8 @@
   {
     "id": "boss_05",
     "name": "Reedcrown Stag",
-    "combat_level": 24,
-    "minimum_combat_level": 24,
+    "combat_level": 12,
+    "minimum_combat_level": 12,
     "region": "Reedwater Marsh",
     "theme": "A local guardian has forgotten the people it protects.",
     "material_cache": [
@@ -185,8 +185,8 @@
   {
     "id": "boss_06",
     "name": "Mother of the Mire",
-    "combat_level": 30,
-    "minimum_combat_level": 30,
+    "combat_level": 16,
+    "minimum_combat_level": 16,
     "region": "Reedwater Marsh",
     "theme": "An ancient pact resurfaces through ordinary livelihoods.",
     "material_cache": [
@@ -221,8 +221,8 @@
   {
     "id": "boss_07",
     "name": "The Bellless Bear",
-    "combat_level": 36,
-    "minimum_combat_level": 36,
+    "combat_level": 20,
+    "minimum_combat_level": 20,
     "region": "Cinderfall Pass",
     "theme": "A stolen household treasure conceals an older oath.",
     "material_cache": [
@@ -257,8 +257,8 @@
   {
     "id": "boss_08",
     "name": "Cinderjaw",
-    "combat_level": 42,
-    "minimum_combat_level": 42,
+    "combat_level": 24,
+    "minimum_combat_level": 24,
     "region": "Cinderfall Pass",
     "theme": "A local guardian has forgotten the people it protects.",
     "material_cache": [
@@ -302,8 +302,8 @@
   {
     "id": "boss_09",
     "name": "Keeper of the Drowned Gate",
-    "combat_level": 48,
-    "minimum_combat_level": 48,
+    "combat_level": 28,
+    "minimum_combat_level": 28,
     "region": "Azure Basin",
     "theme": "An ancient pact resurfaces through ordinary livelihoods.",
     "material_cache": [
@@ -338,8 +338,8 @@
   {
     "id": "boss_10",
     "name": "Ironhide Regent",
-    "combat_level": 54,
-    "minimum_combat_level": 54,
+    "combat_level": 32,
+    "minimum_combat_level": 32,
     "region": "Azure Basin",
     "theme": "A stolen household treasure conceals an older oath.",
     "material_cache": [
@@ -374,8 +374,8 @@
   {
     "id": "boss_11",
     "name": "The Amber Widow",
-    "combat_level": 60,
-    "minimum_combat_level": 60,
+    "combat_level": 37,
+    "minimum_combat_level": 37,
     "region": "Amberfen",
     "theme": "A local guardian has forgotten the people it protects.",
     "material_cache": [
@@ -419,8 +419,8 @@
   {
     "id": "boss_12",
     "name": "The Laughing Hex",
-    "combat_level": 66,
-    "minimum_combat_level": 66,
+    "combat_level": 42,
+    "minimum_combat_level": 42,
     "region": "Amberfen",
     "theme": "An ancient pact resurfaces through ordinary livelihoods.",
     "material_cache": [
@@ -454,10 +454,10 @@
   },
   {
     "id": "boss_13",
-    "name": "The Nameless Shepherd",
-    "combat_level": 72,
-    "minimum_combat_level": 72,
-    "region": "Whispering Vale",
+    "name": "The Moonbound Hunter",
+    "combat_level": 47,
+    "minimum_combat_level": 47,
+    "region": "Moonlit Coast",
     "theme": "A stolen household treasure conceals an older oath.",
     "material_cache": [
       {
@@ -490,10 +490,10 @@
   },
   {
     "id": "boss_14",
-    "name": "Winterwing",
-    "combat_level": 78,
-    "minimum_combat_level": 78,
-    "region": "Whispering Vale",
+    "name": "Lion of the Empty Sun",
+    "combat_level": 52,
+    "minimum_combat_level": 52,
+    "region": "Moonlit Coast",
     "theme": "A local guardian has forgotten the people it protects.",
     "material_cache": [
       {
@@ -535,10 +535,10 @@
   },
   {
     "id": "boss_15",
-    "name": "The Furnace Pilgrim",
-    "combat_level": 84,
-    "minimum_combat_level": 84,
-    "region": "Frostfire March",
+    "name": "The Mouth Between",
+    "combat_level": 58,
+    "minimum_combat_level": 58,
+    "region": "Hollow Between",
     "theme": "An ancient pact resurfaces through ordinary livelihoods.",
     "material_cache": [
       {
@@ -571,10 +571,10 @@
   },
   {
     "id": "boss_16",
-    "name": "Tempest Beak",
-    "combat_level": 90,
-    "minimum_combat_level": 90,
-    "region": "Frostfire March",
+    "name": "The Fallen Constellation",
+    "combat_level": 64,
+    "minimum_combat_level": 64,
+    "region": "Hollow Between",
     "theme": "A stolen household treasure conceals an older oath.",
     "material_cache": [
       {
@@ -607,10 +607,10 @@
   },
   {
     "id": "boss_17",
-    "name": "The Moonbound Hunter",
-    "combat_level": 96,
-    "minimum_combat_level": 96,
-    "region": "Moonlit Coast",
+    "name": "Varkhoss the Ancient",
+    "combat_level": 71,
+    "minimum_combat_level": 71,
+    "region": "Dragonspire",
     "theme": "A local guardian has forgotten the people it protects.",
     "material_cache": [
       {
@@ -652,10 +652,10 @@
   },
   {
     "id": "boss_18",
-    "name": "Lion of the Empty Sun",
-    "combat_level": 102,
-    "minimum_combat_level": 102,
-    "region": "Moonlit Coast",
+    "name": "The Unanswered Prayer",
+    "combat_level": 78,
+    "minimum_combat_level": 78,
+    "region": "Dragonspire",
     "theme": "An ancient pact resurfaces through ordinary livelihoods.",
     "material_cache": [
       {
@@ -688,10 +688,10 @@
   },
   {
     "id": "boss_19",
-    "name": "The Dusk Librarian",
-    "combat_level": 108,
-    "minimum_combat_level": 108,
-    "region": "Twilight Highlands",
+    "name": "The Aether Coil",
+    "combat_level": 86,
+    "minimum_combat_level": 86,
+    "region": "Worldroot Crown",
     "theme": "A stolen household treasure conceals an older oath.",
     "material_cache": [
       {
@@ -724,10 +724,10 @@
   },
   {
     "id": "boss_20",
-    "name": "Herald of First Light",
-    "combat_level": 114,
-    "minimum_combat_level": 114,
-    "region": "Twilight Highlands",
+    "name": "Guardian of the First Root",
+    "combat_level": 95,
+    "minimum_combat_level": 95,
+    "region": "Worldroot Crown",
     "theme": "A local guardian has forgotten the people it protects.",
     "material_cache": [
       {
@@ -745,240 +745,6 @@
     ],
     "hidden_drop": {
       "item_id": "hidden_20",
-      "probability_per_eligible_clear": 0.005,
-      "pity": null
-    },
-    "blueprint_pool": [
-      "recipe_gear_sword_21",
-      "recipe_gear_axe_21",
-      "recipe_gear_dagger_21",
-      "recipe_gear_bow_21",
-      "recipe_gear_staff_21",
-      "recipe_gear_shield_21",
-      "recipe_gear_helm_21",
-      "recipe_gear_chest_21",
-      "recipe_gear_legs_21",
-      "recipe_gear_boots_21",
-      "recipe_gear_amulet_21"
-    ],
-    "blueprint_roll": {
-      "probability_any": 0.05,
-      "selection": "uniform_one_from_pool"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "boss_21",
-    "name": "The Mouth Between",
-    "combat_level": 120,
-    "minimum_combat_level": 120,
-    "region": "Hollow Between",
-    "theme": "An ancient pact resurfaces through ordinary livelihoods.",
-    "material_cache": [
-      {
-        "item_id": "gem_21",
-        "quantity": 1
-      },
-      {
-        "item_id": "hide_21",
-        "quantity": 2
-      },
-      {
-        "item_id": "ore_21",
-        "quantity": 3
-      }
-    ],
-    "hidden_drop": {
-      "item_id": "hidden_21",
-      "probability_per_eligible_clear": 0.005,
-      "pity": null
-    },
-    "blueprint_pool": [
-      "recipe_gear_staff_22",
-      "recipe_gear_amulet_22"
-    ],
-    "blueprint_roll": {
-      "probability_any": 0.05,
-      "selection": "uniform_one_from_pool"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "boss_22",
-    "name": "The Fallen Constellation",
-    "combat_level": 126,
-    "minimum_combat_level": 126,
-    "region": "Hollow Between",
-    "theme": "A stolen household treasure conceals an older oath.",
-    "material_cache": [
-      {
-        "item_id": "gem_22",
-        "quantity": 1
-      },
-      {
-        "item_id": "hide_22",
-        "quantity": 2
-      },
-      {
-        "item_id": "ore_22",
-        "quantity": 3
-      }
-    ],
-    "hidden_drop": {
-      "item_id": "hidden_22",
-      "probability_per_eligible_clear": 0.005,
-      "pity": null
-    },
-    "blueprint_pool": [
-      "recipe_gear_staff_23",
-      "recipe_gear_amulet_23"
-    ],
-    "blueprint_roll": {
-      "probability_any": 0.05,
-      "selection": "uniform_one_from_pool"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "boss_23",
-    "name": "Varkhoss the Ancient",
-    "combat_level": 132,
-    "minimum_combat_level": 132,
-    "region": "Dragonspire",
-    "theme": "A local guardian has forgotten the people it protects.",
-    "material_cache": [
-      {
-        "item_id": "gem_23",
-        "quantity": 1
-      },
-      {
-        "item_id": "hide_23",
-        "quantity": 2
-      },
-      {
-        "item_id": "ore_23",
-        "quantity": 3
-      }
-    ],
-    "hidden_drop": {
-      "item_id": "hidden_23",
-      "probability_per_eligible_clear": 0.005,
-      "pity": null
-    },
-    "blueprint_pool": [
-      "recipe_gear_sword_24",
-      "recipe_gear_axe_24",
-      "recipe_gear_dagger_24",
-      "recipe_gear_bow_24",
-      "recipe_gear_staff_24",
-      "recipe_gear_shield_24",
-      "recipe_gear_helm_24",
-      "recipe_gear_chest_24",
-      "recipe_gear_legs_24",
-      "recipe_gear_boots_24",
-      "recipe_gear_amulet_24"
-    ],
-    "blueprint_roll": {
-      "probability_any": 0.05,
-      "selection": "uniform_one_from_pool"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "boss_24",
-    "name": "The Unanswered Prayer",
-    "combat_level": 138,
-    "minimum_combat_level": 138,
-    "region": "Dragonspire",
-    "theme": "An ancient pact resurfaces through ordinary livelihoods.",
-    "material_cache": [
-      {
-        "item_id": "gem_24",
-        "quantity": 1
-      },
-      {
-        "item_id": "hide_24",
-        "quantity": 2
-      },
-      {
-        "item_id": "ore_24",
-        "quantity": 3
-      }
-    ],
-    "hidden_drop": {
-      "item_id": "hidden_24",
-      "probability_per_eligible_clear": 0.005,
-      "pity": null
-    },
-    "blueprint_pool": [
-      "recipe_gear_staff_25",
-      "recipe_gear_amulet_25"
-    ],
-    "blueprint_roll": {
-      "probability_any": 0.05,
-      "selection": "uniform_one_from_pool"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "boss_25",
-    "name": "The Aether Coil",
-    "combat_level": 144,
-    "minimum_combat_level": 144,
-    "region": "Worldroot Crown",
-    "theme": "A stolen household treasure conceals an older oath.",
-    "material_cache": [
-      {
-        "item_id": "gem_25",
-        "quantity": 1
-      },
-      {
-        "item_id": "hide_25",
-        "quantity": 2
-      },
-      {
-        "item_id": "ore_25",
-        "quantity": 3
-      }
-    ],
-    "hidden_drop": {
-      "item_id": "hidden_25",
-      "probability_per_eligible_clear": 0.005,
-      "pity": null
-    },
-    "blueprint_pool": [
-      "recipe_gear_staff_26",
-      "recipe_gear_amulet_26"
-    ],
-    "blueprint_roll": {
-      "probability_any": 0.05,
-      "selection": "uniform_one_from_pool"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "boss_26",
-    "name": "Guardian of the First Root",
-    "combat_level": 150,
-    "minimum_combat_level": 150,
-    "region": "Worldroot Crown",
-    "theme": "A local guardian has forgotten the people it protects.",
-    "material_cache": [
-      {
-        "item_id": "gem_26",
-        "quantity": 1
-      },
-      {
-        "item_id": "hide_26",
-        "quantity": 2
-      },
-      {
-        "item_id": "ore_26",
-        "quantity": 3
-      }
-    ],
-    "hidden_drop": {
-      "item_id": "hidden_26",
       "probability_per_eligible_clear": 0.005,
       "pity": null
     },

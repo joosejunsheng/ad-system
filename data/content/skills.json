@@ -3,70 +3,70 @@
     "id": "mining",
     "name": "Mining",
     "min_level": 1,
-    "max_level": 150,
+    "max_level": 99,
     "independent_xp": true
   },
   {
     "id": "woodcutting",
     "name": "Woodcutting",
     "min_level": 1,
-    "max_level": 150,
+    "max_level": 99,
     "independent_xp": true
   },
   {
     "id": "fishing",
     "name": "Fishing",
     "min_level": 1,
-    "max_level": 150,
+    "max_level": 99,
     "independent_xp": true
   },
   {
     "id": "cooking",
     "name": "Cooking",
     "min_level": 1,
-    "max_level": 150,
+    "max_level": 99,
     "independent_xp": true
   },
   {
     "id": "herbalism",
     "name": "Herbalism",
     "min_level": 1,
-    "max_level": 150,
+    "max_level": 99,
     "independent_xp": true
   },
   {
     "id": "alchemy",
     "name": "Alchemy",
     "min_level": 1,
-    "max_level": 150,
+    "max_level": 99,
     "independent_xp": true
   },
   {
     "id": "crafting",
     "name": "Crafting",
     "min_level": 1,
-    "max_level": 150,
+    "max_level": 99,
     "independent_xp": true
   },
   {
     "id": "enhancing",
     "name": "Enhancing",
     "min_level": 1,
-    "max_level": 150,
+    "max_level": 99,
     "independent_xp": true
   },
   {
     "id": "combat",
     "name": "Combat",
     "min_level": 1,
-    "max_level": 150,
+    "max_level": 99,
     "independent_xp": true
   },
   {
     "id": "starweaving",
     "name": "Starweaving",
     "min_level": 1,
-    "max_level": 150,
+    "max_level": 99,
     "independent_xp": true
   }
 ]

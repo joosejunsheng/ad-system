@@ -145,7 +145,7 @@
     "output_id": "bar_02",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 6,
+    "required_level": 3,
     "inputs": [
       {
         "item_id": "ore_02",
@@ -164,7 +164,7 @@
     "output_id": "leather_02",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 6,
+    "required_level": 3,
     "inputs": [
       {
         "item_id": "hide_02",
@@ -183,7 +183,7 @@
     "output_id": "cloth_02",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 6,
+    "required_level": 3,
     "inputs": [
       {
         "item_id": "fibre_02",
@@ -202,7 +202,7 @@
     "output_id": "food_02",
     "output_quantity": 1,
     "skill": "cooking",
-    "required_level": 6,
+    "required_level": 3,
     "inputs": [
       {
         "item_id": "fish_02",
@@ -210,7 +210,7 @@
       }
     ],
     "method": "idle_production",
-    "skill_xp": 18,
+    "skill_xp": 15,
     "unlock": {
       "type": "skill_level"
     },
@@ -221,7 +221,7 @@
     "output_id": "potion_02",
     "output_quantity": 1,
     "skill": "alchemy",
-    "required_level": 6,
+    "required_level": 3,
     "inputs": [
       {
         "item_id": "herb_02",
@@ -229,7 +229,7 @@
       }
     ],
     "method": "idle_production",
-    "skill_xp": 18,
+    "skill_xp": 15,
     "unlock": {
       "type": "skill_level"
     },
@@ -240,7 +240,7 @@
     "output_id": "craft_practice_02",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 6,
+    "required_level": 3,
     "inputs": [
       {
         "item_id": "ore_02",
@@ -263,7 +263,7 @@
     "output_id": "enhance_practice_02",
     "output_quantity": 1,
     "skill": "enhancing",
-    "required_level": 6,
+    "required_level": 3,
     "inputs": [
       {
         "item_id": "herb_02",
@@ -286,7 +286,7 @@
     "output_id": "bar_03",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 12,
+    "required_level": 6,
     "inputs": [
       {
         "item_id": "ore_03",
@@ -305,7 +305,7 @@
     "output_id": "leather_03",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 12,
+    "required_level": 6,
     "inputs": [
       {
         "item_id": "hide_03",
@@ -324,7 +324,7 @@
     "output_id": "cloth_03",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 12,
+    "required_level": 6,
     "inputs": [
       {
         "item_id": "fibre_03",
@@ -343,7 +343,7 @@
     "output_id": "food_03",
     "output_quantity": 1,
     "skill": "cooking",
-    "required_level": 12,
+    "required_level": 6,
     "inputs": [
       {
         "item_id": "fish_03",
@@ -351,7 +351,7 @@
       }
     ],
     "method": "idle_production",
-    "skill_xp": 24,
+    "skill_xp": 19,
     "unlock": {
       "type": "skill_level"
     },
@@ -362,7 +362,7 @@
     "output_id": "potion_03",
     "output_quantity": 1,
     "skill": "alchemy",
-    "required_level": 12,
+    "required_level": 6,
     "inputs": [
       {
         "item_id": "herb_03",
@@ -370,7 +370,7 @@
       }
     ],
     "method": "idle_production",
-    "skill_xp": 24,
+    "skill_xp": 19,
     "unlock": {
       "type": "skill_level"
     },
@@ -381,7 +381,7 @@
     "output_id": "craft_practice_03",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 12,
+    "required_level": 6,
     "inputs": [
       {
         "item_id": "ore_03",
@@ -404,7 +404,7 @@
     "output_id": "enhance_practice_03",
     "output_quantity": 1,
     "skill": "enhancing",
-    "required_level": 12,
+    "required_level": 6,
     "inputs": [
       {
         "item_id": "herb_03",
@@ -427,7 +427,7 @@
     "output_id": "bar_04",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 18,
+    "required_level": 9,
     "inputs": [
       {
         "item_id": "ore_04",
@@ -446,7 +446,7 @@
     "output_id": "leather_04",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 18,
+    "required_level": 9,
     "inputs": [
       {
         "item_id": "hide_04",
@@ -465,7 +465,7 @@
     "output_id": "cloth_04",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 18,
+    "required_level": 9,
     "inputs": [
       {
         "item_id": "fibre_04",
@@ -484,7 +484,7 @@
     "output_id": "food_04",
     "output_quantity": 1,
     "skill": "cooking",
-    "required_level": 18,
+    "required_level": 9,
     "inputs": [
       {
         "item_id": "fish_04",
@@ -492,7 +492,7 @@
       }
     ],
     "method": "idle_production",
-    "skill_xp": 30,
+    "skill_xp": 24,
     "unlock": {
       "type": "skill_level"
     },
@@ -503,7 +503,7 @@
     "output_id": "potion_04",
     "output_quantity": 1,
     "skill": "alchemy",
-    "required_level": 18,
+    "required_level": 9,
     "inputs": [
       {
         "item_id": "herb_04",
@@ -511,7 +511,7 @@
       }
     ],
     "method": "idle_production",
-    "skill_xp": 30,
+    "skill_xp": 24,
     "unlock": {
       "type": "skill_level"
     },
@@ -522,7 +522,7 @@
     "output_id": "craft_practice_04",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 18,
+    "required_level": 9,
     "inputs": [
       {
         "item_id": "ore_04",
@@ -545,7 +545,7 @@
     "output_id": "enhance_practice_04",
     "output_quantity": 1,
     "skill": "enhancing",
-    "required_level": 18,
+    "required_level": 9,
     "inputs": [
       {
         "item_id": "herb_04",
@@ -568,7 +568,7 @@
     "output_id": "bar_05",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 24,
+    "required_level": 12,
     "inputs": [
       {
         "item_id": "ore_05",
@@ -587,7 +587,7 @@
     "output_id": "leather_05",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 24,
+    "required_level": 12,
     "inputs": [
       {
         "item_id": "hide_05",
@@ -606,7 +606,7 @@
     "output_id": "cloth_05",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 24,
+    "required_level": 12,
     "inputs": [
       {
         "item_id": "fibre_05",
@@ -625,7 +625,7 @@
     "output_id": "food_05",
     "output_quantity": 1,
     "skill": "cooking",
-    "required_level": 24,
+    "required_level": 12,
     "inputs": [
       {
         "item_id": "fish_05",
@@ -633,7 +633,7 @@
       }
     ],
     "method": "idle_production",
-    "skill_xp": 36,
+    "skill_xp": 30,
     "unlock": {
       "type": "skill_level"
     },
@@ -644,7 +644,7 @@
     "output_id": "potion_05",
     "output_quantity": 1,
     "skill": "alchemy",
-    "required_level": 24,
+    "required_level": 12,
     "inputs": [
       {
         "item_id": "herb_05",
@@ -652,7 +652,7 @@
       }
     ],
     "method": "idle_production",
-    "skill_xp": 36,
+    "skill_xp": 30,
     "unlock": {
       "type": "skill_level"
     },
@@ -663,7 +663,7 @@
     "output_id": "craft_practice_05",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 24,
+    "required_level": 12,
     "inputs": [
       {
         "item_id": "ore_05",
@@ -686,7 +686,7 @@
     "output_id": "enhance_practice_05",
     "output_quantity": 1,
     "skill": "enhancing",
-    "required_level": 24,
+    "required_level": 12,
     "inputs": [
       {
         "item_id": "herb_05",
@@ -709,7 +709,7 @@
     "output_id": "bar_06",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 30,
+    "required_level": 16,
     "inputs": [
       {
         "item_id": "ore_06",
@@ -728,7 +728,7 @@
     "output_id": "leather_06",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 30,
+    "required_level": 16,
     "inputs": [
       {
         "item_id": "hide_06",
@@ -747,7 +747,7 @@
     "output_id": "cloth_06",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 30,
+    "required_level": 16,
     "inputs": [
       {
         "item_id": "fibre_06",
@@ -766,7 +766,7 @@
     "output_id": "food_06",
     "output_quantity": 1,
     "skill": "cooking",
-    "required_level": 30,
+    "required_level": 16,
     "inputs": [
       {
         "item_id": "fish_06",
@@ -774,7 +774,7 @@
       }
     ],
     "method": "idle_production",
-    "skill_xp": 42,
+    "skill_xp": 37,
     "unlock": {
       "type": "skill_level"
     },
@@ -785,7 +785,7 @@
     "output_id": "potion_06",
     "output_quantity": 1,
     "skill": "alchemy",
-    "required_level": 30,
+    "required_level": 16,
     "inputs": [
       {
         "item_id": "herb_06",
@@ -793,7 +793,7 @@
       }
     ],
     "method": "idle_production",
-    "skill_xp": 42,
+    "skill_xp": 37,
     "unlock": {
       "type": "skill_level"
     },
@@ -804,7 +804,7 @@
     "output_id": "craft_practice_06",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 30,
+    "required_level": 16,
     "inputs": [
       {
         "item_id": "ore_06",
@@ -827,7 +827,7 @@
     "output_id": "enhance_practice_06",
     "output_quantity": 1,
     "skill": "enhancing",
-    "required_level": 30,
+    "required_level": 16,
     "inputs": [
       {
         "item_id": "herb_06",
@@ -850,7 +850,7 @@
     "output_id": "bar_07",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 36,
+    "required_level": 20,
     "inputs": [
       {
         "item_id": "ore_07",
@@ -869,7 +869,7 @@
     "output_id": "leather_07",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 36,
+    "required_level": 20,
     "inputs": [
       {
         "item_id": "hide_07",
@@ -888,7 +888,7 @@
     "output_id": "cloth_07",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 36,
+    "required_level": 20,
     "inputs": [
       {
         "item_id": "fibre_07",
@@ -907,7 +907,7 @@
     "output_id": "food_07",
     "output_quantity": 1,
     "skill": "cooking",
-    "required_level": 36,
+    "required_level": 20,
     "inputs": [
       {
         "item_id": "fish_07",
@@ -915,7 +915,7 @@
       }
     ],
     "method": "idle_production",
-    "skill_xp": 48,
+    "skill_xp": 46,
     "unlock": {
       "type": "skill_level"
     },
@@ -926,7 +926,7 @@
     "output_id": "potion_07",
     "output_quantity": 1,
     "skill": "alchemy",
-    "required_level": 36,
+    "required_level": 20,
     "inputs": [
       {
         "item_id": "herb_07",
@@ -934,7 +934,7 @@
       }
     ],
     "method": "idle_production",
-    "skill_xp": 48,
+    "skill_xp": 46,
     "unlock": {
       "type": "skill_level"
     },
@@ -945,7 +945,7 @@
     "output_id": "craft_practice_07",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 36,
+    "required_level": 20,
     "inputs": [
       {
         "item_id": "ore_07",
@@ -968,7 +968,7 @@
     "output_id": "enhance_practice_07",
     "output_quantity": 1,
     "skill": "enhancing",
-    "required_level": 36,
+    "required_level": 20,
     "inputs": [
       {
         "item_id": "herb_07",
@@ -991,7 +991,7 @@
     "output_id": "bar_08",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 42,
+    "required_level": 24,
     "inputs": [
       {
         "item_id": "ore_08",
@@ -1010,7 +1010,7 @@
     "output_id": "leather_08",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 42,
+    "required_level": 24,
     "inputs": [
       {
         "item_id": "hide_08",
@@ -1029,7 +1029,7 @@
     "output_id": "cloth_08",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 42,
+    "required_level": 24,
     "inputs": [
       {
         "item_id": "fibre_08",
@@ -1048,7 +1048,7 @@
     "output_id": "food_08",
     "output_quantity": 1,
     "skill": "cooking",
-    "required_level": 42,
+    "required_level": 24,
     "inputs": [
       {
         "item_id": "fish_08",
@@ -1056,7 +1056,7 @@
       }
     ],
     "method": "idle_production",
-    "skill_xp": 54,
+    "skill_xp": 56,
     "unlock": {
       "type": "skill_level"
     },
@@ -1067,7 +1067,7 @@
     "output_id": "potion_08",
     "output_quantity": 1,
     "skill": "alchemy",
-    "required_level": 42,
+    "required_level": 24,
     "inputs": [
       {
         "item_id": "herb_08",
@@ -1075,7 +1075,7 @@
       }
     ],
     "method": "idle_production",
-    "skill_xp": 54,
+    "skill_xp": 56,
     "unlock": {
       "type": "skill_level"
     },
@@ -1086,7 +1086,7 @@
     "output_id": "craft_practice_08",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 42,
+    "required_level": 24,
     "inputs": [
       {
         "item_id": "ore_08",
@@ -1109,7 +1109,7 @@
     "output_id": "enhance_practice_08",
     "output_quantity": 1,
     "skill": "enhancing",
-    "required_level": 42,
+    "required_level": 24,
     "inputs": [
       {
         "item_id": "herb_08",
@@ -1132,7 +1132,7 @@
     "output_id": "bar_09",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 48,
+    "required_level": 28,
     "inputs": [
       {
         "item_id": "ore_09",
@@ -1151,7 +1151,7 @@
     "output_id": "leather_09",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 48,
+    "required_level": 28,
     "inputs": [
       {
         "item_id": "hide_09",
@@ -1170,7 +1170,7 @@
     "output_id": "cloth_09",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 48,
+    "required_level": 28,
     "inputs": [
       {
         "item_id": "fibre_09",
@@ -1189,7 +1189,7 @@
     "output_id": "food_09",
     "output_quantity": 1,
     "skill": "cooking",
-    "required_level": 48,
+    "required_level": 28,
     "inputs": [
       {
         "item_id": "fish_09",
@@ -1197,7 +1197,7 @@
       }
     ],
     "method": "idle_production",
-    "skill_xp": 60,
+    "skill_xp": 68,
     "unlock": {
       "type": "skill_level"
     },
@@ -1208,7 +1208,7 @@
     "output_id": "potion_09",
     "output_quantity": 1,
     "skill": "alchemy",
-    "required_level": 48,
+    "required_level": 28,
     "inputs": [
       {
         "item_id": "herb_09",
@@ -1216,7 +1216,7 @@
       }
     ],
     "method": "idle_production",
-    "skill_xp": 60,
+    "skill_xp": 68,
     "unlock": {
       "type": "skill_level"
     },
@@ -1227,7 +1227,7 @@
     "output_id": "craft_practice_09",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 48,
+    "required_level": 28,
     "inputs": [
       {
         "item_id": "ore_09",
@@ -1250,7 +1250,7 @@
     "output_id": "enhance_practice_09",
     "output_quantity": 1,
     "skill": "enhancing",
-    "required_level": 48,
+    "required_level": 28,
     "inputs": [
       {
         "item_id": "herb_09",
@@ -1273,7 +1273,7 @@
     "output_id": "bar_10",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 54,
+    "required_level": 32,
     "inputs": [
       {
         "item_id": "ore_10",
@@ -1292,7 +1292,7 @@
     "output_id": "leather_10",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 54,
+    "required_level": 32,
     "inputs": [
       {
         "item_id": "hide_10",
@@ -1311,7 +1311,7 @@
     "output_id": "cloth_10",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 54,
+    "required_level": 32,
     "inputs": [
       {
         "item_id": "fibre_10",
@@ -1330,7 +1330,7 @@
     "output_id": "food_10",
     "output_quantity": 1,
     "skill": "cooking",
-    "required_level": 54,
+    "required_level": 32,
     "inputs": [
       {
         "item_id": "fish_10",
@@ -1338,7 +1338,7 @@
       }
     ],
     "method": "idle_production",
-    "skill_xp": 66,
+    "skill_xp": 83,
     "unlock": {
       "type": "skill_level"
     },
@@ -1349,7 +1349,7 @@
     "output_id": "potion_10",
     "output_quantity": 1,
     "skill": "alchemy",
-    "required_level": 54,
+    "required_level": 32,
     "inputs": [
       {
         "item_id": "herb_10",
@@ -1357,7 +1357,7 @@
       }
     ],
     "method": "idle_production",
-    "skill_xp": 66,
+    "skill_xp": 83,
     "unlock": {
       "type": "skill_level"
     },
@@ -1368,7 +1368,7 @@
     "output_id": "craft_practice_10",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 54,
+    "required_level": 32,
     "inputs": [
       {
         "item_id": "ore_10",
@@ -1391,7 +1391,7 @@
     "output_id": "enhance_practice_10",
     "output_quantity": 1,
     "skill": "enhancing",
-    "required_level": 54,
+    "required_level": 32,
     "inputs": [
       {
         "item_id": "herb_10",
@@ -1414,7 +1414,7 @@
     "output_id": "bar_11",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 60,
+    "required_level": 37,
     "inputs": [
       {
         "item_id": "ore_11",
@@ -1433,7 +1433,7 @@
     "output_id": "leather_11",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 60,
+    "required_level": 37,
     "inputs": [
       {
         "item_id": "hide_11",
@@ -1452,7 +1452,7 @@
     "output_id": "cloth_11",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 60,
+    "required_level": 37,
     "inputs": [
       {
         "item_id": "fibre_11",
@@ -1471,7 +1471,7 @@
     "output_id": "food_11",
     "output_quantity": 1,
     "skill": "cooking",
-    "required_level": 60,
+    "required_level": 37,
     "inputs": [
       {
         "item_id": "fish_11",
@@ -1479,7 +1479,7 @@
       }
     ],
     "method": "idle_production",
-    "skill_xp": 72,
+    "skill_xp": 100,
     "unlock": {
       "type": "skill_level"
     },
@@ -1490,7 +1490,7 @@
     "output_id": "potion_11",
     "output_quantity": 1,
     "skill": "alchemy",
-    "required_level": 60,
+    "required_level": 37,
     "inputs": [
       {
         "item_id": "herb_11",
@@ -1498,7 +1498,7 @@
       }
     ],
     "method": "idle_production",
-    "skill_xp": 72,
+    "skill_xp": 100,
     "unlock": {
       "type": "skill_level"
     },
@@ -1509,7 +1509,7 @@
     "output_id": "craft_practice_11",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 60,
+    "required_level": 37,
     "inputs": [
       {
         "item_id": "ore_11",
@@ -1532,7 +1532,7 @@
     "output_id": "enhance_practice_11",
     "output_quantity": 1,
     "skill": "enhancing",
-    "required_level": 60,
+    "required_level": 37,
     "inputs": [
       {
         "item_id": "herb_11",
@@ -1555,7 +1555,7 @@
     "output_id": "bar_12",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 66,
+    "required_level": 42,
     "inputs": [
       {
         "item_id": "ore_12",
@@ -1574,7 +1574,7 @@
     "output_id": "leather_12",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 66,
+    "required_level": 42,
     "inputs": [
       {
         "item_id": "hide_12",
@@ -1593,7 +1593,7 @@
     "output_id": "cloth_12",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 66,
+    "required_level": 42,
     "inputs": [
       {
         "item_id": "fibre_12",
@@ -1612,7 +1612,7 @@
     "output_id": "food_12",
     "output_quantity": 1,
     "skill": "cooking",
-    "required_level": 66,
+    "required_level": 42,
     "inputs": [
       {
         "item_id": "fish_12",
@@ -1620,7 +1620,7 @@
       }
     ],
     "method": "idle_production",
-    "skill_xp": 78,
+    "skill_xp": 121,
     "unlock": {
       "type": "skill_level"
     },
@@ -1631,7 +1631,7 @@
     "output_id": "potion_12",
     "output_quantity": 1,
     "skill": "alchemy",
-    "required_level": 66,
+    "required_level": 42,
     "inputs": [
       {
         "item_id": "herb_12",
@@ -1639,7 +1639,7 @@
       }
     ],
     "method": "idle_production",
-    "skill_xp": 78,
+    "skill_xp": 121,
     "unlock": {
       "type": "skill_level"
     },
@@ -1650,7 +1650,7 @@
     "output_id": "craft_practice_12",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 66,
+    "required_level": 42,
     "inputs": [
       {
         "item_id": "ore_12",
@@ -1673,7 +1673,7 @@
     "output_id": "enhance_practice_12",
     "output_quantity": 1,
     "skill": "enhancing",
-    "required_level": 66,
+    "required_level": 42,
     "inputs": [
       {
         "item_id": "herb_12",
@@ -1696,7 +1696,7 @@
     "output_id": "bar_13",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 72,
+    "required_level": 47,
     "inputs": [
       {
         "item_id": "ore_13",
@@ -1715,7 +1715,7 @@
     "output_id": "leather_13",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 72,
+    "required_level": 47,
     "inputs": [
       {
         "item_id": "hide_13",
@@ -1734,7 +1734,7 @@
     "output_id": "cloth_13",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 72,
+    "required_level": 47,
     "inputs": [
       {
         "item_id": "fibre_13",
@@ -1753,7 +1753,7 @@
     "output_id": "food_13",
     "output_quantity": 1,
     "skill": "cooking",
-    "required_level": 72,
+    "required_level": 47,
     "inputs": [
       {
         "item_id": "fish_13",
@@ -1761,7 +1761,7 @@
       }
     ],
     "method": "idle_production",
-    "skill_xp": 84,
+    "skill_xp": 146,
     "unlock": {
       "type": "skill_level"
     },
@@ -1772,7 +1772,7 @@
     "output_id": "potion_13",
     "output_quantity": 1,
     "skill": "alchemy",
-    "required_level": 72,
+    "required_level": 47,
     "inputs": [
       {
         "item_id": "herb_13",
@@ -1780,7 +1780,7 @@
       }
     ],
     "method": "idle_production",
-    "skill_xp": 84,
+    "skill_xp": 146,
     "unlock": {
       "type": "skill_level"
     },
@@ -1791,7 +1791,7 @@
     "output_id": "craft_practice_13",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 72,
+    "required_level": 47,
     "inputs": [
       {
         "item_id": "ore_13",
@@ -1814,7 +1814,7 @@
     "output_id": "enhance_practice_13",
     "output_quantity": 1,
     "skill": "enhancing",
-    "required_level": 72,
+    "required_level": 47,
     "inputs": [
       {
         "item_id": "herb_13",
@@ -1837,7 +1837,7 @@
     "output_id": "bar_14",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 78,
+    "required_level": 52,
     "inputs": [
       {
         "item_id": "ore_14",
@@ -1856,7 +1856,7 @@
     "output_id": "leather_14",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 78,
+    "required_level": 52,
     "inputs": [
       {
         "item_id": "hide_14",
@@ -1875,7 +1875,7 @@
     "output_id": "cloth_14",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 78,
+    "required_level": 52,
     "inputs": [
       {
         "item_id": "fibre_14",
@@ -1894,7 +1894,7 @@
     "output_id": "food_14",
     "output_quantity": 1,
     "skill": "cooking",
-    "required_level": 78,
+    "required_level": 52,
     "inputs": [
       {
         "item_id": "fish_14",
@@ -1902,7 +1902,7 @@
       }
     ],
     "method": "idle_production",
-    "skill_xp": 90,
+    "skill_xp": 176,
     "unlock": {
       "type": "skill_level"
     },
@@ -1913,7 +1913,7 @@
     "output_id": "potion_14",
     "output_quantity": 1,
     "skill": "alchemy",
-    "required_level": 78,
+    "required_level": 52,
     "inputs": [
       {
         "item_id": "herb_14",
@@ -1921,7 +1921,7 @@
       }
     ],
     "method": "idle_production",
-    "skill_xp": 90,
+    "skill_xp": 176,
     "unlock": {
       "type": "skill_level"
     },
@@ -1932,7 +1932,7 @@
     "output_id": "craft_practice_14",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 78,
+    "required_level": 52,
     "inputs": [
       {
         "item_id": "ore_14",
@@ -1955,7 +1955,7 @@
     "output_id": "enhance_practice_14",
     "output_quantity": 1,
     "skill": "enhancing",
-    "required_level": 78,
+    "required_level": 52,
     "inputs": [
       {
         "item_id": "herb_14",
@@ -1978,7 +1978,7 @@
     "output_id": "bar_15",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 84,
+    "required_level": 58,
     "inputs": [
       {
         "item_id": "ore_15",
@@ -1997,7 +1997,7 @@
     "output_id": "leather_15",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 84,
+    "required_level": 58,
     "inputs": [
       {
         "item_id": "hide_15",
@@ -2016,7 +2016,7 @@
     "output_id": "cloth_15",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 84,
+    "required_level": 58,
     "inputs": [
       {
         "item_id": "fibre_15",
@@ -2035,7 +2035,7 @@
     "output_id": "food_15",
     "output_quantity": 1,
     "skill": "cooking",
-    "required_level": 84,
+    "required_level": 58,
     "inputs": [
       {
         "item_id": "fish_15",
@@ -2043,7 +2043,7 @@
       }
     ],
     "method": "idle_production",
-    "skill_xp": 96,
+    "skill_xp": 212,
     "unlock": {
       "type": "skill_level"
     },
@@ -2054,7 +2054,7 @@
     "output_id": "potion_15",
     "output_quantity": 1,
     "skill": "alchemy",
-    "required_level": 84,
+    "required_level": 58,
     "inputs": [
       {
         "item_id": "herb_15",
@@ -2062,7 +2062,7 @@
       }
     ],
     "method": "idle_production",
-    "skill_xp": 96,
+    "skill_xp": 212,
     "unlock": {
       "type": "skill_level"
     },
@@ -2073,7 +2073,7 @@
     "output_id": "craft_practice_15",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 84,
+    "required_level": 58,
     "inputs": [
       {
         "item_id": "ore_15",
@@ -2096,7 +2096,7 @@
     "output_id": "enhance_practice_15",
     "output_quantity": 1,
     "skill": "enhancing",
-    "required_level": 84,
+    "required_level": 58,
     "inputs": [
       {
         "item_id": "herb_15",
@@ -2119,7 +2119,7 @@
     "output_id": "bar_16",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 90,
+    "required_level": 64,
     "inputs": [
       {
         "item_id": "ore_16",
@@ -2138,7 +2138,7 @@
     "output_id": "leather_16",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 90,
+    "required_level": 64,
     "inputs": [
       {
         "item_id": "hide_16",
@@ -2157,7 +2157,7 @@
     "output_id": "cloth_16",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 90,
+    "required_level": 64,
     "inputs": [
       {
         "item_id": "fibre_16",
@@ -2176,7 +2176,7 @@
     "output_id": "food_16",
     "output_quantity": 1,
     "skill": "cooking",
-    "required_level": 90,
+    "required_level": 64,
     "inputs": [
       {
         "item_id": "fish_16",
@@ -2184,7 +2184,7 @@
       }
     ],
     "method": "idle_production",
-    "skill_xp": 102,
+    "skill_xp": 254,
     "unlock": {
       "type": "skill_level"
     },
@@ -2195,7 +2195,7 @@
     "output_id": "potion_16",
     "output_quantity": 1,
     "skill": "alchemy",
-    "required_level": 90,
+    "required_level": 64,
     "inputs": [
       {
         "item_id": "herb_16",
@@ -2203,7 +2203,7 @@
       }
     ],
     "method": "idle_production",
-    "skill_xp": 102,
+    "skill_xp": 254,
     "unlock": {
       "type": "skill_level"
     },
@@ -2214,7 +2214,7 @@
     "output_id": "craft_practice_16",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 90,
+    "required_level": 64,
     "inputs": [
       {
         "item_id": "ore_16",
@@ -2237,7 +2237,7 @@
     "output_id": "enhance_practice_16",
     "output_quantity": 1,
     "skill": "enhancing",
-    "required_level": 90,
+    "required_level": 64,
     "inputs": [
       {
         "item_id": "herb_16",
@@ -2260,7 +2260,7 @@
     "output_id": "bar_17",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 96,
+    "required_level": 71,
     "inputs": [
       {
         "item_id": "ore_17",
@@ -2279,7 +2279,7 @@
     "output_id": "leather_17",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 96,
+    "required_level": 71,
     "inputs": [
       {
         "item_id": "hide_17",
@@ -2298,7 +2298,7 @@
     "output_id": "cloth_17",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 96,
+    "required_level": 71,
     "inputs": [
       {
         "item_id": "fibre_17",
@@ -2317,7 +2317,7 @@
     "output_id": "food_17",
     "output_quantity": 1,
     "skill": "cooking",
-    "required_level": 96,
+    "required_level": 71,
     "inputs": [
       {
         "item_id": "fish_17",
@@ -2325,7 +2325,7 @@
       }
     ],
     "method": "idle_production",
-    "skill_xp": 108,
+    "skill_xp": 304,
     "unlock": {
       "type": "skill_level"
     },
@@ -2336,7 +2336,7 @@
     "output_id": "potion_17",
     "output_quantity": 1,
     "skill": "alchemy",
-    "required_level": 96,
+    "required_level": 71,
     "inputs": [
       {
         "item_id": "herb_17",
@@ -2344,7 +2344,7 @@
       }
     ],
     "method": "idle_production",
-    "skill_xp": 108,
+    "skill_xp": 304,
     "unlock": {
       "type": "skill_level"
     },
@@ -2355,7 +2355,7 @@
     "output_id": "craft_practice_17",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 96,
+    "required_level": 71,
     "inputs": [
       {
         "item_id": "ore_17",
@@ -2378,7 +2378,7 @@
     "output_id": "enhance_practice_17",
     "output_quantity": 1,
     "skill": "enhancing",
-    "required_level": 96,
+    "required_level": 71,
     "inputs": [
       {
         "item_id": "herb_17",
@@ -2401,7 +2401,7 @@
     "output_id": "bar_18",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 102,
+    "required_level": 78,
     "inputs": [
       {
         "item_id": "ore_18",
@@ -2420,7 +2420,7 @@
     "output_id": "leather_18",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 102,
+    "required_level": 78,
     "inputs": [
       {
         "item_id": "hide_18",
@@ -2439,7 +2439,7 @@
     "output_id": "cloth_18",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 102,
+    "required_level": 78,
     "inputs": [
       {
         "item_id": "fibre_18",
@@ -2458,7 +2458,7 @@
     "output_id": "food_18",
     "output_quantity": 1,
     "skill": "cooking",
-    "required_level": 102,
+    "required_level": 78,
     "inputs": [
       {
         "item_id": "fish_18",
@@ -2466,7 +2466,7 @@
       }
     ],
     "method": "idle_production",
-    "skill_xp": 114,
+    "skill_xp": 363,
     "unlock": {
       "type": "skill_level"
     },
@@ -2477,7 +2477,7 @@
     "output_id": "potion_18",
     "output_quantity": 1,
     "skill": "alchemy",
-    "required_level": 102,
+    "required_level": 78,
     "inputs": [
       {
         "item_id": "herb_18",
@@ -2485,7 +2485,7 @@
       }
     ],
     "method": "idle_production",
-    "skill_xp": 114,
+    "skill_xp": 363,
     "unlock": {
       "type": "skill_level"
     },
@@ -2496,7 +2496,7 @@
     "output_id": "craft_practice_18",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 102,
+    "required_level": 78,
     "inputs": [
       {
         "item_id": "ore_18",
@@ -2519,7 +2519,7 @@
     "output_id": "enhance_practice_18",
     "output_quantity": 1,
     "skill": "enhancing",
-    "required_level": 102,
+    "required_level": 78,
     "inputs": [
       {
         "item_id": "herb_18",
@@ -2542,7 +2542,7 @@
     "output_id": "bar_19",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 108,
+    "required_level": 86,
     "inputs": [
       {
         "item_id": "ore_19",
@@ -2561,7 +2561,7 @@
     "output_id": "leather_19",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 108,
+    "required_level": 86,
     "inputs": [
       {
         "item_id": "hide_19",
@@ -2580,7 +2580,7 @@
     "output_id": "cloth_19",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 108,
+    "required_level": 86,
     "inputs": [
       {
         "item_id": "fibre_19",
@@ -2599,7 +2599,7 @@
     "output_id": "food_19",
     "output_quantity": 1,
     "skill": "cooking",
-    "required_level": 108,
+    "required_level": 86,
     "inputs": [
       {
         "item_id": "fish_19",
@@ -2607,7 +2607,7 @@
       }
     ],
     "method": "idle_production",
-    "skill_xp": 120,
+    "skill_xp": 434,
     "unlock": {
       "type": "skill_level"
     },
@@ -2618,7 +2618,7 @@
     "output_id": "potion_19",
     "output_quantity": 1,
     "skill": "alchemy",
-    "required_level": 108,
+    "required_level": 86,
     "inputs": [
       {
         "item_id": "herb_19",
@@ -2626,7 +2626,7 @@
       }
     ],
     "method": "idle_production",
-    "skill_xp": 120,
+    "skill_xp": 434,
     "unlock": {
       "type": "skill_level"
     },
@@ -2637,7 +2637,7 @@
     "output_id": "craft_practice_19",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 108,
+    "required_level": 86,
     "inputs": [
       {
         "item_id": "ore_19",
@@ -2660,7 +2660,7 @@
     "output_id": "enhance_practice_19",
     "output_quantity": 1,
     "skill": "enhancing",
-    "required_level": 108,
+    "required_level": 86,
     "inputs": [
       {
         "item_id": "herb_19",
@@ -2683,7 +2683,7 @@
     "output_id": "bar_20",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 114,
+    "required_level": 95,
     "inputs": [
       {
         "item_id": "ore_20",
@@ -2702,7 +2702,7 @@
     "output_id": "leather_20",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 114,
+    "required_level": 95,
     "inputs": [
       {
         "item_id": "hide_20",
@@ -2721,7 +2721,7 @@
     "output_id": "cloth_20",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 114,
+    "required_level": 95,
     "inputs": [
       {
         "item_id": "fibre_20",
@@ -2740,7 +2740,7 @@
     "output_id": "food_20",
     "output_quantity": 1,
     "skill": "cooking",
-    "required_level": 114,
+    "required_level": 95,
     "inputs": [
       {
         "item_id": "fish_20",
@@ -2748,7 +2748,7 @@
       }
     ],
     "method": "idle_production",
-    "skill_xp": 126,
+    "skill_xp": 517,
     "unlock": {
       "type": "skill_level"
     },
@@ -2759,7 +2759,7 @@
     "output_id": "potion_20",
     "output_quantity": 1,
     "skill": "alchemy",
-    "required_level": 114,
+    "required_level": 95,
     "inputs": [
       {
         "item_id": "herb_20",
@@ -2767,7 +2767,7 @@
       }
     ],
     "method": "idle_production",
-    "skill_xp": 126,
+    "skill_xp": 517,
     "unlock": {
       "type": "skill_level"
     },
@@ -2778,7 +2778,7 @@
     "output_id": "craft_practice_20",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 114,
+    "required_level": 95,
     "inputs": [
       {
         "item_id": "ore_20",
@@ -2801,7 +2801,7 @@
     "output_id": "enhance_practice_20",
     "output_quantity": 1,
     "skill": "enhancing",
-    "required_level": 114,
+    "required_level": 95,
     "inputs": [
       {
         "item_id": "herb_20",
@@ -2809,852 +2809,6 @@
       },
       {
         "item_id": "ore_20",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_bar_21",
-    "output_id": "bar_21",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 120,
-    "inputs": [
-      {
-        "item_id": "ore_21",
-        "quantity": 3
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_leather_21",
-    "output_id": "leather_21",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 120,
-    "inputs": [
-      {
-        "item_id": "hide_21",
-        "quantity": 2
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_cloth_21",
-    "output_id": "cloth_21",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 120,
-    "inputs": [
-      {
-        "item_id": "fibre_21",
-        "quantity": 3
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_food_21",
-    "output_id": "food_21",
-    "output_quantity": 1,
-    "skill": "cooking",
-    "required_level": 120,
-    "inputs": [
-      {
-        "item_id": "fish_21",
-        "quantity": 1
-      }
-    ],
-    "method": "idle_production",
-    "skill_xp": 132,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_potion_21",
-    "output_id": "potion_21",
-    "output_quantity": 1,
-    "skill": "alchemy",
-    "required_level": 120,
-    "inputs": [
-      {
-        "item_id": "herb_21",
-        "quantity": 3
-      }
-    ],
-    "method": "idle_production",
-    "skill_xp": 132,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_craft_practice_21",
-    "output_id": "craft_practice_21",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 120,
-    "inputs": [
-      {
-        "item_id": "ore_21",
-        "quantity": 2
-      },
-      {
-        "item_id": "wood_21",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_enhance_practice_21",
-    "output_id": "enhance_practice_21",
-    "output_quantity": 1,
-    "skill": "enhancing",
-    "required_level": 120,
-    "inputs": [
-      {
-        "item_id": "herb_21",
-        "quantity": 2
-      },
-      {
-        "item_id": "ore_21",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_bar_22",
-    "output_id": "bar_22",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 126,
-    "inputs": [
-      {
-        "item_id": "ore_22",
-        "quantity": 3
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_leather_22",
-    "output_id": "leather_22",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 126,
-    "inputs": [
-      {
-        "item_id": "hide_22",
-        "quantity": 2
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_cloth_22",
-    "output_id": "cloth_22",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 126,
-    "inputs": [
-      {
-        "item_id": "fibre_22",
-        "quantity": 3
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_food_22",
-    "output_id": "food_22",
-    "output_quantity": 1,
-    "skill": "cooking",
-    "required_level": 126,
-    "inputs": [
-      {
-        "item_id": "fish_22",
-        "quantity": 1
-      }
-    ],
-    "method": "idle_production",
-    "skill_xp": 138,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_potion_22",
-    "output_id": "potion_22",
-    "output_quantity": 1,
-    "skill": "alchemy",
-    "required_level": 126,
-    "inputs": [
-      {
-        "item_id": "herb_22",
-        "quantity": 3
-      }
-    ],
-    "method": "idle_production",
-    "skill_xp": 138,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_craft_practice_22",
-    "output_id": "craft_practice_22",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 126,
-    "inputs": [
-      {
-        "item_id": "ore_22",
-        "quantity": 2
-      },
-      {
-        "item_id": "wood_22",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_enhance_practice_22",
-    "output_id": "enhance_practice_22",
-    "output_quantity": 1,
-    "skill": "enhancing",
-    "required_level": 126,
-    "inputs": [
-      {
-        "item_id": "herb_22",
-        "quantity": 2
-      },
-      {
-        "item_id": "ore_22",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_bar_23",
-    "output_id": "bar_23",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 132,
-    "inputs": [
-      {
-        "item_id": "ore_23",
-        "quantity": 3
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_leather_23",
-    "output_id": "leather_23",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 132,
-    "inputs": [
-      {
-        "item_id": "hide_23",
-        "quantity": 2
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_cloth_23",
-    "output_id": "cloth_23",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 132,
-    "inputs": [
-      {
-        "item_id": "fibre_23",
-        "quantity": 3
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_food_23",
-    "output_id": "food_23",
-    "output_quantity": 1,
-    "skill": "cooking",
-    "required_level": 132,
-    "inputs": [
-      {
-        "item_id": "fish_23",
-        "quantity": 1
-      }
-    ],
-    "method": "idle_production",
-    "skill_xp": 144,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_potion_23",
-    "output_id": "potion_23",
-    "output_quantity": 1,
-    "skill": "alchemy",
-    "required_level": 132,
-    "inputs": [
-      {
-        "item_id": "herb_23",
-        "quantity": 3
-      }
-    ],
-    "method": "idle_production",
-    "skill_xp": 144,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_craft_practice_23",
-    "output_id": "craft_practice_23",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 132,
-    "inputs": [
-      {
-        "item_id": "ore_23",
-        "quantity": 2
-      },
-      {
-        "item_id": "wood_23",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_enhance_practice_23",
-    "output_id": "enhance_practice_23",
-    "output_quantity": 1,
-    "skill": "enhancing",
-    "required_level": 132,
-    "inputs": [
-      {
-        "item_id": "herb_23",
-        "quantity": 2
-      },
-      {
-        "item_id": "ore_23",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_bar_24",
-    "output_id": "bar_24",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 138,
-    "inputs": [
-      {
-        "item_id": "ore_24",
-        "quantity": 3
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_leather_24",
-    "output_id": "leather_24",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 138,
-    "inputs": [
-      {
-        "item_id": "hide_24",
-        "quantity": 2
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_cloth_24",
-    "output_id": "cloth_24",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 138,
-    "inputs": [
-      {
-        "item_id": "fibre_24",
-        "quantity": 3
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_food_24",
-    "output_id": "food_24",
-    "output_quantity": 1,
-    "skill": "cooking",
-    "required_level": 138,
-    "inputs": [
-      {
-        "item_id": "fish_24",
-        "quantity": 1
-      }
-    ],
-    "method": "idle_production",
-    "skill_xp": 150,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_potion_24",
-    "output_id": "potion_24",
-    "output_quantity": 1,
-    "skill": "alchemy",
-    "required_level": 138,
-    "inputs": [
-      {
-        "item_id": "herb_24",
-        "quantity": 3
-      }
-    ],
-    "method": "idle_production",
-    "skill_xp": 150,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_craft_practice_24",
-    "output_id": "craft_practice_24",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 138,
-    "inputs": [
-      {
-        "item_id": "ore_24",
-        "quantity": 2
-      },
-      {
-        "item_id": "wood_24",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_enhance_practice_24",
-    "output_id": "enhance_practice_24",
-    "output_quantity": 1,
-    "skill": "enhancing",
-    "required_level": 138,
-    "inputs": [
-      {
-        "item_id": "herb_24",
-        "quantity": 2
-      },
-      {
-        "item_id": "ore_24",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_bar_25",
-    "output_id": "bar_25",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 144,
-    "inputs": [
-      {
-        "item_id": "ore_25",
-        "quantity": 3
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_leather_25",
-    "output_id": "leather_25",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 144,
-    "inputs": [
-      {
-        "item_id": "hide_25",
-        "quantity": 2
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_cloth_25",
-    "output_id": "cloth_25",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 144,
-    "inputs": [
-      {
-        "item_id": "fibre_25",
-        "quantity": 3
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_food_25",
-    "output_id": "food_25",
-    "output_quantity": 1,
-    "skill": "cooking",
-    "required_level": 144,
-    "inputs": [
-      {
-        "item_id": "fish_25",
-        "quantity": 1
-      }
-    ],
-    "method": "idle_production",
-    "skill_xp": 156,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_potion_25",
-    "output_id": "potion_25",
-    "output_quantity": 1,
-    "skill": "alchemy",
-    "required_level": 144,
-    "inputs": [
-      {
-        "item_id": "herb_25",
-        "quantity": 3
-      }
-    ],
-    "method": "idle_production",
-    "skill_xp": 156,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_craft_practice_25",
-    "output_id": "craft_practice_25",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 144,
-    "inputs": [
-      {
-        "item_id": "ore_25",
-        "quantity": 2
-      },
-      {
-        "item_id": "wood_25",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_enhance_practice_25",
-    "output_id": "enhance_practice_25",
-    "output_quantity": 1,
-    "skill": "enhancing",
-    "required_level": 144,
-    "inputs": [
-      {
-        "item_id": "herb_25",
-        "quantity": 2
-      },
-      {
-        "item_id": "ore_25",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_bar_26",
-    "output_id": "bar_26",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 150,
-    "inputs": [
-      {
-        "item_id": "ore_26",
-        "quantity": 3
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_leather_26",
-    "output_id": "leather_26",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 150,
-    "inputs": [
-      {
-        "item_id": "hide_26",
-        "quantity": 2
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_cloth_26",
-    "output_id": "cloth_26",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 150,
-    "inputs": [
-      {
-        "item_id": "fibre_26",
-        "quantity": 3
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_food_26",
-    "output_id": "food_26",
-    "output_quantity": 1,
-    "skill": "cooking",
-    "required_level": 150,
-    "inputs": [
-      {
-        "item_id": "fish_26",
-        "quantity": 1
-      }
-    ],
-    "method": "idle_production",
-    "skill_xp": 162,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_potion_26",
-    "output_id": "potion_26",
-    "output_quantity": 1,
-    "skill": "alchemy",
-    "required_level": 150,
-    "inputs": [
-      {
-        "item_id": "herb_26",
-        "quantity": 3
-      }
-    ],
-    "method": "idle_production",
-    "skill_xp": 162,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_craft_practice_26",
-    "output_id": "craft_practice_26",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 150,
-    "inputs": [
-      {
-        "item_id": "ore_26",
-        "quantity": 2
-      },
-      {
-        "item_id": "wood_26",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_enhance_practice_26",
-    "output_id": "enhance_practice_26",
-    "output_quantity": 1,
-    "skill": "enhancing",
-    "required_level": 150,
-    "inputs": [
-      {
-        "item_id": "herb_26",
-        "quantity": 2
-      },
-      {
-        "item_id": "ore_26",
         "quantity": 1
       }
     ],
@@ -3923,7 +3077,7 @@
     "output_id": "gear_sword_02",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 6,
+    "required_level": 3,
     "inputs": [
       {
         "item_id": "bar_02",
@@ -3946,7 +3100,7 @@
     "output_id": "gear_axe_02",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 6,
+    "required_level": 3,
     "inputs": [
       {
         "item_id": "bar_02",
@@ -3969,7 +3123,7 @@
     "output_id": "gear_dagger_02",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 6,
+    "required_level": 3,
     "inputs": [
       {
         "item_id": "bar_02",
@@ -3992,7 +3146,7 @@
     "output_id": "gear_bow_02",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 6,
+    "required_level": 3,
     "inputs": [
       {
         "item_id": "wood_02",
@@ -4015,7 +3169,7 @@
     "output_id": "gear_staff_02",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 6,
+    "required_level": 3,
     "inputs": [
       {
         "item_id": "wood_02",
@@ -4038,7 +3192,7 @@
     "output_id": "gear_shield_02",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 6,
+    "required_level": 3,
     "inputs": [
       {
         "item_id": "bar_02",
@@ -4061,7 +3215,7 @@
     "output_id": "gear_helm_02",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 6,
+    "required_level": 3,
     "inputs": [
       {
         "item_id": "bar_02",
@@ -4084,7 +3238,7 @@
     "output_id": "gear_chest_02",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 6,
+    "required_level": 3,
     "inputs": [
       {
         "item_id": "bar_02",
@@ -4107,7 +3261,7 @@
     "output_id": "gear_legs_02",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 6,
+    "required_level": 3,
     "inputs": [
       {
         "item_id": "bar_02",
@@ -4130,7 +3284,7 @@
     "output_id": "gear_boots_02",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 6,
+    "required_level": 3,
     "inputs": [
       {
         "item_id": "bar_02",
@@ -4153,7 +3307,7 @@
     "output_id": "gear_amulet_02",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 6,
+    "required_level": 3,
     "inputs": [
       {
         "item_id": "gem_02",
@@ -4176,7 +3330,7 @@
     "output_id": "gear_sword_03",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 12,
+    "required_level": 6,
     "inputs": [
       {
         "item_id": "bar_03",
@@ -4199,7 +3353,7 @@
     "output_id": "gear_axe_03",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 12,
+    "required_level": 6,
     "inputs": [
       {
         "item_id": "bar_03",
@@ -4222,7 +3376,7 @@
     "output_id": "gear_dagger_03",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 12,
+    "required_level": 6,
     "inputs": [
       {
         "item_id": "bar_03",
@@ -4245,7 +3399,7 @@
     "output_id": "gear_bow_03",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 12,
+    "required_level": 6,
     "inputs": [
       {
         "item_id": "wood_03",
@@ -4268,7 +3422,7 @@
     "output_id": "gear_staff_03",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 12,
+    "required_level": 6,
     "inputs": [
       {
         "item_id": "wood_03",
@@ -4291,7 +3445,7 @@
     "output_id": "gear_shield_03",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 12,
+    "required_level": 6,
     "inputs": [
       {
         "item_id": "bar_03",
@@ -4314,7 +3468,7 @@
     "output_id": "gear_helm_03",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 12,
+    "required_level": 6,
     "inputs": [
       {
         "item_id": "bar_03",
@@ -4337,7 +3491,7 @@
     "output_id": "gear_chest_03",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 12,
+    "required_level": 6,
     "inputs": [
       {
         "item_id": "bar_03",
@@ -4360,7 +3514,7 @@
     "output_id": "gear_legs_03",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 12,
+    "required_level": 6,
     "inputs": [
       {
         "item_id": "bar_03",
@@ -4383,7 +3537,7 @@
     "output_id": "gear_boots_03",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 12,
+    "required_level": 6,
     "inputs": [
       {
         "item_id": "bar_03",
@@ -4406,7 +3560,7 @@
     "output_id": "gear_amulet_03",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 12,
+    "required_level": 6,
     "inputs": [
       {
         "item_id": "gem_03",
@@ -4429,7 +3583,7 @@
     "output_id": "gear_sword_04",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 18,
+    "required_level": 9,
     "inputs": [
       {
         "item_id": "bar_04",
@@ -4452,7 +3606,7 @@
     "output_id": "gear_axe_04",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 18,
+    "required_level": 9,
     "inputs": [
       {
         "item_id": "bar_04",
@@ -4475,7 +3629,7 @@
     "output_id": "gear_dagger_04",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 18,
+    "required_level": 9,
     "inputs": [
       {
         "item_id": "bar_04",
@@ -4498,7 +3652,7 @@
     "output_id": "gear_bow_04",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 18,
+    "required_level": 9,
     "inputs": [
       {
         "item_id": "wood_04",
@@ -4521,7 +3675,7 @@
     "output_id": "gear_staff_04",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 18,
+    "required_level": 9,
     "inputs": [
       {
         "item_id": "wood_04",
@@ -4546,7 +3700,7 @@
     "output_id": "gear_shield_04",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 18,
+    "required_level": 9,
     "inputs": [
       {
         "item_id": "bar_04",
@@ -4569,7 +3723,7 @@
     "output_id": "gear_helm_04",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 18,
+    "required_level": 9,
     "inputs": [
       {
         "item_id": "bar_04",
@@ -4592,7 +3746,7 @@
     "output_id": "gear_chest_04",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 18,
+    "required_level": 9,
     "inputs": [
       {
         "item_id": "bar_04",
@@ -4615,7 +3769,7 @@
     "output_id": "gear_legs_04",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 18,
+    "required_level": 9,
     "inputs": [
       {
         "item_id": "bar_04",
@@ -4638,7 +3792,7 @@
     "output_id": "gear_boots_04",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 18,
+    "required_level": 9,
     "inputs": [
       {
         "item_id": "bar_04",
@@ -4661,7 +3815,7 @@
     "output_id": "gear_amulet_04",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 18,
+    "required_level": 9,
     "inputs": [
       {
         "item_id": "gem_04",
@@ -4686,7 +3840,7 @@
     "output_id": "gear_sword_05",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 24,
+    "required_level": 12,
     "inputs": [
       {
         "item_id": "bar_05",
@@ -4709,7 +3863,7 @@
     "output_id": "gear_axe_05",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 24,
+    "required_level": 12,
     "inputs": [
       {
         "item_id": "bar_05",
@@ -4732,7 +3886,7 @@
     "output_id": "gear_dagger_05",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 24,
+    "required_level": 12,
     "inputs": [
       {
         "item_id": "bar_05",
@@ -4755,7 +3909,7 @@
     "output_id": "gear_bow_05",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 24,
+    "required_level": 12,
     "inputs": [
       {
         "item_id": "wood_05",
@@ -4778,7 +3932,7 @@
     "output_id": "gear_staff_05",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 24,
+    "required_level": 12,
     "inputs": [
       {
         "item_id": "wood_05",
@@ -4803,7 +3957,7 @@
     "output_id": "gear_shield_05",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 24,
+    "required_level": 12,
     "inputs": [
       {
         "item_id": "bar_05",
@@ -4826,7 +3980,7 @@
     "output_id": "gear_helm_05",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 24,
+    "required_level": 12,
     "inputs": [
       {
         "item_id": "bar_05",
@@ -4849,7 +4003,7 @@
     "output_id": "gear_chest_05",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 24,
+    "required_level": 12,
     "inputs": [
       {
         "item_id": "bar_05",
@@ -4872,7 +4026,7 @@
     "output_id": "gear_legs_05",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 24,
+    "required_level": 12,
     "inputs": [
       {
         "item_id": "bar_05",
@@ -4895,7 +4049,7 @@
     "output_id": "gear_boots_05",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 24,
+    "required_level": 12,
     "inputs": [
       {
         "item_id": "bar_05",
@@ -4918,7 +4072,7 @@
     "output_id": "gear_amulet_05",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 24,
+    "required_level": 12,
     "inputs": [
       {
         "item_id": "gem_05",
@@ -4943,7 +4097,7 @@
     "output_id": "gear_sword_06",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 30,
+    "required_level": 16,
     "inputs": [
       {
         "item_id": "bar_06",
@@ -4968,7 +4122,7 @@
     "output_id": "gear_axe_06",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 30,
+    "required_level": 16,
     "inputs": [
       {
         "item_id": "bar_06",
@@ -4993,7 +4147,7 @@
     "output_id": "gear_dagger_06",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 30,
+    "required_level": 16,
     "inputs": [
       {
         "item_id": "bar_06",
@@ -5018,7 +4172,7 @@
     "output_id": "gear_bow_06",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 30,
+    "required_level": 16,
     "inputs": [
       {
         "item_id": "wood_06",
@@ -5043,7 +4197,7 @@
     "output_id": "gear_staff_06",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 30,
+    "required_level": 16,
     "inputs": [
       {
         "item_id": "wood_06",
@@ -5068,7 +4222,7 @@
     "output_id": "gear_shield_06",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 30,
+    "required_level": 16,
     "inputs": [
       {
         "item_id": "bar_06",
@@ -5093,7 +4247,7 @@
     "output_id": "gear_helm_06",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 30,
+    "required_level": 16,
     "inputs": [
       {
         "item_id": "bar_06",
@@ -5118,7 +4272,7 @@
     "output_id": "gear_chest_06",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 30,
+    "required_level": 16,
     "inputs": [
       {
         "item_id": "bar_06",
@@ -5143,7 +4297,7 @@
     "output_id": "gear_legs_06",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 30,
+    "required_level": 16,
     "inputs": [
       {
         "item_id": "bar_06",
@@ -5168,7 +4322,7 @@
     "output_id": "gear_boots_06",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 30,
+    "required_level": 16,
     "inputs": [
       {
         "item_id": "bar_06",
@@ -5193,7 +4347,7 @@
     "output_id": "gear_amulet_06",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 30,
+    "required_level": 16,
     "inputs": [
       {
         "item_id": "gem_06",
@@ -5218,7 +4372,7 @@
     "output_id": "gear_sword_07",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 36,
+    "required_level": 20,
     "inputs": [
       {
         "item_id": "bar_07",
@@ -5241,7 +4395,7 @@
     "output_id": "gear_axe_07",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 36,
+    "required_level": 20,
     "inputs": [
       {
         "item_id": "bar_07",
@@ -5264,7 +4418,7 @@
     "output_id": "gear_dagger_07",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 36,
+    "required_level": 20,
     "inputs": [
       {
         "item_id": "bar_07",
@@ -5287,7 +4441,7 @@
     "output_id": "gear_bow_07",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 36,
+    "required_level": 20,
     "inputs": [
       {
         "item_id": "wood_07",
@@ -5310,7 +4464,7 @@
     "output_id": "gear_staff_07",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 36,
+    "required_level": 20,
     "inputs": [
       {
         "item_id": "wood_07",
@@ -5335,7 +4489,7 @@
     "output_id": "gear_shield_07",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 36,
+    "required_level": 20,
     "inputs": [
       {
         "item_id": "bar_07",
@@ -5358,7 +4512,7 @@
     "output_id": "gear_helm_07",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 36,
+    "required_level": 20,
     "inputs": [
       {
         "item_id": "bar_07",
@@ -5381,7 +4535,7 @@
     "output_id": "gear_chest_07",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 36,
+    "required_level": 20,
     "inputs": [
       {
         "item_id": "bar_07",
@@ -5404,7 +4558,7 @@
     "output_id": "gear_legs_07",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 36,
+    "required_level": 20,
     "inputs": [
       {
         "item_id": "bar_07",
@@ -5427,7 +4581,7 @@
     "output_id": "gear_boots_07",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 36,
+    "required_level": 20,
     "inputs": [
       {
         "item_id": "bar_07",
@@ -5450,7 +4604,7 @@
     "output_id": "gear_amulet_07",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 36,
+    "required_level": 20,
     "inputs": [
       {
         "item_id": "gem_07",
@@ -5475,7 +4629,7 @@
     "output_id": "gear_sword_08",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 42,
+    "required_level": 24,
     "inputs": [
       {
         "item_id": "bar_08",
@@ -5498,7 +4652,7 @@
     "output_id": "gear_axe_08",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 42,
+    "required_level": 24,
     "inputs": [
       {
         "item_id": "bar_08",
@@ -5521,7 +4675,7 @@
     "output_id": "gear_dagger_08",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 42,
+    "required_level": 24,
     "inputs": [
       {
         "item_id": "bar_08",
@@ -5544,7 +4698,7 @@
     "output_id": "gear_bow_08",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 42,
+    "required_level": 24,
     "inputs": [
       {
         "item_id": "wood_08",
@@ -5567,7 +4721,7 @@
     "output_id": "gear_staff_08",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 42,
+    "required_level": 24,
     "inputs": [
       {
         "item_id": "wood_08",
@@ -5592,7 +4746,7 @@
     "output_id": "gear_shield_08",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 42,
+    "required_level": 24,
     "inputs": [
       {
         "item_id": "bar_08",
@@ -5615,7 +4769,7 @@
     "output_id": "gear_helm_08",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 42,
+    "required_level": 24,
     "inputs": [
       {
         "item_id": "bar_08",
@@ -5638,7 +4792,7 @@
     "output_id": "gear_chest_08",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 42,
+    "required_level": 24,
     "inputs": [
       {
         "item_id": "bar_08",
@@ -5661,7 +4815,7 @@
     "output_id": "gear_legs_08",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 42,
+    "required_level": 24,
     "inputs": [
       {
         "item_id": "bar_08",
@@ -5684,7 +4838,7 @@
     "output_id": "gear_boots_08",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 42,
+    "required_level": 24,
     "inputs": [
       {
         "item_id": "bar_08",
@@ -5707,7 +4861,7 @@
     "output_id": "gear_amulet_08",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 42,
+    "required_level": 24,
     "inputs": [
       {
         "item_id": "gem_08",
@@ -5732,7 +4886,7 @@
     "output_id": "gear_sword_09",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 48,
+    "required_level": 28,
     "inputs": [
       {
         "item_id": "bar_09",
@@ -5757,7 +4911,7 @@
     "output_id": "gear_axe_09",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 48,
+    "required_level": 28,
     "inputs": [
       {
         "item_id": "bar_09",
@@ -5782,7 +4936,7 @@
     "output_id": "gear_dagger_09",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 48,
+    "required_level": 28,
     "inputs": [
       {
         "item_id": "bar_09",
@@ -5807,7 +4961,7 @@
     "output_id": "gear_bow_09",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 48,
+    "required_level": 28,
     "inputs": [
       {
         "item_id": "wood_09",
@@ -5832,7 +4986,7 @@
     "output_id": "gear_staff_09",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 48,
+    "required_level": 28,
     "inputs": [
       {
         "item_id": "wood_09",
@@ -5857,7 +5011,7 @@
     "output_id": "gear_shield_09",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 48,
+    "required_level": 28,
     "inputs": [
       {
         "item_id": "bar_09",
@@ -5882,7 +5036,7 @@
     "output_id": "gear_helm_09",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 48,
+    "required_level": 28,
     "inputs": [
       {
         "item_id": "bar_09",
@@ -5907,7 +5061,7 @@
     "output_id": "gear_chest_09",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 48,
+    "required_level": 28,
     "inputs": [
       {
         "item_id": "bar_09",
@@ -5932,7 +5086,7 @@
     "output_id": "gear_legs_09",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 48,
+    "required_level": 28,
     "inputs": [
       {
         "item_id": "bar_09",
@@ -5957,7 +5111,7 @@
     "output_id": "gear_boots_09",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 48,
+    "required_level": 28,
     "inputs": [
       {
         "item_id": "bar_09",
@@ -5982,7 +5136,7 @@
     "output_id": "gear_amulet_09",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 48,
+    "required_level": 28,
     "inputs": [
       {
         "item_id": "gem_09",
@@ -6007,7 +5161,7 @@
     "output_id": "gear_sword_10",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 54,
+    "required_level": 32,
     "inputs": [
       {
         "item_id": "bar_10",
@@ -6030,7 +5184,7 @@
     "output_id": "gear_axe_10",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 54,
+    "required_level": 32,
     "inputs": [
       {
         "item_id": "bar_10",
@@ -6053,7 +5207,7 @@
     "output_id": "gear_dagger_10",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 54,
+    "required_level": 32,
     "inputs": [
       {
         "item_id": "bar_10",
@@ -6076,7 +5230,7 @@
     "output_id": "gear_bow_10",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 54,
+    "required_level": 32,
     "inputs": [
       {
         "item_id": "wood_10",
@@ -6099,7 +5253,7 @@
     "output_id": "gear_staff_10",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 54,
+    "required_level": 32,
     "inputs": [
       {
         "item_id": "wood_10",
@@ -6124,7 +5278,7 @@
     "output_id": "gear_shield_10",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 54,
+    "required_level": 32,
     "inputs": [
       {
         "item_id": "bar_10",
@@ -6147,7 +5301,7 @@
     "output_id": "gear_helm_10",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 54,
+    "required_level": 32,
     "inputs": [
       {
         "item_id": "bar_10",
@@ -6170,7 +5324,7 @@
     "output_id": "gear_chest_10",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 54,
+    "required_level": 32,
     "inputs": [
       {
         "item_id": "bar_10",
@@ -6193,7 +5347,7 @@
     "output_id": "gear_legs_10",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 54,
+    "required_level": 32,
     "inputs": [
       {
         "item_id": "bar_10",
@@ -6216,7 +5370,7 @@
     "output_id": "gear_boots_10",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 54,
+    "required_level": 32,
     "inputs": [
       {
         "item_id": "bar_10",
@@ -6239,7 +5393,7 @@
     "output_id": "gear_amulet_10",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 54,
+    "required_level": 32,
     "inputs": [
       {
         "item_id": "gem_10",
@@ -6264,7 +5418,7 @@
     "output_id": "gear_sword_11",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 60,
+    "required_level": 37,
     "inputs": [
       {
         "item_id": "bar_11",
@@ -6287,7 +5441,7 @@
     "output_id": "gear_axe_11",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 60,
+    "required_level": 37,
     "inputs": [
       {
         "item_id": "bar_11",
@@ -6310,7 +5464,7 @@
     "output_id": "gear_dagger_11",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 60,
+    "required_level": 37,
     "inputs": [
       {
         "item_id": "bar_11",
@@ -6333,7 +5487,7 @@
     "output_id": "gear_bow_11",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 60,
+    "required_level": 37,
     "inputs": [
       {
         "item_id": "wood_11",
@@ -6356,7 +5510,7 @@
     "output_id": "gear_staff_11",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 60,
+    "required_level": 37,
     "inputs": [
       {
         "item_id": "wood_11",
@@ -6381,7 +5535,7 @@
     "output_id": "gear_shield_11",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 60,
+    "required_level": 37,
     "inputs": [
       {
         "item_id": "bar_11",
@@ -6404,7 +5558,7 @@
     "output_id": "gear_helm_11",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 60,
+    "required_level": 37,
     "inputs": [
       {
         "item_id": "bar_11",
@@ -6427,7 +5581,7 @@
     "output_id": "gear_chest_11",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 60,
+    "required_level": 37,
     "inputs": [
       {
         "item_id": "bar_11",
@@ -6450,7 +5604,7 @@
     "output_id": "gear_legs_11",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 60,
+    "required_level": 37,
     "inputs": [
       {
         "item_id": "bar_11",
@@ -6473,7 +5627,7 @@
     "output_id": "gear_boots_11",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 60,
+    "required_level": 37,
     "inputs": [
       {
         "item_id": "bar_11",
@@ -6496,7 +5650,7 @@
     "output_id": "gear_amulet_11",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 60,
+    "required_level": 37,
     "inputs": [
       {
         "item_id": "gem_11",
@@ -6521,7 +5675,7 @@
     "output_id": "gear_sword_12",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 66,
+    "required_level": 42,
     "inputs": [
       {
         "item_id": "bar_12",
@@ -6546,7 +5700,7 @@
     "output_id": "gear_axe_12",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 66,
+    "required_level": 42,
     "inputs": [
       {
         "item_id": "bar_12",
@@ -6571,7 +5725,7 @@
     "output_id": "gear_dagger_12",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 66,
+    "required_level": 42,
     "inputs": [
       {
         "item_id": "bar_12",
@@ -6596,7 +5750,7 @@
     "output_id": "gear_bow_12",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 66,
+    "required_level": 42,
     "inputs": [
       {
         "item_id": "wood_12",
@@ -6621,7 +5775,7 @@
     "output_id": "gear_staff_12",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 66,
+    "required_level": 42,
     "inputs": [
       {
         "item_id": "wood_12",
@@ -6646,7 +5800,7 @@
     "output_id": "gear_shield_12",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 66,
+    "required_level": 42,
     "inputs": [
       {
         "item_id": "bar_12",
@@ -6671,7 +5825,7 @@
     "output_id": "gear_helm_12",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 66,
+    "required_level": 42,
     "inputs": [
       {
         "item_id": "bar_12",
@@ -6696,7 +5850,7 @@
     "output_id": "gear_chest_12",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 66,
+    "required_level": 42,
     "inputs": [
       {
         "item_id": "bar_12",
@@ -6721,7 +5875,7 @@
     "output_id": "gear_legs_12",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 66,
+    "required_level": 42,
     "inputs": [
       {
         "item_id": "bar_12",
@@ -6746,7 +5900,7 @@
     "output_id": "gear_boots_12",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 66,
+    "required_level": 42,
     "inputs": [
       {
         "item_id": "bar_12",
@@ -6771,7 +5925,7 @@
     "output_id": "gear_amulet_12",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 66,
+    "required_level": 42,
     "inputs": [
       {
         "item_id": "gem_12",
@@ -6796,7 +5950,7 @@
     "output_id": "gear_sword_13",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 72,
+    "required_level": 47,
     "inputs": [
       {
         "item_id": "bar_13",
@@ -6819,7 +5973,7 @@
     "output_id": "gear_axe_13",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 72,
+    "required_level": 47,
     "inputs": [
       {
         "item_id": "bar_13",
@@ -6842,7 +5996,7 @@
     "output_id": "gear_dagger_13",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 72,
+    "required_level": 47,
     "inputs": [
       {
         "item_id": "bar_13",
@@ -6865,7 +6019,7 @@
     "output_id": "gear_bow_13",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 72,
+    "required_level": 47,
     "inputs": [
       {
         "item_id": "wood_13",
@@ -6888,7 +6042,7 @@
     "output_id": "gear_staff_13",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 72,
+    "required_level": 47,
     "inputs": [
       {
         "item_id": "wood_13",
@@ -6913,7 +6067,7 @@
     "output_id": "gear_shield_13",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 72,
+    "required_level": 47,
     "inputs": [
       {
         "item_id": "bar_13",
@@ -6936,7 +6090,7 @@
     "output_id": "gear_helm_13",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 72,
+    "required_level": 47,
     "inputs": [
       {
         "item_id": "bar_13",
@@ -6959,7 +6113,7 @@
     "output_id": "gear_chest_13",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 72,
+    "required_level": 47,
     "inputs": [
       {
         "item_id": "bar_13",
@@ -6982,7 +6136,7 @@
     "output_id": "gear_legs_13",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 72,
+    "required_level": 47,
     "inputs": [
       {
         "item_id": "bar_13",
@@ -7005,7 +6159,7 @@
     "output_id": "gear_boots_13",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 72,
+    "required_level": 47,
     "inputs": [
       {
         "item_id": "bar_13",
@@ -7028,7 +6182,7 @@
     "output_id": "gear_amulet_13",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 72,
+    "required_level": 47,
     "inputs": [
       {
         "item_id": "gem_13",
@@ -7053,7 +6207,7 @@
     "output_id": "gear_sword_14",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 78,
+    "required_level": 52,
     "inputs": [
       {
         "item_id": "bar_14",
@@ -7076,7 +6230,7 @@
     "output_id": "gear_axe_14",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 78,
+    "required_level": 52,
     "inputs": [
       {
         "item_id": "bar_14",
@@ -7099,7 +6253,7 @@
     "output_id": "gear_dagger_14",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 78,
+    "required_level": 52,
     "inputs": [
       {
         "item_id": "bar_14",
@@ -7122,7 +6276,7 @@
     "output_id": "gear_bow_14",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 78,
+    "required_level": 52,
     "inputs": [
       {
         "item_id": "wood_14",
@@ -7145,7 +6299,7 @@
     "output_id": "gear_staff_14",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 78,
+    "required_level": 52,
     "inputs": [
       {
         "item_id": "wood_14",
@@ -7170,7 +6324,7 @@
     "output_id": "gear_shield_14",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 78,
+    "required_level": 52,
     "inputs": [
       {
         "item_id": "bar_14",
@@ -7193,7 +6347,7 @@
     "output_id": "gear_helm_14",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 78,
+    "required_level": 52,
     "inputs": [
       {
         "item_id": "bar_14",
@@ -7216,7 +6370,7 @@
     "output_id": "gear_chest_14",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 78,
+    "required_level": 52,
     "inputs": [
       {
         "item_id": "bar_14",
@@ -7239,7 +6393,7 @@
     "output_id": "gear_legs_14",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 78,
+    "required_level": 52,
     "inputs": [
       {
         "item_id": "bar_14",
@@ -7262,7 +6416,7 @@
     "output_id": "gear_boots_14",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 78,
+    "required_level": 52,
     "inputs": [
       {
         "item_id": "bar_14",
@@ -7285,7 +6439,7 @@
     "output_id": "gear_amulet_14",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 78,
+    "required_level": 52,
     "inputs": [
       {
         "item_id": "gem_14",
@@ -7310,7 +6464,7 @@
     "output_id": "gear_sword_15",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 84,
+    "required_level": 58,
     "inputs": [
       {
         "item_id": "bar_15",
@@ -7335,7 +6489,7 @@
     "output_id": "gear_axe_15",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 84,
+    "required_level": 58,
     "inputs": [
       {
         "item_id": "bar_15",
@@ -7360,7 +6514,7 @@
     "output_id": "gear_dagger_15",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 84,
+    "required_level": 58,
     "inputs": [
       {
         "item_id": "bar_15",
@@ -7385,7 +6539,7 @@
     "output_id": "gear_bow_15",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 84,
+    "required_level": 58,
     "inputs": [
       {
         "item_id": "wood_15",
@@ -7410,7 +6564,7 @@
     "output_id": "gear_staff_15",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 84,
+    "required_level": 58,
     "inputs": [
       {
         "item_id": "wood_15",
@@ -7435,7 +6589,7 @@
     "output_id": "gear_shield_15",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 84,
+    "required_level": 58,
     "inputs": [
       {
         "item_id": "bar_15",
@@ -7460,7 +6614,7 @@
     "output_id": "gear_helm_15",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 84,
+    "required_level": 58,
     "inputs": [
       {
         "item_id": "bar_15",
@@ -7485,7 +6639,7 @@
     "output_id": "gear_chest_15",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 84,
+    "required_level": 58,
     "inputs": [
       {
         "item_id": "bar_15",
@@ -7510,7 +6664,7 @@
     "output_id": "gear_legs_15",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 84,
+    "required_level": 58,
     "inputs": [
       {
         "item_id": "bar_15",
@@ -7535,7 +6689,7 @@
     "output_id": "gear_boots_15",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 84,
+    "required_level": 58,
     "inputs": [
       {
         "item_id": "bar_15",
@@ -7560,7 +6714,7 @@
     "output_id": "gear_amulet_15",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 84,
+    "required_level": 58,
     "inputs": [
       {
         "item_id": "gem_15",
@@ -7585,7 +6739,7 @@
     "output_id": "gear_sword_16",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 90,
+    "required_level": 64,
     "inputs": [
       {
         "item_id": "bar_16",
@@ -7608,7 +6762,7 @@
     "output_id": "gear_axe_16",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 90,
+    "required_level": 64,
     "inputs": [
       {
         "item_id": "bar_16",
@@ -7631,7 +6785,7 @@
     "output_id": "gear_dagger_16",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 90,
+    "required_level": 64,
     "inputs": [
       {
         "item_id": "bar_16",
@@ -7654,7 +6808,7 @@
     "output_id": "gear_bow_16",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 90,
+    "required_level": 64,
     "inputs": [
       {
         "item_id": "wood_16",
@@ -7677,7 +6831,7 @@
     "output_id": "gear_staff_16",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 90,
+    "required_level": 64,
     "inputs": [
       {
         "item_id": "wood_16",
@@ -7702,7 +6856,7 @@
     "output_id": "gear_shield_16",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 90,
+    "required_level": 64,
     "inputs": [
       {
         "item_id": "bar_16",
@@ -7725,7 +6879,7 @@
     "output_id": "gear_helm_16",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 90,
+    "required_level": 64,
     "inputs": [
       {
         "item_id": "bar_16",
@@ -7748,7 +6902,7 @@
     "output_id": "gear_chest_16",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 90,
+    "required_level": 64,
     "inputs": [
       {
         "item_id": "bar_16",
@@ -7771,7 +6925,7 @@
     "output_id": "gear_legs_16",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 90,
+    "required_level": 64,
     "inputs": [
       {
         "item_id": "bar_16",
@@ -7794,7 +6948,7 @@
     "output_id": "gear_boots_16",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 90,
+    "required_level": 64,
     "inputs": [
       {
         "item_id": "bar_16",
@@ -7817,7 +6971,7 @@
     "output_id": "gear_amulet_16",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 90,
+    "required_level": 64,
     "inputs": [
       {
         "item_id": "gem_16",
@@ -7842,7 +6996,7 @@
     "output_id": "gear_sword_17",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 96,
+    "required_level": 71,
     "inputs": [
       {
         "item_id": "bar_17",
@@ -7865,7 +7019,7 @@
     "output_id": "gear_axe_17",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 96,
+    "required_level": 71,
     "inputs": [
       {
         "item_id": "bar_17",
@@ -7888,7 +7042,7 @@
     "output_id": "gear_dagger_17",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 96,
+    "required_level": 71,
     "inputs": [
       {
         "item_id": "bar_17",
@@ -7911,7 +7065,7 @@
     "output_id": "gear_bow_17",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 96,
+    "required_level": 71,
     "inputs": [
       {
         "item_id": "wood_17",
@@ -7934,7 +7088,7 @@
     "output_id": "gear_staff_17",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 96,
+    "required_level": 71,
     "inputs": [
       {
         "item_id": "wood_17",
@@ -7959,7 +7113,7 @@
     "output_id": "gear_shield_17",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 96,
+    "required_level": 71,
     "inputs": [
       {
         "item_id": "bar_17",
@@ -7982,7 +7136,7 @@
     "output_id": "gear_helm_17",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 96,
+    "required_level": 71,
     "inputs": [
       {
         "item_id": "bar_17",
@@ -8005,7 +7159,7 @@
     "output_id": "gear_chest_17",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 96,
+    "required_level": 71,
     "inputs": [
       {
         "item_id": "bar_17",
@@ -8028,7 +7182,7 @@
     "output_id": "gear_legs_17",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 96,
+    "required_level": 71,
     "inputs": [
       {
         "item_id": "bar_17",
@@ -8051,7 +7205,7 @@
     "output_id": "gear_boots_17",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 96,
+    "required_level": 71,
     "inputs": [
       {
         "item_id": "bar_17",
@@ -8074,7 +7228,7 @@
     "output_id": "gear_amulet_17",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 96,
+    "required_level": 71,
     "inputs": [
       {
         "item_id": "gem_17",
@@ -8099,7 +7253,7 @@
     "output_id": "gear_sword_18",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 102,
+    "required_level": 78,
     "inputs": [
       {
         "item_id": "bar_18",
@@ -8124,7 +7278,7 @@
     "output_id": "gear_axe_18",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 102,
+    "required_level": 78,
     "inputs": [
       {
         "item_id": "bar_18",
@@ -8149,7 +7303,7 @@
     "output_id": "gear_dagger_18",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 102,
+    "required_level": 78,
     "inputs": [
       {
         "item_id": "bar_18",
@@ -8174,7 +7328,7 @@
     "output_id": "gear_bow_18",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 102,
+    "required_level": 78,
     "inputs": [
       {
         "item_id": "wood_18",
@@ -8199,7 +7353,7 @@
     "output_id": "gear_staff_18",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 102,
+    "required_level": 78,
     "inputs": [
       {
         "item_id": "wood_18",
@@ -8224,7 +7378,7 @@
     "output_id": "gear_shield_18",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 102,
+    "required_level": 78,
     "inputs": [
       {
         "item_id": "bar_18",
@@ -8249,7 +7403,7 @@
     "output_id": "gear_helm_18",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 102,
+    "required_level": 78,
     "inputs": [
       {
         "item_id": "bar_18",
@@ -8274,7 +7428,7 @@
     "output_id": "gear_chest_18",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 102,
+    "required_level": 78,
     "inputs": [
       {
         "item_id": "bar_18",
@@ -8299,7 +7453,7 @@
     "output_id": "gear_legs_18",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 102,
+    "required_level": 78,
     "inputs": [
       {
         "item_id": "bar_18",
@@ -8324,7 +7478,7 @@
     "output_id": "gear_boots_18",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 102,
+    "required_level": 78,
     "inputs": [
       {
         "item_id": "bar_18",
@@ -8349,7 +7503,7 @@
     "output_id": "gear_amulet_18",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 102,
+    "required_level": 78,
     "inputs": [
       {
         "item_id": "gem_18",
@@ -8374,7 +7528,7 @@
     "output_id": "gear_sword_19",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 108,
+    "required_level": 86,
     "inputs": [
       {
         "item_id": "bar_19",
@@ -8397,7 +7551,7 @@
     "output_id": "gear_axe_19",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 108,
+    "required_level": 86,
     "inputs": [
       {
         "item_id": "bar_19",
@@ -8420,7 +7574,7 @@
     "output_id": "gear_dagger_19",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 108,
+    "required_level": 86,
     "inputs": [
       {
         "item_id": "bar_19",
@@ -8443,7 +7597,7 @@
     "output_id": "gear_bow_19",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 108,
+    "required_level": 86,
     "inputs": [
       {
         "item_id": "wood_19",
@@ -8466,7 +7620,7 @@
     "output_id": "gear_staff_19",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 108,
+    "required_level": 86,
     "inputs": [
       {
         "item_id": "wood_19",
@@ -8491,7 +7645,7 @@
     "output_id": "gear_shield_19",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 108,
+    "required_level": 86,
     "inputs": [
       {
         "item_id": "bar_19",
@@ -8514,7 +7668,7 @@
     "output_id": "gear_helm_19",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 108,
+    "required_level": 86,
     "inputs": [
       {
         "item_id": "bar_19",
@@ -8537,7 +7691,7 @@
     "output_id": "gear_chest_19",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 108,
+    "required_level": 86,
     "inputs": [
       {
         "item_id": "bar_19",
@@ -8560,7 +7714,7 @@
     "output_id": "gear_legs_19",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 108,
+    "required_level": 86,
     "inputs": [
       {
         "item_id": "bar_19",
@@ -8583,7 +7737,7 @@
     "output_id": "gear_boots_19",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 108,
+    "required_level": 86,
     "inputs": [
       {
         "item_id": "bar_19",
@@ -8606,7 +7760,7 @@
     "output_id": "gear_amulet_19",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 108,
+    "required_level": 86,
     "inputs": [
       {
         "item_id": "gem_19",
@@ -8631,7 +7785,7 @@
     "output_id": "gear_sword_20",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 114,
+    "required_level": 95,
     "inputs": [
       {
         "item_id": "bar_20",
@@ -8654,7 +7808,7 @@
     "output_id": "gear_axe_20",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 114,
+    "required_level": 95,
     "inputs": [
       {
         "item_id": "bar_20",
@@ -8677,7 +7831,7 @@
     "output_id": "gear_dagger_20",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 114,
+    "required_level": 95,
     "inputs": [
       {
         "item_id": "bar_20",
@@ -8700,7 +7854,7 @@
     "output_id": "gear_bow_20",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 114,
+    "required_level": 95,
     "inputs": [
       {
         "item_id": "wood_20",
@@ -8723,7 +7877,7 @@
     "output_id": "gear_staff_20",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 114,
+    "required_level": 95,
     "inputs": [
       {
         "item_id": "wood_20",
@@ -8748,7 +7902,7 @@
     "output_id": "gear_shield_20",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 114,
+    "required_level": 95,
     "inputs": [
       {
         "item_id": "bar_20",
@@ -8771,7 +7925,7 @@
     "output_id": "gear_helm_20",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 114,
+    "required_level": 95,
     "inputs": [
       {
         "item_id": "bar_20",
@@ -8794,7 +7948,7 @@
     "output_id": "gear_chest_20",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 114,
+    "required_level": 95,
     "inputs": [
       {
         "item_id": "bar_20",
@@ -8817,7 +7971,7 @@
     "output_id": "gear_legs_20",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 114,
+    "required_level": 95,
     "inputs": [
       {
         "item_id": "bar_20",
@@ -8840,7 +7994,7 @@
     "output_id": "gear_boots_20",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 114,
+    "required_level": 95,
     "inputs": [
       {
         "item_id": "bar_20",
@@ -8863,7 +8017,7 @@
     "output_id": "gear_amulet_20",
     "output_quantity": 1,
     "skill": "crafting",
-    "required_level": 114,
+    "required_level": 95,
     "inputs": [
       {
         "item_id": "gem_20",
@@ -8879,1584 +8033,6 @@
     "unlock": {
       "type": "boss_blueprint",
       "boss_id": "boss_19",
-      "roll_policy": "use_boss_shared_blueprint_pool"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_sword_21",
-    "output_id": "gear_sword_21",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 120,
-    "inputs": [
-      {
-        "item_id": "bar_21",
-        "quantity": 3
-      },
-      {
-        "item_id": "wood_21",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_20",
-      "roll_policy": "use_boss_shared_blueprint_pool"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_axe_21",
-    "output_id": "gear_axe_21",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 120,
-    "inputs": [
-      {
-        "item_id": "bar_21",
-        "quantity": 3
-      },
-      {
-        "item_id": "wood_21",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_20",
-      "roll_policy": "use_boss_shared_blueprint_pool"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_dagger_21",
-    "output_id": "gear_dagger_21",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 120,
-    "inputs": [
-      {
-        "item_id": "bar_21",
-        "quantity": 3
-      },
-      {
-        "item_id": "wood_21",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_20",
-      "roll_policy": "use_boss_shared_blueprint_pool"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_bow_21",
-    "output_id": "gear_bow_21",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 120,
-    "inputs": [
-      {
-        "item_id": "wood_21",
-        "quantity": 3
-      },
-      {
-        "item_id": "cloth_21",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_20",
-      "roll_policy": "use_boss_shared_blueprint_pool"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_staff_21",
-    "output_id": "gear_staff_21",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 120,
-    "inputs": [
-      {
-        "item_id": "wood_21",
-        "quantity": 3
-      },
-      {
-        "item_id": "cloth_21",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_20",
-      "roll_policy": "use_boss_shared_blueprint_pool"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_shield_21",
-    "output_id": "gear_shield_21",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 120,
-    "inputs": [
-      {
-        "item_id": "bar_21",
-        "quantity": 3
-      },
-      {
-        "item_id": "wood_21",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_20",
-      "roll_policy": "use_boss_shared_blueprint_pool"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_helm_21",
-    "output_id": "gear_helm_21",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 120,
-    "inputs": [
-      {
-        "item_id": "bar_21",
-        "quantity": 3
-      },
-      {
-        "item_id": "leather_21",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_20",
-      "roll_policy": "use_boss_shared_blueprint_pool"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_chest_21",
-    "output_id": "gear_chest_21",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 120,
-    "inputs": [
-      {
-        "item_id": "bar_21",
-        "quantity": 3
-      },
-      {
-        "item_id": "leather_21",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_20",
-      "roll_policy": "use_boss_shared_blueprint_pool"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_legs_21",
-    "output_id": "gear_legs_21",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 120,
-    "inputs": [
-      {
-        "item_id": "bar_21",
-        "quantity": 3
-      },
-      {
-        "item_id": "leather_21",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_20",
-      "roll_policy": "use_boss_shared_blueprint_pool"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_boots_21",
-    "output_id": "gear_boots_21",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 120,
-    "inputs": [
-      {
-        "item_id": "bar_21",
-        "quantity": 3
-      },
-      {
-        "item_id": "leather_21",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_20",
-      "roll_policy": "use_boss_shared_blueprint_pool"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_amulet_21",
-    "output_id": "gear_amulet_21",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 120,
-    "inputs": [
-      {
-        "item_id": "gem_21",
-        "quantity": 1
-      },
-      {
-        "item_id": "bar_21",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_20",
-      "roll_policy": "use_boss_shared_blueprint_pool"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_sword_22",
-    "output_id": "gear_sword_22",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 126,
-    "inputs": [
-      {
-        "item_id": "bar_22",
-        "quantity": 3
-      },
-      {
-        "item_id": "wood_22",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_axe_22",
-    "output_id": "gear_axe_22",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 126,
-    "inputs": [
-      {
-        "item_id": "bar_22",
-        "quantity": 3
-      },
-      {
-        "item_id": "wood_22",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_dagger_22",
-    "output_id": "gear_dagger_22",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 126,
-    "inputs": [
-      {
-        "item_id": "bar_22",
-        "quantity": 3
-      },
-      {
-        "item_id": "wood_22",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_bow_22",
-    "output_id": "gear_bow_22",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 126,
-    "inputs": [
-      {
-        "item_id": "wood_22",
-        "quantity": 3
-      },
-      {
-        "item_id": "cloth_22",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_staff_22",
-    "output_id": "gear_staff_22",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 126,
-    "inputs": [
-      {
-        "item_id": "wood_22",
-        "quantity": 3
-      },
-      {
-        "item_id": "cloth_22",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_21",
-      "roll_policy": "use_boss_shared_blueprint_pool"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_shield_22",
-    "output_id": "gear_shield_22",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 126,
-    "inputs": [
-      {
-        "item_id": "bar_22",
-        "quantity": 3
-      },
-      {
-        "item_id": "wood_22",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_helm_22",
-    "output_id": "gear_helm_22",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 126,
-    "inputs": [
-      {
-        "item_id": "bar_22",
-        "quantity": 3
-      },
-      {
-        "item_id": "leather_22",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_chest_22",
-    "output_id": "gear_chest_22",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 126,
-    "inputs": [
-      {
-        "item_id": "bar_22",
-        "quantity": 3
-      },
-      {
-        "item_id": "leather_22",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_legs_22",
-    "output_id": "gear_legs_22",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 126,
-    "inputs": [
-      {
-        "item_id": "bar_22",
-        "quantity": 3
-      },
-      {
-        "item_id": "leather_22",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_boots_22",
-    "output_id": "gear_boots_22",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 126,
-    "inputs": [
-      {
-        "item_id": "bar_22",
-        "quantity": 3
-      },
-      {
-        "item_id": "leather_22",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_amulet_22",
-    "output_id": "gear_amulet_22",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 126,
-    "inputs": [
-      {
-        "item_id": "gem_22",
-        "quantity": 1
-      },
-      {
-        "item_id": "bar_22",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_21",
-      "roll_policy": "use_boss_shared_blueprint_pool"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_sword_23",
-    "output_id": "gear_sword_23",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 132,
-    "inputs": [
-      {
-        "item_id": "bar_23",
-        "quantity": 3
-      },
-      {
-        "item_id": "wood_23",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_axe_23",
-    "output_id": "gear_axe_23",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 132,
-    "inputs": [
-      {
-        "item_id": "bar_23",
-        "quantity": 3
-      },
-      {
-        "item_id": "wood_23",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_dagger_23",
-    "output_id": "gear_dagger_23",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 132,
-    "inputs": [
-      {
-        "item_id": "bar_23",
-        "quantity": 3
-      },
-      {
-        "item_id": "wood_23",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_bow_23",
-    "output_id": "gear_bow_23",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 132,
-    "inputs": [
-      {
-        "item_id": "wood_23",
-        "quantity": 3
-      },
-      {
-        "item_id": "cloth_23",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_staff_23",
-    "output_id": "gear_staff_23",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 132,
-    "inputs": [
-      {
-        "item_id": "wood_23",
-        "quantity": 3
-      },
-      {
-        "item_id": "cloth_23",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_22",
-      "roll_policy": "use_boss_shared_blueprint_pool"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_shield_23",
-    "output_id": "gear_shield_23",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 132,
-    "inputs": [
-      {
-        "item_id": "bar_23",
-        "quantity": 3
-      },
-      {
-        "item_id": "wood_23",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_helm_23",
-    "output_id": "gear_helm_23",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 132,
-    "inputs": [
-      {
-        "item_id": "bar_23",
-        "quantity": 3
-      },
-      {
-        "item_id": "leather_23",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_chest_23",
-    "output_id": "gear_chest_23",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 132,
-    "inputs": [
-      {
-        "item_id": "bar_23",
-        "quantity": 3
-      },
-      {
-        "item_id": "leather_23",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_legs_23",
-    "output_id": "gear_legs_23",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 132,
-    "inputs": [
-      {
-        "item_id": "bar_23",
-        "quantity": 3
-      },
-      {
-        "item_id": "leather_23",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_boots_23",
-    "output_id": "gear_boots_23",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 132,
-    "inputs": [
-      {
-        "item_id": "bar_23",
-        "quantity": 3
-      },
-      {
-        "item_id": "leather_23",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_amulet_23",
-    "output_id": "gear_amulet_23",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 132,
-    "inputs": [
-      {
-        "item_id": "gem_23",
-        "quantity": 1
-      },
-      {
-        "item_id": "bar_23",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_22",
-      "roll_policy": "use_boss_shared_blueprint_pool"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_sword_24",
-    "output_id": "gear_sword_24",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 138,
-    "inputs": [
-      {
-        "item_id": "bar_24",
-        "quantity": 3
-      },
-      {
-        "item_id": "wood_24",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_23",
-      "roll_policy": "use_boss_shared_blueprint_pool"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_axe_24",
-    "output_id": "gear_axe_24",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 138,
-    "inputs": [
-      {
-        "item_id": "bar_24",
-        "quantity": 3
-      },
-      {
-        "item_id": "wood_24",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_23",
-      "roll_policy": "use_boss_shared_blueprint_pool"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_dagger_24",
-    "output_id": "gear_dagger_24",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 138,
-    "inputs": [
-      {
-        "item_id": "bar_24",
-        "quantity": 3
-      },
-      {
-        "item_id": "wood_24",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_23",
-      "roll_policy": "use_boss_shared_blueprint_pool"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_bow_24",
-    "output_id": "gear_bow_24",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 138,
-    "inputs": [
-      {
-        "item_id": "wood_24",
-        "quantity": 3
-      },
-      {
-        "item_id": "cloth_24",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_23",
-      "roll_policy": "use_boss_shared_blueprint_pool"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_staff_24",
-    "output_id": "gear_staff_24",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 138,
-    "inputs": [
-      {
-        "item_id": "wood_24",
-        "quantity": 3
-      },
-      {
-        "item_id": "cloth_24",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_23",
-      "roll_policy": "use_boss_shared_blueprint_pool"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_shield_24",
-    "output_id": "gear_shield_24",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 138,
-    "inputs": [
-      {
-        "item_id": "bar_24",
-        "quantity": 3
-      },
-      {
-        "item_id": "wood_24",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_23",
-      "roll_policy": "use_boss_shared_blueprint_pool"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_helm_24",
-    "output_id": "gear_helm_24",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 138,
-    "inputs": [
-      {
-        "item_id": "bar_24",
-        "quantity": 3
-      },
-      {
-        "item_id": "leather_24",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_23",
-      "roll_policy": "use_boss_shared_blueprint_pool"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_chest_24",
-    "output_id": "gear_chest_24",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 138,
-    "inputs": [
-      {
-        "item_id": "bar_24",
-        "quantity": 3
-      },
-      {
-        "item_id": "leather_24",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_23",
-      "roll_policy": "use_boss_shared_blueprint_pool"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_legs_24",
-    "output_id": "gear_legs_24",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 138,
-    "inputs": [
-      {
-        "item_id": "bar_24",
-        "quantity": 3
-      },
-      {
-        "item_id": "leather_24",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_23",
-      "roll_policy": "use_boss_shared_blueprint_pool"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_boots_24",
-    "output_id": "gear_boots_24",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 138,
-    "inputs": [
-      {
-        "item_id": "bar_24",
-        "quantity": 3
-      },
-      {
-        "item_id": "leather_24",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_23",
-      "roll_policy": "use_boss_shared_blueprint_pool"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_amulet_24",
-    "output_id": "gear_amulet_24",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 138,
-    "inputs": [
-      {
-        "item_id": "gem_24",
-        "quantity": 1
-      },
-      {
-        "item_id": "bar_24",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_23",
-      "roll_policy": "use_boss_shared_blueprint_pool"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_sword_25",
-    "output_id": "gear_sword_25",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 144,
-    "inputs": [
-      {
-        "item_id": "bar_25",
-        "quantity": 3
-      },
-      {
-        "item_id": "wood_25",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_axe_25",
-    "output_id": "gear_axe_25",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 144,
-    "inputs": [
-      {
-        "item_id": "bar_25",
-        "quantity": 3
-      },
-      {
-        "item_id": "wood_25",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_dagger_25",
-    "output_id": "gear_dagger_25",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 144,
-    "inputs": [
-      {
-        "item_id": "bar_25",
-        "quantity": 3
-      },
-      {
-        "item_id": "wood_25",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_bow_25",
-    "output_id": "gear_bow_25",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 144,
-    "inputs": [
-      {
-        "item_id": "wood_25",
-        "quantity": 3
-      },
-      {
-        "item_id": "cloth_25",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_staff_25",
-    "output_id": "gear_staff_25",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 144,
-    "inputs": [
-      {
-        "item_id": "wood_25",
-        "quantity": 3
-      },
-      {
-        "item_id": "cloth_25",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_24",
-      "roll_policy": "use_boss_shared_blueprint_pool"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_shield_25",
-    "output_id": "gear_shield_25",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 144,
-    "inputs": [
-      {
-        "item_id": "bar_25",
-        "quantity": 3
-      },
-      {
-        "item_id": "wood_25",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_helm_25",
-    "output_id": "gear_helm_25",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 144,
-    "inputs": [
-      {
-        "item_id": "bar_25",
-        "quantity": 3
-      },
-      {
-        "item_id": "leather_25",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_chest_25",
-    "output_id": "gear_chest_25",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 144,
-    "inputs": [
-      {
-        "item_id": "bar_25",
-        "quantity": 3
-      },
-      {
-        "item_id": "leather_25",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_legs_25",
-    "output_id": "gear_legs_25",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 144,
-    "inputs": [
-      {
-        "item_id": "bar_25",
-        "quantity": 3
-      },
-      {
-        "item_id": "leather_25",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_boots_25",
-    "output_id": "gear_boots_25",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 144,
-    "inputs": [
-      {
-        "item_id": "bar_25",
-        "quantity": 3
-      },
-      {
-        "item_id": "leather_25",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_amulet_25",
-    "output_id": "gear_amulet_25",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 144,
-    "inputs": [
-      {
-        "item_id": "gem_25",
-        "quantity": 1
-      },
-      {
-        "item_id": "bar_25",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_24",
-      "roll_policy": "use_boss_shared_blueprint_pool"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_sword_26",
-    "output_id": "gear_sword_26",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 150,
-    "inputs": [
-      {
-        "item_id": "bar_26",
-        "quantity": 3
-      },
-      {
-        "item_id": "wood_26",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_axe_26",
-    "output_id": "gear_axe_26",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 150,
-    "inputs": [
-      {
-        "item_id": "bar_26",
-        "quantity": 3
-      },
-      {
-        "item_id": "wood_26",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_dagger_26",
-    "output_id": "gear_dagger_26",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 150,
-    "inputs": [
-      {
-        "item_id": "bar_26",
-        "quantity": 3
-      },
-      {
-        "item_id": "wood_26",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_bow_26",
-    "output_id": "gear_bow_26",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 150,
-    "inputs": [
-      {
-        "item_id": "wood_26",
-        "quantity": 3
-      },
-      {
-        "item_id": "cloth_26",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_staff_26",
-    "output_id": "gear_staff_26",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 150,
-    "inputs": [
-      {
-        "item_id": "wood_26",
-        "quantity": 3
-      },
-      {
-        "item_id": "cloth_26",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_25",
-      "roll_policy": "use_boss_shared_blueprint_pool"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_shield_26",
-    "output_id": "gear_shield_26",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 150,
-    "inputs": [
-      {
-        "item_id": "bar_26",
-        "quantity": 3
-      },
-      {
-        "item_id": "wood_26",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_helm_26",
-    "output_id": "gear_helm_26",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 150,
-    "inputs": [
-      {
-        "item_id": "bar_26",
-        "quantity": 3
-      },
-      {
-        "item_id": "leather_26",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_chest_26",
-    "output_id": "gear_chest_26",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 150,
-    "inputs": [
-      {
-        "item_id": "bar_26",
-        "quantity": 3
-      },
-      {
-        "item_id": "leather_26",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_legs_26",
-    "output_id": "gear_legs_26",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 150,
-    "inputs": [
-      {
-        "item_id": "bar_26",
-        "quantity": 3
-      },
-      {
-        "item_id": "leather_26",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_boots_26",
-    "output_id": "gear_boots_26",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 150,
-    "inputs": [
-      {
-        "item_id": "bar_26",
-        "quantity": 3
-      },
-      {
-        "item_id": "leather_26",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "skill_level"
-    },
-    "status": "proposed"
-  },
-  {
-    "id": "recipe_gear_amulet_26",
-    "output_id": "gear_amulet_26",
-    "output_quantity": 1,
-    "skill": "crafting",
-    "required_level": 150,
-    "inputs": [
-      {
-        "item_id": "gem_26",
-        "quantity": 1
-      },
-      {
-        "item_id": "bar_26",
-        "quantity": 1
-      }
-    ],
-    "method": "instant",
-    "skill_xp": 0,
-    "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_25",
       "roll_policy": "use_boss_shared_blueprint_pool"
     },
     "status": "proposed"

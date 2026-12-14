@@ -3,13 +3,13 @@
   "epoch": "2026-12-05",
   "day_index_definition": "whole UTC calendar days since epoch, modulo rotation; convert to local time only for display",
   "spawns_per_day": 36,
-  "rotation_days": 26,
+  "rotation_days": 20,
   "slots": [
     {
       "slot": 1,
       "spawn_utc": "00:00",
       "day_zero_boss_id": "boss_01",
-      "daily_boss_index_formula": "((0 + day_index) % 26) + 1",
+      "daily_boss_index_formula": "((0 + day_index) % 20) + 1",
       "entry_window_minutes": 20,
       "resolution_minutes_after_spawn": 25,
       "status": "proposed"
@@ -18,7 +18,7 @@
       "slot": 2,
       "spawn_utc": "00:40",
       "day_zero_boss_id": "boss_02",
-      "daily_boss_index_formula": "((1 + day_index) % 26) + 1",
+      "daily_boss_index_formula": "((1 + day_index) % 20) + 1",
       "entry_window_minutes": 20,
       "resolution_minutes_after_spawn": 25,
       "status": "proposed"
@@ -27,7 +27,7 @@
       "slot": 3,
       "spawn_utc": "01:20",
       "day_zero_boss_id": "boss_03",
-      "daily_boss_index_formula": "((2 + day_index) % 26) + 1",
+      "daily_boss_index_formula": "((2 + day_index) % 20) + 1",
       "entry_window_minutes": 20,
       "resolution_minutes_after_spawn": 25,
       "status": "proposed"
@@ -36,7 +36,7 @@
       "slot": 4,
       "spawn_utc": "02:00",
       "day_zero_boss_id": "boss_04",
-      "daily_boss_index_formula": "((3 + day_index) % 26) + 1",
+      "daily_boss_index_formula": "((3 + day_index) % 20) + 1",
       "entry_window_minutes": 20,
       "resolution_minutes_after_spawn": 25,
       "status": "proposed"
@@ -45,7 +45,7 @@
       "slot": 5,
       "spawn_utc": "02:40",
       "day_zero_boss_id": "boss_05",
-      "daily_boss_index_formula": "((4 + day_index) % 26) + 1",
+      "daily_boss_index_formula": "((4 + day_index) % 20) + 1",
       "entry_window_minutes": 20,
       "resolution_minutes_after_spawn": 25,
       "status": "proposed"
@@ -54,7 +54,7 @@
       "slot": 6,
       "spawn_utc": "03:20",
       "day_zero_boss_id": "boss_06",
-      "daily_boss_index_formula": "((5 + day_index) % 26) + 1",
+      "daily_boss_index_formula": "((5 + day_index) % 20) + 1",
       "entry_window_minutes": 20,
       "resolution_minutes_after_spawn": 25,
       "status": "proposed"
@@ -63,7 +63,7 @@
       "slot": 7,
       "spawn_utc": "04:00",
       "day_zero_boss_id": "boss_07",
-      "daily_boss_index_formula": "((6 + day_index) % 26) + 1",
+      "daily_boss_index_formula": "((6 + day_index) % 20) + 1",
       "entry_window_minutes": 20,
       "resolution_minutes_after_spawn": 25,
       "status": "proposed"
@@ -72,7 +72,7 @@
       "slot": 8,
       "spawn_utc": "04:40",
       "day_zero_boss_id": "boss_08",
-      "daily_boss_index_formula": "((7 + day_index) % 26) + 1",
+      "daily_boss_index_formula": "((7 + day_index) % 20) + 1",
       "entry_window_minutes": 20,
       "resolution_minutes_after_spawn": 25,
       "status": "proposed"
@@ -81,7 +81,7 @@
       "slot": 9,
       "spawn_utc": "05:20",
       "day_zero_boss_id": "boss_09",
-      "daily_boss_index_formula": "((8 + day_index) % 26) + 1",
+      "daily_boss_index_formula": "((8 + day_index) % 20) + 1",
       "entry_window_minutes": 20,
       "resolution_minutes_after_spawn": 25,
       "status": "proposed"
@@ -90,7 +90,7 @@
       "slot": 10,
       "spawn_utc": "06:00",
       "day_zero_boss_id": "boss_10",
-      "daily_boss_index_formula": "((9 + day_index) % 26) + 1",
+      "daily_boss_index_formula": "((9 + day_index) % 20) + 1",
       "entry_window_minutes": 20,
       "resolution_minutes_after_spawn": 25,
       "status": "proposed"
@@ -99,7 +99,7 @@
       "slot": 11,
       "spawn_utc": "06:40",
       "day_zero_boss_id": "boss_11",
-      "daily_boss_index_formula": "((10 + day_index) % 26) + 1",
+      "daily_boss_index_formula": "((10 + day_index) % 20) + 1",
       "entry_window_minutes": 20,
       "resolution_minutes_after_spawn": 25,
       "status": "proposed"
@@ -108,7 +108,7 @@
       "slot": 12,
       "spawn_utc": "07:20",
       "day_zero_boss_id": "boss_12",
-      "daily_boss_index_formula": "((11 + day_index) % 26) + 1",
+      "daily_boss_index_formula": "((11 + day_index) % 20) + 1",
       "entry_window_minutes": 20,
       "resolution_minutes_after_spawn": 25,
       "status": "proposed"
@@ -117,7 +117,7 @@
       "slot": 13,
       "spawn_utc": "08:00",
       "day_zero_boss_id": "boss_13",
-      "daily_boss_index_formula": "((12 + day_index) % 26) + 1",
+      "daily_boss_index_formula": "((12 + day_index) % 20) + 1",
       "entry_window_minutes": 20,
       "resolution_minutes_after_spawn": 25,
       "status": "proposed"
@@ -126,7 +126,7 @@
       "slot": 14,
       "spawn_utc": "08:40",
       "day_zero_boss_id": "boss_14",
-      "daily_boss_index_formula": "((13 + day_index) % 26) + 1",
+      "daily_boss_index_formula": "((13 + day_index) % 20) + 1",
       "entry_window_minutes": 20,
       "resolution_minutes_after_spawn": 25,
       "status": "proposed"
@@ -135,7 +135,7 @@
       "slot": 15,
       "spawn_utc": "09:20",
       "day_zero_boss_id": "boss_15",
-      "daily_boss_index_formula": "((14 + day_index) % 26) + 1",
+      "daily_boss_index_formula": "((14 + day_index) % 20) + 1",
       "entry_window_minutes": 20,
       "resolution_minutes_after_spawn": 25,
       "status": "proposed"
@@ -144,7 +144,7 @@
       "slot": 16,
       "spawn_utc": "10:00",
       "day_zero_boss_id": "boss_16",
-      "daily_boss_index_formula": "((15 + day_index) % 26) + 1",
+      "daily_boss_index_formula": "((15 + day_index) % 20) + 1",
       "entry_window_minutes": 20,
       "resolution_minutes_after_spawn": 25,
       "status": "proposed"
@@ -153,7 +153,7 @@
       "slot": 17,
       "spawn_utc": "10:40",
       "day_zero_boss_id": "boss_17",
-      "daily_boss_index_formula": "((16 + day_index) % 26) + 1",
+      "daily_boss_index_formula": "((16 + day_index) % 20) + 1",
       "entry_window_minutes": 20,
       "resolution_minutes_after_spawn": 25,
       "status": "proposed"
@@ -162,7 +162,7 @@
       "slot": 18,
       "spawn_utc": "11:20",
       "day_zero_boss_id": "boss_18",
-      "daily_boss_index_formula": "((17 + day_index) % 26) + 1",
+      "daily_boss_index_formula": "((17 + day_index) % 20) + 1",
       "entry_window_minutes": 20,
       "resolution_minutes_after_spawn": 25,
       "status": "proposed"
@@ -171,7 +171,7 @@
       "slot": 19,
       "spawn_utc": "12:00",
       "day_zero_boss_id": "boss_19",
-      "daily_boss_index_formula": "((18 + day_index) % 26) + 1",
+      "daily_boss_index_formula": "((18 + day_index) % 20) + 1",
       "entry_window_minutes": 20,
       "resolution_minutes_after_spawn": 25,
       "status": "proposed"
@@ -180,7 +180,7 @@
       "slot": 20,
       "spawn_utc": "12:40",
       "day_zero_boss_id": "boss_20",
-      "daily_boss_index_formula": "((19 + day_index) % 26) + 1",
+      "daily_boss_index_formula": "((19 + day_index) % 20) + 1",
       "entry_window_minutes": 20,
       "resolution_minutes_after_spawn": 25,
       "status": "proposed"
@@ -188,8 +188,8 @@
     {
       "slot": 21,
       "spawn_utc": "13:20",
-      "day_zero_boss_id": "boss_21",
-      "daily_boss_index_formula": "((20 + day_index) % 26) + 1",
+      "day_zero_boss_id": "boss_01",
+      "daily_boss_index_formula": "((20 + day_index) % 20) + 1",
       "entry_window_minutes": 20,
       "resolution_minutes_after_spawn": 25,
       "status": "proposed"
@@ -197,8 +197,8 @@
     {
       "slot": 22,
       "spawn_utc": "14:00",
-      "day_zero_boss_id": "boss_22",
-      "daily_boss_index_formula": "((21 + day_index) % 26) + 1",
+      "day_zero_boss_id": "boss_02",
+      "daily_boss_index_formula": "((21 + day_index) % 20) + 1",
       "entry_window_minutes": 20,
       "resolution_minutes_after_spawn": 25,
       "status": "proposed"
@@ -206,8 +206,8 @@
     {
       "slot": 23,
       "spawn_utc": "14:40",
-      "day_zero_boss_id": "boss_23",
-      "daily_boss_index_formula": "((22 + day_index) % 26) + 1",
+      "day_zero_boss_id": "boss_03",
+      "daily_boss_index_formula": "((22 + day_index) % 20) + 1",
       "entry_window_minutes": 20,
       "resolution_minutes_after_spawn": 25,
       "status": "proposed"
@@ -215,8 +215,8 @@
     {
       "slot": 24,
       "spawn_utc": "15:20",
-      "day_zero_boss_id": "boss_24",
-      "daily_boss_index_formula": "((23 + day_index) % 26) + 1",
+      "day_zero_boss_id": "boss_04",
+      "daily_boss_index_formula": "((23 + day_index) % 20) + 1",
       "entry_window_minutes": 20,
       "resolution_minutes_after_spawn": 25,
       "status": "proposed"
@@ -224,8 +224,8 @@
     {
       "slot": 25,
       "spawn_utc": "16:00",
-      "day_zero_boss_id": "boss_25",
-      "daily_boss_index_formula": "((24 + day_index) % 26) + 1",
+      "day_zero_boss_id": "boss_05",
+      "daily_boss_index_formula": "((24 + day_index) % 20) + 1",
       "entry_window_minutes": 20,
       "resolution_minutes_after_spawn": 25,
       "status": "proposed"
@@ -233,8 +233,8 @@
     {
       "slot": 26,
       "spawn_utc": "16:40",
-      "day_zero_boss_id": "boss_26",
-      "daily_boss_index_formula": "((25 + day_index) % 26) + 1",
+      "day_zero_boss_id": "boss_06",
+      "daily_boss_index_formula": "((25 + day_index) % 20) + 1",
       "entry_window_minutes": 20,
       "resolution_minutes_after_spawn": 25,
       "status": "proposed"
@@ -242,8 +242,8 @@
     {
       "slot": 27,
       "spawn_utc": "17:20",
-      "day_zero_boss_id": "boss_01",
-      "daily_boss_index_formula": "((26 + day_index) % 26) + 1",
+      "day_zero_boss_id": "boss_07",
+      "daily_boss_index_formula": "((26 + day_index) % 20) + 1",
       "entry_window_minutes": 20,
       "resolution_minutes_after_spawn": 25,
       "status": "proposed"
@@ -251,8 +251,8 @@
     {
       "slot": 28,
       "spawn_utc": "18:00",
-      "day_zero_boss_id": "boss_02",
-      "daily_boss_index_formula": "((27 + day_index) % 26) + 1",
+      "day_zero_boss_id": "boss_08",
+      "daily_boss_index_formula": "((27 + day_index) % 20) + 1",
       "entry_window_minutes": 20,
       "resolution_minutes_after_spawn": 25,
       "status": "proposed"
@@ -260,8 +260,8 @@
     {
       "slot": 29,
       "spawn_utc": "18:40",
-      "day_zero_boss_id": "boss_03",
-      "daily_boss_index_formula": "((28 + day_index) % 26) + 1",
+      "day_zero_boss_id": "boss_09",
+      "daily_boss_index_formula": "((28 + day_index) % 20) + 1",
       "entry_window_minutes": 20,
       "resolution_minutes_after_spawn": 25,
       "status": "proposed"
@@ -269,8 +269,8 @@
     {
       "slot": 30,
       "spawn_utc": "19:20",
-      "day_zero_boss_id": "boss_04",
-      "daily_boss_index_formula": "((29 + day_index) % 26) + 1",
+      "day_zero_boss_id": "boss_10",
+      "daily_boss_index_formula": "((29 + day_index) % 20) + 1",
       "entry_window_minutes": 20,
       "resolution_minutes_after_spawn": 25,
       "status": "proposed"
@@ -278,8 +278,8 @@
     {
       "slot": 31,
       "spawn_utc": "20:00",
-      "day_zero_boss_id": "boss_05",
-      "daily_boss_index_formula": "((30 + day_index) % 26) + 1",
+      "day_zero_boss_id": "boss_11",
+      "daily_boss_index_formula": "((30 + day_index) % 20) + 1",
       "entry_window_minutes": 20,
       "resolution_minutes_after_spawn": 25,
       "status": "proposed"
@@ -287,8 +287,8 @@
     {
       "slot": 32,
       "spawn_utc": "20:40",
-      "day_zero_boss_id": "boss_06",
-      "daily_boss_index_formula": "((31 + day_index) % 26) + 1",
+      "day_zero_boss_id": "boss_12",
+      "daily_boss_index_formula": "((31 + day_index) % 20) + 1",
       "entry_window_minutes": 20,
       "resolution_minutes_after_spawn": 25,
       "status": "proposed"
@@ -296,8 +296,8 @@
     {
       "slot": 33,
       "spawn_utc": "21:20",
-      "day_zero_boss_id": "boss_07",
-      "daily_boss_index_formula": "((32 + day_index) % 26) + 1",
+      "day_zero_boss_id": "boss_13",
+      "daily_boss_index_formula": "((32 + day_index) % 20) + 1",
       "entry_window_minutes": 20,
       "resolution_minutes_after_spawn": 25,
       "status": "proposed"
@@ -305,8 +305,8 @@
     {
       "slot": 34,
       "spawn_utc": "22:00",
-      "day_zero_boss_id": "boss_08",
-      "daily_boss_index_formula": "((33 + day_index) % 26) + 1",
+      "day_zero_boss_id": "boss_14",
+      "daily_boss_index_formula": "((33 + day_index) % 20) + 1",
       "entry_window_minutes": 20,
       "resolution_minutes_after_spawn": 25,
       "status": "proposed"
@@ -314,8 +314,8 @@
     {
       "slot": 35,
       "spawn_utc": "22:40",
-      "day_zero_boss_id": "boss_09",
-      "daily_boss_index_formula": "((34 + day_index) % 26) + 1",
+      "day_zero_boss_id": "boss_15",
+      "daily_boss_index_formula": "((34 + day_index) % 20) + 1",
       "entry_window_minutes": 20,
       "resolution_minutes_after_spawn": 25,
       "status": "proposed"
@@ -323,8 +323,8 @@
     {
       "slot": 36,
       "spawn_utc": "23:20",
-      "day_zero_boss_id": "boss_10",
-      "daily_boss_index_formula": "((35 + day_index) % 26) + 1",
+      "day_zero_boss_id": "boss_16",
+      "daily_boss_index_formula": "((35 + day_index) % 20) + 1",
       "entry_window_minutes": 20,
       "resolution_minutes_after_spawn": 25,
       "status": "proposed"
