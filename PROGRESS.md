@@ -695,6 +695,7 @@ Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use 
 - API mode no longer starts or settles the old generic `game/actions` idle loop from the dashboard. This removes the misleading client-visible Combat XP/progress stream; authoritative XP comes from the combat endpoints only.
 - The Sanctuary action now says **Open Live Combat** and opens the actual combat console rather than starting the legacy dummy combat loop. Non-wired dashboard progress is static in API mode.
 - Manual Fight now shows an in-progress state until its server completion time. When it completes, the UI refreshes history, shows the battle result, and emits a real activity entry. Stopping a Farm emits its settled wins/gold/loot summary into Activity; the prior Activity Log dummy entries were removed.
+- A blank Combat view was reproduced in a real local browser session: an idle/no-Farm status response can omit `feed`, while the UI dereferenced it. The view now safely treats an absent Farm feed as empty; opening Live Combat was re-verified against the local API after the fix.
 - Frontend verification: `npm test`, `npm run typecheck`, and `npm run build` pass.
 
 ## How to maintain this file
