@@ -39,6 +39,18 @@ Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use 
 
 ## Work log
 
+### 2026-12-14 — Persistent Combat health and activity-locked equipment
+
+- **Persistent HP:** Combat start loads the character's durable current HP rather than resetting to maximum HP. A first-time/legacy character initializes once at derived maximum HP; every settled/defeated/stopped Combat stores the carried final value, including `0` on defeat. The next Combat begins from that saved value.
+- **Freeze enforcement:** weapon equip and unequip now reject when *any* character activity is active. The Combat weapon cards are also disabled during a live run and explicitly state `Locked until Combat ends`; the backend remains the authority against direct API calls.
+- **XP validation:** the equipped weapon maps XP to Strength (sword), Dexterity (bow), or Intelligence (staff). A focused backend test verifies the winning XP award and its primary attribute for all three weapon kinds.
+
+### 2026-12-14 — Authoritative equipped-loadout Attribute profile
+
+- **ad-frontend:** API-mode Attributes now calls `POST /v1/api/character/profile` and renders the server response rather than the reference sheet: persisted attribute level/current-level XP progress, equipped Melee/Ranged/Magic channel, matching Strength/Dexterity/Intelligence weapon-training attribute, and every server-derived stat/source grouped by offense, defense and utility. Local mode preserves the existing demo sheet unchanged.
+- **Refresh contract:** returning to Attributes reloads the profile, and a successful Combat weapon equip reloads it before the equip interaction completes. The active channel and hero totals therefore reflect the new authoritative server loadout.
+- **Tests/verification:** a focused frontend test was written first and failed because the display projection did not exist; it now validates current-level XP (using server `levelXp`/`nextLevelXp`), magic/ranged active channels, weapon training, and stat-source formatting. `npm test` (8 tests), `npm run typecheck`, `npm run build`, and `git diff --check` pass in `ad-frontend`.
+
 ### 2026-12-14 — First selectable Combat weapon set
 
 - **Server-owned set:** new characters now receive three bound common weapons—Copper Sword, Willow Bow and Willow Staff—while retaining the sword as their initial equipped weapon. The loadout resolver maps each owned instance to its authoritative melee/ranged/magic channel and matching flat rolled-stat bonus; malformed or unknown gear remains rejected.
