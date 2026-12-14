@@ -712,6 +712,11 @@ Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use 
 - **Reports:** a settlement popup now shows loot, healing consumed, and a grouped monster-defeat list. Farm history resolves the owner-scoped detail endpoint before opening the popup. The backend persists aggregate monster-kill counts in newly settled run rewards and reconstructs them deterministically from the frozen encounter plan for older runs, so old and new history reports both identify defeated monsters.
 - **Verification:** backend game/battle package tests, `go vet`, and build passed; frontend tests, typecheck, and production build passed. Browser verification displayed live VS health/progress for a Hare and opened a durable history report showing `Hare ×1`. The temporary backend server used for the browser check was terminated; port 8787 is not running.
 
+### 2026-12-14 — Persistent HP between completed Combat monsters
+
+- Added a separate carried-HP Farm simulation path while preserving legacy full-health `Advance` behavior for existing engine callers. Active Combat settlement now persists player HP in the compact pending Farm state and begins the next monster from that exact HP; automatic healing remains part of the same frozen deterministic simulation. Farm status returns `currentPlayerHp`, and the UI displays carried HP during both a current encounter and the two-second “Looking for the next monster” phase.
+- Added a red/green engine regression test proving that a multi-kill Farm path carries damage forward instead of starting each monster at maximum HP. Backend combat/game tests, build, frontend tests, typecheck, and production build pass. Live hit-by-hit state remains a later slice; this change reports authoritative HP only after completed encounters are settled.
+
 ## How to maintain this file
 
 1. Before work, review the current handoff and relevant requirements. Mark only the task actually being worked on as `in_progress`.
