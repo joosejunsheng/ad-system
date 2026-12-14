@@ -45,6 +45,7 @@ Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use 
 - **Freeze enforcement:** weapon equip and unequip now reject when *any* character activity is active. The Combat weapon cards are also disabled during a live run and explicitly state `Locked until Combat ends`; the backend remains the authority against direct API calls.
 - **XP validation:** the equipped weapon maps XP to Strength (sword), Dexterity (bow), or Intelligence (staff). A focused backend test verifies the winning XP award and its primary attribute for all three weapon kinds.
 - **Zero-health guard:** starting Combat at zero persistent HP now returns a named conflict instead of creating a doomed run. The client also aligns visual encounter time to server time from Farm responses, avoiding a browser clock making UI HP appear ahead of server settlement.
+- **First server shop:** Marketplace now exposes Hearthmeadow Supply with the first purchasable SKU, Meadowleaf Elixir (`potion_02`): 25 gold each and 450 health restoration. Purchase confirmation accepts integer quantity, previews total and post-purchase balance, and atomically records the wallet debit plus inventory credit through immutable ledgers with a character-scoped idempotency key.
 
 ### 2026-12-14 — Authoritative equipped-loadout Attribute profile
 
