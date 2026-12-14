@@ -39,6 +39,12 @@ Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use 
 
 ## Work log
 
+### 2026-12-14 — Combat recovery loop and canonical live HP display
+
+- **Recovery:** the React Combat settlement modal now explains the terminal outcome, reports kills/gold/XP/loot/healing/remaining Restore Potions, and offers a themed `Craft Restore Potions` route into Inventory when the settled inventory has none. The same modal remains reusable from durable Combat History and the in-session Activity Log.
+- **Canonical visual HP:** the frontend now projects every player HP label from one frozen server encounter timeline helper. The active Combat header and versus card consume that helper, and the left profile Health meter receives its updates from the same projection instead of a hard-coded `840 / 840` demo value.
+- **Verification:** added a test-first `combatVitals` projection test for current-encounter and respawn-gap HP. `npm test` (6 tests), `npm run typecheck`, `npm run build`, and `git diff --check` pass in `ad-frontend`. Browser smoke testing reached the sign-in gate in a fresh profile, so authenticated visual verification requires the user's existing signed-in browser session.
+
 ### 2026-12-13 — Active first-region combat loot completion
 
 - **Canonical content:** `loot_tables.json` now defines the active Emberwood Fringe normal and elite profiles (`emberwood_fringe_normal_loot` and `emberwood_fringe_elite_loot`) with canonical resource IDs. Normals provide `fish_01`/`herb_01`; elites add `herb_02`, so the implemented food and potion recipes have combat acquisition sources. The development Mossrat table now also uses canonical IDs. The tables remain explicitly `proposed_unbalanced`; catalog boss rewards are intentionally deferred.
