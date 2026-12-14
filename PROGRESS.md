@@ -706,6 +706,12 @@ Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use 
 - **Settlement reporting:** stopped/completed Combat opens a settlement modal. Durable Combat History and in-session Activity Log entries both reopen that same modal. Activity Log is a transient UI feed for this session; Combat History is the durable backend record. Manual history is absent from the player UI.
 - **Verification:** frontend `npm test`, `npm run typecheck`, and `npm run build` pass. A local browser session verified starter-kit grant (0 → 3 potions after backend restart), start Combat, both timing bars with a real Crow encounter, stop/settle modal, and reopening that modal from Combat History. The focused backend Farm handler test executed the new starter-kit assertions and all run requests but still fails during disposable PostgreSQL database teardown with `SQLSTATE 57014` statement timeout; that cleanup issue remains open.
 
+### 2026-12-14 — Combat live arena and durable run detail
+
+- **Live presentation:** retained the two-second respawn rule but renamed the no-current-encounter state to “Looking for the next monster.” Combat progress is now recalculated every 100ms for smooth bars while the authoritative server state is polled every three seconds. The active encounter includes a clearly-labelled visual VS arena showing changing player/monster HP and automatic-healing visual feedback; rewards and outcomes remain server-authoritative.
+- **Reports:** a settlement popup now shows loot, healing consumed, and a grouped monster-defeat list. Farm history resolves the owner-scoped detail endpoint before opening the popup. The backend persists aggregate monster-kill counts in newly settled run rewards and reconstructs them deterministically from the frozen encounter plan for older runs, so old and new history reports both identify defeated monsters.
+- **Verification:** backend game/battle package tests, `go vet`, and build passed; frontend tests, typecheck, and production build passed. Browser verification displayed live VS health/progress for a Hare and opened a durable history report showing `Hare ×1`. The temporary backend server used for the browser check was terminated; port 8787 is not running.
+
 ## How to maintain this file
 
 1. Before work, review the current handoff and relevant requirements. Mark only the task actually being worked on as `in_progress`.
