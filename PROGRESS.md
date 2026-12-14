@@ -2,7 +2,7 @@
 
 This file is the authoritative record of task status and completed work. Read it with [README.md](README.md) at the start of each work session. Update it after meaningful work, including unfinished work and failed verification. Use Asia/Singapore dates.
 
-Last updated: 2026-12-13.
+Last updated: 2026-12-14.
 
 ## Current handoff
 
@@ -697,6 +697,14 @@ Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use 
 - Manual Fight now shows an in-progress state until its server completion time. When it completes, the UI refreshes history, shows the battle result, and emits a real activity entry. Stopping a Farm emits its settled wins/gold/loot summary into Activity; the prior Activity Log dummy entries were removed.
 - A blank Combat view was reproduced in a real local browser session: an idle/no-Farm status response can omit `feed`, while the UI dereferenced it. The view now safely treats an absent Farm feed as empty; opening Live Combat was re-verified against the local API after the fix.
 - Frontend verification: `npm test`, `npm run typecheck`, and `npm run build` pass.
+
+### 2026-12-14 — Farm-only Combat surface and starter healing
+
+- **Player surface:** the React live-combat page is now named **Combat** and exposes no manual Fight, preview, attack-buff, or manual-battle-history controls. It starts/stops only automatic Combat runs. The prior “Farm” is now a backend/API implementation term rather than the player-facing label.
+- **Live run:** active Combat shows separate server-timestamp-derived progress bars for the complete run and the current monster, including progress, elapsed time, remaining time, expected encounter end, monster tier, and completed-kill count. It polls server Farm status every five seconds; the one-second visual clock does not settle rewards.
+- **Healing and stopping:** new characters receive `potion_02 ×3` and a 50% automatic-heal loadout. Existing characters receive the same kit once when they first call Farm status/start. It is not re-credited on every run, avoiding unlimited inventory inflation. The server still freezes the loadout at start and ends Combat on unsustainable defeat, manual stop, or elapsed limit.
+- **Settlement reporting:** stopped/completed Combat opens a settlement modal. Durable Combat History and in-session Activity Log entries both reopen that same modal. Activity Log is a transient UI feed for this session; Combat History is the durable backend record. Manual history is absent from the player UI.
+- **Verification:** frontend `npm test`, `npm run typecheck`, and `npm run build` pass. A local browser session verified starter-kit grant (0 → 3 potions after backend restart), start Combat, both timing bars with a real Crow encounter, stop/settle modal, and reopening that modal from Combat History. The focused backend Farm handler test executed the new starter-kit assertions and all run requests but still fails during disposable PostgreSQL database teardown with `SQLSTATE 57014` statement timeout; that cleanup issue remains open.
 
 ## How to maintain this file
 
