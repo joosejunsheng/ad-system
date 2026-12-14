@@ -44,6 +44,7 @@ Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use 
 - **Persistent HP:** Combat start loads the character's durable current HP rather than resetting to maximum HP. A first-time/legacy character initializes once at derived maximum HP; every settled/defeated/stopped Combat stores the carried final value, including `0` on defeat. The next Combat begins from that saved value.
 - **Freeze enforcement:** weapon equip and unequip now reject when *any* character activity is active. The Combat weapon cards are also disabled during a live run and explicitly state `Locked until Combat ends`; the backend remains the authority against direct API calls.
 - **XP validation:** the equipped weapon maps XP to Strength (sword), Dexterity (bow), or Intelligence (staff). A focused backend test verifies the winning XP award and its primary attribute for all three weapon kinds.
+- **Zero-health guard:** starting Combat at zero persistent HP now returns a named conflict instead of creating a doomed run. The client also aligns visual encounter time to server time from Farm responses, avoiding a browser clock making UI HP appear ahead of server settlement.
 
 ### 2026-12-14 — Authoritative equipped-loadout Attribute profile
 
