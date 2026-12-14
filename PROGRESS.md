@@ -10,7 +10,7 @@ Last updated: 2026-12-15.
 - **Current milestone:** P3 internal loop; P1 planning gaps remain.
 - **Next task:** gameplay first (user, 2026-12-15). With the fish → cook → fight loop in place: tune its sustain numbers against Combat, design the mastery buff, then Quest Chapter I. Skill XP now uses the shared level-99 curve (decision 67). The demo inventory equipment surface and the quest DAG remain outstanding.
 - **Latest art:** ten original transparent potion/flask SVGs in `ad-frontend/public/items/potions/`; contact sheet and ZIP in `docs/art/`. Art concepts only; inventory mapping remains a follow-up.
-- **In progress:** the Fishing → Cooking → Combat loop, Mining/Woodcutting and the level-99 / 20-tier ladder are implemented and verified but not committed (2026-12-15 work logs). Before that, nothing was uncommitted. Inventory consumable Use, the reports redesign, the Combat healing picker and cursor-paged history are committed in all four repositories (2026-12-15). ad-framework is pushed and tagged v0.5.7, and ad-backend requires it, so ad-backend builds without `go.work`. ad-system, ad-backend and ad-frontend commits are local only (not pushed).
+- **In progress:** nothing uncommitted. The Fishing → Cooking → Combat loop, Mining/Woodcutting and the level-99 / 20-tier ladder are committed (2026-12-15): ad-system `dff83a8` and `c30ed58`, ad-backend `2f5a8f4`, ad-frontend `7b7465c`; not pushed. Inventory consumable Use, the reports redesign, the Combat healing picker and cursor-paged history are committed in all four repositories (2026-12-15). ad-framework is pushed and tagged v0.5.7, and ad-backend requires it, so ad-backend builds without `go.work`. ad-system, ad-backend and ad-frontend commits are local only (not pushed).
 - **Blockers:** none. The backend is connected to the Supabase project through `ad-backend/.env`, which holds only `AETHERDUNGEON_POSTGRES_DSN` (session pooler, `sslmode=require`; git-ignored, mode 600, value not recorded here). Supabase credentials were shared in chat on 2026-12-09; rotating the database password and API keys is recommended.
 - **Latest verification:** 2026-12-13: `ad-frontend` passes its consumable-craft request contract test, `npm run typecheck` and `npm run build`; local-mode browser verification confirms the Inventory crafting panel is explicitly unavailable rather than simulated; canonical content validation passes; `ad-backend` passes disposable-PostgreSQL `go test -count=1 -p 1 ./...`, `go vet ./...` and `go build ./...`; `ad-framework` passes disposable-PostgreSQL `go test -count=1 -p 1 ./...` and `go vet ./...`; `git diff --check` passes in all changed repositories.
 
@@ -48,7 +48,7 @@ Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use 
 - **Verification:** content validator passes; backend full suite on disposable PostgreSQL and `go vet` pass; frontend `npm test` 20/20, typecheck, build pass. Browser check against a throwaway backend/DB: a character with old levels was recalculated at start-up (Fishing 1 → 58 at 2.4M XP, Mining 150 → 99 Mastered with XP clamped to 18,328,883, Woodcutting 20 → 4, Strength 11 → 15); Skills page shows levels / 99, the Mastered badge and region tags on desktop and at 375 px with no overflow.
 - **Note:** the user's own server on port 8787 still runs the previous build. When it restarts with this code, start-up reconciliation recalculates the levels of every saved character in the connected database (Supabase), as decided.
 - **Open:** mastery buff effect; whether Cooking/Alchemy should level faster than gathering; the demo starter stacks (`Copper Ore`, `Willow Log`, `Quartz`) are still separate from `ore_01`/`wood_01`/`gem_01`.
-- **Not committed.**
+- **Committed** 2026-12-15 (not pushed).
 
 ### 2026-12-15 — Mining and Woodcutting
 
@@ -56,7 +56,7 @@ Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use 
 - **ad-frontend:** the Skills page is "Gathering & Cooking" with Fishing, Mining, Woodcutting and Cooking cards; the Inventory shows canonical names (it showed raw ids such as "ore 01" before) and short notes for fish, ore and logs.
 - **Verification:** backend full suite and `go vet` pass; frontend `npm test` 20/20, typecheck, build pass. Browser play-through against a throwaway local backend/DB: mined 3 Copper Ore, chopped 2 Willow Logs, Inventory names correct.
 - **Open:** the starter kit's demo stacks `Copper Ore`, `Willow Log`, `Quartz` (stored under those names) now sit next to canonical `ore_01`, `wood_01`, `gem_01` with the same display names, so the Inventory shows two "Copper Ore" stacks. Merging them changes saved characters and needs the user's approval. The Inventory's Consumable Recipes panel still shows raw ids ("Food 01").
-- **Not committed** (with the fishing/cooking loop below).
+- **Committed** 2026-12-15 with the fishing/cooking loop (not pushed).
 
 ### 2026-12-15 — Fishing → Cooking → Combat healing loop
 
@@ -65,7 +65,7 @@ Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use 
 - **ad-frontend:** new `features/skills/SkillingPanel.tsx` (+ css) replaces the demo Skills view in API mode; tested `skillingProgress.ts`; `domain/skillingApi.ts`. The Combat healing picker has a "Catch & cook more food" link and "Restock healing" opens Skills.
 - **Verification:** backend full suite and `go vet` pass; frontend `npm test` 20/20, typecheck, build pass. Browser play-through against a throwaway local backend/DB: fished 5 Pond Minnows (40 XP), cooked them into 5 Pond Minnow Broth (60 XP, cooking stopped by itself when out of fish), equipped the Broth on the Combat page, started Combat (all 5 packed), and Skills then offered "Start · ends Combat". Mobile layout measured as one column with no overflow.
 - **Rough sustain numbers (not balanced):** 8 h of fishing ≈ 2,880 Pond Minnows; 8 h of cooking ≈ 1,920 Broths (300 HP each). An 8-hour Mossrat Combat for a starter used ~685 Elixirs (≈308k HP), so about 1,000 Broths. Skill levels use the legacy idle curve (Fishing 6 for Brook Perch needs 577 XP ≈ 12 minutes at Pond Minnow).
-- **Not committed.**
+- **Committed** 2026-12-15 (not pushed).
 
 ### 2026-12-15 — Combat healing picker and cursor-paged Combat History
 
