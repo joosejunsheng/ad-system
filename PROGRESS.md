@@ -689,6 +689,14 @@ Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use 
   - ad-backend failed at the ad-system checkout because the `AD_READ_TOKEN` secret did not exist.
 - **CI/CD removed (same day):** the user then said no CI/CD is needed for now, only local builds. The `.github/workflows` files were deleted from all four repositories, the READMEs now list each repository's local check instead, and decision 46 was revised. No GitHub token or secret is needed.
 
+### 2026-12-14 — Frontend play entry and combat-status correction
+
+- Authentication now sends a signed-in character directly to the canonical `/play` route instead of leaving the landing page active. Legacy `#play` links still open the playable application.
+- API mode no longer starts or settles the old generic `game/actions` idle loop from the dashboard. This removes the misleading client-visible Combat XP/progress stream; authoritative XP comes from the combat endpoints only.
+- The Sanctuary action now says **Open Live Combat** and opens the actual combat console rather than starting the legacy dummy combat loop. Non-wired dashboard progress is static in API mode.
+- Manual Fight now shows an in-progress state until its server completion time. When it completes, the UI refreshes history, shows the battle result, and emits a real activity entry. Stopping a Farm emits its settled wins/gold/loot summary into Activity; the prior Activity Log dummy entries were removed.
+- Frontend verification: `npm test`, `npm run typecheck`, and `npm run build` pass.
+
 ## How to maintain this file
 
 1. Before work, review the current handoff and relevant requirements. Mark only the task actually being worked on as `in_progress`.
