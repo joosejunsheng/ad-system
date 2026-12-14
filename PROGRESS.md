@@ -717,6 +717,10 @@ Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use 
 - Added a separate carried-HP Farm simulation path while preserving legacy full-health `Advance` behavior for existing engine callers. Active Combat settlement now persists player HP in the compact pending Farm state and begins the next monster from that exact HP; automatic healing remains part of the same frozen deterministic simulation. Farm status returns `currentPlayerHp`, and the UI displays carried HP during both a current encounter and the two-second “Looking for the next monster” phase.
 - Added a red/green engine regression test proving that a multi-kill Farm path carries damage forward instead of starting each monster at maximum HP. Backend combat/game tests, build, frontend tests, typecheck, and production build pass. Live hit-by-hit state remains a later slice; this change reports authoritative HP only after completed encounters are settled.
 
+### 2026-12-14 — Deterministic live Combat timeline
+
+- Farm status now returns the frozen current encounter’s deterministic attack-event timeline, including attack-speed timestamps, actual HP after each hit, actual automatic-heal effects, and HP maxima. The Combat VS panel consumes that event timeline rather than invented phase-based damage, and displays reserved/remaining Restore Potions during a run. Terminal status refreshes durable Combat History automatically so a defeated/finished run appears without a manual page refresh.
+
 ## How to maintain this file
 
 1. Before work, review the current handoff and relevant requirements. Mark only the task actually being worked on as `in_progress`.
