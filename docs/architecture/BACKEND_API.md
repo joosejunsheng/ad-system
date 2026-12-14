@@ -79,7 +79,7 @@ go run ./cmd/server
 - **Data API exposure:** Supabase publishes the `public` schema over its HTTP Data API to anyone with the project's anon key. `schemamigrate.Migrate` therefore enables Row Level Security on every table and verifies it, with no policies. The `anon` and `authenticated` API roles see and change nothing. The backend connects as the table owner (`postgres`) and is unaffected. Do not add RLS policies or use the service-role key from clients without a reviewed access design.
 - The backend connects as `postgres`, which owns the tables it creates. A different role, or tables created by the Supabase dashboard, need their own ownership and RLS review.
 
-At startup, the server only opens the configured store and never issues DDL. Run `go run ./cmd/migrate` explicitly to invoke `schemamigrate.Migrate`: GORM `AutoMigrate` plus the project's PostgreSQL integrity guards in one database transaction, serialized with a transaction-scoped PostgreSQL advisory lock. It is suitable for the present local wiring only; replace it with reviewed, versioned migrations before deployment.
+At startup, the server only opens the configured store and never issues DDL. Run `go run ./cmd/migrate` explicitly to invoke `schemamigrate.Migrate`: GORM `AutoMigrate` plus the project's PostgreSQL integrity guards in one database transaction, serialized with a transaction-scoped PostgreSQL advisory lock. It is suitable for the present local wiring only; replace it with reviewed, versioned migrations before deployment. The one data write at start-up is level reconciliation (decision 67): because levels are stored beside XP, the server recalculates every `character_skills` and `character_attribute_tracks` level from its XP with the current curve and clamps XP to the cap, changing only rows that differ, so a second start changes nothing.
 
 ## Account and character schema
 
@@ -90,10 +90,10 @@ At startup, the server only opens the configured store and never issues DDL. Run
 | `characters` | Account-owned identity root: name, selected `visage_id`, lifecycle timestamps; it deliberately does not hold balances or derived combat stats. |
 | `character_wallets` | Current gold-balance projection, one row per character. |
 | `wallet_ledger_entries` | Append-only gold deltas with a transaction reason. |
-| `character_skills` | Independent 1–150 idle-skill XP tracks. |
+| `character_skills` | Independent 1–99 idle-skill XP tracks on the shared curve; XP stops at the level-99 threshold. |
 | `character_inventory_stacks` | Current stackable-item projection. |
 | `inventory_ledger_entries` | Append-only item quantity deltas with a transaction reason. |
-| `character_attribute_tracks` | Seven independent combat attributes with level and XP. |
+| `character_attribute_tracks` | Seven independent combat attributes with level and XP, on the same curve and XP cap. |
 | `equipment_instances` | Unique rolled/enhanced/binding-aware gear instances; not stack inventory. |
 | `character_equipment_slots` | Current equipped-instance reference for each loadout slot. |
 | `character_active_actions` | Hot projection for the one currently running timestamped action. |
@@ -113,7 +113,9 @@ PostgreSQL guards the structural invariants already known: email uniqueness is c
 | `GET` | `/healthz` | Process health; does not require the database. |
 | `GET` | `/readyz` | PostgreSQL readiness check. |
 | `GET` | `/v1/game/state` | Bearer. Settles and returns the logged-in character's state. |
-| `POST` | `/v1/game/actions/start` | Bearer. Settles, then starts one skill action. |
+| `GET` | `/v1/game/items` | Bearer. Every canonical resource's `name` and `family`, keyed by item id, for labelling inventory stacks. |
+| `GET` | `/v1/game/skilling` | Bearer. Settles, then returns the gathering and Cooking screen: `fishing`, `mining`, `woodcutting` and `cooking` level and XP band (`level`, `xp`, `levelXp`, `nextLevelXp`, plus `maxLevel` 99, `maxXp` and `mastered`), every canonical spot (`fishingSpots`, `miningSpots`, `woodcuttingSpots`, each with `regions`, home region first) and cooking recipe with `unlocked`, owned counts and `maxBatches`, the `active` action with its frozen `rules`, `combatActive`, and `serverNow`. |
+| `POST` | `/v1/game/actions/start` | Bearer. Settles, then starts one skill action. `{"skillId","targetId"}`: fishing needs a canonical fish (`fish_XX`), mining an ore (`ore_XX`), woodcutting a log (`wood_XX`), and cooking a canonical cooking recipe (`recipe_food_XX`); their numbers are frozen into the run (`rules_snapshot`) and the run's `content_id` is the target. Errors: `game_unknown_target` (400), `game_skill_level_too_low` (409), `game_not_enough_ingredients` (409). Starting ends a running Combat. Cooking consumes its inputs per batch and its run closes as `finished` when they run out (settlement `exhausted: true`, `costs`). |
 | `POST` | `/v1/game/actions/stop` | Bearer. Settles, then stops the current action. |
 | `POST` | `/v1/game/actions/settle` | Bearer. Settles unpaid cycles without changing the action. |
 | `PATCH` | `/v1/profile/visage` | Bearer. Settles, then changes the character's visage. |

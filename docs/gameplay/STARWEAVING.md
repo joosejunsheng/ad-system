@@ -4,7 +4,7 @@ Written 2026-12-05 (Asia/Singapore). Confirmed parts are recorded as decision 25
 
 ## Confirmed (user, 2026-12-05)
 
-- Starweaving is a new skill, levelled 1–150 independently like every other skill.
+- Starweaving is a new skill, levelled 1–99 independently like every other skill.
 - It trains like mining, woodcutting or fishing: studying a constellation is an ordinary idle action in the one action slot, with the same eight-hour limit and restart.
 - Levelling Starweaving unlocks new constellations. Constellations give **permanent** bonuses to other skills that are trained by idling (e.g. efficiency or XP gain for mining, woodcutting, fishing).
 - Starweaving is part of the first external playtest.
@@ -25,7 +25,7 @@ The original pitch described switching between constellations to customise bonus
 
 ## Proposed content
 
-- 28 constellations: three at Starweaving level 1 (mining yield, woodcutting speed, fishing XP), then one at each later milestone (6, 12, … 150).
+- 22 constellations: three at Starweaving level 1 (mining yield, woodcutting speed, fishing XP), then one at each later milestone (3, 6, 9, … 95). The six constellations of the removed tiers were dropped (decision 67).
 - Targets cycle through herbalism, cooking, alchemy, crafting, enhancing, combat, mining, woodcutting and fishing.
 - Higher constellations give more per rank (1.0% rising to 3.2%) and need more cycles per rank (120 rising to 1,120).
 - Study cycles take 30–105 seconds and give 24–324 XP.

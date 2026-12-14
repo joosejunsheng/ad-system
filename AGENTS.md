@@ -8,7 +8,7 @@ The user explicitly requires ongoing file-based tracking of everything built. Af
 
 `README.md` owns the development plan; `PROGRESS.md` owns task status and work history; `docs/DECISIONS.md` owns product decisions. Update the plan when scope or milestone ordering changes and the decision log when a requirement changes. Preserve completed history and mark superseded decisions explicitly. Use Asia/Singapore dates. Do not store secrets in tracking files.
 
-Every individual skill independently progresses from level 1 through level 150. Resource tiers are content unlock milestones, not the number of levels. Do not replace this with a shared character-level cap.
+Every individual skill independently progresses from level 1 through level 99 on one shared XP curve (decision 67; it was 150 before 2026-12-15). XP stops at the level-99 threshold, which masters the skill. Resource tiers are content unlock milestones, not the number of levels. Do not replace this with a shared character-level cap.
 
 Distinguish confirmed requirements from proposed content and balance. Names, recipes, numbers, schedules, probabilities, and formulas in the initial catalogue are proposals unless explicitly confirmed in the decisions log.
 

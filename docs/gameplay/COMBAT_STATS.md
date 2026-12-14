@@ -148,7 +148,7 @@ Early observation from the prototype simulation (2026-12-08): at low levels the 
 
 ## Runtime rules carried forward
 
-- Combat is an independent 1–150 skill. There are no classes; equipment and attributes define style.
+- Each combat attribute is an independent 1–99 track on the shared XP curve (decision 67). There are no classes; equipment and attributes define style.
 - Automatic encounters use selected gear and food. Defeat stops the hunt without equipment loss.
 
 ## Prototype proposals (not confirmed)

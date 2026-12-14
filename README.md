@@ -37,7 +37,7 @@ ad-backend depends on a tagged ad-framework release (`require github.com/jooseju
 
 ## Product rules to preserve
 
-- Each non-combat skill independently progresses from level 1 through 150. The latest combat design uses seven separate primary-attribute skill tracks from level 1 through 99; neither system has a shared character cap.
+- Each non-combat skill independently progresses from level 1 through 99, and so do the seven primary-attribute combat tracks; all share one XP curve (about 700 hours to 99, XP capped at the level-99 threshold, decision 67). Neither system has a shared character cap.
 - One primary idle action repeats for up to eight hours; the player returns to restart. Supplies or defeat can stop it earlier.
 - A character can learn every skill; equipped weapons determine combat style.
 - Equipment crafting and enhancing are instant. Separate material-consuming idle training gives their skill XP.
@@ -51,7 +51,7 @@ ad-backend depends on a tagged ad-framework release (`require github.com/jooseju
 
 Target one region, a short quest chain, a functioning marketplace, combat, and all nine non-combat skill loops: mining, woodcutting, fishing, cooking, herbalism, alchemy, crafting, enhancing, and starweaving. Starweaving was added to the playtest on 2026-12-05; see [docs/gameplay/STARWEAVING.md](docs/gameplay/STARWEAVING.md). The supplied 12-zone monster catalog and public World Boss schedule are expansion content; they are not all activated in the first playtest.
 
-Proposed starting content is Hearthmeadow and tiers 1–2. The full level-150 catalogue remains available for later expansion but is not required to ship in the first test. The internal prototype may initially use just mining and crafting before adding the remaining loops.
+Proposed starting content is Hearthmeadow and tiers 1–2. The full 20-tier, level-99 catalogue remains available for later expansion but is not required to ship in the first test. The internal prototype may initially use just mining and crafting before adding the remaining loops.
 
 The playtest must let a player gather materials, train, craft and equip an item, fight, enhance it, advance a quest, list a tradable item, and return later to persisted progress. Include ordinary-enemy or gathering sources for necessary gems/hides so boss attendance does not block the core loop. Supply a defined source of gold before testing the marketplace.
 

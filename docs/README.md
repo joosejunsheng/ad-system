@@ -1,6 +1,6 @@
 # Aetherdungeon design library
 
-This folder contains the product requirements and proposed level 1–150 content for a desktop-browser idle MMO built by its creator with AI assistance. Aetherdungeon is the folder name and a working project label, not a confirmed game title.
+This folder contains the product requirements and proposed level 1–99 content for a desktop-browser idle MMO built by its creator with AI assistance. Aetherdungeon is the folder name and a working project label, not a confirmed game title.
 
 ## Read first
 
@@ -24,10 +24,10 @@ This folder contains the product requirements and proposed level 1–150 content
 
 ## Content files
 
-`data/content/` contains JSON intended for future implementation. It is design data, not a working game or production-balanced economy. The generated level-150 economy remains proposed balance; the supplied monster and World Boss files under [encounters](catalogue/encounters/README.md) are the current content contract but still require explicit activation and balance testing. `tools/build_catalogue.py` seeds the generated economy and readable tables; `tools/validate_content.py` checks references, counts, levels, recipe reachability, caps, encounter invariants and link integrity.
+`data/content/` contains JSON intended for future implementation. It is design data, not a working game or production-balanced economy. The generated level-99 economy remains proposed balance; the supplied monster and World Boss files under [encounters](catalogue/encounters/README.md) are the current content contract but still require explicit activation and balance testing. `tools/build_catalogue.py` seeds the generated economy and readable tables; `tools/validate_content.py` checks references, counts, levels, recipe reachability, caps, encounter invariants and link integrity.
 
 ## Scope
 
-Each skill has 150 levels. The full catalogue has 26 unlock milestones (1, then every six levels through 150). The first external playtest uses only the starting region and a small subset of tiers. Later tiers provide room for expansion; they do not imply a completed game.
+Each skill has 99 levels on one shared XP curve. The full catalogue has 20 unlock milestones (1, 3, 6, 9, 12, 16, 20, 24, 28, 32, 37, 42, 47, 52, 58, 64, 71, 78, 86, 95) across 10 regions (decision 67). The first external playtest uses only the starting region and a small subset of tiers. Later tiers provide room for expansion; they do not imply a completed game.
 
 The user's most recent additions include hidden boss weapons and cash-purchased items that make selected powerful bound equipment tradable. These are retained explicitly rather than silently omitted from the earlier PRD.

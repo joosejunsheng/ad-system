@@ -14,7 +14,7 @@ Desktop web browser first, mobile later. One creator with AI assistance, includi
 
 ## Independent progression
 
-Mining, woodcutting, fishing, cooking, herbalism, alchemy, crafting, enhancing and starweaving each independently span levels 1–150. The latest combat design instead uses seven independent primary-attribute skill tracks (Strength, Agility, Dexterity, Intelligence, Vitality, Wisdom and Luck) from level 1–99; these are not a shared character level. Starweaving (added 2026-12-05) trains like gathering and grants permanent, capped bonuses to other idle-trained skills; see [gameplay/STARWEAVING.md](gameplay/STARWEAVING.md). Characters can eventually learn everything. There is no fixed class; equipment selects combat style. Every content requirement names its skill, rather than using an ambiguous player level.
+Mining, woodcutting, fishing, cooking, herbalism, alchemy, crafting, enhancing and starweaving each independently span levels 1–99. The latest combat design uses seven independent primary-attribute skill tracks (Strength, Agility, Dexterity, Intelligence, Vitality, Wisdom and Luck), also 1–99; these are not a shared character level. All tracks share one XP curve whose XP stops at the level-99 threshold (decision 67). Starweaving (added 2026-12-05) trains like gathering and grants permanent, capped bonuses to other idle-trained skills; see [gameplay/STARWEAVING.md](gameplay/STARWEAVING.md). Characters can eventually learn everything. There is no fixed class; equipment selects combat style. Every content requirement names its skill, rather than using an ambiguous player level.
 
 Newcomers follow the same progression as veterans without special catch-up bonuses. Permanent chapters and a stable power ceiling allow eventual access to the same content. Additional regions should not automatically raise that ceiling.
 
@@ -40,7 +40,7 @@ Display material costs, skill requirements, current possible rolls, absolute cap
 
 ## Resources and recipes
 
-Provide more than 20 proposed ore, wood, herb, fish, and associated production entries spanning skill levels 1–150. Each family has 26 milestone entries in the initial catalogue. Each entry has a stable ID, level, location, output/use, and action or recipe reference.
+Provide more than 20 proposed ore, wood, herb, fish, and associated production entries spanning skill levels 1–99. Each family has 20 milestone entries in the initial catalogue. Each entry has a stable ID, level, location, output/use, and action or recipe reference.
 
 Some equipment recipes are known automatically at the required crafting level; others need an acquired blueprint. Recipes must be obtainable without already owning their own output. Hidden boss weapons have boss-drop sources and are not ordinary crafts.
 
@@ -88,7 +88,7 @@ If both boosts multiply, XP per hour can rise by 10.25%, not 5%. Model this comb
 Primary signals are voluntary return over a week and curiosity about the next story chapter. Track next-day/seven-day return, action restarts, quest completion, chapter continuation, and qualitative reasons for leaving. Targets require a defined playtest cohort.
 
 Acceptance requirements:
-- Every skill independently supports levels 1–150 with its own XP.
+- Every skill independently supports levels 1–99 with its own XP.
 - No action exceeds eight hours without an explicit restart.
 - Retry/reconnect cannot duplicate rewards, crafts, trades, or attempts.
 - Insufficient supplies/defeat stop actions correctly.
@@ -99,4 +99,4 @@ Acceptance requirements:
 - Bound items cannot be listed, transferred, or commissioned to another owner without an authorised binding path.
 - Boss loot eligibility and per-encounter rewards are recorded exactly once.
 - Story survives reconnect and remains available after newer releases.
-- Generated content references resolve and all progression requirements fit 1–150.
+- Generated content references resolve and all progression requirements fit 1–99.

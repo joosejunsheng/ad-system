@@ -128,7 +128,7 @@ Add to `tools/validate_content.py`:
 
 - Every `requires.quests` ID exists, and no quest requires itself.
 - **No cycles:** topological sort of the quest graph fails on any loop, using the same approach as the existing recipe-cycle check.
-- Skill names exist and gate levels are within 1–150.
+- Skill names exist and gate levels are within 1–99.
 - Every `deliver`, `gather` and `craft` item exists, has a reachable source, and that source's skill level is not above what the quest's own gates and prerequisites guarantee (so a quest never asks for an item the player cannot yet obtain).
 - Story quests do not require: dailies, boss-only drops, or community-event quests (from STORY.md's solo and late-arrival rules).
 - Dailies are leaves in the graph: other quests may not require a daily.
