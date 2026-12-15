@@ -12,6 +12,7 @@ This folder contains the product requirements and proposed level 1–99 content 
 - [Idle timing architecture](architecture/IDLE_TIMING.md): proposed timestamp-based settlement, concurrency rules, and shared-event scheduling.
 - [Starweaving](gameplay/STARWEAVING.md): the constellation skill, its permanent bonuses, and proposed numbers.
 - [Armour and amulet stat lines](gameplay/ARMOUR_STATS.md): defense lines for the five armour slots, the amulet's mixed lines, odds and ranges per tier.
+- [Equipment crafting](gameplay/EQUIPMENT_CRAFTING.md): the confirmed Field Gear → Specialist → Masterwork → Recraft hierarchy, source-power rules, and server-authoritative implementation contract.
 - [Weapon stat lines](gameplay/WEAPON_STATS.md): how weapons roll their base, attribute and offense lines, the odds, ranges per tier and roll colours (decision 68).
 - [Zone boss encounters](gameplay/BOSS_ENCOUNTERS.md): built for Hearthmeadow (decision 76): elite-dropped Sigils, 5-minute damage-check boss fights, trophies and selling, rare boss equipment with bad-luck protection, an exact win-chance estimate and boss-gated zone unlocks; distinct from World Bosses.
 - [Combat sustain and economy](gameplay/SUSTAIN.md): built (decision 77): rest after each Farm win, Health recovery outside Combat, lighter Hearthmeadow normals and a 30-Elixir starter stock, with healing-versus-gold numbers per level.

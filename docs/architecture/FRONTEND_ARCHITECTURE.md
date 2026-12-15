@@ -54,6 +54,8 @@ Combat reports live in `features/combat/CombatReports.tsx`: the durable Combat H
 
 `ConsumableCrafting` is embedded below the Inventory presentation sheet. In API mode it reads `GET /v1/api/character/recipes/consumables`, displays the server-projected skill unlock and owned ingredient values, and sends only `recipeId`, selected `quantity`, and a generated request ID through `POST /v1/api/character/recipes/consumables/craft`. On success it renders the server response then re-reads the recipe projection; it never calculates output, mutates the client inventory, or treats local satchel state as authoritative. In local mode it renders an explicit unavailable notice with recipe listing and crafting disabled.
 
+`EquipmentCrafting` appears directly above consumable recipes in Inventory. It reads only the tier-1/tier-2 Field Gear recipe projection from `GET /v1/api/character/recipes/equipment`, shows canonical material quantities and Crafting unlock status, and sends only `recipeId`, selected `quantity`, and a generated request ID to `POST /v1/api/character/recipes/equipment/craft`. The success panel displays the returned unique equipment instances; it then refreshes server game state and publishes an inventory-change event so `ServerInventory` reloads the authoritative equipment list. The client never chooses gear stats, quality, materials or output template.
+
 ## Current scope
 
 Implemented in this slice:
@@ -66,6 +68,7 @@ Implemented in this slice:
 - reference-style Attributes view with grouped Character/Adventure/Realm sidebar navigation, a full-square visage/HP/Aether profile card, selectable 1–99 primary attributes, milestone cards, and filterable combat-stat groups;
 - reference-style Inventory & Gear view with a seven-slot equipped loadout, 50-slot all-item satchel, rarity filters/search/sort, drag sorting, compatible gear swaps, and animated requirement rejection;
 - server-authoritative consumable crafting in Inventory: canonical recipe list, server-owned ingredient quantities and unlock state, quantity selection, craft errors/results, and post-craft projection refresh;
+- server-authoritative tier-1/tier-2 Field Gear crafting in Inventory: canonical recipe projection, server-owned low-quality gear rolls, durable unique-instance results, material requirements, and equipment-list refresh;
 - combat, mining and alchemy idle actions (local demo values);
 - live server-authoritative Combat dashboard: active-zone/monster discovery, preview, manual fight result/reconnect state, Farm start/status/stop/feed/history, automatic-healing consumable picker/threshold, and active/manual timed-potion controls with rendered server errors;
 - 1–24 hour offline preview with the eight-hour game rule communicated in the landing chronometer and gameplay dashboard;
