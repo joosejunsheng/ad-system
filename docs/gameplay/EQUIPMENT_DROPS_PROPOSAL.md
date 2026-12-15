@@ -136,6 +136,10 @@ See [equipment catalogue content migration](../architecture/EQUIPMENT_CATALOGUE_
 - Early crafted gear has a lower fixed baseline and fills missing slots. It is not intended to beat a good monster roll.
 - Endgame crafting requires a boss recipe plus boss components and high-tier materials; it is a targetable project, not the default low-level gear source.
 
+## Measured rates (simulation, 2026-12-15)
+
+Before decision 73, a zone Farm drew each normal at weight 9,900 and each elite at 100, and never entered bosses. Simulated with the real Farm engine (Hearthmeadow, 8-hour runs, ample healing), that makes about 0.3% of fights elites: a level-1 character meets about 6 elites per run and gets about 0.5 elite items, against about 6 normal-monster items. A specific elite item takes about 17 runs. Raising the elite weight to 300 gives about 21 elites and 1.2 elite items per run; 500 gives about 29 and 2.9. With healing, a level-1 character wins every elite fight. Full table in PROGRESS.md (2026-12-15 entry). **Applied (decision 73):** elites now use weight 300, and a fixed single-monster Farm accepts only normals.
+
 ## Implementation sequence
 
 1. Add `gloves`, `ring_1`, `ring_2`, and `earring` equipment positions to shared equipment-slot validation, persistence, API contracts and Inventory UI.
