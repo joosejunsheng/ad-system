@@ -10,7 +10,7 @@ Last updated: 2026-12-15.
 - **Current milestone:** P3 internal loop; P1 planning gaps remain.
 - **Next task:** gameplay first (user, 2026-12-15). Hearthmeadow Combat is now sustainable (decision 77) and its bosses are built (decision 76). Next: equipment crafting (ore → bars → gear, giving Mining and Woodcutting a use), then Ironroot Quarry (drop tiers, Sigil and bosses, a sustain check and a mid-tier balance recheck), an animated boss replay, the mastery buff, then Quest Chapter I.
 - **Latest art:** ten original transparent potion/flask SVGs in `ad-frontend/public/items/potions/`; contact sheet and ZIP in `docs/art/`. Art concepts only; inventory mapping remains a follow-up.
-- **In progress:** nothing uncommitted after the decision 77 commits; ad-framework is unchanged at v0.5.8.
+- **In progress:** nothing uncommitted after the decision 78 (starter emblems) commits; ad-framework is unchanged at v0.5.8.
 - **Blockers:** none. The backend is connected to the Supabase project through `ad-backend/.env`, which holds only `AETHERDUNGEON_POSTGRES_DSN` (session pooler, `sslmode=require`; git-ignored, mode 600, value not recorded here). Supabase credentials were shared in chat on 2026-12-09; rotating the database password and API keys is recommended.
 - **Latest verification:** 2026-12-15 (after combat sustain): content validation passes; `ad-backend` `gofmt`, `go vet` and the full `go test -count=1 -p 1 ./...` pass against a local PostgreSQL test database, including the new `TestFarmRestsAfterEachWin`, `TestSavedHealthRecoversOutsideCombatOnly`, `TestFarmStartCombatHealthUsesRecoveredValueAndPinsIt` and `TestHealthRecoversOutsideCombatOnly`; `ad-frontend` `npm test` (28/28), typecheck and build pass. The client change is two lines of text and was not checked in the browser.
 
@@ -38,6 +38,13 @@ Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use 
 | P8 | Operate ongoing story releases and expansions | planned | Cadence must be validated before commitment |
 
 ## Work log
+
+### 2026-12-15 — Starter emblems (decision 78)
+
+- User: give characters default emblems to equip, so Vitality and the other attributes can level from Combat.
+- Server (ad-backend): `content.Emblems` (Bulwark/Vitality, Ward/Wisdom, Fortune/Luck) and an `emblem` equipment slot. Character creation grants all three and equips Bulwark; listing equipment grants them to existing characters and equips Bulwark once if the slot was never set. `ResolveEquippedLoadout` sets the loadout's relic from the equipped emblem, so the existing 75/25 XP split applies to fights, Farms, previews and boss challenges. Emblems only fit the emblem slot.
+- Client (ad-frontend): the Inventory has an Emblem position (twelve slots); an emblem's window explains its 25% XP training.
+- Tests: equipment flow (default Bulwark, swap to Ward, wrong-slot refusals, profile relic, unequip stays empty) and updated XP expectations (Mossrat 4.5 Strength + 1.5 Vitality; Strength level 2 after 12 wins instead of 9). Full backend suite passed twice on a local PostgreSQL database (one earlier run had a single unrelated healing-loadout test failure that did not reproduce alone or on rerun); `go vet`; frontend tests 28/28, typecheck and build. Checked in the browser with a throwaway server and database, since deleted: a new character wears Bulwark, and equipping Ward moved it into the Emblem slot.
 
 ### 2026-12-15 — Quick UI and starter fixes
 

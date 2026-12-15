@@ -18,7 +18,7 @@ The seven combat attributes are independent skill tracks. Each starts at level 1
 | Wisdom | +2 Magic Resistance; +0.05% Critical Resistance | Magical resilience |
 | Luck | +0.10% Critical Chance; +0.50% Critical Damage | Critical specialist |
 
-The three damage channels are Melee, Ranged and Magic. Weapon affinity is automatic: heavy melee → Strength, dagger/light → Agility, bow/crossbow/thrown → Dexterity, staff/wand/spell → Intelligence. Vitality, Wisdom and Luck train through dedicated relics.
+The three damage channels are Melee, Ranged and Magic. Weapon affinity is automatic: heavy melee → Strength, dagger/light → Agility, bow/crossbow/thrown → Dexterity, staff/wand/spell → Intelligence. Vitality, Wisdom and Luck train through dedicated relics, called emblems in the game: every character owns the Bulwark (Vitality), Ward (Wisdom) and Fortune (Luck) Emblems and wears Bulwark by default in the Emblem slot (decision 78).
 
 Combat XP uses one encounter result and one allocation function: 75% to the equipped weapon's affinity skill and 25% to an equipped relic. Without a relic, 100% goes to the weapon skill. A capped track cannot gain more power; its share flows to an uncapped paired track when possible, otherwise to non-power Mastery XP.
 
