@@ -39,6 +39,14 @@ Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use 
 
 ## Work log
 
+### 2026-12-15 — Quick UI and starter fixes
+
+- Consumable Recipes shows real item names ("Pond Minnow Broth", "Pond Minnow") and plain player text instead of ids and "server-authoritative" notes.
+- Inventory: every item family has a useful description (herbs, gems, hides, fibre, Sigils, trophies); header text no longer says "server-owned".
+- Removed the unused starter weapon picker from the Combat page.
+- New characters' starter materials use the catalogue ids `ore_01`, `wood_01`, `gem_01`, so they stack with gathered ones (no more two "Copper Ore" stacks). Existing characters' old stacks are untouched.
+- Checks: full backend suite on a local PostgreSQL database (starter-material assertions updated), `go vet`, frontend tests 28/28, typecheck and build; checked the Inventory and recipes in the browser with a throwaway server and database, since deleted.
+
 ### 2026-12-15 — Combat sustain and economy (decision 77)
 
 - User: run the healing and economy pass and implement the best fix directly, then document and push.
