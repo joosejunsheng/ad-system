@@ -6,7 +6,7 @@
     "input_item": "craft_practice_01",
     "input_quantity": 1,
     "base_action_seconds": 20,
-    "xp_per_action": 16,
+    "xp_per_action": 21,
     "uses_primary_action_slot": true,
     "status": "proposed"
   },
@@ -17,7 +17,7 @@
     "input_item": "enhance_practice_01",
     "input_quantity": 1,
     "base_action_seconds": 20,
-    "xp_per_action": 16,
+    "xp_per_action": 20,
     "uses_primary_action_slot": true,
     "status": "proposed"
   },
@@ -28,7 +28,7 @@
     "input_item": "craft_practice_02",
     "input_quantity": 1,
     "base_action_seconds": 22,
-    "xp_per_action": 20,
+    "xp_per_action": 26,
     "uses_primary_action_slot": true,
     "status": "proposed"
   },
@@ -39,7 +39,7 @@
     "input_item": "enhance_practice_02",
     "input_quantity": 1,
     "base_action_seconds": 22,
-    "xp_per_action": 20,
+    "xp_per_action": 25,
     "uses_primary_action_slot": true,
     "status": "proposed"
   },
@@ -50,7 +50,7 @@
     "input_item": "craft_practice_03",
     "input_quantity": 1,
     "base_action_seconds": 23,
-    "xp_per_action": 25,
+    "xp_per_action": 32,
     "uses_primary_action_slot": true,
     "status": "proposed"
   },
@@ -61,7 +61,7 @@
     "input_item": "enhance_practice_03",
     "input_quantity": 1,
     "base_action_seconds": 23,
-    "xp_per_action": 25,
+    "xp_per_action": 31,
     "uses_primary_action_slot": true,
     "status": "proposed"
   },
@@ -72,7 +72,7 @@
     "input_item": "craft_practice_04",
     "input_quantity": 1,
     "base_action_seconds": 25,
-    "xp_per_action": 30,
+    "xp_per_action": 39,
     "uses_primary_action_slot": true,
     "status": "proposed"
   },
@@ -83,7 +83,7 @@
     "input_item": "enhance_practice_04",
     "input_quantity": 1,
     "base_action_seconds": 25,
-    "xp_per_action": 30,
+    "xp_per_action": 38,
     "uses_primary_action_slot": true,
     "status": "proposed"
   },
@@ -94,7 +94,7 @@
     "input_item": "craft_practice_05",
     "input_quantity": 1,
     "base_action_seconds": 26,
-    "xp_per_action": 37,
+    "xp_per_action": 48,
     "uses_primary_action_slot": true,
     "status": "proposed"
   },
@@ -105,7 +105,7 @@
     "input_item": "enhance_practice_05",
     "input_quantity": 1,
     "base_action_seconds": 26,
-    "xp_per_action": 37,
+    "xp_per_action": 47,
     "uses_primary_action_slot": true,
     "status": "proposed"
   },
@@ -116,7 +116,7 @@
     "input_item": "craft_practice_06",
     "input_quantity": 1,
     "base_action_seconds": 28,
-    "xp_per_action": 45,
+    "xp_per_action": 59,
     "uses_primary_action_slot": true,
     "status": "proposed"
   },
@@ -127,7 +127,7 @@
     "input_item": "enhance_practice_06",
     "input_quantity": 1,
     "base_action_seconds": 28,
-    "xp_per_action": 45,
+    "xp_per_action": 57,
     "uses_primary_action_slot": true,
     "status": "proposed"
   },
@@ -138,7 +138,7 @@
     "input_item": "craft_practice_07",
     "input_quantity": 1,
     "base_action_seconds": 30,
-    "xp_per_action": 55,
+    "xp_per_action": 71,
     "uses_primary_action_slot": true,
     "status": "proposed"
   },
@@ -149,7 +149,7 @@
     "input_item": "enhance_practice_07",
     "input_quantity": 1,
     "base_action_seconds": 30,
-    "xp_per_action": 55,
+    "xp_per_action": 70,
     "uses_primary_action_slot": true,
     "status": "proposed"
   },
@@ -160,7 +160,7 @@
     "input_item": "craft_practice_08",
     "input_quantity": 1,
     "base_action_seconds": 31,
-    "xp_per_action": 66,
+    "xp_per_action": 86,
     "uses_primary_action_slot": true,
     "status": "proposed"
   },
@@ -171,7 +171,7 @@
     "input_item": "enhance_practice_08",
     "input_quantity": 1,
     "base_action_seconds": 31,
-    "xp_per_action": 66,
+    "xp_per_action": 84,
     "uses_primary_action_slot": true,
     "status": "proposed"
   },
@@ -182,7 +182,7 @@
     "input_item": "craft_practice_09",
     "input_quantity": 1,
     "base_action_seconds": 33,
-    "xp_per_action": 80,
+    "xp_per_action": 104,
     "uses_primary_action_slot": true,
     "status": "proposed"
   },
@@ -193,7 +193,7 @@
     "input_item": "enhance_practice_09",
     "input_quantity": 1,
     "base_action_seconds": 33,
-    "xp_per_action": 80,
+    "xp_per_action": 102,
     "uses_primary_action_slot": true,
     "status": "proposed"
   },
@@ -204,7 +204,7 @@
     "input_item": "craft_practice_10",
     "input_quantity": 1,
     "base_action_seconds": 34,
-    "xp_per_action": 97,
+    "xp_per_action": 126,
     "uses_primary_action_slot": true,
     "status": "proposed"
   },
@@ -215,7 +215,7 @@
     "input_item": "enhance_practice_10",
     "input_quantity": 1,
     "base_action_seconds": 34,
-    "xp_per_action": 97,
+    "xp_per_action": 123,
     "uses_primary_action_slot": true,
     "status": "proposed"
   },
@@ -226,7 +226,7 @@
     "input_item": "craft_practice_11",
     "input_quantity": 1,
     "base_action_seconds": 36,
-    "xp_per_action": 117,
+    "xp_per_action": 151,
     "uses_primary_action_slot": true,
     "status": "proposed"
   },
@@ -237,7 +237,7 @@
     "input_item": "enhance_practice_11",
     "input_quantity": 1,
     "base_action_seconds": 36,
-    "xp_per_action": 117,
+    "xp_per_action": 148,
     "uses_primary_action_slot": true,
     "status": "proposed"
   },
@@ -248,7 +248,7 @@
     "input_item": "craft_practice_12",
     "input_quantity": 1,
     "base_action_seconds": 38,
-    "xp_per_action": 140,
+    "xp_per_action": 182,
     "uses_primary_action_slot": true,
     "status": "proposed"
   },
@@ -259,7 +259,7 @@
     "input_item": "enhance_practice_12",
     "input_quantity": 1,
     "base_action_seconds": 38,
-    "xp_per_action": 140,
+    "xp_per_action": 178,
     "uses_primary_action_slot": true,
     "status": "proposed"
   },
@@ -270,7 +270,7 @@
     "input_item": "craft_practice_13",
     "input_quantity": 1,
     "base_action_seconds": 39,
-    "xp_per_action": 168,
+    "xp_per_action": 218,
     "uses_primary_action_slot": true,
     "status": "proposed"
   },
@@ -281,7 +281,7 @@
     "input_item": "enhance_practice_13",
     "input_quantity": 1,
     "base_action_seconds": 39,
-    "xp_per_action": 168,
+    "xp_per_action": 213,
     "uses_primary_action_slot": true,
     "status": "proposed"
   },
@@ -292,7 +292,7 @@
     "input_item": "craft_practice_14",
     "input_quantity": 1,
     "base_action_seconds": 41,
-    "xp_per_action": 201,
+    "xp_per_action": 261,
     "uses_primary_action_slot": true,
     "status": "proposed"
   },
@@ -303,7 +303,7 @@
     "input_item": "enhance_practice_14",
     "input_quantity": 1,
     "base_action_seconds": 41,
-    "xp_per_action": 201,
+    "xp_per_action": 255,
     "uses_primary_action_slot": true,
     "status": "proposed"
   },
@@ -314,7 +314,7 @@
     "input_item": "craft_practice_15",
     "input_quantity": 1,
     "base_action_seconds": 42,
-    "xp_per_action": 240,
+    "xp_per_action": 312,
     "uses_primary_action_slot": true,
     "status": "proposed"
   },
@@ -325,7 +325,7 @@
     "input_item": "enhance_practice_15",
     "input_quantity": 1,
     "base_action_seconds": 42,
-    "xp_per_action": 240,
+    "xp_per_action": 305,
     "uses_primary_action_slot": true,
     "status": "proposed"
   },
@@ -336,7 +336,7 @@
     "input_item": "craft_practice_16",
     "input_quantity": 1,
     "base_action_seconds": 44,
-    "xp_per_action": 286,
+    "xp_per_action": 372,
     "uses_primary_action_slot": true,
     "status": "proposed"
   },
@@ -347,7 +347,7 @@
     "input_item": "enhance_practice_16",
     "input_quantity": 1,
     "base_action_seconds": 44,
-    "xp_per_action": 286,
+    "xp_per_action": 364,
     "uses_primary_action_slot": true,
     "status": "proposed"
   },
@@ -358,7 +358,7 @@
     "input_item": "craft_practice_17",
     "input_quantity": 1,
     "base_action_seconds": 46,
-    "xp_per_action": 341,
+    "xp_per_action": 444,
     "uses_primary_action_slot": true,
     "status": "proposed"
   },
@@ -369,7 +369,7 @@
     "input_item": "enhance_practice_17",
     "input_quantity": 1,
     "base_action_seconds": 46,
-    "xp_per_action": 341,
+    "xp_per_action": 434,
     "uses_primary_action_slot": true,
     "status": "proposed"
   },
@@ -380,7 +380,7 @@
     "input_item": "craft_practice_18",
     "input_quantity": 1,
     "base_action_seconds": 47,
-    "xp_per_action": 406,
+    "xp_per_action": 528,
     "uses_primary_action_slot": true,
     "status": "proposed"
   },
@@ -391,7 +391,7 @@
     "input_item": "enhance_practice_18",
     "input_quantity": 1,
     "base_action_seconds": 47,
-    "xp_per_action": 406,
+    "xp_per_action": 516,
     "uses_primary_action_slot": true,
     "status": "proposed"
   },
@@ -402,7 +402,7 @@
     "input_item": "craft_practice_19",
     "input_quantity": 1,
     "base_action_seconds": 49,
-    "xp_per_action": 483,
+    "xp_per_action": 628,
     "uses_primary_action_slot": true,
     "status": "proposed"
   },
@@ -413,7 +413,7 @@
     "input_item": "enhance_practice_19",
     "input_quantity": 1,
     "base_action_seconds": 49,
-    "xp_per_action": 483,
+    "xp_per_action": 614,
     "uses_primary_action_slot": true,
     "status": "proposed"
   },
@@ -424,7 +424,7 @@
     "input_item": "craft_practice_20",
     "input_quantity": 1,
     "base_action_seconds": 50,
-    "xp_per_action": 574,
+    "xp_per_action": 746,
     "uses_primary_action_slot": true,
     "status": "proposed"
   },
@@ -435,7 +435,7 @@
     "input_item": "enhance_practice_20",
     "input_quantity": 1,
     "base_action_seconds": 50,
-    "xp_per_action": 574,
+    "xp_per_action": 729,
     "uses_primary_action_slot": true,
     "status": "proposed"
   }

@@ -34,19 +34,26 @@ With 30 heals nobody runs out of healing before the 5 minutes are up, so a fight
 
 | Boss | Max HP | Defense | Magic resistance | Change from the catalogue |
 |---|---:|---:|---:|---|
-| Mossback the Pantry Thief | 22,522 | 175 | 193 | HP ×1.6 |
-| Bramblehorn | 11,861 | 248 | 210 | HP ×0.85, magic resistance 166 → 210 |
+| Mossback the Pantry Thief | 25,225 | 175 | 193 | HP ×1.79 (decision 79) |
+| Bramblehorn | 12,335 | 248 | 210 | HP ×0.88, magic resistance 166 → 210 (decision 79) |
 
 Raising Bramblehorn's magic resistance narrows its staff weakness, so swords, bows and staves need similar levels.
 
-**Level where a win becomes likely (50%+)**, with the weapon's attribute as the only one raised; region-1 gear (elite drops for Mossback, elite and Mossback drops for Bramblehorn) / tier-1 shop gear:
+**Level where a win becomes likely (50%+)**, with the weapon's attribute as the only one raised (decision 79):
 
-| Boss | Sword | Bow | Staff |
-|---|---|---|---|
-| Mossback | 2 / 9 | 2 / 8 | 5 / 12 |
-| Bramblehorn | 14 / 26 | 12 / 24 | 10 / 20 |
+| Boss | Gear | Sword | Bow | Staff |
+|---|---|---|---|---|
+| Mossback | Starter weapon only | 19 | 18 | 22 |
+| Mossback | Tier-1 shop set | 17 | 16 | 19 |
+| Mossback | Region-1 elite drops | 10 | 10 | 14 |
+| Bramblehorn | Tier-1 shop set | 29 | 27 | 23 |
+| Bramblehorn | Region-1 elite drops | 21 | 20 | 15 |
+| Bramblehorn | Elite and Mossback drops | 17 | 15 | 12 |
 
-On the current curve, level 8–12 comes after 1–2.3 hours of Combat, level 14 after about 3.7 hours, level 20 after about 10 hours and level 26 after about 22 hours (the third 8-hour run). So Mossback falls on the first day, and Bramblehorn within the first day with good region-1 drops or in two to three days on shop gear. This is slightly easier than the user's suggested targets (Bramblehorn 20/25, 18/25, 15/20; Mossback 5/10, 4/8, 6/12), as asked ("don't make it too hard").
+The user set the anchor: Mossback should take **about two days or more with the starter weapon**, and everything else scales from that. With the default Bulwark Emblem, Hearthmeadow Combat takes the weapon's attribute to level 17 in about 34 hours, 19 in about 49 (two days of back-to-back runs), 21 in about 70 and 29 in about 220 hours. So:
+
+- **Mossback:** about two days on the starter sword; about a day and a half with the shop set; sooner for players lucky with elite drops.
+- **Bramblehorn:** after Mossback. About three days with elite drops, a little sooner once Mossback's own drops are added, and about nine days of nonstop runs on the shop set alone, so region-1 drops are the intended route.
 
 The weapon base curve's tier-20 maximum is 230 (decision 75); the low tiers it feeds are what region-1 gear rolls.
 
@@ -55,7 +62,7 @@ The weapon base curve's tier-20 maximum is 230 (decision 75); the low tiers it f
 Every win gives basic drops; equipment is rare.
 
 - **Always:** 20–30 gold, 2–3 Pond Minnows, 2–3 tier-1 herbs, a 75% chance of 1–2 tier-2 herbs, and one **trophy**: "Pilfered Pantry Hoard" (Mossback) or "Bramblehorn Antler Shard" (Bramblehorn). Trophies only sell, for **30 gold** each.
-- **Combat XP** as for any monster (base 364 and 380).
+- **Combat XP** as for any monster (218.4 and 228).
 - **Equipment chance per win**, at the boss roll floor and decision 74's tier 3–4 range:
 
   | Boss | Item | Chance |

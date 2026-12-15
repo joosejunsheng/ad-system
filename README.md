@@ -37,7 +37,7 @@ ad-backend depends on a tagged ad-framework release (`require github.com/jooseju
 
 ## Product rules to preserve
 
-- Each non-combat skill independently progresses from level 1 through 99, and so do the seven primary-attribute combat tracks; all share one XP curve (about 700 hours to 99, XP capped at the level-99 threshold, decision 67). Neither system has a shared character cap.
+- Each non-combat skill independently progresses from level 1 through 99, and so do the seven primary-attribute combat tracks; all share one XP curve capped at the level-99 threshold (decision 67), and each skill earns XP at its own pace, so 99 takes about 3,000 hours for production skills, 4,000–4,550 for gathering and about 6,000 for Starweaving (decision 79). Neither system has a shared character cap.
 - One primary idle action repeats for up to eight hours; the player returns to restart. Supplies or defeat can stop it earlier.
 - A character can learn every skill; equipped weapons determine combat style.
 - Equipment crafting and enhancing are instant. Separate material-consuming idle training gives their skill XP.

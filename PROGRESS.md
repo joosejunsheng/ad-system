@@ -10,7 +10,7 @@ Last updated: 2026-12-15.
 - **Current milestone:** P3 internal loop; P1 planning gaps remain.
 - **Next task:** gameplay first (user, 2026-12-15). Hearthmeadow Combat is now sustainable (decision 77) and its bosses are built (decision 76). Next: equipment crafting (ore → bars → gear, giving Mining and Woodcutting a use), then Ironroot Quarry (drop tiers, Sigil and bosses, a sustain check and a mid-tier balance recheck), an animated boss replay, the mastery buff, then Quest Chapter I.
 - **Latest art:** ten original transparent potion/flask SVGs in `ad-frontend/public/items/potions/`; contact sheet and ZIP in `docs/art/`. Art concepts only; inventory mapping remains a follow-up.
-- **In progress:** nothing uncommitted after the decision 78 (starter emblems) commits; ad-framework is unchanged at v0.5.8.
+- **In progress:** nothing uncommitted; decision 79 (longer, uneven road to 99 and resized Hearthmeadow bosses) is committed and pushed.
 - **Blockers:** none. The backend is connected to the Supabase project through `ad-backend/.env`, which holds only `AETHERDUNGEON_POSTGRES_DSN` (session pooler, `sslmode=require`; git-ignored, mode 600, value not recorded here). Supabase credentials were shared in chat on 2026-12-09; rotating the database password and API keys is recommended.
 - **Latest verification:** 2026-12-15 (after combat sustain): content validation passes; `ad-backend` `gofmt`, `go vet` and the full `go test -count=1 -p 1 ./...` pass against a local PostgreSQL test database, including the new `TestFarmRestsAfterEachWin`, `TestSavedHealthRecoversOutsideCombatOnly`, `TestFarmStartCombatHealthUsesRecoveredValueAndPinsIt` and `TestHealthRecoversOutsideCombatOnly`; `ad-frontend` `npm test` (28/28), typecheck and build pass. The client change is two lines of text and was not checked in the browser.
 
@@ -38,6 +38,15 @@ Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use 
 | P8 | Operate ongoing story releases and expansions | planned | Cadence must be validated before commitment |
 
 ## Work log
+
+### 2026-12-15 — Longer, uneven road to 99 (decision 79)
+
+- User: 600–700 hours to 99 is too fast; at least 4,000+, not even, for every skill including combat. Follow-up: keep the hours but lower the XP numbers (not 1.11 billion), production skills about 3,000 hours, and Mossback about two days or more with the starter weapon, scaling the rest from there.
+- Generator (`tools/build_catalogue.py`): `BASE_HOURS_TO_MAX` 4000, `CURVE_POWER` 2.0, 2,880 XP/hour at tier 1, `SKILL_PACE` per skill; `xp_curve.json` lists each skill's pace and fastest hours (cooking 2,963 to Starweaving 6,061). Level 2 needs 36 XP; level 99 111,109,010. Regenerated resources, recipes, training, constellations, combat balance summary and catalogue tables.
+- Monsters: `base_xp` ×0.6 in `monsters.json` (balance `monster_catalog_v2_xp_2026_12_15`); the development mock Mossrat 6 → 4. Mossback HP 25,225 and Bramblehorn 12,335, from simulations on the real combat code: Mossback needs level 19 with the starter sword; Hearthmeadow Combat reaches 19 in about 49 hours with the default emblem.
+- Server and client code unchanged; tests updated for the new XP numbers (curve thresholds, gathering and cooking XP, mock Mossrat 4 XP so Strength reaches 2 after 12 wins, reconcile levels).
+- Checks: content validation; `go vet` and the full backend suite on a local PostgreSQL database; frontend tests 28/28 and typecheck.
+- Docs: decision 79, PROGRESSION, README, BOSS_ENCOUNTERS, encounter README note, generated INDEX.
 
 ### 2026-12-15 — Starter emblems (decision 78)
 

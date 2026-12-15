@@ -16,7 +16,7 @@
       "level": 1
     },
     "base_action_seconds": 10,
-    "xp_per_action": 8,
+    "xp_per_action": 7,
     "output_per_action": 1,
     "regions": [
       "Hearthmeadow",
@@ -63,7 +63,7 @@
       "level": 1
     },
     "base_action_seconds": 10,
-    "xp_per_action": 8,
+    "xp_per_action": 7,
     "output_per_action": 1
   },
   {
@@ -137,7 +137,7 @@
       "level": 1
     },
     "base_action_seconds": 10,
-    "xp_per_action": 8,
+    "xp_per_action": 7,
     "output_per_action": 1
   },
   {
@@ -281,7 +281,7 @@
       "level": 3
     },
     "base_action_seconds": 12,
-    "xp_per_action": 11,
+    "xp_per_action": 9,
     "output_per_action": 1,
     "regions": [
       "Hearthmeadow"
@@ -328,7 +328,7 @@
       "level": 3
     },
     "base_action_seconds": 12,
-    "xp_per_action": 11,
+    "xp_per_action": 10,
     "output_per_action": 1
   },
   {
@@ -348,7 +348,7 @@
       "level": 3
     },
     "base_action_seconds": 12,
-    "xp_per_action": 11,
+    "xp_per_action": 10,
     "output_per_action": 1
   },
   {
@@ -402,7 +402,7 @@
       "level": 3
     },
     "base_action_seconds": 12,
-    "xp_per_action": 11,
+    "xp_per_action": 10,
     "output_per_action": 1
   },
   {
@@ -544,7 +544,7 @@
       "level": 6
     },
     "base_action_seconds": 13,
-    "xp_per_action": 14,
+    "xp_per_action": 12,
     "output_per_action": 1,
     "regions": [
       "Briarwood Hills",
@@ -592,7 +592,7 @@
       "level": 6
     },
     "base_action_seconds": 13,
-    "xp_per_action": 14,
+    "xp_per_action": 13,
     "output_per_action": 1
   },
   {
@@ -612,7 +612,7 @@
       "level": 6
     },
     "base_action_seconds": 13,
-    "xp_per_action": 14,
+    "xp_per_action": 13,
     "output_per_action": 1
   },
   {
@@ -666,7 +666,7 @@
       "level": 6
     },
     "base_action_seconds": 13,
-    "xp_per_action": 14,
+    "xp_per_action": 13,
     "output_per_action": 1
   },
   {
@@ -810,7 +810,7 @@
       "level": 9
     },
     "base_action_seconds": 15,
-    "xp_per_action": 18,
+    "xp_per_action": 16,
     "output_per_action": 1,
     "regions": [
       "Briarwood Hills",
@@ -858,7 +858,7 @@
       "level": 9
     },
     "base_action_seconds": 15,
-    "xp_per_action": 18,
+    "xp_per_action": 17,
     "output_per_action": 1
   },
   {
@@ -878,7 +878,7 @@
       "level": 9
     },
     "base_action_seconds": 15,
-    "xp_per_action": 18,
+    "xp_per_action": 17,
     "output_per_action": 1
   },
   {
@@ -932,7 +932,7 @@
       "level": 9
     },
     "base_action_seconds": 15,
-    "xp_per_action": 18,
+    "xp_per_action": 17,
     "output_per_action": 1
   },
   {
@@ -1076,7 +1076,7 @@
       "level": 12
     },
     "base_action_seconds": 16,
-    "xp_per_action": 23,
+    "xp_per_action": 20,
     "output_per_action": 1,
     "regions": [
       "Reedwater Marsh",
@@ -1124,7 +1124,7 @@
       "level": 12
     },
     "base_action_seconds": 16,
-    "xp_per_action": 23,
+    "xp_per_action": 21,
     "output_per_action": 1
   },
   {
@@ -1144,7 +1144,7 @@
       "level": 12
     },
     "base_action_seconds": 16,
-    "xp_per_action": 23,
+    "xp_per_action": 22,
     "output_per_action": 1
   },
   {
@@ -1198,7 +1198,7 @@
       "level": 12
     },
     "base_action_seconds": 16,
-    "xp_per_action": 23,
+    "xp_per_action": 21,
     "output_per_action": 1
   },
   {
@@ -1342,7 +1342,7 @@
       "level": 16
     },
     "base_action_seconds": 18,
-    "xp_per_action": 29,
+    "xp_per_action": 25,
     "output_per_action": 1,
     "regions": [
       "Reedwater Marsh",
@@ -1390,7 +1390,7 @@
       "level": 16
     },
     "base_action_seconds": 18,
-    "xp_per_action": 29,
+    "xp_per_action": 27,
     "output_per_action": 1
   },
   {
@@ -1410,7 +1410,7 @@
       "level": 16
     },
     "base_action_seconds": 18,
-    "xp_per_action": 29,
+    "xp_per_action": 28,
     "output_per_action": 1
   },
   {
@@ -1464,7 +1464,7 @@
       "level": 16
     },
     "base_action_seconds": 18,
-    "xp_per_action": 29,
+    "xp_per_action": 27,
     "output_per_action": 1
   },
   {
@@ -1608,7 +1608,7 @@
       "level": 20
     },
     "base_action_seconds": 20,
-    "xp_per_action": 36,
+    "xp_per_action": 32,
     "output_per_action": 1,
     "regions": [
       "Cinderfall Pass",
@@ -1656,7 +1656,7 @@
       "level": 20
     },
     "base_action_seconds": 20,
-    "xp_per_action": 36,
+    "xp_per_action": 33,
     "output_per_action": 1
   },
   {
@@ -1676,7 +1676,7 @@
       "level": 20
     },
     "base_action_seconds": 20,
-    "xp_per_action": 36,
+    "xp_per_action": 34,
     "output_per_action": 1
   },
   {
@@ -1730,7 +1730,7 @@
       "level": 20
     },
     "base_action_seconds": 20,
-    "xp_per_action": 36,
+    "xp_per_action": 33,
     "output_per_action": 1
   },
   {
@@ -1874,7 +1874,7 @@
       "level": 24
     },
     "base_action_seconds": 21,
-    "xp_per_action": 45,
+    "xp_per_action": 40,
     "output_per_action": 1,
     "regions": [
       "Cinderfall Pass",
@@ -1922,7 +1922,7 @@
       "level": 24
     },
     "base_action_seconds": 21,
-    "xp_per_action": 45,
+    "xp_per_action": 42,
     "output_per_action": 1
   },
   {
@@ -1942,7 +1942,7 @@
       "level": 24
     },
     "base_action_seconds": 21,
-    "xp_per_action": 45,
+    "xp_per_action": 43,
     "output_per_action": 1
   },
   {
@@ -1996,7 +1996,7 @@
       "level": 24
     },
     "base_action_seconds": 21,
-    "xp_per_action": 45,
+    "xp_per_action": 42,
     "output_per_action": 1
   },
   {
@@ -2140,7 +2140,7 @@
       "level": 28
     },
     "base_action_seconds": 23,
-    "xp_per_action": 56,
+    "xp_per_action": 49,
     "output_per_action": 1,
     "regions": [
       "Azure Basin",
@@ -2188,7 +2188,7 @@
       "level": 28
     },
     "base_action_seconds": 23,
-    "xp_per_action": 56,
+    "xp_per_action": 51,
     "output_per_action": 1
   },
   {
@@ -2208,7 +2208,7 @@
       "level": 28
     },
     "base_action_seconds": 23,
-    "xp_per_action": 56,
+    "xp_per_action": 53,
     "output_per_action": 1
   },
   {
@@ -2262,7 +2262,7 @@
       "level": 28
     },
     "base_action_seconds": 23,
-    "xp_per_action": 56,
+    "xp_per_action": 51,
     "output_per_action": 1
   },
   {
@@ -2406,7 +2406,7 @@
       "level": 32
     },
     "base_action_seconds": 24,
-    "xp_per_action": 69,
+    "xp_per_action": 60,
     "output_per_action": 1,
     "regions": [
       "Azure Basin",
@@ -2454,7 +2454,7 @@
       "level": 32
     },
     "base_action_seconds": 24,
-    "xp_per_action": 69,
+    "xp_per_action": 63,
     "output_per_action": 1
   },
   {
@@ -2474,7 +2474,7 @@
       "level": 32
     },
     "base_action_seconds": 24,
-    "xp_per_action": 69,
+    "xp_per_action": 65,
     "output_per_action": 1
   },
   {
@@ -2528,7 +2528,7 @@
       "level": 32
     },
     "base_action_seconds": 24,
-    "xp_per_action": 69,
+    "xp_per_action": 63,
     "output_per_action": 1
   },
   {
@@ -2672,7 +2672,7 @@
       "level": 37
     },
     "base_action_seconds": 26,
-    "xp_per_action": 84,
+    "xp_per_action": 74,
     "output_per_action": 1,
     "regions": [
       "Amberfen",
@@ -2720,7 +2720,7 @@
       "level": 37
     },
     "base_action_seconds": 26,
-    "xp_per_action": 84,
+    "xp_per_action": 77,
     "output_per_action": 1
   },
   {
@@ -2740,7 +2740,7 @@
       "level": 37
     },
     "base_action_seconds": 26,
-    "xp_per_action": 84,
+    "xp_per_action": 80,
     "output_per_action": 1
   },
   {
@@ -2794,7 +2794,7 @@
       "level": 37
     },
     "base_action_seconds": 26,
-    "xp_per_action": 84,
+    "xp_per_action": 77,
     "output_per_action": 1
   },
   {
@@ -2938,7 +2938,7 @@
       "level": 42
     },
     "base_action_seconds": 28,
-    "xp_per_action": 103,
+    "xp_per_action": 90,
     "output_per_action": 1,
     "regions": [
       "Amberfen",
@@ -2986,7 +2986,7 @@
       "level": 42
     },
     "base_action_seconds": 28,
-    "xp_per_action": 103,
+    "xp_per_action": 95,
     "output_per_action": 1
   },
   {
@@ -3006,7 +3006,7 @@
       "level": 42
     },
     "base_action_seconds": 28,
-    "xp_per_action": 103,
+    "xp_per_action": 98,
     "output_per_action": 1
   },
   {
@@ -3060,7 +3060,7 @@
       "level": 42
     },
     "base_action_seconds": 28,
-    "xp_per_action": 103,
+    "xp_per_action": 95,
     "output_per_action": 1
   },
   {
@@ -3204,7 +3204,7 @@
       "level": 47
     },
     "base_action_seconds": 29,
-    "xp_per_action": 125,
+    "xp_per_action": 110,
     "output_per_action": 1,
     "regions": [
       "Moonlit Coast",
@@ -3252,7 +3252,7 @@
       "level": 47
     },
     "base_action_seconds": 29,
-    "xp_per_action": 125,
+    "xp_per_action": 115,
     "output_per_action": 1
   },
   {
@@ -3272,7 +3272,7 @@
       "level": 47
     },
     "base_action_seconds": 29,
-    "xp_per_action": 125,
+    "xp_per_action": 119,
     "output_per_action": 1
   },
   {
@@ -3326,7 +3326,7 @@
       "level": 47
     },
     "base_action_seconds": 29,
-    "xp_per_action": 125,
+    "xp_per_action": 115,
     "output_per_action": 1
   },
   {
@@ -3470,7 +3470,7 @@
       "level": 52
     },
     "base_action_seconds": 31,
-    "xp_per_action": 152,
+    "xp_per_action": 133,
     "output_per_action": 1,
     "regions": [
       "Moonlit Coast",
@@ -3518,7 +3518,7 @@
       "level": 52
     },
     "base_action_seconds": 31,
-    "xp_per_action": 152,
+    "xp_per_action": 139,
     "output_per_action": 1
   },
   {
@@ -3538,7 +3538,7 @@
       "level": 52
     },
     "base_action_seconds": 31,
-    "xp_per_action": 152,
+    "xp_per_action": 144,
     "output_per_action": 1
   },
   {
@@ -3592,7 +3592,7 @@
       "level": 52
     },
     "base_action_seconds": 31,
-    "xp_per_action": 152,
+    "xp_per_action": 139,
     "output_per_action": 1
   },
   {
@@ -3736,7 +3736,7 @@
       "level": 58
     },
     "base_action_seconds": 32,
-    "xp_per_action": 183,
+    "xp_per_action": 161,
     "output_per_action": 1,
     "regions": [
       "Hollow Between",
@@ -3784,7 +3784,7 @@
       "level": 58
     },
     "base_action_seconds": 32,
-    "xp_per_action": 183,
+    "xp_per_action": 169,
     "output_per_action": 1
   },
   {
@@ -3804,7 +3804,7 @@
       "level": 58
     },
     "base_action_seconds": 32,
-    "xp_per_action": 183,
+    "xp_per_action": 174,
     "output_per_action": 1
   },
   {
@@ -3858,7 +3858,7 @@
       "level": 58
     },
     "base_action_seconds": 32,
-    "xp_per_action": 183,
+    "xp_per_action": 169,
     "output_per_action": 1
   },
   {
@@ -4002,7 +4002,7 @@
       "level": 64
     },
     "base_action_seconds": 34,
-    "xp_per_action": 221,
+    "xp_per_action": 195,
     "output_per_action": 1,
     "regions": [
       "Hollow Between",
@@ -4050,7 +4050,7 @@
       "level": 64
     },
     "base_action_seconds": 34,
-    "xp_per_action": 221,
+    "xp_per_action": 204,
     "output_per_action": 1
   },
   {
@@ -4070,7 +4070,7 @@
       "level": 64
     },
     "base_action_seconds": 34,
-    "xp_per_action": 221,
+    "xp_per_action": 210,
     "output_per_action": 1
   },
   {
@@ -4124,7 +4124,7 @@
       "level": 64
     },
     "base_action_seconds": 34,
-    "xp_per_action": 221,
+    "xp_per_action": 204,
     "output_per_action": 1
   },
   {
@@ -4268,7 +4268,7 @@
       "level": 71
     },
     "base_action_seconds": 36,
-    "xp_per_action": 267,
+    "xp_per_action": 235,
     "output_per_action": 1,
     "regions": [
       "Dragonspire",
@@ -4316,7 +4316,7 @@
       "level": 71
     },
     "base_action_seconds": 36,
-    "xp_per_action": 267,
+    "xp_per_action": 245,
     "output_per_action": 1
   },
   {
@@ -4336,7 +4336,7 @@
       "level": 71
     },
     "base_action_seconds": 36,
-    "xp_per_action": 267,
+    "xp_per_action": 253,
     "output_per_action": 1
   },
   {
@@ -4390,7 +4390,7 @@
       "level": 71
     },
     "base_action_seconds": 36,
-    "xp_per_action": 267,
+    "xp_per_action": 245,
     "output_per_action": 1
   },
   {
@@ -4534,7 +4534,7 @@
       "level": 78
     },
     "base_action_seconds": 37,
-    "xp_per_action": 320,
+    "xp_per_action": 282,
     "output_per_action": 1,
     "regions": [
       "Dragonspire",
@@ -4582,7 +4582,7 @@
       "level": 78
     },
     "base_action_seconds": 37,
-    "xp_per_action": 320,
+    "xp_per_action": 295,
     "output_per_action": 1
   },
   {
@@ -4602,7 +4602,7 @@
       "level": 78
     },
     "base_action_seconds": 37,
-    "xp_per_action": 320,
+    "xp_per_action": 304,
     "output_per_action": 1
   },
   {
@@ -4656,7 +4656,7 @@
       "level": 78
     },
     "base_action_seconds": 37,
-    "xp_per_action": 320,
+    "xp_per_action": 295,
     "output_per_action": 1
   },
   {
@@ -4800,7 +4800,7 @@
       "level": 86
     },
     "base_action_seconds": 39,
-    "xp_per_action": 384,
+    "xp_per_action": 338,
     "output_per_action": 1,
     "regions": [
       "Worldroot Crown"
@@ -4847,7 +4847,7 @@
       "level": 86
     },
     "base_action_seconds": 39,
-    "xp_per_action": 384,
+    "xp_per_action": 353,
     "output_per_action": 1
   },
   {
@@ -4867,7 +4867,7 @@
       "level": 86
     },
     "base_action_seconds": 39,
-    "xp_per_action": 384,
+    "xp_per_action": 365,
     "output_per_action": 1
   },
   {
@@ -4921,7 +4921,7 @@
       "level": 86
     },
     "base_action_seconds": 39,
-    "xp_per_action": 384,
+    "xp_per_action": 353,
     "output_per_action": 1
   },
   {
@@ -5065,7 +5065,7 @@
       "level": 95
     },
     "base_action_seconds": 40,
-    "xp_per_action": 460,
+    "xp_per_action": 405,
     "output_per_action": 1,
     "regions": [
       "Worldroot Crown",
@@ -5112,7 +5112,7 @@
       "level": 95
     },
     "base_action_seconds": 40,
-    "xp_per_action": 460,
+    "xp_per_action": 423,
     "output_per_action": 1
   },
   {
@@ -5132,7 +5132,7 @@
       "level": 95
     },
     "base_action_seconds": 40,
-    "xp_per_action": 460,
+    "xp_per_action": 437,
     "output_per_action": 1
   },
   {
@@ -5186,7 +5186,7 @@
       "level": 95
     },
     "base_action_seconds": 40,
-    "xp_per_action": 460,
+    "xp_per_action": 423,
     "output_per_action": 1
   },
   {

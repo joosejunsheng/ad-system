@@ -38,10 +38,21 @@ TIERS = len(LEVELS)
 assert len(ORE) == TIERS == 20 and len(REGIONS) * 2 == TIERS and len(CONSTELLATIONS) == TIERS + 2
 
 # Idle actions of tier i earn 2,880 XP/hour at tier 1 and 15% more per tier,
-# whatever the action length, so every idle skill levels at the same pace.
-def idle_action(i, base_seconds):
+# whatever the action length, times the skill's pace (decision 79). Pace 1.0
+# reaches 99 in about BASE_HOURS_TO_MAX hours on the fastest route; a skill
+# with pace 0.8 takes 1/0.8 as long. Production skills (cooking, alchemy,
+# crafting, enhancing) are faster, about 3,000 hours, because their inputs
+# must be gathered first. Whole-number XP per action rounds the tier-1 pace
+# by a few percent; from tier 2 on it is within about 2%.
+BASE_HOURS_TO_MAX = 4000
+CURVE_POWER = 2.0  # time for level L grows as L^2: slow late levels, quick early ones
+SKILL_PACE = {
+    'woodcutting': 1.00, 'fishing': 0.95, 'herbalism': 0.92, 'mining': 0.88,
+    'cooking': 1.35, 'alchemy': 1.32, 'crafting': 1.30, 'enhancing': 1.27, 'starweaving': 0.66,
+}
+def idle_action(i, base_seconds, skill=None):
     raw = base_seconds + 1.6 * i
-    return round(raw), round(2880 * 1.15 ** i * raw / 3600)
+    return round(raw), round(2880 * 1.15 ** i * raw / 3600 * SKILL_PACE.get(skill, 1.0))
 
 def gather_regions(family, i):
     """Ores and logs are found in their home region and one neighbour, so a
@@ -53,14 +64,14 @@ def gather_regions(family, i):
     return [REGIONS[home]] + ([REGIONS[neighbour]] if 0 <= neighbour < len(REGIONS) else [])
 
 def xp_curve():
-    """Cumulative XP per level. The time for each level (always gathering the
-    best unlocked tier) rises as level^1.5 and the fastest route to 99 is about
-    700 hours; XP per level is that time at the tier's XP/hour, rounded to three
-    significant figures and kept strictly increasing."""
-    rate = [xp * 3600 / seconds for seconds, xp in (idle_action(i, 10) for i in range(TIERS))]
+    """Cumulative XP per level. The time for each level (always using the best
+    unlocked tier at pace 1.0) rises as level^CURVE_POWER and the fastest route
+    to 99 is BASE_HOURS_TO_MAX hours; XP per level is that time at the tier's
+    XP/hour, rounded to three significant figures and kept strictly increasing."""
+    rate = [2880 * 1.15 ** i for i in range(TIERS)]  # pace 1.0, unrounded
     tier_at = lambda level: max(t for t in range(TIERS) if LEVELS[t] <= level)
-    weights = [level ** 1.5 for level in range(1, MAX_LEVEL)]
-    scale = 700 / sum(weights)
+    weights = [level ** CURVE_POWER for level in range(1, MAX_LEVEL)]
+    scale = BASE_HOURS_TO_MAX / sum(weights)
     def sig3(x):
         step = 10 ** max(0, len(str(int(x))) - 3)
         return int(round(x / step) * step)
@@ -87,8 +98,10 @@ skills = [{'id': x, 'name': x.title(), 'min_level': 1, 'max_level': MAX_LEVEL, '
 save('skills', skills)
 curve, curve_hours = xp_curve()
 save('xp_curve', {'status': 'proposed', 'shared_curve_independent_skill_xp': True, 'max_level': MAX_LEVEL, 'max_xp': curve[-1],
-    'formula': 'time per level grows as level^1.5; XP per level = that time x XP/hour of the best tier unlocked at the level, 3 significant figures',
-    'fastest_hours_to_max': round(curve_hours), 'levels': [{'level': level, 'cumulative_xp': xp} for level, xp in enumerate(curve, start=1)],
+    'formula': f'time per level grows as level^{CURVE_POWER:g}; XP per level = that time x XP/hour (pace 1.0) of the best tier unlocked at the level, 3 significant figures',
+    'fastest_hours_to_max': round(curve_hours),
+    'skill_pace': SKILL_PACE,
+    'fastest_hours_to_max_by_skill': {skill: round(curve_hours / pace) for skill, pace in SKILL_PACE.items()}, 'levels': [{'level': level, 'cumulative_xp': xp} for level, xp in enumerate(curve, start=1)],
     'at_max_xp': 'XP stops at max_xp; further XP is discarded. Reaching it marks the skill Mastered and grants the mastery buff.',
     'mastery': {'buff_id': 'mastery_placeholder', 'effect': None, 'status': 'placeholder'}})
 tiers = [{'tier': i+1, 'unlock_level': level, 'region': REGIONS[i//2], 'status': 'proposed'} for i, level in enumerate(LEVELS)]
@@ -122,7 +135,7 @@ for i, level in enumerate(LEVELS):
     for family, (name, skill, use) in families.items():
         row = {'id': rid(family,i), 'name': name, 'family': family, 'tier': t, 'required_skill': skill, 'required_level': level, 'region': REGIONS[i//2], 'use': use, 'trade_policy': 'free', 'status': 'proposed'}
         if family in ['ore','wood','herb','fish','fibre']:
-            seconds, xp = idle_action(i, 10)
+            seconds, xp = idle_action(i, 10, skill)
             row.update({'source': {'type': 'gather', 'skill': skill, 'level': level}, 'base_action_seconds': seconds, 'xp_per_action': xp, 'output_per_action': 1})
             if family in ['ore', 'wood']:
                 row['regions'] = gather_regions(family, i)
@@ -136,7 +149,7 @@ for i, level in enumerate(LEVELS):
                 'enhance_practice': [(rid('herb',i),2),(rid('ore',i),1)],
             }[family]
             method = 'idle_production' if family in ['food','potion'] else 'instant'
-            seconds, xp = idle_action(i, 15)
+            seconds, xp = idle_action(i, 15, skill)
             r = recipe(row['id'], skill, level, inputs, method, xp if method == 'idle_production' else 0)
             row['source'] = {'type': 'recipe', 'recipe_id': r}
             if method == 'idle_production': row['base_action_seconds'] = seconds
@@ -154,7 +167,7 @@ for i, level in enumerate(LEVELS):
 training = []
 for i, level in enumerate(LEVELS):
     for skill, family in [('crafting','craft_practice'),('enhancing','enhance_practice')]:
-        seconds, xp = idle_action(i, 20)
+        seconds, xp = idle_action(i, 20, skill)
         training.append({'id': f'train_{skill}_{i+1:02}', 'skill': skill, 'required_level': level, 'input_item': rid(family,i), 'input_quantity': 1, 'base_action_seconds': seconds, 'xp_per_action': xp, 'uses_primary_action_slot': True, 'status': 'proposed'})
 save('training', training)
 
@@ -172,7 +185,7 @@ for k, (name, target) in enumerate(zip(CONSTELLATIONS, TARGETS)):
     cycle = EFFECT_CYCLE[group]
     effect = cycle[(seen[target] + GATHER_OFFSET.get(target, 0)) % len(cycle)]
     seen[target] += 1
-    constellations.append({'id': f'const_{k+1:02}', 'name': name, 'tier': t+1, 'required_level': LEVELS[t], 'target_skill': target, 'effect': effect, 'per_rank_percent': round(1 + 0.08*k, 1), 'ranks': 5, 'cycles_per_rank': 120 + 40*t, 'base_action_seconds': idle_action(t, 30)[0], 'xp_per_action': idle_action(t, 30)[1], 'uses_primary_action_slot': True, 'bonus_permanent': True, 'status': 'proposed'})
+    constellations.append({'id': f'const_{k+1:02}', 'name': name, 'tier': t+1, 'required_level': LEVELS[t], 'target_skill': target, 'effect': effect, 'per_rank_percent': round(1 + 0.08*k, 1), 'ranks': 5, 'cycles_per_rank': 120 + 40*t, 'base_action_seconds': idle_action(t, 30, 'starweaving')[0], 'xp_per_action': idle_action(t, 30, 'starweaving')[1], 'uses_primary_action_slot': True, 'bonus_permanent': True, 'status': 'proposed'})
 save('constellations', {'status': 'proposed', 'bonus_cap_percent_per_skill_effect': BONUS_CAP_PERCENT, 'effects': {'yield': 'extra output per gathering cycle, carried fractionally so no randomness is involved', 'speed': 'shorter action cycle: seconds x (1 - bonus)', 'xp': 'more skill XP per cycle: XP x (1 + bonus)'}, 'rules': ['Bonuses apply only to idle training actions, never to instant crafting or enhancing rolls, item caps, attempts, or probabilities.', 'A running action keeps the bonuses it started with; new ranks apply from the next start.', 'Rank progress comes from completed study cycles of that constellation and is never lost.'], 'constellations': constellations})
 
 # Weapon stat lines (decision 68, docs/gameplay/WEAPON_STATS.md). Every
@@ -657,11 +670,11 @@ page('training','Crafting and enhancing training','Proposed balance. Each action
 page('constellations','Starweaving constellations','Proposed balance. Studying a constellation is an idle action in the one action slot. Each completed study cycle charts its stars; every rank adds a permanent bonus to the target skill. Total bonus per skill and effect is capped at '+str(BONUS_CAP_PERCENT)+'%. See ../../gameplay/STARWEAVING.md.', ['ID','Name','Starweaving level','Target skill','Effect','Per rank','Ranks','Cycles per rank','Seconds','XP'],[(c['id'],c['name'],c['required_level'],c['target_skill'],c['effect'],f"+{c['per_rank_percent']}%",c['ranks'],c['cycles_per_rank'],c['base_action_seconds'],c['xp_per_action']) for c in constellations])
 page('bosses','Legacy world bosses and hidden weapons',f'Superseded {TIERS}-boss proposal retained for history. The final supplied encounter contract is in ../encounters/README.md.', ['Boss ID','Name','Combat level','Region','Hidden weapon','Blueprints'],[(b['id'],b['name'],b['combat_level'],b['region'],names[b['hidden_drop']['item_id']],len(b['blueprint_pool'])) for b in bosses])
 page('boss_schedule','Legacy daily world boss spawn slots','Superseded 36-spawn proposal retained for history. The final supplied World Boss contract is in ../encounters/README.md.', ['Slot','UTC spawn','Day zero boss','Daily rotation formula'],[(s['slot'],s['spawn_utc'],s['day_zero_boss_id'],s['daily_boss_index_formula']) for s in schedule])
-index = f'# Content catalogue index\n\nGenerated economy tables are proposed and editable. Every individual skill has {MAX_LEVEL} levels on one shared XP curve (fastest route to {MAX_LEVEL}: about {round(curve_hours)} hours); there are {TIERS} item tiers, not {TIERS} skill levels. The final supplied monster and World Boss encounter contract is indexed below but kept in `catalogue/encounters/`.\n\n'
+index = f'# Content catalogue index\n\nGenerated economy tables are proposed and editable. Every individual skill has {MAX_LEVEL} levels on one shared XP curve (fastest route to {MAX_LEVEL}: about {min(curve_hours / pace for pace in SKILL_PACE.values()):,.0f}–{max(curve_hours / pace for pace in SKILL_PACE.values()):,.0f} hours, depending on the skill); there are {TIERS} item tiers, not {TIERS} skill levels. The final supplied monster and World Boss encounter contract is indexed below but kept in `catalogue/encounters/`.\n\n'
 index += table(['Family','Entries','Catalogue'],[(f,len([r for r in resources if r['family']==f]),f'[{f}](tables/{f}.md)') for f in sorted(set(r['family'] for r in resources))])
 index += '\n' + table(['Content','Count','Catalogue'], [('Craftable equipment',len(types)*TIERS,'[Equipment](tables/equipment.md)'),('Hidden boss weapons',TIERS,'[Equipment](tables/equipment.md)'),('Monster-exclusive target-farming gear',sum(1 for e in equipment if e['source']['type'] in {'monster_drop','zone_rank_drop'}),'[Equipment](tables/equipment.md)'),('Weapon stat-line tiers',len(weapon_tiers),'[Weapon stat lines](tables/weapon_stats.md)'),('Armour and accessory stat-line tiers',len(armour_tiers),'[Armour and amulet stat lines](tables/armour_stats.md)'),('Combat balance anchors',len(combat_balance_zones),'[Combat balance](tables/combat_balance.md)'),('All recipes',len(recipes),'[Recipes](tables/recipes.md)'),('Training actions',len(training),'[Training](tables/training.md)'),('Starweaving constellations',len(constellations),'[Constellations](tables/constellations.md)'),('Legacy proposed world bosses',len(bosses),'[Legacy bosses](tables/bosses.md)'),('Legacy daily boss spawns',36,'[Legacy schedule](tables/boss_schedule.md)'),('Final catalog monsters',216,'[Encounter catalogue](encounters/README.md)'),('Combat loot profiles',len(loot_tables)-1,'[Encounter catalogue](encounters/README.md#generated-combat-loot-and-active-first-region-scope)'),('Final World Bosses',4,'[World Boss system](encounters/WORLD_BOSS_SYSTEM.md)')])
 index += '\n## Per-skill milestones\n\n' + table(['Tier','Relevant skill level','Home region','Ores found here','Logs found here'], [(t['tier'],t['unlock_level'],t['region'],', '.join(r['name'] for r in resources if r['family']=='ore' and t['region'] in r['regions']),', '.join(r['name'] for r in resources if r['family']=='wood' and t['region'] in r['regions'])) for t in tiers])
 xp_rows = [(level, f'{xp:,}', f'{curve[level]-xp:,}' if level < MAX_LEVEL else 'max') for level, xp in enumerate(curve, start=1)]
-index += f'\n## XP curve\n\nShared by every skill and combat attribute. XP stops at {curve[-1]:,} (level {MAX_LEVEL}); reaching it marks the skill Mastered (buff to be designed). Every idle action earns 2,880 XP/hour at tier 1 and 15% more per tier.\n\n' + table(['Level','Total XP','XP to next'], xp_rows)
+index += f'\n## XP curve\n\nShared by every skill and combat attribute. XP stops at {curve[-1]:,} (level {MAX_LEVEL}); reaching it marks the skill Mastered (buff to be designed). At pace 1.0 an idle action earns 2,880 XP/hour at tier 1 and 15% more per tier; each skill has its own pace (decision 79), so the fastest route to 99 takes {min(curve_hours / pace for pace in SKILL_PACE.values()):,.0f}–{max(curve_hours / pace for pace in SKILL_PACE.values()):,.0f} hours depending on the skill.\n\n' + table(['Level','Total XP','XP to next'], xp_rows)
 (CATALOGUE/'INDEX.md').write_text(index)
 print(json.dumps({'resources':len(resources),'equipment':len(equipment),'recipes':len(recipes),'bosses':len(bosses),'spawns_per_day':len(schedule),'independent_skills':len(skills)}))

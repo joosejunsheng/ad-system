@@ -26,6 +26,7 @@ The JSON files are the runtime-oriented source for future Go content loading. Th
 - Normal monsters are solo-only. Elites and catalog bosses are solo-ready and optionally support parties of 2–6 using the catalog's party multipliers.
 - World Bosses are a separate public event with two starts per UTC day (`00:00` and `12:00`), not the former 36-spawn daily rotation.
 - World Boss contribution is server-verified damage to one fixed shared World HP bar. Personal scaling, World Integrity and Assault Power are not used by the final event model.
+- Since supply, `data/content/monsters.json` has changed in three ways that [MONSTER_CATALOG](MONSTER_CATALOG.md) does not show: Hearthmeadow bosses retuned (decision 76), Hearthmeadow normals at 40% attack (decision 77), and every monster's `base_xp` multiplied by 0.6, with Mossback and Bramblehorn resized (decision 79).
 - The supplied files are content canon, not proof that every zone, tier or reward is in the first external playtest. Activation remains an explicit release configuration decision.
 
 ## Generated combat loot and active first-region scope
