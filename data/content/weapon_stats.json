@@ -1,6 +1,6 @@
 {
   "status": "proposed",
-  "version": "weapon-lines-2026-12-15",
+  "version": "weapon-lines-2026-12-15-steep",
   "floor": 0.75,
   "bands": [
     {
@@ -268,74 +268,74 @@
       "offense_lines": 2,
       "base": {
         "sword": {
-          "min": 7,
-          "max": 9
+          "min": 13,
+          "max": 17
         },
         "axe": {
-          "min": 8,
-          "max": 11
+          "min": 15,
+          "max": 20
         },
         "dagger": {
-          "min": 6,
-          "max": 8
+          "min": 11,
+          "max": 15
         },
         "bow": {
-          "min": 7,
-          "max": 9
+          "min": 13,
+          "max": 17
         },
         "staff": {
-          "min": 7,
-          "max": 9
+          "min": 13,
+          "max": 17
         }
       },
       "attribute": {
-        "min": 2,
-        "max": 3
+        "min": 3,
+        "max": 4
       },
       "offense": {
         "flatAttack": {
-          "min": 3,
-          "max": 4
+          "min": 4,
+          "max": 6
         },
         "flatWeaponAttack": {
+          "min": 6,
+          "max": 8
+        },
+        "penetration": {
+          "min": 1.4,
+          "max": 1.8
+        },
+        "accuracy": {
           "min": 4,
           "max": 5
         },
-        "penetration": {
-          "min": 0.8,
-          "max": 1.1
-        },
-        "accuracy": {
-          "min": 2,
-          "max": 3
-        },
         "attackPercent": {
-          "min": 1.7,
-          "max": 2.2
+          "min": 2.2,
+          "max": 2.9
         },
         "damagePercent": {
-          "min": 1.7,
-          "max": 2.2
+          "min": 2.2,
+          "max": 2.9
         },
         "attackSpeed": {
-          "min": 0.8,
-          "max": 1.1
+          "min": 1.2,
+          "max": 1.6
         },
         "critChance": {
-          "min": 0.8,
-          "max": 1.1
+          "min": 1.1,
+          "max": 1.5
         },
         "critDamage": {
-          "min": 3.3,
-          "max": 4.4
+          "min": 4.8,
+          "max": 6.4
         },
         "lifesteal": {
-          "min": 0.4,
-          "max": 0.6
+          "min": 0.6,
+          "max": 0.8
         },
         "bossDamage": {
-          "min": 2.5,
-          "max": 3.3
+          "min": 3.4,
+          "max": 4.6
         }
       }
     },
@@ -346,74 +346,74 @@
       "offense_lines": 2,
       "base": {
         "sword": {
-          "min": 8,
-          "max": 11
+          "min": 18,
+          "max": 24
         },
         "axe": {
-          "min": 10,
-          "max": 13
+          "min": 20,
+          "max": 27
         },
         "dagger": {
-          "min": 8,
-          "max": 10
+          "min": 15,
+          "max": 20
         },
         "bow": {
-          "min": 8,
-          "max": 11
+          "min": 18,
+          "max": 24
         },
         "staff": {
-          "min": 8,
-          "max": 11
+          "min": 18,
+          "max": 24
         }
       },
       "attribute": {
-        "min": 3,
-        "max": 4
+        "min": 4,
+        "max": 5
       },
       "offense": {
         "flatAttack": {
-          "min": 3,
-          "max": 4
+          "min": 6,
+          "max": 8
         },
         "flatWeaponAttack": {
-          "min": 4,
-          "max": 5
+          "min": 8,
+          "max": 11
         },
         "penetration": {
-          "min": 1.0,
-          "max": 1.3
+          "min": 1.7,
+          "max": 2.2
         },
         "accuracy": {
-          "min": 3,
-          "max": 4
+          "min": 4,
+          "max": 6
         },
         "attackPercent": {
-          "min": 1.8,
-          "max": 2.4
+          "min": 2.5,
+          "max": 3.4
         },
         "damagePercent": {
-          "min": 1.8,
-          "max": 2.4
+          "min": 2.5,
+          "max": 3.4
         },
         "attackSpeed": {
-          "min": 0.9,
-          "max": 1.2
+          "min": 1.5,
+          "max": 2.0
         },
         "critChance": {
-          "min": 0.9,
-          "max": 1.2
+          "min": 1.4,
+          "max": 1.8
         },
         "critDamage": {
-          "min": 3.7,
-          "max": 4.9
+          "min": 5.8,
+          "max": 7.7
         },
         "lifesteal": {
-          "min": 0.4,
-          "max": 0.6
+          "min": 0.8,
+          "max": 1.0
         },
         "bossDamage": {
-          "min": 2.8,
-          "max": 3.7
+          "min": 4.2,
+          "max": 5.6
         }
       }
     },
@@ -424,74 +424,74 @@
       "offense_lines": 3,
       "base": {
         "sword": {
-          "min": 10,
-          "max": 13
+          "min": 22,
+          "max": 30
         },
         "axe": {
-          "min": 11,
-          "max": 15
+          "min": 26,
+          "max": 35
         },
         "dagger": {
-          "min": 8,
-          "max": 11
+          "min": 20,
+          "max": 26
         },
         "bow": {
-          "min": 10,
-          "max": 13
+          "min": 22,
+          "max": 30
         },
         "staff": {
-          "min": 10,
-          "max": 13
+          "min": 22,
+          "max": 30
         }
       },
       "attribute": {
-        "min": 3,
-        "max": 4
+        "min": 4,
+        "max": 6
       },
       "offense": {
         "flatAttack": {
-          "min": 4,
-          "max": 5
+          "min": 8,
+          "max": 10
         },
         "flatWeaponAttack": {
+          "min": 10,
+          "max": 13
+        },
+        "penetration": {
+          "min": 2.0,
+          "max": 2.7
+        },
+        "accuracy": {
           "min": 4,
           "max": 6
         },
-        "penetration": {
-          "min": 1.1,
-          "max": 1.5
-        },
-        "accuracy": {
-          "min": 3,
-          "max": 4
-        },
         "attackPercent": {
-          "min": 2.0,
-          "max": 2.6
+          "min": 2.8,
+          "max": 3.8
         },
         "damagePercent": {
-          "min": 2.0,
-          "max": 2.6
+          "min": 2.8,
+          "max": 3.8
         },
         "attackSpeed": {
-          "min": 1.0,
-          "max": 1.4
+          "min": 1.7,
+          "max": 2.3
         },
         "critChance": {
-          "min": 1.0,
-          "max": 1.3
+          "min": 1.5,
+          "max": 2.0
         },
         "critDamage": {
-          "min": 4.1,
-          "max": 5.5
+          "min": 6.7,
+          "max": 8.9
         },
         "lifesteal": {
-          "min": 0.5,
-          "max": 0.7
+          "min": 0.8,
+          "max": 1.1
         },
         "bossDamage": {
-          "min": 3.0,
-          "max": 4.0
+          "min": 4.8,
+          "max": 6.4
         }
       }
     },
@@ -502,74 +502,74 @@
       "offense_lines": 3,
       "base": {
         "sword": {
-          "min": 12,
-          "max": 16
+          "min": 28,
+          "max": 37
         },
         "axe": {
-          "min": 14,
-          "max": 18
+          "min": 32,
+          "max": 43
         },
         "dagger": {
-          "min": 10,
-          "max": 13
+          "min": 24,
+          "max": 32
         },
         "bow": {
-          "min": 12,
-          "max": 16
+          "min": 28,
+          "max": 37
         },
         "staff": {
-          "min": 12,
-          "max": 16
+          "min": 28,
+          "max": 37
         }
       },
       "attribute": {
-        "min": 3,
-        "max": 4
+        "min": 4,
+        "max": 6
       },
       "offense": {
         "flatAttack": {
-          "min": 4,
-          "max": 6
+          "min": 9,
+          "max": 12
         },
         "flatWeaponAttack": {
-          "min": 6,
-          "max": 8
+          "min": 12,
+          "max": 16
         },
         "penetration": {
-          "min": 1.3,
-          "max": 1.7
+          "min": 2.3,
+          "max": 3.1
         },
         "accuracy": {
-          "min": 3,
-          "max": 4
+          "min": 5,
+          "max": 7
         },
         "attackPercent": {
-          "min": 2.1,
-          "max": 2.8
+          "min": 3.2,
+          "max": 4.2
         },
         "damagePercent": {
-          "min": 2.1,
-          "max": 2.8
+          "min": 3.2,
+          "max": 4.2
         },
         "attackSpeed": {
-          "min": 1.1,
-          "max": 1.5
+          "min": 2.0,
+          "max": 2.6
         },
         "critChance": {
-          "min": 1.1,
-          "max": 1.5
+          "min": 1.7,
+          "max": 2.3
         },
         "critDamage": {
-          "min": 4.6,
-          "max": 6.1
+          "min": 7.6,
+          "max": 10.1
         },
         "lifesteal": {
-          "min": 0.6,
-          "max": 0.8
+          "min": 1.0,
+          "max": 1.3
         },
         "bossDamage": {
-          "min": 3.4,
-          "max": 4.5
+          "min": 5.4,
+          "max": 7.2
         }
       }
     },
@@ -580,74 +580,74 @@
       "offense_lines": 3,
       "base": {
         "sword": {
-          "min": 14,
-          "max": 19
+          "min": 34,
+          "max": 45
         },
         "axe": {
-          "min": 16,
-          "max": 21
+          "min": 39,
+          "max": 52
         },
         "dagger": {
-          "min": 12,
-          "max": 16
+          "min": 28,
+          "max": 38
         },
         "bow": {
-          "min": 14,
-          "max": 19
+          "min": 34,
+          "max": 45
         },
         "staff": {
-          "min": 14,
-          "max": 19
+          "min": 34,
+          "max": 45
         }
       },
       "attribute": {
-        "min": 4,
-        "max": 5
+        "min": 5,
+        "max": 7
       },
       "offense": {
         "flatAttack": {
-          "min": 5,
-          "max": 7
+          "min": 10,
+          "max": 14
         },
         "flatWeaponAttack": {
-          "min": 7,
-          "max": 9
+          "min": 14,
+          "max": 19
         },
         "penetration": {
-          "min": 1.4,
-          "max": 1.9
+          "min": 2.7,
+          "max": 3.6
         },
         "accuracy": {
-          "min": 4,
-          "max": 5
+          "min": 6,
+          "max": 8
         },
         "attackPercent": {
-          "min": 2.3,
-          "max": 3.1
+          "min": 3.4,
+          "max": 4.6
         },
         "damagePercent": {
-          "min": 2.3,
-          "max": 3.1
+          "min": 3.4,
+          "max": 4.6
         },
         "attackSpeed": {
-          "min": 1.3,
-          "max": 1.7
+          "min": 2.2,
+          "max": 2.9
         },
         "critChance": {
-          "min": 1.2,
-          "max": 1.6
+          "min": 1.9,
+          "max": 2.5
         },
         "critDamage": {
-          "min": 5.1,
-          "max": 6.8
+          "min": 8.4,
+          "max": 11.2
         },
         "lifesteal": {
-          "min": 0.7,
-          "max": 0.9
+          "min": 1.1,
+          "max": 1.5
         },
         "bossDamage": {
-          "min": 3.7,
-          "max": 4.9
+          "min": 5.9,
+          "max": 7.9
         }
       }
     },
@@ -658,74 +658,74 @@
       "offense_lines": 3,
       "base": {
         "sword": {
-          "min": 16,
-          "max": 22
+          "min": 40,
+          "max": 53
         },
         "axe": {
-          "min": 19,
-          "max": 25
+          "min": 46,
+          "max": 61
         },
         "dagger": {
-          "min": 14,
-          "max": 19
+          "min": 34,
+          "max": 45
         },
         "bow": {
-          "min": 16,
-          "max": 22
+          "min": 40,
+          "max": 53
         },
         "staff": {
-          "min": 16,
-          "max": 22
+          "min": 40,
+          "max": 53
         }
       },
       "attribute": {
-        "min": 4,
-        "max": 5
+        "min": 6,
+        "max": 8
       },
       "offense": {
         "flatAttack": {
-          "min": 6,
-          "max": 8
+          "min": 12,
+          "max": 16
         },
         "flatWeaponAttack": {
-          "min": 8,
-          "max": 10
+          "min": 16,
+          "max": 22
         },
         "penetration": {
-          "min": 1.7,
-          "max": 2.2
+          "min": 3.0,
+          "max": 4.0
         },
         "accuracy": {
-          "min": 4,
-          "max": 5
+          "min": 7,
+          "max": 9
         },
         "attackPercent": {
-          "min": 2.5,
-          "max": 3.3
+          "min": 3.7,
+          "max": 4.9
         },
         "damagePercent": {
-          "min": 2.5,
-          "max": 3.3
+          "min": 3.7,
+          "max": 4.9
         },
         "attackSpeed": {
-          "min": 1.4,
-          "max": 1.9
+          "min": 2.4,
+          "max": 3.2
         },
         "critChance": {
-          "min": 1.4,
-          "max": 1.8
+          "min": 2.0,
+          "max": 2.7
         },
         "critDamage": {
-          "min": 5.7,
-          "max": 7.6
+          "min": 9.3,
+          "max": 12.4
         },
         "lifesteal": {
-          "min": 0.8,
-          "max": 1.0
+          "min": 1.2,
+          "max": 1.6
         },
         "bossDamage": {
-          "min": 4.1,
-          "max": 5.5
+          "min": 6.5,
+          "max": 8.7
         }
       }
     },
@@ -736,74 +736,74 @@
       "offense_lines": 4,
       "base": {
         "sword": {
-          "min": 20,
-          "max": 26
+          "min": 46,
+          "max": 61
         },
         "axe": {
-          "min": 22,
-          "max": 30
+          "min": 53,
+          "max": 71
         },
         "dagger": {
-          "min": 16,
-          "max": 22
+          "min": 39,
+          "max": 52
         },
         "bow": {
-          "min": 20,
-          "max": 26
+          "min": 46,
+          "max": 61
         },
         "staff": {
-          "min": 20,
-          "max": 26
+          "min": 46,
+          "max": 61
         }
       },
       "attribute": {
-        "min": 4,
-        "max": 6
+        "min": 6,
+        "max": 8
       },
       "offense": {
         "flatAttack": {
+          "min": 14,
+          "max": 18
+        },
+        "flatWeaponAttack": {
+          "min": 19,
+          "max": 25
+        },
+        "penetration": {
+          "min": 3.4,
+          "max": 4.5
+        },
+        "accuracy": {
           "min": 7,
           "max": 9
         },
-        "flatWeaponAttack": {
-          "min": 9,
-          "max": 12
-        },
-        "penetration": {
-          "min": 1.9,
-          "max": 2.5
-        },
-        "accuracy": {
-          "min": 4,
-          "max": 6
-        },
         "attackPercent": {
-          "min": 2.7,
-          "max": 3.6
+          "min": 4.0,
+          "max": 5.3
         },
         "damagePercent": {
-          "min": 2.7,
-          "max": 3.6
+          "min": 4.0,
+          "max": 5.3
         },
         "attackSpeed": {
-          "min": 1.7,
-          "max": 2.2
+          "min": 2.6,
+          "max": 3.5
         },
         "critChance": {
-          "min": 1.4,
-          "max": 1.9
+          "min": 2.2,
+          "max": 3.0
         },
         "critDamage": {
-          "min": 6.3,
-          "max": 8.4
+          "min": 10.2,
+          "max": 13.6
         },
         "lifesteal": {
-          "min": 0.8,
-          "max": 1.1
+          "min": 1.4,
+          "max": 1.8
         },
         "bossDamage": {
-          "min": 4.5,
-          "max": 6.0
+          "min": 7.1,
+          "max": 9.5
         }
       }
     },
@@ -814,74 +814,74 @@
       "offense_lines": 4,
       "base": {
         "sword": {
-          "min": 23,
-          "max": 31
+          "min": 53,
+          "max": 71
         },
         "axe": {
-          "min": 27,
-          "max": 36
+          "min": 61,
+          "max": 81
         },
         "dagger": {
-          "min": 20,
-          "max": 26
+          "min": 45,
+          "max": 60
         },
         "bow": {
-          "min": 23,
-          "max": 31
+          "min": 53,
+          "max": 71
         },
         "staff": {
-          "min": 23,
-          "max": 31
+          "min": 53,
+          "max": 71
         }
       },
       "attribute": {
-        "min": 4,
-        "max": 6
+        "min": 7,
+        "max": 9
       },
       "offense": {
         "flatAttack": {
-          "min": 8,
-          "max": 11
+          "min": 16,
+          "max": 21
         },
         "flatWeaponAttack": {
-          "min": 10,
-          "max": 14
+          "min": 21,
+          "max": 28
         },
         "penetration": {
-          "min": 2.1,
-          "max": 2.8
+          "min": 3.8,
+          "max": 5.0
         },
         "accuracy": {
-          "min": 5,
-          "max": 7
+          "min": 8,
+          "max": 10
         },
         "attackPercent": {
-          "min": 2.9,
-          "max": 3.9
+          "min": 4.3,
+          "max": 5.7
         },
         "damagePercent": {
+          "min": 4.3,
+          "max": 5.7
+        },
+        "attackSpeed": {
           "min": 2.9,
           "max": 3.9
         },
-        "attackSpeed": {
-          "min": 1.8,
-          "max": 2.4
-        },
         "critChance": {
-          "min": 1.6,
-          "max": 2.1
+          "min": 2.4,
+          "max": 3.2
         },
         "critDamage": {
-          "min": 7.0,
-          "max": 9.3
+          "min": 11.1,
+          "max": 14.8
         },
         "lifesteal": {
-          "min": 0.9,
-          "max": 1.2
+          "min": 1.4,
+          "max": 1.9
         },
         "bossDamage": {
-          "min": 5.0,
-          "max": 6.7
+          "min": 7.7,
+          "max": 10.3
         }
       }
     },
@@ -892,258 +892,24 @@
       "offense_lines": 4,
       "base": {
         "sword": {
-          "min": 28,
-          "max": 37
+          "min": 61,
+          "max": 81
         },
         "axe": {
-          "min": 32,
-          "max": 42
+          "min": 70,
+          "max": 93
         },
         "dagger": {
-          "min": 23,
-          "max": 31
-        },
-        "bow": {
-          "min": 28,
-          "max": 37
-        },
-        "staff": {
-          "min": 28,
-          "max": 37
-        }
-      },
-      "attribute": {
-        "min": 5,
-        "max": 7
-      },
-      "offense": {
-        "flatAttack": {
-          "min": 9,
-          "max": 12
-        },
-        "flatWeaponAttack": {
-          "min": 13,
-          "max": 17
-        },
-        "penetration": {
-          "min": 2.4,
-          "max": 3.2
-        },
-        "accuracy": {
-          "min": 5,
-          "max": 7
-        },
-        "attackPercent": {
-          "min": 3.2,
-          "max": 4.3
-        },
-        "damagePercent": {
-          "min": 3.2,
-          "max": 4.3
-        },
-        "attackSpeed": {
-          "min": 2.0,
-          "max": 2.7
-        },
-        "critChance": {
-          "min": 1.7,
-          "max": 2.3
-        },
-        "critDamage": {
-          "min": 7.8,
-          "max": 10.4
-        },
-        "lifesteal": {
-          "min": 1.0,
-          "max": 1.3
-        },
-        "bossDamage": {
-          "min": 5.6,
-          "max": 7.4
-        }
-      }
-    },
-    {
-      "tier": 11,
-      "level": 37,
-      "attribute_lines": 1,
-      "offense_lines": 4,
-      "base": {
-        "sword": {
-          "min": 33,
-          "max": 44
-        },
-        "axe": {
-          "min": 38,
-          "max": 50
-        },
-        "dagger": {
-          "min": 28,
-          "max": 37
-        },
-        "bow": {
-          "min": 33,
-          "max": 44
-        },
-        "staff": {
-          "min": 33,
-          "max": 44
-        }
-      },
-      "attribute": {
-        "min": 5,
-        "max": 7
-      },
-      "offense": {
-        "flatAttack": {
-          "min": 11,
-          "max": 15
-        },
-        "flatWeaponAttack": {
-          "min": 14,
-          "max": 19
-        },
-        "penetration": {
-          "min": 2.8,
-          "max": 3.7
-        },
-        "accuracy": {
-          "min": 6,
-          "max": 8
-        },
-        "attackPercent": {
-          "min": 3.5,
-          "max": 4.7
-        },
-        "damagePercent": {
-          "min": 3.5,
-          "max": 4.7
-        },
-        "attackSpeed": {
-          "min": 2.2,
-          "max": 3.0
-        },
-        "critChance": {
-          "min": 2.0,
-          "max": 2.6
-        },
-        "critDamage": {
-          "min": 8.7,
-          "max": 11.6
-        },
-        "lifesteal": {
-          "min": 1.1,
-          "max": 1.5
-        },
-        "bossDamage": {
-          "min": 6.1,
-          "max": 8.1
-        }
-      }
-    },
-    {
-      "tier": 12,
-      "level": 42,
-      "attribute_lines": 2,
-      "offense_lines": 4,
-      "base": {
-        "sword": {
-          "min": 39,
-          "max": 52
-        },
-        "axe": {
-          "min": 44,
-          "max": 59
-        },
-        "dagger": {
-          "min": 33,
-          "max": 44
-        },
-        "bow": {
-          "min": 39,
-          "max": 52
-        },
-        "staff": {
-          "min": 39,
-          "max": 52
-        }
-      },
-      "attribute": {
-        "min": 6,
-        "max": 8
-      },
-      "offense": {
-        "flatAttack": {
-          "min": 13,
-          "max": 17
-        },
-        "flatWeaponAttack": {
-          "min": 17,
-          "max": 23
-        },
-        "penetration": {
-          "min": 3.2,
-          "max": 4.2
-        },
-        "accuracy": {
-          "min": 7,
-          "max": 9
-        },
-        "attackPercent": {
-          "min": 3.8,
-          "max": 5.1
-        },
-        "damagePercent": {
-          "min": 3.8,
-          "max": 5.1
-        },
-        "attackSpeed": {
-          "min": 2.5,
-          "max": 3.3
-        },
-        "critChance": {
-          "min": 2.1,
-          "max": 2.8
-        },
-        "critDamage": {
-          "min": 9.6,
-          "max": 12.8
-        },
-        "lifesteal": {
-          "min": 1.3,
-          "max": 1.7
-        },
-        "bossDamage": {
-          "min": 6.8,
-          "max": 9.0
-        }
-      }
-    },
-    {
-      "tier": 13,
-      "level": 47,
-      "attribute_lines": 2,
-      "offense_lines": 4,
-      "base": {
-        "sword": {
-          "min": 46,
-          "max": 61
-        },
-        "axe": {
           "min": 52,
-          "max": 70
-        },
-        "dagger": {
-          "min": 39,
-          "max": 52
+          "max": 69
         },
         "bow": {
-          "min": 46,
-          "max": 61
+          "min": 61,
+          "max": 81
         },
         "staff": {
-          "min": 46,
-          "max": 61
+          "min": 61,
+          "max": 81
         }
       },
       "attribute": {
@@ -1152,86 +918,8 @@
       },
       "offense": {
         "flatAttack": {
-          "min": 15,
-          "max": 20
-        },
-        "flatWeaponAttack": {
-          "min": 20,
-          "max": 27
-        },
-        "penetration": {
-          "min": 3.6,
-          "max": 4.8
-        },
-        "accuracy": {
-          "min": 8,
-          "max": 10
-        },
-        "attackPercent": {
-          "min": 4.1,
-          "max": 5.5
-        },
-        "damagePercent": {
-          "min": 4.1,
-          "max": 5.5
-        },
-        "attackSpeed": {
-          "min": 2.8,
-          "max": 3.7
-        },
-        "critChance": {
-          "min": 2.3,
-          "max": 3.1
-        },
-        "critDamage": {
-          "min": 10.7,
-          "max": 14.3
-        },
-        "lifesteal": {
-          "min": 1.4,
-          "max": 1.9
-        },
-        "bossDamage": {
-          "min": 7.4,
-          "max": 9.9
-        }
-      }
-    },
-    {
-      "tier": 14,
-      "level": 52,
-      "attribute_lines": 2,
-      "offense_lines": 4,
-      "base": {
-        "sword": {
-          "min": 54,
-          "max": 72
-        },
-        "axe": {
-          "min": 62,
-          "max": 83
-        },
-        "dagger": {
-          "min": 46,
-          "max": 62
-        },
-        "bow": {
-          "min": 54,
-          "max": 72
-        },
-        "staff": {
-          "min": 54,
-          "max": 72
-        }
-      },
-      "attribute": {
-        "min": 7,
-        "max": 9
-      },
-      "offense": {
-        "flatAttack": {
-          "min": 17,
-          "max": 23
+          "min": 18,
+          "max": 24
         },
         "flatWeaponAttack": {
           "min": 23,
@@ -1246,60 +934,60 @@
           "max": 11
         },
         "attackPercent": {
-          "min": 4.5,
-          "max": 6.0
+          "min": 4.6,
+          "max": 6.1
         },
         "damagePercent": {
-          "min": 4.5,
-          "max": 6.0
+          "min": 4.6,
+          "max": 6.1
         },
         "attackSpeed": {
-          "min": 3.1,
-          "max": 4.1
+          "min": 3.2,
+          "max": 4.2
         },
         "critChance": {
           "min": 2.5,
           "max": 3.4
         },
         "critDamage": {
-          "min": 11.9,
-          "max": 15.9
+          "min": 12.0,
+          "max": 16.0
         },
         "lifesteal": {
           "min": 1.6,
           "max": 2.1
         },
         "bossDamage": {
-          "min": 8.2,
-          "max": 11.0
+          "min": 8.3,
+          "max": 11.1
         }
       }
     },
     {
-      "tier": 15,
-      "level": 58,
-      "attribute_lines": 2,
+      "tier": 11,
+      "level": 37,
+      "attribute_lines": 1,
       "offense_lines": 4,
       "base": {
         "sword": {
-          "min": 64,
-          "max": 86
+          "min": 68,
+          "max": 91
         },
         "axe": {
-          "min": 74,
-          "max": 99
+          "min": 79,
+          "max": 105
         },
         "dagger": {
-          "min": 55,
-          "max": 73
+          "min": 58,
+          "max": 78
         },
         "bow": {
-          "min": 64,
-          "max": 86
+          "min": 68,
+          "max": 91
         },
         "staff": {
-          "min": 64,
-          "max": 86
+          "min": 68,
+          "max": 91
         }
       },
       "attribute": {
@@ -1309,75 +997,153 @@
       "offense": {
         "flatAttack": {
           "min": 20,
-          "max": 27
+          "max": 26
         },
         "flatWeaponAttack": {
-          "min": 27,
-          "max": 36
+          "min": 26,
+          "max": 35
         },
         "penetration": {
-          "min": 4.7,
-          "max": 6.2
+          "min": 4.6,
+          "max": 6.1
         },
         "accuracy": {
           "min": 9,
           "max": 12
         },
         "attackPercent": {
-          "min": 4.9,
-          "max": 6.5
+          "min": 4.8,
+          "max": 6.4
         },
         "damagePercent": {
-          "min": 4.9,
-          "max": 6.5
+          "min": 4.8,
+          "max": 6.4
         },
         "attackSpeed": {
           "min": 3.4,
-          "max": 4.6
+          "max": 4.5
         },
         "critChance": {
           "min": 2.8,
           "max": 3.7
         },
         "critDamage": {
-          "min": 13.3,
-          "max": 17.7
+          "min": 13.0,
+          "max": 17.3
         },
         "lifesteal": {
           "min": 1.7,
           "max": 2.3
         },
         "bossDamage": {
-          "min": 9.1,
-          "max": 12.1
+          "min": 8.9,
+          "max": 11.9
         }
       }
     },
     {
-      "tier": 16,
-      "level": 64,
+      "tier": 12,
+      "level": 42,
       "attribute_lines": 2,
-      "offense_lines": 5,
+      "offense_lines": 4,
       "base": {
         "sword": {
-          "min": 76,
-          "max": 102
+          "min": 77,
+          "max": 103
         },
         "axe": {
           "min": 88,
-          "max": 117
+          "max": 118
         },
         "dagger": {
-          "min": 64,
-          "max": 86
+          "min": 66,
+          "max": 88
         },
         "bow": {
-          "min": 76,
-          "max": 102
+          "min": 77,
+          "max": 103
         },
         "staff": {
-          "min": 76,
-          "max": 102
+          "min": 77,
+          "max": 103
+        }
+      },
+      "attribute": {
+        "min": 8,
+        "max": 11
+      },
+      "offense": {
+        "flatAttack": {
+          "min": 22,
+          "max": 29
+        },
+        "flatWeaponAttack": {
+          "min": 29,
+          "max": 39
+        },
+        "penetration": {
+          "min": 4.9,
+          "max": 6.6
+        },
+        "accuracy": {
+          "min": 10,
+          "max": 13
+        },
+        "attackPercent": {
+          "min": 5.1,
+          "max": 6.8
+        },
+        "damagePercent": {
+          "min": 5.1,
+          "max": 6.8
+        },
+        "attackSpeed": {
+          "min": 3.7,
+          "max": 4.9
+        },
+        "critChance": {
+          "min": 2.9,
+          "max": 3.9
+        },
+        "critDamage": {
+          "min": 13.9,
+          "max": 18.5
+        },
+        "lifesteal": {
+          "min": 1.8,
+          "max": 2.4
+        },
+        "bossDamage": {
+          "min": 9.5,
+          "max": 12.7
+        }
+      }
+    },
+    {
+      "tier": 13,
+      "level": 47,
+      "attribute_lines": 2,
+      "offense_lines": 4,
+      "base": {
+        "sword": {
+          "min": 86,
+          "max": 115
+        },
+        "axe": {
+          "min": 100,
+          "max": 133
+        },
+        "dagger": {
+          "min": 74,
+          "max": 98
+        },
+        "bow": {
+          "min": 86,
+          "max": 115
+        },
+        "staff": {
+          "min": 86,
+          "max": 115
         }
       },
       "attribute": {
@@ -1394,32 +1160,32 @@
           "max": 43
         },
         "penetration": {
-          "min": 5.3,
-          "max": 7.1
+          "min": 5.4,
+          "max": 7.2
         },
         "accuracy": {
           "min": 10,
-          "max": 13
+          "max": 14
         },
         "attackPercent": {
-          "min": 5.3,
-          "max": 7.1
+          "min": 5.4,
+          "max": 7.2
         },
         "damagePercent": {
-          "min": 5.3,
-          "max": 7.1
+          "min": 5.4,
+          "max": 7.2
         },
         "attackSpeed": {
           "min": 3.9,
           "max": 5.2
         },
         "critChance": {
-          "min": 3.1,
-          "max": 4.1
+          "min": 3.2,
+          "max": 4.2
         },
         "critDamage": {
-          "min": 14.7,
-          "max": 19.6
+          "min": 14.9,
+          "max": 19.8
         },
         "lifesteal": {
           "min": 2.0,
@@ -1427,35 +1193,35 @@
         },
         "bossDamage": {
           "min": 10.1,
-          "max": 13.4
+          "max": 13.5
         }
       }
     },
     {
-      "tier": 17,
-      "level": 71,
+      "tier": 14,
+      "level": 52,
       "attribute_lines": 2,
-      "offense_lines": 5,
+      "offense_lines": 4,
       "base": {
         "sword": {
-          "min": 90,
-          "max": 120
+          "min": 97,
+          "max": 129
         },
         "axe": {
-          "min": 104,
-          "max": 138
+          "min": 111,
+          "max": 148
         },
         "dagger": {
-          "min": 76,
-          "max": 102
+          "min": 82,
+          "max": 109
         },
         "bow": {
-          "min": 90,
-          "max": 120
+          "min": 97,
+          "max": 129
         },
         "staff": {
-          "min": 90,
-          "max": 120
+          "min": 97,
+          "max": 129
         }
       },
       "attribute": {
@@ -1464,56 +1230,56 @@
       },
       "offense": {
         "flatAttack": {
-          "min": 28,
-          "max": 37
+          "min": 27,
+          "max": 36
         },
         "flatWeaponAttack": {
-          "min": 38,
-          "max": 50
+          "min": 36,
+          "max": 48
         },
         "penetration": {
-          "min": 6.1,
-          "max": 8.1
+          "min": 5.8,
+          "max": 7.8
         },
         "accuracy": {
-          "min": 11,
-          "max": 15
+          "min": 10,
+          "max": 14
         },
         "attackPercent": {
-          "min": 5.8,
-          "max": 7.8
+          "min": 5.7,
+          "max": 7.6
         },
         "damagePercent": {
-          "min": 5.8,
-          "max": 7.8
+          "min": 5.7,
+          "max": 7.6
         },
         "attackSpeed": {
-          "min": 4.3,
-          "max": 5.8
+          "min": 4.2,
+          "max": 5.6
         },
         "critChance": {
-          "min": 3.4,
-          "max": 4.5
+          "min": 3.3,
+          "max": 4.4
         },
         "critDamage": {
-          "min": 16.4,
-          "max": 21.8
+          "min": 15.9,
+          "max": 21.2
         },
         "lifesteal": {
-          "min": 2.2,
-          "max": 2.9
+          "min": 2.1,
+          "max": 2.8
         },
         "bossDamage": {
-          "min": 11.1,
-          "max": 14.8
+          "min": 10.8,
+          "max": 14.4
         }
       }
     },
     {
-      "tier": 18,
-      "level": 78,
+      "tier": 15,
+      "level": 58,
       "attribute_lines": 2,
-      "offense_lines": 5,
+      "offense_lines": 4,
       "base": {
         "sword": {
           "min": 107,
@@ -1524,8 +1290,8 @@
           "max": 164
         },
         "dagger": {
-          "min": 91,
-          "max": 121
+          "min": 92,
+          "max": 122
         },
         "bow": {
           "min": 107,
@@ -1542,16 +1308,94 @@
       },
       "offense": {
         "flatAttack": {
-          "min": 33,
-          "max": 44
+          "min": 29,
+          "max": 39
         },
         "flatWeaponAttack": {
-          "min": 44,
-          "max": 58
+          "min": 39,
+          "max": 52
         },
         "penetration": {
-          "min": 6.9,
-          "max": 9.2
+          "min": 6.3,
+          "max": 8.4
+        },
+        "accuracy": {
+          "min": 11,
+          "max": 15
+        },
+        "attackPercent": {
+          "min": 6.0,
+          "max": 8.0
+        },
+        "damagePercent": {
+          "min": 6.0,
+          "max": 8.0
+        },
+        "attackSpeed": {
+          "min": 4.5,
+          "max": 6.0
+        },
+        "critChance": {
+          "min": 3.5,
+          "max": 4.7
+        },
+        "critDamage": {
+          "min": 17.0,
+          "max": 22.6
+        },
+        "lifesteal": {
+          "min": 2.2,
+          "max": 3.0
+        },
+        "bossDamage": {
+          "min": 11.5,
+          "max": 15.3
+        }
+      }
+    },
+    {
+      "tier": 16,
+      "level": 64,
+      "attribute_lines": 2,
+      "offense_lines": 5,
+      "base": {
+        "sword": {
+          "min": 118,
+          "max": 158
+        },
+        "axe": {
+          "min": 136,
+          "max": 182
+        },
+        "dagger": {
+          "min": 100,
+          "max": 134
+        },
+        "bow": {
+          "min": 118,
+          "max": 158
+        },
+        "staff": {
+          "min": 118,
+          "max": 158
+        }
+      },
+      "attribute": {
+        "min": 10,
+        "max": 13
+      },
+      "offense": {
+        "flatAttack": {
+          "min": 32,
+          "max": 43
+        },
+        "flatWeaponAttack": {
+          "min": 43,
+          "max": 57
+        },
+        "penetration": {
+          "min": 6.8,
+          "max": 9.1
         },
         "accuracy": {
           "min": 12,
@@ -1566,52 +1410,130 @@
           "max": 8.4
         },
         "attackSpeed": {
-          "min": 4.8,
-          "max": 6.4
+          "min": 4.7,
+          "max": 6.3
         },
         "critChance": {
-          "min": 3.8,
-          "max": 5.0
+          "min": 3.7,
+          "max": 4.9
         },
         "critDamage": {
-          "min": 18.2,
-          "max": 24.3
+          "min": 18.0,
+          "max": 24.0
         },
         "lifesteal": {
           "min": 2.4,
           "max": 3.2
         },
         "bossDamage": {
-          "min": 12.3,
-          "max": 16.4
+          "min": 12.1,
+          "max": 16.2
         }
       }
     },
     {
-      "tier": 19,
-      "level": 86,
+      "tier": 17,
+      "level": 71,
       "attribute_lines": 2,
       "offense_lines": 5,
       "base": {
         "sword": {
-          "min": 127,
-          "max": 169
+          "min": 130,
+          "max": 174
         },
         "axe": {
-          "min": 146,
-          "max": 194
+          "min": 151,
+          "max": 201
         },
         "dagger": {
-          "min": 108,
-          "max": 144
+          "min": 111,
+          "max": 148
         },
         "bow": {
-          "min": 127,
-          "max": 169
+          "min": 130,
+          "max": 174
         },
         "staff": {
-          "min": 127,
-          "max": 169
+          "min": 130,
+          "max": 174
+        }
+      },
+      "attribute": {
+        "min": 10,
+        "max": 14
+      },
+      "offense": {
+        "flatAttack": {
+          "min": 35,
+          "max": 47
+        },
+        "flatWeaponAttack": {
+          "min": 47,
+          "max": 63
+        },
+        "penetration": {
+          "min": 7.4,
+          "max": 9.8
+        },
+        "accuracy": {
+          "min": 13,
+          "max": 17
+        },
+        "attackPercent": {
+          "min": 6.6,
+          "max": 8.8
+        },
+        "damagePercent": {
+          "min": 6.6,
+          "max": 8.8
+        },
+        "attackSpeed": {
+          "min": 5.0,
+          "max": 6.7
+        },
+        "critChance": {
+          "min": 3.9,
+          "max": 5.2
+        },
+        "critDamage": {
+          "min": 19.0,
+          "max": 25.4
+        },
+        "lifesteal": {
+          "min": 2.5,
+          "max": 3.4
+        },
+        "bossDamage": {
+          "min": 12.8,
+          "max": 17.1
+        }
+      }
+    },
+    {
+      "tier": 18,
+      "level": 78,
+      "attribute_lines": 2,
+      "offense_lines": 5,
+      "base": {
+        "sword": {
+          "min": 144,
+          "max": 192
+        },
+        "axe": {
+          "min": 166,
+          "max": 221
+        },
+        "dagger": {
+          "min": 122,
+          "max": 163
+        },
+        "bow": {
+          "min": 144,
+          "max": 192
+        },
+        "staff": {
+          "min": 144,
+          "max": 192
         }
       },
       "attribute": {
@@ -1644,24 +1566,102 @@
           "max": 9.2
         },
         "attackSpeed": {
-          "min": 5.4,
-          "max": 7.2
+          "min": 5.3,
+          "max": 7.1
         },
         "critChance": {
           "min": 4.1,
-          "max": 5.5
+          "max": 5.4
         },
         "critDamage": {
           "min": 20.2,
-          "max": 27.0
+          "max": 26.9
         },
         "lifesteal": {
           "min": 2.7,
           "max": 3.6
         },
         "bossDamage": {
-          "min": 13.6,
-          "max": 18.1
+          "min": 13.5,
+          "max": 18.0
+        }
+      }
+    },
+    {
+      "tier": 19,
+      "level": 86,
+      "attribute_lines": 2,
+      "offense_lines": 5,
+      "base": {
+        "sword": {
+          "min": 158,
+          "max": 210
+        },
+        "axe": {
+          "min": 182,
+          "max": 242
+        },
+        "dagger": {
+          "min": 134,
+          "max": 179
+        },
+        "bow": {
+          "min": 158,
+          "max": 210
+        },
+        "staff": {
+          "min": 158,
+          "max": 210
+        }
+      },
+      "attribute": {
+        "min": 11,
+        "max": 15
+      },
+      "offense": {
+        "flatAttack": {
+          "min": 41,
+          "max": 55
+        },
+        "flatWeaponAttack": {
+          "min": 56,
+          "max": 74
+        },
+        "penetration": {
+          "min": 8.4,
+          "max": 11.2
+        },
+        "accuracy": {
+          "min": 14,
+          "max": 19
+        },
+        "attackPercent": {
+          "min": 7.2,
+          "max": 9.6
+        },
+        "damagePercent": {
+          "min": 7.2,
+          "max": 9.6
+        },
+        "attackSpeed": {
+          "min": 5.7,
+          "max": 7.6
+        },
+        "critChance": {
+          "min": 4.3,
+          "max": 5.7
+        },
+        "critDamage": {
+          "min": 21.3,
+          "max": 28.4
+        },
+        "lifesteal": {
+          "min": 2.8,
+          "max": 3.8
+        },
+        "bossDamage": {
+          "min": 14.2,
+          "max": 19.0
         }
       }
     },
@@ -1672,24 +1672,24 @@
       "offense_lines": 6,
       "base": {
         "sword": {
-          "min": 150,
-          "max": 200
-        },
-        "axe": {
           "min": 172,
           "max": 230
         },
+        "axe": {
+          "min": 198,
+          "max": 264
+        },
         "dagger": {
-          "min": 128,
-          "max": 170
+          "min": 147,
+          "max": 196
         },
         "bow": {
-          "min": 150,
-          "max": 200
+          "min": 172,
+          "max": 230
         },
         "staff": {
-          "min": 150,
-          "max": 200
+          "min": 172,
+          "max": 230
         }
       },
       "attribute": {

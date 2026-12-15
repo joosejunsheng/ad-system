@@ -161,6 +161,8 @@ A weapon's `equipment_instances.rolled_stats` is a version-2 roll (decision 68):
 
 Armour and amulets (decision 69) store a version-2 roll `{"version":2,"rules","slot","tier","base","attributes":[...],"defense":[...],"offense":[...]}`; only amulets have `offense`. Their `gear` view has the same shape with `slot` set, and lines of kind `base`, `attribute`, `defense` and (amulets) `offense`. The profile gains a `healingReceived` utility stat, which scales Combat's automatic heals.
 
+Every `gear` view also has `requiredLevel` and `requiredAttribute` (decision 74): the level needed to equip the item and what it is checked against, `strength`, `agility`, `dexterity` or `intelligence` for a weapon (the attribute its type trains) or `highest` for any other item. `tier` is the item's own rolled tier: a template with `tier_weights` rolls its tier when the item is made, the higher tier rarer, and the roll's ranges and line counts follow that tier.
+
 ### Character and battle routes
 
 All need PostgreSQL and `Authorization: Bearer <token>`. Errors use the same `{"error":{"code","message"}}` shape.
@@ -170,8 +172,8 @@ All need PostgreSQL and `Authorization: Bearer <token>`. Errors use the same `{"
 | `POST` | `/v1/api/character/create` | `{"name","visageId"}` | The character, as in `info`. One character per account; all seven attributes start at level 1 with 0 XP. |
 | `GET` | `/v1/api/character/info` | — | `{"character", "attributes":[{"attribute","level","xp","levelXp","nextLevelXp"}], "stats", "combatVersion"}`. `stats` is derived from attribute levels only (no gear yet). |
 | `POST` | `/v1/api/character/profile` | Compatibility `{"weapon","relic"}` fields are ignored | The combat profile from the server-owned equipped loadout (below). |
-| `GET` | `/v1/api/character/equipment` | — | Owned equipment instances and their equipped slots. Each rolled instance carries `gear` (see below); before decision 69 this field was named `weapon`. |
-| `POST` | `/v1/api/character/equipment/equip` | `{"slotId","equipmentInstanceId"}` | Equips an owned item in its own slot: `weapon`, `shield`, `helm`, `chest`, `legs`, `boots` or `amulet`. An item in the wrong slot is rejected with `invalid_param`. Every equipped item's rolled lines feed the combat profile. Refused while Combat is running. |
+| `GET` | `/v1/api/character/equipment` | — | Owned equipment instances and their equipped slots. Each rolled instance carries `gear` (see below); before decision 69 this field was named `weapon`. `combatLevels` gives the character's Strength, Agility, Dexterity and Intelligence levels, which equipment requirements check (decision 74). |
+| `POST` | `/v1/api/character/equipment/equip` | `{"slotId","equipmentInstanceId"}` | Equips an owned item in its own slot: `weapon`, `shield`, `helm`, `chest`, `legs`, `boots` or `amulet`. An item in the wrong slot is rejected with `invalid_param`. An item above the character's level is rejected with `equipment_level_too_low` (409): a weapon checks the attribute its type trains, any other item the highest of the four combat attributes (decision 74). Every equipped item's rolled lines feed the combat profile. Refused while Combat is running. |
 | `POST` | `/v1/api/character/equipment/unequip` | `{"slotId"}` | Unequips the item in any of the seven slots. Refused while Combat is running. |
 | `GET` | `/v1/api/character/food-loadout` | — | The explicit equipped healing food and auto-heal threshold, or an empty loadout. |
 | `PUT` | `/v1/api/character/food-loadout` | `{"foodItemId","autoHealThresholdPercent"}` | Saves one canonical healing food (or empty string to unequip) and a threshold in `(0, 100]`. |
@@ -182,6 +184,7 @@ All need PostgreSQL and `Authorization: Bearer <token>`. Errors use the same `{"
 | `GET` | `/v1/api/character/health` | — | Persistent Combat health `{"currentHp","maxHp"}`; a never-fought character reports max HP. During a live Combat the stored value is the run's start value. |
 | `GET` | `/v1/api/shop/items` | — | Hearthmeadow Supply items. A weapon, armour or amulet item has `templateId` and `gear` `{"type","slot","tier","baseLabel","baseMin","baseMax","attributeLines","bonusLines","bonusKind"}` describing what its roll can be (`bonusKind` is `offense`, `defense` or `bonus` for amulets); quantity is always 1. Tier-1 items: Copper Sword, Willow Bow, Willow Staff, Copper Helm/Chest/Legs/Boots/Shield and Quartz Amulet. |
 | `POST` | `/v1/api/shop/buy` | `{"itemId","quantity","requestId"}` | Buys an item. A weapon, armour piece or amulet is rolled on purchase and returned as `equipment` (with its `gear` view). Replays return the same result. |
+| `POST` | `/v1/api/shop/sell` | `{"itemId","quantity","requestId"}` | Sells stackable items the shop buys (`sellPrices` in `GET /shop/items`: boss trophies at 30 gold, raw ore, logs, herbs, fish, gems, hides and fibre at 2 gold × tier). Returns `itemId`, `quantity`, `unitPrice`, `totalPrice` and the new `gold`. Idempotent by `requestId`. |
 | `GET` | `/v1/api/character/potions/active` | — | Server-time-filtered active timed effects (`effects`, `serverNow`); expired rows are omitted without a background cleanup job. |
 | `GET` | `/v1/api/character/recipes/consumables` | — | The active canonical food/potion recipes with required skill level, current unlock state, canonical input/output quantities and the character's owned ingredient quantities. |
 | `POST` | `/v1/api/character/recipes/consumables/craft` | `{"recipeId","quantity","requestId"}` | Atomically debits canonical inputs and credits canonical output through inventory ledger rows. Client-supplied item IDs, rewards and effects are rejected because the body permits none. |
@@ -196,6 +199,8 @@ All need PostgreSQL and `Authorization: Bearer <token>`. Errors use the same `{"
 | `POST` | `/v1/api/battle/farm/stop` | `{"requestId"}` | Credits every finished fight, ends the Farm and returns its totals. |
 | `GET` | `/v1/api/battle/farm/history?limit=&beforeRunId=` | — | Owner-scoped terminal Farm reports, newest first (`stopped_at DESC, id DESC`). `limit` defaults to `Battle.HistoryLimit` and is capped at 100. Cursor paging: pass the previous page's `nextBeforeRunId` as `beforeRunId`; `nextBeforeRunId` is `null` on the last page. A malformed cursor, or a cursor combined with `offset > 0`, is `invalid_param`; a missing, active or foreign cursor is `battle_farm_not_found`. The legacy `offset` is still accepted without a cursor. Each run's `settlement.equipment` lists the unique items it dropped, with the stats saved at settlement (empty when none dropped). |
 | `GET` | `/v1/api/battle/farm/{runId}` | — | Owner-scoped Farm report. It settles an active requested Farm through the normal server-authoritative status rules; if it remains active, returns an explicit active snapshot instead of inventing terminal totals. |
+| `GET` | `/v1/api/battle/bosses` | — | Zone boss challenges (decision 76). Returns `healCap`, `timeLimitSeconds`, the equipped `healItemId`, `healsAvailable`, `currentHp`, `maxHp`, `farmRunning`, and `bosses`: each with zone, HP, defense, magic resistance, `final`, the zone it unlocks, `sigilItemId`, `sigilsHeld`/`sigilCap`, `wins`, `dryWins`/`pityAfter`, trophy, equipment chances and `estimate` `{chance, low, high, seeds, wins}` (10,000 simulated fights, 95% range). `estimate` is null while a Combat run is going. |
+| `POST` | `/v1/api/battle/bosses/challenge` | `{"monsterId","requestId"}` | Spends one Sigil and resolves the fight at once (at most 30 heals, 5 minutes). Returns `outcome` (`won`, `lost`, `timeout`), duration, both sides' HP, `healsUsed`, `gold`, `items`, `equipment`, `pityGuaranteed`, the `estimate` it was fought at, the updated `boss` view and the fight `events`. Refused while a Combat run is going. Replays with the same `requestId` return the stored result. |
 
 **Combat profile** (`POST /v1/api/character/profile`): what the character fights with, and why.
 - `loadout`: `weapon` (default `heavy_melee`), `relic`, the basic `attackSkill`, its `channel`, `attackPower` (that channel's attack), and the `weaponAttribute`/`relicAttribute` the loadout trains.
@@ -235,6 +240,11 @@ All need PostgreSQL and `Authorization: Bearer <token>`. Errors use the same `{"
 | `battle_in_progress` | 409 | the previous fight's duration hasn't passed |
 | `battle_farm_in_progress` | 409 | a manual fight while a Farm is running |
 | `battle_farm_not_found` | 404 | `farm/stop` with no Farm running |
+| `battle_zone_locked` | 409 | a Farm in a zone the character hasn't unlocked (Ironroot Quarry needs a Bramblehorn win) |
+| `boss_not_challengeable` | 404 | not a configured zone boss |
+| `boss_sigil_required` | 409 | no Sigil for the boss's zone |
+| `shop_item_not_sellable` | 400 | the shop doesn't buy this item |
+| `shop_not_enough_items` | 409 | selling more than the character owns |
 | `craft_insufficient_ingredients` | 409 | a canonical craft's required input stack is insufficient |
 
 **Combat Farm** (`/v1/api/battle/farm/*`): the idle loop. The character fights one monster again and again for up to 8 hours, and advances a pending aggregate whenever it asks.

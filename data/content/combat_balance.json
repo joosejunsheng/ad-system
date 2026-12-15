@@ -12,7 +12,7 @@
         "equip_level": 1,
         "weapon_base_max": 8,
         "armour_set_defense_max": 35,
-        "accessory_roll_floor_max": 0.88
+        "accessory_roll_floor_max": 0.75
       },
       "monster_ranks": {
         "normal": {
@@ -27,7 +27,7 @@
         },
         "boss": {
           "count": 2,
-          "average_hp": 14015,
+          "average_hp": 17192,
           "average_outgoing_attack": 71.0
         }
       }
@@ -39,7 +39,7 @@
       "tier_max": 2,
       "reference_player": {
         "equip_level": 3,
-        "weapon_base_max": 9,
+        "weapon_base_max": 17,
         "armour_set_defense_max": 46,
         "accessory_roll_floor_max": 0.88
       },
@@ -68,7 +68,7 @@
       "tier_max": 4,
       "reference_player": {
         "equip_level": 9,
-        "weapon_base_max": 13,
+        "weapon_base_max": 30,
         "armour_set_defense_max": 81,
         "accessory_roll_floor_max": 0.88
       },
@@ -97,7 +97,7 @@
       "tier_max": 6,
       "reference_player": {
         "equip_level": 16,
-        "weapon_base_max": 19,
+        "weapon_base_max": 45,
         "armour_set_defense_max": 129,
         "accessory_roll_floor_max": 0.88
       },
@@ -126,7 +126,7 @@
       "tier_max": 8,
       "reference_player": {
         "equip_level": 24,
-        "weapon_base_max": 26,
+        "weapon_base_max": 61,
         "armour_set_defense_max": 199,
         "accessory_roll_floor_max": 0.88
       },
@@ -155,7 +155,7 @@
       "tier_max": 10,
       "reference_player": {
         "equip_level": 32,
-        "weapon_base_max": 37,
+        "weapon_base_max": 81,
         "armour_set_defense_max": 284,
         "accessory_roll_floor_max": 0.88
       },
@@ -184,7 +184,7 @@
       "tier_max": 12,
       "reference_player": {
         "equip_level": 42,
-        "weapon_base_max": 52,
+        "weapon_base_max": 103,
         "armour_set_defense_max": 411,
         "accessory_roll_floor_max": 0.88
       },
@@ -213,7 +213,7 @@
       "tier_max": 14,
       "reference_player": {
         "equip_level": 52,
-        "weapon_base_max": 72,
+        "weapon_base_max": 129,
         "armour_set_defense_max": 588,
         "accessory_roll_floor_max": 0.88
       },
@@ -242,7 +242,7 @@
       "tier_max": 16,
       "reference_player": {
         "equip_level": 64,
-        "weapon_base_max": 102,
+        "weapon_base_max": 158,
         "armour_set_defense_max": 839,
         "accessory_roll_floor_max": 0.88
       },
@@ -271,7 +271,7 @@
       "tier_max": 18,
       "reference_player": {
         "equip_level": 78,
-        "weapon_base_max": 143,
+        "weapon_base_max": 192,
         "armour_set_defense_max": 1195,
         "accessory_roll_floor_max": 0.88
       },
@@ -300,7 +300,7 @@
       "tier_max": 19,
       "reference_player": {
         "equip_level": 86,
-        "weapon_base_max": 169,
+        "weapon_base_max": 210,
         "armour_set_defense_max": 1427,
         "accessory_roll_floor_max": 0.94
       },
@@ -329,7 +329,7 @@
       "tier_max": 20,
       "reference_player": {
         "equip_level": 95,
-        "weapon_base_max": 200,
+        "weapon_base_max": 230,
         "armour_set_defense_max": 1704,
         "accessory_roll_floor_max": 0.94
       },

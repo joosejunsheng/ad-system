@@ -56,16 +56,16 @@ Ranges per tier (Max HP, Evasion, Crit Resistance, Healing Received and Damage R
 
 ## Base line ranges
 
-Armour's Flat Defense is sized so a full set of that tier cuts damage from the zone's monsters by roughly 8% at tier 1, rising to 16% at tier 20. The amulet's Max HP grows from 30 to 600.
+Armour's Flat Defense is sized so a full set of that tier cuts damage from the zone's monsters by roughly 8% at tier 1, rising to 16% at tier 20. The amulet's Max HP grows from 30 to 600, and every other line (Max HP, Max HP %, Evasion and the rest) uses the weapon lines' front-loaded curve (decision 75); armour Flat Defense keeps its zone-matched curve.
 
 | Tier | Level | Shield | Helm | Chest | Legs | Boots | Amulet (Max HP) |
 |---|---|---|---|---|---|---|---|
-| 1 | 1 | 7–9 | 4–5 | 8–10 | 5–7 | 4–5 | 22–30 |
-| 4 | 9 | 16–21 | 8–10 | 17–23 | 12–16 | 8–10 | 36–48 |
-| 8 | 24 | 38–51 | 20–26 | 44–58 | 28–38 | 20–26 | 68–90 |
-| 12 | 42 | 80–106 | 40–53 | 89–119 | 60–80 | 40–53 | 128–170 |
-| 16 | 64 | 163–217 | 81–108 | 183–244 | 122–162 | 81–108 | 239–319 |
-| 20 | 95 | 330–440 | 165–220 | 371–495 | 248–330 | 165–220 | 450–600 |
+| 1 | 1 | 6–8 | 3–4 | 7–9 | 4–6 | 3–4 | 22–30 |
+| 4 | 9 | 14–19 | 8–10 | 16–21 | 10–14 | 8–10 | 74–99 |
+| 8 | 24 | 35–47 | 17–23 | 40–53 | 26–35 | 17–23 | 139–185 |
+| 12 | 42 | 73–97 | 36–48 | 82–109 | 55–73 | 36–48 | 220–293 |
+| 16 | 64 | 148–198 | 74–99 | 166–222 | 111–148 | 74–99 | 322–430 |
+| 20 | 95 | 301–401 | 151–201 | 338–451 | 226–301 | 151–201 | 450–600 |
 
 ## Rolls and colours
 

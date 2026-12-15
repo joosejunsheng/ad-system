@@ -51,6 +51,13 @@ for e in gear:
     assert e['equip_skill']=='combat' and 1<=e['equip_level']<=MAX
     assert 1<=e['initial_min']<=e['initial_max']<=e['absolute_cap']
     assert e.get('equipment_code') and e['equipment_code'].startswith('EQ-T') and 0.75<=e.get('roll_floor', 0)<1
+    # Optional tier range (decision 74): ascending distinct tiers with positive
+    # weights, the lowest equal to the template tier, each higher tier rarer.
+    if 'tier_weights' in e:
+        tw = e['tier_weights']
+        tiers_ = [x['tier'] for x in tw]
+        assert len(tw) >= 1 and tiers_ == sorted(set(tiers_)) and tiers_[0] == e['tier'] and tiers_[-1] <= T, e['id']
+        assert all(x['weight'] > 0 for x in tw) and all(a_['weight'] > b_['weight'] for a_, b_ in zip(tw, tw[1:])), e['id']
     assert e['enhancement_attempts']>0 and e['enhancement_material'] in by_id
     assert 1<=e['enhancement_skill_required']<=MAX
     assert e['trade_policy'] in ['free','seal_eligible_bound']
@@ -119,12 +126,16 @@ for a in armour['tiers']:
         assert all(a['base'][k]['max']>=previous['base'][k]['max'] for k in a['base']) and all(a['defense'][k]['max']>=previous['defense'][k]['max'] for k in defense_ids)
     previous=a
 for e in gear:
+    # The disclosed base range runs from the lowest tier's minimum to the
+    # highest rollable tier's maximum (one tier unless tier_weights is set).
+    top=(e.get('tier_weights') or [{'tier': e['tier']}])[-1]['tier']
     if e['slot'] in weapons['types']:
-        tier_rules=weapons['tiers'][e['tier']-1]
-        assert e.get('stat_rules')=='weapon_stats' and (e['initial_min'],e['initial_max'])==(tier_rules['base'][e['slot']]['min'],tier_rules['base'][e['slot']]['max'])
+        low_rules,high_rules=weapons['tiers'][e['tier']-1],weapons['tiers'][top-1]
+        assert e.get('stat_rules')=='weapon_stats'
     else:
-        tier_rules=armour['tiers'][e['tier']-1]
-        assert e['slot'] in armour['slots'] and e.get('stat_rules')=='armour_stats' and (e['initial_min'],e['initial_max'])==(tier_rules['base'][e['slot']]['min'],tier_rules['base'][e['slot']]['max'])
+        low_rules,high_rules=armour['tiers'][e['tier']-1],armour['tiers'][top-1]
+        assert e['slot'] in armour['slots'] and e.get('stat_rules')=='armour_stats'
+    assert (e['initial_min'],e['initial_max'])==(low_rules['base'][e['slot']]['min'],high_rules['base'][e['slot']]['max']), e['id']
     assert b['hidden_drop']['item_id'] in by_id and 0<b['hidden_drop']['probability_per_eligible_clear']<1
     for item in b['material_cache']: assert item['item_id'] in by_id
     for rid in b['blueprint_pool']: assert by_recipe[rid]['unlock']['boss_id']==b['id']
@@ -223,11 +234,17 @@ for tier in world_bosses['tiers']:
 # Loot tables and development-only mock monsters. Loot must use canonical
 # resource IDs so combat rewards can be spent by server-authoritative recipes.
 resource_ids = {r['id'] for r in resources}
+boss_challenges = read('boss_challenges')
+challenge_items = set()
+for zone in boss_challenges['zones']:
+    challenge_items.add(zone['sigil_item_id'])
+    challenge_items.update(boss['trophy_item_id'] for boss in zone['bosses'])
+assert not challenge_items & resource_ids, challenge_items & resource_ids
 loot_tables = read('loot_tables')['loot_tables']
 for profile, table in loot_tables.items():
     assert 0 <= table['gold']['min'] <= table['gold']['max'], profile
     for drop in table['drops']:
-        assert drop['item'] in resource_ids, (profile, drop['item'])
+        assert drop['item'] in resource_ids or drop['item'] in challenge_items, (profile, drop['item'])
         assert 0 < drop['chance'] <= 1 and 1 <= drop['min'] <= drop['max'], (profile, drop)
     for drop in table.get('equipment_drops', []):
         assert drop['template_id'] in by_id and by_id[drop['template_id']]['source']['type'] in {'monster_drop', 'zone_rank_drop'}, (profile, drop)
@@ -286,7 +303,10 @@ for zone_id in {m['zone_id'] for m in monsters}:
             counts[rank] += len(drops)
             chances[rank] += sum(drop['chance'] for drop in drops)
     assert counts['normal'] == 4 and counts['elite'] == 8 and counts['boss'] == 7, (zone_id, counts)
-    assert chances['elite'] > chances['normal'] and chances['boss'] > chances['elite'], (zone_id, chances)
+    # A zone with boss challenges keeps per-win boss equipment rare on
+    # purpose (decision 76): bad-luck protection guarantees it instead.
+    challenge_zone = zone_id in {zone['zone_id'] for zone in boss_challenges['zones']}
+    assert chances['elite'] > chances['normal'] and (challenge_zone or chances['boss'] > chances['elite']), (zone_id, chances)
 endgame_unique = [e for e in gear if e['tier']>=19 and e['slot'] in weapons['types'] and (e['source']['type']=='zone_rank_drop' and e['source']['rank']=='boss' or e['source']['type']=='monster_drop' and '_boss_' in e['source']['monster_id'])]
 assert endgame_unique and all(e['roll_floor']>=0.94 for e in endgame_unique)
 endgame_hidden = [e for e in gear if e['source']['type']=='hidden_boss_drop' and e['tier']>=19]
@@ -322,6 +342,29 @@ first_region_loot_items = {
     for drop in loot_tables[monster['loot_profile']]['drops']
 }
 assert consumable_ingredients <= first_region_loot_items, consumable_ingredients - first_region_loot_items
+# Boss challenges: every challenge boss is a boss of its zone, each elite of
+# a challenge zone drops that zone's Sigil, each boss always drops its trophy,
+# the unlocked zone is the next supplied zone, and sell prices are positive.
+rules = boss_challenges['rules']
+assert rules['heal_cap'] > 10 and rules['time_limit_seconds'] > 0 and rules['sigil_cap'] >= 1 and rules['pity_after_dry_wins'] >= 1 and rules['estimate_seeds'] >= 10000, rules
+zone_order = list(dict.fromkeys(m['zone_id'] for m in monsters))
+by_monster = {m['monster_id']: m for m in monsters}
+for zone in boss_challenges['zones']:
+    zone_bosses = {m['monster_id'] for m in monsters if m['zone_id'] == zone['zone_id'] and m['rank'] == 'boss'}
+    assert {boss['monster_id'] for boss in zone['bosses']} == zone_bosses and zone['final_boss_id'] in zone_bosses, zone['zone_id']
+    assert zone_order.index(zone['unlocks_zone_id']) == zone_order.index(zone['zone_id']) + 1, zone['zone_id']
+    assert 0 < zone['sigil_chance'] <= 1, zone['zone_id']
+    for monster in monsters:
+        if monster['zone_id'] != zone['zone_id'] or monster['rank'] == 'normal':
+            continue
+        items = {drop['item']: drop for drop in loot_tables[monster['loot_profile']]['drops']}
+        if monster['rank'] == 'elite':
+            assert items[zone['sigil_item_id']]['chance'] == zone['sigil_chance'], monster['monster_id']
+        else:
+            trophy = next(boss['trophy_item_id'] for boss in zone['bosses'] if boss['monster_id'] == monster['monster_id'])
+            assert items[trophy]['chance'] == 1.0, monster['monster_id']
+for item, price in boss_challenges['sell_prices'].items():
+    assert (item in resource_ids or item in challenge_items) and isinstance(price, int) and price > 0, (item, price)
 mock = read('mock_monsters')
 assert mock['monster_count'] == len(mock['monsters'])
 catalog_ids = {m['monster_id'] for m in monsters}

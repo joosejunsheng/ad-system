@@ -836,7 +836,7 @@
         "mixed_pressure",
         "phase_enrage"
       ],
-      "max_hp": 14076,
+      "max_hp": 22522,
       "physical_attack": 66,
       "magic_attack": 69,
       "defense": 175,
@@ -891,7 +891,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_mossback_the_pantry_thief_loot",
-      "balance_version": "monster_catalog_v2"
+      "balance_version": "monster_catalog_v2_boss_tuned_2026_12_15"
     },
     {
       "monster_id": "hearthmeadow_boss_02_bramblehorn",
@@ -905,11 +905,11 @@
         "very_high_physical_defense",
         "physical_pressure"
       ],
-      "max_hp": 13954,
+      "max_hp": 11861,
       "physical_attack": 73,
       "magic_attack": 37,
       "defense": 248,
-      "magic_resistance": 166,
+      "magic_resistance": 210,
       "accuracy": 0.92,
       "evasion": 0.018,
       "crit_chance": 0.05,
@@ -960,7 +960,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_bramblehorn_loot",
-      "balance_version": "monster_catalog_v2"
+      "balance_version": "monster_catalog_v2_boss_tuned_2026_12_15"
     },
     {
       "monster_id": "ironroot_quarry_normal_01_mole",

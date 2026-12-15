@@ -13,6 +13,7 @@ This folder contains the product requirements and proposed level 1–99 content 
 - [Starweaving](gameplay/STARWEAVING.md): the constellation skill, its permanent bonuses, and proposed numbers.
 - [Armour and amulet stat lines](gameplay/ARMOUR_STATS.md): defense lines for the five armour slots, the amulet's mixed lines, odds and ranges per tier.
 - [Weapon stat lines](gameplay/WEAPON_STATS.md): how weapons roll their base, attribute and offense lines, the odds, ranges per tier and roll colours (decision 68).
+- [Zone boss encounters](gameplay/BOSS_ENCOUNTERS.md): built for Hearthmeadow (decision 76): elite-dropped Sigils, 5-minute damage-check boss fights, trophies and selling, rare boss equipment with bad-luck protection, an exact win-chance estimate and boss-gated zone unlocks; distinct from World Bosses.
 - [Quest graph](gameplay/QUESTS.md): proposed quest DAG data model, objectives, player state, operations, and validation rules.
 - [Latest combat system design](gameplay/COMBAT_SYSTEM_DESIGN.md): authoritative seven-attribute, three-channel model and Go/PvE implementation contract (v1.1, 2026-12-08).
 - [Legacy combat prototype specification](gameplay/COMBAT_STATS.md): superseded Python combat-first formulas and historical UI proposals.

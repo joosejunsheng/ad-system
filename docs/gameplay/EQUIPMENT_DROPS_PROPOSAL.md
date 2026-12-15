@@ -71,6 +71,8 @@ They must not roll flat melee/ranged/magic attack, Strength-only, Intelligence-o
 
 No more than three templates of any item type appear in one combat region. Accessories have one template each and are boss-only in Hearthmeadow.
 
+**Tiers and required levels (decision 74).** Each template has a fixed required level and rolls its tier when it drops, the higher tier rarer: normal drops tier 1 (80%) or 2 (20%), required level 1–8; elite drops tier 2 (80%) or 3 (20%), level 8–18 (elite weapons level 12); boss drops tier 3 (80%) or 4 (20%), level 15–25. A weapon checks the attribute it trains; any other item checks the highest combat attribute. Per-item levels: Boarhide Leggings 1, Carapace Buckler 3, Rootlurker Grips 5, Drakelet Scale Cap 8; Thornroot Staff, Matriarch's Bow and Copperhorn Blade 12, Treantbark Coat 8, Briarstep Shoes 10, Chargerhide Gauntlets 15, Deepwell Boots 16, Wellwarden Bulwark 18; Mossback Hood 15, Stolen Apron 18, Pantry Thief's Locket and Mossback's Gilded Earrings 20, Bramblehorn Greaves 22, Antlered Ring and Heartbriar Charm 25.
+
 ### Normal targets — four templates
 
 | Monster | Item | Type | Drop chance |

@@ -178,9 +178,10 @@ save('constellations', {'status': 'proposed', 'bonus_cap_percent_per_skill_effec
 # Weapon stat lines (decision 68, docs/gameplay/WEAPON_STATS.md). Every
 # weapon, crafted, dropped or bought, rolls the same way: a base line of its
 # channel's flat attack, a fixed number of attribute and offense lines for its
-# tier, and a value for each line inside the tier's range. Maxima grow
-# geometrically from tier 1 to tier 20; the minimum is WEAPON_FLOOR of the
-# maximum. A line's quality band is rolled first, then a position inside it.
+# tier, and a value for each line inside the tier's range. Maxima run from
+# the tier-1 to the tier-20 value along a curve that is steep in the low tiers
+# and flatter later (TIER_GROWTH_SHAPE, decision 75), so a tier-4 item is
+# clearly stronger than tier 1; the minimum is WEAPON_FLOOR of the maximum. A line's quality band is rolled first, then a position inside it.
 WEAPON_FLOOR = 0.75
 WEAPON_BANDS = [('grey', 0.25, 0.00, 0.25), ('white', 0.60, 0.25, 0.75), ('blue', 0.12, 0.75, 0.95), ('gold', 0.03, 0.95, 1.00)]
 def weapon_lines(t):
@@ -199,7 +200,7 @@ WEAPON_OFFENSE = {
     'lifesteal': ('Lifesteal', 2, 0.5, 4, 'percent'),
     'bossDamage': ('Boss Damage', 1, 3, 20, 'percent'),
 }
-WEAPON_BASE = (8, 200)
+WEAPON_BASE = (8, 230)
 WEAPON_ATTRIBUTE = (3, 16)
 WEAPON_TYPES = {
     'sword': {'combat_weapon': 'heavy_melee', 'channel': 'Melee', 'penetration': 'Armour', 'damage': 'Physical', 'base_multiplier': 1.0, 'attributes': {'strength': 60, 'agility': 20, 'luck': 20}, 'weight_multipliers': {}},
@@ -208,8 +209,11 @@ WEAPON_TYPES = {
     'bow': {'combat_weapon': 'ranged', 'channel': 'Ranged', 'penetration': 'Armour', 'damage': 'Physical', 'base_multiplier': 1.0, 'attributes': {'dexterity': 60, 'agility': 20, 'luck': 20}, 'weight_multipliers': {'accuracy': 1.5, 'critChance': 1.5}},
     'staff': {'combat_weapon': 'magic', 'channel': 'Magic', 'penetration': 'Magic', 'damage': 'Magic', 'base_multiplier': 1.0, 'attributes': {'intelligence': 60, 'agility': 20, 'luck': 20}, 'weight_multipliers': {'penetration': 1.5, 'damagePercent': 1.5}},
 }
+# 1.0 would be plain geometric growth (decision 68); 0.5 front-loads it: a
+# tier-4 sword's base attack is 22-29 rather than 10-13, tiers 1 and 20 stay.
+TIER_GROWTH_SHAPE = 0.5
 def weapon_max(t, low, high):
-    return low * (high / low) ** ((t - 1) / (TIERS - 1))
+    return low * (high / low) ** (((t - 1) / (TIERS - 1)) ** TIER_GROWTH_SHAPE)
 def weapon_range(maximum, unit):
     if unit == 'flat':
         top = max(1, round(maximum))
@@ -226,7 +230,7 @@ for i, level in enumerate(LEVELS):
     weapon_tiers.append({'tier': t, 'level': level, 'attribute_lines': attribute_lines, 'offense_lines': offense_lines, 'base': base, 'attribute': attribute, 'offense': offense})
 save('weapon_stats', {
     'status': 'proposed',
-    'version': 'weapon-lines-2026-12-15',
+    'version': 'weapon-lines-2026-12-15-steep',
     'floor': WEAPON_FLOOR,
     'bands': [{'id': band, 'chance': chance, 'from': low, 'to': high} for band, chance, low, high in WEAPON_BANDS],
     'rules': [
@@ -335,7 +339,7 @@ for i, level in enumerate(LEVELS):
     })
 save('armour_stats', {
     'status': 'proposed',
-    'version': 'armour-lines-2026-12-15',
+    'version': 'armour-lines-2026-12-15-steep',
     'floor': WEAPON_FLOOR,
     'bands': [{'id': band, 'chance': chance, 'from': low, 'to': high} for band, chance, low, high in WEAPON_BANDS],
     'rules': [
@@ -385,31 +389,44 @@ for i, level in enumerate(LEVELS):
 # First-region monster-only gear: the documented 19-template catalogue.
 # Equipment is concentrated on elites and bosses; the remaining normal targets
 # retain their independent gold/resource profiles without equipment.
+# Hearthmeadow drops span tiers 1-4 (decision 74). An item's required level is
+# fixed per template and does not follow its tier: each drop rolls its tier
+# from a small range, the higher tier rarer, so a low-level item can rarely
+# come out a better tier. Required level is checked when equipping: a weapon
+# against the attribute it trains, other gear against the character's highest
+# combat attribute.
+HEARTHMEADOW_TIER_WEIGHTS = {
+    'normal': [{'tier': 1, 'weight': 80}, {'tier': 2, 'weight': 20}],
+    'elite': [{'tier': 2, 'weight': 80}, {'tier': 3, 'weight': 20}],
+    'boss': [{'tier': 3, 'weight': 80}, {'tier': 4, 'weight': 20}],
+}
 HEARTHMEADOW_MONSTER_DROPS = [
-    ('hearthmeadow_normal_04_thornback_boar', [('Boarhide Leggings', 'legs')]),
-    ('hearthmeadow_normal_05_copper_beetle', [('Carapace Buckler', 'shield')]),
-    ('hearthmeadow_normal_07_willow_rootlurker', [('Rootlurker Grips', 'gloves')]),
-    ('hearthmeadow_normal_11_young_drakelet', [('Drakelet Scale Cap', 'helm')]),
-    ('hearthmeadow_elite_01_thornroot_treant', [('Thornroot Staff', 'staff'), ('Treantbark Coat', 'chest')]),
-    ('hearthmeadow_elite_02_briarclaw_matriarch', [("Matriarch's Bow", 'bow'), ('Briarstep Shoes', 'boots')]),
-    ('hearthmeadow_elite_03_copperhorn_charger', [('Copperhorn Blade', 'sword'), ('Chargerhide Gauntlets', 'gloves')]),
-    ('hearthmeadow_elite_04_old_well_warden', [('Wellwarden Bulwark', 'shield'), ('Deepwell Boots', 'boots')]),
-    ('hearthmeadow_boss_01_mossback_the_pantry_thief', [('Mossback Hood', 'helm'), ('Stolen Apron', 'chest'), ("Pantry Thief's Locket", 'amulet'), ("Mossback's Gilded Earrings", 'earring')]),
-    ('hearthmeadow_boss_02_bramblehorn', [('Bramblehorn Greaves', 'legs'), ('Antlered Ring', 'ring'), ('Heartbriar Charm', 'amulet')]),
+    ('hearthmeadow_normal_04_thornback_boar', [('Boarhide Leggings', 'legs', 1)]),
+    ('hearthmeadow_normal_05_copper_beetle', [('Carapace Buckler', 'shield', 3)]),
+    ('hearthmeadow_normal_07_willow_rootlurker', [('Rootlurker Grips', 'gloves', 5)]),
+    ('hearthmeadow_normal_11_young_drakelet', [('Drakelet Scale Cap', 'helm', 8)]),
+    ('hearthmeadow_elite_01_thornroot_treant', [('Thornroot Staff', 'staff', 12), ('Treantbark Coat', 'chest', 8)]),
+    ('hearthmeadow_elite_02_briarclaw_matriarch', [("Matriarch's Bow", 'bow', 12), ('Briarstep Shoes', 'boots', 10)]),
+    ('hearthmeadow_elite_03_copperhorn_charger', [('Copperhorn Blade', 'sword', 12), ('Chargerhide Gauntlets', 'gloves', 15)]),
+    ('hearthmeadow_elite_04_old_well_warden', [('Wellwarden Bulwark', 'shield', 18), ('Deepwell Boots', 'boots', 16)]),
+    ('hearthmeadow_boss_01_mossback_the_pantry_thief', [('Mossback Hood', 'helm', 15), ('Stolen Apron', 'chest', 18), ("Pantry Thief's Locket", 'amulet', 20), ("Mossback's Gilded Earrings", 'earring', 20)]),
+    ('hearthmeadow_boss_02_bramblehorn', [('Bramblehorn Greaves', 'legs', 22), ('Antlered Ring', 'ring', 25), ('Heartbriar Charm', 'amulet', 25)]),
 ]
 for monster_id, item_specs in HEARTHMEADOW_MONSTER_DROPS:
     # Keep every drop template visibly tied to the complete monster slug,
     # not merely the final token of a multi-word Hearthmeadow name.
     slug = monster_id.split('_', 3)[-1]
-    for n, (item_name, kind) in enumerate(item_specs):
+    rank = 'boss' if '_boss_' in monster_id else 'elite' if '_elite_' in monster_id else 'normal'
+    tier_weights = HEARTHMEADOW_TIER_WEIGHTS[rank]
+    low_tier, high_tier = tier_weights[0]['tier'], tier_weights[-1]['tier']
+    for n, (item_name, kind, level) in enumerate(item_specs):
         if kind in WEAPON_TYPES:
-            low, high = weapon_tiers[0]['base'][kind]['min'], weapon_tiers[0]['base'][kind]['max']
+            low, high = weapon_tiers[low_tier-1]['base'][kind]['min'], weapon_tiers[high_tier-1]['base'][kind]['max']
         else:
-            low, high = armour_tiers[0]['base'][kind]['min'], armour_tiers[0]['base'][kind]['max']
+            low, high = armour_tiers[low_tier-1]['base'][kind]['min'], armour_tiers[high_tier-1]['base'][kind]['max']
         stat = 'attack' if kind in WEAPON_TYPES else 'max_hp' if kind in ['amulet', 'ring', 'earring'] else 'defence'
-        rank = 'boss' if '_boss_' in monster_id else 'elite' if '_elite_' in monster_id else 'normal'
         floor = {'normal': WEAPON_FLOOR, 'elite': 0.82, 'boss': 0.88}[rank]
-        equipment.append({'id':f'gear_hearthmeadow_{slug}_{n+1:02}','equipment_code':f'EQ-T01-HM-{slug.upper().replace("_", "-")}-{n+1:02}','name':item_name,'tier':1,'slot':kind,'equip_skill':'combat','equip_level':1,'primary_stat':stat,'initial_min':low,'initial_max':high,'absolute_cap':high,'stat_rules':'weapon_stats' if kind in WEAPON_TYPES else 'armour_stats','roll_floor':floor,'enhancement_attempts':3,'enhancement_skill_required':1,'enhancement_material':'gem_01','enhancement_material_quantity':1,'trade_policy':'free','source':{'type':'monster_drop','monster_id':monster_id},'status':'implemented_first_region'})
+        equipment.append({'id':f'gear_hearthmeadow_{slug}_{n+1:02}','equipment_code':f'EQ-T{low_tier:02}-HM-{slug.upper().replace("_", "-")}-{n+1:02}','name':item_name,'tier':low_tier,'tier_weights':tier_weights,'slot':kind,'equip_skill':'combat','equip_level':level,'primary_stat':stat,'initial_min':low,'initial_max':high,'absolute_cap':high,'stat_rules':'weapon_stats' if kind in WEAPON_TYPES else 'armour_stats','roll_floor':floor,'enhancement_attempts':3,'enhancement_skill_required':1,'enhancement_material':'gem_01','enhancement_material_quantity':1,'trade_policy':'free','source':{'type':'monster_drop','monster_id':monster_id},'status':'implemented_first_region'})
 
 # Full encounter gear catalogue.  Each zone deliberately has only four normal
 # targets, all four elites, and both bosses carrying gear (4 / 8 / 7 templates).
@@ -497,6 +514,28 @@ def generic_loot(tier, rank, equipment_drops):
         drops.append({'item': rid('gem', resource_tier), 'chance': 0.25 if rank == 'elite' else 0.75, 'min': 1, 'max': 1 if rank == 'elite' else 2})
     return {'gold': {'min': gold[0], 'max': gold[1]}, 'drops': drops, **({'equipment_drops': equipment_drops} if equipment_drops else {})}
 
+# Zone boss challenges (decision 76). A zone's elites drop its Boss Sigil;
+# spending one challenges a zone boss on demand. Each boss win always gives
+# its sell-only trophy and only rarely equipment (bad-luck protection lives in
+# boss_challenges.json). Hearthmeadow is the first zone with challenges.
+BOSS_SIGIL_CHANCE = 0.05
+BOSS_CHALLENGE_GEAR_CHANCE = 0.03
+BOSS_CHALLENGE_ACCESSORY_CHANCE = 0.02
+BOSS_CHALLENGE_ZONES = {
+    'hearthmeadow': {
+        'sigil': ('sigil_hearthmeadow', 'Hearthmeadow Boss Sigil'),
+        'final_boss_id': 'hearthmeadow_boss_02_bramblehorn',
+        'unlocks_zone_id': 'ironroot_quarry',
+        'trophies': {
+            'hearthmeadow_boss_01_mossback_the_pantry_thief': ('trophy_pilfered_pantry_hoard', 'Pilfered Pantry Hoard'),
+            'hearthmeadow_boss_02_bramblehorn': ('trophy_bramblehorn_antler_shard', 'Bramblehorn Antler Shard'),
+        },
+    },
+}
+BOSS_TROPHY_SELL_PRICE = 30
+RAW_SELL_FAMILIES = ['ore', 'wood', 'herb', 'fish', 'gem', 'hide', 'fibre']
+by_template_id = {template['id']: template for template in equipment}
+
 monster_templates = {}
 for template in equipment:
     if template['source']['type'] == 'monster_drop':
@@ -528,8 +567,44 @@ for monster in MONSTER_CATALOG:
             loot_entry = {'gold': {'min': 20, 'max': 30}, 'drops': [{'item': 'fish_01', 'chance': 1.0, 'min': 2, 'max': 3}, {'item': 'herb_01', 'chance': 1.0, 'min': 2, 'max': 3}, {'item': 'herb_02', 'chance': 0.75, 'min': 1, 'max': 2}]}
         if equipment_drops:
             loot_entry['equipment_drops'] = equipment_drops
+    if zone_id in BOSS_CHALLENGE_ZONES:
+        challenge = BOSS_CHALLENGE_ZONES[zone_id]
+        if rank == 'elite':
+            loot_entry['drops'].append({'item': challenge['sigil'][0], 'chance': BOSS_SIGIL_CHANCE, 'min': 1, 'max': 1})
+        elif rank == 'boss':
+            loot_entry['drops'].append({'item': challenge['trophies'][monster['monster_id']][0], 'chance': 1.0, 'min': 1, 'max': 1})
+            for drop in loot_entry.get('equipment_drops', []):
+                accessory = by_template_id[drop['template_id']]['slot'] in ['amulet', 'ring', 'earring']
+                drop['chance'] = BOSS_CHALLENGE_ACCESSORY_CHANCE if accessory else BOSS_CHALLENGE_GEAR_CHANCE
     loot_tables[monster['loot_profile']] = loot_entry
 save('loot_tables', {'schema_version': 3, 'status': 'proposed_unbalanced', 'note': 'Generated per-monster combat rewards. Equipment is deliberate target farming: four normals per zone have 1% base template rolls, elite templates use 4-8%, and boss templates use 10-20%; accessories use half the corresponding rate. Tiers 19-20 boss weapons have a bounded 94% roll floor. Existing instances are never rerolled.', 'balance_version': 'loot_tables_v5_all_zones_228_gear', 'loot_tables': loot_tables})
+
+save('boss_challenges', {
+    'schema_version': 1,
+    'status': 'proposed',
+    'balance_version': 'boss_challenges_2026_12_15',
+    'note': 'Zone boss challenges (decision 76): Sigils from elite wins, on-demand personal boss fights with a heal cap and a time limit, bad-luck protection, trophies and shop sell prices. Boss HP and resistances live in monsters.json.',
+    'rules': {'heal_cap': 30, 'time_limit_seconds': 300, 'sigil_cap': 5, 'pity_after_dry_wins': 10, 'estimate_seeds': 10000},
+    'zones': [
+        {
+            'zone_id': zone_id,
+            'sigil_item_id': challenge['sigil'][0],
+            'sigil_name': challenge['sigil'][1],
+            'sigil_chance': BOSS_SIGIL_CHANCE,
+            'final_boss_id': challenge['final_boss_id'],
+            'unlocks_zone_id': challenge['unlocks_zone_id'],
+            'bosses': [
+                {'monster_id': monster_id, 'trophy_item_id': trophy[0], 'trophy_name': trophy[1]}
+                for monster_id, trophy in challenge['trophies'].items()
+            ],
+        }
+        for zone_id, challenge in BOSS_CHALLENGE_ZONES.items()
+    ],
+    'sell_prices': {
+        **{trophy[0]: BOSS_TROPHY_SELL_PRICE for challenge in BOSS_CHALLENGE_ZONES.values() for trophy in challenge['trophies'].values()},
+        **{rid(family, i): 2 * (i + 1) for family in RAW_SELL_FAMILIES for i in range(TIERS)},
+    },
+})
 
 # A compact, generated balance contract ties the supplied monster curve to the
 # generated equipment curve. It does not rewrite the supplied encounter stats:
@@ -571,7 +646,7 @@ names={r['id']:r['name'] for r in resources+equipment}
 for family in sorted(set(r['family'] for r in resources)):
     group=[r for r in resources if r['family']==family]
     page(family, family.replace('_',' ').title()+' catalogue',f'Proposed content. Each skill has {MAX_LEVEL} levels; these {TIERS} entries mark unlock milestones. Source and level refer to the named skill, not total character level. Ores and logs list every region they are found in, home region first.', ['ID','Name','Skill level','Region','Use'], [(r['id'],r['name'],f"{r['required_skill']} {r['required_level']}",', '.join(r.get('regions',[r['region']])),r['use']) for r in group])
-page('equipment','Equipment and weapons','Proposed templates. Every template has a stable equipment code and disclosed base range. Weapons (sword, axe, dagger, bow, staff and hidden boss weapons) roll several stat lines from weapon_stats.json; armour, amulets, rings and earrings use armour_stats.json. Monster target-farming gear is uncraftable: four selected normals, every elite and both bosses in each zone carry templates. Higher floors, not undisclosed line-count exceptions, make elite/boss and tier-19/20 unique gear stronger. Gear uses combat-level equip requirements.', ['Code','ID','Name','Combat level','Stat','Initial range','Roll floor','Absolute cap','Attempts','Trade policy','Source'], [(e['equipment_code'],e['id'],e['name'],e['equip_level'],e['primary_stat'],f"{e['initial_min']}–{e['initial_max']}",f"{e['roll_floor']:.0%}",e['absolute_cap'],e['enhancement_attempts'],e['trade_policy'],e['source'].get('recipe_id',e['source'].get('boss_id',e['source'].get('monster_id')))) for e in equipment])
+page('equipment','Equipment and weapons','Proposed templates. Every template has a stable equipment code and disclosed base range. Weapons (sword, axe, dagger, bow, staff and hidden boss weapons) roll several stat lines from weapon_stats.json; armour, amulets, rings and earrings use armour_stats.json. Monster target-farming gear is uncraftable: four selected normals, every elite and both bosses in each zone carry templates. Higher floors, not undisclosed line-count exceptions, make elite/boss and tier-19/20 unique gear stronger. Gear uses combat-level equip requirements, set per item rather than by tier; Hearthmeadow drops roll their tier from a range, the higher tier rarer (decision 74).', ['Code','ID','Name','Combat level','Tiers','Stat','Initial range','Roll floor','Absolute cap','Attempts','Trade policy','Source'], [(e['equipment_code'],e['id'],e['name'],e['equip_level'],'–'.join(str(x['tier']) for x in e['tier_weights'][::len(e['tier_weights'])-1]) if e.get('tier_weights') else e['tier'],e['primary_stat'],f"{e['initial_min']}–{e['initial_max']}",f"{e['roll_floor']:.0%}",e['absolute_cap'],e['enhancement_attempts'],e['trade_policy'],e['source'].get('recipe_id',e['source'].get('boss_id',e['source'].get('monster_id')))) for e in equipment])
 def weapon_cell(r, unit):
     suffix = '%' if unit == 'percent' else ''
     return f"{r['min']}{suffix}–{r['max']}{suffix}"
