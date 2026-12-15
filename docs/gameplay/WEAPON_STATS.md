@@ -1,6 +1,6 @@
 # Weapon stat lines
 
-**Status: decided and implemented (decision 68, 2026-12-15).** The numbers are a first balance pass, not final. The rules live in `data/content/weapon_stats.json`, which `tools/build_catalogue.py` generates. This covers weapons only; armour and amulets keep one primary stat for now.
+**Status: decided and implemented (decision 68, 2026-12-15).** The numbers are a first balance pass, not final. The rules live in `data/content/weapon_stats.json`, which `tools/build_catalogue.py` generates. Armour and amulets roll the same way with defense lines: see [ARMOUR_STATS.md](ARMOUR_STATS.md) (decision 69).
 
 ## How a weapon works
 

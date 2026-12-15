@@ -148,16 +148,18 @@ Send `Authorization: Bearer <token>` on logout and profile. Account errors are `
 | `service_unavailable` | 503 | PostgreSQL is not configured |
 | `system_error` | 500 | anything else; details are only logged |
 
-### Weapon stat lines
+### Gear stat lines
 
 A weapon's `equipment_instances.rolled_stats` is a version-2 roll (decision 68): `{"version":2,"rules","type","weapon","channel","tier","base","attributes":[...],"offense":[...]}`, where every line is `{"stat","unit","value","min","max","quality"}` and `quality` is `grey`, `white`, `blue` or `gold`. The server validates a stored roll before using it. The +5 weapons made before decision 68 (`{"meleeAttack":5}` and similar) are read as one fixed base line. API responses never expose the raw roll; each weapon instance instead carries a view:
 
 ```json
-"weapon": {"name":"Willow Bow","type":"bow","tier":1,"legacy":false,
+"gear": {"name":"Willow Bow","type":"bow","slot":"weapon","tier":1,"legacy":false,
   "lines":[{"kind":"base","stat":"flatWeaponAttack","label":"Flat Ranged Attack","unit":"flat","value":8,"min":6,"max":8,"quality":"blue"},
            {"kind":"attribute","stat":"agility","label":"Agility","unit":"flat","value":2,"min":2,"max":3,"quality":"grey"},
            {"kind":"offense","stat":"penetration","label":"Armour Penetration","unit":"percent","value":0.9,"min":0.8,"max":1.0,"quality":"white"}]}
 ```
+
+Armour and amulets (decision 69) store a version-2 roll `{"version":2,"rules","slot","tier","base","attributes":[...],"defense":[...],"offense":[...]}`; only amulets have `offense`. Their `gear` view has the same shape with `slot` set, and lines of kind `base`, `attribute`, `defense` and (amulets) `offense`. The profile gains a `healingReceived` utility stat, which scales Combat's automatic heals.
 
 ### Character and battle routes
 
@@ -168,9 +170,9 @@ All need PostgreSQL and `Authorization: Bearer <token>`. Errors use the same `{"
 | `POST` | `/v1/api/character/create` | `{"name","visageId"}` | The character, as in `info`. One character per account; all seven attributes start at level 1 with 0 XP. |
 | `GET` | `/v1/api/character/info` | — | `{"character", "attributes":[{"attribute","level","xp","levelXp","nextLevelXp"}], "stats", "combatVersion"}`. `stats` is derived from attribute levels only (no gear yet). |
 | `POST` | `/v1/api/character/profile` | Compatibility `{"weapon","relic"}` fields are ignored | The combat profile from the server-owned equipped loadout (below). |
-| `GET` | `/v1/api/character/equipment` | — | Owned equipment instances and their equipped slots. A weapon instance carries `weapon` (see below). |
-| `POST` | `/v1/api/character/equipment/equip` | `{"slotId","equipmentInstanceId"}` | Equips an owned weapon in the `weapon` slot. Its rolled lines feed the combat profile. |
-| `POST` | `/v1/api/character/equipment/unequip` | `{"slotId"}` | Unequips an item from the supported slot. |
+| `GET` | `/v1/api/character/equipment` | — | Owned equipment instances and their equipped slots. Each rolled instance carries `gear` (see below); before decision 69 this field was named `weapon`. |
+| `POST` | `/v1/api/character/equipment/equip` | `{"slotId","equipmentInstanceId"}` | Equips an owned item in its own slot: `weapon`, `shield`, `helm`, `chest`, `legs`, `boots` or `amulet`. An item in the wrong slot is rejected with `invalid_param`. Every equipped item's rolled lines feed the combat profile. Refused while Combat is running. |
+| `POST` | `/v1/api/character/equipment/unequip` | `{"slotId"}` | Unequips the item in any of the seven slots. Refused while Combat is running. |
 | `GET` | `/v1/api/character/food-loadout` | — | The explicit equipped healing food and auto-heal threshold, or an empty loadout. |
 | `PUT` | `/v1/api/character/food-loadout` | `{"foodItemId","autoHealThresholdPercent"}` | Saves one canonical healing food (or empty string to unequip) and a threshold in `(0, 100]`. |
 | `GET` | `/v1/api/character/healing-consumable-options` | — | Every canonical `restore_health` food/potion with `itemId`, `name`, `family`, `healAmount`, `ownedQuantity`, `equipped`, plus `autoHealThresholdPercent`. |
@@ -178,8 +180,8 @@ All need PostgreSQL and `Authorization: Bearer <token>`. Errors use the same `{"
 | `POST` | `/v1/api/character/potions/use` | `{"itemId":"potion_01","requestId"}` | Manually consumes one supported timed potion and writes/refreshed immutable effect state. Replays are owner-scoped and return `replayed: true`. |
 | `POST` | `/v1/api/character/consumables/use` | `{"itemId","requestId"}` | The Inventory Use action (decision 63). A `restore_health` food/potion debits one item and raises persistent Combat HP by its canonical amount, capped at max: `{"itemId","kind":"restore_health","healed","health":{"currentHp","maxHp"},"inventoryQuantity","replayed"}`. `potion_01` delegates to `potions/use` and returns `kind: "timed_effect"` with `effect`. Errors: `invalid_param` (not a usable consumable), `consumable_not_owned` 409, `consumable_health_full` 409, `battle_in_progress` / `battle_farm_in_progress` 409. Owner-scoped idempotent replay. |
 | `GET` | `/v1/api/character/health` | — | Persistent Combat health `{"currentHp","maxHp"}`; a never-fought character reports max HP. During a live Combat the stored value is the run's start value. |
-| `GET` | `/v1/api/shop/items` | — | Hearthmeadow Supply items. A weapon item has `templateId` and `weapon` `{"type","tier","baseLabel","baseMin","baseMax","attributeLines","offenseLines"}` describing what its roll can be; quantity is always 1. |
-| `POST` | `/v1/api/shop/buy` | `{"itemId","quantity","requestId"}` | Buys an item. A weapon is rolled on purchase and returned as `equipment` (with its `weapon` view). Replays return the same result. |
+| `GET` | `/v1/api/shop/items` | — | Hearthmeadow Supply items. A weapon, armour or amulet item has `templateId` and `gear` `{"type","slot","tier","baseLabel","baseMin","baseMax","attributeLines","bonusLines","bonusKind"}` describing what its roll can be (`bonusKind` is `offense`, `defense` or `bonus` for amulets); quantity is always 1. Tier-1 items: Copper Sword, Willow Bow, Willow Staff, Copper Helm/Chest/Legs/Boots/Shield and Quartz Amulet. |
+| `POST` | `/v1/api/shop/buy` | `{"itemId","quantity","requestId"}` | Buys an item. A weapon, armour piece or amulet is rolled on purchase and returned as `equipment` (with its `gear` view). Replays return the same result. |
 | `GET` | `/v1/api/character/potions/active` | — | Server-time-filtered active timed effects (`effects`, `serverNow`); expired rows are omitted without a background cleanup job. |
 | `GET` | `/v1/api/character/recipes/consumables` | — | The active canonical food/potion recipes with required skill level, current unlock state, canonical input/output quantities and the character's owned ingredient quantities. |
 | `POST` | `/v1/api/character/recipes/consumables/craft` | `{"recipeId","quantity","requestId"}` | Atomically debits canonical inputs and credits canonical output through inventory ledger rows. Client-supplied item IDs, rewards and effects are rejected because the body permits none. |

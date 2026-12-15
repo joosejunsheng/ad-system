@@ -1,0 +1,91 @@
+# Armour and amulet stat lines
+
+**Status: decided and implemented (decision 69, 2026-12-15).** The numbers are a first balance pass, not final. The rules live in `data/content/armour_stats.json`, which `tools/build_catalogue.py` generates. Weapons are covered in [WEAPON_STATS.md](WEAPON_STATS.md); armour and amulets reuse the same roll mechanics.
+
+## How a piece works
+
+A character wears up to seven items: a weapon, then five armour slots (shield, helm, chest, legs, boots) and an amulet. Every armour piece and amulet has:
+
+1. **Base line.** Always there. Armour: Flat Defense, sized by slot (chest is largest, then shield, legs, helm and boots). Amulet: Flat Max HP.
+2. **Attribute lines.** Armour rolls Vitality (60%), Agility (20%) or Wisdom (20%). An amulet can roll any of the seven attributes with equal odds. Each point works like one attribute level and grants no XP.
+3. **Bonus lines.** Armour rolls only defense lines. An amulet draws from the defense pool and the weapon offense pool together, at half the weapon values; its offense lines apply to whichever weapon is equipped.
+
+What is fixed and what is random is the same as for weapons:
+
+- **Fixed by tier:** how many attribute and bonus lines a piece has.
+- **Random on every craft, drop or purchase:** which stat each line gets (weighted, never the same stat twice) and each line's value.
+- **Final once rolled.** Each stored line keeps its range and roll band.
+- **Same rules for every source.** Crafting level does not change the odds.
+
+## Lines per tier
+
+| Tiers | Skill level | Armour: attribute + defense | Amulet: attribute + bonus |
+|---|---|---|---|
+| 1–3 | 1–6 | 1 + 1 | 1 + 2 |
+| 4–11 | 9–37 | 1 + 2 | 1 + 3 |
+| 12–15 | 42–58 | 2 + 2 | 2 + 3 |
+| 16–19 | 64–86 | 2 + 3 | 2 + 4 |
+| 20 | 95 | 2 + 3 | 2 + 5 |
+
+Armour carries fewer lines than a weapon of the same tier because a character wears five pieces.
+
+## Defense lines
+
+Weights are out of 81. Each slot shifts the odds a little:
+
+- **Shield:** Flat Defense and Damage Reduction ×1.5.
+- **Helm:** Magic Resistance and Crit Resistance ×1.5.
+- **Chest:** Flat Max HP and Max HP % ×1.5.
+- **Legs:** Flat Max HP and Flat Defense ×1.3.
+- **Boots:** Evasion ×2.
+
+Ranges per tier (Max HP, Evasion, Crit Resistance, Healing Received and Damage Reduction are percentages):
+
+| Stat | Weight | T1 | T4 | T8 | T12 | T16 | T20 |
+|---|---|---|---|---|---|---|---|
+| Flat Max HP | 18 | 15–20 | 26–34 | 52–70 | 107–143 | 220–293 | 450–600 |
+| Flat Defense | 17 | 3–4 | 8–10 | 18–24 | 37–49 | 76–101 | 154–205 |
+| Magic Resistance | 15 | 4–6 | 11–15 | 27–36 | 56–74 | 113–151 | 230–307 |
+| Max HP | 10 | 1.5–2 | 2–2.6 | 2.7–3.6 | 3.8–5.1 | 5.3–7.1 | 7.5–10 |
+| Evasion | 9 | 0.8–1 | 1–1.3 | 1.4–1.9 | 2.1–2.8 | 3.1–4.1 | 4.5–6 |
+| Crit Resistance | 6 | 1.5–2 | 2–2.7 | 2.9–3.9 | 4.2–5.6 | 6.1–8.2 | 9–12 |
+| Healing Received | 4 | 2.2–3 | 2.9–3.9 | 4.1–5.4 | 5.7–7.6 | 8–10.7 | 11.2–15 |
+| Damage Reduction | 2 | 0.8–1 | 1–1.3 | 1.4–1.9 | 2.1–2.8 | 3.1–4.1 | 4.5–6 |
+
+**Healing Received** is new with this decision. It raises every automatic heal during Combat (a 450 HP Elixir heals 495 at +10%). It does not change items used from the Inventory.
+
+## Base line ranges
+
+Armour's Flat Defense is sized so a full set of that tier cuts damage from the zone's monsters by roughly 8% at tier 1, rising to 16% at tier 20. The amulet's Max HP grows from 30 to 600.
+
+| Tier | Level | Shield | Helm | Chest | Legs | Boots | Amulet (Max HP) |
+|---|---|---|---|---|---|---|---|
+| 1 | 1 | 7–9 | 4–5 | 8–10 | 5–7 | 4–5 | 22–30 |
+| 4 | 9 | 16–21 | 8–10 | 17–23 | 12–16 | 8–10 | 36–48 |
+| 8 | 24 | 38–51 | 20–26 | 44–58 | 28–38 | 20–26 | 68–90 |
+| 12 | 42 | 80–106 | 40–53 | 89–119 | 60–80 | 40–53 | 128–170 |
+| 16 | 64 | 163–217 | 81–108 | 183–244 | 122–162 | 81–108 | 239–319 |
+| 20 | 95 | 330–440 | 165–220 | 371–495 | 248–330 | 165–220 | 450–600 |
+
+## Rolls and colours
+
+Identical to weapons: each line rolls between 75% and 100% of its tier maximum, and its colour shows where the roll landed: grey (bottom quarter, 25% of rolls), white (60%), blue (12%) and gold (top 5%, 3%).
+
+## What a set does
+
+Simulated with the real combat engine, a level-1 character in the first zone, one hour, average rolls:
+
+| Setup | Elixirs used per hour |
+|---|---|
+| No armour | 206 |
+| Full tier-1 set | 181 (−12%) |
+| Full tier-3 set | 160 (−22%) |
+
+Armour helps sustain but does not solve healing on its own; food balance is still open.
+
+## Not decided or not built yet
+
+- Armour crafting and drops. Tier-1 pieces are sold in Hearthmeadow Supply: helm 30, chest 50, legs 40, boots 30 and shield 40 gold; the Quartz Amulet 60 gold.
+- Equip level requirements are not enforced.
+- A shield can be worn with any weapon; there is no two-handed rule.
+- Late-game defense still falls behind monster scaling in the last zones and needs a balance pass.

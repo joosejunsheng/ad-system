@@ -84,12 +84,40 @@ for w in weapons['tiers']:
         assert w['attribute']['max']>=previous['attribute']['max'] and all(w['offense'][k]['max']>=previous['offense'][k]['max'] for k in offense_ids)
         assert all(w['base'][k]['max']>previous['base'][k]['max'] for k in w['base'])
     previous=w
+# Armour and amulet stat lines (decision 69): same floor and bands as weapons.
+armour=read('armour_stats')
+assert armour['bands']==bands and armour['floor']==weapons['floor']
+defense_ids=[d['id'] for d in armour['defense_stats']]
+assert len(set(defense_ids))==len(defense_ids) and all(d['weight']>0 and d['unit'] in ('flat','percent') for d in armour['defense_stats'])
+defense_weights={d['id']:d['weight'] for d in armour['defense_stats']}
+assert defense_weights['flatMaxHP']>defense_weights['critResistance']>defense_weights['damageReduction'] and defense_weights['flatDefense']>defense_weights['healingReceived']
+assert [o['id'] for o in armour['amulet_offense_stats']]==offense_ids
+ALL_ATTRIBUTES={'strength','agility','dexterity','intelligence','vitality','wisdom','luck'}
+assert set(armour['slots'])=={'shield','helm','chest','legs','boots','amulet'}
+for slot,spec in armour['slots'].items():
+    assert set(spec['attributes'])<=ALL_ATTRIBUTES and len(spec['attributes'])>=2 and all(w>0 for w in spec['attributes'].values())
+    assert set(spec['weight_multipliers'])<=set(defense_ids) and spec['base_stat']==('flatMaxHP' if slot=='amulet' else 'flatDefense')
+    if slot!='amulet':
+        assert set(spec['attributes'])<={'vitality','agility','wisdom'}
+assert [a['tier'] for a in armour['tiers']]==list(range(1,T+1)) and [a['level'] for a in armour['tiers']]==MILESTONES
+previous=None
+for a in armour['tiers']:
+    assert 1<=a['armour_lines']['attribute']<=2 and 1<=a['armour_lines']['defense']<=len(defense_ids)
+    assert 1<=a['amulet_lines']['attribute']<=2 and 1<=a['amulet_lines']['bonus']<=len(defense_ids)+len(offense_ids)
+    assert a['attribute']==weapons['tiers'][a['tier']-1]['attribute']
+    ranges=[a['attribute'],*a['base'].values(),*a['defense'].values(),*a['amulet_defense'].values(),*a['amulet_offense'].values()]
+    assert all(0<r['min']<=r['max'] for r in ranges) and set(a['base'])==set(armour['slots']) and set(a['defense'])==set(defense_ids)==set(a['amulet_defense']) and set(a['amulet_offense'])==set(offense_ids)
+    if previous:
+        assert a['zone_k']>=previous['zone_k'] and a['set_defense_max']>previous['set_defense_max']
+        assert all(a['base'][k]['max']>=previous['base'][k]['max'] for k in a['base']) and all(a['defense'][k]['max']>=previous['defense'][k]['max'] for k in defense_ids)
+    previous=a
 for e in gear:
     if e['slot'] in weapons['types']:
         tier_rules=weapons['tiers'][e['tier']-1]
         assert e.get('stat_rules')=='weapon_stats' and (e['initial_min'],e['initial_max'])==(tier_rules['base'][e['slot']]['min'],tier_rules['base'][e['slot']]['max'])
     else:
-        assert 'stat_rules' not in e
+        tier_rules=armour['tiers'][e['tier']-1]
+        assert e['slot'] in armour['slots'] and e.get('stat_rules')=='armour_stats' and (e['initial_min'],e['initial_max'])==(tier_rules['base'][e['slot']]['min'],tier_rules['base'][e['slot']]['max'])
     assert b['hidden_drop']['item_id'] in by_id and 0<b['hidden_drop']['probability_per_eligible_clear']<1
     for item in b['material_cache']: assert item['item_id'] in by_id
     for rid in b['blueprint_pool']: assert by_recipe[rid]['unlock']['boss_id']==b['id']
@@ -222,4 +250,4 @@ for monster in mock['monsters']:
     assert monster['monster_id'] not in catalog_ids and monster['zone_id'] not in {m['zone_id'] for m in monsters}, monster['monster_id']
     assert monster['loot_profile'] in loot_tables, monster['loot_profile']
 
-print(f'PASS: {len(skills)} independent {MAX}-level skills; {len(resources)} resources in {len(families)} families; {len(gear)} equipment templates ({len(weapons['tiers'])}-tier weapon stat lines); {len(recipes)} recipes; {len(training)} training actions; {len(stars["constellations"])} constellations (bonus cap {cap}%); {len(bosses)} legacy proposed bosses; {len(monsters)} final catalog monsters; {len(world_bosses["bosses"])} World Bosses across {len(world_bosses["tiers"])} tiers; {len(loot_tables)} loot table(s); {len(mock["monsters"])} mock monster(s). References, recipe acyclicity, caps, XP thresholds, encounter counts, and links validated.')
+print(f'PASS: {len(skills)} independent {MAX}-level skills; {len(resources)} resources in {len(families)} families; {len(gear)} equipment templates ({len(weapons['tiers'])}-tier weapon, armour and amulet stat lines); {len(recipes)} recipes; {len(training)} training actions; {len(stars["constellations"])} constellations (bonus cap {cap}%); {len(bosses)} legacy proposed bosses; {len(monsters)} final catalog monsters; {len(world_bosses["bosses"])} World Bosses across {len(world_bosses["tiers"])} tiers; {len(loot_tables)} loot table(s); {len(mock["monsters"])} mock monster(s). References, recipe acyclicity, caps, XP thresholds, encounter counts, and links validated.')

@@ -1,0 +1,3398 @@
+{
+  "status": "proposed",
+  "version": "armour-lines-2026-12-15",
+  "floor": 0.75,
+  "bands": [
+    {
+      "id": "grey",
+      "chance": 0.25,
+      "from": 0.0,
+      "to": 0.25
+    },
+    {
+      "id": "white",
+      "chance": 0.6,
+      "from": 0.25,
+      "to": 0.75
+    },
+    {
+      "id": "blue",
+      "chance": 0.12,
+      "from": 0.75,
+      "to": 0.95
+    },
+    {
+      "id": "gold",
+      "chance": 0.03,
+      "from": 0.95,
+      "to": 1.0
+    }
+  ],
+  "rules": [
+    "Armour and amulets roll like weapons, whatever their source: a base line, then the attribute and bonus lines the tier fixes, with random stats and values.",
+    "Armour (shield, helm, chest, legs, boots) has a Flat Defense base line and rolls only defense lines; attribute lines are Vitality, Agility or Wisdom.",
+    "An amulet has a Flat Max HP base line; its bonus lines come from the defense and weapon offense pools together, at half value, and its attribute lines can be any attribute.",
+    "An item never has the same attribute or bonus stat twice. Values roll from 75% to 100% of the maximum with the weapon quality bands.",
+    "Amulet offense lines apply to the equipped weapon's channel. Healing Received raises every heal during Combat."
+  ],
+  "defense_stats": [
+    {
+      "id": "flatMaxHP",
+      "label": "Flat Max HP",
+      "weight": 18,
+      "unit": "flat"
+    },
+    {
+      "id": "flatDefense",
+      "label": "Flat Defense",
+      "weight": 17,
+      "unit": "flat"
+    },
+    {
+      "id": "magicResistance",
+      "label": "Magic Resistance",
+      "weight": 15,
+      "unit": "flat"
+    },
+    {
+      "id": "maxHPPercent",
+      "label": "Max HP",
+      "weight": 10,
+      "unit": "percent"
+    },
+    {
+      "id": "evasion",
+      "label": "Evasion",
+      "weight": 9,
+      "unit": "percent"
+    },
+    {
+      "id": "critResistance",
+      "label": "Crit Resistance",
+      "weight": 6,
+      "unit": "percent"
+    },
+    {
+      "id": "healingReceived",
+      "label": "Healing Received",
+      "weight": 4,
+      "unit": "percent"
+    },
+    {
+      "id": "damageReduction",
+      "label": "Damage Reduction",
+      "weight": 2,
+      "unit": "percent"
+    }
+  ],
+  "amulet_offense_stats": [
+    {
+      "id": "flatAttack",
+      "label": "Flat Attack",
+      "weight": 17,
+      "unit": "flat"
+    },
+    {
+      "id": "flatWeaponAttack",
+      "label": "Flat Weapon Attack",
+      "weight": 17,
+      "unit": "flat"
+    },
+    {
+      "id": "penetration",
+      "label": "Penetration",
+      "weight": 15,
+      "unit": "percent"
+    },
+    {
+      "id": "accuracy",
+      "label": "Accuracy",
+      "weight": 13,
+      "unit": "flat"
+    },
+    {
+      "id": "attackPercent",
+      "label": "Attack",
+      "weight": 10,
+      "unit": "percent"
+    },
+    {
+      "id": "damagePercent",
+      "label": "Damage",
+      "weight": 8,
+      "unit": "percent"
+    },
+    {
+      "id": "attackSpeed",
+      "label": "Attack Speed",
+      "weight": 7,
+      "unit": "percent"
+    },
+    {
+      "id": "critChance",
+      "label": "Crit Chance",
+      "weight": 5,
+      "unit": "percent"
+    },
+    {
+      "id": "critDamage",
+      "label": "Crit Damage",
+      "weight": 4,
+      "unit": "percent"
+    },
+    {
+      "id": "lifesteal",
+      "label": "Lifesteal",
+      "weight": 2,
+      "unit": "percent"
+    },
+    {
+      "id": "bossDamage",
+      "label": "Boss Damage",
+      "weight": 1,
+      "unit": "percent"
+    }
+  ],
+  "slots": {
+    "shield": {
+      "base_stat": "flatDefense",
+      "base_label": "Flat Defense",
+      "attributes": {
+        "vitality": 60,
+        "agility": 20,
+        "wisdom": 20
+      },
+      "weight_multipliers": {
+        "flatDefense": 1.5,
+        "damageReduction": 1.5
+      }
+    },
+    "helm": {
+      "base_stat": "flatDefense",
+      "base_label": "Flat Defense",
+      "attributes": {
+        "vitality": 60,
+        "agility": 20,
+        "wisdom": 20
+      },
+      "weight_multipliers": {
+        "magicResistance": 1.5,
+        "critResistance": 1.5
+      }
+    },
+    "chest": {
+      "base_stat": "flatDefense",
+      "base_label": "Flat Defense",
+      "attributes": {
+        "vitality": 60,
+        "agility": 20,
+        "wisdom": 20
+      },
+      "weight_multipliers": {
+        "flatMaxHP": 1.5,
+        "maxHPPercent": 1.5
+      }
+    },
+    "legs": {
+      "base_stat": "flatDefense",
+      "base_label": "Flat Defense",
+      "attributes": {
+        "vitality": 60,
+        "agility": 20,
+        "wisdom": 20
+      },
+      "weight_multipliers": {
+        "flatMaxHP": 1.3,
+        "flatDefense": 1.3
+      }
+    },
+    "boots": {
+      "base_stat": "flatDefense",
+      "base_label": "Flat Defense",
+      "attributes": {
+        "vitality": 60,
+        "agility": 20,
+        "wisdom": 20
+      },
+      "weight_multipliers": {
+        "evasion": 2
+      }
+    },
+    "amulet": {
+      "base_stat": "flatMaxHP",
+      "base_label": "Flat Max HP",
+      "attributes": {
+        "strength": 1,
+        "agility": 1,
+        "dexterity": 1,
+        "intelligence": 1,
+        "vitality": 1,
+        "wisdom": 1,
+        "luck": 1
+      },
+      "weight_multipliers": {}
+    }
+  },
+  "tiers": [
+    {
+      "tier": 1,
+      "level": 1,
+      "zone_k": 250,
+      "set_defense_max": 35,
+      "armour_lines": {
+        "attribute": 1,
+        "defense": 1
+      },
+      "amulet_lines": {
+        "attribute": 1,
+        "bonus": 2
+      },
+      "base": {
+        "shield": {
+          "min": 7,
+          "max": 9
+        },
+        "helm": {
+          "min": 4,
+          "max": 5
+        },
+        "chest": {
+          "min": 8,
+          "max": 10
+        },
+        "legs": {
+          "min": 5,
+          "max": 7
+        },
+        "boots": {
+          "min": 4,
+          "max": 5
+        },
+        "amulet": {
+          "min": 22,
+          "max": 30
+        }
+      },
+      "attribute": {
+        "min": 2,
+        "max": 3
+      },
+      "defense": {
+        "flatMaxHP": {
+          "min": 15,
+          "max": 20
+        },
+        "flatDefense": {
+          "min": 3,
+          "max": 4
+        },
+        "magicResistance": {
+          "min": 4,
+          "max": 6
+        },
+        "maxHPPercent": {
+          "min": 1.5,
+          "max": 2.0
+        },
+        "evasion": {
+          "min": 0.8,
+          "max": 1.0
+        },
+        "critResistance": {
+          "min": 1.5,
+          "max": 2.0
+        },
+        "healingReceived": {
+          "min": 2.2,
+          "max": 3.0
+        },
+        "damageReduction": {
+          "min": 0.8,
+          "max": 1.0
+        }
+      },
+      "amulet_defense": {
+        "flatMaxHP": {
+          "min": 8,
+          "max": 10
+        },
+        "flatDefense": {
+          "min": 2,
+          "max": 2
+        },
+        "magicResistance": {
+          "min": 2,
+          "max": 3
+        },
+        "maxHPPercent": {
+          "min": 0.8,
+          "max": 1.0
+        },
+        "evasion": {
+          "min": 0.4,
+          "max": 0.5
+        },
+        "critResistance": {
+          "min": 0.8,
+          "max": 1.0
+        },
+        "healingReceived": {
+          "min": 1.1,
+          "max": 1.5
+        },
+        "damageReduction": {
+          "min": 0.4,
+          "max": 0.5
+        }
+      },
+      "amulet_offense": {
+        "flatAttack": {
+          "min": 2,
+          "max": 2
+        },
+        "flatWeaponAttack": {
+          "min": 2,
+          "max": 2
+        },
+        "penetration": {
+          "min": 0.4,
+          "max": 0.5
+        },
+        "accuracy": {
+          "min": 2,
+          "max": 2
+        },
+        "attackPercent": {
+          "min": 0.8,
+          "max": 1.0
+        },
+        "damagePercent": {
+          "min": 0.8,
+          "max": 1.0
+        },
+        "attackSpeed": {
+          "min": 0.4,
+          "max": 0.5
+        },
+        "critChance": {
+          "min": 0.4,
+          "max": 0.5
+        },
+        "critDamage": {
+          "min": 1.5,
+          "max": 2.0
+        },
+        "lifesteal": {
+          "min": 0.2,
+          "max": 0.2
+        },
+        "bossDamage": {
+          "min": 1.1,
+          "max": 1.5
+        }
+      }
+    },
+    {
+      "tier": 2,
+      "level": 3,
+      "zone_k": 328,
+      "set_defense_max": 46,
+      "armour_lines": {
+        "attribute": 1,
+        "defense": 1
+      },
+      "amulet_lines": {
+        "attribute": 1,
+        "bonus": 2
+      },
+      "base": {
+        "shield": {
+          "min": 9,
+          "max": 12
+        },
+        "helm": {
+          "min": 4,
+          "max": 6
+        },
+        "chest": {
+          "min": 10,
+          "max": 13
+        },
+        "legs": {
+          "min": 7,
+          "max": 9
+        },
+        "boots": {
+          "min": 4,
+          "max": 6
+        },
+        "amulet": {
+          "min": 26,
+          "max": 35
+        }
+      },
+      "attribute": {
+        "min": 2,
+        "max": 3
+      },
+      "defense": {
+        "flatMaxHP": {
+          "min": 18,
+          "max": 24
+        },
+        "flatDefense": {
+          "min": 4,
+          "max": 6
+        },
+        "magicResistance": {
+          "min": 6,
+          "max": 8
+        },
+        "maxHPPercent": {
+          "min": 1.7,
+          "max": 2.2
+        },
+        "evasion": {
+          "min": 0.8,
+          "max": 1.1
+        },
+        "critResistance": {
+          "min": 1.7,
+          "max": 2.2
+        },
+        "healingReceived": {
+          "min": 2.5,
+          "max": 3.3
+        },
+        "damageReduction": {
+          "min": 0.8,
+          "max": 1.1
+        }
+      },
+      "amulet_defense": {
+        "flatMaxHP": {
+          "min": 9,
+          "max": 12
+        },
+        "flatDefense": {
+          "min": 2,
+          "max": 3
+        },
+        "magicResistance": {
+          "min": 3,
+          "max": 4
+        },
+        "maxHPPercent": {
+          "min": 0.8,
+          "max": 1.1
+        },
+        "evasion": {
+          "min": 0.4,
+          "max": 0.5
+        },
+        "critResistance": {
+          "min": 0.8,
+          "max": 1.1
+        },
+        "healingReceived": {
+          "min": 1.2,
+          "max": 1.6
+        },
+        "damageReduction": {
+          "min": 0.4,
+          "max": 0.5
+        }
+      },
+      "amulet_offense": {
+        "flatAttack": {
+          "min": 2,
+          "max": 2
+        },
+        "flatWeaponAttack": {
+          "min": 2,
+          "max": 2
+        },
+        "penetration": {
+          "min": 0.4,
+          "max": 0.6
+        },
+        "accuracy": {
+          "min": 2,
+          "max": 2
+        },
+        "attackPercent": {
+          "min": 0.8,
+          "max": 1.1
+        },
+        "damagePercent": {
+          "min": 0.8,
+          "max": 1.1
+        },
+        "attackSpeed": {
+          "min": 0.4,
+          "max": 0.6
+        },
+        "critChance": {
+          "min": 0.4,
+          "max": 0.5
+        },
+        "critDamage": {
+          "min": 1.7,
+          "max": 2.2
+        },
+        "lifesteal": {
+          "min": 0.2,
+          "max": 0.3
+        },
+        "bossDamage": {
+          "min": 1.3,
+          "max": 1.7
+        }
+      }
+    },
+    {
+      "tier": 3,
+      "level": 6,
+      "zone_k": 432,
+      "set_defense_max": 61,
+      "armour_lines": {
+        "attribute": 1,
+        "defense": 1
+      },
+      "amulet_lines": {
+        "attribute": 1,
+        "bonus": 2
+      },
+      "base": {
+        "shield": {
+          "min": 12,
+          "max": 16
+        },
+        "helm": {
+          "min": 6,
+          "max": 8
+        },
+        "chest": {
+          "min": 14,
+          "max": 18
+        },
+        "legs": {
+          "min": 9,
+          "max": 12
+        },
+        "boots": {
+          "min": 6,
+          "max": 8
+        },
+        "amulet": {
+          "min": 31,
+          "max": 41
+        }
+      },
+      "attribute": {
+        "min": 3,
+        "max": 4
+      },
+      "defense": {
+        "flatMaxHP": {
+          "min": 22,
+          "max": 29
+        },
+        "flatDefense": {
+          "min": 5,
+          "max": 7
+        },
+        "magicResistance": {
+          "min": 8,
+          "max": 11
+        },
+        "maxHPPercent": {
+          "min": 1.8,
+          "max": 2.4
+        },
+        "evasion": {
+          "min": 0.9,
+          "max": 1.2
+        },
+        "critResistance": {
+          "min": 1.8,
+          "max": 2.4
+        },
+        "healingReceived": {
+          "min": 2.7,
+          "max": 3.6
+        },
+        "damageReduction": {
+          "min": 0.9,
+          "max": 1.2
+        }
+      },
+      "amulet_defense": {
+        "flatMaxHP": {
+          "min": 10,
+          "max": 14
+        },
+        "flatDefense": {
+          "min": 3,
+          "max": 4
+        },
+        "magicResistance": {
+          "min": 4,
+          "max": 5
+        },
+        "maxHPPercent": {
+          "min": 0.9,
+          "max": 1.2
+        },
+        "evasion": {
+          "min": 0.4,
+          "max": 0.6
+        },
+        "critResistance": {
+          "min": 0.9,
+          "max": 1.2
+        },
+        "healingReceived": {
+          "min": 1.4,
+          "max": 1.8
+        },
+        "damageReduction": {
+          "min": 0.4,
+          "max": 0.6
+        }
+      },
+      "amulet_offense": {
+        "flatAttack": {
+          "min": 2,
+          "max": 2
+        },
+        "flatWeaponAttack": {
+          "min": 2,
+          "max": 3
+        },
+        "penetration": {
+          "min": 0.4,
+          "max": 0.6
+        },
+        "accuracy": {
+          "min": 2,
+          "max": 2
+        },
+        "attackPercent": {
+          "min": 0.9,
+          "max": 1.2
+        },
+        "damagePercent": {
+          "min": 0.9,
+          "max": 1.2
+        },
+        "attackSpeed": {
+          "min": 0.4,
+          "max": 0.6
+        },
+        "critChance": {
+          "min": 0.4,
+          "max": 0.6
+        },
+        "critDamage": {
+          "min": 1.9,
+          "max": 2.5
+        },
+        "lifesteal": {
+          "min": 0.2,
+          "max": 0.3
+        },
+        "bossDamage": {
+          "min": 1.4,
+          "max": 1.8
+        }
+      }
+    },
+    {
+      "tier": 4,
+      "level": 9,
+      "zone_k": 572,
+      "set_defense_max": 81,
+      "armour_lines": {
+        "attribute": 1,
+        "defense": 2
+      },
+      "amulet_lines": {
+        "attribute": 1,
+        "bonus": 3
+      },
+      "base": {
+        "shield": {
+          "min": 16,
+          "max": 21
+        },
+        "helm": {
+          "min": 8,
+          "max": 10
+        },
+        "chest": {
+          "min": 17,
+          "max": 23
+        },
+        "legs": {
+          "min": 12,
+          "max": 16
+        },
+        "boots": {
+          "min": 8,
+          "max": 10
+        },
+        "amulet": {
+          "min": 36,
+          "max": 48
+        }
+      },
+      "attribute": {
+        "min": 3,
+        "max": 4
+      },
+      "defense": {
+        "flatMaxHP": {
+          "min": 26,
+          "max": 34
+        },
+        "flatDefense": {
+          "min": 8,
+          "max": 10
+        },
+        "magicResistance": {
+          "min": 11,
+          "max": 15
+        },
+        "maxHPPercent": {
+          "min": 2.0,
+          "max": 2.6
+        },
+        "evasion": {
+          "min": 1.0,
+          "max": 1.3
+        },
+        "critResistance": {
+          "min": 2.0,
+          "max": 2.7
+        },
+        "healingReceived": {
+          "min": 2.9,
+          "max": 3.9
+        },
+        "damageReduction": {
+          "min": 1.0,
+          "max": 1.3
+        }
+      },
+      "amulet_defense": {
+        "flatMaxHP": {
+          "min": 13,
+          "max": 17
+        },
+        "flatDefense": {
+          "min": 4,
+          "max": 5
+        },
+        "magicResistance": {
+          "min": 5,
+          "max": 7
+        },
+        "maxHPPercent": {
+          "min": 1.0,
+          "max": 1.3
+        },
+        "evasion": {
+          "min": 0.5,
+          "max": 0.7
+        },
+        "critResistance": {
+          "min": 1.0,
+          "max": 1.3
+        },
+        "healingReceived": {
+          "min": 1.4,
+          "max": 1.9
+        },
+        "damageReduction": {
+          "min": 0.5,
+          "max": 0.7
+        }
+      },
+      "amulet_offense": {
+        "flatAttack": {
+          "min": 2,
+          "max": 2
+        },
+        "flatWeaponAttack": {
+          "min": 2,
+          "max": 3
+        },
+        "penetration": {
+          "min": 0.5,
+          "max": 0.7
+        },
+        "accuracy": {
+          "min": 2,
+          "max": 2
+        },
+        "attackPercent": {
+          "min": 1.0,
+          "max": 1.3
+        },
+        "damagePercent": {
+          "min": 1.0,
+          "max": 1.3
+        },
+        "attackSpeed": {
+          "min": 0.5,
+          "max": 0.7
+        },
+        "critChance": {
+          "min": 0.5,
+          "max": 0.7
+        },
+        "critDamage": {
+          "min": 2.0,
+          "max": 2.7
+        },
+        "lifesteal": {
+          "min": 0.2,
+          "max": 0.3
+        },
+        "bossDamage": {
+          "min": 1.5,
+          "max": 2.0
+        }
+      }
+    },
+    {
+      "tier": 5,
+      "level": 12,
+      "zone_k": 720,
+      "set_defense_max": 104,
+      "armour_lines": {
+        "attribute": 1,
+        "defense": 2
+      },
+      "amulet_lines": {
+        "attribute": 1,
+        "bonus": 3
+      },
+      "base": {
+        "shield": {
+          "min": 20,
+          "max": 27
+        },
+        "helm": {
+          "min": 10,
+          "max": 13
+        },
+        "chest": {
+          "min": 22,
+          "max": 30
+        },
+        "legs": {
+          "min": 15,
+          "max": 20
+        },
+        "boots": {
+          "min": 10,
+          "max": 13
+        },
+        "amulet": {
+          "min": 42,
+          "max": 56
+        }
+      },
+      "attribute": {
+        "min": 3,
+        "max": 4
+      },
+      "defense": {
+        "flatMaxHP": {
+          "min": 31,
+          "max": 41
+        },
+        "flatDefense": {
+          "min": 9,
+          "max": 12
+        },
+        "magicResistance": {
+          "min": 14,
+          "max": 19
+        },
+        "maxHPPercent": {
+          "min": 2.1,
+          "max": 2.8
+        },
+        "evasion": {
+          "min": 1.1,
+          "max": 1.5
+        },
+        "critResistance": {
+          "min": 2.2,
+          "max": 2.9
+        },
+        "healingReceived": {
+          "min": 3.2,
+          "max": 4.2
+        },
+        "damageReduction": {
+          "min": 1.1,
+          "max": 1.5
+        }
+      },
+      "amulet_defense": {
+        "flatMaxHP": {
+          "min": 15,
+          "max": 20
+        },
+        "flatDefense": {
+          "min": 4,
+          "max": 6
+        },
+        "magicResistance": {
+          "min": 7,
+          "max": 9
+        },
+        "maxHPPercent": {
+          "min": 1.0,
+          "max": 1.4
+        },
+        "evasion": {
+          "min": 0.5,
+          "max": 0.7
+        },
+        "critResistance": {
+          "min": 1.1,
+          "max": 1.5
+        },
+        "healingReceived": {
+          "min": 1.6,
+          "max": 2.1
+        },
+        "damageReduction": {
+          "min": 0.5,
+          "max": 0.7
+        }
+      },
+      "amulet_offense": {
+        "flatAttack": {
+          "min": 2,
+          "max": 3
+        },
+        "flatWeaponAttack": {
+          "min": 3,
+          "max": 4
+        },
+        "penetration": {
+          "min": 0.6,
+          "max": 0.8
+        },
+        "accuracy": {
+          "min": 2,
+          "max": 2
+        },
+        "attackPercent": {
+          "min": 1.0,
+          "max": 1.4
+        },
+        "damagePercent": {
+          "min": 1.0,
+          "max": 1.4
+        },
+        "attackSpeed": {
+          "min": 0.6,
+          "max": 0.8
+        },
+        "critChance": {
+          "min": 0.5,
+          "max": 0.7
+        },
+        "critDamage": {
+          "min": 2.3,
+          "max": 3.1
+        },
+        "lifesteal": {
+          "min": 0.3,
+          "max": 0.4
+        },
+        "bossDamage": {
+          "min": 1.7,
+          "max": 2.2
+        }
+      }
+    },
+    {
+      "tier": 6,
+      "level": 16,
+      "zone_k": 870,
+      "set_defense_max": 129,
+      "armour_lines": {
+        "attribute": 1,
+        "defense": 2
+      },
+      "amulet_lines": {
+        "attribute": 1,
+        "bonus": 3
+      },
+      "base": {
+        "shield": {
+          "min": 25,
+          "max": 33
+        },
+        "helm": {
+          "min": 13,
+          "max": 17
+        },
+        "chest": {
+          "min": 28,
+          "max": 37
+        },
+        "legs": {
+          "min": 19,
+          "max": 25
+        },
+        "boots": {
+          "min": 13,
+          "max": 17
+        },
+        "amulet": {
+          "min": 50,
+          "max": 66
+        }
+      },
+      "attribute": {
+        "min": 4,
+        "max": 5
+      },
+      "defense": {
+        "flatMaxHP": {
+          "min": 37,
+          "max": 49
+        },
+        "flatDefense": {
+          "min": 11,
+          "max": 15
+        },
+        "magicResistance": {
+          "min": 17,
+          "max": 23
+        },
+        "maxHPPercent": {
+          "min": 2.3,
+          "max": 3.1
+        },
+        "evasion": {
+          "min": 1.2,
+          "max": 1.6
+        },
+        "critResistance": {
+          "min": 2.4,
+          "max": 3.2
+        },
+        "healingReceived": {
+          "min": 3.4,
+          "max": 4.6
+        },
+        "damageReduction": {
+          "min": 1.2,
+          "max": 1.6
+        }
+      },
+      "amulet_defense": {
+        "flatMaxHP": {
+          "min": 18,
+          "max": 24
+        },
+        "flatDefense": {
+          "min": 6,
+          "max": 8
+        },
+        "magicResistance": {
+          "min": 9,
+          "max": 12
+        },
+        "maxHPPercent": {
+          "min": 1.1,
+          "max": 1.5
+        },
+        "evasion": {
+          "min": 0.6,
+          "max": 0.8
+        },
+        "critResistance": {
+          "min": 1.2,
+          "max": 1.6
+        },
+        "healingReceived": {
+          "min": 1.7,
+          "max": 2.3
+        },
+        "damageReduction": {
+          "min": 0.6,
+          "max": 0.8
+        }
+      },
+      "amulet_offense": {
+        "flatAttack": {
+          "min": 2,
+          "max": 3
+        },
+        "flatWeaponAttack": {
+          "min": 3,
+          "max": 4
+        },
+        "penetration": {
+          "min": 0.8,
+          "max": 1.0
+        },
+        "accuracy": {
+          "min": 2,
+          "max": 2
+        },
+        "attackPercent": {
+          "min": 1.1,
+          "max": 1.5
+        },
+        "damagePercent": {
+          "min": 1.1,
+          "max": 1.5
+        },
+        "attackSpeed": {
+          "min": 0.7,
+          "max": 0.9
+        },
+        "critChance": {
+          "min": 0.6,
+          "max": 0.8
+        },
+        "critDamage": {
+          "min": 2.5,
+          "max": 3.4
+        },
+        "lifesteal": {
+          "min": 0.3,
+          "max": 0.4
+        },
+        "bossDamage": {
+          "min": 1.9,
+          "max": 2.5
+        }
+      }
+    },
+    {
+      "tier": 7,
+      "level": 20,
+      "zone_k": 1052,
+      "set_defense_max": 160,
+      "armour_lines": {
+        "attribute": 1,
+        "defense": 2
+      },
+      "amulet_lines": {
+        "attribute": 1,
+        "bonus": 3
+      },
+      "base": {
+        "shield": {
+          "min": 31,
+          "max": 41
+        },
+        "helm": {
+          "min": 16,
+          "max": 21
+        },
+        "chest": {
+          "min": 35,
+          "max": 47
+        },
+        "legs": {
+          "min": 23,
+          "max": 31
+        },
+        "boots": {
+          "min": 16,
+          "max": 21
+        },
+        "amulet": {
+          "min": 58,
+          "max": 77
+        }
+      },
+      "attribute": {
+        "min": 4,
+        "max": 5
+      },
+      "defense": {
+        "flatMaxHP": {
+          "min": 44,
+          "max": 59
+        },
+        "flatDefense": {
+          "min": 14,
+          "max": 19
+        },
+        "magicResistance": {
+          "min": 22,
+          "max": 29
+        },
+        "maxHPPercent": {
+          "min": 2.5,
+          "max": 3.3
+        },
+        "evasion": {
+          "min": 1.4,
+          "max": 1.8
+        },
+        "critResistance": {
+          "min": 2.6,
+          "max": 3.5
+        },
+        "healingReceived": {
+          "min": 3.8,
+          "max": 5.0
+        },
+        "damageReduction": {
+          "min": 1.4,
+          "max": 1.8
+        }
+      },
+      "amulet_defense": {
+        "flatMaxHP": {
+          "min": 22,
+          "max": 29
+        },
+        "flatDefense": {
+          "min": 8,
+          "max": 10
+        },
+        "magicResistance": {
+          "min": 10,
+          "max": 14
+        },
+        "maxHPPercent": {
+          "min": 1.3,
+          "max": 1.7
+        },
+        "evasion": {
+          "min": 0.7,
+          "max": 0.9
+        },
+        "critResistance": {
+          "min": 1.4,
+          "max": 1.8
+        },
+        "healingReceived": {
+          "min": 1.9,
+          "max": 2.5
+        },
+        "damageReduction": {
+          "min": 0.7,
+          "max": 0.9
+        }
+      },
+      "amulet_offense": {
+        "flatAttack": {
+          "min": 3,
+          "max": 4
+        },
+        "flatWeaponAttack": {
+          "min": 4,
+          "max": 5
+        },
+        "penetration": {
+          "min": 0.8,
+          "max": 1.1
+        },
+        "accuracy": {
+          "min": 2,
+          "max": 3
+        },
+        "attackPercent": {
+          "min": 1.3,
+          "max": 1.7
+        },
+        "damagePercent": {
+          "min": 1.3,
+          "max": 1.7
+        },
+        "attackSpeed": {
+          "min": 0.8,
+          "max": 1.0
+        },
+        "critChance": {
+          "min": 0.7,
+          "max": 0.9
+        },
+        "critDamage": {
+          "min": 2.8,
+          "max": 3.8
+        },
+        "lifesteal": {
+          "min": 0.4,
+          "max": 0.5
+        },
+        "bossDamage": {
+          "min": 2.0,
+          "max": 2.7
+        }
+      }
+    },
+    {
+      "tier": 8,
+      "level": 24,
+      "zone_k": 1266,
+      "set_defense_max": 199,
+      "armour_lines": {
+        "attribute": 1,
+        "defense": 2
+      },
+      "amulet_lines": {
+        "attribute": 1,
+        "bonus": 3
+      },
+      "base": {
+        "shield": {
+          "min": 38,
+          "max": 51
+        },
+        "helm": {
+          "min": 20,
+          "max": 26
+        },
+        "chest": {
+          "min": 44,
+          "max": 58
+        },
+        "legs": {
+          "min": 28,
+          "max": 38
+        },
+        "boots": {
+          "min": 20,
+          "max": 26
+        },
+        "amulet": {
+          "min": 68,
+          "max": 90
+        }
+      },
+      "attribute": {
+        "min": 4,
+        "max": 6
+      },
+      "defense": {
+        "flatMaxHP": {
+          "min": 52,
+          "max": 70
+        },
+        "flatDefense": {
+          "min": 18,
+          "max": 24
+        },
+        "magicResistance": {
+          "min": 27,
+          "max": 36
+        },
+        "maxHPPercent": {
+          "min": 2.7,
+          "max": 3.6
+        },
+        "evasion": {
+          "min": 1.4,
+          "max": 1.9
+        },
+        "critResistance": {
+          "min": 2.9,
+          "max": 3.9
+        },
+        "healingReceived": {
+          "min": 4.1,
+          "max": 5.4
+        },
+        "damageReduction": {
+          "min": 1.4,
+          "max": 1.9
+        }
+      },
+      "amulet_defense": {
+        "flatMaxHP": {
+          "min": 26,
+          "max": 35
+        },
+        "flatDefense": {
+          "min": 9,
+          "max": 12
+        },
+        "magicResistance": {
+          "min": 14,
+          "max": 18
+        },
+        "maxHPPercent": {
+          "min": 1.4,
+          "max": 1.8
+        },
+        "evasion": {
+          "min": 0.8,
+          "max": 1.0
+        },
+        "critResistance": {
+          "min": 1.4,
+          "max": 1.9
+        },
+        "healingReceived": {
+          "min": 2.0,
+          "max": 2.7
+        },
+        "damageReduction": {
+          "min": 0.8,
+          "max": 1.0
+        }
+      },
+      "amulet_offense": {
+        "flatAttack": {
+          "min": 4,
+          "max": 5
+        },
+        "flatWeaponAttack": {
+          "min": 4,
+          "max": 6
+        },
+        "penetration": {
+          "min": 0.9,
+          "max": 1.2
+        },
+        "accuracy": {
+          "min": 2,
+          "max": 3
+        },
+        "attackPercent": {
+          "min": 1.4,
+          "max": 1.8
+        },
+        "damagePercent": {
+          "min": 1.4,
+          "max": 1.8
+        },
+        "attackSpeed": {
+          "min": 0.8,
+          "max": 1.1
+        },
+        "critChance": {
+          "min": 0.8,
+          "max": 1.0
+        },
+        "critDamage": {
+          "min": 3.2,
+          "max": 4.2
+        },
+        "lifesteal": {
+          "min": 0.4,
+          "max": 0.5
+        },
+        "bossDamage": {
+          "min": 2.2,
+          "max": 3.0
+        }
+      }
+    },
+    {
+      "tier": 9,
+      "level": 28,
+      "zone_k": 1461,
+      "set_defense_max": 237,
+      "armour_lines": {
+        "attribute": 1,
+        "defense": 2
+      },
+      "amulet_lines": {
+        "attribute": 1,
+        "bonus": 3
+      },
+      "base": {
+        "shield": {
+          "min": 46,
+          "max": 61
+        },
+        "helm": {
+          "min": 23,
+          "max": 31
+        },
+        "chest": {
+          "min": 52,
+          "max": 69
+        },
+        "legs": {
+          "min": 34,
+          "max": 46
+        },
+        "boots": {
+          "min": 23,
+          "max": 31
+        },
+        "amulet": {
+          "min": 80,
+          "max": 106
+        }
+      },
+      "attribute": {
+        "min": 4,
+        "max": 6
+      },
+      "defense": {
+        "flatMaxHP": {
+          "min": 63,
+          "max": 84
+        },
+        "flatDefense": {
+          "min": 21,
+          "max": 28
+        },
+        "magicResistance": {
+          "min": 32,
+          "max": 43
+        },
+        "maxHPPercent": {
+          "min": 2.9,
+          "max": 3.9
+        },
+        "evasion": {
+          "min": 1.6,
+          "max": 2.1
+        },
+        "critResistance": {
+          "min": 3.2,
+          "max": 4.3
+        },
+        "healingReceived": {
+          "min": 4.4,
+          "max": 5.9
+        },
+        "damageReduction": {
+          "min": 1.6,
+          "max": 2.1
+        }
+      },
+      "amulet_defense": {
+        "flatMaxHP": {
+          "min": 32,
+          "max": 42
+        },
+        "flatDefense": {
+          "min": 10,
+          "max": 14
+        },
+        "magicResistance": {
+          "min": 16,
+          "max": 21
+        },
+        "maxHPPercent": {
+          "min": 1.5,
+          "max": 2.0
+        },
+        "evasion": {
+          "min": 0.8,
+          "max": 1.1
+        },
+        "critResistance": {
+          "min": 1.6,
+          "max": 2.1
+        },
+        "healingReceived": {
+          "min": 2.2,
+          "max": 3.0
+        },
+        "damageReduction": {
+          "min": 0.8,
+          "max": 1.1
+        }
+      },
+      "amulet_offense": {
+        "flatAttack": {
+          "min": 4,
+          "max": 5
+        },
+        "flatWeaponAttack": {
+          "min": 5,
+          "max": 7
+        },
+        "penetration": {
+          "min": 1.0,
+          "max": 1.4
+        },
+        "accuracy": {
+          "min": 2,
+          "max": 3
+        },
+        "attackPercent": {
+          "min": 1.5,
+          "max": 2.0
+        },
+        "damagePercent": {
+          "min": 1.5,
+          "max": 2.0
+        },
+        "attackSpeed": {
+          "min": 0.9,
+          "max": 1.2
+        },
+        "critChance": {
+          "min": 0.8,
+          "max": 1.1
+        },
+        "critDamage": {
+          "min": 3.5,
+          "max": 4.7
+        },
+        "lifesteal": {
+          "min": 0.4,
+          "max": 0.6
+        },
+        "bossDamage": {
+          "min": 2.5,
+          "max": 3.3
+        }
+      }
+    },
+    {
+      "tier": 10,
+      "level": 32,
+      "zone_k": 1694,
+      "set_defense_max": 284,
+      "armour_lines": {
+        "attribute": 1,
+        "defense": 2
+      },
+      "amulet_lines": {
+        "attribute": 1,
+        "bonus": 3
+      },
+      "base": {
+        "shield": {
+          "min": 55,
+          "max": 73
+        },
+        "helm": {
+          "min": 28,
+          "max": 37
+        },
+        "chest": {
+          "min": 62,
+          "max": 82
+        },
+        "legs": {
+          "min": 41,
+          "max": 55
+        },
+        "boots": {
+          "min": 28,
+          "max": 37
+        },
+        "amulet": {
+          "min": 93,
+          "max": 124
+        }
+      },
+      "attribute": {
+        "min": 5,
+        "max": 7
+      },
+      "defense": {
+        "flatMaxHP": {
+          "min": 75,
+          "max": 100
+        },
+        "flatDefense": {
+          "min": 26,
+          "max": 34
+        },
+        "magicResistance": {
+          "min": 38,
+          "max": 51
+        },
+        "maxHPPercent": {
+          "min": 3.2,
+          "max": 4.3
+        },
+        "evasion": {
+          "min": 1.7,
+          "max": 2.3
+        },
+        "critResistance": {
+          "min": 3.5,
+          "max": 4.7
+        },
+        "healingReceived": {
+          "min": 4.8,
+          "max": 6.4
+        },
+        "damageReduction": {
+          "min": 1.7,
+          "max": 2.3
+        }
+      },
+      "amulet_defense": {
+        "flatMaxHP": {
+          "min": 38,
+          "max": 50
+        },
+        "flatDefense": {
+          "min": 13,
+          "max": 17
+        },
+        "magicResistance": {
+          "min": 20,
+          "max": 26
+        },
+        "maxHPPercent": {
+          "min": 1.6,
+          "max": 2.1
+        },
+        "evasion": {
+          "min": 0.9,
+          "max": 1.2
+        },
+        "critResistance": {
+          "min": 1.7,
+          "max": 2.3
+        },
+        "healingReceived": {
+          "min": 2.4,
+          "max": 3.2
+        },
+        "damageReduction": {
+          "min": 0.9,
+          "max": 1.2
+        }
+      },
+      "amulet_offense": {
+        "flatAttack": {
+          "min": 4,
+          "max": 6
+        },
+        "flatWeaponAttack": {
+          "min": 6,
+          "max": 8
+        },
+        "penetration": {
+          "min": 1.2,
+          "max": 1.6
+        },
+        "accuracy": {
+          "min": 3,
+          "max": 4
+        },
+        "attackPercent": {
+          "min": 1.6,
+          "max": 2.1
+        },
+        "damagePercent": {
+          "min": 1.6,
+          "max": 2.1
+        },
+        "attackSpeed": {
+          "min": 1.0,
+          "max": 1.3
+        },
+        "critChance": {
+          "min": 0.9,
+          "max": 1.2
+        },
+        "critDamage": {
+          "min": 3.9,
+          "max": 5.2
+        },
+        "lifesteal": {
+          "min": 0.5,
+          "max": 0.7
+        },
+        "bossDamage": {
+          "min": 2.8,
+          "max": 3.7
+        }
+      }
+    },
+    {
+      "tier": 11,
+      "level": 37,
+      "zone_k": 1983,
+      "set_defense_max": 343,
+      "armour_lines": {
+        "attribute": 1,
+        "defense": 2
+      },
+      "amulet_lines": {
+        "attribute": 1,
+        "bonus": 3
+      },
+      "base": {
+        "shield": {
+          "min": 66,
+          "max": 88
+        },
+        "helm": {
+          "min": 33,
+          "max": 44
+        },
+        "chest": {
+          "min": 75,
+          "max": 100
+        },
+        "legs": {
+          "min": 50,
+          "max": 66
+        },
+        "boots": {
+          "min": 33,
+          "max": 44
+        },
+        "amulet": {
+          "min": 109,
+          "max": 145
+        }
+      },
+      "attribute": {
+        "min": 5,
+        "max": 7
+      },
+      "defense": {
+        "flatMaxHP": {
+          "min": 90,
+          "max": 120
+        },
+        "flatDefense": {
+          "min": 31,
+          "max": 41
+        },
+        "magicResistance": {
+          "min": 46,
+          "max": 62
+        },
+        "maxHPPercent": {
+          "min": 3.5,
+          "max": 4.7
+        },
+        "evasion": {
+          "min": 2.0,
+          "max": 2.6
+        },
+        "critResistance": {
+          "min": 3.8,
+          "max": 5.1
+        },
+        "healingReceived": {
+          "min": 5.2,
+          "max": 7.0
+        },
+        "damageReduction": {
+          "min": 2.0,
+          "max": 2.6
+        }
+      },
+      "amulet_defense": {
+        "flatMaxHP": {
+          "min": 45,
+          "max": 60
+        },
+        "flatDefense": {
+          "min": 16,
+          "max": 21
+        },
+        "magicResistance": {
+          "min": 23,
+          "max": 31
+        },
+        "maxHPPercent": {
+          "min": 1.7,
+          "max": 2.3
+        },
+        "evasion": {
+          "min": 1.0,
+          "max": 1.3
+        },
+        "critResistance": {
+          "min": 2.0,
+          "max": 2.6
+        },
+        "healingReceived": {
+          "min": 2.6,
+          "max": 3.5
+        },
+        "damageReduction": {
+          "min": 1.0,
+          "max": 1.3
+        }
+      },
+      "amulet_offense": {
+        "flatAttack": {
+          "min": 5,
+          "max": 7
+        },
+        "flatWeaponAttack": {
+          "min": 8,
+          "max": 10
+        },
+        "penetration": {
+          "min": 1.4,
+          "max": 1.8
+        },
+        "accuracy": {
+          "min": 3,
+          "max": 4
+        },
+        "attackPercent": {
+          "min": 1.7,
+          "max": 2.3
+        },
+        "damagePercent": {
+          "min": 1.7,
+          "max": 2.3
+        },
+        "attackSpeed": {
+          "min": 1.1,
+          "max": 1.5
+        },
+        "critChance": {
+          "min": 1.0,
+          "max": 1.3
+        },
+        "critDamage": {
+          "min": 4.3,
+          "max": 5.8
+        },
+        "lifesteal": {
+          "min": 0.5,
+          "max": 0.7
+        },
+        "bossDamage": {
+          "min": 3.1,
+          "max": 4.1
+        }
+      }
+    },
+    {
+      "tier": 12,
+      "level": 42,
+      "zone_k": 2304,
+      "set_defense_max": 411,
+      "armour_lines": {
+        "attribute": 2,
+        "defense": 2
+      },
+      "amulet_lines": {
+        "attribute": 2,
+        "bonus": 3
+      },
+      "base": {
+        "shield": {
+          "min": 80,
+          "max": 106
+        },
+        "helm": {
+          "min": 40,
+          "max": 53
+        },
+        "chest": {
+          "min": 89,
+          "max": 119
+        },
+        "legs": {
+          "min": 60,
+          "max": 80
+        },
+        "boots": {
+          "min": 40,
+          "max": 53
+        },
+        "amulet": {
+          "min": 128,
+          "max": 170
+        }
+      },
+      "attribute": {
+        "min": 6,
+        "max": 8
+      },
+      "defense": {
+        "flatMaxHP": {
+          "min": 107,
+          "max": 143
+        },
+        "flatDefense": {
+          "min": 37,
+          "max": 49
+        },
+        "magicResistance": {
+          "min": 56,
+          "max": 74
+        },
+        "maxHPPercent": {
+          "min": 3.8,
+          "max": 5.1
+        },
+        "evasion": {
+          "min": 2.1,
+          "max": 2.8
+        },
+        "critResistance": {
+          "min": 4.2,
+          "max": 5.6
+        },
+        "healingReceived": {
+          "min": 5.7,
+          "max": 7.6
+        },
+        "damageReduction": {
+          "min": 2.1,
+          "max": 2.8
+        }
+      },
+      "amulet_defense": {
+        "flatMaxHP": {
+          "min": 54,
+          "max": 72
+        },
+        "flatDefense": {
+          "min": 19,
+          "max": 25
+        },
+        "magicResistance": {
+          "min": 28,
+          "max": 37
+        },
+        "maxHPPercent": {
+          "min": 1.9,
+          "max": 2.5
+        },
+        "evasion": {
+          "min": 1.0,
+          "max": 1.4
+        },
+        "critResistance": {
+          "min": 2.1,
+          "max": 2.8
+        },
+        "healingReceived": {
+          "min": 2.8,
+          "max": 3.8
+        },
+        "damageReduction": {
+          "min": 1.0,
+          "max": 1.4
+        }
+      },
+      "amulet_offense": {
+        "flatAttack": {
+          "min": 6,
+          "max": 8
+        },
+        "flatWeaponAttack": {
+          "min": 8,
+          "max": 11
+        },
+        "penetration": {
+          "min": 1.6,
+          "max": 2.1
+        },
+        "accuracy": {
+          "min": 3,
+          "max": 4
+        },
+        "attackPercent": {
+          "min": 1.9,
+          "max": 2.5
+        },
+        "damagePercent": {
+          "min": 1.9,
+          "max": 2.5
+        },
+        "attackSpeed": {
+          "min": 1.3,
+          "max": 1.7
+        },
+        "critChance": {
+          "min": 1.0,
+          "max": 1.4
+        },
+        "critDamage": {
+          "min": 4.8,
+          "max": 6.4
+        },
+        "lifesteal": {
+          "min": 0.6,
+          "max": 0.8
+        },
+        "bossDamage": {
+          "min": 3.4,
+          "max": 4.5
+        }
+      }
+    },
+    {
+      "tier": 13,
+      "level": 47,
+      "zone_k": 2665,
+      "set_defense_max": 491,
+      "armour_lines": {
+        "attribute": 2,
+        "defense": 2
+      },
+      "amulet_lines": {
+        "attribute": 2,
+        "bonus": 3
+      },
+      "base": {
+        "shield": {
+          "min": 95,
+          "max": 127
+        },
+        "helm": {
+          "min": 47,
+          "max": 63
+        },
+        "chest": {
+          "min": 106,
+          "max": 142
+        },
+        "legs": {
+          "min": 71,
+          "max": 95
+        },
+        "boots": {
+          "min": 47,
+          "max": 63
+        },
+        "amulet": {
+          "min": 149,
+          "max": 199
+        }
+      },
+      "attribute": {
+        "min": 7,
+        "max": 9
+      },
+      "defense": {
+        "flatMaxHP": {
+          "min": 128,
+          "max": 171
+        },
+        "flatDefense": {
+          "min": 44,
+          "max": 59
+        },
+        "magicResistance": {
+          "min": 66,
+          "max": 88
+        },
+        "maxHPPercent": {
+          "min": 4.1,
+          "max": 5.5
+        },
+        "evasion": {
+          "min": 2.3,
+          "max": 3.1
+        },
+        "critResistance": {
+          "min": 4.7,
+          "max": 6.2
+        },
+        "healingReceived": {
+          "min": 6.2,
+          "max": 8.3
+        },
+        "damageReduction": {
+          "min": 2.3,
+          "max": 3.1
+        }
+      },
+      "amulet_defense": {
+        "flatMaxHP": {
+          "min": 64,
+          "max": 86
+        },
+        "flatDefense": {
+          "min": 22,
+          "max": 29
+        },
+        "magicResistance": {
+          "min": 33,
+          "max": 44
+        },
+        "maxHPPercent": {
+          "min": 2.1,
+          "max": 2.8
+        },
+        "evasion": {
+          "min": 1.2,
+          "max": 1.6
+        },
+        "critResistance": {
+          "min": 2.3,
+          "max": 3.1
+        },
+        "healingReceived": {
+          "min": 3.1,
+          "max": 4.1
+        },
+        "damageReduction": {
+          "min": 1.2,
+          "max": 1.6
+        }
+      },
+      "amulet_offense": {
+        "flatAttack": {
+          "min": 8,
+          "max": 10
+        },
+        "flatWeaponAttack": {
+          "min": 10,
+          "max": 13
+        },
+        "penetration": {
+          "min": 1.8,
+          "max": 2.4
+        },
+        "accuracy": {
+          "min": 4,
+          "max": 5
+        },
+        "attackPercent": {
+          "min": 2.1,
+          "max": 2.8
+        },
+        "damagePercent": {
+          "min": 2.1,
+          "max": 2.8
+        },
+        "attackSpeed": {
+          "min": 1.4,
+          "max": 1.9
+        },
+        "critChance": {
+          "min": 1.2,
+          "max": 1.6
+        },
+        "critDamage": {
+          "min": 5.3,
+          "max": 7.1
+        },
+        "lifesteal": {
+          "min": 0.7,
+          "max": 0.9
+        },
+        "bossDamage": {
+          "min": 3.8,
+          "max": 5.0
+        }
+      }
+    },
+    {
+      "tier": 14,
+      "level": 52,
+      "zone_k": 3095,
+      "set_defense_max": 588,
+      "armour_lines": {
+        "attribute": 2,
+        "defense": 2
+      },
+      "amulet_lines": {
+        "attribute": 2,
+        "bonus": 3
+      },
+      "base": {
+        "shield": {
+          "min": 114,
+          "max": 152
+        },
+        "helm": {
+          "min": 57,
+          "max": 76
+        },
+        "chest": {
+          "min": 128,
+          "max": 171
+        },
+        "legs": {
+          "min": 86,
+          "max": 114
+        },
+        "boots": {
+          "min": 57,
+          "max": 76
+        },
+        "amulet": {
+          "min": 175,
+          "max": 233
+        }
+      },
+      "attribute": {
+        "min": 7,
+        "max": 9
+      },
+      "defense": {
+        "flatMaxHP": {
+          "min": 154,
+          "max": 205
+        },
+        "flatDefense": {
+          "min": 53,
+          "max": 71
+        },
+        "magicResistance": {
+          "min": 80,
+          "max": 106
+        },
+        "maxHPPercent": {
+          "min": 4.5,
+          "max": 6.0
+        },
+        "evasion": {
+          "min": 2.5,
+          "max": 3.4
+        },
+        "critResistance": {
+          "min": 5.1,
+          "max": 6.8
+        },
+        "healingReceived": {
+          "min": 6.8,
+          "max": 9.0
+        },
+        "damageReduction": {
+          "min": 2.5,
+          "max": 3.4
+        }
+      },
+      "amulet_defense": {
+        "flatMaxHP": {
+          "min": 76,
+          "max": 102
+        },
+        "flatDefense": {
+          "min": 26,
+          "max": 35
+        },
+        "magicResistance": {
+          "min": 40,
+          "max": 53
+        },
+        "maxHPPercent": {
+          "min": 2.2,
+          "max": 3.0
+        },
+        "evasion": {
+          "min": 1.3,
+          "max": 1.7
+        },
+        "critResistance": {
+          "min": 2.5,
+          "max": 3.4
+        },
+        "healingReceived": {
+          "min": 3.4,
+          "max": 4.5
+        },
+        "damageReduction": {
+          "min": 1.3,
+          "max": 1.7
+        }
+      },
+      "amulet_offense": {
+        "flatAttack": {
+          "min": 9,
+          "max": 12
+        },
+        "flatWeaponAttack": {
+          "min": 12,
+          "max": 16
+        },
+        "penetration": {
+          "min": 2.0,
+          "max": 2.7
+        },
+        "accuracy": {
+          "min": 4,
+          "max": 5
+        },
+        "attackPercent": {
+          "min": 2.2,
+          "max": 3.0
+        },
+        "damagePercent": {
+          "min": 2.2,
+          "max": 3.0
+        },
+        "attackSpeed": {
+          "min": 1.6,
+          "max": 2.1
+        },
+        "critChance": {
+          "min": 1.3,
+          "max": 1.7
+        },
+        "critDamage": {
+          "min": 5.9,
+          "max": 7.9
+        },
+        "lifesteal": {
+          "min": 0.8,
+          "max": 1.0
+        },
+        "bossDamage": {
+          "min": 4.1,
+          "max": 5.5
+        }
+      }
+    },
+    {
+      "tier": 15,
+      "level": 58,
+      "zone_k": 3594,
+      "set_defense_max": 704,
+      "armour_lines": {
+        "attribute": 2,
+        "defense": 2
+      },
+      "amulet_lines": {
+        "attribute": 2,
+        "bonus": 3
+      },
+      "base": {
+        "shield": {
+          "min": 136,
+          "max": 182
+        },
+        "helm": {
+          "min": 68,
+          "max": 91
+        },
+        "chest": {
+          "min": 153,
+          "max": 204
+        },
+        "legs": {
+          "min": 102,
+          "max": 136
+        },
+        "boots": {
+          "min": 68,
+          "max": 91
+        },
+        "amulet": {
+          "min": 205,
+          "max": 273
+        }
+      },
+      "attribute": {
+        "min": 8,
+        "max": 10
+      },
+      "defense": {
+        "flatMaxHP": {
+          "min": 184,
+          "max": 245
+        },
+        "flatDefense": {
+          "min": 63,
+          "max": 84
+        },
+        "magicResistance": {
+          "min": 95,
+          "max": 127
+        },
+        "maxHPPercent": {
+          "min": 4.9,
+          "max": 6.5
+        },
+        "evasion": {
+          "min": 2.8,
+          "max": 3.7
+        },
+        "critResistance": {
+          "min": 5.6,
+          "max": 7.5
+        },
+        "healingReceived": {
+          "min": 7.4,
+          "max": 9.8
+        },
+        "damageReduction": {
+          "min": 2.8,
+          "max": 3.7
+        }
+      },
+      "amulet_defense": {
+        "flatMaxHP": {
+          "min": 92,
+          "max": 123
+        },
+        "flatDefense": {
+          "min": 32,
+          "max": 42
+        },
+        "magicResistance": {
+          "min": 47,
+          "max": 63
+        },
+        "maxHPPercent": {
+          "min": 2.5,
+          "max": 3.3
+        },
+        "evasion": {
+          "min": 1.4,
+          "max": 1.9
+        },
+        "critResistance": {
+          "min": 2.8,
+          "max": 3.7
+        },
+        "healingReceived": {
+          "min": 3.7,
+          "max": 4.9
+        },
+        "damageReduction": {
+          "min": 1.4,
+          "max": 1.9
+        }
+      },
+      "amulet_offense": {
+        "flatAttack": {
+          "min": 10,
+          "max": 14
+        },
+        "flatWeaponAttack": {
+          "min": 14,
+          "max": 18
+        },
+        "penetration": {
+          "min": 2.3,
+          "max": 3.1
+        },
+        "accuracy": {
+          "min": 4,
+          "max": 6
+        },
+        "attackPercent": {
+          "min": 2.5,
+          "max": 3.3
+        },
+        "damagePercent": {
+          "min": 2.5,
+          "max": 3.3
+        },
+        "attackSpeed": {
+          "min": 1.7,
+          "max": 2.3
+        },
+        "critChance": {
+          "min": 1.4,
+          "max": 1.9
+        },
+        "critDamage": {
+          "min": 6.6,
+          "max": 8.8
+        },
+        "lifesteal": {
+          "min": 0.9,
+          "max": 1.2
+        },
+        "bossDamage": {
+          "min": 4.6,
+          "max": 6.1
+        }
+      }
+    },
+    {
+      "tier": 16,
+      "level": 64,
+      "zone_k": 4157,
+      "set_defense_max": 839,
+      "armour_lines": {
+        "attribute": 2,
+        "defense": 3
+      },
+      "amulet_lines": {
+        "attribute": 2,
+        "bonus": 4
+      },
+      "base": {
+        "shield": {
+          "min": 163,
+          "max": 217
+        },
+        "helm": {
+          "min": 81,
+          "max": 108
+        },
+        "chest": {
+          "min": 183,
+          "max": 244
+        },
+        "legs": {
+          "min": 122,
+          "max": 162
+        },
+        "boots": {
+          "min": 81,
+          "max": 108
+        },
+        "amulet": {
+          "min": 239,
+          "max": 319
+        }
+      },
+      "attribute": {
+        "min": 8,
+        "max": 11
+      },
+      "defense": {
+        "flatMaxHP": {
+          "min": 220,
+          "max": 293
+        },
+        "flatDefense": {
+          "min": 76,
+          "max": 101
+        },
+        "magicResistance": {
+          "min": 113,
+          "max": 151
+        },
+        "maxHPPercent": {
+          "min": 5.3,
+          "max": 7.1
+        },
+        "evasion": {
+          "min": 3.1,
+          "max": 4.1
+        },
+        "critResistance": {
+          "min": 6.1,
+          "max": 8.2
+        },
+        "healingReceived": {
+          "min": 8.0,
+          "max": 10.7
+        },
+        "damageReduction": {
+          "min": 3.1,
+          "max": 4.1
+        }
+      },
+      "amulet_defense": {
+        "flatMaxHP": {
+          "min": 110,
+          "max": 147
+        },
+        "flatDefense": {
+          "min": 38,
+          "max": 50
+        },
+        "magicResistance": {
+          "min": 57,
+          "max": 76
+        },
+        "maxHPPercent": {
+          "min": 2.7,
+          "max": 3.6
+        },
+        "evasion": {
+          "min": 1.6,
+          "max": 2.1
+        },
+        "critResistance": {
+          "min": 3.1,
+          "max": 4.1
+        },
+        "healingReceived": {
+          "min": 4.0,
+          "max": 5.3
+        },
+        "damageReduction": {
+          "min": 1.6,
+          "max": 2.1
+        }
+      },
+      "amulet_offense": {
+        "flatAttack": {
+          "min": 12,
+          "max": 16
+        },
+        "flatWeaponAttack": {
+          "min": 16,
+          "max": 21
+        },
+        "penetration": {
+          "min": 2.7,
+          "max": 3.6
+        },
+        "accuracy": {
+          "min": 5,
+          "max": 7
+        },
+        "attackPercent": {
+          "min": 2.7,
+          "max": 3.6
+        },
+        "damagePercent": {
+          "min": 2.7,
+          "max": 3.6
+        },
+        "attackSpeed": {
+          "min": 2.0,
+          "max": 2.6
+        },
+        "critChance": {
+          "min": 1.6,
+          "max": 2.1
+        },
+        "critDamage": {
+          "min": 7.4,
+          "max": 9.8
+        },
+        "lifesteal": {
+          "min": 1.0,
+          "max": 1.3
+        },
+        "bossDamage": {
+          "min": 5.0,
+          "max": 6.7
+        }
+      }
+    },
+    {
+      "tier": 17,
+      "level": 71,
+      "zone_k": 4811,
+      "set_defense_max": 1001,
+      "armour_lines": {
+        "attribute": 2,
+        "defense": 3
+      },
+      "amulet_lines": {
+        "attribute": 2,
+        "bonus": 4
+      },
+      "base": {
+        "shield": {
+          "min": 194,
+          "max": 258
+        },
+        "helm": {
+          "min": 97,
+          "max": 129
+        },
+        "chest": {
+          "min": 218,
+          "max": 291
+        },
+        "legs": {
+          "min": 146,
+          "max": 194
+        },
+        "boots": {
+          "min": 97,
+          "max": 129
+        },
+        "amulet": {
+          "min": 280,
+          "max": 374
+        }
+      },
+      "attribute": {
+        "min": 9,
+        "max": 12
+      },
+      "defense": {
+        "flatMaxHP": {
+          "min": 263,
+          "max": 351
+        },
+        "flatDefense": {
+          "min": 90,
+          "max": 120
+        },
+        "magicResistance": {
+          "min": 135,
+          "max": 180
+        },
+        "maxHPPercent": {
+          "min": 5.8,
+          "max": 7.8
+        },
+        "evasion": {
+          "min": 3.4,
+          "max": 4.5
+        },
+        "critResistance": {
+          "min": 6.8,
+          "max": 9.0
+        },
+        "healingReceived": {
+          "min": 8.7,
+          "max": 11.6
+        },
+        "damageReduction": {
+          "min": 3.4,
+          "max": 4.5
+        }
+      },
+      "amulet_defense": {
+        "flatMaxHP": {
+          "min": 131,
+          "max": 175
+        },
+        "flatDefense": {
+          "min": 45,
+          "max": 60
+        },
+        "magicResistance": {
+          "min": 68,
+          "max": 90
+        },
+        "maxHPPercent": {
+          "min": 2.9,
+          "max": 3.9
+        },
+        "evasion": {
+          "min": 1.7,
+          "max": 2.3
+        },
+        "critResistance": {
+          "min": 3.4,
+          "max": 4.5
+        },
+        "healingReceived": {
+          "min": 4.3,
+          "max": 5.8
+        },
+        "damageReduction": {
+          "min": 1.7,
+          "max": 2.3
+        }
+      },
+      "amulet_offense": {
+        "flatAttack": {
+          "min": 14,
+          "max": 19
+        },
+        "flatWeaponAttack": {
+          "min": 19,
+          "max": 25
+        },
+        "penetration": {
+          "min": 3.1,
+          "max": 4.1
+        },
+        "accuracy": {
+          "min": 5,
+          "max": 7
+        },
+        "attackPercent": {
+          "min": 2.9,
+          "max": 3.9
+        },
+        "damagePercent": {
+          "min": 2.9,
+          "max": 3.9
+        },
+        "attackSpeed": {
+          "min": 2.2,
+          "max": 2.9
+        },
+        "critChance": {
+          "min": 1.7,
+          "max": 2.3
+        },
+        "critDamage": {
+          "min": 8.2,
+          "max": 10.9
+        },
+        "lifesteal": {
+          "min": 1.0,
+          "max": 1.4
+        },
+        "bossDamage": {
+          "min": 5.6,
+          "max": 7.4
+        }
+      }
+    },
+    {
+      "tier": 18,
+      "level": 78,
+      "zone_k": 5572,
+      "set_defense_max": 1195,
+      "armour_lines": {
+        "attribute": 2,
+        "defense": 3
+      },
+      "amulet_lines": {
+        "attribute": 2,
+        "bonus": 4
+      },
+      "base": {
+        "shield": {
+          "min": 231,
+          "max": 308
+        },
+        "helm": {
+          "min": 116,
+          "max": 154
+        },
+        "chest": {
+          "min": 260,
+          "max": 347
+        },
+        "legs": {
+          "min": 173,
+          "max": 231
+        },
+        "boots": {
+          "min": 116,
+          "max": 154
+        },
+        "amulet": {
+          "min": 328,
+          "max": 438
+        }
+      },
+      "attribute": {
+        "min": 10,
+        "max": 13
+      },
+      "defense": {
+        "flatMaxHP": {
+          "min": 314,
+          "max": 419
+        },
+        "flatDefense": {
+          "min": 107,
+          "max": 143
+        },
+        "magicResistance": {
+          "min": 161,
+          "max": 215
+        },
+        "maxHPPercent": {
+          "min": 6.3,
+          "max": 8.4
+        },
+        "evasion": {
+          "min": 3.8,
+          "max": 5.0
+        },
+        "critResistance": {
+          "min": 7.4,
+          "max": 9.9
+        },
+        "healingReceived": {
+          "min": 9.5,
+          "max": 12.7
+        },
+        "damageReduction": {
+          "min": 3.8,
+          "max": 5.0
+        }
+      },
+      "amulet_defense": {
+        "flatMaxHP": {
+          "min": 158,
+          "max": 210
+        },
+        "flatDefense": {
+          "min": 54,
+          "max": 72
+        },
+        "magicResistance": {
+          "min": 81,
+          "max": 108
+        },
+        "maxHPPercent": {
+          "min": 3.2,
+          "max": 4.2
+        },
+        "evasion": {
+          "min": 1.9,
+          "max": 2.5
+        },
+        "critResistance": {
+          "min": 3.8,
+          "max": 5.0
+        },
+        "healingReceived": {
+          "min": 4.7,
+          "max": 6.3
+        },
+        "damageReduction": {
+          "min": 1.9,
+          "max": 2.5
+        }
+      },
+      "amulet_offense": {
+        "flatAttack": {
+          "min": 16,
+          "max": 22
+        },
+        "flatWeaponAttack": {
+          "min": 22,
+          "max": 29
+        },
+        "penetration": {
+          "min": 3.4,
+          "max": 4.6
+        },
+        "accuracy": {
+          "min": 6,
+          "max": 8
+        },
+        "attackPercent": {
+          "min": 3.2,
+          "max": 4.2
+        },
+        "damagePercent": {
+          "min": 3.2,
+          "max": 4.2
+        },
+        "attackSpeed": {
+          "min": 2.4,
+          "max": 3.2
+        },
+        "critChance": {
+          "min": 1.9,
+          "max": 2.5
+        },
+        "critDamage": {
+          "min": 9.1,
+          "max": 12.1
+        },
+        "lifesteal": {
+          "min": 1.2,
+          "max": 1.6
+        },
+        "bossDamage": {
+          "min": 6.1,
+          "max": 8.2
+        }
+      }
+    },
+    {
+      "tier": 19,
+      "level": 86,
+      "zone_k": 6463,
+      "set_defense_max": 1427,
+      "armour_lines": {
+        "attribute": 2,
+        "defense": 3
+      },
+      "amulet_lines": {
+        "attribute": 2,
+        "bonus": 4
+      },
+      "base": {
+        "shield": {
+          "min": 276,
+          "max": 368
+        },
+        "helm": {
+          "min": 138,
+          "max": 184
+        },
+        "chest": {
+          "min": 310,
+          "max": 414
+        },
+        "legs": {
+          "min": 207,
+          "max": 276
+        },
+        "boots": {
+          "min": 138,
+          "max": 184
+        },
+        "amulet": {
+          "min": 384,
+          "max": 512
+        }
+      },
+      "attribute": {
+        "min": 11,
+        "max": 15
+      },
+      "defense": {
+        "flatMaxHP": {
+          "min": 376,
+          "max": 502
+        },
+        "flatDefense": {
+          "min": 128,
+          "max": 171
+        },
+        "magicResistance": {
+          "min": 193,
+          "max": 257
+        },
+        "maxHPPercent": {
+          "min": 6.9,
+          "max": 9.2
+        },
+        "evasion": {
+          "min": 4.1,
+          "max": 5.5
+        },
+        "critResistance": {
+          "min": 8.2,
+          "max": 10.9
+        },
+        "healingReceived": {
+          "min": 10.4,
+          "max": 13.8
+        },
+        "damageReduction": {
+          "min": 4.1,
+          "max": 5.5
+        }
+      },
+      "amulet_defense": {
+        "flatMaxHP": {
+          "min": 188,
+          "max": 251
+        },
+        "flatDefense": {
+          "min": 64,
+          "max": 86
+        },
+        "magicResistance": {
+          "min": 96,
+          "max": 128
+        },
+        "maxHPPercent": {
+          "min": 3.4,
+          "max": 4.6
+        },
+        "evasion": {
+          "min": 2.0,
+          "max": 2.7
+        },
+        "critResistance": {
+          "min": 4.1,
+          "max": 5.5
+        },
+        "healingReceived": {
+          "min": 5.2,
+          "max": 6.9
+        },
+        "damageReduction": {
+          "min": 2.0,
+          "max": 2.7
+        }
+      },
+      "amulet_offense": {
+        "flatAttack": {
+          "min": 20,
+          "max": 26
+        },
+        "flatWeaponAttack": {
+          "min": 26,
+          "max": 34
+        },
+        "penetration": {
+          "min": 4.0,
+          "max": 5.3
+        },
+        "accuracy": {
+          "min": 7,
+          "max": 9
+        },
+        "attackPercent": {
+          "min": 3.4,
+          "max": 4.6
+        },
+        "damagePercent": {
+          "min": 3.4,
+          "max": 4.6
+        },
+        "attackSpeed": {
+          "min": 2.7,
+          "max": 3.6
+        },
+        "critChance": {
+          "min": 2.0,
+          "max": 2.7
+        },
+        "critDamage": {
+          "min": 10.1,
+          "max": 13.5
+        },
+        "lifesteal": {
+          "min": 1.4,
+          "max": 1.8
+        },
+        "bossDamage": {
+          "min": 6.8,
+          "max": 9.0
+        }
+      }
+    },
+    {
+      "tier": 20,
+      "level": 95,
+      "zone_k": 7500,
+      "set_defense_max": 1704,
+      "armour_lines": {
+        "attribute": 2,
+        "defense": 3
+      },
+      "amulet_lines": {
+        "attribute": 2,
+        "bonus": 5
+      },
+      "base": {
+        "shield": {
+          "min": 330,
+          "max": 440
+        },
+        "helm": {
+          "min": 165,
+          "max": 220
+        },
+        "chest": {
+          "min": 371,
+          "max": 495
+        },
+        "legs": {
+          "min": 248,
+          "max": 330
+        },
+        "boots": {
+          "min": 165,
+          "max": 220
+        },
+        "amulet": {
+          "min": 450,
+          "max": 600
+        }
+      },
+      "attribute": {
+        "min": 12,
+        "max": 16
+      },
+      "defense": {
+        "flatMaxHP": {
+          "min": 450,
+          "max": 600
+        },
+        "flatDefense": {
+          "min": 154,
+          "max": 205
+        },
+        "magicResistance": {
+          "min": 230,
+          "max": 307
+        },
+        "maxHPPercent": {
+          "min": 7.5,
+          "max": 10.0
+        },
+        "evasion": {
+          "min": 4.5,
+          "max": 6.0
+        },
+        "critResistance": {
+          "min": 9.0,
+          "max": 12.0
+        },
+        "healingReceived": {
+          "min": 11.2,
+          "max": 15.0
+        },
+        "damageReduction": {
+          "min": 4.5,
+          "max": 6.0
+        }
+      },
+      "amulet_defense": {
+        "flatMaxHP": {
+          "min": 225,
+          "max": 300
+        },
+        "flatDefense": {
+          "min": 76,
+          "max": 102
+        },
+        "magicResistance": {
+          "min": 115,
+          "max": 153
+        },
+        "maxHPPercent": {
+          "min": 3.8,
+          "max": 5.0
+        },
+        "evasion": {
+          "min": 2.2,
+          "max": 3.0
+        },
+        "critResistance": {
+          "min": 4.5,
+          "max": 6.0
+        },
+        "healingReceived": {
+          "min": 5.6,
+          "max": 7.5
+        },
+        "damageReduction": {
+          "min": 2.2,
+          "max": 3.0
+        }
+      },
+      "amulet_offense": {
+        "flatAttack": {
+          "min": 22,
+          "max": 30
+        },
+        "flatWeaponAttack": {
+          "min": 30,
+          "max": 40
+        },
+        "penetration": {
+          "min": 4.5,
+          "max": 6.0
+        },
+        "accuracy": {
+          "min": 8,
+          "max": 10
+        },
+        "attackPercent": {
+          "min": 3.8,
+          "max": 5.0
+        },
+        "damagePercent": {
+          "min": 3.8,
+          "max": 5.0
+        },
+        "attackSpeed": {
+          "min": 3.0,
+          "max": 4.0
+        },
+        "critChance": {
+          "min": 2.2,
+          "max": 3.0
+        },
+        "critDamage": {
+          "min": 11.2,
+          "max": 15.0
+        },
+        "lifesteal": {
+          "min": 1.5,
+          "max": 2.0
+        },
+        "bossDamage": {
+          "min": 7.5,
+          "max": 10.0
+        }
+      }
+    }
+  ]
+}
