@@ -175,6 +175,72 @@ for k, (name, target) in enumerate(zip(CONSTELLATIONS, TARGETS)):
     constellations.append({'id': f'const_{k+1:02}', 'name': name, 'tier': t+1, 'required_level': LEVELS[t], 'target_skill': target, 'effect': effect, 'per_rank_percent': round(1 + 0.08*k, 1), 'ranks': 5, 'cycles_per_rank': 120 + 40*t, 'base_action_seconds': idle_action(t, 30)[0], 'xp_per_action': idle_action(t, 30)[1], 'uses_primary_action_slot': True, 'bonus_permanent': True, 'status': 'proposed'})
 save('constellations', {'status': 'proposed', 'bonus_cap_percent_per_skill_effect': BONUS_CAP_PERCENT, 'effects': {'yield': 'extra output per gathering cycle, carried fractionally so no randomness is involved', 'speed': 'shorter action cycle: seconds x (1 - bonus)', 'xp': 'more skill XP per cycle: XP x (1 + bonus)'}, 'rules': ['Bonuses apply only to idle training actions, never to instant crafting or enhancing rolls, item caps, attempts, or probabilities.', 'A running action keeps the bonuses it started with; new ranks apply from the next start.', 'Rank progress comes from completed study cycles of that constellation and is never lost.'], 'constellations': constellations})
 
+# Weapon stat lines (decision 68, docs/gameplay/WEAPON_STATS.md). Every
+# weapon, crafted, dropped or bought, rolls the same way: a base line of its
+# channel's flat attack, a fixed number of attribute and offense lines for its
+# tier, and a value for each line inside the tier's range. Maxima grow
+# geometrically from tier 1 to tier 20; the minimum is WEAPON_FLOOR of the
+# maximum. A line's quality band is rolled first, then a position inside it.
+WEAPON_FLOOR = 0.75
+WEAPON_BANDS = [('grey', 0.25, 0.00, 0.25), ('white', 0.60, 0.25, 0.75), ('blue', 0.12, 0.75, 0.95), ('gold', 0.03, 0.95, 1.00)]
+def weapon_lines(t):
+    return (1, 2) if t <= 3 else (1, 3) if t <= 7 else (1, 4) if t <= 11 else (2, 4) if t <= 15 else (2, 5) if t <= 19 else (2, 6)
+# id: (label, weight, tier-1 maximum, tier-20 maximum, unit)
+WEAPON_OFFENSE = {
+    'flatAttack': ('Flat Attack', 17, 3, 60, 'flat'),
+    'flatWeaponAttack': ('Flat {channel} Attack', 17, 4, 80, 'flat'),
+    'penetration': ('{penetration} Penetration', 15, 1, 12, 'percent'),
+    'accuracy': ('Accuracy', 13, 3, 20, 'flat'),
+    'attackPercent': ('Attack', 10, 2, 10, 'percent'),
+    'damagePercent': ('{damage} Damage', 8, 2, 10, 'percent'),
+    'attackSpeed': ('Attack Speed', 7, 1, 8, 'percent'),
+    'critChance': ('Crit Chance', 5, 1, 6, 'percent'),
+    'critDamage': ('Crit Damage', 4, 4, 30, 'percent'),
+    'lifesteal': ('Lifesteal', 2, 0.5, 4, 'percent'),
+    'bossDamage': ('Boss Damage', 1, 3, 20, 'percent'),
+}
+WEAPON_BASE = (8, 200)
+WEAPON_ATTRIBUTE = (3, 16)
+WEAPON_TYPES = {
+    'sword': {'combat_weapon': 'heavy_melee', 'channel': 'Melee', 'penetration': 'Armour', 'damage': 'Physical', 'base_multiplier': 1.0, 'attributes': {'strength': 60, 'agility': 20, 'luck': 20}, 'weight_multipliers': {}},
+    'axe': {'combat_weapon': 'heavy_melee', 'channel': 'Melee', 'penetration': 'Armour', 'damage': 'Physical', 'base_multiplier': 1.15, 'attributes': {'strength': 60, 'agility': 20, 'luck': 20}, 'weight_multipliers': {'critDamage': 2, 'attackSpeed': 0.5}},
+    'dagger': {'combat_weapon': 'dagger_light', 'channel': 'Melee', 'penetration': 'Armour', 'damage': 'Physical', 'base_multiplier': 0.85, 'attributes': {'agility': 60, 'strength': 20, 'luck': 20}, 'weight_multipliers': {'attackSpeed': 2, 'critChance': 2}},
+    'bow': {'combat_weapon': 'ranged', 'channel': 'Ranged', 'penetration': 'Armour', 'damage': 'Physical', 'base_multiplier': 1.0, 'attributes': {'dexterity': 60, 'agility': 20, 'luck': 20}, 'weight_multipliers': {'accuracy': 1.5, 'critChance': 1.5}},
+    'staff': {'combat_weapon': 'magic', 'channel': 'Magic', 'penetration': 'Magic', 'damage': 'Magic', 'base_multiplier': 1.0, 'attributes': {'intelligence': 60, 'agility': 20, 'luck': 20}, 'weight_multipliers': {'penetration': 1.5, 'damagePercent': 1.5}},
+}
+def weapon_max(t, low, high):
+    return low * (high / low) ** ((t - 1) / (TIERS - 1))
+def weapon_range(maximum, unit):
+    if unit == 'flat':
+        top = max(1, round(maximum))
+        return max(1, round(top * WEAPON_FLOOR)), top
+    top = round(maximum, 1)
+    return round(top * WEAPON_FLOOR, 1), top
+weapon_tiers = []
+for i, level in enumerate(LEVELS):
+    t = i + 1
+    attribute_lines, offense_lines = weapon_lines(t)
+    base = {kind: dict(zip(('min', 'max'), weapon_range(weapon_max(t, *WEAPON_BASE) * spec['base_multiplier'], 'flat'))) for kind, spec in WEAPON_TYPES.items()}
+    attribute = dict(zip(('min', 'max'), weapon_range(weapon_max(t, *WEAPON_ATTRIBUTE), 'flat')))
+    offense = {stat: dict(zip(('min', 'max'), weapon_range(weapon_max(t, low, high), unit))) for stat, (_, _, low, high, unit) in WEAPON_OFFENSE.items()}
+    weapon_tiers.append({'tier': t, 'level': level, 'attribute_lines': attribute_lines, 'offense_lines': offense_lines, 'base': base, 'attribute': attribute, 'offense': offense})
+save('weapon_stats', {
+    'status': 'proposed',
+    'version': 'weapon-lines-2026-12-15',
+    'floor': WEAPON_FLOOR,
+    'bands': [{'id': band, 'chance': chance, 'from': low, 'to': high} for band, chance, low, high in WEAPON_BANDS],
+    'rules': [
+        'Every weapon rolls the same way whatever its source: crafted, dropped by a monster or boss, or bought.',
+        'The tier fixes how many attribute and offense lines a weapon has; which stat each line gets and its value are random.',
+        'A weapon never has the same attribute or offense stat twice. Weapons never roll defense stats, Vitality or Wisdom.',
+        'A line first rolls its quality band, then a uniform position inside the band; value = min + (max - min) x position, rounded to a whole number (flat) or one decimal (percent).',
+        'Rolled values are final; the colour shown is the rolled band.',
+    ],
+    'offense_stats': [{'id': stat, 'label': label, 'weight': weight, 'unit': unit} for stat, (label, weight, _, _, unit) in WEAPON_OFFENSE.items()],
+    'types': WEAPON_TYPES,
+    'tiers': weapon_tiers,
+})
+
 equipment = []
 types = [('sword','attack',12),('axe','attack',14),('dagger','attack',10),('bow','attack',12),('staff','magic',12),('shield','defence',10),('helm','defence',6),('chest','defence',12),('legs','defence',8),('boots','defence',5),('amulet','magic',6)]
 for i, level in enumerate(LEVELS):
@@ -190,10 +256,15 @@ for i, level in enumerate(LEVELS):
         gated = t>=4 and (t%3==0 or kind in ['staff','amulet'])
         unlock={'type':'boss_blueprint','boss_id':f'boss_{t-1:02}','roll_policy':'use_boss_shared_blueprint_pool'} if gated else {'type':'skill_level'}
         recipe_id=recipe(item_id,'crafting',level,inputs,unlock=unlock)
-        equipment.append({'id':item_id,'name':f'{material} {kind.title()}','tier':t,'slot':kind,'equip_skill':'combat','equip_level':level,'primary_stat':stat,'initial_min':max(1,int(cap*.50)),'initial_max':int(cap*.80),'absolute_cap':cap,'enhancement_attempts':3+i//6,'enhancement_skill_required':level,'enhancement_material':rid('gem',i),'enhancement_material_quantity':1,'trade_policy':'seal_eligible_bound' if t>=15 else 'free','source':{'type':'recipe','recipe_id':recipe_id},'status':'proposed'})
+        if kind in WEAPON_TYPES:
+            stat = 'attack' if kind != 'staff' else 'magic'
+            low, high = weapon_tiers[i]['base'][kind]['min'], weapon_tiers[i]['base'][kind]['max']
+        else:
+            low, high = max(1,int(cap*.50)), int(cap*.80)
+        equipment.append({'id':item_id,'name':f'{material} {kind.title()}','tier':t,'slot':kind,'equip_skill':'combat','equip_level':level,'primary_stat':stat,'initial_min':low,'initial_max':high,'absolute_cap':cap if kind not in WEAPON_TYPES else high,**({'stat_rules':'weapon_stats'} if kind in WEAPON_TYPES else {}),'enhancement_attempts':3+i//6,'enhancement_skill_required':level,'enhancement_material':rid('gem',i),'enhancement_material_quantity':1,'trade_policy':'seal_eligible_bound' if t>=15 else 'free','source':{'type':'recipe','recipe_id':recipe_id},'status':'proposed'})
     kind,stat,scale=types[i%5]
-    cap=round(scale*t*1.15)
-    equipment.append({'id':f'hidden_{t:02}','name':HIDDEN[i],'tier':t,'slot':kind,'equip_skill':'combat','equip_level':level,'primary_stat':stat,'initial_min':int(cap*.65),'initial_max':int(cap*.85),'absolute_cap':cap,'enhancement_attempts':4+i//6,'enhancement_skill_required':level,'enhancement_material':rid('gem',i),'enhancement_material_quantity':2,'trade_policy':'seal_eligible_bound','source':{'type':'hidden_boss_drop','boss_id':f'boss_{t:02}'},'status':'proposed'})
+    low, high = weapon_tiers[i]['base'][kind]['min'], weapon_tiers[i]['base'][kind]['max']
+    equipment.append({'id':f'hidden_{t:02}','name':HIDDEN[i],'tier':t,'slot':kind,'equip_skill':'combat','equip_level':level,'primary_stat':stat,'initial_min':low,'initial_max':high,'absolute_cap':high,'stat_rules':'weapon_stats','enhancement_attempts':4+i//6,'enhancement_skill_required':level,'enhancement_material':rid('gem',i),'enhancement_material_quantity':2,'trade_policy':'seal_eligible_bound','source':{'type':'hidden_boss_drop','boss_id':f'boss_{t:02}'},'status':'proposed'})
 
 bosses=[]
 for i, level in enumerate(LEVELS):
@@ -219,7 +290,11 @@ names={r['id']:r['name'] for r in resources+equipment}
 for family in sorted(set(r['family'] for r in resources)):
     group=[r for r in resources if r['family']==family]
     page(family, family.replace('_',' ').title()+' catalogue',f'Proposed content. Each skill has {MAX_LEVEL} levels; these {TIERS} entries mark unlock milestones. Source and level refer to the named skill, not total character level. Ores and logs list every region they are found in, home region first.', ['ID','Name','Skill level','Region','Use'], [(r['id'],r['name'],f"{r['required_skill']} {r['required_level']}",', '.join(r.get('regions',[r['region']])),r['use']) for r in group])
-page('equipment','Equipment and weapons','Proposed single-primary-stat templates. Initial min/max are baseline rolls; skill modifies the minimum and distribution but never the initial maximum or absolute cap. All enhancement gains remain inside the absolute cap. Armour uses combat-level equip requirements.', ['ID','Name','Combat level','Stat','Initial range','Absolute cap','Attempts','Trade policy','Source'], [(e['id'],e['name'],e['equip_level'],e['primary_stat'],f"{e['initial_min']}–{e['initial_max']}",e['absolute_cap'],e['enhancement_attempts'],e['trade_policy'],e['source'].get('recipe_id',e['source'].get('boss_id'))) for e in equipment])
+page('equipment','Equipment and weapons','Proposed templates. Weapons (sword, axe, dagger, bow, staff and the hidden boss weapons) roll several stat lines from weapon_stats.json; their initial range is the base attack line, see [Weapon stat lines](weapon_stats.md). Armour and amulets keep one primary stat: initial min/max are baseline rolls, skill modifies the minimum and distribution but never the initial maximum or absolute cap, and all enhancement gains remain inside the absolute cap. Armour uses combat-level equip requirements.', ['ID','Name','Combat level','Stat','Initial range','Absolute cap','Attempts','Trade policy','Source'], [(e['id'],e['name'],e['equip_level'],e['primary_stat'],f"{e['initial_min']}–{e['initial_max']}",e['absolute_cap'],e['enhancement_attempts'],e['trade_policy'],e['source'].get('recipe_id',e['source'].get('boss_id'))) for e in equipment])
+def weapon_cell(r, unit):
+    suffix = '%' if unit == 'percent' else ''
+    return f"{r['min']}{suffix}–{r['max']}{suffix}"
+page('weapon_stats','Weapon stat lines','Proposed (decision 68). Each weapon has a base line, then the attribute and offense lines its tier fixes. Values roll from 75% to 100% of the maximum; the quality band is grey (bottom quarter, 25% of rolls), white (60%), blue (75–95% of the range, 12%) or gold (top 5%, 3%). Base attack shown for swords and bows; axes ×1.15, daggers ×0.85. Offense odds: ' + ', '.join(f"{label.format(channel='Weapon', penetration='Armour/Magic', damage='Physical/Magic')} {weight}" for label, weight, *_ in WEAPON_OFFENSE.values()) + ' (weights, adjusted per weapon type).', ['Tier','Level','Lines (attribute + offense)','Base attack','Attribute']+[WEAPON_OFFENSE[k][0].format(channel='Weapon', penetration='Armour/Magic', damage='Phys/Magic') for k in WEAPON_OFFENSE], [(w['tier'], w['level'], f"{w['attribute_lines']} + {w['offense_lines']}", weapon_cell(w['base']['sword'],'flat'), weapon_cell(w['attribute'],'flat'))+tuple(weapon_cell(w['offense'][k], WEAPON_OFFENSE[k][4]) for k in WEAPON_OFFENSE) for w in weapon_tiers])
 page('recipes','Production and equipment recipes','Proposed ingredients and unlocks. Instant crafting/enhancing preparation grants no skill XP. Boss blueprint entries reference a previous-tier encounter; they do not require the crafted output. Blueprint 5% is the chance of any blueprint from that boss pool, not 5% independently per recipe.', ['Recipe','Output','Skill level','Inputs','Method','Unlock'],[(r['id'],names[r['output_id']],f"{r['skill']} {r['required_level']}",', '.join(f"{x['quantity']} × {names[x['item_id']]}" for x in r['inputs']),r['method'],r['unlock'].get('boss_id','automatic at skill level')) for r in recipes])
 page('training','Crafting and enhancing training','Proposed balance. Each action consumes one practice material. Only one primary idle action can run; maximum session duration is eight hours.', ['ID','Skill level','Material','Seconds','XP'],[(r['id'],f"{r['skill']} {r['required_level']}",names[r['input_item']],r['base_action_seconds'],r['xp_per_action']) for r in training])
 page('constellations','Starweaving constellations','Proposed balance. Studying a constellation is an idle action in the one action slot. Each completed study cycle charts its stars; every rank adds a permanent bonus to the target skill. Total bonus per skill and effect is capped at '+str(BONUS_CAP_PERCENT)+'%. See ../../gameplay/STARWEAVING.md.', ['ID','Name','Starweaving level','Target skill','Effect','Per rank','Ranks','Cycles per rank','Seconds','XP'],[(c['id'],c['name'],c['required_level'],c['target_skill'],c['effect'],f"+{c['per_rank_percent']}%",c['ranks'],c['cycles_per_rank'],c['base_action_seconds'],c['xp_per_action']) for c in constellations])
@@ -227,7 +302,7 @@ page('bosses','Legacy world bosses and hidden weapons',f'Superseded {TIERS}-boss
 page('boss_schedule','Legacy daily world boss spawn slots','Superseded 36-spawn proposal retained for history. The final supplied World Boss contract is in ../encounters/README.md.', ['Slot','UTC spawn','Day zero boss','Daily rotation formula'],[(s['slot'],s['spawn_utc'],s['day_zero_boss_id'],s['daily_boss_index_formula']) for s in schedule])
 index = f'# Content catalogue index\n\nGenerated economy tables are proposed and editable. Every individual skill has {MAX_LEVEL} levels on one shared XP curve (fastest route to {MAX_LEVEL}: about {round(curve_hours)} hours); there are {TIERS} item tiers, not {TIERS} skill levels. The final supplied monster and World Boss encounter contract is indexed below but kept in `catalogue/encounters/`.\n\n'
 index += table(['Family','Entries','Catalogue'],[(f,len([r for r in resources if r['family']==f]),f'[{f}](tables/{f}.md)') for f in sorted(set(r['family'] for r in resources))])
-index += '\n' + table(['Content','Count','Catalogue'], [('Craftable equipment',len(types)*TIERS,'[Equipment](tables/equipment.md)'),('Hidden boss weapons',TIERS,'[Equipment](tables/equipment.md)'),('All recipes',len(recipes),'[Recipes](tables/recipes.md)'),('Training actions',len(training),'[Training](tables/training.md)'),('Starweaving constellations',len(constellations),'[Constellations](tables/constellations.md)'),('Legacy proposed world bosses',len(bosses),'[Legacy bosses](tables/bosses.md)'),('Legacy daily boss spawns',36,'[Legacy schedule](tables/boss_schedule.md)'),('Final catalog monsters',216,'[Encounter catalogue](encounters/README.md)'),('Active first-region loot profiles',2,'[Encounter catalogue](encounters/README.md#active-first-region-loot)'),('Final World Bosses',4,'[World Boss system](encounters/WORLD_BOSS_SYSTEM.md)')])
+index += '\n' + table(['Content','Count','Catalogue'], [('Craftable equipment',len(types)*TIERS,'[Equipment](tables/equipment.md)'),('Hidden boss weapons',TIERS,'[Equipment](tables/equipment.md)'),('Weapon stat-line tiers',len(weapon_tiers),'[Weapon stat lines](tables/weapon_stats.md)'),('All recipes',len(recipes),'[Recipes](tables/recipes.md)'),('Training actions',len(training),'[Training](tables/training.md)'),('Starweaving constellations',len(constellations),'[Constellations](tables/constellations.md)'),('Legacy proposed world bosses',len(bosses),'[Legacy bosses](tables/bosses.md)'),('Legacy daily boss spawns',36,'[Legacy schedule](tables/boss_schedule.md)'),('Final catalog monsters',216,'[Encounter catalogue](encounters/README.md)'),('Active first-region loot profiles',2,'[Encounter catalogue](encounters/README.md#active-first-region-loot)'),('Final World Bosses',4,'[World Boss system](encounters/WORLD_BOSS_SYSTEM.md)')])
 index += '\n## Per-skill milestones\n\n' + table(['Tier','Relevant skill level','Home region','Ores found here','Logs found here'], [(t['tier'],t['unlock_level'],t['region'],', '.join(r['name'] for r in resources if r['family']=='ore' and t['region'] in r['regions']),', '.join(r['name'] for r in resources if r['family']=='wood' and t['region'] in r['regions'])) for t in tiers])
 xp_rows = [(level, f'{xp:,}', f'{curve[level]-xp:,}' if level < MAX_LEVEL else 'max') for level, xp in enumerate(curve, start=1)]
 index += f'\n## XP curve\n\nShared by every skill and combat attribute. XP stops at {curve[-1]:,} (level {MAX_LEVEL}); reaching it marks the skill Mastered (buff to be designed). Every idle action earns 2,880 XP/hour at tier 1 and 15% more per tier.\n\n' + table(['Level','Total XP','XP to next'], xp_rows)

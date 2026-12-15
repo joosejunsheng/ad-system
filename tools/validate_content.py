@@ -58,6 +58,38 @@ for e in gear:
     else: assert by_boss[src['boss_id']]['hidden_drop']['item_id']==e['id']
 for b in bosses:
     assert 1<=b['minimum_combat_level']==b['combat_level']<=MAX
+# Weapon stat lines (decision 68): one rule set for every weapon template.
+weapons=read('weapon_stats')
+bands=weapons['bands']
+assert [b['id'] for b in bands]==['grey','white','blue','gold'] and abs(sum(b['chance'] for b in bands)-1)<1e-9
+assert bands[0]['from']==0 and bands[-1]['to']==1 and all(a['to']==b['from'] for a,b in zip(bands,bands[1:]))
+offense_ids=[o['id'] for o in weapons['offense_stats']]
+assert len(set(offense_ids))==len(offense_ids) and all(o['weight']>0 and o['unit'] in ('flat','percent') for o in weapons['offense_stats'])
+weights={o['id']:o['weight'] for o in weapons['offense_stats']}
+assert weights['flatAttack']>weights['critChance']>weights['bossDamage'] and weights['penetration']>weights['critDamage'] and weights['accuracy']>weights['critChance']
+COMBAT_WEAPONS={'heavy_melee','dagger_light','ranged','magic'}
+OFFENSIVE_ATTRIBUTES={'strength','agility','dexterity','intelligence','luck'}
+for kind,spec in weapons['types'].items():
+    assert spec['combat_weapon'] in COMBAT_WEAPONS and spec['base_multiplier']>0
+    assert set(spec['attributes'])<=OFFENSIVE_ATTRIBUTES and len(spec['attributes'])>=2 and all(w>0 for w in spec['attributes'].values())
+    assert set(spec['weight_multipliers'])<=set(offense_ids)
+assert [w['tier'] for w in weapons['tiers']]==list(range(1,T+1)) and [w['level'] for w in weapons['tiers']]==MILESTONES
+previous=None
+for w in weapons['tiers']:
+    assert 1<=w['attribute_lines']<=2 and 1<=w['offense_lines']<=len(offense_ids)
+    assert w['offense_lines']+w['attribute_lines']>=(previous['offense_lines']+previous['attribute_lines'] if previous else 0)
+    ranges=[w['attribute'],*w['base'].values(),*w['offense'].values()]
+    assert all(0<r['min']<=r['max'] for r in ranges) and set(w['base'])==set(weapons['types']) and set(w['offense'])==set(offense_ids)
+    if previous:
+        assert w['attribute']['max']>=previous['attribute']['max'] and all(w['offense'][k]['max']>=previous['offense'][k]['max'] for k in offense_ids)
+        assert all(w['base'][k]['max']>previous['base'][k]['max'] for k in w['base'])
+    previous=w
+for e in gear:
+    if e['slot'] in weapons['types']:
+        tier_rules=weapons['tiers'][e['tier']-1]
+        assert e.get('stat_rules')=='weapon_stats' and (e['initial_min'],e['initial_max'])==(tier_rules['base'][e['slot']]['min'],tier_rules['base'][e['slot']]['max'])
+    else:
+        assert 'stat_rules' not in e
     assert b['hidden_drop']['item_id'] in by_id and 0<b['hidden_drop']['probability_per_eligible_clear']<1
     for item in b['material_cache']: assert item['item_id'] in by_id
     for rid in b['blueprint_pool']: assert by_recipe[rid]['unlock']['boss_id']==b['id']
@@ -190,4 +222,4 @@ for monster in mock['monsters']:
     assert monster['monster_id'] not in catalog_ids and monster['zone_id'] not in {m['zone_id'] for m in monsters}, monster['monster_id']
     assert monster['loot_profile'] in loot_tables, monster['loot_profile']
 
-print(f'PASS: {len(skills)} independent {MAX}-level skills; {len(resources)} resources in {len(families)} families; {len(gear)} equipment templates; {len(recipes)} recipes; {len(training)} training actions; {len(stars["constellations"])} constellations (bonus cap {cap}%); {len(bosses)} legacy proposed bosses; {len(monsters)} final catalog monsters; {len(world_bosses["bosses"])} World Bosses across {len(world_bosses["tiers"])} tiers; {len(loot_tables)} loot table(s); {len(mock["monsters"])} mock monster(s). References, recipe acyclicity, caps, XP thresholds, encounter counts, and links validated.')
+print(f'PASS: {len(skills)} independent {MAX}-level skills; {len(resources)} resources in {len(families)} families; {len(gear)} equipment templates ({len(weapons['tiers'])}-tier weapon stat lines); {len(recipes)} recipes; {len(training)} training actions; {len(stars["constellations"])} constellations (bonus cap {cap}%); {len(bosses)} legacy proposed bosses; {len(monsters)} final catalog monsters; {len(world_bosses["bosses"])} World Bosses across {len(world_bosses["tiers"])} tiers; {len(loot_tables)} loot table(s); {len(mock["monsters"])} mock monster(s). References, recipe acyclicity, caps, XP thresholds, encounter counts, and links validated.')

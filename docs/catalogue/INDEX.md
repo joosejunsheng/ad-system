@@ -23,6 +23,7 @@ Generated economy tables are proposed and editable. Every individual skill has 9
 |---|---|---|
 | Craftable equipment | 220 | [Equipment](tables/equipment.md) |
 | Hidden boss weapons | 20 | [Equipment](tables/equipment.md) |
+| Weapon stat-line tiers | 20 | [Weapon stat lines](tables/weapon_stats.md) |
 | All recipes | 360 | [Recipes](tables/recipes.md) |
 | Training actions | 40 | [Training](tables/training.md) |
 | Starweaving constellations | 22 | [Constellations](tables/constellations.md) |

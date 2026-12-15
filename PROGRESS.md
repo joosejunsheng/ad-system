@@ -39,6 +39,15 @@ Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use 
 
 ## Work log
 
+### 2026-12-15 — Weapons roll several stat lines (decision 68)
+
+- **ad-system:** decision 68. `tools/build_catalogue.py` generates `data/content/weapon_stats.json` (lines per tier, offense weights, type shifts, 75% floor, grey/white/blue/gold bands, ranges for all 20 tiers) and marks every weapon in `equipment.json` with `stat_rules: weapon_stats`; the validator checks it. `docs/gameplay/WEAPON_STATS.md` describes the final design; catalogue page `tables/weapon_stats.md`. BACKEND_API and FRONTEND_ARCHITECTURE updated.
+  - Changes from the proposal, per the user: offense pool now includes Flat Attack, flat weapon-channel attack, Penetration and Accuracy (most common), with crit stats rare and Lifesteal/Boss Damage rarest. "Flat" = number, "Attack" = percent. Boss weapons roll like any other: no extra line, no guaranteed Boss Damage. Crafting level does not change the odds.
+- **ad-backend:** `internal/content/weapons.go` loads the rules; new `internal/gear` package rolls, validates, decodes (including legacy +5 weapons) and converts lines into combat bonuses. The combat engine's gear bonuses gained attribute points, Accuracy, Crit Chance/Damage, Armour/Magic Penetration and Attack Speed %, and the stat breakdown shows them as gear. New characters' Copper Sword and shop bows/staves are rolled; `GET /character/equipment` and the shop return a `weapon` view; the shop buy response includes the rolled `equipment`. `ShopItem.statKey/statValue` were removed.
+- **ad-frontend:** `WeaponStatLines` and `weaponLines.ts` show coloured lines with ranges in the Inventory and shop receipt; tiles tinted by the best line.
+- **Checks:** content validator PASS; `go vet`; full backend suite on a local PostgreSQL (new gear, shop and rolled-weapon profile tests); frontend `npm test` 23/23, typecheck, build. Browser on a throwaway server and DB (deleted): a new sword showed four coloured lines, buying a Willow Bow rolled and showed its lines, equipping it moved exactly those lines into the combat profile, and the item dialog fits at 375 px.
+- **Not done:** existing characters keep their legacy one-line +5 weapons (rerolling them changes saved data and needs approval). No weapon crafting, drops, enhancement or rerolling yet; only tier-1 weapons exist in play. Equip-level requirements are not enforced. `WeaponLoadout` in CombatConsole is unused dead code.
+
 ### 2026-12-15 — Level-99 cap, 20 tiers, shared XP curve, ores and logs in several regions
 
 - **Decision 67** (user decision after reviewing the proposal): every skill and combat attribute is 1–99 on one curve; XP stops at 18,328,883 (level 99) and reaching it marks the skill Mastered (mastery buff is a placeholder). 20 tiers in 10 regions (Whispering Vale, Frostfire March and Twilight Highlands removed); unlocks at 1, 3, 6, 9, 12, 16, 20, 24, 28, 32, 37, 42, 47, 52, 58, 64, 71, 78, 86, 95. Fastest route to 99 is about 700 hours.
