@@ -14,8 +14,8 @@
         "high_physical_defense"
       ],
       "max_hp": 869,
-      "physical_attack": 55,
-      "magic_attack": 5,
+      "physical_attack": 22,
+      "magic_attack": 2,
       "defense": 234,
       "magic_resistance": 105,
       "accuracy": 0.92,
@@ -41,7 +41,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_mossrat_loot",
-      "balance_version": "monster_catalog_v2"
+      "balance_version": "monster_catalog_v2_sustain_2026_12_15"
     },
     {
       "monster_id": "hearthmeadow_normal_02_thistle_sprite",
@@ -55,8 +55,8 @@
         "high_evasion"
       ],
       "max_hp": 726,
-      "physical_attack": 57,
-      "magic_attack": 7,
+      "physical_attack": 23,
+      "magic_attack": 3,
       "defense": 114,
       "magic_resistance": 114,
       "accuracy": 0.92,
@@ -91,7 +91,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_thistle_sprite_loot",
-      "balance_version": "monster_catalog_v2"
+      "balance_version": "monster_catalog_v2_sustain_2026_12_15"
     },
     {
       "monster_id": "hearthmeadow_normal_03_pantry_imp",
@@ -105,8 +105,8 @@
         "high_magic_resistance"
       ],
       "max_hp": 864,
-      "physical_attack": 11,
-      "magic_attack": 63,
+      "physical_attack": 4,
+      "magic_attack": 25,
       "defense": 105,
       "magic_resistance": 234,
       "accuracy": 0.92,
@@ -141,7 +141,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_pantry_imp_loot",
-      "balance_version": "monster_catalog_v2"
+      "balance_version": "monster_catalog_v2_sustain_2026_12_15"
     },
     {
       "monster_id": "hearthmeadow_normal_04_thornback_boar",
@@ -155,8 +155,8 @@
         "physical_pressure"
       ],
       "max_hp": 1030,
-      "physical_attack": 65,
-      "magic_attack": 7,
+      "physical_attack": 26,
+      "magic_attack": 3,
       "defense": 131,
       "magic_resistance": 114,
       "accuracy": 0.92,
@@ -191,7 +191,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_thornback_boar_loot",
-      "balance_version": "monster_catalog_v2"
+      "balance_version": "monster_catalog_v2_sustain_2026_12_15"
     },
     {
       "monster_id": "hearthmeadow_normal_05_copper_beetle",
@@ -205,8 +205,8 @@
         "high_physical_defense"
       ],
       "max_hp": 1021,
-      "physical_attack": 57,
-      "magic_attack": 5,
+      "physical_attack": 23,
+      "magic_attack": 2,
       "defense": 234,
       "magic_resistance": 105,
       "accuracy": 0.92,
@@ -232,7 +232,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_copper_beetle_loot",
-      "balance_version": "monster_catalog_v2"
+      "balance_version": "monster_catalog_v2_sustain_2026_12_15"
     },
     {
       "monster_id": "hearthmeadow_normal_06_lantern_moth",
@@ -246,8 +246,8 @@
         "high_evasion"
       ],
       "max_hp": 696,
-      "physical_attack": 58,
-      "magic_attack": 6,
+      "physical_attack": 23,
+      "magic_attack": 2,
       "defense": 114,
       "magic_resistance": 114,
       "accuracy": 0.92,
@@ -282,7 +282,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_lantern_moth_loot",
-      "balance_version": "monster_catalog_v2"
+      "balance_version": "monster_catalog_v2_sustain_2026_12_15"
     },
     {
       "monster_id": "hearthmeadow_normal_07_willow_rootlurker",
@@ -296,8 +296,8 @@
         "physical_pressure"
       ],
       "max_hp": 950,
-      "physical_attack": 65,
-      "magic_attack": 7,
+      "physical_attack": 26,
+      "magic_attack": 3,
       "defense": 131,
       "magic_resistance": 114,
       "accuracy": 0.92,
@@ -332,7 +332,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_willow_rootlurker_loot",
-      "balance_version": "monster_catalog_v2"
+      "balance_version": "monster_catalog_v2_sustain_2026_12_15"
     },
     {
       "monster_id": "hearthmeadow_normal_08_hollow_wisp",
@@ -346,8 +346,8 @@
         "magic_pressure"
       ],
       "max_hp": 792,
-      "physical_attack": 7,
-      "magic_attack": 74,
+      "physical_attack": 3,
+      "magic_attack": 30,
       "defense": 96,
       "magic_resistance": 166,
       "accuracy": 0.92,
@@ -382,7 +382,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_hollow_wisp_loot",
-      "balance_version": "monster_catalog_v2"
+      "balance_version": "monster_catalog_v2_sustain_2026_12_15"
     },
     {
       "monster_id": "hearthmeadow_normal_09_meadow_hare",
@@ -396,8 +396,8 @@
         "moderate_evasion"
       ],
       "max_hp": 842,
-      "physical_attack": 62,
-      "magic_attack": 12,
+      "physical_attack": 25,
+      "magic_attack": 5,
       "defense": 131,
       "magic_resistance": 131,
       "accuracy": 0.92,
@@ -432,7 +432,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_meadow_hare_loot",
-      "balance_version": "monster_catalog_v2"
+      "balance_version": "monster_catalog_v2_sustain_2026_12_15"
     },
     {
       "monster_id": "hearthmeadow_normal_10_barrow_crow",
@@ -446,8 +446,8 @@
         "physical_pressure"
       ],
       "max_hp": 894,
-      "physical_attack": 60,
-      "magic_attack": 8,
+      "physical_attack": 24,
+      "magic_attack": 3,
       "defense": 108,
       "magic_resistance": 126,
       "accuracy": 0.92,
@@ -482,7 +482,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_barrow_crow_loot",
-      "balance_version": "monster_catalog_v2"
+      "balance_version": "monster_catalog_v2_sustain_2026_12_15"
     },
     {
       "monster_id": "hearthmeadow_normal_11_young_drakelet",
@@ -496,8 +496,8 @@
         "mixed_damage"
       ],
       "max_hp": 795,
-      "physical_attack": 43,
-      "magic_attack": 47,
+      "physical_attack": 17,
+      "magic_attack": 19,
       "defense": 126,
       "magic_resistance": 144,
       "accuracy": 0.92,
@@ -532,7 +532,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_young_drakelet_loot",
-      "balance_version": "monster_catalog_v2"
+      "balance_version": "monster_catalog_v2_sustain_2026_12_15"
     },
     {
       "monster_id": "hearthmeadow_normal_12_bramble_warden",
@@ -546,8 +546,8 @@
         "temporary_shield"
       ],
       "max_hp": 864,
-      "physical_attack": 45,
-      "magic_attack": 27,
+      "physical_attack": 18,
+      "magic_attack": 11,
       "defense": 158,
       "magic_resistance": 158,
       "accuracy": 0.92,
@@ -582,7 +582,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_bramble_warden_loot",
-      "balance_version": "monster_catalog_v2"
+      "balance_version": "monster_catalog_v2_sustain_2026_12_15"
     },
     {
       "monster_id": "hearthmeadow_elite_01_thornroot_treant",
@@ -11523,5 +11523,5 @@
       "balance_version": "monster_catalog_v2"
     }
   ],
-  "balance_version": "monster_catalog_v2"
+  "balance_version": "monster_catalog_v2_sustain_2026_12_15"
 }

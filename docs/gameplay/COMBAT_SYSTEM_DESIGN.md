@@ -49,7 +49,7 @@ The resolver uses a seeded random source so a battle can be replayed and audited
 
 Boss Damage, Lifesteal, Cooldown Reduction, Movement Speed, Damage Reduction, Elemental Damage/Resistance, Status Effect Chance/Resistance and Healing/Shield Effectiveness are independent secondary stats. They do not receive automatic primary-attribute conversions unless a future decision adds one.
 
-The latest design intentionally excludes, for player skills, shields, damage-over-time, multi-hit attacks, block, counter, execute, stun, mana/energy, HP regeneration, Healing Effectiveness and generic/skill damage bonuses from this scaffold. The example name “Dagger Flurry” is therefore treated as a single resolved skill until multi-hit is explicitly re-approved. Monsters follow the newer catalog ability library (decision 38): its `short_barrier` shield and timed self-buffs are implemented for monsters only; `corrosive_spit` (damage over time) is unused by the catalog and not implemented (decision 45).
+The latest design intentionally excludes, for player skills, shields, damage-over-time, multi-hit attacks, block, counter, execute, stun, mana/energy, in-fight HP regeneration (between-fight rest and out-of-Combat recovery exist since decision 77), Healing Effectiveness and generic/skill damage bonuses from this scaffold. The example name “Dagger Flurry” is therefore treated as a single resolved skill until multi-hit is explicitly re-approved. Monsters follow the newer catalog ability library (decision 38): its `short_barrier` shield and timed self-buffs are implemented for monsters only; `corrosive_spit` (damage over time) is unused by the catalog and not implemented (decision 45).
 
 ## Configurability and open balance
 

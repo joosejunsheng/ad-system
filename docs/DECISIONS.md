@@ -124,6 +124,15 @@ Recorded 2026-12-05, last updated 2026-12-15, Asia/Singapore. Confirmed means se
     - **Zone unlocks:** Ironroot Quarry unlocks after a character's first Bramblehorn win (`battle_zone_locked` otherwise); later zones follow from their previous zone's final boss. Combat XP is not rescaled.
     - Wins, the bad-luck count and unlocks are read from stored boss battles (request prefix `boss:`), so no new tables were needed.
 
+77. **Combat sustain and economy (user asked for the fix to be chosen and built, 2026-12-15; [SUSTAIN](gameplay/SUSTAIN.md)).** A Hearthmeadow Farm was not sustainable: health carried between fights with no recovery, a normal fight cost a new character about 40% of max HP, the 3 starter Elixirs lasted about 1.6 minutes, and Elixirs cost about 2,000 gold an hour against about 700 earned. Changes:
+    - **Rest after each win:** a Farm character recovers 10% of max HP after every win (`RestRecoveryPercent`); a defeat does not rest; boss challenges don't rest.
+    - **Recovery outside Combat:** saved health recovers 4% of max HP per minute (`RecoveryPercentPerMinute`, 0 to full in 25 minutes), worked out from when it was saved. It does not apply during a Combat run, which starts from the recovered value and keeps it fixed until it settles. A defeated character is never stuck.
+    - **Hearthmeadow normals** hit at 40% of their catalogue attack (physical and magic); elites and bosses unchanged, so healing is spent mainly on them.
+    - **Starter stock:** 30 Meadowleaf Elixirs (was 3).
+    - Combat rules version `combat-system-design-2026-12-15-sustain`; monster balance `monster_catalog_v2_sustain_2026_12_15`. Runs started earlier keep their frozen rules.
+    - **Result** (Elixir at 50%, 10 runs): level 1 without armour uses 44 Elixirs an hour for +254 net gold an hour, and its 30 starter Elixirs last about 45 minutes; with the tier-1 shop set, 22 an hour (+490), so an 8-hour run needs about 174 Elixirs and earns about 5,700 gold; level 30 with the set, 10 an hour (+888). With no healing a character still falls within 4–16 minutes. An 8-hour run of healing at level 10 is about 70 minutes of fishing and cooking Broth.
+    - Each zone needs the same sustain check before it goes live.
+
 ## Still open
 
 Game title; starting narrative canon; quest details still open (daily reset time and time zone; whether story objectives prefer deliver or gather); Starweaving balance, combat-damage bonus, and subscription stacking; mastery buff effect; whether Cooking/Alchemy should level faster than gathering, since they consume gathered items; latest combat balance numbers and the four requested simulations (the latest formulas are recorded in decision 35); auto-eat rule and attribute-point rate; multi-stat gear and equipment scale on the new stat model; enhancement costs/odds; exact training costs; recipe acquisition balance; trade fees and sinks; account/alt limits; guild priority; boss participation model; payment price and refund handling; trade-unlock permanence; any permanently bound categories; rates of expansion; ongoing content budget; numeric retention targets.

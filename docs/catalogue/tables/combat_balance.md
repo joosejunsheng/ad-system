@@ -4,7 +4,7 @@ Generated proposed validation anchors. Each row compares a zone's supplied monst
 
 | Zone | Tier band | Equip level | Weapon base max | Full armour defense max | Normal HP / attack | Elite HP / attack | Boss HP / attack |
 |---|---|---|---|---|---|---|---|
-| hearthmeadow | 1–1 | 1 | 8 | 35 | 862 / 59.0 | 4755 / 67.0 | 17192 / 71.0 |
+| hearthmeadow | 1–1 | 1 | 8 | 35 | 862 / 23.7 | 4755 / 67.0 | 17192 / 71.0 |
 | ironroot_quarry | 2–2 | 3 | 17 | 46 | 2008 / 116.8 | 11100 / 132.5 | 32659 / 139.5 |
 | tideglass_coast | 3–4 | 9 | 30 | 81 | 4738 / 235.8 | 26599 / 267.5 | 78260 / 298.5 |
 | thornwatch_marsh | 5–6 | 16 | 45 | 129 | 8504 / 375.2 | 47782 / 429.0 | 140582 / 453.0 |

@@ -23,7 +23,7 @@ This fills the "5-minute Boss Expedition" row of [MONSTER_SYSTEM §10](../catalo
 3. **Fight rules.**
    - At most **30 heals**, from the equipped healing item, at its heal threshold; heals used come out of the Inventory.
    - A **5-minute** limit; running out of time is a loss.
-   - Health starts from saved Combat health and is saved afterwards. A challenge needs health above 0.
+   - Health starts from saved Combat health, which recovers 4% of max Health per minute outside Combat (decision 77), and is saved afterwards. A challenge needs health above 0. There is no rest during the fight.
    - Gear, attribute levels and potion bonuses are those of the moment the challenge starts.
 4. **Activity slot.** A challenge is refused while a Combat run is going; the panel offers **Stop Combat** instead. (The run's health and healing stock are only known once it settles, so this keeps the estimate exact.) Gathering and cooking keep running during a challenge.
 5. **Losing.** The Sigil and the healing used are spent. Nothing is refunded and nothing else is lost.
