@@ -19,6 +19,7 @@ This folder contains the product requirements and proposed level 1–99 content 
 - [Frontend architecture](architecture/FRONTEND_ARCHITECTURE.md): React/Vite structure, local idle gateway, dashboard pages and Go API seam.
 - [Backend API](architecture/BACKEND_API.md): Go/PostgreSQL endpoints, timestamp settlement, transactions and local runbook.
 - [Combat Farm live progress](architecture/COMBAT_FARM_LIVE_PROGRESS.md): proposed random-encounter, bounded-feed and frontend-progress architecture.
+- [Equipment catalogue content migration](architecture/EQUIPMENT_CATALOGUE_MIGRATION.md): idempotent content deployment, frozen-run compatibility, and no-reroll guarantees.
 - [Story programme](content/STORY.md): three-year conversation-based release structure.
 - [Encounter catalogue](catalogue/encounters/README.md): final supplied monster and World Boss content, schema and activation boundary.
 - [Legacy boss proposal](catalogue/encounters/BOSSES_LEGACY.md): superseded 36-spawn schedule and hidden-drop proposal.
@@ -30,6 +31,6 @@ This folder contains the product requirements and proposed level 1–99 content 
 
 ## Scope
 
-Each skill has 99 levels on one shared XP curve. The full catalogue has 20 unlock milestones (1, 3, 6, 9, 12, 16, 20, 24, 28, 32, 37, 42, 47, 52, 58, 64, 71, 78, 86, 95) across 10 regions (decision 67). The first external playtest uses only the starting region and a small subset of tiers. Later tiers provide room for expansion; they do not imply a completed game.
+Each skill has 99 levels on one shared XP curve. The full catalogue has 20 unlock milestones (1, 3, 6, 9, 12, 16, 20, 24, 28, 32, 37, 42, 47, 52, 58, 64, 71, 78, 86, 95) across 10 resource regions (decision 67). The encounter catalogue separately contains 12 combat zones; Hearthmeadow is their shared starter identity, not a one-to-one regional mapping. The first external playtest uses only the starting region and a small subset of tiers. Later tiers provide room for expansion; they do not imply a completed game.
 
 The user's most recent additions include hidden boss weapons and cash-purchased items that make selected powerful bound equipment tradable. These are retained explicitly rather than silently omitted from the earlier PRD.

@@ -32,9 +32,11 @@ The resulting rule is simple:
 
 ---
 
-## 2. World structure: 12 zones × 18 monsters
+## 2. Combat-world structure: 12 zones × 18 monsters
 
-Each zone contains exactly:
+The encounter catalogue contains **12 combat zones**, separate from the economy catalogue's **10 resource regions**. Hearthmeadow is the shared starter identity: it is combat zone 1 and the home of resource tiers 1–2, but the two taxonomies are not a one-to-one map.
+
+Each combat zone contains exactly:
 
 ```text
 12 normals
@@ -46,7 +48,7 @@ Each zone contains exactly:
 
 | # | Zone | K | Theme | Farm identity |
 |---:|---|---:|---|---|
-| 1 | Emberwood Fringe | 250 | Burned woodland | Low-risk starter Farm; broad basic materials and mixed beasts. |
+| 1 | Hearthmeadow | 250 | Meadow, pantry burrows and old wells | Low-risk starter Farm; shared starter identity with the resource catalogue. |
 | 2 | Ironroot Quarry | 400 | Industrial quarry | Construct-material Farm; favored by Armor Penetration setups. |
 | 3 | Tideglass Coast | 650 | Coral wreck coast | Elemental and coastal-material Farm; balanced physical/magic prey. |
 | 4 | Thornwatch Marsh | 900 | Toxic fen | Reagent Farm with sustained-damage enemies and marsh family Contracts. |
@@ -71,7 +73,7 @@ The monster numbers were generated against a reference focused build with curren
 
 | Zone | K | Reference typed ATK | Reference APS | Reference HP | Reference DEF/MR | Neutral normal TTK, before hit/crit |
 |---|---:|---:|---:|---:|---:|---:|
-| Emberwood Fringe | 250 | 120 | 1.050 | 1,300 | 140 | 12.1s |
+| Hearthmeadow | 250 | 120 | 1.050 | 1,300 | 140 | 12.1s |
 | Ironroot Quarry | 400 | 261 | 1.075 | 2,546 | 283 | 12.7s |
 | Tideglass Coast | 650 | 581 | 1.100 | 5,097 | 587 | 13.4s |
 | Thornwatch Marsh | 900 | 993 | 1.125 | 8,118 | 956 | 13.7s |
@@ -266,7 +268,7 @@ balance_version
 
 ```json
 {
-  "monster_id": "emberwood_fringe_boss_01_fireheart_stag",
+  "monster_id": "hearthmeadow_boss_01_mossback_the_pantry_thief",
   "name": "Fireheart Stag",
   "rank": "boss",
   "counter_tags": ["mixed_pressure", "phase_enrage"],
@@ -305,7 +307,7 @@ This boss has mixed incoming pressure and a controlled phase, but it has neither
 | 30-minute Dungeon | Selects curated normal packs, 2–4 elites, and a final zone boss or dungeon-specific boss. |
 | 5-minute Boss Expedition | Starts one named catalog boss; solo by default, optional party 2–6. |
 
-A monster’s `loot_profile` is a table lookup, not hard-coded drop logic. Loot entries use canonical resource IDs so combat rewards can feed server-authoritative inventory and recipes. Every activity and monster uses the same encounter reward pipeline; the currently active Emberwood Fringe normal and elite profiles are required to resolve at backend start-up.
+A monster’s `loot_profile` is a table lookup, not hard-coded drop logic. Loot entries use canonical resource IDs so combat rewards can feed server-authoritative inventory and recipes. Every activity and monster uses the same encounter reward pipeline; the currently active Hearthmeadow normal and elite profiles are required to resolve at backend start-up.
 
 ---
 

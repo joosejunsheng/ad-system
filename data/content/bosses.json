@@ -93,7 +93,9 @@
     },
     "blueprint_pool": [
       "recipe_gear_staff_04",
-      "recipe_gear_amulet_04"
+      "recipe_gear_amulet_04",
+      "recipe_gear_ring_04",
+      "recipe_gear_earring_04"
     ],
     "blueprint_roll": {
       "probability_any": 0.05,
@@ -129,7 +131,9 @@
     },
     "blueprint_pool": [
       "recipe_gear_staff_05",
-      "recipe_gear_amulet_05"
+      "recipe_gear_amulet_05",
+      "recipe_gear_ring_05",
+      "recipe_gear_earring_05"
     ],
     "blueprint_roll": {
       "probability_any": 0.05,
@@ -173,8 +177,11 @@
       "recipe_gear_helm_06",
       "recipe_gear_chest_06",
       "recipe_gear_legs_06",
+      "recipe_gear_gloves_06",
       "recipe_gear_boots_06",
-      "recipe_gear_amulet_06"
+      "recipe_gear_amulet_06",
+      "recipe_gear_ring_06",
+      "recipe_gear_earring_06"
     ],
     "blueprint_roll": {
       "probability_any": 0.05,
@@ -210,7 +217,9 @@
     },
     "blueprint_pool": [
       "recipe_gear_staff_07",
-      "recipe_gear_amulet_07"
+      "recipe_gear_amulet_07",
+      "recipe_gear_ring_07",
+      "recipe_gear_earring_07"
     ],
     "blueprint_roll": {
       "probability_any": 0.05,
@@ -246,7 +255,9 @@
     },
     "blueprint_pool": [
       "recipe_gear_staff_08",
-      "recipe_gear_amulet_08"
+      "recipe_gear_amulet_08",
+      "recipe_gear_ring_08",
+      "recipe_gear_earring_08"
     ],
     "blueprint_roll": {
       "probability_any": 0.05,
@@ -290,8 +301,11 @@
       "recipe_gear_helm_09",
       "recipe_gear_chest_09",
       "recipe_gear_legs_09",
+      "recipe_gear_gloves_09",
       "recipe_gear_boots_09",
-      "recipe_gear_amulet_09"
+      "recipe_gear_amulet_09",
+      "recipe_gear_ring_09",
+      "recipe_gear_earring_09"
     ],
     "blueprint_roll": {
       "probability_any": 0.05,
@@ -327,7 +341,9 @@
     },
     "blueprint_pool": [
       "recipe_gear_staff_10",
-      "recipe_gear_amulet_10"
+      "recipe_gear_amulet_10",
+      "recipe_gear_ring_10",
+      "recipe_gear_earring_10"
     ],
     "blueprint_roll": {
       "probability_any": 0.05,
@@ -363,7 +379,9 @@
     },
     "blueprint_pool": [
       "recipe_gear_staff_11",
-      "recipe_gear_amulet_11"
+      "recipe_gear_amulet_11",
+      "recipe_gear_ring_11",
+      "recipe_gear_earring_11"
     ],
     "blueprint_roll": {
       "probability_any": 0.05,
@@ -407,8 +425,11 @@
       "recipe_gear_helm_12",
       "recipe_gear_chest_12",
       "recipe_gear_legs_12",
+      "recipe_gear_gloves_12",
       "recipe_gear_boots_12",
-      "recipe_gear_amulet_12"
+      "recipe_gear_amulet_12",
+      "recipe_gear_ring_12",
+      "recipe_gear_earring_12"
     ],
     "blueprint_roll": {
       "probability_any": 0.05,
@@ -444,7 +465,9 @@
     },
     "blueprint_pool": [
       "recipe_gear_staff_13",
-      "recipe_gear_amulet_13"
+      "recipe_gear_amulet_13",
+      "recipe_gear_ring_13",
+      "recipe_gear_earring_13"
     ],
     "blueprint_roll": {
       "probability_any": 0.05,
@@ -480,7 +503,9 @@
     },
     "blueprint_pool": [
       "recipe_gear_staff_14",
-      "recipe_gear_amulet_14"
+      "recipe_gear_amulet_14",
+      "recipe_gear_ring_14",
+      "recipe_gear_earring_14"
     ],
     "blueprint_roll": {
       "probability_any": 0.05,
@@ -524,8 +549,11 @@
       "recipe_gear_helm_15",
       "recipe_gear_chest_15",
       "recipe_gear_legs_15",
+      "recipe_gear_gloves_15",
       "recipe_gear_boots_15",
-      "recipe_gear_amulet_15"
+      "recipe_gear_amulet_15",
+      "recipe_gear_ring_15",
+      "recipe_gear_earring_15"
     ],
     "blueprint_roll": {
       "probability_any": 0.05,
@@ -561,7 +589,9 @@
     },
     "blueprint_pool": [
       "recipe_gear_staff_16",
-      "recipe_gear_amulet_16"
+      "recipe_gear_amulet_16",
+      "recipe_gear_ring_16",
+      "recipe_gear_earring_16"
     ],
     "blueprint_roll": {
       "probability_any": 0.05,
@@ -597,7 +627,9 @@
     },
     "blueprint_pool": [
       "recipe_gear_staff_17",
-      "recipe_gear_amulet_17"
+      "recipe_gear_amulet_17",
+      "recipe_gear_ring_17",
+      "recipe_gear_earring_17"
     ],
     "blueprint_roll": {
       "probability_any": 0.05,
@@ -641,8 +673,11 @@
       "recipe_gear_helm_18",
       "recipe_gear_chest_18",
       "recipe_gear_legs_18",
+      "recipe_gear_gloves_18",
       "recipe_gear_boots_18",
-      "recipe_gear_amulet_18"
+      "recipe_gear_amulet_18",
+      "recipe_gear_ring_18",
+      "recipe_gear_earring_18"
     ],
     "blueprint_roll": {
       "probability_any": 0.05,
@@ -678,7 +713,9 @@
     },
     "blueprint_pool": [
       "recipe_gear_staff_19",
-      "recipe_gear_amulet_19"
+      "recipe_gear_amulet_19",
+      "recipe_gear_ring_19",
+      "recipe_gear_earring_19"
     ],
     "blueprint_roll": {
       "probability_any": 0.05,
@@ -714,7 +751,9 @@
     },
     "blueprint_pool": [
       "recipe_gear_staff_20",
-      "recipe_gear_amulet_20"
+      "recipe_gear_amulet_20",
+      "recipe_gear_ring_20",
+      "recipe_gear_earring_20"
     ],
     "blueprint_roll": {
       "probability_any": 0.05,

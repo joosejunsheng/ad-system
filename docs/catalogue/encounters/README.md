@@ -9,7 +9,8 @@ This directory is the canonical readable reference for player-versus-environment
 - `data/content/world_bosses.source_v1.json` — an untouched snapshot of the supplied export. The canonical copy normalizes two contradictory legacy fields in that export (`personal_scaling_rule` and the AssaultPower wording) to match its own final `no_personal_scaling`/fixed-World-HP model.
 - `data/content/monsters.csv` — tabular export of the monster catalog for balancing and review.
 - `data/content/monsters.validation.json` — the supplied validation report for the monster export.
-- `data/content/loot_tables.json` — canonical per-`loot_profile` reward tables. The active Emberwood Fringe normal and elite profiles are populated with canonical resource IDs; boss rewards remain a separate future contract.
+- `data/content/loot_tables.json` — generated canonical combat reward tables for every catalog `loot_profile`, including resource/gold and rank-weighted equipment pools.
+- `data/content/combat_balance.json` — generated equipment/monster progression anchors for all 12 zones; validation data, not runtime player power scores.
 
 The JSON files are the runtime-oriented source for future Go content loading. The Markdown and CSV files are review formats; changing them does not change runtime content until the JSON is reconciled.
 
@@ -27,6 +28,8 @@ The JSON files are the runtime-oriented source for future Go content loading. Th
 - World Boss contribution is server-verified damage to one fixed shared World HP bar. Personal scaling, World Integrity and Assault Power are not used by the final event model.
 - The supplied files are content canon, not proof that every zone, tier or reward is in the first external playtest. Activation remains an explicit release configuration decision.
 
-## Active first-region loot
+## Generated combat loot and active first-region scope
 
-`emberwood_fringe` is the currently active backend zone. Its 12 normal monsters use `emberwood_fringe_normal_loot` (2–4 gold plus chances for `fish_01` and `herb_01`); its four elites use `emberwood_fringe_elite_loot` (8–12 gold plus `fish_01`, `herb_01`, and `herb_02`). These inputs reach the implemented `recipe_food_01`, `recipe_potion_01`, and `recipe_potion_02` craft path. The two catalog bosses deliberately have no table yet, because boss reward policy remains out of this starter slice.
+All 12 zones now have resource/gold and equipment tables. Each zone has four normal, eight elite and seven boss equipment templates: normal rolls are 1% with the ordinary floor, elite rolls are 4–8% with an 82% floor, and boss rolls are 10–20% (accessories half) with 88–90% floors. Tier-19/20 boss weapon uniques use a bounded 94% floor without extra hidden lines. Non-Hearthmeadow supplied monsters commonly share a zone/rank `loot_profile`, so that table represents the rank pool rather than attributing every item to one named monster.
+
+`hearthmeadow` remains the currently active backend combat zone. Its starter resource/gold tables retain the canonical `fish_01`, `herb_01` and `herb_02` path into `recipe_food_01`, `recipe_potion_01`, and `recipe_potion_02`; its reviewed named target drops remain per-monster. Hearthmeadow is also the shared starter identity for the separate 10-region resource catalogue; combat zones and resource regions are deliberately different taxonomies. Generating later-zone content does not activate it; activation remains `Battle.ActiveZones` configuration.

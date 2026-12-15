@@ -37,7 +37,7 @@ Replace the Farm's required `monsterId` with a zone and an encounter-policy vers
 
 ```json
 {
-  "zoneId": "emberwood_fringe",
+  "zoneId": "hearthmeadow",
   "weapon": "heavy_melee",
   "relic": "luck",
   "requestId": "6f3f3cdc-5c66-4b1d-a24e-0e1c5b41ec31"
@@ -130,12 +130,12 @@ Return current presentation state in addition to the existing fields:
 {
   "farm": {
     "runId": "...",
-    "zoneId": "emberwood_fringe",
+    "zoneId": "hearthmeadow",
     "status": "active",
     "fightsCompleted": 191,
     "currentEncounter": {
       "sequence": 192,
-      "monsterId": "emberwood_fringe_normal_01_boar",
+      "monsterId": "hearthmeadow_normal_01_mossrat",
       "monsterName": "Boar",
       "tier": "normal",
       "startedAt": "2026-12-09T10:00:06Z",

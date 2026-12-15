@@ -3027,6 +3027,29 @@
     "status": "proposed"
   },
   {
+    "id": "recipe_gear_gloves_01",
+    "output_id": "gear_gloves_01",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 1,
+    "inputs": [
+      {
+        "item_id": "bar_01",
+        "quantity": 3
+      },
+      {
+        "item_id": "leather_01",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "skill_level"
+    },
+    "status": "proposed"
+  },
+  {
     "id": "recipe_gear_boots_01",
     "output_id": "gear_boots_01",
     "output_quantity": 1,
@@ -3052,6 +3075,52 @@
   {
     "id": "recipe_gear_amulet_01",
     "output_id": "gear_amulet_01",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 1,
+    "inputs": [
+      {
+        "item_id": "gem_01",
+        "quantity": 1
+      },
+      {
+        "item_id": "bar_01",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "skill_level"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "recipe_gear_ring_01",
+    "output_id": "gear_ring_01",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 1,
+    "inputs": [
+      {
+        "item_id": "gem_01",
+        "quantity": 1
+      },
+      {
+        "item_id": "bar_01",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "skill_level"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "recipe_gear_earring_01",
+    "output_id": "gear_earring_01",
     "output_quantity": 1,
     "skill": "crafting",
     "required_level": 1,
@@ -3280,6 +3349,29 @@
     "status": "proposed"
   },
   {
+    "id": "recipe_gear_gloves_02",
+    "output_id": "gear_gloves_02",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 3,
+    "inputs": [
+      {
+        "item_id": "bar_02",
+        "quantity": 3
+      },
+      {
+        "item_id": "leather_02",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "skill_level"
+    },
+    "status": "proposed"
+  },
+  {
     "id": "recipe_gear_boots_02",
     "output_id": "gear_boots_02",
     "output_quantity": 1,
@@ -3305,6 +3397,52 @@
   {
     "id": "recipe_gear_amulet_02",
     "output_id": "gear_amulet_02",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 3,
+    "inputs": [
+      {
+        "item_id": "gem_02",
+        "quantity": 1
+      },
+      {
+        "item_id": "bar_02",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "skill_level"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "recipe_gear_ring_02",
+    "output_id": "gear_ring_02",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 3,
+    "inputs": [
+      {
+        "item_id": "gem_02",
+        "quantity": 1
+      },
+      {
+        "item_id": "bar_02",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "skill_level"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "recipe_gear_earring_02",
+    "output_id": "gear_earring_02",
     "output_quantity": 1,
     "skill": "crafting",
     "required_level": 3,
@@ -3533,6 +3671,29 @@
     "status": "proposed"
   },
   {
+    "id": "recipe_gear_gloves_03",
+    "output_id": "gear_gloves_03",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 6,
+    "inputs": [
+      {
+        "item_id": "bar_03",
+        "quantity": 3
+      },
+      {
+        "item_id": "leather_03",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "skill_level"
+    },
+    "status": "proposed"
+  },
+  {
     "id": "recipe_gear_boots_03",
     "output_id": "gear_boots_03",
     "output_quantity": 1,
@@ -3558,6 +3719,52 @@
   {
     "id": "recipe_gear_amulet_03",
     "output_id": "gear_amulet_03",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 6,
+    "inputs": [
+      {
+        "item_id": "gem_03",
+        "quantity": 1
+      },
+      {
+        "item_id": "bar_03",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "skill_level"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "recipe_gear_ring_03",
+    "output_id": "gear_ring_03",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 6,
+    "inputs": [
+      {
+        "item_id": "gem_03",
+        "quantity": 1
+      },
+      {
+        "item_id": "bar_03",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "skill_level"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "recipe_gear_earring_03",
+    "output_id": "gear_earring_03",
     "output_quantity": 1,
     "skill": "crafting",
     "required_level": 6,
@@ -3788,6 +3995,29 @@
     "status": "proposed"
   },
   {
+    "id": "recipe_gear_gloves_04",
+    "output_id": "gear_gloves_04",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 9,
+    "inputs": [
+      {
+        "item_id": "bar_04",
+        "quantity": 3
+      },
+      {
+        "item_id": "leather_04",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "skill_level"
+    },
+    "status": "proposed"
+  },
+  {
     "id": "recipe_gear_boots_04",
     "output_id": "gear_boots_04",
     "output_quantity": 1,
@@ -3813,6 +4043,56 @@
   {
     "id": "recipe_gear_amulet_04",
     "output_id": "gear_amulet_04",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 9,
+    "inputs": [
+      {
+        "item_id": "gem_04",
+        "quantity": 1
+      },
+      {
+        "item_id": "bar_04",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "boss_blueprint",
+      "boss_id": "boss_03",
+      "roll_policy": "use_boss_shared_blueprint_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "recipe_gear_ring_04",
+    "output_id": "gear_ring_04",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 9,
+    "inputs": [
+      {
+        "item_id": "gem_04",
+        "quantity": 1
+      },
+      {
+        "item_id": "bar_04",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "boss_blueprint",
+      "boss_id": "boss_03",
+      "roll_policy": "use_boss_shared_blueprint_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "recipe_gear_earring_04",
+    "output_id": "gear_earring_04",
     "output_quantity": 1,
     "skill": "crafting",
     "required_level": 9,
@@ -4045,6 +4325,29 @@
     "status": "proposed"
   },
   {
+    "id": "recipe_gear_gloves_05",
+    "output_id": "gear_gloves_05",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 12,
+    "inputs": [
+      {
+        "item_id": "bar_05",
+        "quantity": 3
+      },
+      {
+        "item_id": "leather_05",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "skill_level"
+    },
+    "status": "proposed"
+  },
+  {
     "id": "recipe_gear_boots_05",
     "output_id": "gear_boots_05",
     "output_quantity": 1,
@@ -4070,6 +4373,56 @@
   {
     "id": "recipe_gear_amulet_05",
     "output_id": "gear_amulet_05",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 12,
+    "inputs": [
+      {
+        "item_id": "gem_05",
+        "quantity": 1
+      },
+      {
+        "item_id": "bar_05",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "boss_blueprint",
+      "boss_id": "boss_04",
+      "roll_policy": "use_boss_shared_blueprint_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "recipe_gear_ring_05",
+    "output_id": "gear_ring_05",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 12,
+    "inputs": [
+      {
+        "item_id": "gem_05",
+        "quantity": 1
+      },
+      {
+        "item_id": "bar_05",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "boss_blueprint",
+      "boss_id": "boss_04",
+      "roll_policy": "use_boss_shared_blueprint_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "recipe_gear_earring_05",
+    "output_id": "gear_earring_05",
     "output_quantity": 1,
     "skill": "crafting",
     "required_level": 12,
@@ -4318,6 +4671,31 @@
     "status": "proposed"
   },
   {
+    "id": "recipe_gear_gloves_06",
+    "output_id": "gear_gloves_06",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 16,
+    "inputs": [
+      {
+        "item_id": "bar_06",
+        "quantity": 3
+      },
+      {
+        "item_id": "leather_06",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "boss_blueprint",
+      "boss_id": "boss_05",
+      "roll_policy": "use_boss_shared_blueprint_pool"
+    },
+    "status": "proposed"
+  },
+  {
     "id": "recipe_gear_boots_06",
     "output_id": "gear_boots_06",
     "output_quantity": 1,
@@ -4345,6 +4723,56 @@
   {
     "id": "recipe_gear_amulet_06",
     "output_id": "gear_amulet_06",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 16,
+    "inputs": [
+      {
+        "item_id": "gem_06",
+        "quantity": 1
+      },
+      {
+        "item_id": "bar_06",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "boss_blueprint",
+      "boss_id": "boss_05",
+      "roll_policy": "use_boss_shared_blueprint_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "recipe_gear_ring_06",
+    "output_id": "gear_ring_06",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 16,
+    "inputs": [
+      {
+        "item_id": "gem_06",
+        "quantity": 1
+      },
+      {
+        "item_id": "bar_06",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "boss_blueprint",
+      "boss_id": "boss_05",
+      "roll_policy": "use_boss_shared_blueprint_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "recipe_gear_earring_06",
+    "output_id": "gear_earring_06",
     "output_quantity": 1,
     "skill": "crafting",
     "required_level": 16,
@@ -4577,6 +5005,29 @@
     "status": "proposed"
   },
   {
+    "id": "recipe_gear_gloves_07",
+    "output_id": "gear_gloves_07",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 20,
+    "inputs": [
+      {
+        "item_id": "bar_07",
+        "quantity": 3
+      },
+      {
+        "item_id": "leather_07",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "skill_level"
+    },
+    "status": "proposed"
+  },
+  {
     "id": "recipe_gear_boots_07",
     "output_id": "gear_boots_07",
     "output_quantity": 1,
@@ -4602,6 +5053,56 @@
   {
     "id": "recipe_gear_amulet_07",
     "output_id": "gear_amulet_07",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 20,
+    "inputs": [
+      {
+        "item_id": "gem_07",
+        "quantity": 1
+      },
+      {
+        "item_id": "bar_07",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "boss_blueprint",
+      "boss_id": "boss_06",
+      "roll_policy": "use_boss_shared_blueprint_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "recipe_gear_ring_07",
+    "output_id": "gear_ring_07",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 20,
+    "inputs": [
+      {
+        "item_id": "gem_07",
+        "quantity": 1
+      },
+      {
+        "item_id": "bar_07",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "boss_blueprint",
+      "boss_id": "boss_06",
+      "roll_policy": "use_boss_shared_blueprint_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "recipe_gear_earring_07",
+    "output_id": "gear_earring_07",
     "output_quantity": 1,
     "skill": "crafting",
     "required_level": 20,
@@ -4834,6 +5335,29 @@
     "status": "proposed"
   },
   {
+    "id": "recipe_gear_gloves_08",
+    "output_id": "gear_gloves_08",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 24,
+    "inputs": [
+      {
+        "item_id": "bar_08",
+        "quantity": 3
+      },
+      {
+        "item_id": "leather_08",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "skill_level"
+    },
+    "status": "proposed"
+  },
+  {
     "id": "recipe_gear_boots_08",
     "output_id": "gear_boots_08",
     "output_quantity": 1,
@@ -4859,6 +5383,56 @@
   {
     "id": "recipe_gear_amulet_08",
     "output_id": "gear_amulet_08",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 24,
+    "inputs": [
+      {
+        "item_id": "gem_08",
+        "quantity": 1
+      },
+      {
+        "item_id": "bar_08",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "boss_blueprint",
+      "boss_id": "boss_07",
+      "roll_policy": "use_boss_shared_blueprint_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "recipe_gear_ring_08",
+    "output_id": "gear_ring_08",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 24,
+    "inputs": [
+      {
+        "item_id": "gem_08",
+        "quantity": 1
+      },
+      {
+        "item_id": "bar_08",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "boss_blueprint",
+      "boss_id": "boss_07",
+      "roll_policy": "use_boss_shared_blueprint_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "recipe_gear_earring_08",
+    "output_id": "gear_earring_08",
     "output_quantity": 1,
     "skill": "crafting",
     "required_level": 24,
@@ -5107,6 +5681,31 @@
     "status": "proposed"
   },
   {
+    "id": "recipe_gear_gloves_09",
+    "output_id": "gear_gloves_09",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 28,
+    "inputs": [
+      {
+        "item_id": "bar_09",
+        "quantity": 3
+      },
+      {
+        "item_id": "leather_09",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "boss_blueprint",
+      "boss_id": "boss_08",
+      "roll_policy": "use_boss_shared_blueprint_pool"
+    },
+    "status": "proposed"
+  },
+  {
     "id": "recipe_gear_boots_09",
     "output_id": "gear_boots_09",
     "output_quantity": 1,
@@ -5134,6 +5733,56 @@
   {
     "id": "recipe_gear_amulet_09",
     "output_id": "gear_amulet_09",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 28,
+    "inputs": [
+      {
+        "item_id": "gem_09",
+        "quantity": 1
+      },
+      {
+        "item_id": "bar_09",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "boss_blueprint",
+      "boss_id": "boss_08",
+      "roll_policy": "use_boss_shared_blueprint_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "recipe_gear_ring_09",
+    "output_id": "gear_ring_09",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 28,
+    "inputs": [
+      {
+        "item_id": "gem_09",
+        "quantity": 1
+      },
+      {
+        "item_id": "bar_09",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "boss_blueprint",
+      "boss_id": "boss_08",
+      "roll_policy": "use_boss_shared_blueprint_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "recipe_gear_earring_09",
+    "output_id": "gear_earring_09",
     "output_quantity": 1,
     "skill": "crafting",
     "required_level": 28,
@@ -5366,6 +6015,29 @@
     "status": "proposed"
   },
   {
+    "id": "recipe_gear_gloves_10",
+    "output_id": "gear_gloves_10",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 32,
+    "inputs": [
+      {
+        "item_id": "bar_10",
+        "quantity": 3
+      },
+      {
+        "item_id": "leather_10",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "skill_level"
+    },
+    "status": "proposed"
+  },
+  {
     "id": "recipe_gear_boots_10",
     "output_id": "gear_boots_10",
     "output_quantity": 1,
@@ -5391,6 +6063,56 @@
   {
     "id": "recipe_gear_amulet_10",
     "output_id": "gear_amulet_10",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 32,
+    "inputs": [
+      {
+        "item_id": "gem_10",
+        "quantity": 1
+      },
+      {
+        "item_id": "bar_10",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "boss_blueprint",
+      "boss_id": "boss_09",
+      "roll_policy": "use_boss_shared_blueprint_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "recipe_gear_ring_10",
+    "output_id": "gear_ring_10",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 32,
+    "inputs": [
+      {
+        "item_id": "gem_10",
+        "quantity": 1
+      },
+      {
+        "item_id": "bar_10",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "boss_blueprint",
+      "boss_id": "boss_09",
+      "roll_policy": "use_boss_shared_blueprint_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "recipe_gear_earring_10",
+    "output_id": "gear_earring_10",
     "output_quantity": 1,
     "skill": "crafting",
     "required_level": 32,
@@ -5623,6 +6345,29 @@
     "status": "proposed"
   },
   {
+    "id": "recipe_gear_gloves_11",
+    "output_id": "gear_gloves_11",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 37,
+    "inputs": [
+      {
+        "item_id": "bar_11",
+        "quantity": 3
+      },
+      {
+        "item_id": "leather_11",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "skill_level"
+    },
+    "status": "proposed"
+  },
+  {
     "id": "recipe_gear_boots_11",
     "output_id": "gear_boots_11",
     "output_quantity": 1,
@@ -5648,6 +6393,56 @@
   {
     "id": "recipe_gear_amulet_11",
     "output_id": "gear_amulet_11",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 37,
+    "inputs": [
+      {
+        "item_id": "gem_11",
+        "quantity": 1
+      },
+      {
+        "item_id": "bar_11",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "boss_blueprint",
+      "boss_id": "boss_10",
+      "roll_policy": "use_boss_shared_blueprint_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "recipe_gear_ring_11",
+    "output_id": "gear_ring_11",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 37,
+    "inputs": [
+      {
+        "item_id": "gem_11",
+        "quantity": 1
+      },
+      {
+        "item_id": "bar_11",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "boss_blueprint",
+      "boss_id": "boss_10",
+      "roll_policy": "use_boss_shared_blueprint_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "recipe_gear_earring_11",
+    "output_id": "gear_earring_11",
     "output_quantity": 1,
     "skill": "crafting",
     "required_level": 37,
@@ -5896,6 +6691,31 @@
     "status": "proposed"
   },
   {
+    "id": "recipe_gear_gloves_12",
+    "output_id": "gear_gloves_12",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 42,
+    "inputs": [
+      {
+        "item_id": "bar_12",
+        "quantity": 3
+      },
+      {
+        "item_id": "leather_12",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "boss_blueprint",
+      "boss_id": "boss_11",
+      "roll_policy": "use_boss_shared_blueprint_pool"
+    },
+    "status": "proposed"
+  },
+  {
     "id": "recipe_gear_boots_12",
     "output_id": "gear_boots_12",
     "output_quantity": 1,
@@ -5923,6 +6743,56 @@
   {
     "id": "recipe_gear_amulet_12",
     "output_id": "gear_amulet_12",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 42,
+    "inputs": [
+      {
+        "item_id": "gem_12",
+        "quantity": 1
+      },
+      {
+        "item_id": "bar_12",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "boss_blueprint",
+      "boss_id": "boss_11",
+      "roll_policy": "use_boss_shared_blueprint_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "recipe_gear_ring_12",
+    "output_id": "gear_ring_12",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 42,
+    "inputs": [
+      {
+        "item_id": "gem_12",
+        "quantity": 1
+      },
+      {
+        "item_id": "bar_12",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "boss_blueprint",
+      "boss_id": "boss_11",
+      "roll_policy": "use_boss_shared_blueprint_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "recipe_gear_earring_12",
+    "output_id": "gear_earring_12",
     "output_quantity": 1,
     "skill": "crafting",
     "required_level": 42,
@@ -6155,6 +7025,29 @@
     "status": "proposed"
   },
   {
+    "id": "recipe_gear_gloves_13",
+    "output_id": "gear_gloves_13",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 47,
+    "inputs": [
+      {
+        "item_id": "bar_13",
+        "quantity": 3
+      },
+      {
+        "item_id": "leather_13",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "skill_level"
+    },
+    "status": "proposed"
+  },
+  {
     "id": "recipe_gear_boots_13",
     "output_id": "gear_boots_13",
     "output_quantity": 1,
@@ -6180,6 +7073,56 @@
   {
     "id": "recipe_gear_amulet_13",
     "output_id": "gear_amulet_13",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 47,
+    "inputs": [
+      {
+        "item_id": "gem_13",
+        "quantity": 1
+      },
+      {
+        "item_id": "bar_13",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "boss_blueprint",
+      "boss_id": "boss_12",
+      "roll_policy": "use_boss_shared_blueprint_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "recipe_gear_ring_13",
+    "output_id": "gear_ring_13",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 47,
+    "inputs": [
+      {
+        "item_id": "gem_13",
+        "quantity": 1
+      },
+      {
+        "item_id": "bar_13",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "boss_blueprint",
+      "boss_id": "boss_12",
+      "roll_policy": "use_boss_shared_blueprint_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "recipe_gear_earring_13",
+    "output_id": "gear_earring_13",
     "output_quantity": 1,
     "skill": "crafting",
     "required_level": 47,
@@ -6412,6 +7355,29 @@
     "status": "proposed"
   },
   {
+    "id": "recipe_gear_gloves_14",
+    "output_id": "gear_gloves_14",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 52,
+    "inputs": [
+      {
+        "item_id": "bar_14",
+        "quantity": 3
+      },
+      {
+        "item_id": "leather_14",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "skill_level"
+    },
+    "status": "proposed"
+  },
+  {
     "id": "recipe_gear_boots_14",
     "output_id": "gear_boots_14",
     "output_quantity": 1,
@@ -6437,6 +7403,56 @@
   {
     "id": "recipe_gear_amulet_14",
     "output_id": "gear_amulet_14",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 52,
+    "inputs": [
+      {
+        "item_id": "gem_14",
+        "quantity": 1
+      },
+      {
+        "item_id": "bar_14",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "boss_blueprint",
+      "boss_id": "boss_13",
+      "roll_policy": "use_boss_shared_blueprint_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "recipe_gear_ring_14",
+    "output_id": "gear_ring_14",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 52,
+    "inputs": [
+      {
+        "item_id": "gem_14",
+        "quantity": 1
+      },
+      {
+        "item_id": "bar_14",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "boss_blueprint",
+      "boss_id": "boss_13",
+      "roll_policy": "use_boss_shared_blueprint_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "recipe_gear_earring_14",
+    "output_id": "gear_earring_14",
     "output_quantity": 1,
     "skill": "crafting",
     "required_level": 52,
@@ -6685,6 +7701,31 @@
     "status": "proposed"
   },
   {
+    "id": "recipe_gear_gloves_15",
+    "output_id": "gear_gloves_15",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 58,
+    "inputs": [
+      {
+        "item_id": "bar_15",
+        "quantity": 3
+      },
+      {
+        "item_id": "leather_15",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "boss_blueprint",
+      "boss_id": "boss_14",
+      "roll_policy": "use_boss_shared_blueprint_pool"
+    },
+    "status": "proposed"
+  },
+  {
     "id": "recipe_gear_boots_15",
     "output_id": "gear_boots_15",
     "output_quantity": 1,
@@ -6712,6 +7753,56 @@
   {
     "id": "recipe_gear_amulet_15",
     "output_id": "gear_amulet_15",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 58,
+    "inputs": [
+      {
+        "item_id": "gem_15",
+        "quantity": 1
+      },
+      {
+        "item_id": "bar_15",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "boss_blueprint",
+      "boss_id": "boss_14",
+      "roll_policy": "use_boss_shared_blueprint_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "recipe_gear_ring_15",
+    "output_id": "gear_ring_15",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 58,
+    "inputs": [
+      {
+        "item_id": "gem_15",
+        "quantity": 1
+      },
+      {
+        "item_id": "bar_15",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "boss_blueprint",
+      "boss_id": "boss_14",
+      "roll_policy": "use_boss_shared_blueprint_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "recipe_gear_earring_15",
+    "output_id": "gear_earring_15",
     "output_quantity": 1,
     "skill": "crafting",
     "required_level": 58,
@@ -6944,6 +8035,29 @@
     "status": "proposed"
   },
   {
+    "id": "recipe_gear_gloves_16",
+    "output_id": "gear_gloves_16",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 64,
+    "inputs": [
+      {
+        "item_id": "bar_16",
+        "quantity": 3
+      },
+      {
+        "item_id": "leather_16",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "skill_level"
+    },
+    "status": "proposed"
+  },
+  {
     "id": "recipe_gear_boots_16",
     "output_id": "gear_boots_16",
     "output_quantity": 1,
@@ -6969,6 +8083,56 @@
   {
     "id": "recipe_gear_amulet_16",
     "output_id": "gear_amulet_16",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 64,
+    "inputs": [
+      {
+        "item_id": "gem_16",
+        "quantity": 1
+      },
+      {
+        "item_id": "bar_16",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "boss_blueprint",
+      "boss_id": "boss_15",
+      "roll_policy": "use_boss_shared_blueprint_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "recipe_gear_ring_16",
+    "output_id": "gear_ring_16",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 64,
+    "inputs": [
+      {
+        "item_id": "gem_16",
+        "quantity": 1
+      },
+      {
+        "item_id": "bar_16",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "boss_blueprint",
+      "boss_id": "boss_15",
+      "roll_policy": "use_boss_shared_blueprint_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "recipe_gear_earring_16",
+    "output_id": "gear_earring_16",
     "output_quantity": 1,
     "skill": "crafting",
     "required_level": 64,
@@ -7201,6 +8365,29 @@
     "status": "proposed"
   },
   {
+    "id": "recipe_gear_gloves_17",
+    "output_id": "gear_gloves_17",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 71,
+    "inputs": [
+      {
+        "item_id": "bar_17",
+        "quantity": 3
+      },
+      {
+        "item_id": "leather_17",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "skill_level"
+    },
+    "status": "proposed"
+  },
+  {
     "id": "recipe_gear_boots_17",
     "output_id": "gear_boots_17",
     "output_quantity": 1,
@@ -7226,6 +8413,56 @@
   {
     "id": "recipe_gear_amulet_17",
     "output_id": "gear_amulet_17",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 71,
+    "inputs": [
+      {
+        "item_id": "gem_17",
+        "quantity": 1
+      },
+      {
+        "item_id": "bar_17",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "boss_blueprint",
+      "boss_id": "boss_16",
+      "roll_policy": "use_boss_shared_blueprint_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "recipe_gear_ring_17",
+    "output_id": "gear_ring_17",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 71,
+    "inputs": [
+      {
+        "item_id": "gem_17",
+        "quantity": 1
+      },
+      {
+        "item_id": "bar_17",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "boss_blueprint",
+      "boss_id": "boss_16",
+      "roll_policy": "use_boss_shared_blueprint_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "recipe_gear_earring_17",
+    "output_id": "gear_earring_17",
     "output_quantity": 1,
     "skill": "crafting",
     "required_level": 71,
@@ -7474,6 +8711,31 @@
     "status": "proposed"
   },
   {
+    "id": "recipe_gear_gloves_18",
+    "output_id": "gear_gloves_18",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 78,
+    "inputs": [
+      {
+        "item_id": "bar_18",
+        "quantity": 3
+      },
+      {
+        "item_id": "leather_18",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "boss_blueprint",
+      "boss_id": "boss_17",
+      "roll_policy": "use_boss_shared_blueprint_pool"
+    },
+    "status": "proposed"
+  },
+  {
     "id": "recipe_gear_boots_18",
     "output_id": "gear_boots_18",
     "output_quantity": 1,
@@ -7501,6 +8763,56 @@
   {
     "id": "recipe_gear_amulet_18",
     "output_id": "gear_amulet_18",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 78,
+    "inputs": [
+      {
+        "item_id": "gem_18",
+        "quantity": 1
+      },
+      {
+        "item_id": "bar_18",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "boss_blueprint",
+      "boss_id": "boss_17",
+      "roll_policy": "use_boss_shared_blueprint_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "recipe_gear_ring_18",
+    "output_id": "gear_ring_18",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 78,
+    "inputs": [
+      {
+        "item_id": "gem_18",
+        "quantity": 1
+      },
+      {
+        "item_id": "bar_18",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "boss_blueprint",
+      "boss_id": "boss_17",
+      "roll_policy": "use_boss_shared_blueprint_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "recipe_gear_earring_18",
+    "output_id": "gear_earring_18",
     "output_quantity": 1,
     "skill": "crafting",
     "required_level": 78,
@@ -7733,6 +9045,29 @@
     "status": "proposed"
   },
   {
+    "id": "recipe_gear_gloves_19",
+    "output_id": "gear_gloves_19",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 86,
+    "inputs": [
+      {
+        "item_id": "bar_19",
+        "quantity": 3
+      },
+      {
+        "item_id": "leather_19",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "skill_level"
+    },
+    "status": "proposed"
+  },
+  {
     "id": "recipe_gear_boots_19",
     "output_id": "gear_boots_19",
     "output_quantity": 1,
@@ -7758,6 +9093,56 @@
   {
     "id": "recipe_gear_amulet_19",
     "output_id": "gear_amulet_19",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 86,
+    "inputs": [
+      {
+        "item_id": "gem_19",
+        "quantity": 1
+      },
+      {
+        "item_id": "bar_19",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "boss_blueprint",
+      "boss_id": "boss_18",
+      "roll_policy": "use_boss_shared_blueprint_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "recipe_gear_ring_19",
+    "output_id": "gear_ring_19",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 86,
+    "inputs": [
+      {
+        "item_id": "gem_19",
+        "quantity": 1
+      },
+      {
+        "item_id": "bar_19",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "boss_blueprint",
+      "boss_id": "boss_18",
+      "roll_policy": "use_boss_shared_blueprint_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "recipe_gear_earring_19",
+    "output_id": "gear_earring_19",
     "output_quantity": 1,
     "skill": "crafting",
     "required_level": 86,
@@ -7990,6 +9375,29 @@
     "status": "proposed"
   },
   {
+    "id": "recipe_gear_gloves_20",
+    "output_id": "gear_gloves_20",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 95,
+    "inputs": [
+      {
+        "item_id": "bar_20",
+        "quantity": 3
+      },
+      {
+        "item_id": "leather_20",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "skill_level"
+    },
+    "status": "proposed"
+  },
+  {
     "id": "recipe_gear_boots_20",
     "output_id": "gear_boots_20",
     "output_quantity": 1,
@@ -8015,6 +9423,56 @@
   {
     "id": "recipe_gear_amulet_20",
     "output_id": "gear_amulet_20",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 95,
+    "inputs": [
+      {
+        "item_id": "gem_20",
+        "quantity": 1
+      },
+      {
+        "item_id": "bar_20",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "boss_blueprint",
+      "boss_id": "boss_19",
+      "roll_policy": "use_boss_shared_blueprint_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "recipe_gear_ring_20",
+    "output_id": "gear_ring_20",
+    "output_quantity": 1,
+    "skill": "crafting",
+    "required_level": 95,
+    "inputs": [
+      {
+        "item_id": "gem_20",
+        "quantity": 1
+      },
+      {
+        "item_id": "bar_20",
+        "quantity": 1
+      }
+    ],
+    "method": "instant",
+    "skill_xp": 0,
+    "unlock": {
+      "type": "boss_blueprint",
+      "boss_id": "boss_19",
+      "roll_policy": "use_boss_shared_blueprint_pool"
+    },
+    "status": "proposed"
+  },
+  {
+    "id": "recipe_gear_earring_20",
+    "output_id": "gear_earring_20",
     "output_quantity": 1,
     "skill": "crafting",
     "required_level": 95,

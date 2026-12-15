@@ -267,6 +267,7 @@ ARMOUR_SLOTS = {
     'helm': {'share': 4, 'weight_multipliers': {'magicResistance': 1.5, 'critResistance': 1.5}},
     'chest': {'share': 9, 'weight_multipliers': {'flatMaxHP': 1.5, 'maxHPPercent': 1.5}},
     'legs': {'share': 6, 'weight_multipliers': {'flatMaxHP': 1.3, 'flatDefense': 1.3}},
+    'gloves': {'share': 3, 'weight_multipliers': {'evasion': 1.5}},
     'boots': {'share': 4, 'weight_multipliers': {'evasion': 2}},
 }
 ARMOUR_SHARE = sum(slot['share'] for slot in ARMOUR_SLOTS.values())
@@ -274,9 +275,18 @@ ARMOUR_ATTRIBUTES = {'vitality': 60, 'agility': 20, 'wisdom': 20}
 AMULET_ATTRIBUTES = {name: 1 for name in ['strength', 'agility', 'dexterity', 'intelligence', 'vitality', 'wisdom', 'luck']}
 AMULET_SCALE = 0.5
 AMULET_BASE = (30, 600)
+ACCESSORY_SCALE = {'ring': 0.32, 'earring': 0.28}
+ACCESSORY_BASE = {'ring': (12, 240), 'earring': (15, 300)}
+ACCESSORY_ATTRIBUTES = {'luck': 45, 'agility': 30, 'dexterity': 25}
+ACCESSORY_OFFENSE = {
+    key: WEAPON_OFFENSE[key] for key in ['attackPercent', 'accuracy', 'critChance', 'critDamage', 'attackSpeed']
+}
+
 def armour_lines(t):
     return (1, 1) if t <= 3 else (1, 2) if t <= 11 else (2, 2) if t <= 15 else (2, 3)
 def amulet_lines(t):
+    return (1, 2) if t <= 3 else (1, 3) if t <= 11 else (2, 3) if t <= 15 else (2, 4) if t <= 19 else (2, 5)
+def accessory_lines(t):
     return (1, 2) if t <= 3 else (1, 3) if t <= 11 else (2, 3) if t <= 15 else (2, 4) if t <= 19 else (2, 5)
 # id: (label, weight, tier-1 maximum, tier-20 maximum, unit). None maxima for
 # Flat Defense and Magic Resistance follow the set's base defense instead.
@@ -289,6 +299,9 @@ ARMOUR_DEFENSE = {
     'critResistance': ('Crit Resistance', 6, 2, 12, 'percent'),
     'healingReceived': ('Healing Received', 4, 3, 15, 'percent'),
     'damageReduction': ('Damage Reduction', 2, 1, 6, 'percent'),
+}
+ACCESSORY_DEFENSE = {
+    key: ARMOUR_DEFENSE[key] for key in ['maxHPPercent', 'healingReceived', 'magicResistance', 'critResistance']
 }
 # Amulet offense lines cannot name a channel: they apply to whichever weapon
 # is equipped.
@@ -304,16 +317,21 @@ for i, level in enumerate(LEVELS):
     set_defense = armour_set_defense(t, level)
     a_attr, a_def = armour_lines(t)
     m_attr, m_bonus = amulet_lines(t)
+    x_attr, x_bonus = accessory_lines(t)
     armour_tiers.append({
         'tier': t, 'level': level, 'zone_k': round(zone_k(t)), 'set_defense_max': round(set_defense),
         'armour_lines': {'attribute': a_attr, 'defense': a_def},
         'amulet_lines': {'attribute': m_attr, 'bonus': m_bonus},
+        'accessory_lines': {'attribute': x_attr, 'bonus': x_bonus},
         'base': {**{slot: span(weapon_range(set_defense * spec['share'] / ARMOUR_SHARE, 'flat')) for slot, spec in ARMOUR_SLOTS.items()},
-                 'amulet': span(weapon_range(weapon_max(t, *AMULET_BASE), 'flat'))},
+                 'amulet': span(weapon_range(weapon_max(t, *AMULET_BASE), 'flat')),
+                 **{kind: span(weapon_range(weapon_max(t, *ACCESSORY_BASE[kind]), 'flat')) for kind in ACCESSORY_SCALE}},
         'attribute': weapon_tiers[i]['attribute'],
         'defense': {stat: span(weapon_range(armour_defense_max(stat, t, set_defense), spec[4])) for stat, spec in ARMOUR_DEFENSE.items()},
         'amulet_defense': {stat: span(weapon_range(armour_defense_max(stat, t, set_defense) * AMULET_SCALE, spec[4])) for stat, spec in ARMOUR_DEFENSE.items()},
         'amulet_offense': {stat: span(weapon_range(weapon_max(t, spec[2], spec[3]) * AMULET_SCALE, spec[4])) for stat, spec in WEAPON_OFFENSE.items()},
+        'accessory_defense': {kind: {stat: span(weapon_range(armour_defense_max(stat, t, set_defense) * ACCESSORY_SCALE[kind], spec[4])) for stat, spec in ACCESSORY_DEFENSE.items()} for kind in ACCESSORY_SCALE},
+        'accessory_offense': {kind: {stat: span(weapon_range(weapon_max(t, spec[2], spec[3]) * ACCESSORY_SCALE[kind], spec[4])) for stat, spec in ACCESSORY_OFFENSE.items()} for kind in ACCESSORY_SCALE},
     })
 save('armour_stats', {
     'status': 'proposed',
@@ -322,43 +340,138 @@ save('armour_stats', {
     'bands': [{'id': band, 'chance': chance, 'from': low, 'to': high} for band, chance, low, high in WEAPON_BANDS],
     'rules': [
         'Armour and amulets roll like weapons, whatever their source: a base line, then the attribute and bonus lines the tier fixes, with random stats and values.',
-        'Armour (shield, helm, chest, legs, boots) has a Flat Defense base line and rolls only defense lines; attribute lines are Vitality, Agility or Wisdom.',
+        'Armour (shield, helm, chest, legs, gloves, boots) has a Flat Defense base line and rolls only defense lines; attribute lines are Vitality, Agility or Wisdom.',
         'An amulet has a Flat Max HP base line; its bonus lines come from the defense and weapon offense pools together, at half value, and its attribute lines can be any attribute.',
+        'Rings and the earring pair have channel-neutral accessory pools: Attack %, Accuracy, Critical Chance, Critical Damage, Attack Speed, Luck/Agility/Dexterity, and lower-weight utility defense. They never roll channel-specific attack, damage or penetration.',
         'An item never has the same attribute or bonus stat twice. Values roll from 75% to 100% of the maximum with the weapon quality bands.',
         "Amulet offense lines apply to the equipped weapon's channel. Healing Received raises every heal during Combat.",
     ],
     'defense_stats': [{'id': stat, 'label': label, 'weight': weight, 'unit': unit} for stat, (label, weight, _, _, unit) in ARMOUR_DEFENSE.items()],
     'amulet_offense_stats': [{'id': stat, 'label': AMULET_OFFENSE_LABELS.get(stat, label), 'weight': weight, 'unit': unit} for stat, (label, weight, _, _, unit) in WEAPON_OFFENSE.items()],
+    'accessory_offense_stats': [{'id': stat, 'label': label, 'weight': weight, 'unit': unit} for stat, (label, weight, _, _, unit) in ACCESSORY_OFFENSE.items()],
+    'accessory_defense_stats': [{'id': stat, 'label': label, 'weight': weight, 'unit': unit} for stat, (label, weight, _, _, unit) in ACCESSORY_DEFENSE.items()],
     'slots': {**{slot: {'base_stat': 'flatDefense', 'base_label': 'Flat Defense', 'attributes': ARMOUR_ATTRIBUTES, 'weight_multipliers': spec['weight_multipliers']} for slot, spec in ARMOUR_SLOTS.items()},
-              'amulet': {'base_stat': 'flatMaxHP', 'base_label': 'Flat Max HP', 'attributes': AMULET_ATTRIBUTES, 'weight_multipliers': {}}},
+              'amulet': {'base_stat': 'flatMaxHP', 'base_label': 'Flat Max HP', 'attributes': AMULET_ATTRIBUTES, 'weight_multipliers': {}},
+              **{kind: {'base_stat': 'flatMaxHP', 'base_label': 'Flat Max HP', 'attributes': ACCESSORY_ATTRIBUTES, 'weight_multipliers': {}} for kind in ACCESSORY_SCALE}},
     'tiers': armour_tiers,
 })
 
 equipment = []
-types = [('sword','attack',12),('axe','attack',14),('dagger','attack',10),('bow','attack',12),('staff','magic',12),('shield','defence',10),('helm','defence',6),('chest','defence',12),('legs','defence',8),('boots','defence',5),('amulet','magic',6)]
+types = [('sword','attack',12),('axe','attack',14),('dagger','attack',10),('bow','attack',12),('staff','magic',12),('shield','defence',10),('helm','defence',6),('chest','defence',12),('legs','defence',8),('gloves','defence',4),('boots','defence',5),('amulet','magic',6),('ring','utility',4),('earring','utility',4)]
 for i, level in enumerate(LEVELS):
     t=i+1
     for kind, stat, scale in types:
-        material = WOOD[i] if kind in ['bow','staff'] else GEM[i] if kind == 'amulet' else ORE[i]
+        material = WOOD[i] if kind in ['bow','staff'] else GEM[i] if kind in ['amulet','ring','earring'] else ORE[i]
         item_id=f'gear_{kind}_{t:02}'
         cap=scale*t
         inputs = [(rid('bar',i),3),(rid('wood',i),1)]
         if kind in ['bow','staff']: inputs=[(rid('wood',i),3),(rid('cloth',i),1)]
-        elif kind in ['helm','chest','legs','boots']: inputs=[(rid('bar',i),3),(rid('leather',i),1)]
-        elif kind == 'amulet': inputs=[(rid('gem',i),1),(rid('bar',i),1)]
-        gated = t>=4 and (t%3==0 or kind in ['staff','amulet'])
+        elif kind in ['helm','chest','legs','gloves','boots']: inputs=[(rid('bar',i),3),(rid('leather',i),1)]
+        elif kind in ['amulet','ring','earring']: inputs=[(rid('gem',i),1),(rid('bar',i),1)]
+        gated = t>=4 and (t%3==0 or kind in ['staff','amulet','ring','earring'])
         unlock={'type':'boss_blueprint','boss_id':f'boss_{t-1:02}','roll_policy':'use_boss_shared_blueprint_pool'} if gated else {'type':'skill_level'}
         recipe_id=recipe(item_id,'crafting',level,inputs,unlock=unlock)
         if kind in WEAPON_TYPES:
             stat = 'attack' if kind != 'staff' else 'magic'
             low, high = weapon_tiers[i]['base'][kind]['min'], weapon_tiers[i]['base'][kind]['max']
         else:
-            stat = 'defence' if kind != 'amulet' else 'max_hp'
+            stat = 'defence' if kind not in ['amulet','ring','earring'] else 'max_hp'
             low, high = armour_tiers[i]['base'][kind]['min'], armour_tiers[i]['base'][kind]['max']
-        equipment.append({'id':item_id,'name':f'{material} {kind.title()}','tier':t,'slot':kind,'equip_skill':'combat','equip_level':level,'primary_stat':stat,'initial_min':low,'initial_max':high,'absolute_cap':high,'stat_rules':'weapon_stats' if kind in WEAPON_TYPES else 'armour_stats','enhancement_attempts':3+i//6,'enhancement_skill_required':level,'enhancement_material':rid('gem',i),'enhancement_material_quantity':1,'trade_policy':'seal_eligible_bound' if t>=15 else 'free','source':{'type':'recipe','recipe_id':recipe_id},'status':'proposed'})
+        equipment.append({'id':item_id,'equipment_code':f'EQ-T{t:02}-{kind.upper()}-BASE','name':f'{material} {kind.title()}','tier':t,'slot':kind,'equip_skill':'combat','equip_level':level,'primary_stat':stat,'initial_min':low,'initial_max':high,'absolute_cap':high,'stat_rules':'weapon_stats' if kind in WEAPON_TYPES else 'armour_stats','roll_floor':WEAPON_FLOOR,'enhancement_attempts':3+i//6,'enhancement_skill_required':level,'enhancement_material':rid('gem',i),'enhancement_material_quantity':1,'trade_policy':'seal_eligible_bound' if t>=15 else 'free','source':{'type':'recipe','recipe_id':recipe_id},'status':'proposed'})
     kind,stat,scale=types[i%5]
     low, high = weapon_tiers[i]['base'][kind]['min'], weapon_tiers[i]['base'][kind]['max']
-    equipment.append({'id':f'hidden_{t:02}','name':HIDDEN[i],'tier':t,'slot':kind,'equip_skill':'combat','equip_level':level,'primary_stat':stat,'initial_min':low,'initial_max':high,'absolute_cap':high,'stat_rules':'weapon_stats','enhancement_attempts':4+i//6,'enhancement_skill_required':level,'enhancement_material':rid('gem',i),'enhancement_material_quantity':2,'trade_policy':'seal_eligible_bound','source':{'type':'hidden_boss_drop','boss_id':f'boss_{t:02}'},'status':'proposed'})
+    equipment.append({'id':f'hidden_{t:02}','equipment_code':f'EQ-T{t:02}-HIDDEN-{kind.upper()}','name':HIDDEN[i],'tier':t,'slot':kind,'equip_skill':'combat','equip_level':level,'primary_stat':stat,'initial_min':low,'initial_max':high,'absolute_cap':high,'stat_rules':'weapon_stats','roll_floor':0.93 if t>=19 else WEAPON_FLOOR,'enhancement_attempts':4+i//6,'enhancement_skill_required':level,'enhancement_material':rid('gem',i),'enhancement_material_quantity':2,'trade_policy':'seal_eligible_bound','source':{'type':'hidden_boss_drop','boss_id':f'boss_{t:02}'},'status':'proposed'})
+
+# First-region monster-only gear: the documented 19-template catalogue.
+# Equipment is concentrated on elites and bosses; the remaining normal targets
+# retain their independent gold/resource profiles without equipment.
+HEARTHMEADOW_MONSTER_DROPS = [
+    ('hearthmeadow_normal_04_thornback_boar', [('Boarhide Leggings', 'legs')]),
+    ('hearthmeadow_normal_05_copper_beetle', [('Carapace Buckler', 'shield')]),
+    ('hearthmeadow_normal_07_willow_rootlurker', [('Rootlurker Grips', 'gloves')]),
+    ('hearthmeadow_normal_11_young_drakelet', [('Drakelet Scale Cap', 'helm')]),
+    ('hearthmeadow_elite_01_thornroot_treant', [('Thornroot Staff', 'staff'), ('Treantbark Coat', 'chest')]),
+    ('hearthmeadow_elite_02_briarclaw_matriarch', [("Matriarch's Bow", 'bow'), ('Briarstep Shoes', 'boots')]),
+    ('hearthmeadow_elite_03_copperhorn_charger', [('Copperhorn Blade', 'sword'), ('Chargerhide Gauntlets', 'gloves')]),
+    ('hearthmeadow_elite_04_old_well_warden', [('Wellwarden Bulwark', 'shield'), ('Deepwell Boots', 'boots')]),
+    ('hearthmeadow_boss_01_mossback_the_pantry_thief', [('Mossback Hood', 'helm'), ('Stolen Apron', 'chest'), ("Pantry Thief's Locket", 'amulet'), ("Mossback's Gilded Earrings", 'earring')]),
+    ('hearthmeadow_boss_02_bramblehorn', [('Bramblehorn Greaves', 'legs'), ('Antlered Ring', 'ring'), ('Heartbriar Charm', 'amulet')]),
+]
+for monster_id, item_specs in HEARTHMEADOW_MONSTER_DROPS:
+    # Keep every drop template visibly tied to the complete monster slug,
+    # not merely the final token of a multi-word Hearthmeadow name.
+    slug = monster_id.split('_', 3)[-1]
+    for n, (item_name, kind) in enumerate(item_specs):
+        if kind in WEAPON_TYPES:
+            low, high = weapon_tiers[0]['base'][kind]['min'], weapon_tiers[0]['base'][kind]['max']
+        else:
+            low, high = armour_tiers[0]['base'][kind]['min'], armour_tiers[0]['base'][kind]['max']
+        stat = 'attack' if kind in WEAPON_TYPES else 'max_hp' if kind in ['amulet', 'ring', 'earring'] else 'defence'
+        rank = 'boss' if '_boss_' in monster_id else 'elite' if '_elite_' in monster_id else 'normal'
+        floor = {'normal': WEAPON_FLOOR, 'elite': 0.82, 'boss': 0.88}[rank]
+        equipment.append({'id':f'gear_hearthmeadow_{slug}_{n+1:02}','equipment_code':f'EQ-T01-HM-{slug.upper().replace("_", "-")}-{n+1:02}','name':item_name,'tier':1,'slot':kind,'equip_skill':'combat','equip_level':1,'primary_stat':stat,'initial_min':low,'initial_max':high,'absolute_cap':high,'stat_rules':'weapon_stats' if kind in WEAPON_TYPES else 'armour_stats','roll_floor':floor,'enhancement_attempts':3,'enhancement_skill_required':1,'enhancement_material':'gem_01','enhancement_material_quantity':1,'trade_policy':'free','source':{'type':'monster_drop','monster_id':monster_id},'status':'implemented_first_region'})
+
+# Full encounter gear catalogue.  Each zone deliberately has only four normal
+# targets, all four elites, and both bosses carrying gear (4 / 8 / 7 templates).
+# This makes ordinary monsters primarily resource targets while predictable
+# elite/boss targets own the stronger progression path.  The twelve combat
+# zones span the twenty content tiers; the final two zones expose tiers 19-20.
+MONSTER_CATALOG = json.load(open(DATA / 'monsters.json'))['monsters']
+ZONE_TIERS = {
+    'hearthmeadow': (1, 1), 'ironroot_quarry': (2, 2), 'tideglass_coast': (3, 4),
+    'thornwatch_marsh': (5, 6), 'sunken_archive': (7, 8), 'stormpeak_range': (9, 10),
+    'obsidian_foundry': (11, 12), 'moonveil_necropolis': (13, 14), 'verdant_expanse': (15, 16),
+    'crystal_rift': (17, 18), 'voidborne_citadel': (19, 19), 'astral_wastes': (19, 20),
+}
+ZONE_CODE = {zone: ''.join(word[0] for word in zone.split('_')).upper() for zone in ZONE_TIERS}
+DROP_SLOTS = {
+    'normal': [('legs',), ('shield',), ('gloves',), ('helm',)],
+    'elite': [('staff', 'chest'), ('bow', 'boots'), ('sword', 'gloves'), ('dagger', 'shield')],
+    'boss': [('sword', 'chest', 'amulet', 'earring'), ('axe', 'legs', 'ring')],
+}
+
+def monster_template(zone_id, monster, ordinal, item_ordinal, kind, tier, floor):
+    if kind in WEAPON_TYPES:
+        low, high = weapon_tiers[tier-1]['base'][kind]['min'], weapon_tiers[tier-1]['base'][kind]['max']
+        stat, rules = 'attack', 'weapon_stats'
+    else:
+        low, high = armour_tiers[tier-1]['base'][kind]['min'], armour_tiers[tier-1]['base'][kind]['max']
+        stat, rules = ('max_hp' if kind in ['amulet', 'ring', 'earring'] else 'defence'), 'armour_stats'
+    rank = monster['rank']
+    return {
+        'id': f"gear_{zone_id}_{rank}_{ordinal:02}_{item_ordinal:02}",
+        'equipment_code': f"EQ-T{tier:02}-{ZONE_CODE[zone_id]}-{rank[0].upper()}{ordinal:02}-{item_ordinal:02}",
+        'name': f"Tier {tier} {kind.title()} Placeholder {ZONE_CODE[zone_id]} {rank.title()} {ordinal}-{item_ordinal}",
+        'tier': tier, 'slot': kind, 'equip_skill': 'combat', 'equip_level': LEVELS[tier-1],
+        'primary_stat': stat, 'initial_min': low, 'initial_max': high, 'absolute_cap': high,
+        'stat_rules': rules, 'roll_floor': floor, 'enhancement_attempts': 3+(tier-1)//6,
+        'enhancement_skill_required': LEVELS[tier-1], 'enhancement_material': rid('gem', tier-1),
+        'enhancement_material_quantity': 2 if rank == 'boss' else 1,
+        'trade_policy': 'seal_eligible_bound' if tier >= 15 else 'free',
+        'source': {'type': 'zone_rank_drop', 'zone_id': zone_id, 'rank': rank},
+        'status': 'proposed_full_catalogue',
+    }
+
+zone_monsters = {}
+for monster in MONSTER_CATALOG:
+    zone_monsters.setdefault(monster['zone_id'], []).append(monster)
+for zone_id, entries in zone_monsters.items():
+    if zone_id == 'hearthmeadow':
+        continue # Preserves the reviewed named 19-template first-region set above.
+    low_tier, high_tier = ZONE_TIERS[zone_id]
+    rank_entries = {rank: [m for m in entries if m['rank'] == rank] for rank in DROP_SLOTS}
+    for rank, targets in DROP_SLOTS.items():
+        for ordinal, slot_group in enumerate(targets, start=1):
+            monster = rank_entries[rank][ordinal-1]
+            tier = low_tier if rank == 'normal' else high_tier
+            floor = {'normal': WEAPON_FLOOR, 'elite': 0.82, 'boss': 0.88}[rank]
+            # Endgame bosses and their weapon unique are stronger through a
+            # documented, bounded floor rather than extra hidden line rules.
+            if high_tier >= 19 and rank == 'boss':
+                floor = 0.90
+            for item_ordinal, kind in enumerate(slot_group, start=1):
+                item_floor = 0.94 if high_tier >= 19 and rank == 'boss' and kind in WEAPON_TYPES else floor
+                equipment.append(monster_template(zone_id, monster, ordinal, item_ordinal, kind, tier, item_floor))
 
 bosses=[]
 for i, level in enumerate(LEVELS):
@@ -373,6 +486,80 @@ for slot in range(36):
     idx=slot%TIERS
     schedule.append({'slot':slot+1,'spawn_utc':f'{minute//60:02}:{minute%60:02}','day_zero_boss_id':f'boss_{idx+1:02}','daily_boss_index_formula':f'(({slot} + day_index) % {TIERS}) + 1','entry_window_minutes':20,'resolution_minutes_after_spawn':25,'status':'proposed'})
 
+def generic_loot(tier, rank, equipment_drops):
+    resource_tier = tier - 1
+    gold = {'normal': (2*tier, 4*tier), 'elite': (6*tier, 10*tier), 'boss': (15*tier, 25*tier)}[rank]
+    drops = [
+        {'item': rid('hide', resource_tier), 'chance': 0.35 if rank == 'normal' else 0.65, 'min': 1, 'max': 1 if rank == 'normal' else 2},
+        {'item': rid('ore', resource_tier), 'chance': 0.30 if rank == 'normal' else 0.55, 'min': 1, 'max': 1 if rank == 'normal' else 2},
+    ]
+    if rank != 'normal':
+        drops.append({'item': rid('gem', resource_tier), 'chance': 0.25 if rank == 'elite' else 0.75, 'min': 1, 'max': 1 if rank == 'elite' else 2})
+    return {'gold': {'min': gold[0], 'max': gold[1]}, 'drops': drops, **({'equipment_drops': equipment_drops} if equipment_drops else {})}
+
+monster_templates = {}
+for template in equipment:
+    if template['source']['type'] == 'monster_drop':
+        monster_templates.setdefault(('monster', template['source']['monster_id']), []).append(template)
+    elif template['source']['type'] == 'zone_rank_drop':
+        monster_templates.setdefault(('zone_rank', template['source']['zone_id'], template['source']['rank']), []).append(template)
+loot_tables = {
+    'training_grounds_mock_loot': {'gold': {'min': 1, 'max': 3}, 'drops': [
+        {'item': 'hide_01', 'chance': 1.0, 'min': 1, 'max': 1},
+        {'item': 'ore_01', 'chance': 0.3, 'min': 1, 'max': 2},
+        {'item': 'gem_01', 'chance': 0.05, 'min': 1, 'max': 1},
+    ]},
+}
+for monster in MONSTER_CATALOG:
+    zone_id, rank = monster['zone_id'], monster['rank']
+    tier = ZONE_TIERS[zone_id][0] if rank == 'normal' else ZONE_TIERS[zone_id][1]
+    templates = monster_templates.get(('monster', monster['monster_id']), []) if zone_id == 'hearthmeadow' else monster_templates.get(('zone_rank', zone_id, rank), [])
+    rates = {'normal': 0.01, 'elite': min(0.04 + 0.002*(tier-1), 0.08), 'boss': min(0.10 + 0.005*(tier-1), 0.20)}
+    equipment_drops = [{'template_id': item['id'], 'chance': rates[rank] if item['slot'] not in ['amulet', 'ring', 'earring'] else rates[rank] / 2} for item in templates]
+    loot_entry = generic_loot(tier, rank, equipment_drops)
+    if zone_id == 'hearthmeadow':
+        # Preserve the live first-region resource and gold tables while adding
+        # their reviewed target-farming equipment entries.
+        if rank == 'normal':
+            loot_entry = {'gold': {'min': 2, 'max': 4}, 'drops': [{'item': 'fish_01', 'chance': 0.35, 'min': 1, 'max': 1}, {'item': 'herb_01', 'chance': 0.35, 'min': 1, 'max': 1}]}
+        elif rank == 'elite':
+            loot_entry = {'gold': {'min': 8, 'max': 12}, 'drops': [{'item': 'fish_01', 'chance': 0.5, 'min': 1, 'max': 2}, {'item': 'herb_01', 'chance': 0.65, 'min': 1, 'max': 2}, {'item': 'herb_02', 'chance': 0.5, 'min': 1, 'max': 1}]}
+        else:
+            loot_entry = {'gold': {'min': 20, 'max': 30}, 'drops': [{'item': 'fish_01', 'chance': 1.0, 'min': 2, 'max': 3}, {'item': 'herb_01', 'chance': 1.0, 'min': 2, 'max': 3}, {'item': 'herb_02', 'chance': 0.75, 'min': 1, 'max': 2}]}
+        if equipment_drops:
+            loot_entry['equipment_drops'] = equipment_drops
+    loot_tables[monster['loot_profile']] = loot_entry
+save('loot_tables', {'schema_version': 3, 'status': 'proposed_unbalanced', 'note': 'Generated per-monster combat rewards. Equipment is deliberate target farming: four normals per zone have 1% base template rolls, elite templates use 4-8%, and boss templates use 10-20%; accessories use half the corresponding rate. Tiers 19-20 boss weapons have a bounded 94% roll floor. Existing instances are never rerolled.', 'balance_version': 'loot_tables_v5_all_zones_228_gear', 'loot_tables': loot_tables})
+
+# A compact, generated balance contract ties the supplied monster curve to the
+# generated equipment curve. It does not rewrite the supplied encounter stats:
+# it makes their relationship reviewable and rejects accidental progression
+# regressions in validate_content.py.
+combat_balance_zones = []
+for order, (zone_id, entries) in enumerate(zone_monsters.items(), start=1):
+    low_tier, high_tier = ZONE_TIERS[zone_id]
+    ranks = {}
+    for rank in ['normal', 'elite', 'boss']:
+        group = [m for m in entries if m['rank'] == rank]
+        ranks[rank] = {
+            'count': len(group),
+            'average_hp': round(sum(m['max_hp'] for m in group) / len(group)),
+            'average_outgoing_attack': round(sum(max(m['physical_attack'], m['magic_attack']) for m in group) / len(group), 1),
+        }
+    combat_balance_zones.append({
+        'order': order, 'zone_id': zone_id, 'tier_min': low_tier, 'tier_max': high_tier,
+        'reference_player': {
+            'equip_level': LEVELS[high_tier-1],
+            'weapon_base_max': weapon_tiers[high_tier-1]['base']['sword']['max'],
+            'armour_set_defense_max': armour_tiers[high_tier-1]['set_defense_max'],
+            'accessory_roll_floor_max': max(e['roll_floor'] for e in equipment if e['source']['type'] in {'monster_drop', 'zone_rank_drop'} and e['tier'] == high_tier),
+        },
+        'monster_ranks': ranks,
+    })
+combat_balance = {'schema_version': 1, 'status': 'proposed_balance_validation', 'note': 'Generated against the canonical tiered weapon and armour base ranges. It is a validation anchor, not a player-facing power-score gate or a promise that the full catalogue is active.', 'zones': combat_balance_zones}
+save('combat_balance', combat_balance)
+page('combat_balance', 'Combat equipment and monster balance anchors', 'Generated proposed validation anchors. Each row compares a zone\'s supplied monster averages with the highest equipment tier intended for that zone. It is not runtime activation or a player-facing power-score system.', ['Zone','Tier band','Equip level','Weapon base max','Full armour defense max','Normal HP / attack','Elite HP / attack','Boss HP / attack'], [(z['zone_id'], f"{z['tier_min']}–{z['tier_max']}", z['reference_player']['equip_level'], z['reference_player']['weapon_base_max'], z['reference_player']['armour_set_defense_max'], f"{z['monster_ranks']['normal']['average_hp']} / {z['monster_ranks']['normal']['average_outgoing_attack']}", f"{z['monster_ranks']['elite']['average_hp']} / {z['monster_ranks']['elite']['average_outgoing_attack']}", f"{z['monster_ranks']['boss']['average_hp']} / {z['monster_ranks']['boss']['average_outgoing_attack']}") for z in combat_balance_zones])
+
 save('resources',resources)
 save('equipment',equipment)
 save('recipes',recipes)
@@ -384,12 +571,12 @@ names={r['id']:r['name'] for r in resources+equipment}
 for family in sorted(set(r['family'] for r in resources)):
     group=[r for r in resources if r['family']==family]
     page(family, family.replace('_',' ').title()+' catalogue',f'Proposed content. Each skill has {MAX_LEVEL} levels; these {TIERS} entries mark unlock milestones. Source and level refer to the named skill, not total character level. Ores and logs list every region they are found in, home region first.', ['ID','Name','Skill level','Region','Use'], [(r['id'],r['name'],f"{r['required_skill']} {r['required_level']}",', '.join(r.get('regions',[r['region']])),r['use']) for r in group])
-page('equipment','Equipment and weapons','Proposed templates. Weapons (sword, axe, dagger, bow, staff and the hidden boss weapons) roll several stat lines from weapon_stats.json; their initial range is the base attack line, see [Weapon stat lines](weapon_stats.md). Armour and amulets roll stat lines from armour_stats.json; their initial range is the base line (Flat Defense, or Flat Max HP for amulets), see [Armour and amulet stat lines](armour_stats.md). Gear uses combat-level equip requirements.', ['ID','Name','Combat level','Stat','Initial range','Absolute cap','Attempts','Trade policy','Source'], [(e['id'],e['name'],e['equip_level'],e['primary_stat'],f"{e['initial_min']}–{e['initial_max']}",e['absolute_cap'],e['enhancement_attempts'],e['trade_policy'],e['source'].get('recipe_id',e['source'].get('boss_id'))) for e in equipment])
+page('equipment','Equipment and weapons','Proposed templates. Every template has a stable equipment code and disclosed base range. Weapons (sword, axe, dagger, bow, staff and hidden boss weapons) roll several stat lines from weapon_stats.json; armour, amulets, rings and earrings use armour_stats.json. Monster target-farming gear is uncraftable: four selected normals, every elite and both bosses in each zone carry templates. Higher floors, not undisclosed line-count exceptions, make elite/boss and tier-19/20 unique gear stronger. Gear uses combat-level equip requirements.', ['Code','ID','Name','Combat level','Stat','Initial range','Roll floor','Absolute cap','Attempts','Trade policy','Source'], [(e['equipment_code'],e['id'],e['name'],e['equip_level'],e['primary_stat'],f"{e['initial_min']}–{e['initial_max']}",f"{e['roll_floor']:.0%}",e['absolute_cap'],e['enhancement_attempts'],e['trade_policy'],e['source'].get('recipe_id',e['source'].get('boss_id',e['source'].get('monster_id')))) for e in equipment])
 def weapon_cell(r, unit):
     suffix = '%' if unit == 'percent' else ''
     return f"{r['min']}{suffix}–{r['max']}{suffix}"
 page('weapon_stats','Weapon stat lines','Proposed (decision 68). Each weapon has a base line, then the attribute and offense lines its tier fixes. Values roll from 75% to 100% of the maximum; the quality band is grey (bottom quarter, 25% of rolls), white (60%), blue (75–95% of the range, 12%) or gold (top 5%, 3%). Base attack shown for swords and bows; axes ×1.15, daggers ×0.85. Offense odds: ' + ', '.join(f"{label.format(channel='Weapon', penetration='Armour/Magic', damage='Physical/Magic')} {weight}" for label, weight, *_ in WEAPON_OFFENSE.values()) + ' (weights, adjusted per weapon type).', ['Tier','Level','Lines (attribute + offense)','Base attack','Attribute']+[WEAPON_OFFENSE[k][0].format(channel='Weapon', penetration='Armour/Magic', damage='Phys/Magic') for k in WEAPON_OFFENSE], [(w['tier'], w['level'], f"{w['attribute_lines']} + {w['offense_lines']}", weapon_cell(w['base']['sword'],'flat'), weapon_cell(w['attribute'],'flat'))+tuple(weapon_cell(w['offense'][k], WEAPON_OFFENSE[k][4]) for k in WEAPON_OFFENSE) for w in weapon_tiers])
-page('armour_stats','Armour and amulet stat lines','Proposed (decision 69). Armour and amulets roll like weapons: a base line, then the attribute and bonus lines their tier fixes, with the same 75% floor and grey/white/blue/gold bands. Armour (shield, helm, chest, legs, boots) has a Flat Defense base line sized so a full set matches its zone\'s mitigation constant, and rolls defense lines. An amulet has a Flat Max HP base line and rolls bonus lines from both the defense and the weapon offense pools at half value. Defense odds: ' + ', '.join(f"{label} {weight}" for label, weight, *_ in ARMOUR_DEFENSE.values()) + ' (weights, adjusted per slot).', ['Tier','Level','Zone K','Armour lines','Amulet lines','Shield','Helm','Chest','Legs','Boots','Amulet base','Attribute']+[ARMOUR_DEFENSE[k][0] for k in ARMOUR_DEFENSE], [(a['tier'], a['level'], a['zone_k'], f"{a['armour_lines']['attribute']} + {a['armour_lines']['defense']}", f"{a['amulet_lines']['attribute']} + {a['amulet_lines']['bonus']}")+tuple(weapon_cell(a['base'][k],'flat') for k in ['shield','helm','chest','legs','boots','amulet'])+(weapon_cell(a['attribute'],'flat'),)+tuple(weapon_cell(a['defense'][k], ARMOUR_DEFENSE[k][4]) for k in ARMOUR_DEFENSE) for a in armour_tiers])
+page('armour_stats','Armour and accessory stat lines','Proposed (decisions 69 and 71). Armour, amulets and accessories roll like weapons: a base line, then the attribute and bonus lines their tier fixes, with the same 75% floor and grey/white/blue/gold bands. Armour (shield, helm, chest, legs, gloves, boots) has a Flat Defense base line. An amulet keeps its mixed defense/weapon-offense semantics. Rings and earrings have a channel-neutral, slightly offense-oriented pool. Defense odds: ' + ', '.join(f"{label} {weight}" for label, weight, *_ in ARMOUR_DEFENSE.values()) + ' (weights, adjusted per slot).', ['Tier','Level','Zone K','Armour lines','Amulet lines','Accessory lines','Shield','Helm','Chest','Legs','Gloves','Boots','Amulet base','Ring base','Earring base','Attribute']+[ARMOUR_DEFENSE[k][0] for k in ARMOUR_DEFENSE], [(a['tier'], a['level'], a['zone_k'], f"{a['armour_lines']['attribute']} + {a['armour_lines']['defense']}", f"{a['amulet_lines']['attribute']} + {a['amulet_lines']['bonus']}", f"{a['accessory_lines']['attribute']} + {a['accessory_lines']['bonus']}")+tuple(weapon_cell(a['base'][k],'flat') for k in ['shield','helm','chest','legs','gloves','boots','amulet','ring','earring'])+(weapon_cell(a['attribute'],'flat'),)+tuple(weapon_cell(a['defense'][k], ARMOUR_DEFENSE[k][4]) for k in ARMOUR_DEFENSE) for a in armour_tiers])
 page('recipes','Production and equipment recipes','Proposed ingredients and unlocks. Instant crafting/enhancing preparation grants no skill XP. Boss blueprint entries reference a previous-tier encounter; they do not require the crafted output. Blueprint 5% is the chance of any blueprint from that boss pool, not 5% independently per recipe.', ['Recipe','Output','Skill level','Inputs','Method','Unlock'],[(r['id'],names[r['output_id']],f"{r['skill']} {r['required_level']}",', '.join(f"{x['quantity']} × {names[x['item_id']]}" for x in r['inputs']),r['method'],r['unlock'].get('boss_id','automatic at skill level')) for r in recipes])
 page('training','Crafting and enhancing training','Proposed balance. Each action consumes one practice material. Only one primary idle action can run; maximum session duration is eight hours.', ['ID','Skill level','Material','Seconds','XP'],[(r['id'],f"{r['skill']} {r['required_level']}",names[r['input_item']],r['base_action_seconds'],r['xp_per_action']) for r in training])
 page('constellations','Starweaving constellations','Proposed balance. Studying a constellation is an idle action in the one action slot. Each completed study cycle charts its stars; every rank adds a permanent bonus to the target skill. Total bonus per skill and effect is capped at '+str(BONUS_CAP_PERCENT)+'%. See ../../gameplay/STARWEAVING.md.', ['ID','Name','Starweaving level','Target skill','Effect','Per rank','Ranks','Cycles per rank','Seconds','XP'],[(c['id'],c['name'],c['required_level'],c['target_skill'],c['effect'],f"+{c['per_rank_percent']}%",c['ranks'],c['cycles_per_rank'],c['base_action_seconds'],c['xp_per_action']) for c in constellations])
@@ -397,7 +584,7 @@ page('bosses','Legacy world bosses and hidden weapons',f'Superseded {TIERS}-boss
 page('boss_schedule','Legacy daily world boss spawn slots','Superseded 36-spawn proposal retained for history. The final supplied World Boss contract is in ../encounters/README.md.', ['Slot','UTC spawn','Day zero boss','Daily rotation formula'],[(s['slot'],s['spawn_utc'],s['day_zero_boss_id'],s['daily_boss_index_formula']) for s in schedule])
 index = f'# Content catalogue index\n\nGenerated economy tables are proposed and editable. Every individual skill has {MAX_LEVEL} levels on one shared XP curve (fastest route to {MAX_LEVEL}: about {round(curve_hours)} hours); there are {TIERS} item tiers, not {TIERS} skill levels. The final supplied monster and World Boss encounter contract is indexed below but kept in `catalogue/encounters/`.\n\n'
 index += table(['Family','Entries','Catalogue'],[(f,len([r for r in resources if r['family']==f]),f'[{f}](tables/{f}.md)') for f in sorted(set(r['family'] for r in resources))])
-index += '\n' + table(['Content','Count','Catalogue'], [('Craftable equipment',len(types)*TIERS,'[Equipment](tables/equipment.md)'),('Hidden boss weapons',TIERS,'[Equipment](tables/equipment.md)'),('Weapon stat-line tiers',len(weapon_tiers),'[Weapon stat lines](tables/weapon_stats.md)'),('Armour and amulet stat-line tiers',len(armour_tiers),'[Armour and amulet stat lines](tables/armour_stats.md)'),('All recipes',len(recipes),'[Recipes](tables/recipes.md)'),('Training actions',len(training),'[Training](tables/training.md)'),('Starweaving constellations',len(constellations),'[Constellations](tables/constellations.md)'),('Legacy proposed world bosses',len(bosses),'[Legacy bosses](tables/bosses.md)'),('Legacy daily boss spawns',36,'[Legacy schedule](tables/boss_schedule.md)'),('Final catalog monsters',216,'[Encounter catalogue](encounters/README.md)'),('Active first-region loot profiles',2,'[Encounter catalogue](encounters/README.md#active-first-region-loot)'),('Final World Bosses',4,'[World Boss system](encounters/WORLD_BOSS_SYSTEM.md)')])
+index += '\n' + table(['Content','Count','Catalogue'], [('Craftable equipment',len(types)*TIERS,'[Equipment](tables/equipment.md)'),('Hidden boss weapons',TIERS,'[Equipment](tables/equipment.md)'),('Monster-exclusive target-farming gear',sum(1 for e in equipment if e['source']['type'] in {'monster_drop','zone_rank_drop'}),'[Equipment](tables/equipment.md)'),('Weapon stat-line tiers',len(weapon_tiers),'[Weapon stat lines](tables/weapon_stats.md)'),('Armour and accessory stat-line tiers',len(armour_tiers),'[Armour and amulet stat lines](tables/armour_stats.md)'),('Combat balance anchors',len(combat_balance_zones),'[Combat balance](tables/combat_balance.md)'),('All recipes',len(recipes),'[Recipes](tables/recipes.md)'),('Training actions',len(training),'[Training](tables/training.md)'),('Starweaving constellations',len(constellations),'[Constellations](tables/constellations.md)'),('Legacy proposed world bosses',len(bosses),'[Legacy bosses](tables/bosses.md)'),('Legacy daily boss spawns',36,'[Legacy schedule](tables/boss_schedule.md)'),('Final catalog monsters',216,'[Encounter catalogue](encounters/README.md)'),('Combat loot profiles',len(loot_tables)-1,'[Encounter catalogue](encounters/README.md#generated-combat-loot-and-active-first-region-scope)'),('Final World Bosses',4,'[World Boss system](encounters/WORLD_BOSS_SYSTEM.md)')])
 index += '\n## Per-skill milestones\n\n' + table(['Tier','Relevant skill level','Home region','Ores found here','Logs found here'], [(t['tier'],t['unlock_level'],t['region'],', '.join(r['name'] for r in resources if r['family']=='ore' and t['region'] in r['regions']),', '.join(r['name'] for r in resources if r['family']=='wood' and t['region'] in r['regions'])) for t in tiers])
 xp_rows = [(level, f'{xp:,}', f'{curve[level]-xp:,}' if level < MAX_LEVEL else 'max') for level, xp in enumerate(curve, start=1)]
 index += f'\n## XP curve\n\nShared by every skill and combat attribute. XP stops at {curve[-1]:,} (level {MAX_LEVEL}); reaching it marks the skill Mastered (buff to be designed). Every idle action earns 2,880 XP/hour at tier 1 and 15% more per tier.\n\n' + table(['Level','Total XP','XP to next'], xp_rows)

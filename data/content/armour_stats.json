@@ -30,8 +30,9 @@
   ],
   "rules": [
     "Armour and amulets roll like weapons, whatever their source: a base line, then the attribute and bonus lines the tier fixes, with random stats and values.",
-    "Armour (shield, helm, chest, legs, boots) has a Flat Defense base line and rolls only defense lines; attribute lines are Vitality, Agility or Wisdom.",
+    "Armour (shield, helm, chest, legs, gloves, boots) has a Flat Defense base line and rolls only defense lines; attribute lines are Vitality, Agility or Wisdom.",
     "An amulet has a Flat Max HP base line; its bonus lines come from the defense and weapon offense pools together, at half value, and its attribute lines can be any attribute.",
+    "Rings and the earring pair have channel-neutral accessory pools: Attack %, Accuracy, Critical Chance, Critical Damage, Attack Speed, Luck/Agility/Dexterity, and lower-weight utility defense. They never roll channel-specific attack, damage or penetration.",
     "An item never has the same attribute or bonus stat twice. Values roll from 75% to 100% of the maximum with the weapon quality bands.",
     "Amulet offense lines apply to the equipped weapon's channel. Healing Received raises every heal during Combat."
   ],
@@ -153,6 +154,64 @@
       "unit": "percent"
     }
   ],
+  "accessory_offense_stats": [
+    {
+      "id": "attackPercent",
+      "label": "Attack",
+      "weight": 10,
+      "unit": "percent"
+    },
+    {
+      "id": "accuracy",
+      "label": "Accuracy",
+      "weight": 13,
+      "unit": "flat"
+    },
+    {
+      "id": "critChance",
+      "label": "Crit Chance",
+      "weight": 5,
+      "unit": "percent"
+    },
+    {
+      "id": "critDamage",
+      "label": "Crit Damage",
+      "weight": 4,
+      "unit": "percent"
+    },
+    {
+      "id": "attackSpeed",
+      "label": "Attack Speed",
+      "weight": 7,
+      "unit": "percent"
+    }
+  ],
+  "accessory_defense_stats": [
+    {
+      "id": "maxHPPercent",
+      "label": "Max HP",
+      "weight": 10,
+      "unit": "percent"
+    },
+    {
+      "id": "healingReceived",
+      "label": "Healing Received",
+      "weight": 4,
+      "unit": "percent"
+    },
+    {
+      "id": "magicResistance",
+      "label": "Magic Resistance",
+      "weight": 15,
+      "unit": "flat"
+    },
+    {
+      "id": "critResistance",
+      "label": "Crit Resistance",
+      "weight": 6,
+      "unit": "percent"
+    }
+  ],
   "slots": {
     "shield": {
       "base_stat": "flatDefense",
@@ -206,6 +265,18 @@
         "flatDefense": 1.3
       }
     },
+    "gloves": {
+      "base_stat": "flatDefense",
+      "base_label": "Flat Defense",
+      "attributes": {
+        "vitality": 60,
+        "agility": 20,
+        "wisdom": 20
+      },
+      "weight_multipliers": {
+        "evasion": 1.5
+      }
+    },
     "boots": {
       "base_stat": "flatDefense",
       "base_label": "Flat Defense",
@@ -231,6 +302,26 @@
         "luck": 1
       },
       "weight_multipliers": {}
+    },
+    "ring": {
+      "base_stat": "flatMaxHP",
+      "base_label": "Flat Max HP",
+      "attributes": {
+        "luck": 45,
+        "agility": 30,
+        "dexterity": 25
+      },
+      "weight_multipliers": {}
+    },
+    "earring": {
+      "base_stat": "flatMaxHP",
+      "base_label": "Flat Max HP",
+      "attributes": {
+        "luck": 45,
+        "agility": 30,
+        "dexterity": 25
+      },
+      "weight_multipliers": {}
     }
   },
   "tiers": [
@@ -247,30 +338,46 @@
         "attribute": 1,
         "bonus": 2
       },
+      "accessory_lines": {
+        "attribute": 1,
+        "bonus": 2
+      },
       "base": {
         "shield": {
+          "min": 6,
+          "max": 8
+        },
+        "helm": {
+          "min": 3,
+          "max": 4
+        },
+        "chest": {
           "min": 7,
           "max": 9
         },
-        "helm": {
-          "min": 4,
-          "max": 5
-        },
-        "chest": {
-          "min": 8,
-          "max": 10
-        },
         "legs": {
-          "min": 5,
-          "max": 7
+          "min": 4,
+          "max": 6
+        },
+        "gloves": {
+          "min": 2,
+          "max": 3
         },
         "boots": {
-          "min": 4,
-          "max": 5
+          "min": 3,
+          "max": 4
         },
         "amulet": {
           "min": 22,
           "max": 30
+        },
+        "ring": {
+          "min": 9,
+          "max": 12
+        },
+        "earring": {
+          "min": 11,
+          "max": 15
         }
       },
       "attribute": {
@@ -390,6 +497,90 @@
           "min": 1.1,
           "max": 1.5
         }
+      },
+      "accessory_defense": {
+        "ring": {
+          "maxHPPercent": {
+            "min": 0.4,
+            "max": 0.6
+          },
+          "healingReceived": {
+            "min": 0.8,
+            "max": 1.0
+          },
+          "magicResistance": {
+            "min": 2,
+            "max": 2
+          },
+          "critResistance": {
+            "min": 0.4,
+            "max": 0.6
+          }
+        },
+        "earring": {
+          "maxHPPercent": {
+            "min": 0.4,
+            "max": 0.6
+          },
+          "healingReceived": {
+            "min": 0.6,
+            "max": 0.8
+          },
+          "magicResistance": {
+            "min": 2,
+            "max": 2
+          },
+          "critResistance": {
+            "min": 0.4,
+            "max": 0.6
+          }
+        }
+      },
+      "accessory_offense": {
+        "ring": {
+          "attackPercent": {
+            "min": 0.4,
+            "max": 0.6
+          },
+          "accuracy": {
+            "min": 1,
+            "max": 1
+          },
+          "critChance": {
+            "min": 0.2,
+            "max": 0.3
+          },
+          "critDamage": {
+            "min": 1.0,
+            "max": 1.3
+          },
+          "attackSpeed": {
+            "min": 0.2,
+            "max": 0.3
+          }
+        },
+        "earring": {
+          "attackPercent": {
+            "min": 0.4,
+            "max": 0.6
+          },
+          "accuracy": {
+            "min": 1,
+            "max": 1
+          },
+          "critChance": {
+            "min": 0.2,
+            "max": 0.3
+          },
+          "critDamage": {
+            "min": 0.8,
+            "max": 1.1
+          },
+          "attackSpeed": {
+            "min": 0.2,
+            "max": 0.3
+          }
+        }
       }
     },
     {
@@ -405,30 +596,46 @@
         "attribute": 1,
         "bonus": 2
       },
+      "accessory_lines": {
+        "attribute": 1,
+        "bonus": 2
+      },
       "base": {
         "shield": {
-          "min": 9,
-          "max": 12
+          "min": 8,
+          "max": 11
         },
         "helm": {
           "min": 4,
-          "max": 6
+          "max": 5
         },
         "chest": {
-          "min": 10,
-          "max": 13
+          "min": 9,
+          "max": 12
         },
         "legs": {
-          "min": 7,
-          "max": 9
+          "min": 6,
+          "max": 8
+        },
+        "gloves": {
+          "min": 3,
+          "max": 4
         },
         "boots": {
           "min": 4,
-          "max": 6
+          "max": 5
         },
         "amulet": {
           "min": 26,
           "max": 35
+        },
+        "ring": {
+          "min": 10,
+          "max": 14
+        },
+        "earring": {
+          "min": 14,
+          "max": 18
         }
       },
       "attribute": {
@@ -548,6 +755,90 @@
           "min": 1.3,
           "max": 1.7
         }
+      },
+      "accessory_defense": {
+        "ring": {
+          "maxHPPercent": {
+            "min": 0.5,
+            "max": 0.7
+          },
+          "healingReceived": {
+            "min": 0.8,
+            "max": 1.0
+          },
+          "magicResistance": {
+            "min": 2,
+            "max": 3
+          },
+          "critResistance": {
+            "min": 0.5,
+            "max": 0.7
+          }
+        },
+        "earring": {
+          "maxHPPercent": {
+            "min": 0.4,
+            "max": 0.6
+          },
+          "healingReceived": {
+            "min": 0.7,
+            "max": 0.9
+          },
+          "magicResistance": {
+            "min": 2,
+            "max": 2
+          },
+          "critResistance": {
+            "min": 0.4,
+            "max": 0.6
+          }
+        }
+      },
+      "accessory_offense": {
+        "ring": {
+          "attackPercent": {
+            "min": 0.5,
+            "max": 0.7
+          },
+          "accuracy": {
+            "min": 1,
+            "max": 1
+          },
+          "critChance": {
+            "min": 0.3,
+            "max": 0.4
+          },
+          "critDamage": {
+            "min": 1.0,
+            "max": 1.4
+          },
+          "attackSpeed": {
+            "min": 0.3,
+            "max": 0.4
+          }
+        },
+        "earring": {
+          "attackPercent": {
+            "min": 0.4,
+            "max": 0.6
+          },
+          "accuracy": {
+            "min": 1,
+            "max": 1
+          },
+          "critChance": {
+            "min": 0.2,
+            "max": 0.3
+          },
+          "critDamage": {
+            "min": 0.9,
+            "max": 1.2
+          },
+          "attackSpeed": {
+            "min": 0.2,
+            "max": 0.3
+          }
+        }
       }
     },
     {
@@ -563,30 +854,46 @@
         "attribute": 1,
         "bonus": 2
       },
+      "accessory_lines": {
+        "attribute": 1,
+        "bonus": 2
+      },
       "base": {
         "shield": {
+          "min": 10,
+          "max": 14
+        },
+        "helm": {
+          "min": 5,
+          "max": 7
+        },
+        "chest": {
           "min": 12,
           "max": 16
         },
-        "helm": {
-          "min": 6,
-          "max": 8
-        },
-        "chest": {
-          "min": 14,
-          "max": 18
-        },
         "legs": {
-          "min": 9,
-          "max": 12
+          "min": 8,
+          "max": 11
+        },
+        "gloves": {
+          "min": 4,
+          "max": 5
         },
         "boots": {
-          "min": 6,
-          "max": 8
+          "min": 5,
+          "max": 7
         },
         "amulet": {
           "min": 31,
           "max": 41
+        },
+        "ring": {
+          "min": 12,
+          "max": 16
+        },
+        "earring": {
+          "min": 16,
+          "max": 21
         }
       },
       "attribute": {
@@ -706,6 +1013,90 @@
           "min": 1.4,
           "max": 1.8
         }
+      },
+      "accessory_defense": {
+        "ring": {
+          "maxHPPercent": {
+            "min": 0.6,
+            "max": 0.8
+          },
+          "healingReceived": {
+            "min": 0.8,
+            "max": 1.1
+          },
+          "magicResistance": {
+            "min": 2,
+            "max": 3
+          },
+          "critResistance": {
+            "min": 0.6,
+            "max": 0.8
+          }
+        },
+        "earring": {
+          "maxHPPercent": {
+            "min": 0.5,
+            "max": 0.7
+          },
+          "healingReceived": {
+            "min": 0.8,
+            "max": 1.0
+          },
+          "magicResistance": {
+            "min": 2,
+            "max": 3
+          },
+          "critResistance": {
+            "min": 0.5,
+            "max": 0.7
+          }
+        }
+      },
+      "accessory_offense": {
+        "ring": {
+          "attackPercent": {
+            "min": 0.6,
+            "max": 0.8
+          },
+          "accuracy": {
+            "min": 1,
+            "max": 1
+          },
+          "critChance": {
+            "min": 0.3,
+            "max": 0.4
+          },
+          "critDamage": {
+            "min": 1.2,
+            "max": 1.6
+          },
+          "attackSpeed": {
+            "min": 0.3,
+            "max": 0.4
+          }
+        },
+        "earring": {
+          "attackPercent": {
+            "min": 0.5,
+            "max": 0.7
+          },
+          "accuracy": {
+            "min": 1,
+            "max": 1
+          },
+          "critChance": {
+            "min": 0.2,
+            "max": 0.3
+          },
+          "critDamage": {
+            "min": 1.0,
+            "max": 1.4
+          },
+          "attackSpeed": {
+            "min": 0.2,
+            "max": 0.3
+          }
+        }
       }
     },
     {
@@ -721,22 +1112,30 @@
         "attribute": 1,
         "bonus": 3
       },
+      "accessory_lines": {
+        "attribute": 1,
+        "bonus": 3
+      },
       "base": {
         "shield": {
-          "min": 16,
-          "max": 21
+          "min": 14,
+          "max": 19
         },
         "helm": {
           "min": 8,
           "max": 10
         },
         "chest": {
-          "min": 17,
-          "max": 23
+          "min": 16,
+          "max": 21
         },
         "legs": {
-          "min": 12,
-          "max": 16
+          "min": 10,
+          "max": 14
+        },
+        "gloves": {
+          "min": 5,
+          "max": 7
         },
         "boots": {
           "min": 8,
@@ -745,6 +1144,14 @@
         "amulet": {
           "min": 36,
           "max": 48
+        },
+        "ring": {
+          "min": 14,
+          "max": 19
+        },
+        "earring": {
+          "min": 18,
+          "max": 24
         }
       },
       "attribute": {
@@ -864,6 +1271,90 @@
           "min": 1.5,
           "max": 2.0
         }
+      },
+      "accessory_defense": {
+        "ring": {
+          "maxHPPercent": {
+            "min": 0.6,
+            "max": 0.8
+          },
+          "healingReceived": {
+            "min": 0.9,
+            "max": 1.2
+          },
+          "magicResistance": {
+            "min": 4,
+            "max": 5
+          },
+          "critResistance": {
+            "min": 0.6,
+            "max": 0.8
+          }
+        },
+        "earring": {
+          "maxHPPercent": {
+            "min": 0.5,
+            "max": 0.7
+          },
+          "healingReceived": {
+            "min": 0.8,
+            "max": 1.1
+          },
+          "magicResistance": {
+            "min": 3,
+            "max": 4
+          },
+          "critResistance": {
+            "min": 0.5,
+            "max": 0.7
+          }
+        }
+      },
+      "accessory_offense": {
+        "ring": {
+          "attackPercent": {
+            "min": 0.6,
+            "max": 0.8
+          },
+          "accuracy": {
+            "min": 1,
+            "max": 1
+          },
+          "critChance": {
+            "min": 0.3,
+            "max": 0.4
+          },
+          "critDamage": {
+            "min": 1.4,
+            "max": 1.8
+          },
+          "attackSpeed": {
+            "min": 0.3,
+            "max": 0.4
+          }
+        },
+        "earring": {
+          "attackPercent": {
+            "min": 0.5,
+            "max": 0.7
+          },
+          "accuracy": {
+            "min": 1,
+            "max": 1
+          },
+          "critChance": {
+            "min": 0.3,
+            "max": 0.4
+          },
+          "critDamage": {
+            "min": 1.1,
+            "max": 1.5
+          },
+          "attackSpeed": {
+            "min": 0.3,
+            "max": 0.4
+          }
+        }
       }
     },
     {
@@ -879,30 +1370,46 @@
         "attribute": 1,
         "bonus": 3
       },
+      "accessory_lines": {
+        "attribute": 1,
+        "bonus": 3
+      },
       "base": {
         "shield": {
+          "min": 18,
+          "max": 24
+        },
+        "helm": {
+          "min": 9,
+          "max": 12
+        },
+        "chest": {
           "min": 20,
           "max": 27
         },
-        "helm": {
-          "min": 10,
-          "max": 13
-        },
-        "chest": {
-          "min": 22,
-          "max": 30
-        },
         "legs": {
-          "min": 15,
-          "max": 20
+          "min": 14,
+          "max": 18
+        },
+        "gloves": {
+          "min": 7,
+          "max": 9
         },
         "boots": {
-          "min": 10,
-          "max": 13
+          "min": 9,
+          "max": 12
         },
         "amulet": {
           "min": 42,
           "max": 56
+        },
+        "ring": {
+          "min": 17,
+          "max": 23
+        },
+        "earring": {
+          "min": 21,
+          "max": 28
         }
       },
       "attribute": {
@@ -1022,6 +1529,90 @@
           "min": 1.7,
           "max": 2.2
         }
+      },
+      "accessory_defense": {
+        "ring": {
+          "maxHPPercent": {
+            "min": 0.7,
+            "max": 0.9
+          },
+          "healingReceived": {
+            "min": 1.0,
+            "max": 1.3
+          },
+          "magicResistance": {
+            "min": 4,
+            "max": 6
+          },
+          "critResistance": {
+            "min": 0.7,
+            "max": 0.9
+          }
+        },
+        "earring": {
+          "maxHPPercent": {
+            "min": 0.6,
+            "max": 0.8
+          },
+          "healingReceived": {
+            "min": 0.9,
+            "max": 1.2
+          },
+          "magicResistance": {
+            "min": 4,
+            "max": 5
+          },
+          "critResistance": {
+            "min": 0.6,
+            "max": 0.8
+          }
+        }
+      },
+      "accessory_offense": {
+        "ring": {
+          "attackPercent": {
+            "min": 0.7,
+            "max": 0.9
+          },
+          "accuracy": {
+            "min": 1,
+            "max": 1
+          },
+          "critChance": {
+            "min": 0.4,
+            "max": 0.5
+          },
+          "critDamage": {
+            "min": 1.5,
+            "max": 2.0
+          },
+          "attackSpeed": {
+            "min": 0.4,
+            "max": 0.5
+          }
+        },
+        "earring": {
+          "attackPercent": {
+            "min": 0.6,
+            "max": 0.8
+          },
+          "accuracy": {
+            "min": 1,
+            "max": 1
+          },
+          "critChance": {
+            "min": 0.3,
+            "max": 0.4
+          },
+          "critDamage": {
+            "min": 1.3,
+            "max": 1.7
+          },
+          "attackSpeed": {
+            "min": 0.3,
+            "max": 0.4
+          }
+        }
       }
     },
     {
@@ -1037,30 +1628,46 @@
         "attribute": 1,
         "bonus": 3
       },
+      "accessory_lines": {
+        "attribute": 1,
+        "bonus": 3
+      },
       "base": {
         "shield": {
-          "min": 25,
-          "max": 33
+          "min": 22,
+          "max": 30
         },
         "helm": {
-          "min": 13,
-          "max": 17
+          "min": 11,
+          "max": 15
         },
         "chest": {
-          "min": 28,
-          "max": 37
+          "min": 26,
+          "max": 34
         },
         "legs": {
-          "min": 19,
-          "max": 25
+          "min": 17,
+          "max": 23
+        },
+        "gloves": {
+          "min": 8,
+          "max": 11
         },
         "boots": {
-          "min": 13,
-          "max": 17
+          "min": 11,
+          "max": 15
         },
         "amulet": {
           "min": 50,
           "max": 66
+        },
+        "ring": {
+          "min": 20,
+          "max": 26
+        },
+        "earring": {
+          "min": 25,
+          "max": 33
         }
       },
       "attribute": {
@@ -1180,6 +1787,90 @@
           "min": 1.9,
           "max": 2.5
         }
+      },
+      "accessory_defense": {
+        "ring": {
+          "maxHPPercent": {
+            "min": 0.8,
+            "max": 1.0
+          },
+          "healingReceived": {
+            "min": 1.1,
+            "max": 1.5
+          },
+          "magicResistance": {
+            "min": 5,
+            "max": 7
+          },
+          "critResistance": {
+            "min": 0.8,
+            "max": 1.0
+          }
+        },
+        "earring": {
+          "maxHPPercent": {
+            "min": 0.7,
+            "max": 0.9
+          },
+          "healingReceived": {
+            "min": 1.0,
+            "max": 1.3
+          },
+          "magicResistance": {
+            "min": 4,
+            "max": 6
+          },
+          "critResistance": {
+            "min": 0.7,
+            "max": 0.9
+          }
+        }
+      },
+      "accessory_offense": {
+        "ring": {
+          "attackPercent": {
+            "min": 0.8,
+            "max": 1.0
+          },
+          "accuracy": {
+            "min": 2,
+            "max": 2
+          },
+          "critChance": {
+            "min": 0.4,
+            "max": 0.5
+          },
+          "critDamage": {
+            "min": 1.7,
+            "max": 2.2
+          },
+          "attackSpeed": {
+            "min": 0.4,
+            "max": 0.6
+          }
+        },
+        "earring": {
+          "attackPercent": {
+            "min": 0.7,
+            "max": 0.9
+          },
+          "accuracy": {
+            "min": 1,
+            "max": 1
+          },
+          "critChance": {
+            "min": 0.3,
+            "max": 0.4
+          },
+          "critDamage": {
+            "min": 1.4,
+            "max": 1.9
+          },
+          "attackSpeed": {
+            "min": 0.4,
+            "max": 0.5
+          }
+        }
       }
     },
     {
@@ -1195,30 +1886,46 @@
         "attribute": 1,
         "bonus": 3
       },
+      "accessory_lines": {
+        "attribute": 1,
+        "bonus": 3
+      },
       "base": {
         "shield": {
-          "min": 31,
-          "max": 41
+          "min": 28,
+          "max": 38
         },
         "helm": {
-          "min": 16,
-          "max": 21
+          "min": 14,
+          "max": 19
         },
         "chest": {
-          "min": 35,
-          "max": 47
+          "min": 32,
+          "max": 42
         },
         "legs": {
-          "min": 23,
-          "max": 31
+          "min": 21,
+          "max": 28
+        },
+        "gloves": {
+          "min": 10,
+          "max": 14
         },
         "boots": {
-          "min": 16,
-          "max": 21
+          "min": 14,
+          "max": 19
         },
         "amulet": {
           "min": 58,
           "max": 77
+        },
+        "ring": {
+          "min": 23,
+          "max": 31
+        },
+        "earring": {
+          "min": 29,
+          "max": 39
         }
       },
       "attribute": {
@@ -1338,6 +2045,90 @@
           "min": 2.0,
           "max": 2.7
         }
+      },
+      "accessory_defense": {
+        "ring": {
+          "maxHPPercent": {
+            "min": 0.8,
+            "max": 1.1
+          },
+          "healingReceived": {
+            "min": 1.2,
+            "max": 1.6
+          },
+          "magicResistance": {
+            "min": 7,
+            "max": 9
+          },
+          "critResistance": {
+            "min": 0.8,
+            "max": 1.1
+          }
+        },
+        "earring": {
+          "maxHPPercent": {
+            "min": 0.7,
+            "max": 0.9
+          },
+          "healingReceived": {
+            "min": 1.0,
+            "max": 1.4
+          },
+          "magicResistance": {
+            "min": 6,
+            "max": 8
+          },
+          "critResistance": {
+            "min": 0.8,
+            "max": 1.0
+          }
+        }
+      },
+      "accessory_offense": {
+        "ring": {
+          "attackPercent": {
+            "min": 0.8,
+            "max": 1.1
+          },
+          "accuracy": {
+            "min": 2,
+            "max": 2
+          },
+          "critChance": {
+            "min": 0.4,
+            "max": 0.6
+          },
+          "critDamage": {
+            "min": 1.8,
+            "max": 2.4
+          },
+          "attackSpeed": {
+            "min": 0.4,
+            "max": 0.6
+          }
+        },
+        "earring": {
+          "attackPercent": {
+            "min": 0.7,
+            "max": 0.9
+          },
+          "accuracy": {
+            "min": 2,
+            "max": 2
+          },
+          "critChance": {
+            "min": 0.4,
+            "max": 0.5
+          },
+          "critDamage": {
+            "min": 1.6,
+            "max": 2.1
+          },
+          "attackSpeed": {
+            "min": 0.4,
+            "max": 0.5
+          }
+        }
       }
     },
     {
@@ -1353,30 +2144,46 @@
         "attribute": 1,
         "bonus": 3
       },
+      "accessory_lines": {
+        "attribute": 1,
+        "bonus": 3
+      },
       "base": {
         "shield": {
-          "min": 38,
-          "max": 51
+          "min": 35,
+          "max": 47
         },
         "helm": {
-          "min": 20,
-          "max": 26
+          "min": 17,
+          "max": 23
         },
         "chest": {
-          "min": 44,
-          "max": 58
+          "min": 40,
+          "max": 53
         },
         "legs": {
-          "min": 28,
-          "max": 38
+          "min": 26,
+          "max": 35
+        },
+        "gloves": {
+          "min": 14,
+          "max": 18
         },
         "boots": {
-          "min": 20,
-          "max": 26
+          "min": 17,
+          "max": 23
         },
         "amulet": {
           "min": 68,
           "max": 90
+        },
+        "ring": {
+          "min": 27,
+          "max": 36
+        },
+        "earring": {
+          "min": 34,
+          "max": 45
         }
       },
       "attribute": {
@@ -1496,6 +2303,90 @@
           "min": 2.2,
           "max": 3.0
         }
+      },
+      "accessory_defense": {
+        "ring": {
+          "maxHPPercent": {
+            "min": 0.9,
+            "max": 1.2
+          },
+          "healingReceived": {
+            "min": 1.3,
+            "max": 1.7
+          },
+          "magicResistance": {
+            "min": 8,
+            "max": 11
+          },
+          "critResistance": {
+            "min": 0.9,
+            "max": 1.2
+          }
+        },
+        "earring": {
+          "maxHPPercent": {
+            "min": 0.8,
+            "max": 1.0
+          },
+          "healingReceived": {
+            "min": 1.1,
+            "max": 1.5
+          },
+          "magicResistance": {
+            "min": 8,
+            "max": 10
+          },
+          "critResistance": {
+            "min": 0.8,
+            "max": 1.1
+          }
+        }
+      },
+      "accessory_offense": {
+        "ring": {
+          "attackPercent": {
+            "min": 0.9,
+            "max": 1.2
+          },
+          "accuracy": {
+            "min": 2,
+            "max": 2
+          },
+          "critChance": {
+            "min": 0.4,
+            "max": 0.6
+          },
+          "critDamage": {
+            "min": 2.0,
+            "max": 2.7
+          },
+          "attackSpeed": {
+            "min": 0.5,
+            "max": 0.7
+          }
+        },
+        "earring": {
+          "attackPercent": {
+            "min": 0.8,
+            "max": 1.0
+          },
+          "accuracy": {
+            "min": 2,
+            "max": 2
+          },
+          "critChance": {
+            "min": 0.4,
+            "max": 0.5
+          },
+          "critDamage": {
+            "min": 1.8,
+            "max": 2.4
+          },
+          "attackSpeed": {
+            "min": 0.4,
+            "max": 0.6
+          }
+        }
       }
     },
     {
@@ -1511,30 +2402,46 @@
         "attribute": 1,
         "bonus": 3
       },
+      "accessory_lines": {
+        "attribute": 1,
+        "bonus": 3
+      },
       "base": {
         "shield": {
-          "min": 46,
-          "max": 61
+          "min": 42,
+          "max": 56
         },
         "helm": {
-          "min": 23,
-          "max": 31
+          "min": 21,
+          "max": 28
         },
         "chest": {
-          "min": 52,
-          "max": 69
+          "min": 47,
+          "max": 63
         },
         "legs": {
-          "min": 34,
-          "max": 46
+          "min": 32,
+          "max": 42
+        },
+        "gloves": {
+          "min": 16,
+          "max": 21
         },
         "boots": {
-          "min": 23,
-          "max": 31
+          "min": 21,
+          "max": 28
         },
         "amulet": {
           "min": 80,
           "max": 106
+        },
+        "ring": {
+          "min": 32,
+          "max": 42
+        },
+        "earring": {
+          "min": 40,
+          "max": 53
         }
       },
       "attribute": {
@@ -1654,6 +2561,90 @@
           "min": 2.5,
           "max": 3.3
         }
+      },
+      "accessory_defense": {
+        "ring": {
+          "maxHPPercent": {
+            "min": 1.0,
+            "max": 1.3
+          },
+          "healingReceived": {
+            "min": 1.4,
+            "max": 1.9
+          },
+          "magicResistance": {
+            "min": 10,
+            "max": 14
+          },
+          "critResistance": {
+            "min": 1.0,
+            "max": 1.4
+          }
+        },
+        "earring": {
+          "maxHPPercent": {
+            "min": 0.8,
+            "max": 1.1
+          },
+          "healingReceived": {
+            "min": 1.3,
+            "max": 1.7
+          },
+          "magicResistance": {
+            "min": 9,
+            "max": 12
+          },
+          "critResistance": {
+            "min": 0.9,
+            "max": 1.2
+          }
+        }
+      },
+      "accessory_offense": {
+        "ring": {
+          "attackPercent": {
+            "min": 1.0,
+            "max": 1.3
+          },
+          "accuracy": {
+            "min": 2,
+            "max": 2
+          },
+          "critChance": {
+            "min": 0.5,
+            "max": 0.7
+          },
+          "critDamage": {
+            "min": 2.2,
+            "max": 3.0
+          },
+          "attackSpeed": {
+            "min": 0.6,
+            "max": 0.8
+          }
+        },
+        "earring": {
+          "attackPercent": {
+            "min": 0.8,
+            "max": 1.1
+          },
+          "accuracy": {
+            "min": 2,
+            "max": 2
+          },
+          "critChance": {
+            "min": 0.4,
+            "max": 0.6
+          },
+          "critDamage": {
+            "min": 2.0,
+            "max": 2.6
+          },
+          "attackSpeed": {
+            "min": 0.5,
+            "max": 0.7
+          }
+        }
       }
     },
     {
@@ -1669,30 +2660,46 @@
         "attribute": 1,
         "bonus": 3
       },
+      "accessory_lines": {
+        "attribute": 1,
+        "bonus": 3
+      },
       "base": {
         "shield": {
-          "min": 55,
-          "max": 73
+          "min": 50,
+          "max": 67
         },
         "helm": {
-          "min": 28,
-          "max": 37
+          "min": 25,
+          "max": 33
         },
         "chest": {
-          "min": 62,
-          "max": 82
+          "min": 56,
+          "max": 75
         },
         "legs": {
-          "min": 41,
-          "max": 55
+          "min": 38,
+          "max": 50
+        },
+        "gloves": {
+          "min": 19,
+          "max": 25
         },
         "boots": {
-          "min": 28,
-          "max": 37
+          "min": 25,
+          "max": 33
         },
         "amulet": {
           "min": 93,
           "max": 124
+        },
+        "ring": {
+          "min": 38,
+          "max": 50
+        },
+        "earring": {
+          "min": 46,
+          "max": 62
         }
       },
       "attribute": {
@@ -1812,6 +2819,90 @@
           "min": 2.8,
           "max": 3.7
         }
+      },
+      "accessory_defense": {
+        "ring": {
+          "maxHPPercent": {
+            "min": 1.0,
+            "max": 1.4
+          },
+          "healingReceived": {
+            "min": 1.6,
+            "max": 2.1
+          },
+          "magicResistance": {
+            "min": 12,
+            "max": 16
+          },
+          "critResistance": {
+            "min": 1.1,
+            "max": 1.5
+          }
+        },
+        "earring": {
+          "maxHPPercent": {
+            "min": 0.9,
+            "max": 1.2
+          },
+          "healingReceived": {
+            "min": 1.4,
+            "max": 1.8
+          },
+          "magicResistance": {
+            "min": 10,
+            "max": 14
+          },
+          "critResistance": {
+            "min": 1.0,
+            "max": 1.3
+          }
+        }
+      },
+      "accessory_offense": {
+        "ring": {
+          "attackPercent": {
+            "min": 1.0,
+            "max": 1.4
+          },
+          "accuracy": {
+            "min": 2,
+            "max": 2
+          },
+          "critChance": {
+            "min": 0.5,
+            "max": 0.7
+          },
+          "critDamage": {
+            "min": 2.5,
+            "max": 3.3
+          },
+          "attackSpeed": {
+            "min": 0.7,
+            "max": 0.9
+          }
+        },
+        "earring": {
+          "attackPercent": {
+            "min": 0.9,
+            "max": 1.2
+          },
+          "accuracy": {
+            "min": 2,
+            "max": 2
+          },
+          "critChance": {
+            "min": 0.5,
+            "max": 0.7
+          },
+          "critDamage": {
+            "min": 2.2,
+            "max": 2.9
+          },
+          "attackSpeed": {
+            "min": 0.5,
+            "max": 0.7
+          }
+        }
       }
     },
     {
@@ -1827,30 +2918,46 @@
         "attribute": 1,
         "bonus": 3
       },
+      "accessory_lines": {
+        "attribute": 1,
+        "bonus": 3
+      },
       "base": {
         "shield": {
-          "min": 66,
-          "max": 88
+          "min": 61,
+          "max": 81
         },
         "helm": {
-          "min": 33,
-          "max": 44
+          "min": 30,
+          "max": 40
         },
         "chest": {
-          "min": 75,
-          "max": 100
+          "min": 68,
+          "max": 91
         },
         "legs": {
-          "min": 50,
-          "max": 66
+          "min": 46,
+          "max": 61
+        },
+        "gloves": {
+          "min": 22,
+          "max": 30
         },
         "boots": {
-          "min": 33,
-          "max": 44
+          "min": 30,
+          "max": 40
         },
         "amulet": {
           "min": 109,
           "max": 145
+        },
+        "ring": {
+          "min": 44,
+          "max": 58
+        },
+        "earring": {
+          "min": 55,
+          "max": 73
         }
       },
       "attribute": {
@@ -1970,6 +3077,90 @@
           "min": 3.1,
           "max": 4.1
         }
+      },
+      "accessory_defense": {
+        "ring": {
+          "maxHPPercent": {
+            "min": 1.1,
+            "max": 1.5
+          },
+          "healingReceived": {
+            "min": 1.7,
+            "max": 2.2
+          },
+          "magicResistance": {
+            "min": 15,
+            "max": 20
+          },
+          "critResistance": {
+            "min": 1.2,
+            "max": 1.6
+          }
+        },
+        "earring": {
+          "maxHPPercent": {
+            "min": 1.0,
+            "max": 1.3
+          },
+          "healingReceived": {
+            "min": 1.5,
+            "max": 2.0
+          },
+          "magicResistance": {
+            "min": 13,
+            "max": 17
+          },
+          "critResistance": {
+            "min": 1.0,
+            "max": 1.4
+          }
+        }
+      },
+      "accessory_offense": {
+        "ring": {
+          "attackPercent": {
+            "min": 1.1,
+            "max": 1.5
+          },
+          "accuracy": {
+            "min": 2,
+            "max": 3
+          },
+          "critChance": {
+            "min": 0.6,
+            "max": 0.8
+          },
+          "critDamage": {
+            "min": 2.8,
+            "max": 3.7
+          },
+          "attackSpeed": {
+            "min": 0.8,
+            "max": 1.0
+          }
+        },
+        "earring": {
+          "attackPercent": {
+            "min": 1.0,
+            "max": 1.3
+          },
+          "accuracy": {
+            "min": 2,
+            "max": 2
+          },
+          "critChance": {
+            "min": 0.5,
+            "max": 0.7
+          },
+          "critDamage": {
+            "min": 2.4,
+            "max": 3.2
+          },
+          "attackSpeed": {
+            "min": 0.6,
+            "max": 0.8
+          }
+        }
       }
     },
     {
@@ -1985,30 +3176,46 @@
         "attribute": 2,
         "bonus": 3
       },
+      "accessory_lines": {
+        "attribute": 2,
+        "bonus": 3
+      },
       "base": {
         "shield": {
-          "min": 80,
-          "max": 106
+          "min": 73,
+          "max": 97
         },
         "helm": {
-          "min": 40,
-          "max": 53
+          "min": 36,
+          "max": 48
         },
         "chest": {
-          "min": 89,
-          "max": 119
+          "min": 82,
+          "max": 109
         },
         "legs": {
-          "min": 60,
-          "max": 80
+          "min": 55,
+          "max": 73
+        },
+        "gloves": {
+          "min": 27,
+          "max": 36
         },
         "boots": {
-          "min": 40,
-          "max": 53
+          "min": 36,
+          "max": 48
         },
         "amulet": {
           "min": 128,
           "max": 170
+        },
+        "ring": {
+          "min": 51,
+          "max": 68
+        },
+        "earring": {
+          "min": 64,
+          "max": 85
         }
       },
       "attribute": {
@@ -2128,6 +3335,90 @@
           "min": 3.4,
           "max": 4.5
         }
+      },
+      "accessory_defense": {
+        "ring": {
+          "maxHPPercent": {
+            "min": 1.2,
+            "max": 1.6
+          },
+          "healingReceived": {
+            "min": 1.8,
+            "max": 2.4
+          },
+          "magicResistance": {
+            "min": 18,
+            "max": 24
+          },
+          "critResistance": {
+            "min": 1.4,
+            "max": 1.8
+          }
+        },
+        "earring": {
+          "maxHPPercent": {
+            "min": 1.0,
+            "max": 1.4
+          },
+          "healingReceived": {
+            "min": 1.6,
+            "max": 2.1
+          },
+          "magicResistance": {
+            "min": 16,
+            "max": 21
+          },
+          "critResistance": {
+            "min": 1.2,
+            "max": 1.6
+          }
+        }
+      },
+      "accessory_offense": {
+        "ring": {
+          "attackPercent": {
+            "min": 1.2,
+            "max": 1.6
+          },
+          "accuracy": {
+            "min": 2,
+            "max": 3
+          },
+          "critChance": {
+            "min": 0.7,
+            "max": 0.9
+          },
+          "critDamage": {
+            "min": 3.1,
+            "max": 4.1
+          },
+          "attackSpeed": {
+            "min": 0.8,
+            "max": 1.1
+          }
+        },
+        "earring": {
+          "attackPercent": {
+            "min": 1.0,
+            "max": 1.4
+          },
+          "accuracy": {
+            "min": 2,
+            "max": 3
+          },
+          "critChance": {
+            "min": 0.6,
+            "max": 0.8
+          },
+          "critDamage": {
+            "min": 2.7,
+            "max": 3.6
+          },
+          "attackSpeed": {
+            "min": 0.7,
+            "max": 0.9
+          }
+        }
       }
     },
     {
@@ -2143,30 +3434,46 @@
         "attribute": 2,
         "bonus": 3
       },
+      "accessory_lines": {
+        "attribute": 2,
+        "bonus": 3
+      },
       "base": {
         "shield": {
-          "min": 95,
-          "max": 127
+          "min": 86,
+          "max": 115
         },
         "helm": {
-          "min": 47,
-          "max": 63
+          "min": 44,
+          "max": 58
         },
         "chest": {
-          "min": 106,
-          "max": 142
+          "min": 98,
+          "max": 130
         },
         "legs": {
-          "min": 71,
-          "max": 95
+          "min": 65,
+          "max": 87
+        },
+        "gloves": {
+          "min": 32,
+          "max": 43
         },
         "boots": {
-          "min": 47,
-          "max": 63
+          "min": 44,
+          "max": 58
         },
         "amulet": {
           "min": 149,
           "max": 199
+        },
+        "ring": {
+          "min": 60,
+          "max": 80
+        },
+        "earring": {
+          "min": 74,
+          "max": 99
         }
       },
       "attribute": {
@@ -2286,6 +3593,90 @@
           "min": 3.8,
           "max": 5.0
         }
+      },
+      "accessory_defense": {
+        "ring": {
+          "maxHPPercent": {
+            "min": 1.4,
+            "max": 1.8
+          },
+          "healingReceived": {
+            "min": 2.0,
+            "max": 2.7
+          },
+          "magicResistance": {
+            "min": 21,
+            "max": 28
+          },
+          "critResistance": {
+            "min": 1.5,
+            "max": 2.0
+          }
+        },
+        "earring": {
+          "maxHPPercent": {
+            "min": 1.1,
+            "max": 1.5
+          },
+          "healingReceived": {
+            "min": 1.7,
+            "max": 2.3
+          },
+          "magicResistance": {
+            "min": 19,
+            "max": 25
+          },
+          "critResistance": {
+            "min": 1.3,
+            "max": 1.7
+          }
+        }
+      },
+      "accessory_offense": {
+        "ring": {
+          "attackPercent": {
+            "min": 1.4,
+            "max": 1.8
+          },
+          "accuracy": {
+            "min": 2,
+            "max": 3
+          },
+          "critChance": {
+            "min": 0.8,
+            "max": 1.0
+          },
+          "critDamage": {
+            "min": 3.4,
+            "max": 4.6
+          },
+          "attackSpeed": {
+            "min": 0.9,
+            "max": 1.2
+          }
+        },
+        "earring": {
+          "attackPercent": {
+            "min": 1.1,
+            "max": 1.5
+          },
+          "accuracy": {
+            "min": 2,
+            "max": 3
+          },
+          "critChance": {
+            "min": 0.7,
+            "max": 0.9
+          },
+          "critDamage": {
+            "min": 3.0,
+            "max": 4.0
+          },
+          "attackSpeed": {
+            "min": 0.8,
+            "max": 1.0
+          }
+        }
       }
     },
     {
@@ -2301,30 +3692,46 @@
         "attribute": 2,
         "bonus": 3
       },
+      "accessory_lines": {
+        "attribute": 2,
+        "bonus": 3
+      },
       "base": {
         "shield": {
-          "min": 114,
-          "max": 152
+          "min": 104,
+          "max": 138
         },
         "helm": {
-          "min": 57,
-          "max": 76
+          "min": 52,
+          "max": 69
         },
         "chest": {
-          "min": 128,
-          "max": 171
+          "min": 117,
+          "max": 156
         },
         "legs": {
-          "min": 86,
-          "max": 114
+          "min": 78,
+          "max": 104
+        },
+        "gloves": {
+          "min": 39,
+          "max": 52
         },
         "boots": {
-          "min": 57,
-          "max": 76
+          "min": 52,
+          "max": 69
         },
         "amulet": {
           "min": 175,
           "max": 233
+        },
+        "ring": {
+          "min": 70,
+          "max": 93
+        },
+        "earring": {
+          "min": 87,
+          "max": 116
         }
       },
       "attribute": {
@@ -2444,6 +3851,90 @@
           "min": 4.1,
           "max": 5.5
         }
+      },
+      "accessory_defense": {
+        "ring": {
+          "maxHPPercent": {
+            "min": 1.4,
+            "max": 1.9
+          },
+          "healingReceived": {
+            "min": 2.2,
+            "max": 2.9
+          },
+          "magicResistance": {
+            "min": 26,
+            "max": 34
+          },
+          "critResistance": {
+            "min": 1.7,
+            "max": 2.2
+          }
+        },
+        "earring": {
+          "maxHPPercent": {
+            "min": 1.3,
+            "max": 1.7
+          },
+          "healingReceived": {
+            "min": 1.9,
+            "max": 2.5
+          },
+          "magicResistance": {
+            "min": 22,
+            "max": 30
+          },
+          "critResistance": {
+            "min": 1.4,
+            "max": 1.9
+          }
+        }
+      },
+      "accessory_offense": {
+        "ring": {
+          "attackPercent": {
+            "min": 1.4,
+            "max": 1.9
+          },
+          "accuracy": {
+            "min": 3,
+            "max": 4
+          },
+          "critChance": {
+            "min": 0.8,
+            "max": 1.1
+          },
+          "critDamage": {
+            "min": 3.8,
+            "max": 5.1
+          },
+          "attackSpeed": {
+            "min": 1.0,
+            "max": 1.3
+          }
+        },
+        "earring": {
+          "attackPercent": {
+            "min": 1.3,
+            "max": 1.7
+          },
+          "accuracy": {
+            "min": 2,
+            "max": 3
+          },
+          "critChance": {
+            "min": 0.8,
+            "max": 1.0
+          },
+          "critDamage": {
+            "min": 3.3,
+            "max": 4.4
+          },
+          "attackSpeed": {
+            "min": 0.9,
+            "max": 1.2
+          }
+        }
       }
     },
     {
@@ -2459,30 +3950,46 @@
         "attribute": 2,
         "bonus": 3
       },
+      "accessory_lines": {
+        "attribute": 2,
+        "bonus": 3
+      },
       "base": {
         "shield": {
-          "min": 136,
-          "max": 182
+          "min": 124,
+          "max": 166
         },
         "helm": {
-          "min": 68,
-          "max": 91
+          "min": 62,
+          "max": 83
         },
         "chest": {
-          "min": 153,
-          "max": 204
+          "min": 140,
+          "max": 186
         },
         "legs": {
-          "min": 102,
-          "max": 136
+          "min": 93,
+          "max": 124
+        },
+        "gloves": {
+          "min": 46,
+          "max": 62
         },
         "boots": {
-          "min": 68,
-          "max": 91
+          "min": 62,
+          "max": 83
         },
         "amulet": {
           "min": 205,
           "max": 273
+        },
+        "ring": {
+          "min": 82,
+          "max": 109
+        },
+        "earring": {
+          "min": 102,
+          "max": 136
         }
       },
       "attribute": {
@@ -2602,6 +4109,90 @@
           "min": 4.6,
           "max": 6.1
         }
+      },
+      "accessory_defense": {
+        "ring": {
+          "maxHPPercent": {
+            "min": 1.6,
+            "max": 2.1
+          },
+          "healingReceived": {
+            "min": 2.3,
+            "max": 3.1
+          },
+          "magicResistance": {
+            "min": 31,
+            "max": 41
+          },
+          "critResistance": {
+            "min": 1.8,
+            "max": 2.4
+          }
+        },
+        "earring": {
+          "maxHPPercent": {
+            "min": 1.4,
+            "max": 1.8
+          },
+          "healingReceived": {
+            "min": 2.0,
+            "max": 2.7
+          },
+          "magicResistance": {
+            "min": 26,
+            "max": 35
+          },
+          "critResistance": {
+            "min": 1.6,
+            "max": 2.1
+          }
+        }
+      },
+      "accessory_offense": {
+        "ring": {
+          "attackPercent": {
+            "min": 1.6,
+            "max": 2.1
+          },
+          "accuracy": {
+            "min": 3,
+            "max": 4
+          },
+          "critChance": {
+            "min": 0.9,
+            "max": 1.2
+          },
+          "critDamage": {
+            "min": 4.2,
+            "max": 5.6
+          },
+          "attackSpeed": {
+            "min": 1.1,
+            "max": 1.5
+          }
+        },
+        "earring": {
+          "attackPercent": {
+            "min": 1.4,
+            "max": 1.8
+          },
+          "accuracy": {
+            "min": 2,
+            "max": 3
+          },
+          "critChance": {
+            "min": 0.8,
+            "max": 1.0
+          },
+          "critDamage": {
+            "min": 3.7,
+            "max": 4.9
+          },
+          "attackSpeed": {
+            "min": 1.0,
+            "max": 1.3
+          }
+        }
       }
     },
     {
@@ -2617,30 +4208,46 @@
         "attribute": 2,
         "bonus": 4
       },
+      "accessory_lines": {
+        "attribute": 2,
+        "bonus": 4
+      },
       "base": {
         "shield": {
-          "min": 163,
-          "max": 217
+          "min": 148,
+          "max": 198
         },
         "helm": {
-          "min": 81,
-          "max": 108
+          "min": 74,
+          "max": 99
         },
         "chest": {
-          "min": 183,
-          "max": 244
+          "min": 166,
+          "max": 222
         },
         "legs": {
-          "min": 122,
-          "max": 162
+          "min": 111,
+          "max": 148
+        },
+        "gloves": {
+          "min": 56,
+          "max": 74
         },
         "boots": {
-          "min": 81,
-          "max": 108
+          "min": 74,
+          "max": 99
         },
         "amulet": {
           "min": 239,
           "max": 319
+        },
+        "ring": {
+          "min": 96,
+          "max": 128
+        },
+        "earring": {
+          "min": 120,
+          "max": 160
         }
       },
       "attribute": {
@@ -2760,6 +4367,90 @@
           "min": 5.0,
           "max": 6.7
         }
+      },
+      "accessory_defense": {
+        "ring": {
+          "maxHPPercent": {
+            "min": 1.7,
+            "max": 2.3
+          },
+          "healingReceived": {
+            "min": 2.5,
+            "max": 3.4
+          },
+          "magicResistance": {
+            "min": 36,
+            "max": 48
+          },
+          "critResistance": {
+            "min": 2.0,
+            "max": 2.6
+          }
+        },
+        "earring": {
+          "maxHPPercent": {
+            "min": 1.5,
+            "max": 2.0
+          },
+          "healingReceived": {
+            "min": 2.2,
+            "max": 3.0
+          },
+          "magicResistance": {
+            "min": 32,
+            "max": 42
+          },
+          "critResistance": {
+            "min": 1.7,
+            "max": 2.3
+          }
+        }
+      },
+      "accessory_offense": {
+        "ring": {
+          "attackPercent": {
+            "min": 1.7,
+            "max": 2.3
+          },
+          "accuracy": {
+            "min": 3,
+            "max": 4
+          },
+          "critChance": {
+            "min": 1.0,
+            "max": 1.3
+          },
+          "critDamage": {
+            "min": 4.7,
+            "max": 6.3
+          },
+          "attackSpeed": {
+            "min": 1.3,
+            "max": 1.7
+          }
+        },
+        "earring": {
+          "attackPercent": {
+            "min": 1.5,
+            "max": 2.0
+          },
+          "accuracy": {
+            "min": 3,
+            "max": 4
+          },
+          "critChance": {
+            "min": 0.9,
+            "max": 1.2
+          },
+          "critDamage": {
+            "min": 4.1,
+            "max": 5.5
+          },
+          "attackSpeed": {
+            "min": 1.0,
+            "max": 1.4
+          }
+        }
       }
     },
     {
@@ -2775,30 +4466,46 @@
         "attribute": 2,
         "bonus": 4
       },
+      "accessory_lines": {
+        "attribute": 2,
+        "bonus": 4
+      },
       "base": {
         "shield": {
-          "min": 194,
-          "max": 258
+          "min": 177,
+          "max": 236
         },
         "helm": {
-          "min": 97,
-          "max": 129
+          "min": 88,
+          "max": 118
         },
         "chest": {
-          "min": 218,
-          "max": 291
+          "min": 199,
+          "max": 265
         },
         "legs": {
-          "min": 146,
-          "max": 194
+          "min": 133,
+          "max": 177
+        },
+        "gloves": {
+          "min": 66,
+          "max": 88
         },
         "boots": {
-          "min": 97,
-          "max": 129
+          "min": 88,
+          "max": 118
         },
         "amulet": {
           "min": 280,
           "max": 374
+        },
+        "ring": {
+          "min": 112,
+          "max": 150
+        },
+        "earring": {
+          "min": 140,
+          "max": 187
         }
       },
       "attribute": {
@@ -2918,6 +4625,90 @@
           "min": 5.6,
           "max": 7.4
         }
+      },
+      "accessory_defense": {
+        "ring": {
+          "maxHPPercent": {
+            "min": 1.9,
+            "max": 2.5
+          },
+          "healingReceived": {
+            "min": 2.8,
+            "max": 3.7
+          },
+          "magicResistance": {
+            "min": 44,
+            "max": 58
+          },
+          "critResistance": {
+            "min": 2.2,
+            "max": 2.9
+          }
+        },
+        "earring": {
+          "maxHPPercent": {
+            "min": 1.7,
+            "max": 2.2
+          },
+          "healingReceived": {
+            "min": 2.5,
+            "max": 3.3
+          },
+          "magicResistance": {
+            "min": 38,
+            "max": 50
+          },
+          "critResistance": {
+            "min": 1.9,
+            "max": 2.5
+          }
+        }
+      },
+      "accessory_offense": {
+        "ring": {
+          "attackPercent": {
+            "min": 1.9,
+            "max": 2.5
+          },
+          "accuracy": {
+            "min": 4,
+            "max": 5
+          },
+          "critChance": {
+            "min": 1.0,
+            "max": 1.4
+          },
+          "critDamage": {
+            "min": 5.2,
+            "max": 7.0
+          },
+          "attackSpeed": {
+            "min": 1.4,
+            "max": 1.8
+          }
+        },
+        "earring": {
+          "attackPercent": {
+            "min": 1.7,
+            "max": 2.2
+          },
+          "accuracy": {
+            "min": 3,
+            "max": 4
+          },
+          "critChance": {
+            "min": 1.0,
+            "max": 1.3
+          },
+          "critDamage": {
+            "min": 4.6,
+            "max": 6.1
+          },
+          "attackSpeed": {
+            "min": 1.2,
+            "max": 1.6
+          }
+        }
       }
     },
     {
@@ -2933,30 +4724,46 @@
         "attribute": 2,
         "bonus": 4
       },
+      "accessory_lines": {
+        "attribute": 2,
+        "bonus": 4
+      },
       "base": {
         "shield": {
-          "min": 231,
-          "max": 308
+          "min": 211,
+          "max": 281
         },
         "helm": {
-          "min": 116,
-          "max": 154
+          "min": 106,
+          "max": 141
         },
         "chest": {
-          "min": 260,
-          "max": 347
+          "min": 237,
+          "max": 316
         },
         "legs": {
-          "min": 173,
-          "max": 231
+          "min": 158,
+          "max": 211
+        },
+        "gloves": {
+          "min": 79,
+          "max": 105
         },
         "boots": {
-          "min": 116,
-          "max": 154
+          "min": 106,
+          "max": 141
         },
         "amulet": {
           "min": 328,
           "max": 438
+        },
+        "ring": {
+          "min": 131,
+          "max": 175
+        },
+        "earring": {
+          "min": 164,
+          "max": 219
         }
       },
       "attribute": {
@@ -3076,6 +4883,90 @@
           "min": 6.1,
           "max": 8.2
         }
+      },
+      "accessory_defense": {
+        "ring": {
+          "maxHPPercent": {
+            "min": 2.0,
+            "max": 2.7
+          },
+          "healingReceived": {
+            "min": 3.1,
+            "max": 4.1
+          },
+          "magicResistance": {
+            "min": 52,
+            "max": 69
+          },
+          "critResistance": {
+            "min": 2.4,
+            "max": 3.2
+          }
+        },
+        "earring": {
+          "maxHPPercent": {
+            "min": 1.8,
+            "max": 2.4
+          },
+          "healingReceived": {
+            "min": 2.6,
+            "max": 3.5
+          },
+          "magicResistance": {
+            "min": 45,
+            "max": 60
+          },
+          "critResistance": {
+            "min": 2.1,
+            "max": 2.8
+          }
+        }
+      },
+      "accessory_offense": {
+        "ring": {
+          "attackPercent": {
+            "min": 2.0,
+            "max": 2.7
+          },
+          "accuracy": {
+            "min": 4,
+            "max": 5
+          },
+          "critChance": {
+            "min": 1.2,
+            "max": 1.6
+          },
+          "critDamage": {
+            "min": 5.8,
+            "max": 7.8
+          },
+          "attackSpeed": {
+            "min": 1.6,
+            "max": 2.1
+          }
+        },
+        "earring": {
+          "attackPercent": {
+            "min": 1.8,
+            "max": 2.4
+          },
+          "accuracy": {
+            "min": 4,
+            "max": 5
+          },
+          "critChance": {
+            "min": 1.0,
+            "max": 1.4
+          },
+          "critDamage": {
+            "min": 5.1,
+            "max": 6.8
+          },
+          "attackSpeed": {
+            "min": 1.4,
+            "max": 1.8
+          }
+        }
       }
     },
     {
@@ -3091,30 +4982,46 @@
         "attribute": 2,
         "bonus": 4
       },
+      "accessory_lines": {
+        "attribute": 2,
+        "bonus": 4
+      },
       "base": {
         "shield": {
-          "min": 276,
-          "max": 368
+          "min": 252,
+          "max": 336
         },
         "helm": {
-          "min": 138,
-          "max": 184
+          "min": 126,
+          "max": 168
         },
         "chest": {
-          "min": 310,
-          "max": 414
+          "min": 284,
+          "max": 378
         },
         "legs": {
-          "min": 207,
-          "max": 276
+          "min": 189,
+          "max": 252
+        },
+        "gloves": {
+          "min": 94,
+          "max": 126
         },
         "boots": {
-          "min": 138,
-          "max": 184
+          "min": 126,
+          "max": 168
         },
         "amulet": {
           "min": 384,
           "max": 512
+        },
+        "ring": {
+          "min": 154,
+          "max": 205
+        },
+        "earring": {
+          "min": 192,
+          "max": 256
         }
       },
       "attribute": {
@@ -3234,6 +5141,90 @@
           "min": 6.8,
           "max": 9.0
         }
+      },
+      "accessory_defense": {
+        "ring": {
+          "maxHPPercent": {
+            "min": 2.2,
+            "max": 2.9
+          },
+          "healingReceived": {
+            "min": 3.3,
+            "max": 4.4
+          },
+          "magicResistance": {
+            "min": 62,
+            "max": 82
+          },
+          "critResistance": {
+            "min": 2.6,
+            "max": 3.5
+          }
+        },
+        "earring": {
+          "maxHPPercent": {
+            "min": 2.0,
+            "max": 2.6
+          },
+          "healingReceived": {
+            "min": 2.9,
+            "max": 3.9
+          },
+          "magicResistance": {
+            "min": 54,
+            "max": 72
+          },
+          "critResistance": {
+            "min": 2.3,
+            "max": 3.1
+          }
+        }
+      },
+      "accessory_offense": {
+        "ring": {
+          "attackPercent": {
+            "min": 2.2,
+            "max": 2.9
+          },
+          "accuracy": {
+            "min": 4,
+            "max": 6
+          },
+          "critChance": {
+            "min": 1.3,
+            "max": 1.7
+          },
+          "critDamage": {
+            "min": 6.4,
+            "max": 8.6
+          },
+          "attackSpeed": {
+            "min": 1.7,
+            "max": 2.3
+          }
+        },
+        "earring": {
+          "attackPercent": {
+            "min": 2.0,
+            "max": 2.6
+          },
+          "accuracy": {
+            "min": 4,
+            "max": 5
+          },
+          "critChance": {
+            "min": 1.1,
+            "max": 1.5
+          },
+          "critDamage": {
+            "min": 5.7,
+            "max": 7.6
+          },
+          "attackSpeed": {
+            "min": 1.5,
+            "max": 2.0
+          }
+        }
       }
     },
     {
@@ -3249,30 +5240,46 @@
         "attribute": 2,
         "bonus": 5
       },
+      "accessory_lines": {
+        "attribute": 2,
+        "bonus": 5
+      },
       "base": {
         "shield": {
-          "min": 330,
-          "max": 440
+          "min": 301,
+          "max": 401
         },
         "helm": {
-          "min": 165,
-          "max": 220
+          "min": 151,
+          "max": 201
         },
         "chest": {
-          "min": 371,
-          "max": 495
+          "min": 338,
+          "max": 451
         },
         "legs": {
-          "min": 248,
-          "max": 330
+          "min": 226,
+          "max": 301
+        },
+        "gloves": {
+          "min": 112,
+          "max": 150
         },
         "boots": {
-          "min": 165,
-          "max": 220
+          "min": 151,
+          "max": 201
         },
         "amulet": {
           "min": 450,
           "max": 600
+        },
+        "ring": {
+          "min": 180,
+          "max": 240
+        },
+        "earring": {
+          "min": 225,
+          "max": 300
         }
       },
       "attribute": {
@@ -3391,6 +5398,90 @@
         "bossDamage": {
           "min": 7.5,
           "max": 10.0
+        }
+      },
+      "accessory_defense": {
+        "ring": {
+          "maxHPPercent": {
+            "min": 2.4,
+            "max": 3.2
+          },
+          "healingReceived": {
+            "min": 3.6,
+            "max": 4.8
+          },
+          "magicResistance": {
+            "min": 74,
+            "max": 98
+          },
+          "critResistance": {
+            "min": 2.8,
+            "max": 3.8
+          }
+        },
+        "earring": {
+          "maxHPPercent": {
+            "min": 2.1,
+            "max": 2.8
+          },
+          "healingReceived": {
+            "min": 3.2,
+            "max": 4.2
+          },
+          "magicResistance": {
+            "min": 64,
+            "max": 86
+          },
+          "critResistance": {
+            "min": 2.5,
+            "max": 3.4
+          }
+        }
+      },
+      "accessory_offense": {
+        "ring": {
+          "attackPercent": {
+            "min": 2.4,
+            "max": 3.2
+          },
+          "accuracy": {
+            "min": 4,
+            "max": 6
+          },
+          "critChance": {
+            "min": 1.4,
+            "max": 1.9
+          },
+          "critDamage": {
+            "min": 7.2,
+            "max": 9.6
+          },
+          "attackSpeed": {
+            "min": 2.0,
+            "max": 2.6
+          }
+        },
+        "earring": {
+          "attackPercent": {
+            "min": 2.1,
+            "max": 2.8
+          },
+          "accuracy": {
+            "min": 4,
+            "max": 6
+          },
+          "critChance": {
+            "min": 1.3,
+            "max": 1.7
+          },
+          "critDamage": {
+            "min": 6.3,
+            "max": 8.4
+          },
+          "attackSpeed": {
+            "min": 1.7,
+            "max": 2.2
+          }
         }
       }
     }

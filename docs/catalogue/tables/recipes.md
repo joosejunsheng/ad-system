@@ -153,8 +153,11 @@ Proposed ingredients and unlocks. Instant crafting/enhancing preparation grants 
 | recipe_gear_helm_01 | Copper Helm | crafting 1 | 3 × Copper Bar, 1 × Mossrat Leather | instant | automatic at skill level |
 | recipe_gear_chest_01 | Copper Chest | crafting 1 | 3 × Copper Bar, 1 × Mossrat Leather | instant | automatic at skill level |
 | recipe_gear_legs_01 | Copper Legs | crafting 1 | 3 × Copper Bar, 1 × Mossrat Leather | instant | automatic at skill level |
+| recipe_gear_gloves_01 | Copper Gloves | crafting 1 | 3 × Copper Bar, 1 × Mossrat Leather | instant | automatic at skill level |
 | recipe_gear_boots_01 | Copper Boots | crafting 1 | 3 × Copper Bar, 1 × Mossrat Leather | instant | automatic at skill level |
 | recipe_gear_amulet_01 | Quartz Amulet | crafting 1 | 1 × Quartz, 1 × Copper Bar | instant | automatic at skill level |
+| recipe_gear_ring_01 | Quartz Ring | crafting 1 | 1 × Quartz, 1 × Copper Bar | instant | automatic at skill level |
+| recipe_gear_earring_01 | Quartz Earring | crafting 1 | 1 × Quartz, 1 × Copper Bar | instant | automatic at skill level |
 | recipe_gear_sword_02 | Tin Sword | crafting 3 | 3 × Tin Bar, 1 × Birch Log | instant | automatic at skill level |
 | recipe_gear_axe_02 | Tin Axe | crafting 3 | 3 × Tin Bar, 1 × Birch Log | instant | automatic at skill level |
 | recipe_gear_dagger_02 | Tin Dagger | crafting 3 | 3 × Tin Bar, 1 × Birch Log | instant | automatic at skill level |
@@ -164,8 +167,11 @@ Proposed ingredients and unlocks. Instant crafting/enhancing preparation grants 
 | recipe_gear_helm_02 | Tin Helm | crafting 3 | 3 × Tin Bar, 1 × Bramble Hare Leather | instant | automatic at skill level |
 | recipe_gear_chest_02 | Tin Chest | crafting 3 | 3 × Tin Bar, 1 × Bramble Hare Leather | instant | automatic at skill level |
 | recipe_gear_legs_02 | Tin Legs | crafting 3 | 3 × Tin Bar, 1 × Bramble Hare Leather | instant | automatic at skill level |
+| recipe_gear_gloves_02 | Tin Gloves | crafting 3 | 3 × Tin Bar, 1 × Bramble Hare Leather | instant | automatic at skill level |
 | recipe_gear_boots_02 | Tin Boots | crafting 3 | 3 × Tin Bar, 1 × Bramble Hare Leather | instant | automatic at skill level |
 | recipe_gear_amulet_02 | Agate Amulet | crafting 3 | 1 × Agate, 1 × Tin Bar | instant | automatic at skill level |
+| recipe_gear_ring_02 | Agate Ring | crafting 3 | 1 × Agate, 1 × Tin Bar | instant | automatic at skill level |
+| recipe_gear_earring_02 | Agate Earring | crafting 3 | 1 × Agate, 1 × Tin Bar | instant | automatic at skill level |
 | recipe_gear_sword_03 | Iron Sword | crafting 6 | 3 × Iron Bar, 1 × Pine Log | instant | automatic at skill level |
 | recipe_gear_axe_03 | Iron Axe | crafting 6 | 3 × Iron Bar, 1 × Pine Log | instant | automatic at skill level |
 | recipe_gear_dagger_03 | Iron Dagger | crafting 6 | 3 × Iron Bar, 1 × Pine Log | instant | automatic at skill level |
@@ -175,8 +181,11 @@ Proposed ingredients and unlocks. Instant crafting/enhancing preparation grants 
 | recipe_gear_helm_03 | Iron Helm | crafting 6 | 3 × Iron Bar, 1 × Grove Boar Leather | instant | automatic at skill level |
 | recipe_gear_chest_03 | Iron Chest | crafting 6 | 3 × Iron Bar, 1 × Grove Boar Leather | instant | automatic at skill level |
 | recipe_gear_legs_03 | Iron Legs | crafting 6 | 3 × Iron Bar, 1 × Grove Boar Leather | instant | automatic at skill level |
+| recipe_gear_gloves_03 | Iron Gloves | crafting 6 | 3 × Iron Bar, 1 × Grove Boar Leather | instant | automatic at skill level |
 | recipe_gear_boots_03 | Iron Boots | crafting 6 | 3 × Iron Bar, 1 × Grove Boar Leather | instant | automatic at skill level |
 | recipe_gear_amulet_03 | Jasper Amulet | crafting 6 | 1 × Jasper, 1 × Iron Bar | instant | automatic at skill level |
+| recipe_gear_ring_03 | Jasper Ring | crafting 6 | 1 × Jasper, 1 × Iron Bar | instant | automatic at skill level |
+| recipe_gear_earring_03 | Jasper Earring | crafting 6 | 1 × Jasper, 1 × Iron Bar | instant | automatic at skill level |
 | recipe_gear_sword_04 | Coalstone Sword | crafting 9 | 3 × Coalstone Bar, 1 × Oak Log | instant | automatic at skill level |
 | recipe_gear_axe_04 | Coalstone Axe | crafting 9 | 3 × Coalstone Bar, 1 × Oak Log | instant | automatic at skill level |
 | recipe_gear_dagger_04 | Coalstone Dagger | crafting 9 | 3 × Coalstone Bar, 1 × Oak Log | instant | automatic at skill level |
@@ -186,8 +195,11 @@ Proposed ingredients and unlocks. Instant crafting/enhancing preparation grants 
 | recipe_gear_helm_04 | Coalstone Helm | crafting 9 | 3 × Coalstone Bar, 1 × Hill Wolf Leather | instant | automatic at skill level |
 | recipe_gear_chest_04 | Coalstone Chest | crafting 9 | 3 × Coalstone Bar, 1 × Hill Wolf Leather | instant | automatic at skill level |
 | recipe_gear_legs_04 | Coalstone Legs | crafting 9 | 3 × Coalstone Bar, 1 × Hill Wolf Leather | instant | automatic at skill level |
+| recipe_gear_gloves_04 | Coalstone Gloves | crafting 9 | 3 × Coalstone Bar, 1 × Hill Wolf Leather | instant | automatic at skill level |
 | recipe_gear_boots_04 | Coalstone Boots | crafting 9 | 3 × Coalstone Bar, 1 × Hill Wolf Leather | instant | automatic at skill level |
 | recipe_gear_amulet_04 | Carnelian Amulet | crafting 9 | 1 × Carnelian, 1 × Coalstone Bar | instant | boss_03 |
+| recipe_gear_ring_04 | Carnelian Ring | crafting 9 | 1 × Carnelian, 1 × Coalstone Bar | instant | boss_03 |
+| recipe_gear_earring_04 | Carnelian Earring | crafting 9 | 1 × Carnelian, 1 × Coalstone Bar | instant | boss_03 |
 | recipe_gear_sword_05 | Silver Sword | crafting 12 | 3 × Silver Bar, 1 × Maple Log | instant | automatic at skill level |
 | recipe_gear_axe_05 | Silver Axe | crafting 12 | 3 × Silver Bar, 1 × Maple Log | instant | automatic at skill level |
 | recipe_gear_dagger_05 | Silver Dagger | crafting 12 | 3 × Silver Bar, 1 × Maple Log | instant | automatic at skill level |
@@ -197,8 +209,11 @@ Proposed ingredients and unlocks. Instant crafting/enhancing preparation grants 
 | recipe_gear_helm_05 | Silver Helm | crafting 12 | 3 × Silver Bar, 1 × Reed Stag Leather | instant | automatic at skill level |
 | recipe_gear_chest_05 | Silver Chest | crafting 12 | 3 × Silver Bar, 1 × Reed Stag Leather | instant | automatic at skill level |
 | recipe_gear_legs_05 | Silver Legs | crafting 12 | 3 × Silver Bar, 1 × Reed Stag Leather | instant | automatic at skill level |
+| recipe_gear_gloves_05 | Silver Gloves | crafting 12 | 3 × Silver Bar, 1 × Reed Stag Leather | instant | automatic at skill level |
 | recipe_gear_boots_05 | Silver Boots | crafting 12 | 3 × Silver Bar, 1 × Reed Stag Leather | instant | automatic at skill level |
 | recipe_gear_amulet_05 | Citrine Amulet | crafting 12 | 1 × Citrine, 1 × Silver Bar | instant | boss_04 |
+| recipe_gear_ring_05 | Citrine Ring | crafting 12 | 1 × Citrine, 1 × Silver Bar | instant | boss_04 |
+| recipe_gear_earring_05 | Citrine Earring | crafting 12 | 1 × Citrine, 1 × Silver Bar | instant | boss_04 |
 | recipe_gear_sword_06 | Gold Sword | crafting 16 | 3 × Gold Bar, 1 × Ash Log | instant | boss_05 |
 | recipe_gear_axe_06 | Gold Axe | crafting 16 | 3 × Gold Bar, 1 × Ash Log | instant | boss_05 |
 | recipe_gear_dagger_06 | Gold Dagger | crafting 16 | 3 × Gold Bar, 1 × Ash Log | instant | boss_05 |
@@ -208,8 +223,11 @@ Proposed ingredients and unlocks. Instant crafting/enhancing preparation grants 
 | recipe_gear_helm_06 | Gold Helm | crafting 16 | 3 × Gold Bar, 1 × Marsh Crocodile Leather | instant | boss_05 |
 | recipe_gear_chest_06 | Gold Chest | crafting 16 | 3 × Gold Bar, 1 × Marsh Crocodile Leather | instant | boss_05 |
 | recipe_gear_legs_06 | Gold Legs | crafting 16 | 3 × Gold Bar, 1 × Marsh Crocodile Leather | instant | boss_05 |
+| recipe_gear_gloves_06 | Gold Gloves | crafting 16 | 3 × Gold Bar, 1 × Marsh Crocodile Leather | instant | boss_05 |
 | recipe_gear_boots_06 | Gold Boots | crafting 16 | 3 × Gold Bar, 1 × Marsh Crocodile Leather | instant | boss_05 |
 | recipe_gear_amulet_06 | Garnet Amulet | crafting 16 | 1 × Garnet, 1 × Gold Bar | instant | boss_05 |
+| recipe_gear_ring_06 | Garnet Ring | crafting 16 | 1 × Garnet, 1 × Gold Bar | instant | boss_05 |
+| recipe_gear_earring_06 | Garnet Earring | crafting 16 | 1 × Garnet, 1 × Gold Bar | instant | boss_05 |
 | recipe_gear_sword_07 | Cobalt Sword | crafting 20 | 3 × Cobalt Bar, 1 × Cedar Log | instant | automatic at skill level |
 | recipe_gear_axe_07 | Cobalt Axe | crafting 20 | 3 × Cobalt Bar, 1 × Cedar Log | instant | automatic at skill level |
 | recipe_gear_dagger_07 | Cobalt Dagger | crafting 20 | 3 × Cobalt Bar, 1 × Cedar Log | instant | automatic at skill level |
@@ -219,8 +237,11 @@ Proposed ingredients and unlocks. Instant crafting/enhancing preparation grants 
 | recipe_gear_helm_07 | Cobalt Helm | crafting 20 | 3 × Cobalt Bar, 1 × Cave Bear Leather | instant | automatic at skill level |
 | recipe_gear_chest_07 | Cobalt Chest | crafting 20 | 3 × Cobalt Bar, 1 × Cave Bear Leather | instant | automatic at skill level |
 | recipe_gear_legs_07 | Cobalt Legs | crafting 20 | 3 × Cobalt Bar, 1 × Cave Bear Leather | instant | automatic at skill level |
+| recipe_gear_gloves_07 | Cobalt Gloves | crafting 20 | 3 × Cobalt Bar, 1 × Cave Bear Leather | instant | automatic at skill level |
 | recipe_gear_boots_07 | Cobalt Boots | crafting 20 | 3 × Cobalt Bar, 1 × Cave Bear Leather | instant | automatic at skill level |
 | recipe_gear_amulet_07 | Amethyst Amulet | crafting 20 | 1 × Amethyst, 1 × Cobalt Bar | instant | boss_06 |
+| recipe_gear_ring_07 | Amethyst Ring | crafting 20 | 1 × Amethyst, 1 × Cobalt Bar | instant | boss_06 |
+| recipe_gear_earring_07 | Amethyst Earring | crafting 20 | 1 × Amethyst, 1 × Cobalt Bar | instant | boss_06 |
 | recipe_gear_sword_08 | Nickel Sword | crafting 24 | 3 × Nickel Bar, 1 × Walnut Log | instant | automatic at skill level |
 | recipe_gear_axe_08 | Nickel Axe | crafting 24 | 3 × Nickel Bar, 1 × Walnut Log | instant | automatic at skill level |
 | recipe_gear_dagger_08 | Nickel Dagger | crafting 24 | 3 × Nickel Bar, 1 × Walnut Log | instant | automatic at skill level |
@@ -230,8 +251,11 @@ Proposed ingredients and unlocks. Instant crafting/enhancing preparation grants 
 | recipe_gear_helm_08 | Nickel Helm | crafting 24 | 3 × Nickel Bar, 1 × Ash Jackal Leather | instant | automatic at skill level |
 | recipe_gear_chest_08 | Nickel Chest | crafting 24 | 3 × Nickel Bar, 1 × Ash Jackal Leather | instant | automatic at skill level |
 | recipe_gear_legs_08 | Nickel Legs | crafting 24 | 3 × Nickel Bar, 1 × Ash Jackal Leather | instant | automatic at skill level |
+| recipe_gear_gloves_08 | Nickel Gloves | crafting 24 | 3 × Nickel Bar, 1 × Ash Jackal Leather | instant | automatic at skill level |
 | recipe_gear_boots_08 | Nickel Boots | crafting 24 | 3 × Nickel Bar, 1 × Ash Jackal Leather | instant | automatic at skill level |
 | recipe_gear_amulet_08 | Aquamarine Amulet | crafting 24 | 1 × Aquamarine, 1 × Nickel Bar | instant | boss_07 |
+| recipe_gear_ring_08 | Aquamarine Ring | crafting 24 | 1 × Aquamarine, 1 × Nickel Bar | instant | boss_07 |
+| recipe_gear_earring_08 | Aquamarine Earring | crafting 24 | 1 × Aquamarine, 1 × Nickel Bar | instant | boss_07 |
 | recipe_gear_sword_09 | Chromite Sword | crafting 28 | 3 × Chromite Bar, 1 × Yew Log | instant | boss_08 |
 | recipe_gear_axe_09 | Chromite Axe | crafting 28 | 3 × Chromite Bar, 1 × Yew Log | instant | boss_08 |
 | recipe_gear_dagger_09 | Chromite Dagger | crafting 28 | 3 × Chromite Bar, 1 × Yew Log | instant | boss_08 |
@@ -241,8 +265,11 @@ Proposed ingredients and unlocks. Instant crafting/enhancing preparation grants 
 | recipe_gear_helm_09 | Chromite Helm | crafting 28 | 3 × Chromite Bar, 1 × Lake Drake Leather | instant | boss_08 |
 | recipe_gear_chest_09 | Chromite Chest | crafting 28 | 3 × Chromite Bar, 1 × Lake Drake Leather | instant | boss_08 |
 | recipe_gear_legs_09 | Chromite Legs | crafting 28 | 3 × Chromite Bar, 1 × Lake Drake Leather | instant | boss_08 |
+| recipe_gear_gloves_09 | Chromite Gloves | crafting 28 | 3 × Chromite Bar, 1 × Lake Drake Leather | instant | boss_08 |
 | recipe_gear_boots_09 | Chromite Boots | crafting 28 | 3 × Chromite Bar, 1 × Lake Drake Leather | instant | boss_08 |
 | recipe_gear_amulet_09 | Sapphire Amulet | crafting 28 | 1 × Sapphire, 1 × Chromite Bar | instant | boss_08 |
+| recipe_gear_ring_09 | Sapphire Ring | crafting 28 | 1 × Sapphire, 1 × Chromite Bar | instant | boss_08 |
+| recipe_gear_earring_09 | Sapphire Earring | crafting 28 | 1 × Sapphire, 1 × Chromite Bar | instant | boss_08 |
 | recipe_gear_sword_10 | Titanium Sword | crafting 32 | 3 × Titanium Bar, 1 × Ironwood Log | instant | automatic at skill level |
 | recipe_gear_axe_10 | Titanium Axe | crafting 32 | 3 × Titanium Bar, 1 × Ironwood Log | instant | automatic at skill level |
 | recipe_gear_dagger_10 | Titanium Dagger | crafting 32 | 3 × Titanium Bar, 1 × Ironwood Log | instant | automatic at skill level |
@@ -252,8 +279,11 @@ Proposed ingredients and unlocks. Instant crafting/enhancing preparation grants 
 | recipe_gear_helm_10 | Titanium Helm | crafting 32 | 3 × Titanium Bar, 1 × Ironhide Bison Leather | instant | automatic at skill level |
 | recipe_gear_chest_10 | Titanium Chest | crafting 32 | 3 × Titanium Bar, 1 × Ironhide Bison Leather | instant | automatic at skill level |
 | recipe_gear_legs_10 | Titanium Legs | crafting 32 | 3 × Titanium Bar, 1 × Ironhide Bison Leather | instant | automatic at skill level |
+| recipe_gear_gloves_10 | Titanium Gloves | crafting 32 | 3 × Titanium Bar, 1 × Ironhide Bison Leather | instant | automatic at skill level |
 | recipe_gear_boots_10 | Titanium Boots | crafting 32 | 3 × Titanium Bar, 1 × Ironhide Bison Leather | instant | automatic at skill level |
 | recipe_gear_amulet_10 | Ruby Amulet | crafting 32 | 1 × Ruby, 1 × Titanium Bar | instant | boss_09 |
+| recipe_gear_ring_10 | Ruby Ring | crafting 32 | 1 × Ruby, 1 × Titanium Bar | instant | boss_09 |
+| recipe_gear_earring_10 | Ruby Earring | crafting 32 | 1 × Ruby, 1 × Titanium Bar | instant | boss_09 |
 | recipe_gear_sword_11 | Mithril Sword | crafting 37 | 3 × Mithril Bar, 1 × Amberwood Log | instant | automatic at skill level |
 | recipe_gear_axe_11 | Mithril Axe | crafting 37 | 3 × Mithril Bar, 1 × Amberwood Log | instant | automatic at skill level |
 | recipe_gear_dagger_11 | Mithril Dagger | crafting 37 | 3 × Mithril Bar, 1 × Amberwood Log | instant | automatic at skill level |
@@ -263,8 +293,11 @@ Proposed ingredients and unlocks. Instant crafting/enhancing preparation grants 
 | recipe_gear_helm_11 | Mithril Helm | crafting 37 | 3 × Mithril Bar, 1 × Amber Manticore Leather | instant | automatic at skill level |
 | recipe_gear_chest_11 | Mithril Chest | crafting 37 | 3 × Mithril Bar, 1 × Amber Manticore Leather | instant | automatic at skill level |
 | recipe_gear_legs_11 | Mithril Legs | crafting 37 | 3 × Mithril Bar, 1 × Amber Manticore Leather | instant | automatic at skill level |
+| recipe_gear_gloves_11 | Mithril Gloves | crafting 37 | 3 × Mithril Bar, 1 × Amber Manticore Leather | instant | automatic at skill level |
 | recipe_gear_boots_11 | Mithril Boots | crafting 37 | 3 × Mithril Bar, 1 × Amber Manticore Leather | instant | automatic at skill level |
 | recipe_gear_amulet_11 | Amber Amulet | crafting 37 | 1 × Amber, 1 × Mithril Bar | instant | boss_10 |
+| recipe_gear_ring_11 | Amber Ring | crafting 37 | 1 × Amber, 1 × Mithril Bar | instant | boss_10 |
+| recipe_gear_earring_11 | Amber Earring | crafting 37 | 1 × Amber, 1 × Mithril Bar | instant | boss_10 |
 | recipe_gear_sword_12 | Adamant Sword | crafting 42 | 3 × Adamant Bar, 1 × Witchhazel Log | instant | boss_11 |
 | recipe_gear_axe_12 | Adamant Axe | crafting 42 | 3 × Adamant Bar, 1 × Witchhazel Log | instant | boss_11 |
 | recipe_gear_dagger_12 | Adamant Dagger | crafting 42 | 3 × Adamant Bar, 1 × Witchhazel Log | instant | boss_11 |
@@ -274,8 +307,11 @@ Proposed ingredients and unlocks. Instant crafting/enhancing preparation grants 
 | recipe_gear_helm_12 | Adamant Helm | crafting 42 | 3 × Adamant Bar, 1 × Hex Panther Leather | instant | boss_11 |
 | recipe_gear_chest_12 | Adamant Chest | crafting 42 | 3 × Adamant Bar, 1 × Hex Panther Leather | instant | boss_11 |
 | recipe_gear_legs_12 | Adamant Legs | crafting 42 | 3 × Adamant Bar, 1 × Hex Panther Leather | instant | boss_11 |
+| recipe_gear_gloves_12 | Adamant Gloves | crafting 42 | 3 × Adamant Bar, 1 × Hex Panther Leather | instant | boss_11 |
 | recipe_gear_boots_12 | Adamant Boots | crafting 42 | 3 × Adamant Bar, 1 × Hex Panther Leather | instant | boss_11 |
 | recipe_gear_amulet_12 | Opal Amulet | crafting 42 | 1 × Opal, 1 × Adamant Bar | instant | boss_11 |
+| recipe_gear_ring_12 | Opal Ring | crafting 42 | 1 × Opal, 1 × Adamant Bar | instant | boss_11 |
+| recipe_gear_earring_12 | Opal Earring | crafting 42 | 1 × Opal, 1 × Adamant Bar | instant | boss_11 |
 | recipe_gear_sword_13 | Mooniron Sword | crafting 47 | 3 × Mooniron Bar, 1 × Moonwillow Log | instant | automatic at skill level |
 | recipe_gear_axe_13 | Mooniron Axe | crafting 47 | 3 × Mooniron Bar, 1 × Moonwillow Log | instant | automatic at skill level |
 | recipe_gear_dagger_13 | Mooniron Dagger | crafting 47 | 3 × Mooniron Bar, 1 × Moonwillow Log | instant | automatic at skill level |
@@ -285,8 +321,11 @@ Proposed ingredients and unlocks. Instant crafting/enhancing preparation grants 
 | recipe_gear_helm_13 | Mooniron Helm | crafting 47 | 3 × Mooniron Bar, 1 × Moon Lynx Leather | instant | automatic at skill level |
 | recipe_gear_chest_13 | Mooniron Chest | crafting 47 | 3 × Mooniron Bar, 1 × Moon Lynx Leather | instant | automatic at skill level |
 | recipe_gear_legs_13 | Mooniron Legs | crafting 47 | 3 × Mooniron Bar, 1 × Moon Lynx Leather | instant | automatic at skill level |
+| recipe_gear_gloves_13 | Mooniron Gloves | crafting 47 | 3 × Mooniron Bar, 1 × Moon Lynx Leather | instant | automatic at skill level |
 | recipe_gear_boots_13 | Mooniron Boots | crafting 47 | 3 × Mooniron Bar, 1 × Moon Lynx Leather | instant | automatic at skill level |
 | recipe_gear_amulet_13 | Moonstone Amulet | crafting 47 | 1 × Moonstone, 1 × Mooniron Bar | instant | boss_12 |
+| recipe_gear_ring_13 | Moonstone Ring | crafting 47 | 1 × Moonstone, 1 × Mooniron Bar | instant | boss_12 |
+| recipe_gear_earring_13 | Moonstone Earring | crafting 47 | 1 × Moonstone, 1 × Mooniron Bar | instant | boss_12 |
 | recipe_gear_sword_14 | Sunsteel Sword | crafting 52 | 3 × Sunsteel Bar, 1 × Sunwood Log | instant | automatic at skill level |
 | recipe_gear_axe_14 | Sunsteel Axe | crafting 52 | 3 × Sunsteel Bar, 1 × Sunwood Log | instant | automatic at skill level |
 | recipe_gear_dagger_14 | Sunsteel Dagger | crafting 52 | 3 × Sunsteel Bar, 1 × Sunwood Log | instant | automatic at skill level |
@@ -296,8 +335,11 @@ Proposed ingredients and unlocks. Instant crafting/enhancing preparation grants 
 | recipe_gear_helm_14 | Sunsteel Helm | crafting 52 | 3 × Sunsteel Bar, 1 × Sun Lion Leather | instant | automatic at skill level |
 | recipe_gear_chest_14 | Sunsteel Chest | crafting 52 | 3 × Sunsteel Bar, 1 × Sun Lion Leather | instant | automatic at skill level |
 | recipe_gear_legs_14 | Sunsteel Legs | crafting 52 | 3 × Sunsteel Bar, 1 × Sun Lion Leather | instant | automatic at skill level |
+| recipe_gear_gloves_14 | Sunsteel Gloves | crafting 52 | 3 × Sunsteel Bar, 1 × Sun Lion Leather | instant | automatic at skill level |
 | recipe_gear_boots_14 | Sunsteel Boots | crafting 52 | 3 × Sunsteel Bar, 1 × Sun Lion Leather | instant | automatic at skill level |
 | recipe_gear_amulet_14 | Sunstone Amulet | crafting 52 | 1 × Sunstone, 1 × Sunsteel Bar | instant | boss_13 |
+| recipe_gear_ring_14 | Sunstone Ring | crafting 52 | 1 × Sunstone, 1 × Sunsteel Bar | instant | boss_13 |
+| recipe_gear_earring_14 | Sunstone Earring | crafting 52 | 1 × Sunstone, 1 × Sunsteel Bar | instant | boss_13 |
 | recipe_gear_sword_15 | Voidiron Sword | crafting 58 | 3 × Voidiron Bar, 1 × Voidroot Log | instant | boss_14 |
 | recipe_gear_axe_15 | Voidiron Axe | crafting 58 | 3 × Voidiron Bar, 1 × Voidroot Log | instant | boss_14 |
 | recipe_gear_dagger_15 | Voidiron Dagger | crafting 58 | 3 × Voidiron Bar, 1 × Voidroot Log | instant | boss_14 |
@@ -307,8 +349,11 @@ Proposed ingredients and unlocks. Instant crafting/enhancing preparation grants 
 | recipe_gear_helm_15 | Voidiron Helm | crafting 58 | 3 × Voidiron Bar, 1 × Void Stalker Leather | instant | boss_14 |
 | recipe_gear_chest_15 | Voidiron Chest | crafting 58 | 3 × Voidiron Bar, 1 × Void Stalker Leather | instant | boss_14 |
 | recipe_gear_legs_15 | Voidiron Legs | crafting 58 | 3 × Voidiron Bar, 1 × Void Stalker Leather | instant | boss_14 |
+| recipe_gear_gloves_15 | Voidiron Gloves | crafting 58 | 3 × Voidiron Bar, 1 × Void Stalker Leather | instant | boss_14 |
 | recipe_gear_boots_15 | Voidiron Boots | crafting 58 | 3 × Voidiron Bar, 1 × Void Stalker Leather | instant | boss_14 |
 | recipe_gear_amulet_15 | Void Obsidian Amulet | crafting 58 | 1 × Void Obsidian, 1 × Voidiron Bar | instant | boss_14 |
+| recipe_gear_ring_15 | Void Obsidian Ring | crafting 58 | 1 × Void Obsidian, 1 × Voidiron Bar | instant | boss_14 |
+| recipe_gear_earring_15 | Void Obsidian Earring | crafting 58 | 1 × Void Obsidian, 1 × Voidiron Bar | instant | boss_14 |
 | recipe_gear_sword_16 | Astralite Sword | crafting 64 | 3 × Astralite Bar, 1 × Starbough Log | instant | automatic at skill level |
 | recipe_gear_axe_16 | Astralite Axe | crafting 64 | 3 × Astralite Bar, 1 × Starbough Log | instant | automatic at skill level |
 | recipe_gear_dagger_16 | Astralite Dagger | crafting 64 | 3 × Astralite Bar, 1 × Starbough Log | instant | automatic at skill level |
@@ -318,8 +363,11 @@ Proposed ingredients and unlocks. Instant crafting/enhancing preparation grants 
 | recipe_gear_helm_16 | Astralite Helm | crafting 64 | 3 × Astralite Bar, 1 × Star Wyrm Leather | instant | automatic at skill level |
 | recipe_gear_chest_16 | Astralite Chest | crafting 64 | 3 × Astralite Bar, 1 × Star Wyrm Leather | instant | automatic at skill level |
 | recipe_gear_legs_16 | Astralite Legs | crafting 64 | 3 × Astralite Bar, 1 × Star Wyrm Leather | instant | automatic at skill level |
+| recipe_gear_gloves_16 | Astralite Gloves | crafting 64 | 3 × Astralite Bar, 1 × Star Wyrm Leather | instant | automatic at skill level |
 | recipe_gear_boots_16 | Astralite Boots | crafting 64 | 3 × Astralite Bar, 1 × Star Wyrm Leather | instant | automatic at skill level |
 | recipe_gear_amulet_16 | Astral Beryl Amulet | crafting 64 | 1 × Astral Beryl, 1 × Astralite Bar | instant | boss_15 |
+| recipe_gear_ring_16 | Astral Beryl Ring | crafting 64 | 1 × Astral Beryl, 1 × Astralite Bar | instant | boss_15 |
+| recipe_gear_earring_16 | Astral Beryl Earring | crafting 64 | 1 × Astral Beryl, 1 × Astralite Bar | instant | boss_15 |
 | recipe_gear_sword_17 | Dragonite Sword | crafting 71 | 3 × Dragonite Bar, 1 × Dragonwood Log | instant | automatic at skill level |
 | recipe_gear_axe_17 | Dragonite Axe | crafting 71 | 3 × Dragonite Bar, 1 × Dragonwood Log | instant | automatic at skill level |
 | recipe_gear_dagger_17 | Dragonite Dagger | crafting 71 | 3 × Dragonite Bar, 1 × Dragonwood Log | instant | automatic at skill level |
@@ -329,8 +377,11 @@ Proposed ingredients and unlocks. Instant crafting/enhancing preparation grants 
 | recipe_gear_helm_17 | Dragonite Helm | crafting 71 | 3 × Dragonite Bar, 1 × Ancient Dragon Leather | instant | automatic at skill level |
 | recipe_gear_chest_17 | Dragonite Chest | crafting 71 | 3 × Dragonite Bar, 1 × Ancient Dragon Leather | instant | automatic at skill level |
 | recipe_gear_legs_17 | Dragonite Legs | crafting 71 | 3 × Dragonite Bar, 1 × Ancient Dragon Leather | instant | automatic at skill level |
+| recipe_gear_gloves_17 | Dragonite Gloves | crafting 71 | 3 × Dragonite Bar, 1 × Ancient Dragon Leather | instant | automatic at skill level |
 | recipe_gear_boots_17 | Dragonite Boots | crafting 71 | 3 × Dragonite Bar, 1 × Ancient Dragon Leather | instant | automatic at skill level |
 | recipe_gear_amulet_17 | Dragon Garnet Amulet | crafting 71 | 1 × Dragon Garnet, 1 × Dragonite Bar | instant | boss_16 |
+| recipe_gear_ring_17 | Dragon Garnet Ring | crafting 71 | 1 × Dragon Garnet, 1 × Dragonite Bar | instant | boss_16 |
+| recipe_gear_earring_17 | Dragon Garnet Earring | crafting 71 | 1 × Dragon Garnet, 1 × Dragonite Bar | instant | boss_16 |
 | recipe_gear_sword_18 | Godglass Sword | crafting 78 | 3 × Godglass Bar, 1 × Godroot Log | instant | boss_17 |
 | recipe_gear_axe_18 | Godglass Axe | crafting 78 | 3 × Godglass Bar, 1 × Godroot Log | instant | boss_17 |
 | recipe_gear_dagger_18 | Godglass Dagger | crafting 78 | 3 × Godglass Bar, 1 × Godroot Log | instant | boss_17 |
@@ -340,8 +391,11 @@ Proposed ingredients and unlocks. Instant crafting/enhancing preparation grants 
 | recipe_gear_helm_18 | Godglass Helm | crafting 78 | 3 × Godglass Bar, 1 × Temple Chimera Leather | instant | boss_17 |
 | recipe_gear_chest_18 | Godglass Chest | crafting 78 | 3 × Godglass Bar, 1 × Temple Chimera Leather | instant | boss_17 |
 | recipe_gear_legs_18 | Godglass Legs | crafting 78 | 3 × Godglass Bar, 1 × Temple Chimera Leather | instant | boss_17 |
+| recipe_gear_gloves_18 | Godglass Gloves | crafting 78 | 3 × Godglass Bar, 1 × Temple Chimera Leather | instant | boss_17 |
 | recipe_gear_boots_18 | Godglass Boots | crafting 78 | 3 × Godglass Bar, 1 × Temple Chimera Leather | instant | boss_17 |
 | recipe_gear_amulet_18 | Divine Prism Amulet | crafting 78 | 1 × Divine Prism, 1 × Godglass Bar | instant | boss_17 |
+| recipe_gear_ring_18 | Divine Prism Ring | crafting 78 | 1 × Divine Prism, 1 × Godglass Bar | instant | boss_17 |
+| recipe_gear_earring_18 | Divine Prism Earring | crafting 78 | 1 × Divine Prism, 1 × Godglass Bar | instant | boss_17 |
 | recipe_gear_sword_19 | Aetherium Sword | crafting 86 | 3 × Aetherium Bar, 1 × Aetherbloom Log | instant | automatic at skill level |
 | recipe_gear_axe_19 | Aetherium Axe | crafting 86 | 3 × Aetherium Bar, 1 × Aetherbloom Log | instant | automatic at skill level |
 | recipe_gear_dagger_19 | Aetherium Dagger | crafting 86 | 3 × Aetherium Bar, 1 × Aetherbloom Log | instant | automatic at skill level |
@@ -351,8 +405,11 @@ Proposed ingredients and unlocks. Instant crafting/enhancing preparation grants 
 | recipe_gear_helm_19 | Aetherium Helm | crafting 86 | 3 × Aetherium Bar, 1 × Aether Serpent Leather | instant | automatic at skill level |
 | recipe_gear_chest_19 | Aetherium Chest | crafting 86 | 3 × Aetherium Bar, 1 × Aether Serpent Leather | instant | automatic at skill level |
 | recipe_gear_legs_19 | Aetherium Legs | crafting 86 | 3 × Aetherium Bar, 1 × Aether Serpent Leather | instant | automatic at skill level |
+| recipe_gear_gloves_19 | Aetherium Gloves | crafting 86 | 3 × Aetherium Bar, 1 × Aether Serpent Leather | instant | automatic at skill level |
 | recipe_gear_boots_19 | Aetherium Boots | crafting 86 | 3 × Aetherium Bar, 1 × Aether Serpent Leather | instant | automatic at skill level |
 | recipe_gear_amulet_19 | Aether Crystal Amulet | crafting 86 | 1 × Aether Crystal, 1 × Aetherium Bar | instant | boss_18 |
+| recipe_gear_ring_19 | Aether Crystal Ring | crafting 86 | 1 × Aether Crystal, 1 × Aetherium Bar | instant | boss_18 |
+| recipe_gear_earring_19 | Aether Crystal Earring | crafting 86 | 1 × Aether Crystal, 1 × Aetherium Bar | instant | boss_18 |
 | recipe_gear_sword_20 | Worldheart Sword | crafting 95 | 3 × Worldheart Bar, 1 × Worldtree Log | instant | automatic at skill level |
 | recipe_gear_axe_20 | Worldheart Axe | crafting 95 | 3 × Worldheart Bar, 1 × Worldtree Log | instant | automatic at skill level |
 | recipe_gear_dagger_20 | Worldheart Dagger | crafting 95 | 3 × Worldheart Bar, 1 × Worldtree Log | instant | automatic at skill level |
@@ -362,5 +419,8 @@ Proposed ingredients and unlocks. Instant crafting/enhancing preparation grants 
 | recipe_gear_helm_20 | Worldheart Helm | crafting 95 | 3 × Worldheart Bar, 1 × Worldroot Behemoth Leather | instant | automatic at skill level |
 | recipe_gear_chest_20 | Worldheart Chest | crafting 95 | 3 × Worldheart Bar, 1 × Worldroot Behemoth Leather | instant | automatic at skill level |
 | recipe_gear_legs_20 | Worldheart Legs | crafting 95 | 3 × Worldheart Bar, 1 × Worldroot Behemoth Leather | instant | automatic at skill level |
+| recipe_gear_gloves_20 | Worldheart Gloves | crafting 95 | 3 × Worldheart Bar, 1 × Worldroot Behemoth Leather | instant | automatic at skill level |
 | recipe_gear_boots_20 | Worldheart Boots | crafting 95 | 3 × Worldheart Bar, 1 × Worldroot Behemoth Leather | instant | automatic at skill level |
 | recipe_gear_amulet_20 | Worldheart Diamond Amulet | crafting 95 | 1 × Worldheart Diamond, 1 × Worldheart Bar | instant | boss_19 |
+| recipe_gear_ring_20 | Worldheart Diamond Ring | crafting 95 | 1 × Worldheart Diamond, 1 × Worldheart Bar | instant | boss_19 |
+| recipe_gear_earring_20 | Worldheart Diamond Earring | crafting 95 | 1 × Worldheart Diamond, 1 × Worldheart Bar | instant | boss_19 |

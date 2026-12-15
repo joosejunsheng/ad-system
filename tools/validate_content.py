@@ -50,12 +50,18 @@ for r in recipes:
 for e in gear:
     assert e['equip_skill']=='combat' and 1<=e['equip_level']<=MAX
     assert 1<=e['initial_min']<=e['initial_max']<=e['absolute_cap']
+    assert e.get('equipment_code') and e['equipment_code'].startswith('EQ-T') and 0.75<=e.get('roll_floor', 0)<1
     assert e['enhancement_attempts']>0 and e['enhancement_material'] in by_id
     assert 1<=e['enhancement_skill_required']<=MAX
     assert e['trade_policy'] in ['free','seal_eligible_bound']
     src=e['source']
     if src['type']=='recipe': assert by_recipe[src['recipe_id']]['output_id']==e['id']
-    else: assert by_boss[src['boss_id']]['hidden_drop']['item_id']==e['id']
+    elif src['type']=='hidden_boss_drop': assert by_boss[src['boss_id']]['hidden_drop']['item_id']==e['id']
+    else:
+        assert src['type'] in {'monster_drop', 'zone_rank_drop'}
+        if src['type'] == 'monster_drop': assert src['monster_id']
+        else: assert src['zone_id'] and src['rank'] in {'normal','elite','boss'}
+assert len({e['equipment_code'] for e in gear}) == len(gear), 'equipment codes must be unique'
 for b in bosses:
     assert 1<=b['minimum_combat_level']==b['combat_level']<=MAX
 # Weapon stat lines (decision 68): one rule set for every weapon template.
@@ -93,19 +99,20 @@ defense_weights={d['id']:d['weight'] for d in armour['defense_stats']}
 assert defense_weights['flatMaxHP']>defense_weights['critResistance']>defense_weights['damageReduction'] and defense_weights['flatDefense']>defense_weights['healingReceived']
 assert [o['id'] for o in armour['amulet_offense_stats']]==offense_ids
 ALL_ATTRIBUTES={'strength','agility','dexterity','intelligence','vitality','wisdom','luck'}
-assert set(armour['slots'])=={'shield','helm','chest','legs','boots','amulet'}
+assert set(armour['slots'])=={'shield','helm','chest','legs','gloves','boots','amulet','ring','earring'}
 for slot,spec in armour['slots'].items():
     assert set(spec['attributes'])<=ALL_ATTRIBUTES and len(spec['attributes'])>=2 and all(w>0 for w in spec['attributes'].values())
-    assert set(spec['weight_multipliers'])<=set(defense_ids) and spec['base_stat']==('flatMaxHP' if slot=='amulet' else 'flatDefense')
-    if slot!='amulet':
+    assert set(spec['weight_multipliers'])<=set(defense_ids) and spec['base_stat']==('flatMaxHP' if slot in {'amulet','ring','earring'} else 'flatDefense')
+    if slot not in {'amulet','ring','earring'}:
         assert set(spec['attributes'])<={'vitality','agility','wisdom'}
 assert [a['tier'] for a in armour['tiers']]==list(range(1,T+1)) and [a['level'] for a in armour['tiers']]==MILESTONES
 previous=None
 for a in armour['tiers']:
     assert 1<=a['armour_lines']['attribute']<=2 and 1<=a['armour_lines']['defense']<=len(defense_ids)
     assert 1<=a['amulet_lines']['attribute']<=2 and 1<=a['amulet_lines']['bonus']<=len(defense_ids)+len(offense_ids)
+    assert 1<=a['accessory_lines']['attribute']<=2 and a['accessory_lines']['bonus']>=1
     assert a['attribute']==weapons['tiers'][a['tier']-1]['attribute']
-    ranges=[a['attribute'],*a['base'].values(),*a['defense'].values(),*a['amulet_defense'].values(),*a['amulet_offense'].values()]
+    ranges=[a['attribute'],*a['base'].values(),*a['defense'].values(),*a['amulet_defense'].values(),*a['amulet_offense'].values(),*(r for pool in a['accessory_defense'].values() for r in pool.values()),*(r for pool in a['accessory_offense'].values() for r in pool.values())]
     assert all(0<r['min']<=r['max'] for r in ranges) and set(a['base'])==set(armour['slots']) and set(a['defense'])==set(defense_ids)==set(a['amulet_defense']) and set(a['amulet_offense'])==set(offense_ids)
     if previous:
         assert a['zone_k']>=previous['zone_k'] and a['set_defense_max']>previous['set_defense_max']
@@ -171,6 +178,10 @@ for path in (ROOT/'docs').rglob('*.md'):
 # cannot silently replace it.
 monsters_catalog = read('monsters')
 monsters = monsters_catalog['monsters']
+monster_ids = {monster['monster_id'] for monster in monsters}
+for entry in gear:
+    if entry['source']['type'] == 'monster_drop':
+        assert entry['source']['monster_id'] in monster_ids, entry['id']
 monster_validation = read('monsters.validation')
 assert monster_validation['status'] == 'PASS' and monster_validation['monster_count'] == len(monsters)
 assert monsters_catalog['schema_version'] == '2.0' and monsters_catalog['monster_count'] == len(monsters) == 216
@@ -218,16 +229,84 @@ for profile, table in loot_tables.items():
     for drop in table['drops']:
         assert drop['item'] in resource_ids, (profile, drop['item'])
         assert 0 < drop['chance'] <= 1 and 1 <= drop['min'] <= drop['max'], (profile, drop)
+    for drop in table.get('equipment_drops', []):
+        assert drop['template_id'] in by_id and by_id[drop['template_id']]['source']['type'] in {'monster_drop', 'zone_rank_drop'}, (profile, drop)
+        assert 0 < drop['chance'] <= 1, (profile, drop)
 
-# The currently active first-region backend zone is Emberwood Fringe. Its
-# normal and elite profiles are mandatory; bosses retain their separate future
-# reward contract and therefore are deliberately not required here.
-first_region_zone = 'emberwood_fringe'
+# The currently active first-region backend zone is Hearthmeadow. Equipment is
+# deliberate target farming: four named normals have one template, each elite
+# has two and the bosses have four/three. Every reference keeps its source.
+first_region_zone = 'hearthmeadow'
 first_region_monsters = [m for m in monsters if m['zone_id'] == first_region_zone]
 assert first_region_monsters, first_region_zone
+targeted_normal_monsters = {
+    'hearthmeadow_normal_04_thornback_boar',
+    'hearthmeadow_normal_05_copper_beetle',
+    'hearthmeadow_normal_07_willow_rootlurker',
+    'hearthmeadow_normal_11_young_drakelet',
+}
+first_region_equipment_template_count = 0
 for monster in first_region_monsters:
-    if monster['rank'] in {'normal', 'elite'}:
-        assert monster['loot_profile'] in loot_tables, (monster['monster_id'], monster['loot_profile'])
+    assert monster['loot_profile'] in loot_tables, (monster['monster_id'], monster['loot_profile'])
+    table = loot_tables[monster['loot_profile']]
+    assert table['gold']['min'] > 0 and table['gold']['max'] >= table['gold']['min'], monster['monster_id']
+    assert table['drops'], monster['monster_id']
+    equipment_drops = table.get('equipment_drops', [])
+    expected = 0
+    if monster['rank'] == 'normal' and monster['monster_id'] in targeted_normal_monsters:
+        expected = 1
+    elif monster['rank'] == 'elite':
+        expected = 2
+    elif monster['rank'] == 'boss':
+        expected = 4 if monster['monster_id']=='hearthmeadow_boss_01_mossback_the_pantry_thief' else 3
+    assert len(equipment_drops) == expected, (monster['monster_id'], equipment_drops)
+    assert all(by_id[drop['template_id']]['source']['monster_id'] == monster['monster_id'] for drop in equipment_drops), monster['monster_id']
+    first_region_equipment_template_count += len(equipment_drops)
+assert first_region_equipment_template_count == 19, first_region_equipment_template_count
+
+# Every one of the 12 supplied zones has rank-weighted target farming. Four
+# normal templates remain rare; all elites and both bosses carry the larger,
+# stronger pools. Boss chance, not raw template count, must exceed elite chance.
+zone_rank_profiles = {}
+for monster in monsters:
+    table = loot_tables[monster['loot_profile']]
+    zone_rank_profiles.setdefault((monster['zone_id'], monster['rank']), set()).add(monster['loot_profile'])
+    for drop in table.get('equipment_drops', []):
+        template = by_id[drop['template_id']]
+        source = template['source']
+        if source['type'] == 'monster_drop':
+            assert source['monster_id'] == monster['monster_id']
+        else:
+            assert source['zone_id'] == monster['zone_id'] and source['rank'] == monster['rank']
+for zone_id in {m['zone_id'] for m in monsters}:
+    counts, chances = Counter(), Counter()
+    for rank in ['normal','elite','boss']:
+        for profile in zone_rank_profiles[(zone_id, rank)]:
+            drops = loot_tables[profile].get('equipment_drops', [])
+            counts[rank] += len(drops)
+            chances[rank] += sum(drop['chance'] for drop in drops)
+    assert counts['normal'] == 4 and counts['elite'] == 8 and counts['boss'] == 7, (zone_id, counts)
+    assert chances['elite'] > chances['normal'] and chances['boss'] > chances['elite'], (zone_id, chances)
+endgame_unique = [e for e in gear if e['tier']>=19 and e['slot'] in weapons['types'] and (e['source']['type']=='zone_rank_drop' and e['source']['rank']=='boss' or e['source']['type']=='monster_drop' and '_boss_' in e['source']['monster_id'])]
+assert endgame_unique and all(e['roll_floor']>=0.94 for e in endgame_unique)
+endgame_hidden = [e for e in gear if e['source']['type']=='hidden_boss_drop' and e['tier']>=19]
+assert len(endgame_hidden) == 2 and all(e['roll_floor']>=0.93 for e in endgame_hidden)
+
+# Generated balance anchors bind monster progression to the zone's intended
+# equipment tier without rewriting the supplied monster catalog.
+combat_balance = read('combat_balance')
+assert combat_balance['schema_version'] == 1 and len(combat_balance['zones']) == 12
+previous = None
+for zone in combat_balance['zones']:
+    player, ranks = zone['reference_player'], zone['monster_ranks']
+    assert 1 <= zone['tier_min'] <= zone['tier_max'] <= T and player['equip_level'] == MILESTONES[zone['tier_max']-1]
+    assert player['weapon_base_max'] > 0 and player['armour_set_defense_max'] > 0 and 0.75 <= player['accessory_roll_floor_max'] < 1
+    assert ranks['normal']['count'] == 12 and ranks['elite']['count'] == 4 and ranks['boss']['count'] == 2
+    assert ranks['elite']['average_hp'] > ranks['normal']['average_hp'] and ranks['boss']['average_hp'] > ranks['elite']['average_hp']
+    assert ranks['elite']['average_outgoing_attack'] >= ranks['normal']['average_outgoing_attack'] and ranks['boss']['average_outgoing_attack'] >= ranks['elite']['average_outgoing_attack']
+    if previous:
+        assert zone['tier_max'] >= previous['tier_max'] and player['weapon_base_max'] >= previous['reference_player']['weapon_base_max'] and player['armour_set_defense_max'] >= previous['reference_player']['armour_set_defense_max']
+    previous = zone
 
 # Every canonical ingredient for the implemented consumable craft slice has a
 # first-region combat source. This is reachability, not a balance assertion.

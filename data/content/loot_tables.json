@@ -1,30 +1,2219 @@
 {
-  "schema_version": 1,
+  "schema_version": 3,
   "status": "proposed_unbalanced",
-  "note": "Loot table per monster loot_profile. Each defeated monster rolls every drop once: with probability `chance` it drops a uniform quantity from min to max, plus gold from min to max. Loot item values are canonical resource IDs. Active Emberwood normal and elite profiles supply the ingredients for the implemented first-region food and potion recipes; boss profiles remain intentionally unassigned until their separate reward contract is designed.",
-  "balance_version": "loot_tables_v2",
+  "note": "Generated per-monster combat rewards. Equipment is deliberate target farming: four normals per zone have 1% base template rolls, elite templates use 4-8%, and boss templates use 10-20%; accessories use half the corresponding rate. Tiers 19-20 boss weapons have a bounded 94% roll floor. Existing instances are never rerolled.",
+  "balance_version": "loot_tables_v5_all_zones_228_gear",
   "loot_tables": {
     "training_grounds_mock_loot": {
-      "gold": {"min": 1, "max": 3},
+      "gold": {
+        "min": 1,
+        "max": 3
+      },
       "drops": [
-        {"item": "hide_01", "chance": 1.0, "min": 1, "max": 1},
-        {"item": "ore_01", "chance": 0.3, "min": 1, "max": 2},
-        {"item": "gem_01", "chance": 0.05, "min": 1, "max": 1}
+        {
+          "item": "hide_01",
+          "chance": 1.0,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "ore_01",
+          "chance": 0.3,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "gem_01",
+          "chance": 0.05,
+          "min": 1,
+          "max": 1
+        }
       ]
     },
-    "emberwood_fringe_normal_loot": {
-      "gold": {"min": 2, "max": 4},
+    "hearthmeadow_mossrat_loot": {
+      "gold": {
+        "min": 2,
+        "max": 4
+      },
       "drops": [
-        {"item": "fish_01", "chance": 0.35, "min": 1, "max": 1},
-        {"item": "herb_01", "chance": 0.35, "min": 1, "max": 1}
+        {
+          "item": "fish_01",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "herb_01",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        }
       ]
     },
-    "emberwood_fringe_elite_loot": {
-      "gold": {"min": 8, "max": 12},
+    "hearthmeadow_thistle_sprite_loot": {
+      "gold": {
+        "min": 2,
+        "max": 4
+      },
       "drops": [
-        {"item": "fish_01", "chance": 0.5, "min": 1, "max": 2},
-        {"item": "herb_01", "chance": 0.65, "min": 1, "max": 2},
-        {"item": "herb_02", "chance": 0.5, "min": 1, "max": 1}
+        {
+          "item": "fish_01",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "herb_01",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        }
+      ]
+    },
+    "hearthmeadow_pantry_imp_loot": {
+      "gold": {
+        "min": 2,
+        "max": 4
+      },
+      "drops": [
+        {
+          "item": "fish_01",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "herb_01",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        }
+      ]
+    },
+    "hearthmeadow_thornback_boar_loot": {
+      "gold": {
+        "min": 2,
+        "max": 4
+      },
+      "drops": [
+        {
+          "item": "fish_01",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "herb_01",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_hearthmeadow_thornback_boar_01",
+          "chance": 0.01
+        }
+      ]
+    },
+    "hearthmeadow_copper_beetle_loot": {
+      "gold": {
+        "min": 2,
+        "max": 4
+      },
+      "drops": [
+        {
+          "item": "fish_01",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "herb_01",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_hearthmeadow_copper_beetle_01",
+          "chance": 0.01
+        }
+      ]
+    },
+    "hearthmeadow_lantern_moth_loot": {
+      "gold": {
+        "min": 2,
+        "max": 4
+      },
+      "drops": [
+        {
+          "item": "fish_01",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "herb_01",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        }
+      ]
+    },
+    "hearthmeadow_willow_rootlurker_loot": {
+      "gold": {
+        "min": 2,
+        "max": 4
+      },
+      "drops": [
+        {
+          "item": "fish_01",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "herb_01",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_hearthmeadow_willow_rootlurker_01",
+          "chance": 0.01
+        }
+      ]
+    },
+    "hearthmeadow_hollow_wisp_loot": {
+      "gold": {
+        "min": 2,
+        "max": 4
+      },
+      "drops": [
+        {
+          "item": "fish_01",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "herb_01",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        }
+      ]
+    },
+    "hearthmeadow_meadow_hare_loot": {
+      "gold": {
+        "min": 2,
+        "max": 4
+      },
+      "drops": [
+        {
+          "item": "fish_01",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "herb_01",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        }
+      ]
+    },
+    "hearthmeadow_barrow_crow_loot": {
+      "gold": {
+        "min": 2,
+        "max": 4
+      },
+      "drops": [
+        {
+          "item": "fish_01",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "herb_01",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        }
+      ]
+    },
+    "hearthmeadow_young_drakelet_loot": {
+      "gold": {
+        "min": 2,
+        "max": 4
+      },
+      "drops": [
+        {
+          "item": "fish_01",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "herb_01",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_hearthmeadow_young_drakelet_01",
+          "chance": 0.01
+        }
+      ]
+    },
+    "hearthmeadow_bramble_warden_loot": {
+      "gold": {
+        "min": 2,
+        "max": 4
+      },
+      "drops": [
+        {
+          "item": "fish_01",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "herb_01",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        }
+      ]
+    },
+    "hearthmeadow_thornroot_treant_loot": {
+      "gold": {
+        "min": 8,
+        "max": 12
+      },
+      "drops": [
+        {
+          "item": "fish_01",
+          "chance": 0.5,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "herb_01",
+          "chance": 0.65,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "herb_02",
+          "chance": 0.5,
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_hearthmeadow_thornroot_treant_01",
+          "chance": 0.04
+        },
+        {
+          "template_id": "gear_hearthmeadow_thornroot_treant_02",
+          "chance": 0.04
+        }
+      ]
+    },
+    "hearthmeadow_briarclaw_matriarch_loot": {
+      "gold": {
+        "min": 8,
+        "max": 12
+      },
+      "drops": [
+        {
+          "item": "fish_01",
+          "chance": 0.5,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "herb_01",
+          "chance": 0.65,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "herb_02",
+          "chance": 0.5,
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_hearthmeadow_briarclaw_matriarch_01",
+          "chance": 0.04
+        },
+        {
+          "template_id": "gear_hearthmeadow_briarclaw_matriarch_02",
+          "chance": 0.04
+        }
+      ]
+    },
+    "hearthmeadow_copperhorn_charger_loot": {
+      "gold": {
+        "min": 8,
+        "max": 12
+      },
+      "drops": [
+        {
+          "item": "fish_01",
+          "chance": 0.5,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "herb_01",
+          "chance": 0.65,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "herb_02",
+          "chance": 0.5,
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_hearthmeadow_copperhorn_charger_01",
+          "chance": 0.04
+        },
+        {
+          "template_id": "gear_hearthmeadow_copperhorn_charger_02",
+          "chance": 0.04
+        }
+      ]
+    },
+    "hearthmeadow_old_well_warden_loot": {
+      "gold": {
+        "min": 8,
+        "max": 12
+      },
+      "drops": [
+        {
+          "item": "fish_01",
+          "chance": 0.5,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "herb_01",
+          "chance": 0.65,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "herb_02",
+          "chance": 0.5,
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_hearthmeadow_old_well_warden_01",
+          "chance": 0.04
+        },
+        {
+          "template_id": "gear_hearthmeadow_old_well_warden_02",
+          "chance": 0.04
+        }
+      ]
+    },
+    "hearthmeadow_mossback_the_pantry_thief_loot": {
+      "gold": {
+        "min": 20,
+        "max": 30
+      },
+      "drops": [
+        {
+          "item": "fish_01",
+          "chance": 1.0,
+          "min": 2,
+          "max": 3
+        },
+        {
+          "item": "herb_01",
+          "chance": 1.0,
+          "min": 2,
+          "max": 3
+        },
+        {
+          "item": "herb_02",
+          "chance": 0.75,
+          "min": 1,
+          "max": 2
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_hearthmeadow_mossback_the_pantry_thief_01",
+          "chance": 0.1
+        },
+        {
+          "template_id": "gear_hearthmeadow_mossback_the_pantry_thief_02",
+          "chance": 0.1
+        },
+        {
+          "template_id": "gear_hearthmeadow_mossback_the_pantry_thief_03",
+          "chance": 0.05
+        },
+        {
+          "template_id": "gear_hearthmeadow_mossback_the_pantry_thief_04",
+          "chance": 0.05
+        }
+      ]
+    },
+    "hearthmeadow_bramblehorn_loot": {
+      "gold": {
+        "min": 20,
+        "max": 30
+      },
+      "drops": [
+        {
+          "item": "fish_01",
+          "chance": 1.0,
+          "min": 2,
+          "max": 3
+        },
+        {
+          "item": "herb_01",
+          "chance": 1.0,
+          "min": 2,
+          "max": 3
+        },
+        {
+          "item": "herb_02",
+          "chance": 0.75,
+          "min": 1,
+          "max": 2
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_hearthmeadow_bramblehorn_01",
+          "chance": 0.1
+        },
+        {
+          "template_id": "gear_hearthmeadow_bramblehorn_02",
+          "chance": 0.05
+        },
+        {
+          "template_id": "gear_hearthmeadow_bramblehorn_03",
+          "chance": 0.05
+        }
+      ]
+    },
+    "ironroot_quarry_normal_loot": {
+      "gold": {
+        "min": 4,
+        "max": 8
+      },
+      "drops": [
+        {
+          "item": "hide_02",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "ore_02",
+          "chance": 0.3,
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_ironroot_quarry_normal_01_01",
+          "chance": 0.01
+        },
+        {
+          "template_id": "gear_ironroot_quarry_normal_02_01",
+          "chance": 0.01
+        },
+        {
+          "template_id": "gear_ironroot_quarry_normal_03_01",
+          "chance": 0.01
+        },
+        {
+          "template_id": "gear_ironroot_quarry_normal_04_01",
+          "chance": 0.01
+        }
+      ]
+    },
+    "ironroot_quarry_elite_loot": {
+      "gold": {
+        "min": 12,
+        "max": 20
+      },
+      "drops": [
+        {
+          "item": "hide_02",
+          "chance": 0.65,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "ore_02",
+          "chance": 0.55,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "gem_02",
+          "chance": 0.25,
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_ironroot_quarry_elite_01_01",
+          "chance": 0.042
+        },
+        {
+          "template_id": "gear_ironroot_quarry_elite_01_02",
+          "chance": 0.042
+        },
+        {
+          "template_id": "gear_ironroot_quarry_elite_02_01",
+          "chance": 0.042
+        },
+        {
+          "template_id": "gear_ironroot_quarry_elite_02_02",
+          "chance": 0.042
+        },
+        {
+          "template_id": "gear_ironroot_quarry_elite_03_01",
+          "chance": 0.042
+        },
+        {
+          "template_id": "gear_ironroot_quarry_elite_03_02",
+          "chance": 0.042
+        },
+        {
+          "template_id": "gear_ironroot_quarry_elite_04_01",
+          "chance": 0.042
+        },
+        {
+          "template_id": "gear_ironroot_quarry_elite_04_02",
+          "chance": 0.042
+        }
+      ]
+    },
+    "ironroot_quarry_boss_loot": {
+      "gold": {
+        "min": 30,
+        "max": 50
+      },
+      "drops": [
+        {
+          "item": "hide_02",
+          "chance": 0.65,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "ore_02",
+          "chance": 0.55,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "gem_02",
+          "chance": 0.75,
+          "min": 1,
+          "max": 2
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_ironroot_quarry_boss_01_01",
+          "chance": 0.10500000000000001
+        },
+        {
+          "template_id": "gear_ironroot_quarry_boss_01_02",
+          "chance": 0.10500000000000001
+        },
+        {
+          "template_id": "gear_ironroot_quarry_boss_01_03",
+          "chance": 0.052500000000000005
+        },
+        {
+          "template_id": "gear_ironroot_quarry_boss_01_04",
+          "chance": 0.052500000000000005
+        },
+        {
+          "template_id": "gear_ironroot_quarry_boss_02_01",
+          "chance": 0.10500000000000001
+        },
+        {
+          "template_id": "gear_ironroot_quarry_boss_02_02",
+          "chance": 0.10500000000000001
+        },
+        {
+          "template_id": "gear_ironroot_quarry_boss_02_03",
+          "chance": 0.052500000000000005
+        }
+      ]
+    },
+    "tideglass_coast_normal_loot": {
+      "gold": {
+        "min": 6,
+        "max": 12
+      },
+      "drops": [
+        {
+          "item": "hide_03",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "ore_03",
+          "chance": 0.3,
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_tideglass_coast_normal_01_01",
+          "chance": 0.01
+        },
+        {
+          "template_id": "gear_tideglass_coast_normal_02_01",
+          "chance": 0.01
+        },
+        {
+          "template_id": "gear_tideglass_coast_normal_03_01",
+          "chance": 0.01
+        },
+        {
+          "template_id": "gear_tideglass_coast_normal_04_01",
+          "chance": 0.01
+        }
+      ]
+    },
+    "tideglass_coast_elite_loot": {
+      "gold": {
+        "min": 24,
+        "max": 40
+      },
+      "drops": [
+        {
+          "item": "hide_04",
+          "chance": 0.65,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "ore_04",
+          "chance": 0.55,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "gem_04",
+          "chance": 0.25,
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_tideglass_coast_elite_01_01",
+          "chance": 0.046
+        },
+        {
+          "template_id": "gear_tideglass_coast_elite_01_02",
+          "chance": 0.046
+        },
+        {
+          "template_id": "gear_tideglass_coast_elite_02_01",
+          "chance": 0.046
+        },
+        {
+          "template_id": "gear_tideglass_coast_elite_02_02",
+          "chance": 0.046
+        },
+        {
+          "template_id": "gear_tideglass_coast_elite_03_01",
+          "chance": 0.046
+        },
+        {
+          "template_id": "gear_tideglass_coast_elite_03_02",
+          "chance": 0.046
+        },
+        {
+          "template_id": "gear_tideglass_coast_elite_04_01",
+          "chance": 0.046
+        },
+        {
+          "template_id": "gear_tideglass_coast_elite_04_02",
+          "chance": 0.046
+        }
+      ]
+    },
+    "tideglass_coast_boss_loot": {
+      "gold": {
+        "min": 60,
+        "max": 100
+      },
+      "drops": [
+        {
+          "item": "hide_04",
+          "chance": 0.65,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "ore_04",
+          "chance": 0.55,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "gem_04",
+          "chance": 0.75,
+          "min": 1,
+          "max": 2
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_tideglass_coast_boss_01_01",
+          "chance": 0.115
+        },
+        {
+          "template_id": "gear_tideglass_coast_boss_01_02",
+          "chance": 0.115
+        },
+        {
+          "template_id": "gear_tideglass_coast_boss_01_03",
+          "chance": 0.0575
+        },
+        {
+          "template_id": "gear_tideglass_coast_boss_01_04",
+          "chance": 0.0575
+        },
+        {
+          "template_id": "gear_tideglass_coast_boss_02_01",
+          "chance": 0.115
+        },
+        {
+          "template_id": "gear_tideglass_coast_boss_02_02",
+          "chance": 0.115
+        },
+        {
+          "template_id": "gear_tideglass_coast_boss_02_03",
+          "chance": 0.0575
+        }
+      ]
+    },
+    "thornwatch_marsh_normal_loot": {
+      "gold": {
+        "min": 10,
+        "max": 20
+      },
+      "drops": [
+        {
+          "item": "hide_05",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "ore_05",
+          "chance": 0.3,
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_thornwatch_marsh_normal_01_01",
+          "chance": 0.01
+        },
+        {
+          "template_id": "gear_thornwatch_marsh_normal_02_01",
+          "chance": 0.01
+        },
+        {
+          "template_id": "gear_thornwatch_marsh_normal_03_01",
+          "chance": 0.01
+        },
+        {
+          "template_id": "gear_thornwatch_marsh_normal_04_01",
+          "chance": 0.01
+        }
+      ]
+    },
+    "thornwatch_marsh_elite_loot": {
+      "gold": {
+        "min": 36,
+        "max": 60
+      },
+      "drops": [
+        {
+          "item": "hide_06",
+          "chance": 0.65,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "ore_06",
+          "chance": 0.55,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "gem_06",
+          "chance": 0.25,
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_thornwatch_marsh_elite_01_01",
+          "chance": 0.05
+        },
+        {
+          "template_id": "gear_thornwatch_marsh_elite_01_02",
+          "chance": 0.05
+        },
+        {
+          "template_id": "gear_thornwatch_marsh_elite_02_01",
+          "chance": 0.05
+        },
+        {
+          "template_id": "gear_thornwatch_marsh_elite_02_02",
+          "chance": 0.05
+        },
+        {
+          "template_id": "gear_thornwatch_marsh_elite_03_01",
+          "chance": 0.05
+        },
+        {
+          "template_id": "gear_thornwatch_marsh_elite_03_02",
+          "chance": 0.05
+        },
+        {
+          "template_id": "gear_thornwatch_marsh_elite_04_01",
+          "chance": 0.05
+        },
+        {
+          "template_id": "gear_thornwatch_marsh_elite_04_02",
+          "chance": 0.05
+        }
+      ]
+    },
+    "thornwatch_marsh_boss_loot": {
+      "gold": {
+        "min": 90,
+        "max": 150
+      },
+      "drops": [
+        {
+          "item": "hide_06",
+          "chance": 0.65,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "ore_06",
+          "chance": 0.55,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "gem_06",
+          "chance": 0.75,
+          "min": 1,
+          "max": 2
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_thornwatch_marsh_boss_01_01",
+          "chance": 0.125
+        },
+        {
+          "template_id": "gear_thornwatch_marsh_boss_01_02",
+          "chance": 0.125
+        },
+        {
+          "template_id": "gear_thornwatch_marsh_boss_01_03",
+          "chance": 0.0625
+        },
+        {
+          "template_id": "gear_thornwatch_marsh_boss_01_04",
+          "chance": 0.0625
+        },
+        {
+          "template_id": "gear_thornwatch_marsh_boss_02_01",
+          "chance": 0.125
+        },
+        {
+          "template_id": "gear_thornwatch_marsh_boss_02_02",
+          "chance": 0.125
+        },
+        {
+          "template_id": "gear_thornwatch_marsh_boss_02_03",
+          "chance": 0.0625
+        }
+      ]
+    },
+    "sunken_archive_normal_loot": {
+      "gold": {
+        "min": 14,
+        "max": 28
+      },
+      "drops": [
+        {
+          "item": "hide_07",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "ore_07",
+          "chance": 0.3,
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_sunken_archive_normal_01_01",
+          "chance": 0.01
+        },
+        {
+          "template_id": "gear_sunken_archive_normal_02_01",
+          "chance": 0.01
+        },
+        {
+          "template_id": "gear_sunken_archive_normal_03_01",
+          "chance": 0.01
+        },
+        {
+          "template_id": "gear_sunken_archive_normal_04_01",
+          "chance": 0.01
+        }
+      ]
+    },
+    "sunken_archive_elite_loot": {
+      "gold": {
+        "min": 48,
+        "max": 80
+      },
+      "drops": [
+        {
+          "item": "hide_08",
+          "chance": 0.65,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "ore_08",
+          "chance": 0.55,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "gem_08",
+          "chance": 0.25,
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_sunken_archive_elite_01_01",
+          "chance": 0.054
+        },
+        {
+          "template_id": "gear_sunken_archive_elite_01_02",
+          "chance": 0.054
+        },
+        {
+          "template_id": "gear_sunken_archive_elite_02_01",
+          "chance": 0.054
+        },
+        {
+          "template_id": "gear_sunken_archive_elite_02_02",
+          "chance": 0.054
+        },
+        {
+          "template_id": "gear_sunken_archive_elite_03_01",
+          "chance": 0.054
+        },
+        {
+          "template_id": "gear_sunken_archive_elite_03_02",
+          "chance": 0.054
+        },
+        {
+          "template_id": "gear_sunken_archive_elite_04_01",
+          "chance": 0.054
+        },
+        {
+          "template_id": "gear_sunken_archive_elite_04_02",
+          "chance": 0.054
+        }
+      ]
+    },
+    "sunken_archive_boss_loot": {
+      "gold": {
+        "min": 120,
+        "max": 200
+      },
+      "drops": [
+        {
+          "item": "hide_08",
+          "chance": 0.65,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "ore_08",
+          "chance": 0.55,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "gem_08",
+          "chance": 0.75,
+          "min": 1,
+          "max": 2
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_sunken_archive_boss_01_01",
+          "chance": 0.135
+        },
+        {
+          "template_id": "gear_sunken_archive_boss_01_02",
+          "chance": 0.135
+        },
+        {
+          "template_id": "gear_sunken_archive_boss_01_03",
+          "chance": 0.0675
+        },
+        {
+          "template_id": "gear_sunken_archive_boss_01_04",
+          "chance": 0.0675
+        },
+        {
+          "template_id": "gear_sunken_archive_boss_02_01",
+          "chance": 0.135
+        },
+        {
+          "template_id": "gear_sunken_archive_boss_02_02",
+          "chance": 0.135
+        },
+        {
+          "template_id": "gear_sunken_archive_boss_02_03",
+          "chance": 0.0675
+        }
+      ]
+    },
+    "stormpeak_range_normal_loot": {
+      "gold": {
+        "min": 18,
+        "max": 36
+      },
+      "drops": [
+        {
+          "item": "hide_09",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "ore_09",
+          "chance": 0.3,
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_stormpeak_range_normal_01_01",
+          "chance": 0.01
+        },
+        {
+          "template_id": "gear_stormpeak_range_normal_02_01",
+          "chance": 0.01
+        },
+        {
+          "template_id": "gear_stormpeak_range_normal_03_01",
+          "chance": 0.01
+        },
+        {
+          "template_id": "gear_stormpeak_range_normal_04_01",
+          "chance": 0.01
+        }
+      ]
+    },
+    "stormpeak_range_elite_loot": {
+      "gold": {
+        "min": 60,
+        "max": 100
+      },
+      "drops": [
+        {
+          "item": "hide_10",
+          "chance": 0.65,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "ore_10",
+          "chance": 0.55,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "gem_10",
+          "chance": 0.25,
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_stormpeak_range_elite_01_01",
+          "chance": 0.058
+        },
+        {
+          "template_id": "gear_stormpeak_range_elite_01_02",
+          "chance": 0.058
+        },
+        {
+          "template_id": "gear_stormpeak_range_elite_02_01",
+          "chance": 0.058
+        },
+        {
+          "template_id": "gear_stormpeak_range_elite_02_02",
+          "chance": 0.058
+        },
+        {
+          "template_id": "gear_stormpeak_range_elite_03_01",
+          "chance": 0.058
+        },
+        {
+          "template_id": "gear_stormpeak_range_elite_03_02",
+          "chance": 0.058
+        },
+        {
+          "template_id": "gear_stormpeak_range_elite_04_01",
+          "chance": 0.058
+        },
+        {
+          "template_id": "gear_stormpeak_range_elite_04_02",
+          "chance": 0.058
+        }
+      ]
+    },
+    "stormpeak_range_boss_loot": {
+      "gold": {
+        "min": 150,
+        "max": 250
+      },
+      "drops": [
+        {
+          "item": "hide_10",
+          "chance": 0.65,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "ore_10",
+          "chance": 0.55,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "gem_10",
+          "chance": 0.75,
+          "min": 1,
+          "max": 2
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_stormpeak_range_boss_01_01",
+          "chance": 0.14500000000000002
+        },
+        {
+          "template_id": "gear_stormpeak_range_boss_01_02",
+          "chance": 0.14500000000000002
+        },
+        {
+          "template_id": "gear_stormpeak_range_boss_01_03",
+          "chance": 0.07250000000000001
+        },
+        {
+          "template_id": "gear_stormpeak_range_boss_01_04",
+          "chance": 0.07250000000000001
+        },
+        {
+          "template_id": "gear_stormpeak_range_boss_02_01",
+          "chance": 0.14500000000000002
+        },
+        {
+          "template_id": "gear_stormpeak_range_boss_02_02",
+          "chance": 0.14500000000000002
+        },
+        {
+          "template_id": "gear_stormpeak_range_boss_02_03",
+          "chance": 0.07250000000000001
+        }
+      ]
+    },
+    "obsidian_foundry_normal_loot": {
+      "gold": {
+        "min": 22,
+        "max": 44
+      },
+      "drops": [
+        {
+          "item": "hide_11",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "ore_11",
+          "chance": 0.3,
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_obsidian_foundry_normal_01_01",
+          "chance": 0.01
+        },
+        {
+          "template_id": "gear_obsidian_foundry_normal_02_01",
+          "chance": 0.01
+        },
+        {
+          "template_id": "gear_obsidian_foundry_normal_03_01",
+          "chance": 0.01
+        },
+        {
+          "template_id": "gear_obsidian_foundry_normal_04_01",
+          "chance": 0.01
+        }
+      ]
+    },
+    "obsidian_foundry_elite_loot": {
+      "gold": {
+        "min": 72,
+        "max": 120
+      },
+      "drops": [
+        {
+          "item": "hide_12",
+          "chance": 0.65,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "ore_12",
+          "chance": 0.55,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "gem_12",
+          "chance": 0.25,
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_obsidian_foundry_elite_01_01",
+          "chance": 0.062
+        },
+        {
+          "template_id": "gear_obsidian_foundry_elite_01_02",
+          "chance": 0.062
+        },
+        {
+          "template_id": "gear_obsidian_foundry_elite_02_01",
+          "chance": 0.062
+        },
+        {
+          "template_id": "gear_obsidian_foundry_elite_02_02",
+          "chance": 0.062
+        },
+        {
+          "template_id": "gear_obsidian_foundry_elite_03_01",
+          "chance": 0.062
+        },
+        {
+          "template_id": "gear_obsidian_foundry_elite_03_02",
+          "chance": 0.062
+        },
+        {
+          "template_id": "gear_obsidian_foundry_elite_04_01",
+          "chance": 0.062
+        },
+        {
+          "template_id": "gear_obsidian_foundry_elite_04_02",
+          "chance": 0.062
+        }
+      ]
+    },
+    "obsidian_foundry_boss_loot": {
+      "gold": {
+        "min": 180,
+        "max": 300
+      },
+      "drops": [
+        {
+          "item": "hide_12",
+          "chance": 0.65,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "ore_12",
+          "chance": 0.55,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "gem_12",
+          "chance": 0.75,
+          "min": 1,
+          "max": 2
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_obsidian_foundry_boss_01_01",
+          "chance": 0.155
+        },
+        {
+          "template_id": "gear_obsidian_foundry_boss_01_02",
+          "chance": 0.155
+        },
+        {
+          "template_id": "gear_obsidian_foundry_boss_01_03",
+          "chance": 0.0775
+        },
+        {
+          "template_id": "gear_obsidian_foundry_boss_01_04",
+          "chance": 0.0775
+        },
+        {
+          "template_id": "gear_obsidian_foundry_boss_02_01",
+          "chance": 0.155
+        },
+        {
+          "template_id": "gear_obsidian_foundry_boss_02_02",
+          "chance": 0.155
+        },
+        {
+          "template_id": "gear_obsidian_foundry_boss_02_03",
+          "chance": 0.0775
+        }
+      ]
+    },
+    "moonveil_necropolis_normal_loot": {
+      "gold": {
+        "min": 26,
+        "max": 52
+      },
+      "drops": [
+        {
+          "item": "hide_13",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "ore_13",
+          "chance": 0.3,
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_moonveil_necropolis_normal_01_01",
+          "chance": 0.01
+        },
+        {
+          "template_id": "gear_moonveil_necropolis_normal_02_01",
+          "chance": 0.01
+        },
+        {
+          "template_id": "gear_moonveil_necropolis_normal_03_01",
+          "chance": 0.01
+        },
+        {
+          "template_id": "gear_moonveil_necropolis_normal_04_01",
+          "chance": 0.01
+        }
+      ]
+    },
+    "moonveil_necropolis_elite_loot": {
+      "gold": {
+        "min": 84,
+        "max": 140
+      },
+      "drops": [
+        {
+          "item": "hide_14",
+          "chance": 0.65,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "ore_14",
+          "chance": 0.55,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "gem_14",
+          "chance": 0.25,
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_moonveil_necropolis_elite_01_01",
+          "chance": 0.066
+        },
+        {
+          "template_id": "gear_moonveil_necropolis_elite_01_02",
+          "chance": 0.066
+        },
+        {
+          "template_id": "gear_moonveil_necropolis_elite_02_01",
+          "chance": 0.066
+        },
+        {
+          "template_id": "gear_moonveil_necropolis_elite_02_02",
+          "chance": 0.066
+        },
+        {
+          "template_id": "gear_moonveil_necropolis_elite_03_01",
+          "chance": 0.066
+        },
+        {
+          "template_id": "gear_moonveil_necropolis_elite_03_02",
+          "chance": 0.066
+        },
+        {
+          "template_id": "gear_moonveil_necropolis_elite_04_01",
+          "chance": 0.066
+        },
+        {
+          "template_id": "gear_moonveil_necropolis_elite_04_02",
+          "chance": 0.066
+        }
+      ]
+    },
+    "moonveil_necropolis_boss_loot": {
+      "gold": {
+        "min": 210,
+        "max": 350
+      },
+      "drops": [
+        {
+          "item": "hide_14",
+          "chance": 0.65,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "ore_14",
+          "chance": 0.55,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "gem_14",
+          "chance": 0.75,
+          "min": 1,
+          "max": 2
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_moonveil_necropolis_boss_01_01",
+          "chance": 0.165
+        },
+        {
+          "template_id": "gear_moonveil_necropolis_boss_01_02",
+          "chance": 0.165
+        },
+        {
+          "template_id": "gear_moonveil_necropolis_boss_01_03",
+          "chance": 0.0825
+        },
+        {
+          "template_id": "gear_moonveil_necropolis_boss_01_04",
+          "chance": 0.0825
+        },
+        {
+          "template_id": "gear_moonveil_necropolis_boss_02_01",
+          "chance": 0.165
+        },
+        {
+          "template_id": "gear_moonveil_necropolis_boss_02_02",
+          "chance": 0.165
+        },
+        {
+          "template_id": "gear_moonveil_necropolis_boss_02_03",
+          "chance": 0.0825
+        }
+      ]
+    },
+    "verdant_expanse_normal_loot": {
+      "gold": {
+        "min": 30,
+        "max": 60
+      },
+      "drops": [
+        {
+          "item": "hide_15",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "ore_15",
+          "chance": 0.3,
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_verdant_expanse_normal_01_01",
+          "chance": 0.01
+        },
+        {
+          "template_id": "gear_verdant_expanse_normal_02_01",
+          "chance": 0.01
+        },
+        {
+          "template_id": "gear_verdant_expanse_normal_03_01",
+          "chance": 0.01
+        },
+        {
+          "template_id": "gear_verdant_expanse_normal_04_01",
+          "chance": 0.01
+        }
+      ]
+    },
+    "verdant_expanse_elite_loot": {
+      "gold": {
+        "min": 96,
+        "max": 160
+      },
+      "drops": [
+        {
+          "item": "hide_16",
+          "chance": 0.65,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "ore_16",
+          "chance": 0.55,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "gem_16",
+          "chance": 0.25,
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_verdant_expanse_elite_01_01",
+          "chance": 0.07
+        },
+        {
+          "template_id": "gear_verdant_expanse_elite_01_02",
+          "chance": 0.07
+        },
+        {
+          "template_id": "gear_verdant_expanse_elite_02_01",
+          "chance": 0.07
+        },
+        {
+          "template_id": "gear_verdant_expanse_elite_02_02",
+          "chance": 0.07
+        },
+        {
+          "template_id": "gear_verdant_expanse_elite_03_01",
+          "chance": 0.07
+        },
+        {
+          "template_id": "gear_verdant_expanse_elite_03_02",
+          "chance": 0.07
+        },
+        {
+          "template_id": "gear_verdant_expanse_elite_04_01",
+          "chance": 0.07
+        },
+        {
+          "template_id": "gear_verdant_expanse_elite_04_02",
+          "chance": 0.07
+        }
+      ]
+    },
+    "verdant_expanse_boss_loot": {
+      "gold": {
+        "min": 240,
+        "max": 400
+      },
+      "drops": [
+        {
+          "item": "hide_16",
+          "chance": 0.65,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "ore_16",
+          "chance": 0.55,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "gem_16",
+          "chance": 0.75,
+          "min": 1,
+          "max": 2
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_verdant_expanse_boss_01_01",
+          "chance": 0.175
+        },
+        {
+          "template_id": "gear_verdant_expanse_boss_01_02",
+          "chance": 0.175
+        },
+        {
+          "template_id": "gear_verdant_expanse_boss_01_03",
+          "chance": 0.0875
+        },
+        {
+          "template_id": "gear_verdant_expanse_boss_01_04",
+          "chance": 0.0875
+        },
+        {
+          "template_id": "gear_verdant_expanse_boss_02_01",
+          "chance": 0.175
+        },
+        {
+          "template_id": "gear_verdant_expanse_boss_02_02",
+          "chance": 0.175
+        },
+        {
+          "template_id": "gear_verdant_expanse_boss_02_03",
+          "chance": 0.0875
+        }
+      ]
+    },
+    "crystal_rift_normal_loot": {
+      "gold": {
+        "min": 34,
+        "max": 68
+      },
+      "drops": [
+        {
+          "item": "hide_17",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "ore_17",
+          "chance": 0.3,
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_crystal_rift_normal_01_01",
+          "chance": 0.01
+        },
+        {
+          "template_id": "gear_crystal_rift_normal_02_01",
+          "chance": 0.01
+        },
+        {
+          "template_id": "gear_crystal_rift_normal_03_01",
+          "chance": 0.01
+        },
+        {
+          "template_id": "gear_crystal_rift_normal_04_01",
+          "chance": 0.01
+        }
+      ]
+    },
+    "crystal_rift_elite_loot": {
+      "gold": {
+        "min": 108,
+        "max": 180
+      },
+      "drops": [
+        {
+          "item": "hide_18",
+          "chance": 0.65,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "ore_18",
+          "chance": 0.55,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "gem_18",
+          "chance": 0.25,
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_crystal_rift_elite_01_01",
+          "chance": 0.07400000000000001
+        },
+        {
+          "template_id": "gear_crystal_rift_elite_01_02",
+          "chance": 0.07400000000000001
+        },
+        {
+          "template_id": "gear_crystal_rift_elite_02_01",
+          "chance": 0.07400000000000001
+        },
+        {
+          "template_id": "gear_crystal_rift_elite_02_02",
+          "chance": 0.07400000000000001
+        },
+        {
+          "template_id": "gear_crystal_rift_elite_03_01",
+          "chance": 0.07400000000000001
+        },
+        {
+          "template_id": "gear_crystal_rift_elite_03_02",
+          "chance": 0.07400000000000001
+        },
+        {
+          "template_id": "gear_crystal_rift_elite_04_01",
+          "chance": 0.07400000000000001
+        },
+        {
+          "template_id": "gear_crystal_rift_elite_04_02",
+          "chance": 0.07400000000000001
+        }
+      ]
+    },
+    "crystal_rift_boss_loot": {
+      "gold": {
+        "min": 270,
+        "max": 450
+      },
+      "drops": [
+        {
+          "item": "hide_18",
+          "chance": 0.65,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "ore_18",
+          "chance": 0.55,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "gem_18",
+          "chance": 0.75,
+          "min": 1,
+          "max": 2
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_crystal_rift_boss_01_01",
+          "chance": 0.185
+        },
+        {
+          "template_id": "gear_crystal_rift_boss_01_02",
+          "chance": 0.185
+        },
+        {
+          "template_id": "gear_crystal_rift_boss_01_03",
+          "chance": 0.0925
+        },
+        {
+          "template_id": "gear_crystal_rift_boss_01_04",
+          "chance": 0.0925
+        },
+        {
+          "template_id": "gear_crystal_rift_boss_02_01",
+          "chance": 0.185
+        },
+        {
+          "template_id": "gear_crystal_rift_boss_02_02",
+          "chance": 0.185
+        },
+        {
+          "template_id": "gear_crystal_rift_boss_02_03",
+          "chance": 0.0925
+        }
+      ]
+    },
+    "voidborne_citadel_normal_loot": {
+      "gold": {
+        "min": 38,
+        "max": 76
+      },
+      "drops": [
+        {
+          "item": "hide_19",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "ore_19",
+          "chance": 0.3,
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_voidborne_citadel_normal_01_01",
+          "chance": 0.01
+        },
+        {
+          "template_id": "gear_voidborne_citadel_normal_02_01",
+          "chance": 0.01
+        },
+        {
+          "template_id": "gear_voidborne_citadel_normal_03_01",
+          "chance": 0.01
+        },
+        {
+          "template_id": "gear_voidborne_citadel_normal_04_01",
+          "chance": 0.01
+        }
+      ]
+    },
+    "voidborne_citadel_elite_loot": {
+      "gold": {
+        "min": 114,
+        "max": 190
+      },
+      "drops": [
+        {
+          "item": "hide_19",
+          "chance": 0.65,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "ore_19",
+          "chance": 0.55,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "gem_19",
+          "chance": 0.25,
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_voidborne_citadel_elite_01_01",
+          "chance": 0.07600000000000001
+        },
+        {
+          "template_id": "gear_voidborne_citadel_elite_01_02",
+          "chance": 0.07600000000000001
+        },
+        {
+          "template_id": "gear_voidborne_citadel_elite_02_01",
+          "chance": 0.07600000000000001
+        },
+        {
+          "template_id": "gear_voidborne_citadel_elite_02_02",
+          "chance": 0.07600000000000001
+        },
+        {
+          "template_id": "gear_voidborne_citadel_elite_03_01",
+          "chance": 0.07600000000000001
+        },
+        {
+          "template_id": "gear_voidborne_citadel_elite_03_02",
+          "chance": 0.07600000000000001
+        },
+        {
+          "template_id": "gear_voidborne_citadel_elite_04_01",
+          "chance": 0.07600000000000001
+        },
+        {
+          "template_id": "gear_voidborne_citadel_elite_04_02",
+          "chance": 0.07600000000000001
+        }
+      ]
+    },
+    "voidborne_citadel_boss_loot": {
+      "gold": {
+        "min": 285,
+        "max": 475
+      },
+      "drops": [
+        {
+          "item": "hide_19",
+          "chance": 0.65,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "ore_19",
+          "chance": 0.55,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "gem_19",
+          "chance": 0.75,
+          "min": 1,
+          "max": 2
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_voidborne_citadel_boss_01_01",
+          "chance": 0.19
+        },
+        {
+          "template_id": "gear_voidborne_citadel_boss_01_02",
+          "chance": 0.19
+        },
+        {
+          "template_id": "gear_voidborne_citadel_boss_01_03",
+          "chance": 0.095
+        },
+        {
+          "template_id": "gear_voidborne_citadel_boss_01_04",
+          "chance": 0.095
+        },
+        {
+          "template_id": "gear_voidborne_citadel_boss_02_01",
+          "chance": 0.19
+        },
+        {
+          "template_id": "gear_voidborne_citadel_boss_02_02",
+          "chance": 0.19
+        },
+        {
+          "template_id": "gear_voidborne_citadel_boss_02_03",
+          "chance": 0.095
+        }
+      ]
+    },
+    "astral_wastes_normal_loot": {
+      "gold": {
+        "min": 38,
+        "max": 76
+      },
+      "drops": [
+        {
+          "item": "hide_19",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "ore_19",
+          "chance": 0.3,
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_astral_wastes_normal_01_01",
+          "chance": 0.01
+        },
+        {
+          "template_id": "gear_astral_wastes_normal_02_01",
+          "chance": 0.01
+        },
+        {
+          "template_id": "gear_astral_wastes_normal_03_01",
+          "chance": 0.01
+        },
+        {
+          "template_id": "gear_astral_wastes_normal_04_01",
+          "chance": 0.01
+        }
+      ]
+    },
+    "astral_wastes_elite_loot": {
+      "gold": {
+        "min": 120,
+        "max": 200
+      },
+      "drops": [
+        {
+          "item": "hide_20",
+          "chance": 0.65,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "ore_20",
+          "chance": 0.55,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "gem_20",
+          "chance": 0.25,
+          "min": 1,
+          "max": 1
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_astral_wastes_elite_01_01",
+          "chance": 0.078
+        },
+        {
+          "template_id": "gear_astral_wastes_elite_01_02",
+          "chance": 0.078
+        },
+        {
+          "template_id": "gear_astral_wastes_elite_02_01",
+          "chance": 0.078
+        },
+        {
+          "template_id": "gear_astral_wastes_elite_02_02",
+          "chance": 0.078
+        },
+        {
+          "template_id": "gear_astral_wastes_elite_03_01",
+          "chance": 0.078
+        },
+        {
+          "template_id": "gear_astral_wastes_elite_03_02",
+          "chance": 0.078
+        },
+        {
+          "template_id": "gear_astral_wastes_elite_04_01",
+          "chance": 0.078
+        },
+        {
+          "template_id": "gear_astral_wastes_elite_04_02",
+          "chance": 0.078
+        }
+      ]
+    },
+    "astral_wastes_boss_loot": {
+      "gold": {
+        "min": 300,
+        "max": 500
+      },
+      "drops": [
+        {
+          "item": "hide_20",
+          "chance": 0.65,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "ore_20",
+          "chance": 0.55,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "gem_20",
+          "chance": 0.75,
+          "min": 1,
+          "max": 2
+        }
+      ],
+      "equipment_drops": [
+        {
+          "template_id": "gear_astral_wastes_boss_01_01",
+          "chance": 0.195
+        },
+        {
+          "template_id": "gear_astral_wastes_boss_01_02",
+          "chance": 0.195
+        },
+        {
+          "template_id": "gear_astral_wastes_boss_01_03",
+          "chance": 0.0975
+        },
+        {
+          "template_id": "gear_astral_wastes_boss_01_04",
+          "chance": 0.0975
+        },
+        {
+          "template_id": "gear_astral_wastes_boss_02_01",
+          "chance": 0.195
+        },
+        {
+          "template_id": "gear_astral_wastes_boss_02_02",
+          "chance": 0.195
+        },
+        {
+          "template_id": "gear_astral_wastes_boss_02_03",
+          "chance": 0.0975
+        }
       ]
     }
   }

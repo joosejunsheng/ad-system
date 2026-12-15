@@ -4,9 +4,9 @@
 
 ## Naming convention
 
-- **Normals:** short, obvious names because players see them repeatedly in an 8-hour Farm: `Boar`, `Imp`, `Mole`, `Crab`, `Bat`, `Golem`.
-- **Elites:** more distinct names because they are special encounters: `Smoldering Treant`, `Forge Warden`, `Eclipse Arbiter`.
-- **Bosses:** oppressive, memorable names with `The` treatment: `The Ashen Tyrant`, `The Quarry King`, `The Astral Devourer`.
+- **Normals:** short, obvious names because players see them repeatedly in an 8-hour Farm: `Mossrat`, `Thornback Boar`, `Mole`, `Crab`, `Bat`, `Golem`.
+- **Elites:** more distinct names because they are special encounters: `Thornroot Treant`, `Forge Warden`, `Eclipse Arbiter`.
+- **Bosses:** oppressive, memorable names with `The` treatment: `Mossback the Pantry Thief`, `The Quarry King`, `The Astral Devourer`.
 
 ## Reading a monster row
 
@@ -27,9 +27,9 @@ PartyOutgoingDamage = BaseOutgoingDamage × (1 + 0.06 × (n - 1))
 
 This makes group runs faster but not mandatory. The server applies the same scaling for every party; it never adds hidden mechanics for larger groups. Normal monsters are solo-only.
 
-## 1. Emberwood Fringe
+## 1. Hearthmeadow
 
-**Theme:** burned woodland  |  **Mitigation K:** 250  |  **Roster:** 12 normal, 4 elite, 2 boss
+**Theme:** meadow, pantry burrows and old wells  |  **Mitigation K:** 250  |  **Roster:** 12 normal, 4 elite, 2 boss
 
 | Rank | Monster | Family | Tags | HP | P.ATK | M.ATK | DEF | MR | ACC | EVA | Crit Res | AS | XP | Solo / Co-op | Skills |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|---|

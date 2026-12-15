@@ -21,17 +21,19 @@ Generated economy tables are proposed and editable. Every individual skill has 9
 
 | Content | Count | Catalogue |
 |---|---|---|
-| Craftable equipment | 220 | [Equipment](tables/equipment.md) |
+| Craftable equipment | 280 | [Equipment](tables/equipment.md) |
 | Hidden boss weapons | 20 | [Equipment](tables/equipment.md) |
+| Monster-exclusive target-farming gear | 228 | [Equipment](tables/equipment.md) |
 | Weapon stat-line tiers | 20 | [Weapon stat lines](tables/weapon_stats.md) |
-| Armour and amulet stat-line tiers | 20 | [Armour and amulet stat lines](tables/armour_stats.md) |
-| All recipes | 360 | [Recipes](tables/recipes.md) |
+| Armour and accessory stat-line tiers | 20 | [Armour and amulet stat lines](tables/armour_stats.md) |
+| Combat balance anchors | 12 | [Combat balance](tables/combat_balance.md) |
+| All recipes | 420 | [Recipes](tables/recipes.md) |
 | Training actions | 40 | [Training](tables/training.md) |
 | Starweaving constellations | 22 | [Constellations](tables/constellations.md) |
 | Legacy proposed world bosses | 20 | [Legacy bosses](tables/bosses.md) |
 | Legacy daily boss spawns | 36 | [Legacy schedule](tables/boss_schedule.md) |
 | Final catalog monsters | 216 | [Encounter catalogue](encounters/README.md) |
-| Active first-region loot profiles | 2 | [Encounter catalogue](encounters/README.md#active-first-region-loot) |
+| Combat loot profiles | 51 | [Encounter catalogue](encounters/README.md#generated-combat-loot-and-active-first-region-scope) |
 | Final World Bosses | 4 | [World Boss system](encounters/WORLD_BOSS_SYSTEM.md) |
 
 ## Per-skill milestones

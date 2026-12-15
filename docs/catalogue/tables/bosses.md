@@ -6,21 +6,21 @@ Superseded 20-boss proposal retained for history. The final supplied encounter c
 |---|---|---|---|---|---|
 | boss_01 | Mossback the Pantry Thief | 1 | Hearthmeadow | Pantry Keyblade | 0 |
 | boss_02 | Bramblehorn | 3 | Hearthmeadow | Briar Oath | 0 |
-| boss_03 | The Orchard Howler | 6 | Briarwood Hills | Howl Between Leaves | 2 |
-| boss_04 | Warden of the Old Well | 9 | Briarwood Hills | Wellkeeper’s Promise | 2 |
-| boss_05 | Reedcrown Stag | 12 | Reedwater Marsh | Antler of Returning | 11 |
-| boss_06 | Mother of the Mire | 16 | Reedwater Marsh | Miremother’s Mercy | 2 |
-| boss_07 | The Bellless Bear | 20 | Cinderfall Pass | Silent Bell | 2 |
-| boss_08 | Cinderjaw | 24 | Cinderfall Pass | Ashen Testament | 11 |
-| boss_09 | Keeper of the Drowned Gate | 28 | Azure Basin | Drowned Horizon | 2 |
-| boss_10 | Ironhide Regent | 32 | Azure Basin | Regent’s Last Word | 2 |
-| boss_11 | The Amber Widow | 37 | Amberfen | Amber Farewell | 11 |
-| boss_12 | The Laughing Hex | 42 | Amberfen | The Unkind Joke | 2 |
-| boss_13 | The Moonbound Hunter | 47 | Moonlit Coast | Hunter’s Lost Moon | 2 |
-| boss_14 | Lion of the Empty Sun | 52 | Moonlit Coast | Sunless Crownblade | 11 |
-| boss_15 | The Mouth Between | 58 | Hollow Between | Hunger Beyond | 2 |
-| boss_16 | The Fallen Constellation | 64 | Hollow Between | Constellation’s Fall | 2 |
-| boss_17 | Varkhoss the Ancient | 71 | Dragonspire | Varkhoss’s Regret | 11 |
-| boss_18 | The Unanswered Prayer | 78 | Dragonspire | Prayer Without a God | 2 |
-| boss_19 | The Aether Coil | 86 | Worldroot Crown | Coil of Becoming | 2 |
+| boss_03 | The Orchard Howler | 6 | Briarwood Hills | Howl Between Leaves | 4 |
+| boss_04 | Warden of the Old Well | 9 | Briarwood Hills | Wellkeeper’s Promise | 4 |
+| boss_05 | Reedcrown Stag | 12 | Reedwater Marsh | Antler of Returning | 14 |
+| boss_06 | Mother of the Mire | 16 | Reedwater Marsh | Miremother’s Mercy | 4 |
+| boss_07 | The Bellless Bear | 20 | Cinderfall Pass | Silent Bell | 4 |
+| boss_08 | Cinderjaw | 24 | Cinderfall Pass | Ashen Testament | 14 |
+| boss_09 | Keeper of the Drowned Gate | 28 | Azure Basin | Drowned Horizon | 4 |
+| boss_10 | Ironhide Regent | 32 | Azure Basin | Regent’s Last Word | 4 |
+| boss_11 | The Amber Widow | 37 | Amberfen | Amber Farewell | 14 |
+| boss_12 | The Laughing Hex | 42 | Amberfen | The Unkind Joke | 4 |
+| boss_13 | The Moonbound Hunter | 47 | Moonlit Coast | Hunter’s Lost Moon | 4 |
+| boss_14 | Lion of the Empty Sun | 52 | Moonlit Coast | Sunless Crownblade | 14 |
+| boss_15 | The Mouth Between | 58 | Hollow Between | Hunger Beyond | 4 |
+| boss_16 | The Fallen Constellation | 64 | Hollow Between | Constellation’s Fall | 4 |
+| boss_17 | Varkhoss the Ancient | 71 | Dragonspire | Varkhoss’s Regret | 14 |
+| boss_18 | The Unanswered Prayer | 78 | Dragonspire | Prayer Without a God | 4 |
+| boss_19 | The Aether Coil | 86 | Worldroot Crown | Coil of Becoming | 4 |
 | boss_20 | Guardian of the First Root | 95 | Worldroot Crown | Root of All Roads | 0 |

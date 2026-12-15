@@ -1,0 +1,355 @@
+{
+  "schema_version": 1,
+  "status": "proposed_balance_validation",
+  "note": "Generated against the canonical tiered weapon and armour base ranges. It is a validation anchor, not a player-facing power-score gate or a promise that the full catalogue is active.",
+  "zones": [
+    {
+      "order": 1,
+      "zone_id": "hearthmeadow",
+      "tier_min": 1,
+      "tier_max": 1,
+      "reference_player": {
+        "equip_level": 1,
+        "weapon_base_max": 8,
+        "armour_set_defense_max": 35,
+        "accessory_roll_floor_max": 0.88
+      },
+      "monster_ranks": {
+        "normal": {
+          "count": 12,
+          "average_hp": 862,
+          "average_outgoing_attack": 59.0
+        },
+        "elite": {
+          "count": 4,
+          "average_hp": 4755,
+          "average_outgoing_attack": 67.0
+        },
+        "boss": {
+          "count": 2,
+          "average_hp": 14015,
+          "average_outgoing_attack": 71.0
+        }
+      }
+    },
+    {
+      "order": 2,
+      "zone_id": "ironroot_quarry",
+      "tier_min": 2,
+      "tier_max": 2,
+      "reference_player": {
+        "equip_level": 3,
+        "weapon_base_max": 9,
+        "armour_set_defense_max": 46,
+        "accessory_roll_floor_max": 0.88
+      },
+      "monster_ranks": {
+        "normal": {
+          "count": 12,
+          "average_hp": 2008,
+          "average_outgoing_attack": 116.8
+        },
+        "elite": {
+          "count": 4,
+          "average_hp": 11100,
+          "average_outgoing_attack": 132.5
+        },
+        "boss": {
+          "count": 2,
+          "average_hp": 32659,
+          "average_outgoing_attack": 139.5
+        }
+      }
+    },
+    {
+      "order": 3,
+      "zone_id": "tideglass_coast",
+      "tier_min": 3,
+      "tier_max": 4,
+      "reference_player": {
+        "equip_level": 9,
+        "weapon_base_max": 13,
+        "armour_set_defense_max": 81,
+        "accessory_roll_floor_max": 0.88
+      },
+      "monster_ranks": {
+        "normal": {
+          "count": 12,
+          "average_hp": 4738,
+          "average_outgoing_attack": 235.8
+        },
+        "elite": {
+          "count": 4,
+          "average_hp": 26599,
+          "average_outgoing_attack": 267.5
+        },
+        "boss": {
+          "count": 2,
+          "average_hp": 78260,
+          "average_outgoing_attack": 298.5
+        }
+      }
+    },
+    {
+      "order": 4,
+      "zone_id": "thornwatch_marsh",
+      "tier_min": 5,
+      "tier_max": 6,
+      "reference_player": {
+        "equip_level": 16,
+        "weapon_base_max": 19,
+        "armour_set_defense_max": 129,
+        "accessory_roll_floor_max": 0.88
+      },
+      "monster_ranks": {
+        "normal": {
+          "count": 12,
+          "average_hp": 8504,
+          "average_outgoing_attack": 375.2
+        },
+        "elite": {
+          "count": 4,
+          "average_hp": 47782,
+          "average_outgoing_attack": 429.0
+        },
+        "boss": {
+          "count": 2,
+          "average_hp": 140582,
+          "average_outgoing_attack": 453.0
+        }
+      }
+    },
+    {
+      "order": 5,
+      "zone_id": "sunken_archive",
+      "tier_min": 7,
+      "tier_max": 8,
+      "reference_player": {
+        "equip_level": 24,
+        "weapon_base_max": 26,
+        "armour_set_defense_max": 199,
+        "accessory_roll_floor_max": 0.88
+      },
+      "monster_ranks": {
+        "normal": {
+          "count": 12,
+          "average_hp": 15362,
+          "average_outgoing_attack": 601.2
+        },
+        "elite": {
+          "count": 4,
+          "average_hp": 86310,
+          "average_outgoing_attack": 690.8
+        },
+        "boss": {
+          "count": 2,
+          "average_hp": 253941,
+          "average_outgoing_attack": 771.5
+        }
+      }
+    },
+    {
+      "order": 6,
+      "zone_id": "stormpeak_range",
+      "tier_min": 9,
+      "tier_max": 10,
+      "reference_player": {
+        "equip_level": 32,
+        "weapon_base_max": 37,
+        "armour_set_defense_max": 284,
+        "accessory_roll_floor_max": 0.88
+      },
+      "monster_ranks": {
+        "normal": {
+          "count": 12,
+          "average_hp": 23956,
+          "average_outgoing_attack": 859.8
+        },
+        "elite": {
+          "count": 4,
+          "average_hp": 134598,
+          "average_outgoing_attack": 987.8
+        },
+        "boss": {
+          "count": 2,
+          "average_hp": 396014,
+          "average_outgoing_attack": 1043.5
+        }
+      }
+    },
+    {
+      "order": 7,
+      "zone_id": "obsidian_foundry",
+      "tier_min": 11,
+      "tier_max": 12,
+      "reference_player": {
+        "equip_level": 42,
+        "weapon_base_max": 52,
+        "armour_set_defense_max": 411,
+        "accessory_roll_floor_max": 0.88
+      },
+      "monster_ranks": {
+        "normal": {
+          "count": 12,
+          "average_hp": 39084,
+          "average_outgoing_attack": 1275.4
+        },
+        "elite": {
+          "count": 4,
+          "average_hp": 219593,
+          "average_outgoing_attack": 1465.2
+        },
+        "boss": {
+          "count": 2,
+          "average_hp": 646085,
+          "average_outgoing_attack": 1636.5
+        }
+      }
+    },
+    {
+      "order": 8,
+      "zone_id": "moonveil_necropolis",
+      "tier_min": 13,
+      "tier_max": 14,
+      "reference_player": {
+        "equip_level": 52,
+        "weapon_base_max": 72,
+        "armour_set_defense_max": 588,
+        "accessory_roll_floor_max": 0.88
+      },
+      "monster_ranks": {
+        "normal": {
+          "count": 12,
+          "average_hp": 61441,
+          "average_outgoing_attack": 1836.1
+        },
+        "elite": {
+          "count": 4,
+          "average_hp": 345206,
+          "average_outgoing_attack": 2109.5
+        },
+        "boss": {
+          "count": 2,
+          "average_hp": 1015663,
+          "average_outgoing_attack": 2355.5
+        }
+      }
+    },
+    {
+      "order": 9,
+      "zone_id": "verdant_expanse",
+      "tier_min": 15,
+      "tier_max": 16,
+      "reference_player": {
+        "equip_level": 64,
+        "weapon_base_max": 102,
+        "armour_set_defense_max": 839,
+        "accessory_roll_floor_max": 0.88
+      },
+      "monster_ranks": {
+        "normal": {
+          "count": 12,
+          "average_hp": 98022,
+          "average_outgoing_attack": 2674.9
+        },
+        "elite": {
+          "count": 4,
+          "average_hp": 550739,
+          "average_outgoing_attack": 3073.0
+        },
+        "boss": {
+          "count": 2,
+          "average_hp": 1620382,
+          "average_outgoing_attack": 3247.0
+        }
+      }
+    },
+    {
+      "order": 10,
+      "zone_id": "crystal_rift",
+      "tier_min": 17,
+      "tier_max": 18,
+      "reference_player": {
+        "equip_level": 78,
+        "weapon_base_max": 143,
+        "armour_set_defense_max": 1195,
+        "accessory_roll_floor_max": 0.88
+      },
+      "monster_ranks": {
+        "normal": {
+          "count": 12,
+          "average_hp": 154093,
+          "average_outgoing_attack": 3851.1
+        },
+        "elite": {
+          "count": 4,
+          "average_hp": 865777,
+          "average_outgoing_attack": 4424.2
+        },
+        "boss": {
+          "count": 2,
+          "average_hp": 2547284,
+          "average_outgoing_attack": 4941.0
+        }
+      }
+    },
+    {
+      "order": 11,
+      "zone_id": "voidborne_citadel",
+      "tier_min": 19,
+      "tier_max": 19,
+      "reference_player": {
+        "equip_level": 86,
+        "weapon_base_max": 169,
+        "armour_set_defense_max": 1427,
+        "accessory_roll_floor_max": 0.94
+      },
+      "monster_ranks": {
+        "normal": {
+          "count": 12,
+          "average_hp": 243317,
+          "average_outgoing_attack": 5564.4
+        },
+        "elite": {
+          "count": 4,
+          "average_hp": 1367080,
+          "average_outgoing_attack": 6392.5
+        },
+        "boss": {
+          "count": 2,
+          "average_hp": 4022215,
+          "average_outgoing_attack": 7138.5
+        }
+      }
+    },
+    {
+      "order": 12,
+      "zone_id": "astral_wastes",
+      "tier_min": 19,
+      "tier_max": 20,
+      "reference_player": {
+        "equip_level": 95,
+        "weapon_base_max": 200,
+        "armour_set_defense_max": 1704,
+        "accessory_roll_floor_max": 0.94
+      },
+      "monster_ranks": {
+        "normal": {
+          "count": 12,
+          "average_hp": 386466,
+          "average_outgoing_attack": 8077.6
+        },
+        "elite": {
+          "count": 4,
+          "average_hp": 2171370,
+          "average_outgoing_attack": 9280.0
+        },
+        "boss": {
+          "count": 2,
+          "average_hp": 6388592,
+          "average_outgoing_attack": 10363.0
+        }
+      }
+    }
+  ]
+}

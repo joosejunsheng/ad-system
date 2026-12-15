@@ -3,10 +3,10 @@
   "monster_count": 216,
   "monsters": [
     {
-      "monster_id": "emberwood_fringe_normal_01_boar",
-      "name": "Boar",
-      "zone_id": "emberwood_fringe",
-      "zone_name": "Emberwood Fringe",
+      "monster_id": "hearthmeadow_normal_01_mossrat",
+      "name": "Mossrat",
+      "zone_id": "hearthmeadow",
+      "zone_name": "Hearthmeadow",
       "zone_k": 250,
       "rank": "normal",
       "family": "beast",
@@ -40,14 +40,14 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "emberwood_fringe_normal_loot",
+      "loot_profile": "hearthmeadow_mossrat_loot",
       "balance_version": "monster_catalog_v2"
     },
     {
-      "monster_id": "emberwood_fringe_normal_02_sprite",
-      "name": "Sprite",
-      "zone_id": "emberwood_fringe",
-      "zone_name": "Emberwood Fringe",
+      "monster_id": "hearthmeadow_normal_02_thistle_sprite",
+      "name": "Thistle Sprite",
+      "zone_id": "hearthmeadow",
+      "zone_name": "Hearthmeadow",
       "zone_k": 250,
       "rank": "normal",
       "family": "elemental",
@@ -90,14 +90,14 @@
           "effect": "self_evasion_+10%_for_5s_total_cap_65%"
         }
       ],
-      "loot_profile": "emberwood_fringe_normal_loot",
+      "loot_profile": "hearthmeadow_thistle_sprite_loot",
       "balance_version": "monster_catalog_v2"
     },
     {
-      "monster_id": "emberwood_fringe_normal_03_imp",
-      "name": "Imp",
-      "zone_id": "emberwood_fringe",
-      "zone_name": "Emberwood Fringe",
+      "monster_id": "hearthmeadow_normal_03_pantry_imp",
+      "name": "Pantry Imp",
+      "zone_id": "hearthmeadow",
+      "zone_name": "Hearthmeadow",
       "zone_k": 250,
       "rank": "normal",
       "family": "demon",
@@ -140,14 +140,14 @@
           "effect": "self_magic_resistance_+15%_for_6s_nonstacking"
         }
       ],
-      "loot_profile": "emberwood_fringe_normal_loot",
+      "loot_profile": "hearthmeadow_pantry_imp_loot",
       "balance_version": "monster_catalog_v2"
     },
     {
-      "monster_id": "emberwood_fringe_normal_04_wolf",
-      "name": "Wolf",
-      "zone_id": "emberwood_fringe",
-      "zone_name": "Emberwood Fringe",
+      "monster_id": "hearthmeadow_normal_04_thornback_boar",
+      "name": "Thornback Boar",
+      "zone_id": "hearthmeadow",
+      "zone_name": "Hearthmeadow",
       "zone_k": 250,
       "rank": "normal",
       "family": "beast",
@@ -190,14 +190,14 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "emberwood_fringe_normal_loot",
+      "loot_profile": "hearthmeadow_thornback_boar_loot",
       "balance_version": "monster_catalog_v2"
     },
     {
-      "monster_id": "emberwood_fringe_normal_05_beetle",
-      "name": "Beetle",
-      "zone_id": "emberwood_fringe",
-      "zone_name": "Emberwood Fringe",
+      "monster_id": "hearthmeadow_normal_05_copper_beetle",
+      "name": "Copper Beetle",
+      "zone_id": "hearthmeadow",
+      "zone_name": "Hearthmeadow",
       "zone_k": 250,
       "rank": "normal",
       "family": "insect",
@@ -231,14 +231,14 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "emberwood_fringe_normal_loot",
+      "loot_profile": "hearthmeadow_copper_beetle_loot",
       "balance_version": "monster_catalog_v2"
     },
     {
-      "monster_id": "emberwood_fringe_normal_06_moth",
-      "name": "Moth",
-      "zone_id": "emberwood_fringe",
-      "zone_name": "Emberwood Fringe",
+      "monster_id": "hearthmeadow_normal_06_lantern_moth",
+      "name": "Lantern Moth",
+      "zone_id": "hearthmeadow",
+      "zone_name": "Hearthmeadow",
       "zone_k": 250,
       "rank": "normal",
       "family": "insect",
@@ -281,14 +281,14 @@
           "effect": "self_evasion_+10%_for_5s_total_cap_65%"
         }
       ],
-      "loot_profile": "emberwood_fringe_normal_loot",
+      "loot_profile": "hearthmeadow_lantern_moth_loot",
       "balance_version": "monster_catalog_v2"
     },
     {
-      "monster_id": "emberwood_fringe_normal_07_rootlurker",
-      "name": "Rootlurker",
-      "zone_id": "emberwood_fringe",
-      "zone_name": "Emberwood Fringe",
+      "monster_id": "hearthmeadow_normal_07_willow_rootlurker",
+      "name": "Willow Rootlurker",
+      "zone_id": "hearthmeadow",
+      "zone_name": "Hearthmeadow",
       "zone_k": 250,
       "rank": "normal",
       "family": "plant",
@@ -331,14 +331,14 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "emberwood_fringe_normal_loot",
+      "loot_profile": "hearthmeadow_willow_rootlurker_loot",
       "balance_version": "monster_catalog_v2"
     },
     {
-      "monster_id": "emberwood_fringe_normal_08_toad",
-      "name": "Toad",
-      "zone_id": "emberwood_fringe",
-      "zone_name": "Emberwood Fringe",
+      "monster_id": "hearthmeadow_normal_08_hollow_wisp",
+      "name": "Hollow Wisp",
+      "zone_id": "hearthmeadow",
+      "zone_name": "Hearthmeadow",
       "zone_k": 250,
       "rank": "normal",
       "family": "beast",
@@ -381,14 +381,14 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "emberwood_fringe_normal_loot",
+      "loot_profile": "hearthmeadow_hollow_wisp_loot",
       "balance_version": "monster_catalog_v2"
     },
     {
-      "monster_id": "emberwood_fringe_normal_09_hare",
-      "name": "Hare",
-      "zone_id": "emberwood_fringe",
-      "zone_name": "Emberwood Fringe",
+      "monster_id": "hearthmeadow_normal_09_meadow_hare",
+      "name": "Meadow Hare",
+      "zone_id": "hearthmeadow",
+      "zone_name": "Hearthmeadow",
       "zone_k": 250,
       "rank": "normal",
       "family": "beast",
@@ -431,14 +431,14 @@
           "effect": "self_evasion_+10%_for_5s_total_cap_65%"
         }
       ],
-      "loot_profile": "emberwood_fringe_normal_loot",
+      "loot_profile": "hearthmeadow_meadow_hare_loot",
       "balance_version": "monster_catalog_v2"
     },
     {
-      "monster_id": "emberwood_fringe_normal_10_crow",
-      "name": "Crow",
-      "zone_id": "emberwood_fringe",
-      "zone_name": "Emberwood Fringe",
+      "monster_id": "hearthmeadow_normal_10_barrow_crow",
+      "name": "Barrow Crow",
+      "zone_id": "hearthmeadow",
+      "zone_name": "Hearthmeadow",
       "zone_k": 250,
       "rank": "normal",
       "family": "beast",
@@ -481,14 +481,14 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "emberwood_fringe_normal_loot",
+      "loot_profile": "hearthmeadow_barrow_crow_loot",
       "balance_version": "monster_catalog_v2"
     },
     {
-      "monster_id": "emberwood_fringe_normal_11_drakelet",
-      "name": "Drakelet",
-      "zone_id": "emberwood_fringe",
-      "zone_name": "Emberwood Fringe",
+      "monster_id": "hearthmeadow_normal_11_young_drakelet",
+      "name": "Young Drakelet",
+      "zone_id": "hearthmeadow",
+      "zone_name": "Hearthmeadow",
       "zone_k": 250,
       "rank": "normal",
       "family": "dragonkin",
@@ -531,14 +531,14 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "emberwood_fringe_normal_loot",
+      "loot_profile": "hearthmeadow_young_drakelet_loot",
       "balance_version": "monster_catalog_v2"
     },
     {
-      "monster_id": "emberwood_fringe_normal_12_snail",
-      "name": "Snail",
-      "zone_id": "emberwood_fringe",
-      "zone_name": "Emberwood Fringe",
+      "monster_id": "hearthmeadow_normal_12_bramble_warden",
+      "name": "Bramble Warden",
+      "zone_id": "hearthmeadow",
+      "zone_name": "Hearthmeadow",
       "zone_k": 250,
       "rank": "normal",
       "family": "beast",
@@ -581,14 +581,14 @@
           "effect": "shield_6%_max_hp_8s_replaces_not_stacks"
         }
       ],
-      "loot_profile": "emberwood_fringe_normal_loot",
+      "loot_profile": "hearthmeadow_bramble_warden_loot",
       "balance_version": "monster_catalog_v2"
     },
     {
-      "monster_id": "emberwood_fringe_elite_01_smoldering_treant",
-      "name": "Smoldering Treant",
-      "zone_id": "emberwood_fringe",
-      "zone_name": "Emberwood Fringe",
+      "monster_id": "hearthmeadow_elite_01_thornroot_treant",
+      "name": "Thornroot Treant",
+      "zone_id": "hearthmeadow",
+      "zone_name": "Hearthmeadow",
       "zone_k": 250,
       "rank": "elite",
       "family": "plant",
@@ -641,14 +641,14 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "emberwood_fringe_elite_loot",
+      "loot_profile": "hearthmeadow_thornroot_treant_loot",
       "balance_version": "monster_catalog_v2"
     },
     {
-      "monster_id": "emberwood_fringe_elite_02_ashclaw_matriarch",
-      "name": "Ashclaw Matriarch",
-      "zone_id": "emberwood_fringe",
-      "zone_name": "Emberwood Fringe",
+      "monster_id": "hearthmeadow_elite_02_briarclaw_matriarch",
+      "name": "Briarclaw Matriarch",
+      "zone_id": "hearthmeadow",
+      "zone_name": "Hearthmeadow",
       "zone_k": 250,
       "rank": "elite",
       "family": "beast",
@@ -701,14 +701,14 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "emberwood_fringe_elite_loot",
+      "loot_profile": "hearthmeadow_briarclaw_matriarch_loot",
       "balance_version": "monster_catalog_v2"
     },
     {
-      "monster_id": "emberwood_fringe_elite_03_cinderhorn_charger",
-      "name": "Cinderhorn Charger",
-      "zone_id": "emberwood_fringe",
-      "zone_name": "Emberwood Fringe",
+      "monster_id": "hearthmeadow_elite_03_copperhorn_charger",
+      "name": "Copperhorn Charger",
+      "zone_id": "hearthmeadow",
+      "zone_name": "Hearthmeadow",
       "zone_k": 250,
       "rank": "elite",
       "family": "beast",
@@ -761,14 +761,14 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "emberwood_fringe_elite_loot",
+      "loot_profile": "hearthmeadow_copperhorn_charger_loot",
       "balance_version": "monster_catalog_v2"
     },
     {
-      "monster_id": "emberwood_fringe_elite_04_burning_grove_warden",
-      "name": "Burning Grove Warden",
-      "zone_id": "emberwood_fringe",
-      "zone_name": "Emberwood Fringe",
+      "monster_id": "hearthmeadow_elite_04_old_well_warden",
+      "name": "Old Well Warden",
+      "zone_id": "hearthmeadow",
+      "zone_name": "Hearthmeadow",
       "zone_k": 250,
       "rank": "elite",
       "family": "elemental",
@@ -821,14 +821,14 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "emberwood_fringe_elite_loot",
+      "loot_profile": "hearthmeadow_old_well_warden_loot",
       "balance_version": "monster_catalog_v2"
     },
     {
-      "monster_id": "emberwood_fringe_boss_01_the_ashen_tyrant",
-      "name": "The Ashen Tyrant",
-      "zone_id": "emberwood_fringe",
-      "zone_name": "Emberwood Fringe",
+      "monster_id": "hearthmeadow_boss_01_mossback_the_pantry_thief",
+      "name": "Mossback the Pantry Thief",
+      "zone_id": "hearthmeadow",
+      "zone_name": "Hearthmeadow",
       "zone_k": 250,
       "rank": "boss",
       "family": "beast",
@@ -890,14 +890,14 @@
           "effect": "below_35%_hp_outgoing_damage_+12%_nonstacking"
         }
       ],
-      "loot_profile": "emberwood_fringe_boss_loot",
+      "loot_profile": "hearthmeadow_mossback_the_pantry_thief_loot",
       "balance_version": "monster_catalog_v2"
     },
     {
-      "monster_id": "emberwood_fringe_boss_02_the_rootbreaker",
-      "name": "The Rootbreaker",
-      "zone_id": "emberwood_fringe",
-      "zone_name": "Emberwood Fringe",
+      "monster_id": "hearthmeadow_boss_02_bramblehorn",
+      "name": "Bramblehorn",
+      "zone_id": "hearthmeadow",
+      "zone_name": "Hearthmeadow",
       "zone_k": 250,
       "rank": "boss",
       "family": "plant",
@@ -959,7 +959,7 @@
           "effect": "below_35%_hp_outgoing_damage_+12%_nonstacking"
         }
       ],
-      "loot_profile": "emberwood_fringe_boss_loot",
+      "loot_profile": "hearthmeadow_bramblehorn_loot",
       "balance_version": "monster_catalog_v2"
     },
     {

@@ -40,7 +40,7 @@
         2,
         3
       ],
-      "map_location": "Ashen Crater, Emberwood Fringe",
+      "map_location": "Ashen Crater, Hearthmeadow",
       "caches": {
         "world_core_cache": "Ashen Core Cache",
         "war_cache": "Ashen War Cache",
@@ -211,13 +211,13 @@
     }
   },
   "design_model": "single public-map event with one fixed shared World HP bar; no personal scaling, World Integrity, or Assault Power",
-  "unlock_rule": "Clear either Emberwood boss to enter World Boss maps.",
+  "unlock_rule": "Clear either Hearthmeadow boss to enter World Boss maps.",
   "world_hp_rule": "The selected tier has one fixed shared World HP bar for the entire realm. Rally Shield damage does not reduce World HP. Main-raid damage reduces World HP directly.",
   "contribution_rule": "Main-raid contribution is actual server-verified damage to World HP. It determines ranks #1\u2013#50.",
   "no_personal_scaling": true,
   "personal_band_scaling_rule": null,
   "map_locations": {
-    "world_ashen_tyrant": "Ashen Crater, Emberwood Fringe",
+    "world_ashen_tyrant": "Ashen Crater, Hearthmeadow",
     "world_grave_sovereign": "Kingsgrave Plaza, Moonveil Necropolis",
     "world_abyssal_maw": "Drowned Gate, Tideglass Coast",
     "world_worldbreaker": "Siege Basin, Obsidian Foundry"

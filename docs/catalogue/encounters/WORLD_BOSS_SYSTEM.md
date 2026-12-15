@@ -65,7 +65,7 @@ The highest HP events pay the best rewards. Tiers are not just larger models: ea
 
 | World Boss | Eligible tiers | Map |
 |---|---|---|
-| **The Ashen Tyrant** | I–III | Ashen Crater, Emberwood Fringe |
+| **The Ashen Tyrant** | I–III | Ashen Crater, Hearthmeadow |
 | **The Grave Sovereign** | II–IV | Kingsgrave Plaza, Moonveil Necropolis |
 | **The Abyssal Maw** | III–V | Drowned Gate, Tideglass Coast |
 | **The Worldbreaker** | IV–V | Siege Basin, Obsidian Foundry |
@@ -83,12 +83,12 @@ A World Boss appears physically on its named map. Everyone goes to that map; no 
 
 | World Boss | Map | Combat identity |
 |---|---|---|
-| The Ashen Tyrant | Ashen Crater, Emberwood Fringe | Mixed damage, magic-heavy pressure |
+| The Ashen Tyrant | Ashen Crater, Hearthmeadow | Mixed damage, magic-heavy pressure |
 | The Grave Sovereign | Kingsgrave Plaza, Moonveil Necropolis | Physical pressure and controlled anti-crit |
 | The Abyssal Maw | Drowned Gate, Tideglass Coast | High MR, magic pressure |
 | The Worldbreaker | Siege Basin, Obsidian Foundry | High Defense, physical pressure |
 
-World Boss maps unlock after clearing **The Ashen Tyrant** or **The Rootbreaker** in Emberwood. This prevents a brand-new character with no combat loadout from being pushed into a public raid, but keeps the event broadly accessible.
+World Boss maps unlock after clearing **Mossback the Pantry Thief** or **Bramblehorn** in Hearthmeadow. This prevents a brand-new character with no combat loadout from being pushed into a public raid, but keeps the event broadly accessible.
 
 Normal Farms never auto-transfer a character to a World Boss. The player must explicitly leave a Farm or start from town, travel to the map, and press **Join World Raid**.
 

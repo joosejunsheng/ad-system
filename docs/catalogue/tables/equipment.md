@@ -1,246 +1,534 @@
 # Equipment and weapons
 
-Proposed templates. Weapons (sword, axe, dagger, bow, staff and the hidden boss weapons) roll several stat lines from weapon_stats.json; their initial range is the base attack line, see [Weapon stat lines](weapon_stats.md). Armour and amulets roll stat lines from armour_stats.json; their initial range is the base line (Flat Defense, or Flat Max HP for amulets), see [Armour and amulet stat lines](armour_stats.md). Gear uses combat-level equip requirements.
+Proposed templates. Every template has a stable equipment code and disclosed base range. Weapons (sword, axe, dagger, bow, staff and hidden boss weapons) roll several stat lines from weapon_stats.json; armour, amulets, rings and earrings use armour_stats.json. Monster target-farming gear is uncraftable: four selected normals, every elite and both bosses in each zone carry templates. Higher floors, not undisclosed line-count exceptions, make elite/boss and tier-19/20 unique gear stronger. Gear uses combat-level equip requirements.
 
-| ID | Name | Combat level | Stat | Initial range | Absolute cap | Attempts | Trade policy | Source |
-|---|---|---|---|---|---|---|---|---|
-| gear_sword_01 | Copper Sword | 1 | attack | 6–8 | 8 | 3 | free | recipe_gear_sword_01 |
-| gear_axe_01 | Copper Axe | 1 | attack | 7–9 | 9 | 3 | free | recipe_gear_axe_01 |
-| gear_dagger_01 | Copper Dagger | 1 | attack | 5–7 | 7 | 3 | free | recipe_gear_dagger_01 |
-| gear_bow_01 | Willow Bow | 1 | attack | 6–8 | 8 | 3 | free | recipe_gear_bow_01 |
-| gear_staff_01 | Willow Staff | 1 | magic | 6–8 | 8 | 3 | free | recipe_gear_staff_01 |
-| gear_shield_01 | Copper Shield | 1 | defence | 7–9 | 9 | 3 | free | recipe_gear_shield_01 |
-| gear_helm_01 | Copper Helm | 1 | defence | 4–5 | 5 | 3 | free | recipe_gear_helm_01 |
-| gear_chest_01 | Copper Chest | 1 | defence | 8–10 | 10 | 3 | free | recipe_gear_chest_01 |
-| gear_legs_01 | Copper Legs | 1 | defence | 5–7 | 7 | 3 | free | recipe_gear_legs_01 |
-| gear_boots_01 | Copper Boots | 1 | defence | 4–5 | 5 | 3 | free | recipe_gear_boots_01 |
-| gear_amulet_01 | Quartz Amulet | 1 | max_hp | 22–30 | 30 | 3 | free | recipe_gear_amulet_01 |
-| hidden_01 | Pantry Keyblade | 1 | attack | 6–8 | 8 | 4 | seal_eligible_bound | boss_01 |
-| gear_sword_02 | Tin Sword | 3 | attack | 7–9 | 9 | 3 | free | recipe_gear_sword_02 |
-| gear_axe_02 | Tin Axe | 3 | attack | 8–11 | 11 | 3 | free | recipe_gear_axe_02 |
-| gear_dagger_02 | Tin Dagger | 3 | attack | 6–8 | 8 | 3 | free | recipe_gear_dagger_02 |
-| gear_bow_02 | Birch Bow | 3 | attack | 7–9 | 9 | 3 | free | recipe_gear_bow_02 |
-| gear_staff_02 | Birch Staff | 3 | magic | 7–9 | 9 | 3 | free | recipe_gear_staff_02 |
-| gear_shield_02 | Tin Shield | 3 | defence | 9–12 | 12 | 3 | free | recipe_gear_shield_02 |
-| gear_helm_02 | Tin Helm | 3 | defence | 4–6 | 6 | 3 | free | recipe_gear_helm_02 |
-| gear_chest_02 | Tin Chest | 3 | defence | 10–13 | 13 | 3 | free | recipe_gear_chest_02 |
-| gear_legs_02 | Tin Legs | 3 | defence | 7–9 | 9 | 3 | free | recipe_gear_legs_02 |
-| gear_boots_02 | Tin Boots | 3 | defence | 4–6 | 6 | 3 | free | recipe_gear_boots_02 |
-| gear_amulet_02 | Agate Amulet | 3 | max_hp | 26–35 | 35 | 3 | free | recipe_gear_amulet_02 |
-| hidden_02 | Briar Oath | 3 | attack | 8–11 | 11 | 4 | seal_eligible_bound | boss_02 |
-| gear_sword_03 | Iron Sword | 6 | attack | 8–11 | 11 | 3 | free | recipe_gear_sword_03 |
-| gear_axe_03 | Iron Axe | 6 | attack | 10–13 | 13 | 3 | free | recipe_gear_axe_03 |
-| gear_dagger_03 | Iron Dagger | 6 | attack | 8–10 | 10 | 3 | free | recipe_gear_dagger_03 |
-| gear_bow_03 | Pine Bow | 6 | attack | 8–11 | 11 | 3 | free | recipe_gear_bow_03 |
-| gear_staff_03 | Pine Staff | 6 | magic | 8–11 | 11 | 3 | free | recipe_gear_staff_03 |
-| gear_shield_03 | Iron Shield | 6 | defence | 12–16 | 16 | 3 | free | recipe_gear_shield_03 |
-| gear_helm_03 | Iron Helm | 6 | defence | 6–8 | 8 | 3 | free | recipe_gear_helm_03 |
-| gear_chest_03 | Iron Chest | 6 | defence | 14–18 | 18 | 3 | free | recipe_gear_chest_03 |
-| gear_legs_03 | Iron Legs | 6 | defence | 9–12 | 12 | 3 | free | recipe_gear_legs_03 |
-| gear_boots_03 | Iron Boots | 6 | defence | 6–8 | 8 | 3 | free | recipe_gear_boots_03 |
-| gear_amulet_03 | Jasper Amulet | 6 | max_hp | 31–41 | 41 | 3 | free | recipe_gear_amulet_03 |
-| hidden_03 | Howl Between Leaves | 6 | attack | 8–10 | 10 | 4 | seal_eligible_bound | boss_03 |
-| gear_sword_04 | Coalstone Sword | 9 | attack | 10–13 | 13 | 3 | free | recipe_gear_sword_04 |
-| gear_axe_04 | Coalstone Axe | 9 | attack | 11–15 | 15 | 3 | free | recipe_gear_axe_04 |
-| gear_dagger_04 | Coalstone Dagger | 9 | attack | 8–11 | 11 | 3 | free | recipe_gear_dagger_04 |
-| gear_bow_04 | Oak Bow | 9 | attack | 10–13 | 13 | 3 | free | recipe_gear_bow_04 |
-| gear_staff_04 | Oak Staff | 9 | magic | 10–13 | 13 | 3 | free | recipe_gear_staff_04 |
-| gear_shield_04 | Coalstone Shield | 9 | defence | 16–21 | 21 | 3 | free | recipe_gear_shield_04 |
-| gear_helm_04 | Coalstone Helm | 9 | defence | 8–10 | 10 | 3 | free | recipe_gear_helm_04 |
-| gear_chest_04 | Coalstone Chest | 9 | defence | 17–23 | 23 | 3 | free | recipe_gear_chest_04 |
-| gear_legs_04 | Coalstone Legs | 9 | defence | 12–16 | 16 | 3 | free | recipe_gear_legs_04 |
-| gear_boots_04 | Coalstone Boots | 9 | defence | 8–10 | 10 | 3 | free | recipe_gear_boots_04 |
-| gear_amulet_04 | Carnelian Amulet | 9 | max_hp | 36–48 | 48 | 3 | free | recipe_gear_amulet_04 |
-| hidden_04 | Wellkeeper’s Promise | 9 | attack | 10–13 | 13 | 4 | seal_eligible_bound | boss_04 |
-| gear_sword_05 | Silver Sword | 12 | attack | 12–16 | 16 | 3 | free | recipe_gear_sword_05 |
-| gear_axe_05 | Silver Axe | 12 | attack | 14–18 | 18 | 3 | free | recipe_gear_axe_05 |
-| gear_dagger_05 | Silver Dagger | 12 | attack | 10–13 | 13 | 3 | free | recipe_gear_dagger_05 |
-| gear_bow_05 | Maple Bow | 12 | attack | 12–16 | 16 | 3 | free | recipe_gear_bow_05 |
-| gear_staff_05 | Maple Staff | 12 | magic | 12–16 | 16 | 3 | free | recipe_gear_staff_05 |
-| gear_shield_05 | Silver Shield | 12 | defence | 20–27 | 27 | 3 | free | recipe_gear_shield_05 |
-| gear_helm_05 | Silver Helm | 12 | defence | 10–13 | 13 | 3 | free | recipe_gear_helm_05 |
-| gear_chest_05 | Silver Chest | 12 | defence | 22–30 | 30 | 3 | free | recipe_gear_chest_05 |
-| gear_legs_05 | Silver Legs | 12 | defence | 15–20 | 20 | 3 | free | recipe_gear_legs_05 |
-| gear_boots_05 | Silver Boots | 12 | defence | 10–13 | 13 | 3 | free | recipe_gear_boots_05 |
-| gear_amulet_05 | Citrine Amulet | 12 | max_hp | 42–56 | 56 | 3 | free | recipe_gear_amulet_05 |
-| hidden_05 | Antler of Returning | 12 | magic | 12–16 | 16 | 4 | seal_eligible_bound | boss_05 |
-| gear_sword_06 | Gold Sword | 16 | attack | 14–19 | 19 | 3 | free | recipe_gear_sword_06 |
-| gear_axe_06 | Gold Axe | 16 | attack | 16–21 | 21 | 3 | free | recipe_gear_axe_06 |
-| gear_dagger_06 | Gold Dagger | 16 | attack | 12–16 | 16 | 3 | free | recipe_gear_dagger_06 |
-| gear_bow_06 | Ash Bow | 16 | attack | 14–19 | 19 | 3 | free | recipe_gear_bow_06 |
-| gear_staff_06 | Ash Staff | 16 | magic | 14–19 | 19 | 3 | free | recipe_gear_staff_06 |
-| gear_shield_06 | Gold Shield | 16 | defence | 25–33 | 33 | 3 | free | recipe_gear_shield_06 |
-| gear_helm_06 | Gold Helm | 16 | defence | 13–17 | 17 | 3 | free | recipe_gear_helm_06 |
-| gear_chest_06 | Gold Chest | 16 | defence | 28–37 | 37 | 3 | free | recipe_gear_chest_06 |
-| gear_legs_06 | Gold Legs | 16 | defence | 19–25 | 25 | 3 | free | recipe_gear_legs_06 |
-| gear_boots_06 | Gold Boots | 16 | defence | 13–17 | 17 | 3 | free | recipe_gear_boots_06 |
-| gear_amulet_06 | Garnet Amulet | 16 | max_hp | 50–66 | 66 | 3 | free | recipe_gear_amulet_06 |
-| hidden_06 | Miremother’s Mercy | 16 | attack | 14–19 | 19 | 4 | seal_eligible_bound | boss_06 |
-| gear_sword_07 | Cobalt Sword | 20 | attack | 16–22 | 22 | 4 | free | recipe_gear_sword_07 |
-| gear_axe_07 | Cobalt Axe | 20 | attack | 19–25 | 25 | 4 | free | recipe_gear_axe_07 |
-| gear_dagger_07 | Cobalt Dagger | 20 | attack | 14–19 | 19 | 4 | free | recipe_gear_dagger_07 |
-| gear_bow_07 | Cedar Bow | 20 | attack | 16–22 | 22 | 4 | free | recipe_gear_bow_07 |
-| gear_staff_07 | Cedar Staff | 20 | magic | 16–22 | 22 | 4 | free | recipe_gear_staff_07 |
-| gear_shield_07 | Cobalt Shield | 20 | defence | 31–41 | 41 | 4 | free | recipe_gear_shield_07 |
-| gear_helm_07 | Cobalt Helm | 20 | defence | 16–21 | 21 | 4 | free | recipe_gear_helm_07 |
-| gear_chest_07 | Cobalt Chest | 20 | defence | 35–47 | 47 | 4 | free | recipe_gear_chest_07 |
-| gear_legs_07 | Cobalt Legs | 20 | defence | 23–31 | 31 | 4 | free | recipe_gear_legs_07 |
-| gear_boots_07 | Cobalt Boots | 20 | defence | 16–21 | 21 | 4 | free | recipe_gear_boots_07 |
-| gear_amulet_07 | Amethyst Amulet | 20 | max_hp | 58–77 | 77 | 4 | free | recipe_gear_amulet_07 |
-| hidden_07 | Silent Bell | 20 | attack | 19–25 | 25 | 5 | seal_eligible_bound | boss_07 |
-| gear_sword_08 | Nickel Sword | 24 | attack | 20–26 | 26 | 4 | free | recipe_gear_sword_08 |
-| gear_axe_08 | Nickel Axe | 24 | attack | 22–30 | 30 | 4 | free | recipe_gear_axe_08 |
-| gear_dagger_08 | Nickel Dagger | 24 | attack | 16–22 | 22 | 4 | free | recipe_gear_dagger_08 |
-| gear_bow_08 | Walnut Bow | 24 | attack | 20–26 | 26 | 4 | free | recipe_gear_bow_08 |
-| gear_staff_08 | Walnut Staff | 24 | magic | 20–26 | 26 | 4 | free | recipe_gear_staff_08 |
-| gear_shield_08 | Nickel Shield | 24 | defence | 38–51 | 51 | 4 | free | recipe_gear_shield_08 |
-| gear_helm_08 | Nickel Helm | 24 | defence | 20–26 | 26 | 4 | free | recipe_gear_helm_08 |
-| gear_chest_08 | Nickel Chest | 24 | defence | 44–58 | 58 | 4 | free | recipe_gear_chest_08 |
-| gear_legs_08 | Nickel Legs | 24 | defence | 28–38 | 38 | 4 | free | recipe_gear_legs_08 |
-| gear_boots_08 | Nickel Boots | 24 | defence | 20–26 | 26 | 4 | free | recipe_gear_boots_08 |
-| gear_amulet_08 | Aquamarine Amulet | 24 | max_hp | 68–90 | 90 | 4 | free | recipe_gear_amulet_08 |
-| hidden_08 | Ashen Testament | 24 | attack | 16–22 | 22 | 5 | seal_eligible_bound | boss_08 |
-| gear_sword_09 | Chromite Sword | 28 | attack | 23–31 | 31 | 4 | free | recipe_gear_sword_09 |
-| gear_axe_09 | Chromite Axe | 28 | attack | 27–36 | 36 | 4 | free | recipe_gear_axe_09 |
-| gear_dagger_09 | Chromite Dagger | 28 | attack | 20–26 | 26 | 4 | free | recipe_gear_dagger_09 |
-| gear_bow_09 | Yew Bow | 28 | attack | 23–31 | 31 | 4 | free | recipe_gear_bow_09 |
-| gear_staff_09 | Yew Staff | 28 | magic | 23–31 | 31 | 4 | free | recipe_gear_staff_09 |
-| gear_shield_09 | Chromite Shield | 28 | defence | 46–61 | 61 | 4 | free | recipe_gear_shield_09 |
-| gear_helm_09 | Chromite Helm | 28 | defence | 23–31 | 31 | 4 | free | recipe_gear_helm_09 |
-| gear_chest_09 | Chromite Chest | 28 | defence | 52–69 | 69 | 4 | free | recipe_gear_chest_09 |
-| gear_legs_09 | Chromite Legs | 28 | defence | 34–46 | 46 | 4 | free | recipe_gear_legs_09 |
-| gear_boots_09 | Chromite Boots | 28 | defence | 23–31 | 31 | 4 | free | recipe_gear_boots_09 |
-| gear_amulet_09 | Sapphire Amulet | 28 | max_hp | 80–106 | 106 | 4 | free | recipe_gear_amulet_09 |
-| hidden_09 | Drowned Horizon | 28 | attack | 23–31 | 31 | 5 | seal_eligible_bound | boss_09 |
-| gear_sword_10 | Titanium Sword | 32 | attack | 28–37 | 37 | 4 | free | recipe_gear_sword_10 |
-| gear_axe_10 | Titanium Axe | 32 | attack | 32–42 | 42 | 4 | free | recipe_gear_axe_10 |
-| gear_dagger_10 | Titanium Dagger | 32 | attack | 23–31 | 31 | 4 | free | recipe_gear_dagger_10 |
-| gear_bow_10 | Ironwood Bow | 32 | attack | 28–37 | 37 | 4 | free | recipe_gear_bow_10 |
-| gear_staff_10 | Ironwood Staff | 32 | magic | 28–37 | 37 | 4 | free | recipe_gear_staff_10 |
-| gear_shield_10 | Titanium Shield | 32 | defence | 55–73 | 73 | 4 | free | recipe_gear_shield_10 |
-| gear_helm_10 | Titanium Helm | 32 | defence | 28–37 | 37 | 4 | free | recipe_gear_helm_10 |
-| gear_chest_10 | Titanium Chest | 32 | defence | 62–82 | 82 | 4 | free | recipe_gear_chest_10 |
-| gear_legs_10 | Titanium Legs | 32 | defence | 41–55 | 55 | 4 | free | recipe_gear_legs_10 |
-| gear_boots_10 | Titanium Boots | 32 | defence | 28–37 | 37 | 4 | free | recipe_gear_boots_10 |
-| gear_amulet_10 | Ruby Amulet | 32 | max_hp | 93–124 | 124 | 4 | free | recipe_gear_amulet_10 |
-| hidden_10 | Regent’s Last Word | 32 | magic | 28–37 | 37 | 5 | seal_eligible_bound | boss_10 |
-| gear_sword_11 | Mithril Sword | 37 | attack | 33–44 | 44 | 4 | free | recipe_gear_sword_11 |
-| gear_axe_11 | Mithril Axe | 37 | attack | 38–50 | 50 | 4 | free | recipe_gear_axe_11 |
-| gear_dagger_11 | Mithril Dagger | 37 | attack | 28–37 | 37 | 4 | free | recipe_gear_dagger_11 |
-| gear_bow_11 | Amberwood Bow | 37 | attack | 33–44 | 44 | 4 | free | recipe_gear_bow_11 |
-| gear_staff_11 | Amberwood Staff | 37 | magic | 33–44 | 44 | 4 | free | recipe_gear_staff_11 |
-| gear_shield_11 | Mithril Shield | 37 | defence | 66–88 | 88 | 4 | free | recipe_gear_shield_11 |
-| gear_helm_11 | Mithril Helm | 37 | defence | 33–44 | 44 | 4 | free | recipe_gear_helm_11 |
-| gear_chest_11 | Mithril Chest | 37 | defence | 75–100 | 100 | 4 | free | recipe_gear_chest_11 |
-| gear_legs_11 | Mithril Legs | 37 | defence | 50–66 | 66 | 4 | free | recipe_gear_legs_11 |
-| gear_boots_11 | Mithril Boots | 37 | defence | 33–44 | 44 | 4 | free | recipe_gear_boots_11 |
-| gear_amulet_11 | Amber Amulet | 37 | max_hp | 109–145 | 145 | 4 | free | recipe_gear_amulet_11 |
-| hidden_11 | Amber Farewell | 37 | attack | 33–44 | 44 | 5 | seal_eligible_bound | boss_11 |
-| gear_sword_12 | Adamant Sword | 42 | attack | 39–52 | 52 | 4 | free | recipe_gear_sword_12 |
-| gear_axe_12 | Adamant Axe | 42 | attack | 44–59 | 59 | 4 | free | recipe_gear_axe_12 |
-| gear_dagger_12 | Adamant Dagger | 42 | attack | 33–44 | 44 | 4 | free | recipe_gear_dagger_12 |
-| gear_bow_12 | Witchhazel Bow | 42 | attack | 39–52 | 52 | 4 | free | recipe_gear_bow_12 |
-| gear_staff_12 | Witchhazel Staff | 42 | magic | 39–52 | 52 | 4 | free | recipe_gear_staff_12 |
-| gear_shield_12 | Adamant Shield | 42 | defence | 80–106 | 106 | 4 | free | recipe_gear_shield_12 |
-| gear_helm_12 | Adamant Helm | 42 | defence | 40–53 | 53 | 4 | free | recipe_gear_helm_12 |
-| gear_chest_12 | Adamant Chest | 42 | defence | 89–119 | 119 | 4 | free | recipe_gear_chest_12 |
-| gear_legs_12 | Adamant Legs | 42 | defence | 60–80 | 80 | 4 | free | recipe_gear_legs_12 |
-| gear_boots_12 | Adamant Boots | 42 | defence | 40–53 | 53 | 4 | free | recipe_gear_boots_12 |
-| gear_amulet_12 | Opal Amulet | 42 | max_hp | 128–170 | 170 | 4 | free | recipe_gear_amulet_12 |
-| hidden_12 | The Unkind Joke | 42 | attack | 44–59 | 59 | 5 | seal_eligible_bound | boss_12 |
-| gear_sword_13 | Mooniron Sword | 47 | attack | 46–61 | 61 | 5 | free | recipe_gear_sword_13 |
-| gear_axe_13 | Mooniron Axe | 47 | attack | 52–70 | 70 | 5 | free | recipe_gear_axe_13 |
-| gear_dagger_13 | Mooniron Dagger | 47 | attack | 39–52 | 52 | 5 | free | recipe_gear_dagger_13 |
-| gear_bow_13 | Moonwillow Bow | 47 | attack | 46–61 | 61 | 5 | free | recipe_gear_bow_13 |
-| gear_staff_13 | Moonwillow Staff | 47 | magic | 46–61 | 61 | 5 | free | recipe_gear_staff_13 |
-| gear_shield_13 | Mooniron Shield | 47 | defence | 95–127 | 127 | 5 | free | recipe_gear_shield_13 |
-| gear_helm_13 | Mooniron Helm | 47 | defence | 47–63 | 63 | 5 | free | recipe_gear_helm_13 |
-| gear_chest_13 | Mooniron Chest | 47 | defence | 106–142 | 142 | 5 | free | recipe_gear_chest_13 |
-| gear_legs_13 | Mooniron Legs | 47 | defence | 71–95 | 95 | 5 | free | recipe_gear_legs_13 |
-| gear_boots_13 | Mooniron Boots | 47 | defence | 47–63 | 63 | 5 | free | recipe_gear_boots_13 |
-| gear_amulet_13 | Moonstone Amulet | 47 | max_hp | 149–199 | 199 | 5 | free | recipe_gear_amulet_13 |
-| hidden_13 | Hunter’s Lost Moon | 47 | attack | 39–52 | 52 | 6 | seal_eligible_bound | boss_13 |
-| gear_sword_14 | Sunsteel Sword | 52 | attack | 54–72 | 72 | 5 | free | recipe_gear_sword_14 |
-| gear_axe_14 | Sunsteel Axe | 52 | attack | 62–83 | 83 | 5 | free | recipe_gear_axe_14 |
-| gear_dagger_14 | Sunsteel Dagger | 52 | attack | 46–62 | 62 | 5 | free | recipe_gear_dagger_14 |
-| gear_bow_14 | Sunwood Bow | 52 | attack | 54–72 | 72 | 5 | free | recipe_gear_bow_14 |
-| gear_staff_14 | Sunwood Staff | 52 | magic | 54–72 | 72 | 5 | free | recipe_gear_staff_14 |
-| gear_shield_14 | Sunsteel Shield | 52 | defence | 114–152 | 152 | 5 | free | recipe_gear_shield_14 |
-| gear_helm_14 | Sunsteel Helm | 52 | defence | 57–76 | 76 | 5 | free | recipe_gear_helm_14 |
-| gear_chest_14 | Sunsteel Chest | 52 | defence | 128–171 | 171 | 5 | free | recipe_gear_chest_14 |
-| gear_legs_14 | Sunsteel Legs | 52 | defence | 86–114 | 114 | 5 | free | recipe_gear_legs_14 |
-| gear_boots_14 | Sunsteel Boots | 52 | defence | 57–76 | 76 | 5 | free | recipe_gear_boots_14 |
-| gear_amulet_14 | Sunstone Amulet | 52 | max_hp | 175–233 | 233 | 5 | free | recipe_gear_amulet_14 |
-| hidden_14 | Sunless Crownblade | 52 | attack | 54–72 | 72 | 6 | seal_eligible_bound | boss_14 |
-| gear_sword_15 | Voidiron Sword | 58 | attack | 64–86 | 86 | 5 | seal_eligible_bound | recipe_gear_sword_15 |
-| gear_axe_15 | Voidiron Axe | 58 | attack | 74–99 | 99 | 5 | seal_eligible_bound | recipe_gear_axe_15 |
-| gear_dagger_15 | Voidiron Dagger | 58 | attack | 55–73 | 73 | 5 | seal_eligible_bound | recipe_gear_dagger_15 |
-| gear_bow_15 | Voidroot Bow | 58 | attack | 64–86 | 86 | 5 | seal_eligible_bound | recipe_gear_bow_15 |
-| gear_staff_15 | Voidroot Staff | 58 | magic | 64–86 | 86 | 5 | seal_eligible_bound | recipe_gear_staff_15 |
-| gear_shield_15 | Voidiron Shield | 58 | defence | 136–182 | 182 | 5 | seal_eligible_bound | recipe_gear_shield_15 |
-| gear_helm_15 | Voidiron Helm | 58 | defence | 68–91 | 91 | 5 | seal_eligible_bound | recipe_gear_helm_15 |
-| gear_chest_15 | Voidiron Chest | 58 | defence | 153–204 | 204 | 5 | seal_eligible_bound | recipe_gear_chest_15 |
-| gear_legs_15 | Voidiron Legs | 58 | defence | 102–136 | 136 | 5 | seal_eligible_bound | recipe_gear_legs_15 |
-| gear_boots_15 | Voidiron Boots | 58 | defence | 68–91 | 91 | 5 | seal_eligible_bound | recipe_gear_boots_15 |
-| gear_amulet_15 | Void Obsidian Amulet | 58 | max_hp | 205–273 | 273 | 5 | seal_eligible_bound | recipe_gear_amulet_15 |
-| hidden_15 | Hunger Beyond | 58 | magic | 64–86 | 86 | 6 | seal_eligible_bound | boss_15 |
-| gear_sword_16 | Astralite Sword | 64 | attack | 76–102 | 102 | 5 | seal_eligible_bound | recipe_gear_sword_16 |
-| gear_axe_16 | Astralite Axe | 64 | attack | 88–117 | 117 | 5 | seal_eligible_bound | recipe_gear_axe_16 |
-| gear_dagger_16 | Astralite Dagger | 64 | attack | 64–86 | 86 | 5 | seal_eligible_bound | recipe_gear_dagger_16 |
-| gear_bow_16 | Starbough Bow | 64 | attack | 76–102 | 102 | 5 | seal_eligible_bound | recipe_gear_bow_16 |
-| gear_staff_16 | Starbough Staff | 64 | magic | 76–102 | 102 | 5 | seal_eligible_bound | recipe_gear_staff_16 |
-| gear_shield_16 | Astralite Shield | 64 | defence | 163–217 | 217 | 5 | seal_eligible_bound | recipe_gear_shield_16 |
-| gear_helm_16 | Astralite Helm | 64 | defence | 81–108 | 108 | 5 | seal_eligible_bound | recipe_gear_helm_16 |
-| gear_chest_16 | Astralite Chest | 64 | defence | 183–244 | 244 | 5 | seal_eligible_bound | recipe_gear_chest_16 |
-| gear_legs_16 | Astralite Legs | 64 | defence | 122–162 | 162 | 5 | seal_eligible_bound | recipe_gear_legs_16 |
-| gear_boots_16 | Astralite Boots | 64 | defence | 81–108 | 108 | 5 | seal_eligible_bound | recipe_gear_boots_16 |
-| gear_amulet_16 | Astral Beryl Amulet | 64 | max_hp | 239–319 | 319 | 5 | seal_eligible_bound | recipe_gear_amulet_16 |
-| hidden_16 | Constellation’s Fall | 64 | attack | 76–102 | 102 | 6 | seal_eligible_bound | boss_16 |
-| gear_sword_17 | Dragonite Sword | 71 | attack | 90–120 | 120 | 5 | seal_eligible_bound | recipe_gear_sword_17 |
-| gear_axe_17 | Dragonite Axe | 71 | attack | 104–138 | 138 | 5 | seal_eligible_bound | recipe_gear_axe_17 |
-| gear_dagger_17 | Dragonite Dagger | 71 | attack | 76–102 | 102 | 5 | seal_eligible_bound | recipe_gear_dagger_17 |
-| gear_bow_17 | Dragonwood Bow | 71 | attack | 90–120 | 120 | 5 | seal_eligible_bound | recipe_gear_bow_17 |
-| gear_staff_17 | Dragonwood Staff | 71 | magic | 90–120 | 120 | 5 | seal_eligible_bound | recipe_gear_staff_17 |
-| gear_shield_17 | Dragonite Shield | 71 | defence | 194–258 | 258 | 5 | seal_eligible_bound | recipe_gear_shield_17 |
-| gear_helm_17 | Dragonite Helm | 71 | defence | 97–129 | 129 | 5 | seal_eligible_bound | recipe_gear_helm_17 |
-| gear_chest_17 | Dragonite Chest | 71 | defence | 218–291 | 291 | 5 | seal_eligible_bound | recipe_gear_chest_17 |
-| gear_legs_17 | Dragonite Legs | 71 | defence | 146–194 | 194 | 5 | seal_eligible_bound | recipe_gear_legs_17 |
-| gear_boots_17 | Dragonite Boots | 71 | defence | 97–129 | 129 | 5 | seal_eligible_bound | recipe_gear_boots_17 |
-| gear_amulet_17 | Dragon Garnet Amulet | 71 | max_hp | 280–374 | 374 | 5 | seal_eligible_bound | recipe_gear_amulet_17 |
-| hidden_17 | Varkhoss’s Regret | 71 | attack | 104–138 | 138 | 6 | seal_eligible_bound | boss_17 |
-| gear_sword_18 | Godglass Sword | 78 | attack | 107–143 | 143 | 5 | seal_eligible_bound | recipe_gear_sword_18 |
-| gear_axe_18 | Godglass Axe | 78 | attack | 123–164 | 164 | 5 | seal_eligible_bound | recipe_gear_axe_18 |
-| gear_dagger_18 | Godglass Dagger | 78 | attack | 91–121 | 121 | 5 | seal_eligible_bound | recipe_gear_dagger_18 |
-| gear_bow_18 | Godroot Bow | 78 | attack | 107–143 | 143 | 5 | seal_eligible_bound | recipe_gear_bow_18 |
-| gear_staff_18 | Godroot Staff | 78 | magic | 107–143 | 143 | 5 | seal_eligible_bound | recipe_gear_staff_18 |
-| gear_shield_18 | Godglass Shield | 78 | defence | 231–308 | 308 | 5 | seal_eligible_bound | recipe_gear_shield_18 |
-| gear_helm_18 | Godglass Helm | 78 | defence | 116–154 | 154 | 5 | seal_eligible_bound | recipe_gear_helm_18 |
-| gear_chest_18 | Godglass Chest | 78 | defence | 260–347 | 347 | 5 | seal_eligible_bound | recipe_gear_chest_18 |
-| gear_legs_18 | Godglass Legs | 78 | defence | 173–231 | 231 | 5 | seal_eligible_bound | recipe_gear_legs_18 |
-| gear_boots_18 | Godglass Boots | 78 | defence | 116–154 | 154 | 5 | seal_eligible_bound | recipe_gear_boots_18 |
-| gear_amulet_18 | Divine Prism Amulet | 78 | max_hp | 328–438 | 438 | 5 | seal_eligible_bound | recipe_gear_amulet_18 |
-| hidden_18 | Prayer Without a God | 78 | attack | 91–121 | 121 | 6 | seal_eligible_bound | boss_18 |
-| gear_sword_19 | Aetherium Sword | 86 | attack | 127–169 | 169 | 6 | seal_eligible_bound | recipe_gear_sword_19 |
-| gear_axe_19 | Aetherium Axe | 86 | attack | 146–194 | 194 | 6 | seal_eligible_bound | recipe_gear_axe_19 |
-| gear_dagger_19 | Aetherium Dagger | 86 | attack | 108–144 | 144 | 6 | seal_eligible_bound | recipe_gear_dagger_19 |
-| gear_bow_19 | Aetherbloom Bow | 86 | attack | 127–169 | 169 | 6 | seal_eligible_bound | recipe_gear_bow_19 |
-| gear_staff_19 | Aetherbloom Staff | 86 | magic | 127–169 | 169 | 6 | seal_eligible_bound | recipe_gear_staff_19 |
-| gear_shield_19 | Aetherium Shield | 86 | defence | 276–368 | 368 | 6 | seal_eligible_bound | recipe_gear_shield_19 |
-| gear_helm_19 | Aetherium Helm | 86 | defence | 138–184 | 184 | 6 | seal_eligible_bound | recipe_gear_helm_19 |
-| gear_chest_19 | Aetherium Chest | 86 | defence | 310–414 | 414 | 6 | seal_eligible_bound | recipe_gear_chest_19 |
-| gear_legs_19 | Aetherium Legs | 86 | defence | 207–276 | 276 | 6 | seal_eligible_bound | recipe_gear_legs_19 |
-| gear_boots_19 | Aetherium Boots | 86 | defence | 138–184 | 184 | 6 | seal_eligible_bound | recipe_gear_boots_19 |
-| gear_amulet_19 | Aether Crystal Amulet | 86 | max_hp | 384–512 | 512 | 6 | seal_eligible_bound | recipe_gear_amulet_19 |
-| hidden_19 | Coil of Becoming | 86 | attack | 127–169 | 169 | 7 | seal_eligible_bound | boss_19 |
-| gear_sword_20 | Worldheart Sword | 95 | attack | 150–200 | 200 | 6 | seal_eligible_bound | recipe_gear_sword_20 |
-| gear_axe_20 | Worldheart Axe | 95 | attack | 172–230 | 230 | 6 | seal_eligible_bound | recipe_gear_axe_20 |
-| gear_dagger_20 | Worldheart Dagger | 95 | attack | 128–170 | 170 | 6 | seal_eligible_bound | recipe_gear_dagger_20 |
-| gear_bow_20 | Worldtree Bow | 95 | attack | 150–200 | 200 | 6 | seal_eligible_bound | recipe_gear_bow_20 |
-| gear_staff_20 | Worldtree Staff | 95 | magic | 150–200 | 200 | 6 | seal_eligible_bound | recipe_gear_staff_20 |
-| gear_shield_20 | Worldheart Shield | 95 | defence | 330–440 | 440 | 6 | seal_eligible_bound | recipe_gear_shield_20 |
-| gear_helm_20 | Worldheart Helm | 95 | defence | 165–220 | 220 | 6 | seal_eligible_bound | recipe_gear_helm_20 |
-| gear_chest_20 | Worldheart Chest | 95 | defence | 371–495 | 495 | 6 | seal_eligible_bound | recipe_gear_chest_20 |
-| gear_legs_20 | Worldheart Legs | 95 | defence | 248–330 | 330 | 6 | seal_eligible_bound | recipe_gear_legs_20 |
-| gear_boots_20 | Worldheart Boots | 95 | defence | 165–220 | 220 | 6 | seal_eligible_bound | recipe_gear_boots_20 |
-| gear_amulet_20 | Worldheart Diamond Amulet | 95 | max_hp | 450–600 | 600 | 6 | seal_eligible_bound | recipe_gear_amulet_20 |
-| hidden_20 | Root of All Roads | 95 | magic | 150–200 | 200 | 7 | seal_eligible_bound | boss_20 |
+| Code | ID | Name | Combat level | Stat | Initial range | Roll floor | Absolute cap | Attempts | Trade policy | Source |
+|---|---|---|---|---|---|---|---|---|---|---|
+| EQ-T01-SWORD-BASE | gear_sword_01 | Copper Sword | 1 | attack | 6–8 | 75% | 8 | 3 | free | recipe_gear_sword_01 |
+| EQ-T01-AXE-BASE | gear_axe_01 | Copper Axe | 1 | attack | 7–9 | 75% | 9 | 3 | free | recipe_gear_axe_01 |
+| EQ-T01-DAGGER-BASE | gear_dagger_01 | Copper Dagger | 1 | attack | 5–7 | 75% | 7 | 3 | free | recipe_gear_dagger_01 |
+| EQ-T01-BOW-BASE | gear_bow_01 | Willow Bow | 1 | attack | 6–8 | 75% | 8 | 3 | free | recipe_gear_bow_01 |
+| EQ-T01-STAFF-BASE | gear_staff_01 | Willow Staff | 1 | magic | 6–8 | 75% | 8 | 3 | free | recipe_gear_staff_01 |
+| EQ-T01-SHIELD-BASE | gear_shield_01 | Copper Shield | 1 | defence | 6–8 | 75% | 8 | 3 | free | recipe_gear_shield_01 |
+| EQ-T01-HELM-BASE | gear_helm_01 | Copper Helm | 1 | defence | 3–4 | 75% | 4 | 3 | free | recipe_gear_helm_01 |
+| EQ-T01-CHEST-BASE | gear_chest_01 | Copper Chest | 1 | defence | 7–9 | 75% | 9 | 3 | free | recipe_gear_chest_01 |
+| EQ-T01-LEGS-BASE | gear_legs_01 | Copper Legs | 1 | defence | 4–6 | 75% | 6 | 3 | free | recipe_gear_legs_01 |
+| EQ-T01-GLOVES-BASE | gear_gloves_01 | Copper Gloves | 1 | defence | 2–3 | 75% | 3 | 3 | free | recipe_gear_gloves_01 |
+| EQ-T01-BOOTS-BASE | gear_boots_01 | Copper Boots | 1 | defence | 3–4 | 75% | 4 | 3 | free | recipe_gear_boots_01 |
+| EQ-T01-AMULET-BASE | gear_amulet_01 | Quartz Amulet | 1 | max_hp | 22–30 | 75% | 30 | 3 | free | recipe_gear_amulet_01 |
+| EQ-T01-RING-BASE | gear_ring_01 | Quartz Ring | 1 | max_hp | 9–12 | 75% | 12 | 3 | free | recipe_gear_ring_01 |
+| EQ-T01-EARRING-BASE | gear_earring_01 | Quartz Earring | 1 | max_hp | 11–15 | 75% | 15 | 3 | free | recipe_gear_earring_01 |
+| EQ-T01-HIDDEN-SWORD | hidden_01 | Pantry Keyblade | 1 | attack | 6–8 | 75% | 8 | 4 | seal_eligible_bound | boss_01 |
+| EQ-T02-SWORD-BASE | gear_sword_02 | Tin Sword | 3 | attack | 7–9 | 75% | 9 | 3 | free | recipe_gear_sword_02 |
+| EQ-T02-AXE-BASE | gear_axe_02 | Tin Axe | 3 | attack | 8–11 | 75% | 11 | 3 | free | recipe_gear_axe_02 |
+| EQ-T02-DAGGER-BASE | gear_dagger_02 | Tin Dagger | 3 | attack | 6–8 | 75% | 8 | 3 | free | recipe_gear_dagger_02 |
+| EQ-T02-BOW-BASE | gear_bow_02 | Birch Bow | 3 | attack | 7–9 | 75% | 9 | 3 | free | recipe_gear_bow_02 |
+| EQ-T02-STAFF-BASE | gear_staff_02 | Birch Staff | 3 | magic | 7–9 | 75% | 9 | 3 | free | recipe_gear_staff_02 |
+| EQ-T02-SHIELD-BASE | gear_shield_02 | Tin Shield | 3 | defence | 8–11 | 75% | 11 | 3 | free | recipe_gear_shield_02 |
+| EQ-T02-HELM-BASE | gear_helm_02 | Tin Helm | 3 | defence | 4–5 | 75% | 5 | 3 | free | recipe_gear_helm_02 |
+| EQ-T02-CHEST-BASE | gear_chest_02 | Tin Chest | 3 | defence | 9–12 | 75% | 12 | 3 | free | recipe_gear_chest_02 |
+| EQ-T02-LEGS-BASE | gear_legs_02 | Tin Legs | 3 | defence | 6–8 | 75% | 8 | 3 | free | recipe_gear_legs_02 |
+| EQ-T02-GLOVES-BASE | gear_gloves_02 | Tin Gloves | 3 | defence | 3–4 | 75% | 4 | 3 | free | recipe_gear_gloves_02 |
+| EQ-T02-BOOTS-BASE | gear_boots_02 | Tin Boots | 3 | defence | 4–5 | 75% | 5 | 3 | free | recipe_gear_boots_02 |
+| EQ-T02-AMULET-BASE | gear_amulet_02 | Agate Amulet | 3 | max_hp | 26–35 | 75% | 35 | 3 | free | recipe_gear_amulet_02 |
+| EQ-T02-RING-BASE | gear_ring_02 | Agate Ring | 3 | max_hp | 10–14 | 75% | 14 | 3 | free | recipe_gear_ring_02 |
+| EQ-T02-EARRING-BASE | gear_earring_02 | Agate Earring | 3 | max_hp | 14–18 | 75% | 18 | 3 | free | recipe_gear_earring_02 |
+| EQ-T02-HIDDEN-AXE | hidden_02 | Briar Oath | 3 | attack | 8–11 | 75% | 11 | 4 | seal_eligible_bound | boss_02 |
+| EQ-T03-SWORD-BASE | gear_sword_03 | Iron Sword | 6 | attack | 8–11 | 75% | 11 | 3 | free | recipe_gear_sword_03 |
+| EQ-T03-AXE-BASE | gear_axe_03 | Iron Axe | 6 | attack | 10–13 | 75% | 13 | 3 | free | recipe_gear_axe_03 |
+| EQ-T03-DAGGER-BASE | gear_dagger_03 | Iron Dagger | 6 | attack | 8–10 | 75% | 10 | 3 | free | recipe_gear_dagger_03 |
+| EQ-T03-BOW-BASE | gear_bow_03 | Pine Bow | 6 | attack | 8–11 | 75% | 11 | 3 | free | recipe_gear_bow_03 |
+| EQ-T03-STAFF-BASE | gear_staff_03 | Pine Staff | 6 | magic | 8–11 | 75% | 11 | 3 | free | recipe_gear_staff_03 |
+| EQ-T03-SHIELD-BASE | gear_shield_03 | Iron Shield | 6 | defence | 10–14 | 75% | 14 | 3 | free | recipe_gear_shield_03 |
+| EQ-T03-HELM-BASE | gear_helm_03 | Iron Helm | 6 | defence | 5–7 | 75% | 7 | 3 | free | recipe_gear_helm_03 |
+| EQ-T03-CHEST-BASE | gear_chest_03 | Iron Chest | 6 | defence | 12–16 | 75% | 16 | 3 | free | recipe_gear_chest_03 |
+| EQ-T03-LEGS-BASE | gear_legs_03 | Iron Legs | 6 | defence | 8–11 | 75% | 11 | 3 | free | recipe_gear_legs_03 |
+| EQ-T03-GLOVES-BASE | gear_gloves_03 | Iron Gloves | 6 | defence | 4–5 | 75% | 5 | 3 | free | recipe_gear_gloves_03 |
+| EQ-T03-BOOTS-BASE | gear_boots_03 | Iron Boots | 6 | defence | 5–7 | 75% | 7 | 3 | free | recipe_gear_boots_03 |
+| EQ-T03-AMULET-BASE | gear_amulet_03 | Jasper Amulet | 6 | max_hp | 31–41 | 75% | 41 | 3 | free | recipe_gear_amulet_03 |
+| EQ-T03-RING-BASE | gear_ring_03 | Jasper Ring | 6 | max_hp | 12–16 | 75% | 16 | 3 | free | recipe_gear_ring_03 |
+| EQ-T03-EARRING-BASE | gear_earring_03 | Jasper Earring | 6 | max_hp | 16–21 | 75% | 21 | 3 | free | recipe_gear_earring_03 |
+| EQ-T03-HIDDEN-DAGGER | hidden_03 | Howl Between Leaves | 6 | attack | 8–10 | 75% | 10 | 4 | seal_eligible_bound | boss_03 |
+| EQ-T04-SWORD-BASE | gear_sword_04 | Coalstone Sword | 9 | attack | 10–13 | 75% | 13 | 3 | free | recipe_gear_sword_04 |
+| EQ-T04-AXE-BASE | gear_axe_04 | Coalstone Axe | 9 | attack | 11–15 | 75% | 15 | 3 | free | recipe_gear_axe_04 |
+| EQ-T04-DAGGER-BASE | gear_dagger_04 | Coalstone Dagger | 9 | attack | 8–11 | 75% | 11 | 3 | free | recipe_gear_dagger_04 |
+| EQ-T04-BOW-BASE | gear_bow_04 | Oak Bow | 9 | attack | 10–13 | 75% | 13 | 3 | free | recipe_gear_bow_04 |
+| EQ-T04-STAFF-BASE | gear_staff_04 | Oak Staff | 9 | magic | 10–13 | 75% | 13 | 3 | free | recipe_gear_staff_04 |
+| EQ-T04-SHIELD-BASE | gear_shield_04 | Coalstone Shield | 9 | defence | 14–19 | 75% | 19 | 3 | free | recipe_gear_shield_04 |
+| EQ-T04-HELM-BASE | gear_helm_04 | Coalstone Helm | 9 | defence | 8–10 | 75% | 10 | 3 | free | recipe_gear_helm_04 |
+| EQ-T04-CHEST-BASE | gear_chest_04 | Coalstone Chest | 9 | defence | 16–21 | 75% | 21 | 3 | free | recipe_gear_chest_04 |
+| EQ-T04-LEGS-BASE | gear_legs_04 | Coalstone Legs | 9 | defence | 10–14 | 75% | 14 | 3 | free | recipe_gear_legs_04 |
+| EQ-T04-GLOVES-BASE | gear_gloves_04 | Coalstone Gloves | 9 | defence | 5–7 | 75% | 7 | 3 | free | recipe_gear_gloves_04 |
+| EQ-T04-BOOTS-BASE | gear_boots_04 | Coalstone Boots | 9 | defence | 8–10 | 75% | 10 | 3 | free | recipe_gear_boots_04 |
+| EQ-T04-AMULET-BASE | gear_amulet_04 | Carnelian Amulet | 9 | max_hp | 36–48 | 75% | 48 | 3 | free | recipe_gear_amulet_04 |
+| EQ-T04-RING-BASE | gear_ring_04 | Carnelian Ring | 9 | max_hp | 14–19 | 75% | 19 | 3 | free | recipe_gear_ring_04 |
+| EQ-T04-EARRING-BASE | gear_earring_04 | Carnelian Earring | 9 | max_hp | 18–24 | 75% | 24 | 3 | free | recipe_gear_earring_04 |
+| EQ-T04-HIDDEN-BOW | hidden_04 | Wellkeeper’s Promise | 9 | attack | 10–13 | 75% | 13 | 4 | seal_eligible_bound | boss_04 |
+| EQ-T05-SWORD-BASE | gear_sword_05 | Silver Sword | 12 | attack | 12–16 | 75% | 16 | 3 | free | recipe_gear_sword_05 |
+| EQ-T05-AXE-BASE | gear_axe_05 | Silver Axe | 12 | attack | 14–18 | 75% | 18 | 3 | free | recipe_gear_axe_05 |
+| EQ-T05-DAGGER-BASE | gear_dagger_05 | Silver Dagger | 12 | attack | 10–13 | 75% | 13 | 3 | free | recipe_gear_dagger_05 |
+| EQ-T05-BOW-BASE | gear_bow_05 | Maple Bow | 12 | attack | 12–16 | 75% | 16 | 3 | free | recipe_gear_bow_05 |
+| EQ-T05-STAFF-BASE | gear_staff_05 | Maple Staff | 12 | magic | 12–16 | 75% | 16 | 3 | free | recipe_gear_staff_05 |
+| EQ-T05-SHIELD-BASE | gear_shield_05 | Silver Shield | 12 | defence | 18–24 | 75% | 24 | 3 | free | recipe_gear_shield_05 |
+| EQ-T05-HELM-BASE | gear_helm_05 | Silver Helm | 12 | defence | 9–12 | 75% | 12 | 3 | free | recipe_gear_helm_05 |
+| EQ-T05-CHEST-BASE | gear_chest_05 | Silver Chest | 12 | defence | 20–27 | 75% | 27 | 3 | free | recipe_gear_chest_05 |
+| EQ-T05-LEGS-BASE | gear_legs_05 | Silver Legs | 12 | defence | 14–18 | 75% | 18 | 3 | free | recipe_gear_legs_05 |
+| EQ-T05-GLOVES-BASE | gear_gloves_05 | Silver Gloves | 12 | defence | 7–9 | 75% | 9 | 3 | free | recipe_gear_gloves_05 |
+| EQ-T05-BOOTS-BASE | gear_boots_05 | Silver Boots | 12 | defence | 9–12 | 75% | 12 | 3 | free | recipe_gear_boots_05 |
+| EQ-T05-AMULET-BASE | gear_amulet_05 | Citrine Amulet | 12 | max_hp | 42–56 | 75% | 56 | 3 | free | recipe_gear_amulet_05 |
+| EQ-T05-RING-BASE | gear_ring_05 | Citrine Ring | 12 | max_hp | 17–23 | 75% | 23 | 3 | free | recipe_gear_ring_05 |
+| EQ-T05-EARRING-BASE | gear_earring_05 | Citrine Earring | 12 | max_hp | 21–28 | 75% | 28 | 3 | free | recipe_gear_earring_05 |
+| EQ-T05-HIDDEN-STAFF | hidden_05 | Antler of Returning | 12 | magic | 12–16 | 75% | 16 | 4 | seal_eligible_bound | boss_05 |
+| EQ-T06-SWORD-BASE | gear_sword_06 | Gold Sword | 16 | attack | 14–19 | 75% | 19 | 3 | free | recipe_gear_sword_06 |
+| EQ-T06-AXE-BASE | gear_axe_06 | Gold Axe | 16 | attack | 16–21 | 75% | 21 | 3 | free | recipe_gear_axe_06 |
+| EQ-T06-DAGGER-BASE | gear_dagger_06 | Gold Dagger | 16 | attack | 12–16 | 75% | 16 | 3 | free | recipe_gear_dagger_06 |
+| EQ-T06-BOW-BASE | gear_bow_06 | Ash Bow | 16 | attack | 14–19 | 75% | 19 | 3 | free | recipe_gear_bow_06 |
+| EQ-T06-STAFF-BASE | gear_staff_06 | Ash Staff | 16 | magic | 14–19 | 75% | 19 | 3 | free | recipe_gear_staff_06 |
+| EQ-T06-SHIELD-BASE | gear_shield_06 | Gold Shield | 16 | defence | 22–30 | 75% | 30 | 3 | free | recipe_gear_shield_06 |
+| EQ-T06-HELM-BASE | gear_helm_06 | Gold Helm | 16 | defence | 11–15 | 75% | 15 | 3 | free | recipe_gear_helm_06 |
+| EQ-T06-CHEST-BASE | gear_chest_06 | Gold Chest | 16 | defence | 26–34 | 75% | 34 | 3 | free | recipe_gear_chest_06 |
+| EQ-T06-LEGS-BASE | gear_legs_06 | Gold Legs | 16 | defence | 17–23 | 75% | 23 | 3 | free | recipe_gear_legs_06 |
+| EQ-T06-GLOVES-BASE | gear_gloves_06 | Gold Gloves | 16 | defence | 8–11 | 75% | 11 | 3 | free | recipe_gear_gloves_06 |
+| EQ-T06-BOOTS-BASE | gear_boots_06 | Gold Boots | 16 | defence | 11–15 | 75% | 15 | 3 | free | recipe_gear_boots_06 |
+| EQ-T06-AMULET-BASE | gear_amulet_06 | Garnet Amulet | 16 | max_hp | 50–66 | 75% | 66 | 3 | free | recipe_gear_amulet_06 |
+| EQ-T06-RING-BASE | gear_ring_06 | Garnet Ring | 16 | max_hp | 20–26 | 75% | 26 | 3 | free | recipe_gear_ring_06 |
+| EQ-T06-EARRING-BASE | gear_earring_06 | Garnet Earring | 16 | max_hp | 25–33 | 75% | 33 | 3 | free | recipe_gear_earring_06 |
+| EQ-T06-HIDDEN-SWORD | hidden_06 | Miremother’s Mercy | 16 | attack | 14–19 | 75% | 19 | 4 | seal_eligible_bound | boss_06 |
+| EQ-T07-SWORD-BASE | gear_sword_07 | Cobalt Sword | 20 | attack | 16–22 | 75% | 22 | 4 | free | recipe_gear_sword_07 |
+| EQ-T07-AXE-BASE | gear_axe_07 | Cobalt Axe | 20 | attack | 19–25 | 75% | 25 | 4 | free | recipe_gear_axe_07 |
+| EQ-T07-DAGGER-BASE | gear_dagger_07 | Cobalt Dagger | 20 | attack | 14–19 | 75% | 19 | 4 | free | recipe_gear_dagger_07 |
+| EQ-T07-BOW-BASE | gear_bow_07 | Cedar Bow | 20 | attack | 16–22 | 75% | 22 | 4 | free | recipe_gear_bow_07 |
+| EQ-T07-STAFF-BASE | gear_staff_07 | Cedar Staff | 20 | magic | 16–22 | 75% | 22 | 4 | free | recipe_gear_staff_07 |
+| EQ-T07-SHIELD-BASE | gear_shield_07 | Cobalt Shield | 20 | defence | 28–38 | 75% | 38 | 4 | free | recipe_gear_shield_07 |
+| EQ-T07-HELM-BASE | gear_helm_07 | Cobalt Helm | 20 | defence | 14–19 | 75% | 19 | 4 | free | recipe_gear_helm_07 |
+| EQ-T07-CHEST-BASE | gear_chest_07 | Cobalt Chest | 20 | defence | 32–42 | 75% | 42 | 4 | free | recipe_gear_chest_07 |
+| EQ-T07-LEGS-BASE | gear_legs_07 | Cobalt Legs | 20 | defence | 21–28 | 75% | 28 | 4 | free | recipe_gear_legs_07 |
+| EQ-T07-GLOVES-BASE | gear_gloves_07 | Cobalt Gloves | 20 | defence | 10–14 | 75% | 14 | 4 | free | recipe_gear_gloves_07 |
+| EQ-T07-BOOTS-BASE | gear_boots_07 | Cobalt Boots | 20 | defence | 14–19 | 75% | 19 | 4 | free | recipe_gear_boots_07 |
+| EQ-T07-AMULET-BASE | gear_amulet_07 | Amethyst Amulet | 20 | max_hp | 58–77 | 75% | 77 | 4 | free | recipe_gear_amulet_07 |
+| EQ-T07-RING-BASE | gear_ring_07 | Amethyst Ring | 20 | max_hp | 23–31 | 75% | 31 | 4 | free | recipe_gear_ring_07 |
+| EQ-T07-EARRING-BASE | gear_earring_07 | Amethyst Earring | 20 | max_hp | 29–39 | 75% | 39 | 4 | free | recipe_gear_earring_07 |
+| EQ-T07-HIDDEN-AXE | hidden_07 | Silent Bell | 20 | attack | 19–25 | 75% | 25 | 5 | seal_eligible_bound | boss_07 |
+| EQ-T08-SWORD-BASE | gear_sword_08 | Nickel Sword | 24 | attack | 20–26 | 75% | 26 | 4 | free | recipe_gear_sword_08 |
+| EQ-T08-AXE-BASE | gear_axe_08 | Nickel Axe | 24 | attack | 22–30 | 75% | 30 | 4 | free | recipe_gear_axe_08 |
+| EQ-T08-DAGGER-BASE | gear_dagger_08 | Nickel Dagger | 24 | attack | 16–22 | 75% | 22 | 4 | free | recipe_gear_dagger_08 |
+| EQ-T08-BOW-BASE | gear_bow_08 | Walnut Bow | 24 | attack | 20–26 | 75% | 26 | 4 | free | recipe_gear_bow_08 |
+| EQ-T08-STAFF-BASE | gear_staff_08 | Walnut Staff | 24 | magic | 20–26 | 75% | 26 | 4 | free | recipe_gear_staff_08 |
+| EQ-T08-SHIELD-BASE | gear_shield_08 | Nickel Shield | 24 | defence | 35–47 | 75% | 47 | 4 | free | recipe_gear_shield_08 |
+| EQ-T08-HELM-BASE | gear_helm_08 | Nickel Helm | 24 | defence | 17–23 | 75% | 23 | 4 | free | recipe_gear_helm_08 |
+| EQ-T08-CHEST-BASE | gear_chest_08 | Nickel Chest | 24 | defence | 40–53 | 75% | 53 | 4 | free | recipe_gear_chest_08 |
+| EQ-T08-LEGS-BASE | gear_legs_08 | Nickel Legs | 24 | defence | 26–35 | 75% | 35 | 4 | free | recipe_gear_legs_08 |
+| EQ-T08-GLOVES-BASE | gear_gloves_08 | Nickel Gloves | 24 | defence | 14–18 | 75% | 18 | 4 | free | recipe_gear_gloves_08 |
+| EQ-T08-BOOTS-BASE | gear_boots_08 | Nickel Boots | 24 | defence | 17–23 | 75% | 23 | 4 | free | recipe_gear_boots_08 |
+| EQ-T08-AMULET-BASE | gear_amulet_08 | Aquamarine Amulet | 24 | max_hp | 68–90 | 75% | 90 | 4 | free | recipe_gear_amulet_08 |
+| EQ-T08-RING-BASE | gear_ring_08 | Aquamarine Ring | 24 | max_hp | 27–36 | 75% | 36 | 4 | free | recipe_gear_ring_08 |
+| EQ-T08-EARRING-BASE | gear_earring_08 | Aquamarine Earring | 24 | max_hp | 34–45 | 75% | 45 | 4 | free | recipe_gear_earring_08 |
+| EQ-T08-HIDDEN-DAGGER | hidden_08 | Ashen Testament | 24 | attack | 16–22 | 75% | 22 | 5 | seal_eligible_bound | boss_08 |
+| EQ-T09-SWORD-BASE | gear_sword_09 | Chromite Sword | 28 | attack | 23–31 | 75% | 31 | 4 | free | recipe_gear_sword_09 |
+| EQ-T09-AXE-BASE | gear_axe_09 | Chromite Axe | 28 | attack | 27–36 | 75% | 36 | 4 | free | recipe_gear_axe_09 |
+| EQ-T09-DAGGER-BASE | gear_dagger_09 | Chromite Dagger | 28 | attack | 20–26 | 75% | 26 | 4 | free | recipe_gear_dagger_09 |
+| EQ-T09-BOW-BASE | gear_bow_09 | Yew Bow | 28 | attack | 23–31 | 75% | 31 | 4 | free | recipe_gear_bow_09 |
+| EQ-T09-STAFF-BASE | gear_staff_09 | Yew Staff | 28 | magic | 23–31 | 75% | 31 | 4 | free | recipe_gear_staff_09 |
+| EQ-T09-SHIELD-BASE | gear_shield_09 | Chromite Shield | 28 | defence | 42–56 | 75% | 56 | 4 | free | recipe_gear_shield_09 |
+| EQ-T09-HELM-BASE | gear_helm_09 | Chromite Helm | 28 | defence | 21–28 | 75% | 28 | 4 | free | recipe_gear_helm_09 |
+| EQ-T09-CHEST-BASE | gear_chest_09 | Chromite Chest | 28 | defence | 47–63 | 75% | 63 | 4 | free | recipe_gear_chest_09 |
+| EQ-T09-LEGS-BASE | gear_legs_09 | Chromite Legs | 28 | defence | 32–42 | 75% | 42 | 4 | free | recipe_gear_legs_09 |
+| EQ-T09-GLOVES-BASE | gear_gloves_09 | Chromite Gloves | 28 | defence | 16–21 | 75% | 21 | 4 | free | recipe_gear_gloves_09 |
+| EQ-T09-BOOTS-BASE | gear_boots_09 | Chromite Boots | 28 | defence | 21–28 | 75% | 28 | 4 | free | recipe_gear_boots_09 |
+| EQ-T09-AMULET-BASE | gear_amulet_09 | Sapphire Amulet | 28 | max_hp | 80–106 | 75% | 106 | 4 | free | recipe_gear_amulet_09 |
+| EQ-T09-RING-BASE | gear_ring_09 | Sapphire Ring | 28 | max_hp | 32–42 | 75% | 42 | 4 | free | recipe_gear_ring_09 |
+| EQ-T09-EARRING-BASE | gear_earring_09 | Sapphire Earring | 28 | max_hp | 40–53 | 75% | 53 | 4 | free | recipe_gear_earring_09 |
+| EQ-T09-HIDDEN-BOW | hidden_09 | Drowned Horizon | 28 | attack | 23–31 | 75% | 31 | 5 | seal_eligible_bound | boss_09 |
+| EQ-T10-SWORD-BASE | gear_sword_10 | Titanium Sword | 32 | attack | 28–37 | 75% | 37 | 4 | free | recipe_gear_sword_10 |
+| EQ-T10-AXE-BASE | gear_axe_10 | Titanium Axe | 32 | attack | 32–42 | 75% | 42 | 4 | free | recipe_gear_axe_10 |
+| EQ-T10-DAGGER-BASE | gear_dagger_10 | Titanium Dagger | 32 | attack | 23–31 | 75% | 31 | 4 | free | recipe_gear_dagger_10 |
+| EQ-T10-BOW-BASE | gear_bow_10 | Ironwood Bow | 32 | attack | 28–37 | 75% | 37 | 4 | free | recipe_gear_bow_10 |
+| EQ-T10-STAFF-BASE | gear_staff_10 | Ironwood Staff | 32 | magic | 28–37 | 75% | 37 | 4 | free | recipe_gear_staff_10 |
+| EQ-T10-SHIELD-BASE | gear_shield_10 | Titanium Shield | 32 | defence | 50–67 | 75% | 67 | 4 | free | recipe_gear_shield_10 |
+| EQ-T10-HELM-BASE | gear_helm_10 | Titanium Helm | 32 | defence | 25–33 | 75% | 33 | 4 | free | recipe_gear_helm_10 |
+| EQ-T10-CHEST-BASE | gear_chest_10 | Titanium Chest | 32 | defence | 56–75 | 75% | 75 | 4 | free | recipe_gear_chest_10 |
+| EQ-T10-LEGS-BASE | gear_legs_10 | Titanium Legs | 32 | defence | 38–50 | 75% | 50 | 4 | free | recipe_gear_legs_10 |
+| EQ-T10-GLOVES-BASE | gear_gloves_10 | Titanium Gloves | 32 | defence | 19–25 | 75% | 25 | 4 | free | recipe_gear_gloves_10 |
+| EQ-T10-BOOTS-BASE | gear_boots_10 | Titanium Boots | 32 | defence | 25–33 | 75% | 33 | 4 | free | recipe_gear_boots_10 |
+| EQ-T10-AMULET-BASE | gear_amulet_10 | Ruby Amulet | 32 | max_hp | 93–124 | 75% | 124 | 4 | free | recipe_gear_amulet_10 |
+| EQ-T10-RING-BASE | gear_ring_10 | Ruby Ring | 32 | max_hp | 38–50 | 75% | 50 | 4 | free | recipe_gear_ring_10 |
+| EQ-T10-EARRING-BASE | gear_earring_10 | Ruby Earring | 32 | max_hp | 46–62 | 75% | 62 | 4 | free | recipe_gear_earring_10 |
+| EQ-T10-HIDDEN-STAFF | hidden_10 | Regent’s Last Word | 32 | magic | 28–37 | 75% | 37 | 5 | seal_eligible_bound | boss_10 |
+| EQ-T11-SWORD-BASE | gear_sword_11 | Mithril Sword | 37 | attack | 33–44 | 75% | 44 | 4 | free | recipe_gear_sword_11 |
+| EQ-T11-AXE-BASE | gear_axe_11 | Mithril Axe | 37 | attack | 38–50 | 75% | 50 | 4 | free | recipe_gear_axe_11 |
+| EQ-T11-DAGGER-BASE | gear_dagger_11 | Mithril Dagger | 37 | attack | 28–37 | 75% | 37 | 4 | free | recipe_gear_dagger_11 |
+| EQ-T11-BOW-BASE | gear_bow_11 | Amberwood Bow | 37 | attack | 33–44 | 75% | 44 | 4 | free | recipe_gear_bow_11 |
+| EQ-T11-STAFF-BASE | gear_staff_11 | Amberwood Staff | 37 | magic | 33–44 | 75% | 44 | 4 | free | recipe_gear_staff_11 |
+| EQ-T11-SHIELD-BASE | gear_shield_11 | Mithril Shield | 37 | defence | 61–81 | 75% | 81 | 4 | free | recipe_gear_shield_11 |
+| EQ-T11-HELM-BASE | gear_helm_11 | Mithril Helm | 37 | defence | 30–40 | 75% | 40 | 4 | free | recipe_gear_helm_11 |
+| EQ-T11-CHEST-BASE | gear_chest_11 | Mithril Chest | 37 | defence | 68–91 | 75% | 91 | 4 | free | recipe_gear_chest_11 |
+| EQ-T11-LEGS-BASE | gear_legs_11 | Mithril Legs | 37 | defence | 46–61 | 75% | 61 | 4 | free | recipe_gear_legs_11 |
+| EQ-T11-GLOVES-BASE | gear_gloves_11 | Mithril Gloves | 37 | defence | 22–30 | 75% | 30 | 4 | free | recipe_gear_gloves_11 |
+| EQ-T11-BOOTS-BASE | gear_boots_11 | Mithril Boots | 37 | defence | 30–40 | 75% | 40 | 4 | free | recipe_gear_boots_11 |
+| EQ-T11-AMULET-BASE | gear_amulet_11 | Amber Amulet | 37 | max_hp | 109–145 | 75% | 145 | 4 | free | recipe_gear_amulet_11 |
+| EQ-T11-RING-BASE | gear_ring_11 | Amber Ring | 37 | max_hp | 44–58 | 75% | 58 | 4 | free | recipe_gear_ring_11 |
+| EQ-T11-EARRING-BASE | gear_earring_11 | Amber Earring | 37 | max_hp | 55–73 | 75% | 73 | 4 | free | recipe_gear_earring_11 |
+| EQ-T11-HIDDEN-SWORD | hidden_11 | Amber Farewell | 37 | attack | 33–44 | 75% | 44 | 5 | seal_eligible_bound | boss_11 |
+| EQ-T12-SWORD-BASE | gear_sword_12 | Adamant Sword | 42 | attack | 39–52 | 75% | 52 | 4 | free | recipe_gear_sword_12 |
+| EQ-T12-AXE-BASE | gear_axe_12 | Adamant Axe | 42 | attack | 44–59 | 75% | 59 | 4 | free | recipe_gear_axe_12 |
+| EQ-T12-DAGGER-BASE | gear_dagger_12 | Adamant Dagger | 42 | attack | 33–44 | 75% | 44 | 4 | free | recipe_gear_dagger_12 |
+| EQ-T12-BOW-BASE | gear_bow_12 | Witchhazel Bow | 42 | attack | 39–52 | 75% | 52 | 4 | free | recipe_gear_bow_12 |
+| EQ-T12-STAFF-BASE | gear_staff_12 | Witchhazel Staff | 42 | magic | 39–52 | 75% | 52 | 4 | free | recipe_gear_staff_12 |
+| EQ-T12-SHIELD-BASE | gear_shield_12 | Adamant Shield | 42 | defence | 73–97 | 75% | 97 | 4 | free | recipe_gear_shield_12 |
+| EQ-T12-HELM-BASE | gear_helm_12 | Adamant Helm | 42 | defence | 36–48 | 75% | 48 | 4 | free | recipe_gear_helm_12 |
+| EQ-T12-CHEST-BASE | gear_chest_12 | Adamant Chest | 42 | defence | 82–109 | 75% | 109 | 4 | free | recipe_gear_chest_12 |
+| EQ-T12-LEGS-BASE | gear_legs_12 | Adamant Legs | 42 | defence | 55–73 | 75% | 73 | 4 | free | recipe_gear_legs_12 |
+| EQ-T12-GLOVES-BASE | gear_gloves_12 | Adamant Gloves | 42 | defence | 27–36 | 75% | 36 | 4 | free | recipe_gear_gloves_12 |
+| EQ-T12-BOOTS-BASE | gear_boots_12 | Adamant Boots | 42 | defence | 36–48 | 75% | 48 | 4 | free | recipe_gear_boots_12 |
+| EQ-T12-AMULET-BASE | gear_amulet_12 | Opal Amulet | 42 | max_hp | 128–170 | 75% | 170 | 4 | free | recipe_gear_amulet_12 |
+| EQ-T12-RING-BASE | gear_ring_12 | Opal Ring | 42 | max_hp | 51–68 | 75% | 68 | 4 | free | recipe_gear_ring_12 |
+| EQ-T12-EARRING-BASE | gear_earring_12 | Opal Earring | 42 | max_hp | 64–85 | 75% | 85 | 4 | free | recipe_gear_earring_12 |
+| EQ-T12-HIDDEN-AXE | hidden_12 | The Unkind Joke | 42 | attack | 44–59 | 75% | 59 | 5 | seal_eligible_bound | boss_12 |
+| EQ-T13-SWORD-BASE | gear_sword_13 | Mooniron Sword | 47 | attack | 46–61 | 75% | 61 | 5 | free | recipe_gear_sword_13 |
+| EQ-T13-AXE-BASE | gear_axe_13 | Mooniron Axe | 47 | attack | 52–70 | 75% | 70 | 5 | free | recipe_gear_axe_13 |
+| EQ-T13-DAGGER-BASE | gear_dagger_13 | Mooniron Dagger | 47 | attack | 39–52 | 75% | 52 | 5 | free | recipe_gear_dagger_13 |
+| EQ-T13-BOW-BASE | gear_bow_13 | Moonwillow Bow | 47 | attack | 46–61 | 75% | 61 | 5 | free | recipe_gear_bow_13 |
+| EQ-T13-STAFF-BASE | gear_staff_13 | Moonwillow Staff | 47 | magic | 46–61 | 75% | 61 | 5 | free | recipe_gear_staff_13 |
+| EQ-T13-SHIELD-BASE | gear_shield_13 | Mooniron Shield | 47 | defence | 86–115 | 75% | 115 | 5 | free | recipe_gear_shield_13 |
+| EQ-T13-HELM-BASE | gear_helm_13 | Mooniron Helm | 47 | defence | 44–58 | 75% | 58 | 5 | free | recipe_gear_helm_13 |
+| EQ-T13-CHEST-BASE | gear_chest_13 | Mooniron Chest | 47 | defence | 98–130 | 75% | 130 | 5 | free | recipe_gear_chest_13 |
+| EQ-T13-LEGS-BASE | gear_legs_13 | Mooniron Legs | 47 | defence | 65–87 | 75% | 87 | 5 | free | recipe_gear_legs_13 |
+| EQ-T13-GLOVES-BASE | gear_gloves_13 | Mooniron Gloves | 47 | defence | 32–43 | 75% | 43 | 5 | free | recipe_gear_gloves_13 |
+| EQ-T13-BOOTS-BASE | gear_boots_13 | Mooniron Boots | 47 | defence | 44–58 | 75% | 58 | 5 | free | recipe_gear_boots_13 |
+| EQ-T13-AMULET-BASE | gear_amulet_13 | Moonstone Amulet | 47 | max_hp | 149–199 | 75% | 199 | 5 | free | recipe_gear_amulet_13 |
+| EQ-T13-RING-BASE | gear_ring_13 | Moonstone Ring | 47 | max_hp | 60–80 | 75% | 80 | 5 | free | recipe_gear_ring_13 |
+| EQ-T13-EARRING-BASE | gear_earring_13 | Moonstone Earring | 47 | max_hp | 74–99 | 75% | 99 | 5 | free | recipe_gear_earring_13 |
+| EQ-T13-HIDDEN-DAGGER | hidden_13 | Hunter’s Lost Moon | 47 | attack | 39–52 | 75% | 52 | 6 | seal_eligible_bound | boss_13 |
+| EQ-T14-SWORD-BASE | gear_sword_14 | Sunsteel Sword | 52 | attack | 54–72 | 75% | 72 | 5 | free | recipe_gear_sword_14 |
+| EQ-T14-AXE-BASE | gear_axe_14 | Sunsteel Axe | 52 | attack | 62–83 | 75% | 83 | 5 | free | recipe_gear_axe_14 |
+| EQ-T14-DAGGER-BASE | gear_dagger_14 | Sunsteel Dagger | 52 | attack | 46–62 | 75% | 62 | 5 | free | recipe_gear_dagger_14 |
+| EQ-T14-BOW-BASE | gear_bow_14 | Sunwood Bow | 52 | attack | 54–72 | 75% | 72 | 5 | free | recipe_gear_bow_14 |
+| EQ-T14-STAFF-BASE | gear_staff_14 | Sunwood Staff | 52 | magic | 54–72 | 75% | 72 | 5 | free | recipe_gear_staff_14 |
+| EQ-T14-SHIELD-BASE | gear_shield_14 | Sunsteel Shield | 52 | defence | 104–138 | 75% | 138 | 5 | free | recipe_gear_shield_14 |
+| EQ-T14-HELM-BASE | gear_helm_14 | Sunsteel Helm | 52 | defence | 52–69 | 75% | 69 | 5 | free | recipe_gear_helm_14 |
+| EQ-T14-CHEST-BASE | gear_chest_14 | Sunsteel Chest | 52 | defence | 117–156 | 75% | 156 | 5 | free | recipe_gear_chest_14 |
+| EQ-T14-LEGS-BASE | gear_legs_14 | Sunsteel Legs | 52 | defence | 78–104 | 75% | 104 | 5 | free | recipe_gear_legs_14 |
+| EQ-T14-GLOVES-BASE | gear_gloves_14 | Sunsteel Gloves | 52 | defence | 39–52 | 75% | 52 | 5 | free | recipe_gear_gloves_14 |
+| EQ-T14-BOOTS-BASE | gear_boots_14 | Sunsteel Boots | 52 | defence | 52–69 | 75% | 69 | 5 | free | recipe_gear_boots_14 |
+| EQ-T14-AMULET-BASE | gear_amulet_14 | Sunstone Amulet | 52 | max_hp | 175–233 | 75% | 233 | 5 | free | recipe_gear_amulet_14 |
+| EQ-T14-RING-BASE | gear_ring_14 | Sunstone Ring | 52 | max_hp | 70–93 | 75% | 93 | 5 | free | recipe_gear_ring_14 |
+| EQ-T14-EARRING-BASE | gear_earring_14 | Sunstone Earring | 52 | max_hp | 87–116 | 75% | 116 | 5 | free | recipe_gear_earring_14 |
+| EQ-T14-HIDDEN-BOW | hidden_14 | Sunless Crownblade | 52 | attack | 54–72 | 75% | 72 | 6 | seal_eligible_bound | boss_14 |
+| EQ-T15-SWORD-BASE | gear_sword_15 | Voidiron Sword | 58 | attack | 64–86 | 75% | 86 | 5 | seal_eligible_bound | recipe_gear_sword_15 |
+| EQ-T15-AXE-BASE | gear_axe_15 | Voidiron Axe | 58 | attack | 74–99 | 75% | 99 | 5 | seal_eligible_bound | recipe_gear_axe_15 |
+| EQ-T15-DAGGER-BASE | gear_dagger_15 | Voidiron Dagger | 58 | attack | 55–73 | 75% | 73 | 5 | seal_eligible_bound | recipe_gear_dagger_15 |
+| EQ-T15-BOW-BASE | gear_bow_15 | Voidroot Bow | 58 | attack | 64–86 | 75% | 86 | 5 | seal_eligible_bound | recipe_gear_bow_15 |
+| EQ-T15-STAFF-BASE | gear_staff_15 | Voidroot Staff | 58 | magic | 64–86 | 75% | 86 | 5 | seal_eligible_bound | recipe_gear_staff_15 |
+| EQ-T15-SHIELD-BASE | gear_shield_15 | Voidiron Shield | 58 | defence | 124–166 | 75% | 166 | 5 | seal_eligible_bound | recipe_gear_shield_15 |
+| EQ-T15-HELM-BASE | gear_helm_15 | Voidiron Helm | 58 | defence | 62–83 | 75% | 83 | 5 | seal_eligible_bound | recipe_gear_helm_15 |
+| EQ-T15-CHEST-BASE | gear_chest_15 | Voidiron Chest | 58 | defence | 140–186 | 75% | 186 | 5 | seal_eligible_bound | recipe_gear_chest_15 |
+| EQ-T15-LEGS-BASE | gear_legs_15 | Voidiron Legs | 58 | defence | 93–124 | 75% | 124 | 5 | seal_eligible_bound | recipe_gear_legs_15 |
+| EQ-T15-GLOVES-BASE | gear_gloves_15 | Voidiron Gloves | 58 | defence | 46–62 | 75% | 62 | 5 | seal_eligible_bound | recipe_gear_gloves_15 |
+| EQ-T15-BOOTS-BASE | gear_boots_15 | Voidiron Boots | 58 | defence | 62–83 | 75% | 83 | 5 | seal_eligible_bound | recipe_gear_boots_15 |
+| EQ-T15-AMULET-BASE | gear_amulet_15 | Void Obsidian Amulet | 58 | max_hp | 205–273 | 75% | 273 | 5 | seal_eligible_bound | recipe_gear_amulet_15 |
+| EQ-T15-RING-BASE | gear_ring_15 | Void Obsidian Ring | 58 | max_hp | 82–109 | 75% | 109 | 5 | seal_eligible_bound | recipe_gear_ring_15 |
+| EQ-T15-EARRING-BASE | gear_earring_15 | Void Obsidian Earring | 58 | max_hp | 102–136 | 75% | 136 | 5 | seal_eligible_bound | recipe_gear_earring_15 |
+| EQ-T15-HIDDEN-STAFF | hidden_15 | Hunger Beyond | 58 | magic | 64–86 | 75% | 86 | 6 | seal_eligible_bound | boss_15 |
+| EQ-T16-SWORD-BASE | gear_sword_16 | Astralite Sword | 64 | attack | 76–102 | 75% | 102 | 5 | seal_eligible_bound | recipe_gear_sword_16 |
+| EQ-T16-AXE-BASE | gear_axe_16 | Astralite Axe | 64 | attack | 88–117 | 75% | 117 | 5 | seal_eligible_bound | recipe_gear_axe_16 |
+| EQ-T16-DAGGER-BASE | gear_dagger_16 | Astralite Dagger | 64 | attack | 64–86 | 75% | 86 | 5 | seal_eligible_bound | recipe_gear_dagger_16 |
+| EQ-T16-BOW-BASE | gear_bow_16 | Starbough Bow | 64 | attack | 76–102 | 75% | 102 | 5 | seal_eligible_bound | recipe_gear_bow_16 |
+| EQ-T16-STAFF-BASE | gear_staff_16 | Starbough Staff | 64 | magic | 76–102 | 75% | 102 | 5 | seal_eligible_bound | recipe_gear_staff_16 |
+| EQ-T16-SHIELD-BASE | gear_shield_16 | Astralite Shield | 64 | defence | 148–198 | 75% | 198 | 5 | seal_eligible_bound | recipe_gear_shield_16 |
+| EQ-T16-HELM-BASE | gear_helm_16 | Astralite Helm | 64 | defence | 74–99 | 75% | 99 | 5 | seal_eligible_bound | recipe_gear_helm_16 |
+| EQ-T16-CHEST-BASE | gear_chest_16 | Astralite Chest | 64 | defence | 166–222 | 75% | 222 | 5 | seal_eligible_bound | recipe_gear_chest_16 |
+| EQ-T16-LEGS-BASE | gear_legs_16 | Astralite Legs | 64 | defence | 111–148 | 75% | 148 | 5 | seal_eligible_bound | recipe_gear_legs_16 |
+| EQ-T16-GLOVES-BASE | gear_gloves_16 | Astralite Gloves | 64 | defence | 56–74 | 75% | 74 | 5 | seal_eligible_bound | recipe_gear_gloves_16 |
+| EQ-T16-BOOTS-BASE | gear_boots_16 | Astralite Boots | 64 | defence | 74–99 | 75% | 99 | 5 | seal_eligible_bound | recipe_gear_boots_16 |
+| EQ-T16-AMULET-BASE | gear_amulet_16 | Astral Beryl Amulet | 64 | max_hp | 239–319 | 75% | 319 | 5 | seal_eligible_bound | recipe_gear_amulet_16 |
+| EQ-T16-RING-BASE | gear_ring_16 | Astral Beryl Ring | 64 | max_hp | 96–128 | 75% | 128 | 5 | seal_eligible_bound | recipe_gear_ring_16 |
+| EQ-T16-EARRING-BASE | gear_earring_16 | Astral Beryl Earring | 64 | max_hp | 120–160 | 75% | 160 | 5 | seal_eligible_bound | recipe_gear_earring_16 |
+| EQ-T16-HIDDEN-SWORD | hidden_16 | Constellation’s Fall | 64 | attack | 76–102 | 75% | 102 | 6 | seal_eligible_bound | boss_16 |
+| EQ-T17-SWORD-BASE | gear_sword_17 | Dragonite Sword | 71 | attack | 90–120 | 75% | 120 | 5 | seal_eligible_bound | recipe_gear_sword_17 |
+| EQ-T17-AXE-BASE | gear_axe_17 | Dragonite Axe | 71 | attack | 104–138 | 75% | 138 | 5 | seal_eligible_bound | recipe_gear_axe_17 |
+| EQ-T17-DAGGER-BASE | gear_dagger_17 | Dragonite Dagger | 71 | attack | 76–102 | 75% | 102 | 5 | seal_eligible_bound | recipe_gear_dagger_17 |
+| EQ-T17-BOW-BASE | gear_bow_17 | Dragonwood Bow | 71 | attack | 90–120 | 75% | 120 | 5 | seal_eligible_bound | recipe_gear_bow_17 |
+| EQ-T17-STAFF-BASE | gear_staff_17 | Dragonwood Staff | 71 | magic | 90–120 | 75% | 120 | 5 | seal_eligible_bound | recipe_gear_staff_17 |
+| EQ-T17-SHIELD-BASE | gear_shield_17 | Dragonite Shield | 71 | defence | 177–236 | 75% | 236 | 5 | seal_eligible_bound | recipe_gear_shield_17 |
+| EQ-T17-HELM-BASE | gear_helm_17 | Dragonite Helm | 71 | defence | 88–118 | 75% | 118 | 5 | seal_eligible_bound | recipe_gear_helm_17 |
+| EQ-T17-CHEST-BASE | gear_chest_17 | Dragonite Chest | 71 | defence | 199–265 | 75% | 265 | 5 | seal_eligible_bound | recipe_gear_chest_17 |
+| EQ-T17-LEGS-BASE | gear_legs_17 | Dragonite Legs | 71 | defence | 133–177 | 75% | 177 | 5 | seal_eligible_bound | recipe_gear_legs_17 |
+| EQ-T17-GLOVES-BASE | gear_gloves_17 | Dragonite Gloves | 71 | defence | 66–88 | 75% | 88 | 5 | seal_eligible_bound | recipe_gear_gloves_17 |
+| EQ-T17-BOOTS-BASE | gear_boots_17 | Dragonite Boots | 71 | defence | 88–118 | 75% | 118 | 5 | seal_eligible_bound | recipe_gear_boots_17 |
+| EQ-T17-AMULET-BASE | gear_amulet_17 | Dragon Garnet Amulet | 71 | max_hp | 280–374 | 75% | 374 | 5 | seal_eligible_bound | recipe_gear_amulet_17 |
+| EQ-T17-RING-BASE | gear_ring_17 | Dragon Garnet Ring | 71 | max_hp | 112–150 | 75% | 150 | 5 | seal_eligible_bound | recipe_gear_ring_17 |
+| EQ-T17-EARRING-BASE | gear_earring_17 | Dragon Garnet Earring | 71 | max_hp | 140–187 | 75% | 187 | 5 | seal_eligible_bound | recipe_gear_earring_17 |
+| EQ-T17-HIDDEN-AXE | hidden_17 | Varkhoss’s Regret | 71 | attack | 104–138 | 75% | 138 | 6 | seal_eligible_bound | boss_17 |
+| EQ-T18-SWORD-BASE | gear_sword_18 | Godglass Sword | 78 | attack | 107–143 | 75% | 143 | 5 | seal_eligible_bound | recipe_gear_sword_18 |
+| EQ-T18-AXE-BASE | gear_axe_18 | Godglass Axe | 78 | attack | 123–164 | 75% | 164 | 5 | seal_eligible_bound | recipe_gear_axe_18 |
+| EQ-T18-DAGGER-BASE | gear_dagger_18 | Godglass Dagger | 78 | attack | 91–121 | 75% | 121 | 5 | seal_eligible_bound | recipe_gear_dagger_18 |
+| EQ-T18-BOW-BASE | gear_bow_18 | Godroot Bow | 78 | attack | 107–143 | 75% | 143 | 5 | seal_eligible_bound | recipe_gear_bow_18 |
+| EQ-T18-STAFF-BASE | gear_staff_18 | Godroot Staff | 78 | magic | 107–143 | 75% | 143 | 5 | seal_eligible_bound | recipe_gear_staff_18 |
+| EQ-T18-SHIELD-BASE | gear_shield_18 | Godglass Shield | 78 | defence | 211–281 | 75% | 281 | 5 | seal_eligible_bound | recipe_gear_shield_18 |
+| EQ-T18-HELM-BASE | gear_helm_18 | Godglass Helm | 78 | defence | 106–141 | 75% | 141 | 5 | seal_eligible_bound | recipe_gear_helm_18 |
+| EQ-T18-CHEST-BASE | gear_chest_18 | Godglass Chest | 78 | defence | 237–316 | 75% | 316 | 5 | seal_eligible_bound | recipe_gear_chest_18 |
+| EQ-T18-LEGS-BASE | gear_legs_18 | Godglass Legs | 78 | defence | 158–211 | 75% | 211 | 5 | seal_eligible_bound | recipe_gear_legs_18 |
+| EQ-T18-GLOVES-BASE | gear_gloves_18 | Godglass Gloves | 78 | defence | 79–105 | 75% | 105 | 5 | seal_eligible_bound | recipe_gear_gloves_18 |
+| EQ-T18-BOOTS-BASE | gear_boots_18 | Godglass Boots | 78 | defence | 106–141 | 75% | 141 | 5 | seal_eligible_bound | recipe_gear_boots_18 |
+| EQ-T18-AMULET-BASE | gear_amulet_18 | Divine Prism Amulet | 78 | max_hp | 328–438 | 75% | 438 | 5 | seal_eligible_bound | recipe_gear_amulet_18 |
+| EQ-T18-RING-BASE | gear_ring_18 | Divine Prism Ring | 78 | max_hp | 131–175 | 75% | 175 | 5 | seal_eligible_bound | recipe_gear_ring_18 |
+| EQ-T18-EARRING-BASE | gear_earring_18 | Divine Prism Earring | 78 | max_hp | 164–219 | 75% | 219 | 5 | seal_eligible_bound | recipe_gear_earring_18 |
+| EQ-T18-HIDDEN-DAGGER | hidden_18 | Prayer Without a God | 78 | attack | 91–121 | 75% | 121 | 6 | seal_eligible_bound | boss_18 |
+| EQ-T19-SWORD-BASE | gear_sword_19 | Aetherium Sword | 86 | attack | 127–169 | 75% | 169 | 6 | seal_eligible_bound | recipe_gear_sword_19 |
+| EQ-T19-AXE-BASE | gear_axe_19 | Aetherium Axe | 86 | attack | 146–194 | 75% | 194 | 6 | seal_eligible_bound | recipe_gear_axe_19 |
+| EQ-T19-DAGGER-BASE | gear_dagger_19 | Aetherium Dagger | 86 | attack | 108–144 | 75% | 144 | 6 | seal_eligible_bound | recipe_gear_dagger_19 |
+| EQ-T19-BOW-BASE | gear_bow_19 | Aetherbloom Bow | 86 | attack | 127–169 | 75% | 169 | 6 | seal_eligible_bound | recipe_gear_bow_19 |
+| EQ-T19-STAFF-BASE | gear_staff_19 | Aetherbloom Staff | 86 | magic | 127–169 | 75% | 169 | 6 | seal_eligible_bound | recipe_gear_staff_19 |
+| EQ-T19-SHIELD-BASE | gear_shield_19 | Aetherium Shield | 86 | defence | 252–336 | 75% | 336 | 6 | seal_eligible_bound | recipe_gear_shield_19 |
+| EQ-T19-HELM-BASE | gear_helm_19 | Aetherium Helm | 86 | defence | 126–168 | 75% | 168 | 6 | seal_eligible_bound | recipe_gear_helm_19 |
+| EQ-T19-CHEST-BASE | gear_chest_19 | Aetherium Chest | 86 | defence | 284–378 | 75% | 378 | 6 | seal_eligible_bound | recipe_gear_chest_19 |
+| EQ-T19-LEGS-BASE | gear_legs_19 | Aetherium Legs | 86 | defence | 189–252 | 75% | 252 | 6 | seal_eligible_bound | recipe_gear_legs_19 |
+| EQ-T19-GLOVES-BASE | gear_gloves_19 | Aetherium Gloves | 86 | defence | 94–126 | 75% | 126 | 6 | seal_eligible_bound | recipe_gear_gloves_19 |
+| EQ-T19-BOOTS-BASE | gear_boots_19 | Aetherium Boots | 86 | defence | 126–168 | 75% | 168 | 6 | seal_eligible_bound | recipe_gear_boots_19 |
+| EQ-T19-AMULET-BASE | gear_amulet_19 | Aether Crystal Amulet | 86 | max_hp | 384–512 | 75% | 512 | 6 | seal_eligible_bound | recipe_gear_amulet_19 |
+| EQ-T19-RING-BASE | gear_ring_19 | Aether Crystal Ring | 86 | max_hp | 154–205 | 75% | 205 | 6 | seal_eligible_bound | recipe_gear_ring_19 |
+| EQ-T19-EARRING-BASE | gear_earring_19 | Aether Crystal Earring | 86 | max_hp | 192–256 | 75% | 256 | 6 | seal_eligible_bound | recipe_gear_earring_19 |
+| EQ-T19-HIDDEN-BOW | hidden_19 | Coil of Becoming | 86 | attack | 127–169 | 93% | 169 | 7 | seal_eligible_bound | boss_19 |
+| EQ-T20-SWORD-BASE | gear_sword_20 | Worldheart Sword | 95 | attack | 150–200 | 75% | 200 | 6 | seal_eligible_bound | recipe_gear_sword_20 |
+| EQ-T20-AXE-BASE | gear_axe_20 | Worldheart Axe | 95 | attack | 172–230 | 75% | 230 | 6 | seal_eligible_bound | recipe_gear_axe_20 |
+| EQ-T20-DAGGER-BASE | gear_dagger_20 | Worldheart Dagger | 95 | attack | 128–170 | 75% | 170 | 6 | seal_eligible_bound | recipe_gear_dagger_20 |
+| EQ-T20-BOW-BASE | gear_bow_20 | Worldtree Bow | 95 | attack | 150–200 | 75% | 200 | 6 | seal_eligible_bound | recipe_gear_bow_20 |
+| EQ-T20-STAFF-BASE | gear_staff_20 | Worldtree Staff | 95 | magic | 150–200 | 75% | 200 | 6 | seal_eligible_bound | recipe_gear_staff_20 |
+| EQ-T20-SHIELD-BASE | gear_shield_20 | Worldheart Shield | 95 | defence | 301–401 | 75% | 401 | 6 | seal_eligible_bound | recipe_gear_shield_20 |
+| EQ-T20-HELM-BASE | gear_helm_20 | Worldheart Helm | 95 | defence | 151–201 | 75% | 201 | 6 | seal_eligible_bound | recipe_gear_helm_20 |
+| EQ-T20-CHEST-BASE | gear_chest_20 | Worldheart Chest | 95 | defence | 338–451 | 75% | 451 | 6 | seal_eligible_bound | recipe_gear_chest_20 |
+| EQ-T20-LEGS-BASE | gear_legs_20 | Worldheart Legs | 95 | defence | 226–301 | 75% | 301 | 6 | seal_eligible_bound | recipe_gear_legs_20 |
+| EQ-T20-GLOVES-BASE | gear_gloves_20 | Worldheart Gloves | 95 | defence | 112–150 | 75% | 150 | 6 | seal_eligible_bound | recipe_gear_gloves_20 |
+| EQ-T20-BOOTS-BASE | gear_boots_20 | Worldheart Boots | 95 | defence | 151–201 | 75% | 201 | 6 | seal_eligible_bound | recipe_gear_boots_20 |
+| EQ-T20-AMULET-BASE | gear_amulet_20 | Worldheart Diamond Amulet | 95 | max_hp | 450–600 | 75% | 600 | 6 | seal_eligible_bound | recipe_gear_amulet_20 |
+| EQ-T20-RING-BASE | gear_ring_20 | Worldheart Diamond Ring | 95 | max_hp | 180–240 | 75% | 240 | 6 | seal_eligible_bound | recipe_gear_ring_20 |
+| EQ-T20-EARRING-BASE | gear_earring_20 | Worldheart Diamond Earring | 95 | max_hp | 225–300 | 75% | 300 | 6 | seal_eligible_bound | recipe_gear_earring_20 |
+| EQ-T20-HIDDEN-STAFF | hidden_20 | Root of All Roads | 95 | magic | 150–200 | 93% | 200 | 7 | seal_eligible_bound | boss_20 |
+| EQ-T01-HM-THORNBACK-BOAR-01 | gear_hearthmeadow_thornback_boar_01 | Boarhide Leggings | 1 | defence | 4–6 | 75% | 6 | 3 | free | hearthmeadow_normal_04_thornback_boar |
+| EQ-T01-HM-COPPER-BEETLE-01 | gear_hearthmeadow_copper_beetle_01 | Carapace Buckler | 1 | defence | 6–8 | 75% | 8 | 3 | free | hearthmeadow_normal_05_copper_beetle |
+| EQ-T01-HM-WILLOW-ROOTLURKER-01 | gear_hearthmeadow_willow_rootlurker_01 | Rootlurker Grips | 1 | defence | 2–3 | 75% | 3 | 3 | free | hearthmeadow_normal_07_willow_rootlurker |
+| EQ-T01-HM-YOUNG-DRAKELET-01 | gear_hearthmeadow_young_drakelet_01 | Drakelet Scale Cap | 1 | defence | 3–4 | 75% | 4 | 3 | free | hearthmeadow_normal_11_young_drakelet |
+| EQ-T01-HM-THORNROOT-TREANT-01 | gear_hearthmeadow_thornroot_treant_01 | Thornroot Staff | 1 | attack | 6–8 | 82% | 8 | 3 | free | hearthmeadow_elite_01_thornroot_treant |
+| EQ-T01-HM-THORNROOT-TREANT-02 | gear_hearthmeadow_thornroot_treant_02 | Treantbark Coat | 1 | defence | 7–9 | 82% | 9 | 3 | free | hearthmeadow_elite_01_thornroot_treant |
+| EQ-T01-HM-BRIARCLAW-MATRIARCH-01 | gear_hearthmeadow_briarclaw_matriarch_01 | Matriarch's Bow | 1 | attack | 6–8 | 82% | 8 | 3 | free | hearthmeadow_elite_02_briarclaw_matriarch |
+| EQ-T01-HM-BRIARCLAW-MATRIARCH-02 | gear_hearthmeadow_briarclaw_matriarch_02 | Briarstep Shoes | 1 | defence | 3–4 | 82% | 4 | 3 | free | hearthmeadow_elite_02_briarclaw_matriarch |
+| EQ-T01-HM-COPPERHORN-CHARGER-01 | gear_hearthmeadow_copperhorn_charger_01 | Copperhorn Blade | 1 | attack | 6–8 | 82% | 8 | 3 | free | hearthmeadow_elite_03_copperhorn_charger |
+| EQ-T01-HM-COPPERHORN-CHARGER-02 | gear_hearthmeadow_copperhorn_charger_02 | Chargerhide Gauntlets | 1 | defence | 2–3 | 82% | 3 | 3 | free | hearthmeadow_elite_03_copperhorn_charger |
+| EQ-T01-HM-OLD-WELL-WARDEN-01 | gear_hearthmeadow_old_well_warden_01 | Wellwarden Bulwark | 1 | defence | 6–8 | 82% | 8 | 3 | free | hearthmeadow_elite_04_old_well_warden |
+| EQ-T01-HM-OLD-WELL-WARDEN-02 | gear_hearthmeadow_old_well_warden_02 | Deepwell Boots | 1 | defence | 3–4 | 82% | 4 | 3 | free | hearthmeadow_elite_04_old_well_warden |
+| EQ-T01-HM-MOSSBACK-THE-PANTRY-THIEF-01 | gear_hearthmeadow_mossback_the_pantry_thief_01 | Mossback Hood | 1 | defence | 3–4 | 88% | 4 | 3 | free | hearthmeadow_boss_01_mossback_the_pantry_thief |
+| EQ-T01-HM-MOSSBACK-THE-PANTRY-THIEF-02 | gear_hearthmeadow_mossback_the_pantry_thief_02 | Stolen Apron | 1 | defence | 7–9 | 88% | 9 | 3 | free | hearthmeadow_boss_01_mossback_the_pantry_thief |
+| EQ-T01-HM-MOSSBACK-THE-PANTRY-THIEF-03 | gear_hearthmeadow_mossback_the_pantry_thief_03 | Pantry Thief's Locket | 1 | max_hp | 22–30 | 88% | 30 | 3 | free | hearthmeadow_boss_01_mossback_the_pantry_thief |
+| EQ-T01-HM-MOSSBACK-THE-PANTRY-THIEF-04 | gear_hearthmeadow_mossback_the_pantry_thief_04 | Mossback's Gilded Earrings | 1 | max_hp | 11–15 | 88% | 15 | 3 | free | hearthmeadow_boss_01_mossback_the_pantry_thief |
+| EQ-T01-HM-BRAMBLEHORN-01 | gear_hearthmeadow_bramblehorn_01 | Bramblehorn Greaves | 1 | defence | 4–6 | 88% | 6 | 3 | free | hearthmeadow_boss_02_bramblehorn |
+| EQ-T01-HM-BRAMBLEHORN-02 | gear_hearthmeadow_bramblehorn_02 | Antlered Ring | 1 | max_hp | 9–12 | 88% | 12 | 3 | free | hearthmeadow_boss_02_bramblehorn |
+| EQ-T01-HM-BRAMBLEHORN-03 | gear_hearthmeadow_bramblehorn_03 | Heartbriar Charm | 1 | max_hp | 22–30 | 88% | 30 | 3 | free | hearthmeadow_boss_02_bramblehorn |
+| EQ-T02-IQ-N01-01 | gear_ironroot_quarry_normal_01_01 | Tier 2 Legs Placeholder IQ Normal 1-1 | 3 | defence | 6–8 | 75% | 8 | 3 | free | None |
+| EQ-T02-IQ-N02-01 | gear_ironroot_quarry_normal_02_01 | Tier 2 Shield Placeholder IQ Normal 2-1 | 3 | defence | 8–11 | 75% | 11 | 3 | free | None |
+| EQ-T02-IQ-N03-01 | gear_ironroot_quarry_normal_03_01 | Tier 2 Gloves Placeholder IQ Normal 3-1 | 3 | defence | 3–4 | 75% | 4 | 3 | free | None |
+| EQ-T02-IQ-N04-01 | gear_ironroot_quarry_normal_04_01 | Tier 2 Helm Placeholder IQ Normal 4-1 | 3 | defence | 4–5 | 75% | 5 | 3 | free | None |
+| EQ-T02-IQ-E01-01 | gear_ironroot_quarry_elite_01_01 | Tier 2 Staff Placeholder IQ Elite 1-1 | 3 | attack | 7–9 | 82% | 9 | 3 | free | None |
+| EQ-T02-IQ-E01-02 | gear_ironroot_quarry_elite_01_02 | Tier 2 Chest Placeholder IQ Elite 1-2 | 3 | defence | 9–12 | 82% | 12 | 3 | free | None |
+| EQ-T02-IQ-E02-01 | gear_ironroot_quarry_elite_02_01 | Tier 2 Bow Placeholder IQ Elite 2-1 | 3 | attack | 7–9 | 82% | 9 | 3 | free | None |
+| EQ-T02-IQ-E02-02 | gear_ironroot_quarry_elite_02_02 | Tier 2 Boots Placeholder IQ Elite 2-2 | 3 | defence | 4–5 | 82% | 5 | 3 | free | None |
+| EQ-T02-IQ-E03-01 | gear_ironroot_quarry_elite_03_01 | Tier 2 Sword Placeholder IQ Elite 3-1 | 3 | attack | 7–9 | 82% | 9 | 3 | free | None |
+| EQ-T02-IQ-E03-02 | gear_ironroot_quarry_elite_03_02 | Tier 2 Gloves Placeholder IQ Elite 3-2 | 3 | defence | 3–4 | 82% | 4 | 3 | free | None |
+| EQ-T02-IQ-E04-01 | gear_ironroot_quarry_elite_04_01 | Tier 2 Dagger Placeholder IQ Elite 4-1 | 3 | attack | 6–8 | 82% | 8 | 3 | free | None |
+| EQ-T02-IQ-E04-02 | gear_ironroot_quarry_elite_04_02 | Tier 2 Shield Placeholder IQ Elite 4-2 | 3 | defence | 8–11 | 82% | 11 | 3 | free | None |
+| EQ-T02-IQ-B01-01 | gear_ironroot_quarry_boss_01_01 | Tier 2 Sword Placeholder IQ Boss 1-1 | 3 | attack | 7–9 | 88% | 9 | 3 | free | None |
+| EQ-T02-IQ-B01-02 | gear_ironroot_quarry_boss_01_02 | Tier 2 Chest Placeholder IQ Boss 1-2 | 3 | defence | 9–12 | 88% | 12 | 3 | free | None |
+| EQ-T02-IQ-B01-03 | gear_ironroot_quarry_boss_01_03 | Tier 2 Amulet Placeholder IQ Boss 1-3 | 3 | max_hp | 26–35 | 88% | 35 | 3 | free | None |
+| EQ-T02-IQ-B01-04 | gear_ironroot_quarry_boss_01_04 | Tier 2 Earring Placeholder IQ Boss 1-4 | 3 | max_hp | 14–18 | 88% | 18 | 3 | free | None |
+| EQ-T02-IQ-B02-01 | gear_ironroot_quarry_boss_02_01 | Tier 2 Axe Placeholder IQ Boss 2-1 | 3 | attack | 8–11 | 88% | 11 | 3 | free | None |
+| EQ-T02-IQ-B02-02 | gear_ironroot_quarry_boss_02_02 | Tier 2 Legs Placeholder IQ Boss 2-2 | 3 | defence | 6–8 | 88% | 8 | 3 | free | None |
+| EQ-T02-IQ-B02-03 | gear_ironroot_quarry_boss_02_03 | Tier 2 Ring Placeholder IQ Boss 2-3 | 3 | max_hp | 10–14 | 88% | 14 | 3 | free | None |
+| EQ-T03-TC-N01-01 | gear_tideglass_coast_normal_01_01 | Tier 3 Legs Placeholder TC Normal 1-1 | 6 | defence | 8–11 | 75% | 11 | 3 | free | None |
+| EQ-T03-TC-N02-01 | gear_tideglass_coast_normal_02_01 | Tier 3 Shield Placeholder TC Normal 2-1 | 6 | defence | 10–14 | 75% | 14 | 3 | free | None |
+| EQ-T03-TC-N03-01 | gear_tideglass_coast_normal_03_01 | Tier 3 Gloves Placeholder TC Normal 3-1 | 6 | defence | 4–5 | 75% | 5 | 3 | free | None |
+| EQ-T03-TC-N04-01 | gear_tideglass_coast_normal_04_01 | Tier 3 Helm Placeholder TC Normal 4-1 | 6 | defence | 5–7 | 75% | 7 | 3 | free | None |
+| EQ-T04-TC-E01-01 | gear_tideglass_coast_elite_01_01 | Tier 4 Staff Placeholder TC Elite 1-1 | 9 | attack | 10–13 | 82% | 13 | 3 | free | None |
+| EQ-T04-TC-E01-02 | gear_tideglass_coast_elite_01_02 | Tier 4 Chest Placeholder TC Elite 1-2 | 9 | defence | 16–21 | 82% | 21 | 3 | free | None |
+| EQ-T04-TC-E02-01 | gear_tideglass_coast_elite_02_01 | Tier 4 Bow Placeholder TC Elite 2-1 | 9 | attack | 10–13 | 82% | 13 | 3 | free | None |
+| EQ-T04-TC-E02-02 | gear_tideglass_coast_elite_02_02 | Tier 4 Boots Placeholder TC Elite 2-2 | 9 | defence | 8–10 | 82% | 10 | 3 | free | None |
+| EQ-T04-TC-E03-01 | gear_tideglass_coast_elite_03_01 | Tier 4 Sword Placeholder TC Elite 3-1 | 9 | attack | 10–13 | 82% | 13 | 3 | free | None |
+| EQ-T04-TC-E03-02 | gear_tideglass_coast_elite_03_02 | Tier 4 Gloves Placeholder TC Elite 3-2 | 9 | defence | 5–7 | 82% | 7 | 3 | free | None |
+| EQ-T04-TC-E04-01 | gear_tideglass_coast_elite_04_01 | Tier 4 Dagger Placeholder TC Elite 4-1 | 9 | attack | 8–11 | 82% | 11 | 3 | free | None |
+| EQ-T04-TC-E04-02 | gear_tideglass_coast_elite_04_02 | Tier 4 Shield Placeholder TC Elite 4-2 | 9 | defence | 14–19 | 82% | 19 | 3 | free | None |
+| EQ-T04-TC-B01-01 | gear_tideglass_coast_boss_01_01 | Tier 4 Sword Placeholder TC Boss 1-1 | 9 | attack | 10–13 | 88% | 13 | 3 | free | None |
+| EQ-T04-TC-B01-02 | gear_tideglass_coast_boss_01_02 | Tier 4 Chest Placeholder TC Boss 1-2 | 9 | defence | 16–21 | 88% | 21 | 3 | free | None |
+| EQ-T04-TC-B01-03 | gear_tideglass_coast_boss_01_03 | Tier 4 Amulet Placeholder TC Boss 1-3 | 9 | max_hp | 36–48 | 88% | 48 | 3 | free | None |
+| EQ-T04-TC-B01-04 | gear_tideglass_coast_boss_01_04 | Tier 4 Earring Placeholder TC Boss 1-4 | 9 | max_hp | 18–24 | 88% | 24 | 3 | free | None |
+| EQ-T04-TC-B02-01 | gear_tideglass_coast_boss_02_01 | Tier 4 Axe Placeholder TC Boss 2-1 | 9 | attack | 11–15 | 88% | 15 | 3 | free | None |
+| EQ-T04-TC-B02-02 | gear_tideglass_coast_boss_02_02 | Tier 4 Legs Placeholder TC Boss 2-2 | 9 | defence | 10–14 | 88% | 14 | 3 | free | None |
+| EQ-T04-TC-B02-03 | gear_tideglass_coast_boss_02_03 | Tier 4 Ring Placeholder TC Boss 2-3 | 9 | max_hp | 14–19 | 88% | 19 | 3 | free | None |
+| EQ-T05-TM-N01-01 | gear_thornwatch_marsh_normal_01_01 | Tier 5 Legs Placeholder TM Normal 1-1 | 12 | defence | 14–18 | 75% | 18 | 3 | free | None |
+| EQ-T05-TM-N02-01 | gear_thornwatch_marsh_normal_02_01 | Tier 5 Shield Placeholder TM Normal 2-1 | 12 | defence | 18–24 | 75% | 24 | 3 | free | None |
+| EQ-T05-TM-N03-01 | gear_thornwatch_marsh_normal_03_01 | Tier 5 Gloves Placeholder TM Normal 3-1 | 12 | defence | 7–9 | 75% | 9 | 3 | free | None |
+| EQ-T05-TM-N04-01 | gear_thornwatch_marsh_normal_04_01 | Tier 5 Helm Placeholder TM Normal 4-1 | 12 | defence | 9–12 | 75% | 12 | 3 | free | None |
+| EQ-T06-TM-E01-01 | gear_thornwatch_marsh_elite_01_01 | Tier 6 Staff Placeholder TM Elite 1-1 | 16 | attack | 14–19 | 82% | 19 | 3 | free | None |
+| EQ-T06-TM-E01-02 | gear_thornwatch_marsh_elite_01_02 | Tier 6 Chest Placeholder TM Elite 1-2 | 16 | defence | 26–34 | 82% | 34 | 3 | free | None |
+| EQ-T06-TM-E02-01 | gear_thornwatch_marsh_elite_02_01 | Tier 6 Bow Placeholder TM Elite 2-1 | 16 | attack | 14–19 | 82% | 19 | 3 | free | None |
+| EQ-T06-TM-E02-02 | gear_thornwatch_marsh_elite_02_02 | Tier 6 Boots Placeholder TM Elite 2-2 | 16 | defence | 11–15 | 82% | 15 | 3 | free | None |
+| EQ-T06-TM-E03-01 | gear_thornwatch_marsh_elite_03_01 | Tier 6 Sword Placeholder TM Elite 3-1 | 16 | attack | 14–19 | 82% | 19 | 3 | free | None |
+| EQ-T06-TM-E03-02 | gear_thornwatch_marsh_elite_03_02 | Tier 6 Gloves Placeholder TM Elite 3-2 | 16 | defence | 8–11 | 82% | 11 | 3 | free | None |
+| EQ-T06-TM-E04-01 | gear_thornwatch_marsh_elite_04_01 | Tier 6 Dagger Placeholder TM Elite 4-1 | 16 | attack | 12–16 | 82% | 16 | 3 | free | None |
+| EQ-T06-TM-E04-02 | gear_thornwatch_marsh_elite_04_02 | Tier 6 Shield Placeholder TM Elite 4-2 | 16 | defence | 22–30 | 82% | 30 | 3 | free | None |
+| EQ-T06-TM-B01-01 | gear_thornwatch_marsh_boss_01_01 | Tier 6 Sword Placeholder TM Boss 1-1 | 16 | attack | 14–19 | 88% | 19 | 3 | free | None |
+| EQ-T06-TM-B01-02 | gear_thornwatch_marsh_boss_01_02 | Tier 6 Chest Placeholder TM Boss 1-2 | 16 | defence | 26–34 | 88% | 34 | 3 | free | None |
+| EQ-T06-TM-B01-03 | gear_thornwatch_marsh_boss_01_03 | Tier 6 Amulet Placeholder TM Boss 1-3 | 16 | max_hp | 50–66 | 88% | 66 | 3 | free | None |
+| EQ-T06-TM-B01-04 | gear_thornwatch_marsh_boss_01_04 | Tier 6 Earring Placeholder TM Boss 1-4 | 16 | max_hp | 25–33 | 88% | 33 | 3 | free | None |
+| EQ-T06-TM-B02-01 | gear_thornwatch_marsh_boss_02_01 | Tier 6 Axe Placeholder TM Boss 2-1 | 16 | attack | 16–21 | 88% | 21 | 3 | free | None |
+| EQ-T06-TM-B02-02 | gear_thornwatch_marsh_boss_02_02 | Tier 6 Legs Placeholder TM Boss 2-2 | 16 | defence | 17–23 | 88% | 23 | 3 | free | None |
+| EQ-T06-TM-B02-03 | gear_thornwatch_marsh_boss_02_03 | Tier 6 Ring Placeholder TM Boss 2-3 | 16 | max_hp | 20–26 | 88% | 26 | 3 | free | None |
+| EQ-T07-SA-N01-01 | gear_sunken_archive_normal_01_01 | Tier 7 Legs Placeholder SA Normal 1-1 | 20 | defence | 21–28 | 75% | 28 | 4 | free | None |
+| EQ-T07-SA-N02-01 | gear_sunken_archive_normal_02_01 | Tier 7 Shield Placeholder SA Normal 2-1 | 20 | defence | 28–38 | 75% | 38 | 4 | free | None |
+| EQ-T07-SA-N03-01 | gear_sunken_archive_normal_03_01 | Tier 7 Gloves Placeholder SA Normal 3-1 | 20 | defence | 10–14 | 75% | 14 | 4 | free | None |
+| EQ-T07-SA-N04-01 | gear_sunken_archive_normal_04_01 | Tier 7 Helm Placeholder SA Normal 4-1 | 20 | defence | 14–19 | 75% | 19 | 4 | free | None |
+| EQ-T08-SA-E01-01 | gear_sunken_archive_elite_01_01 | Tier 8 Staff Placeholder SA Elite 1-1 | 24 | attack | 20–26 | 82% | 26 | 4 | free | None |
+| EQ-T08-SA-E01-02 | gear_sunken_archive_elite_01_02 | Tier 8 Chest Placeholder SA Elite 1-2 | 24 | defence | 40–53 | 82% | 53 | 4 | free | None |
+| EQ-T08-SA-E02-01 | gear_sunken_archive_elite_02_01 | Tier 8 Bow Placeholder SA Elite 2-1 | 24 | attack | 20–26 | 82% | 26 | 4 | free | None |
+| EQ-T08-SA-E02-02 | gear_sunken_archive_elite_02_02 | Tier 8 Boots Placeholder SA Elite 2-2 | 24 | defence | 17–23 | 82% | 23 | 4 | free | None |
+| EQ-T08-SA-E03-01 | gear_sunken_archive_elite_03_01 | Tier 8 Sword Placeholder SA Elite 3-1 | 24 | attack | 20–26 | 82% | 26 | 4 | free | None |
+| EQ-T08-SA-E03-02 | gear_sunken_archive_elite_03_02 | Tier 8 Gloves Placeholder SA Elite 3-2 | 24 | defence | 14–18 | 82% | 18 | 4 | free | None |
+| EQ-T08-SA-E04-01 | gear_sunken_archive_elite_04_01 | Tier 8 Dagger Placeholder SA Elite 4-1 | 24 | attack | 16–22 | 82% | 22 | 4 | free | None |
+| EQ-T08-SA-E04-02 | gear_sunken_archive_elite_04_02 | Tier 8 Shield Placeholder SA Elite 4-2 | 24 | defence | 35–47 | 82% | 47 | 4 | free | None |
+| EQ-T08-SA-B01-01 | gear_sunken_archive_boss_01_01 | Tier 8 Sword Placeholder SA Boss 1-1 | 24 | attack | 20–26 | 88% | 26 | 4 | free | None |
+| EQ-T08-SA-B01-02 | gear_sunken_archive_boss_01_02 | Tier 8 Chest Placeholder SA Boss 1-2 | 24 | defence | 40–53 | 88% | 53 | 4 | free | None |
+| EQ-T08-SA-B01-03 | gear_sunken_archive_boss_01_03 | Tier 8 Amulet Placeholder SA Boss 1-3 | 24 | max_hp | 68–90 | 88% | 90 | 4 | free | None |
+| EQ-T08-SA-B01-04 | gear_sunken_archive_boss_01_04 | Tier 8 Earring Placeholder SA Boss 1-4 | 24 | max_hp | 34–45 | 88% | 45 | 4 | free | None |
+| EQ-T08-SA-B02-01 | gear_sunken_archive_boss_02_01 | Tier 8 Axe Placeholder SA Boss 2-1 | 24 | attack | 22–30 | 88% | 30 | 4 | free | None |
+| EQ-T08-SA-B02-02 | gear_sunken_archive_boss_02_02 | Tier 8 Legs Placeholder SA Boss 2-2 | 24 | defence | 26–35 | 88% | 35 | 4 | free | None |
+| EQ-T08-SA-B02-03 | gear_sunken_archive_boss_02_03 | Tier 8 Ring Placeholder SA Boss 2-3 | 24 | max_hp | 27–36 | 88% | 36 | 4 | free | None |
+| EQ-T09-SR-N01-01 | gear_stormpeak_range_normal_01_01 | Tier 9 Legs Placeholder SR Normal 1-1 | 28 | defence | 32–42 | 75% | 42 | 4 | free | None |
+| EQ-T09-SR-N02-01 | gear_stormpeak_range_normal_02_01 | Tier 9 Shield Placeholder SR Normal 2-1 | 28 | defence | 42–56 | 75% | 56 | 4 | free | None |
+| EQ-T09-SR-N03-01 | gear_stormpeak_range_normal_03_01 | Tier 9 Gloves Placeholder SR Normal 3-1 | 28 | defence | 16–21 | 75% | 21 | 4 | free | None |
+| EQ-T09-SR-N04-01 | gear_stormpeak_range_normal_04_01 | Tier 9 Helm Placeholder SR Normal 4-1 | 28 | defence | 21–28 | 75% | 28 | 4 | free | None |
+| EQ-T10-SR-E01-01 | gear_stormpeak_range_elite_01_01 | Tier 10 Staff Placeholder SR Elite 1-1 | 32 | attack | 28–37 | 82% | 37 | 4 | free | None |
+| EQ-T10-SR-E01-02 | gear_stormpeak_range_elite_01_02 | Tier 10 Chest Placeholder SR Elite 1-2 | 32 | defence | 56–75 | 82% | 75 | 4 | free | None |
+| EQ-T10-SR-E02-01 | gear_stormpeak_range_elite_02_01 | Tier 10 Bow Placeholder SR Elite 2-1 | 32 | attack | 28–37 | 82% | 37 | 4 | free | None |
+| EQ-T10-SR-E02-02 | gear_stormpeak_range_elite_02_02 | Tier 10 Boots Placeholder SR Elite 2-2 | 32 | defence | 25–33 | 82% | 33 | 4 | free | None |
+| EQ-T10-SR-E03-01 | gear_stormpeak_range_elite_03_01 | Tier 10 Sword Placeholder SR Elite 3-1 | 32 | attack | 28–37 | 82% | 37 | 4 | free | None |
+| EQ-T10-SR-E03-02 | gear_stormpeak_range_elite_03_02 | Tier 10 Gloves Placeholder SR Elite 3-2 | 32 | defence | 19–25 | 82% | 25 | 4 | free | None |
+| EQ-T10-SR-E04-01 | gear_stormpeak_range_elite_04_01 | Tier 10 Dagger Placeholder SR Elite 4-1 | 32 | attack | 23–31 | 82% | 31 | 4 | free | None |
+| EQ-T10-SR-E04-02 | gear_stormpeak_range_elite_04_02 | Tier 10 Shield Placeholder SR Elite 4-2 | 32 | defence | 50–67 | 82% | 67 | 4 | free | None |
+| EQ-T10-SR-B01-01 | gear_stormpeak_range_boss_01_01 | Tier 10 Sword Placeholder SR Boss 1-1 | 32 | attack | 28–37 | 88% | 37 | 4 | free | None |
+| EQ-T10-SR-B01-02 | gear_stormpeak_range_boss_01_02 | Tier 10 Chest Placeholder SR Boss 1-2 | 32 | defence | 56–75 | 88% | 75 | 4 | free | None |
+| EQ-T10-SR-B01-03 | gear_stormpeak_range_boss_01_03 | Tier 10 Amulet Placeholder SR Boss 1-3 | 32 | max_hp | 93–124 | 88% | 124 | 4 | free | None |
+| EQ-T10-SR-B01-04 | gear_stormpeak_range_boss_01_04 | Tier 10 Earring Placeholder SR Boss 1-4 | 32 | max_hp | 46–62 | 88% | 62 | 4 | free | None |
+| EQ-T10-SR-B02-01 | gear_stormpeak_range_boss_02_01 | Tier 10 Axe Placeholder SR Boss 2-1 | 32 | attack | 32–42 | 88% | 42 | 4 | free | None |
+| EQ-T10-SR-B02-02 | gear_stormpeak_range_boss_02_02 | Tier 10 Legs Placeholder SR Boss 2-2 | 32 | defence | 38–50 | 88% | 50 | 4 | free | None |
+| EQ-T10-SR-B02-03 | gear_stormpeak_range_boss_02_03 | Tier 10 Ring Placeholder SR Boss 2-3 | 32 | max_hp | 38–50 | 88% | 50 | 4 | free | None |
+| EQ-T11-OF-N01-01 | gear_obsidian_foundry_normal_01_01 | Tier 11 Legs Placeholder OF Normal 1-1 | 37 | defence | 46–61 | 75% | 61 | 4 | free | None |
+| EQ-T11-OF-N02-01 | gear_obsidian_foundry_normal_02_01 | Tier 11 Shield Placeholder OF Normal 2-1 | 37 | defence | 61–81 | 75% | 81 | 4 | free | None |
+| EQ-T11-OF-N03-01 | gear_obsidian_foundry_normal_03_01 | Tier 11 Gloves Placeholder OF Normal 3-1 | 37 | defence | 22–30 | 75% | 30 | 4 | free | None |
+| EQ-T11-OF-N04-01 | gear_obsidian_foundry_normal_04_01 | Tier 11 Helm Placeholder OF Normal 4-1 | 37 | defence | 30–40 | 75% | 40 | 4 | free | None |
+| EQ-T12-OF-E01-01 | gear_obsidian_foundry_elite_01_01 | Tier 12 Staff Placeholder OF Elite 1-1 | 42 | attack | 39–52 | 82% | 52 | 4 | free | None |
+| EQ-T12-OF-E01-02 | gear_obsidian_foundry_elite_01_02 | Tier 12 Chest Placeholder OF Elite 1-2 | 42 | defence | 82–109 | 82% | 109 | 4 | free | None |
+| EQ-T12-OF-E02-01 | gear_obsidian_foundry_elite_02_01 | Tier 12 Bow Placeholder OF Elite 2-1 | 42 | attack | 39–52 | 82% | 52 | 4 | free | None |
+| EQ-T12-OF-E02-02 | gear_obsidian_foundry_elite_02_02 | Tier 12 Boots Placeholder OF Elite 2-2 | 42 | defence | 36–48 | 82% | 48 | 4 | free | None |
+| EQ-T12-OF-E03-01 | gear_obsidian_foundry_elite_03_01 | Tier 12 Sword Placeholder OF Elite 3-1 | 42 | attack | 39–52 | 82% | 52 | 4 | free | None |
+| EQ-T12-OF-E03-02 | gear_obsidian_foundry_elite_03_02 | Tier 12 Gloves Placeholder OF Elite 3-2 | 42 | defence | 27–36 | 82% | 36 | 4 | free | None |
+| EQ-T12-OF-E04-01 | gear_obsidian_foundry_elite_04_01 | Tier 12 Dagger Placeholder OF Elite 4-1 | 42 | attack | 33–44 | 82% | 44 | 4 | free | None |
+| EQ-T12-OF-E04-02 | gear_obsidian_foundry_elite_04_02 | Tier 12 Shield Placeholder OF Elite 4-2 | 42 | defence | 73–97 | 82% | 97 | 4 | free | None |
+| EQ-T12-OF-B01-01 | gear_obsidian_foundry_boss_01_01 | Tier 12 Sword Placeholder OF Boss 1-1 | 42 | attack | 39–52 | 88% | 52 | 4 | free | None |
+| EQ-T12-OF-B01-02 | gear_obsidian_foundry_boss_01_02 | Tier 12 Chest Placeholder OF Boss 1-2 | 42 | defence | 82–109 | 88% | 109 | 4 | free | None |
+| EQ-T12-OF-B01-03 | gear_obsidian_foundry_boss_01_03 | Tier 12 Amulet Placeholder OF Boss 1-3 | 42 | max_hp | 128–170 | 88% | 170 | 4 | free | None |
+| EQ-T12-OF-B01-04 | gear_obsidian_foundry_boss_01_04 | Tier 12 Earring Placeholder OF Boss 1-4 | 42 | max_hp | 64–85 | 88% | 85 | 4 | free | None |
+| EQ-T12-OF-B02-01 | gear_obsidian_foundry_boss_02_01 | Tier 12 Axe Placeholder OF Boss 2-1 | 42 | attack | 44–59 | 88% | 59 | 4 | free | None |
+| EQ-T12-OF-B02-02 | gear_obsidian_foundry_boss_02_02 | Tier 12 Legs Placeholder OF Boss 2-2 | 42 | defence | 55–73 | 88% | 73 | 4 | free | None |
+| EQ-T12-OF-B02-03 | gear_obsidian_foundry_boss_02_03 | Tier 12 Ring Placeholder OF Boss 2-3 | 42 | max_hp | 51–68 | 88% | 68 | 4 | free | None |
+| EQ-T13-MN-N01-01 | gear_moonveil_necropolis_normal_01_01 | Tier 13 Legs Placeholder MN Normal 1-1 | 47 | defence | 65–87 | 75% | 87 | 5 | free | None |
+| EQ-T13-MN-N02-01 | gear_moonveil_necropolis_normal_02_01 | Tier 13 Shield Placeholder MN Normal 2-1 | 47 | defence | 86–115 | 75% | 115 | 5 | free | None |
+| EQ-T13-MN-N03-01 | gear_moonveil_necropolis_normal_03_01 | Tier 13 Gloves Placeholder MN Normal 3-1 | 47 | defence | 32–43 | 75% | 43 | 5 | free | None |
+| EQ-T13-MN-N04-01 | gear_moonveil_necropolis_normal_04_01 | Tier 13 Helm Placeholder MN Normal 4-1 | 47 | defence | 44–58 | 75% | 58 | 5 | free | None |
+| EQ-T14-MN-E01-01 | gear_moonveil_necropolis_elite_01_01 | Tier 14 Staff Placeholder MN Elite 1-1 | 52 | attack | 54–72 | 82% | 72 | 5 | free | None |
+| EQ-T14-MN-E01-02 | gear_moonveil_necropolis_elite_01_02 | Tier 14 Chest Placeholder MN Elite 1-2 | 52 | defence | 117–156 | 82% | 156 | 5 | free | None |
+| EQ-T14-MN-E02-01 | gear_moonveil_necropolis_elite_02_01 | Tier 14 Bow Placeholder MN Elite 2-1 | 52 | attack | 54–72 | 82% | 72 | 5 | free | None |
+| EQ-T14-MN-E02-02 | gear_moonveil_necropolis_elite_02_02 | Tier 14 Boots Placeholder MN Elite 2-2 | 52 | defence | 52–69 | 82% | 69 | 5 | free | None |
+| EQ-T14-MN-E03-01 | gear_moonveil_necropolis_elite_03_01 | Tier 14 Sword Placeholder MN Elite 3-1 | 52 | attack | 54–72 | 82% | 72 | 5 | free | None |
+| EQ-T14-MN-E03-02 | gear_moonveil_necropolis_elite_03_02 | Tier 14 Gloves Placeholder MN Elite 3-2 | 52 | defence | 39–52 | 82% | 52 | 5 | free | None |
+| EQ-T14-MN-E04-01 | gear_moonveil_necropolis_elite_04_01 | Tier 14 Dagger Placeholder MN Elite 4-1 | 52 | attack | 46–62 | 82% | 62 | 5 | free | None |
+| EQ-T14-MN-E04-02 | gear_moonveil_necropolis_elite_04_02 | Tier 14 Shield Placeholder MN Elite 4-2 | 52 | defence | 104–138 | 82% | 138 | 5 | free | None |
+| EQ-T14-MN-B01-01 | gear_moonveil_necropolis_boss_01_01 | Tier 14 Sword Placeholder MN Boss 1-1 | 52 | attack | 54–72 | 88% | 72 | 5 | free | None |
+| EQ-T14-MN-B01-02 | gear_moonveil_necropolis_boss_01_02 | Tier 14 Chest Placeholder MN Boss 1-2 | 52 | defence | 117–156 | 88% | 156 | 5 | free | None |
+| EQ-T14-MN-B01-03 | gear_moonveil_necropolis_boss_01_03 | Tier 14 Amulet Placeholder MN Boss 1-3 | 52 | max_hp | 175–233 | 88% | 233 | 5 | free | None |
+| EQ-T14-MN-B01-04 | gear_moonveil_necropolis_boss_01_04 | Tier 14 Earring Placeholder MN Boss 1-4 | 52 | max_hp | 87–116 | 88% | 116 | 5 | free | None |
+| EQ-T14-MN-B02-01 | gear_moonveil_necropolis_boss_02_01 | Tier 14 Axe Placeholder MN Boss 2-1 | 52 | attack | 62–83 | 88% | 83 | 5 | free | None |
+| EQ-T14-MN-B02-02 | gear_moonveil_necropolis_boss_02_02 | Tier 14 Legs Placeholder MN Boss 2-2 | 52 | defence | 78–104 | 88% | 104 | 5 | free | None |
+| EQ-T14-MN-B02-03 | gear_moonveil_necropolis_boss_02_03 | Tier 14 Ring Placeholder MN Boss 2-3 | 52 | max_hp | 70–93 | 88% | 93 | 5 | free | None |
+| EQ-T15-VE-N01-01 | gear_verdant_expanse_normal_01_01 | Tier 15 Legs Placeholder VE Normal 1-1 | 58 | defence | 93–124 | 75% | 124 | 5 | seal_eligible_bound | None |
+| EQ-T15-VE-N02-01 | gear_verdant_expanse_normal_02_01 | Tier 15 Shield Placeholder VE Normal 2-1 | 58 | defence | 124–166 | 75% | 166 | 5 | seal_eligible_bound | None |
+| EQ-T15-VE-N03-01 | gear_verdant_expanse_normal_03_01 | Tier 15 Gloves Placeholder VE Normal 3-1 | 58 | defence | 46–62 | 75% | 62 | 5 | seal_eligible_bound | None |
+| EQ-T15-VE-N04-01 | gear_verdant_expanse_normal_04_01 | Tier 15 Helm Placeholder VE Normal 4-1 | 58 | defence | 62–83 | 75% | 83 | 5 | seal_eligible_bound | None |
+| EQ-T16-VE-E01-01 | gear_verdant_expanse_elite_01_01 | Tier 16 Staff Placeholder VE Elite 1-1 | 64 | attack | 76–102 | 82% | 102 | 5 | seal_eligible_bound | None |
+| EQ-T16-VE-E01-02 | gear_verdant_expanse_elite_01_02 | Tier 16 Chest Placeholder VE Elite 1-2 | 64 | defence | 166–222 | 82% | 222 | 5 | seal_eligible_bound | None |
+| EQ-T16-VE-E02-01 | gear_verdant_expanse_elite_02_01 | Tier 16 Bow Placeholder VE Elite 2-1 | 64 | attack | 76–102 | 82% | 102 | 5 | seal_eligible_bound | None |
+| EQ-T16-VE-E02-02 | gear_verdant_expanse_elite_02_02 | Tier 16 Boots Placeholder VE Elite 2-2 | 64 | defence | 74–99 | 82% | 99 | 5 | seal_eligible_bound | None |
+| EQ-T16-VE-E03-01 | gear_verdant_expanse_elite_03_01 | Tier 16 Sword Placeholder VE Elite 3-1 | 64 | attack | 76–102 | 82% | 102 | 5 | seal_eligible_bound | None |
+| EQ-T16-VE-E03-02 | gear_verdant_expanse_elite_03_02 | Tier 16 Gloves Placeholder VE Elite 3-2 | 64 | defence | 56–74 | 82% | 74 | 5 | seal_eligible_bound | None |
+| EQ-T16-VE-E04-01 | gear_verdant_expanse_elite_04_01 | Tier 16 Dagger Placeholder VE Elite 4-1 | 64 | attack | 64–86 | 82% | 86 | 5 | seal_eligible_bound | None |
+| EQ-T16-VE-E04-02 | gear_verdant_expanse_elite_04_02 | Tier 16 Shield Placeholder VE Elite 4-2 | 64 | defence | 148–198 | 82% | 198 | 5 | seal_eligible_bound | None |
+| EQ-T16-VE-B01-01 | gear_verdant_expanse_boss_01_01 | Tier 16 Sword Placeholder VE Boss 1-1 | 64 | attack | 76–102 | 88% | 102 | 5 | seal_eligible_bound | None |
+| EQ-T16-VE-B01-02 | gear_verdant_expanse_boss_01_02 | Tier 16 Chest Placeholder VE Boss 1-2 | 64 | defence | 166–222 | 88% | 222 | 5 | seal_eligible_bound | None |
+| EQ-T16-VE-B01-03 | gear_verdant_expanse_boss_01_03 | Tier 16 Amulet Placeholder VE Boss 1-3 | 64 | max_hp | 239–319 | 88% | 319 | 5 | seal_eligible_bound | None |
+| EQ-T16-VE-B01-04 | gear_verdant_expanse_boss_01_04 | Tier 16 Earring Placeholder VE Boss 1-4 | 64 | max_hp | 120–160 | 88% | 160 | 5 | seal_eligible_bound | None |
+| EQ-T16-VE-B02-01 | gear_verdant_expanse_boss_02_01 | Tier 16 Axe Placeholder VE Boss 2-1 | 64 | attack | 88–117 | 88% | 117 | 5 | seal_eligible_bound | None |
+| EQ-T16-VE-B02-02 | gear_verdant_expanse_boss_02_02 | Tier 16 Legs Placeholder VE Boss 2-2 | 64 | defence | 111–148 | 88% | 148 | 5 | seal_eligible_bound | None |
+| EQ-T16-VE-B02-03 | gear_verdant_expanse_boss_02_03 | Tier 16 Ring Placeholder VE Boss 2-3 | 64 | max_hp | 96–128 | 88% | 128 | 5 | seal_eligible_bound | None |
+| EQ-T17-CR-N01-01 | gear_crystal_rift_normal_01_01 | Tier 17 Legs Placeholder CR Normal 1-1 | 71 | defence | 133–177 | 75% | 177 | 5 | seal_eligible_bound | None |
+| EQ-T17-CR-N02-01 | gear_crystal_rift_normal_02_01 | Tier 17 Shield Placeholder CR Normal 2-1 | 71 | defence | 177–236 | 75% | 236 | 5 | seal_eligible_bound | None |
+| EQ-T17-CR-N03-01 | gear_crystal_rift_normal_03_01 | Tier 17 Gloves Placeholder CR Normal 3-1 | 71 | defence | 66–88 | 75% | 88 | 5 | seal_eligible_bound | None |
+| EQ-T17-CR-N04-01 | gear_crystal_rift_normal_04_01 | Tier 17 Helm Placeholder CR Normal 4-1 | 71 | defence | 88–118 | 75% | 118 | 5 | seal_eligible_bound | None |
+| EQ-T18-CR-E01-01 | gear_crystal_rift_elite_01_01 | Tier 18 Staff Placeholder CR Elite 1-1 | 78 | attack | 107–143 | 82% | 143 | 5 | seal_eligible_bound | None |
+| EQ-T18-CR-E01-02 | gear_crystal_rift_elite_01_02 | Tier 18 Chest Placeholder CR Elite 1-2 | 78 | defence | 237–316 | 82% | 316 | 5 | seal_eligible_bound | None |
+| EQ-T18-CR-E02-01 | gear_crystal_rift_elite_02_01 | Tier 18 Bow Placeholder CR Elite 2-1 | 78 | attack | 107–143 | 82% | 143 | 5 | seal_eligible_bound | None |
+| EQ-T18-CR-E02-02 | gear_crystal_rift_elite_02_02 | Tier 18 Boots Placeholder CR Elite 2-2 | 78 | defence | 106–141 | 82% | 141 | 5 | seal_eligible_bound | None |
+| EQ-T18-CR-E03-01 | gear_crystal_rift_elite_03_01 | Tier 18 Sword Placeholder CR Elite 3-1 | 78 | attack | 107–143 | 82% | 143 | 5 | seal_eligible_bound | None |
+| EQ-T18-CR-E03-02 | gear_crystal_rift_elite_03_02 | Tier 18 Gloves Placeholder CR Elite 3-2 | 78 | defence | 79–105 | 82% | 105 | 5 | seal_eligible_bound | None |
+| EQ-T18-CR-E04-01 | gear_crystal_rift_elite_04_01 | Tier 18 Dagger Placeholder CR Elite 4-1 | 78 | attack | 91–121 | 82% | 121 | 5 | seal_eligible_bound | None |
+| EQ-T18-CR-E04-02 | gear_crystal_rift_elite_04_02 | Tier 18 Shield Placeholder CR Elite 4-2 | 78 | defence | 211–281 | 82% | 281 | 5 | seal_eligible_bound | None |
+| EQ-T18-CR-B01-01 | gear_crystal_rift_boss_01_01 | Tier 18 Sword Placeholder CR Boss 1-1 | 78 | attack | 107–143 | 88% | 143 | 5 | seal_eligible_bound | None |
+| EQ-T18-CR-B01-02 | gear_crystal_rift_boss_01_02 | Tier 18 Chest Placeholder CR Boss 1-2 | 78 | defence | 237–316 | 88% | 316 | 5 | seal_eligible_bound | None |
+| EQ-T18-CR-B01-03 | gear_crystal_rift_boss_01_03 | Tier 18 Amulet Placeholder CR Boss 1-3 | 78 | max_hp | 328–438 | 88% | 438 | 5 | seal_eligible_bound | None |
+| EQ-T18-CR-B01-04 | gear_crystal_rift_boss_01_04 | Tier 18 Earring Placeholder CR Boss 1-4 | 78 | max_hp | 164–219 | 88% | 219 | 5 | seal_eligible_bound | None |
+| EQ-T18-CR-B02-01 | gear_crystal_rift_boss_02_01 | Tier 18 Axe Placeholder CR Boss 2-1 | 78 | attack | 123–164 | 88% | 164 | 5 | seal_eligible_bound | None |
+| EQ-T18-CR-B02-02 | gear_crystal_rift_boss_02_02 | Tier 18 Legs Placeholder CR Boss 2-2 | 78 | defence | 158–211 | 88% | 211 | 5 | seal_eligible_bound | None |
+| EQ-T18-CR-B02-03 | gear_crystal_rift_boss_02_03 | Tier 18 Ring Placeholder CR Boss 2-3 | 78 | max_hp | 131–175 | 88% | 175 | 5 | seal_eligible_bound | None |
+| EQ-T19-VC-N01-01 | gear_voidborne_citadel_normal_01_01 | Tier 19 Legs Placeholder VC Normal 1-1 | 86 | defence | 189–252 | 75% | 252 | 6 | seal_eligible_bound | None |
+| EQ-T19-VC-N02-01 | gear_voidborne_citadel_normal_02_01 | Tier 19 Shield Placeholder VC Normal 2-1 | 86 | defence | 252–336 | 75% | 336 | 6 | seal_eligible_bound | None |
+| EQ-T19-VC-N03-01 | gear_voidborne_citadel_normal_03_01 | Tier 19 Gloves Placeholder VC Normal 3-1 | 86 | defence | 94–126 | 75% | 126 | 6 | seal_eligible_bound | None |
+| EQ-T19-VC-N04-01 | gear_voidborne_citadel_normal_04_01 | Tier 19 Helm Placeholder VC Normal 4-1 | 86 | defence | 126–168 | 75% | 168 | 6 | seal_eligible_bound | None |
+| EQ-T19-VC-E01-01 | gear_voidborne_citadel_elite_01_01 | Tier 19 Staff Placeholder VC Elite 1-1 | 86 | attack | 127–169 | 82% | 169 | 6 | seal_eligible_bound | None |
+| EQ-T19-VC-E01-02 | gear_voidborne_citadel_elite_01_02 | Tier 19 Chest Placeholder VC Elite 1-2 | 86 | defence | 284–378 | 82% | 378 | 6 | seal_eligible_bound | None |
+| EQ-T19-VC-E02-01 | gear_voidborne_citadel_elite_02_01 | Tier 19 Bow Placeholder VC Elite 2-1 | 86 | attack | 127–169 | 82% | 169 | 6 | seal_eligible_bound | None |
+| EQ-T19-VC-E02-02 | gear_voidborne_citadel_elite_02_02 | Tier 19 Boots Placeholder VC Elite 2-2 | 86 | defence | 126–168 | 82% | 168 | 6 | seal_eligible_bound | None |
+| EQ-T19-VC-E03-01 | gear_voidborne_citadel_elite_03_01 | Tier 19 Sword Placeholder VC Elite 3-1 | 86 | attack | 127–169 | 82% | 169 | 6 | seal_eligible_bound | None |
+| EQ-T19-VC-E03-02 | gear_voidborne_citadel_elite_03_02 | Tier 19 Gloves Placeholder VC Elite 3-2 | 86 | defence | 94–126 | 82% | 126 | 6 | seal_eligible_bound | None |
+| EQ-T19-VC-E04-01 | gear_voidborne_citadel_elite_04_01 | Tier 19 Dagger Placeholder VC Elite 4-1 | 86 | attack | 108–144 | 82% | 144 | 6 | seal_eligible_bound | None |
+| EQ-T19-VC-E04-02 | gear_voidborne_citadel_elite_04_02 | Tier 19 Shield Placeholder VC Elite 4-2 | 86 | defence | 252–336 | 82% | 336 | 6 | seal_eligible_bound | None |
+| EQ-T19-VC-B01-01 | gear_voidborne_citadel_boss_01_01 | Tier 19 Sword Placeholder VC Boss 1-1 | 86 | attack | 127–169 | 94% | 169 | 6 | seal_eligible_bound | None |
+| EQ-T19-VC-B01-02 | gear_voidborne_citadel_boss_01_02 | Tier 19 Chest Placeholder VC Boss 1-2 | 86 | defence | 284–378 | 90% | 378 | 6 | seal_eligible_bound | None |
+| EQ-T19-VC-B01-03 | gear_voidborne_citadel_boss_01_03 | Tier 19 Amulet Placeholder VC Boss 1-3 | 86 | max_hp | 384–512 | 90% | 512 | 6 | seal_eligible_bound | None |
+| EQ-T19-VC-B01-04 | gear_voidborne_citadel_boss_01_04 | Tier 19 Earring Placeholder VC Boss 1-4 | 86 | max_hp | 192–256 | 90% | 256 | 6 | seal_eligible_bound | None |
+| EQ-T19-VC-B02-01 | gear_voidborne_citadel_boss_02_01 | Tier 19 Axe Placeholder VC Boss 2-1 | 86 | attack | 146–194 | 94% | 194 | 6 | seal_eligible_bound | None |
+| EQ-T19-VC-B02-02 | gear_voidborne_citadel_boss_02_02 | Tier 19 Legs Placeholder VC Boss 2-2 | 86 | defence | 189–252 | 90% | 252 | 6 | seal_eligible_bound | None |
+| EQ-T19-VC-B02-03 | gear_voidborne_citadel_boss_02_03 | Tier 19 Ring Placeholder VC Boss 2-3 | 86 | max_hp | 154–205 | 90% | 205 | 6 | seal_eligible_bound | None |
+| EQ-T19-AW-N01-01 | gear_astral_wastes_normal_01_01 | Tier 19 Legs Placeholder AW Normal 1-1 | 86 | defence | 189–252 | 75% | 252 | 6 | seal_eligible_bound | None |
+| EQ-T19-AW-N02-01 | gear_astral_wastes_normal_02_01 | Tier 19 Shield Placeholder AW Normal 2-1 | 86 | defence | 252–336 | 75% | 336 | 6 | seal_eligible_bound | None |
+| EQ-T19-AW-N03-01 | gear_astral_wastes_normal_03_01 | Tier 19 Gloves Placeholder AW Normal 3-1 | 86 | defence | 94–126 | 75% | 126 | 6 | seal_eligible_bound | None |
+| EQ-T19-AW-N04-01 | gear_astral_wastes_normal_04_01 | Tier 19 Helm Placeholder AW Normal 4-1 | 86 | defence | 126–168 | 75% | 168 | 6 | seal_eligible_bound | None |
+| EQ-T20-AW-E01-01 | gear_astral_wastes_elite_01_01 | Tier 20 Staff Placeholder AW Elite 1-1 | 95 | attack | 150–200 | 82% | 200 | 6 | seal_eligible_bound | None |
+| EQ-T20-AW-E01-02 | gear_astral_wastes_elite_01_02 | Tier 20 Chest Placeholder AW Elite 1-2 | 95 | defence | 338–451 | 82% | 451 | 6 | seal_eligible_bound | None |
+| EQ-T20-AW-E02-01 | gear_astral_wastes_elite_02_01 | Tier 20 Bow Placeholder AW Elite 2-1 | 95 | attack | 150–200 | 82% | 200 | 6 | seal_eligible_bound | None |
+| EQ-T20-AW-E02-02 | gear_astral_wastes_elite_02_02 | Tier 20 Boots Placeholder AW Elite 2-2 | 95 | defence | 151–201 | 82% | 201 | 6 | seal_eligible_bound | None |
+| EQ-T20-AW-E03-01 | gear_astral_wastes_elite_03_01 | Tier 20 Sword Placeholder AW Elite 3-1 | 95 | attack | 150–200 | 82% | 200 | 6 | seal_eligible_bound | None |
+| EQ-T20-AW-E03-02 | gear_astral_wastes_elite_03_02 | Tier 20 Gloves Placeholder AW Elite 3-2 | 95 | defence | 112–150 | 82% | 150 | 6 | seal_eligible_bound | None |
+| EQ-T20-AW-E04-01 | gear_astral_wastes_elite_04_01 | Tier 20 Dagger Placeholder AW Elite 4-1 | 95 | attack | 128–170 | 82% | 170 | 6 | seal_eligible_bound | None |
+| EQ-T20-AW-E04-02 | gear_astral_wastes_elite_04_02 | Tier 20 Shield Placeholder AW Elite 4-2 | 95 | defence | 301–401 | 82% | 401 | 6 | seal_eligible_bound | None |
+| EQ-T20-AW-B01-01 | gear_astral_wastes_boss_01_01 | Tier 20 Sword Placeholder AW Boss 1-1 | 95 | attack | 150–200 | 94% | 200 | 6 | seal_eligible_bound | None |
+| EQ-T20-AW-B01-02 | gear_astral_wastes_boss_01_02 | Tier 20 Chest Placeholder AW Boss 1-2 | 95 | defence | 338–451 | 90% | 451 | 6 | seal_eligible_bound | None |
+| EQ-T20-AW-B01-03 | gear_astral_wastes_boss_01_03 | Tier 20 Amulet Placeholder AW Boss 1-3 | 95 | max_hp | 450–600 | 90% | 600 | 6 | seal_eligible_bound | None |
+| EQ-T20-AW-B01-04 | gear_astral_wastes_boss_01_04 | Tier 20 Earring Placeholder AW Boss 1-4 | 95 | max_hp | 225–300 | 90% | 300 | 6 | seal_eligible_bound | None |
+| EQ-T20-AW-B02-01 | gear_astral_wastes_boss_02_01 | Tier 20 Axe Placeholder AW Boss 2-1 | 95 | attack | 172–230 | 94% | 230 | 6 | seal_eligible_bound | None |
+| EQ-T20-AW-B02-02 | gear_astral_wastes_boss_02_02 | Tier 20 Legs Placeholder AW Boss 2-2 | 95 | defence | 226–301 | 90% | 301 | 6 | seal_eligible_bound | None |
+| EQ-T20-AW-B02-03 | gear_astral_wastes_boss_02_03 | Tier 20 Ring Placeholder AW Boss 2-3 | 95 | max_hp | 180–240 | 90% | 240 | 6 | seal_eligible_bound | None |
