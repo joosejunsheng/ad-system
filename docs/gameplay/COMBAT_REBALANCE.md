@@ -202,6 +202,12 @@ So there are only three coherent ways to retain this direction:
 
 Candidate v2 is retained as evidence and is not applied to canonical content. The next decision must choose one of these activity roles before changing further numbers.
 
+### Candidate v3 — harder outgoing damage, not applied
+
+The revised candidate retains **7× elite HP** and **10× boss HP**, and raises outgoing multipliers to **1.25× elite** and **1.50× boss**. This is the selected “reasonably harder” damage layer: elites deal 25% more than normals, bosses 50% more, while HP remains the larger preparation check.
+
+It was tested against the corrected all-99/Tier-20-base bound. The result confirms that this makes the rank curve harder as intended, but is not Farm-safe or endgame-viable under the present equipment model: Crystal elite falls to **80.75%**, Astral elite to **33.25%**, Verdant boss to **50%**, and Voidborne/Astral bosses to **0%**. Candidate v3 therefore remains a documented probe, not canonical content.
+
 ## Files expected to change
 
 - `ad-backend/cmd/balanceaudit/` — reproducible real-engine scenario report.
