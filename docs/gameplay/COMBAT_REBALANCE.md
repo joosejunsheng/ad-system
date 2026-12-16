@@ -133,6 +133,51 @@ A Farm terminates after defeat. If a randomly selected elite has a 70% win rate,
 
 This candidate proves that the scaling defect can be corrected systemically. It does **not** yet prove the final endgame is correctly hard: that needs sustained HP/food, rolled gear, and boss-specific scenario contracts.
 
+### Audit-fixture correction, 2026-12-16
+
+The initial focused-base fixture omitted the second ring's base Max HP even though the equipment layout has two ring positions. The audit harness has been corrected to include both rings. This does not rehabilitate the original live curve or justify promoting candidate v1; all candidate results above must be re-run before any acceptance decision. This is exactly why a named, tested fixture is required rather than an ad hoc one-off script.
+
+## Level-99 calibration bounds — candidate v1, not applied
+
+The following matrix was re-run after the two-ring correction. Each cell is `win rate / mean winning duration`, with 100 deterministic seeds per monster aggregated by zone/rank. Both profiles use all seven attributes at level 99; no food, random modifier lines, temporary effects, or carried-Farm HP is included.
+
+- **Naked 99** is a permanent-attribute ceiling without equipment. It is useful only for locating monster-curve scale; it is not a reachable intended endgame loadout.
+- **Base-gear 99** adds maximum Tier-20 **base lines** in every slot, including two rings. It is still **not best equipment**: it excludes every random modifier and ignores which source-ranked templates can actually coexist.
+
+| Zone | Naked 99 normal / elite / boss | Base-gear 99 normal / elite / boss |
+|---|---|---|
+| Hearthmeadow | 100% / 3.27s · 100% / 9.56s · 100% / 18.46s | 100% / 1.99s · 100% / 5.37s · 100% / 10.13s |
+| Ironroot Quarry | 100% / 3.99s · 100% / 12.18s · 100% / 24.80s | 100% / 2.44s · 100% / 7.10s · 100% / 13.99s |
+| Tideglass Coast | 100% / 5.02s · 100% / 15.33s · 100% / 26.23s | 100% / 3.06s · 100% / 8.81s · 100% / 15.08s |
+| Thornwatch Marsh | 100% / 6.23s · 100% / 20.13s · 100% / 40.79s | 100% / 3.74s · 100% / 11.20s · 100% / 22.46s |
+| Sunken Archive | 100% / 7.87s · 100% / 25.42s · 100% / 42.37s | 100% / 4.52s · 100% / 14.20s · 100% / 24.03s |
+| Stormpeak Range | 100% / 9.88s · 100% / 33.08s · 100% / 70.13s | 100% / 5.92s · 100% / 18.17s · 100% / 36.91s |
+| Obsidian Foundry | 100% / 12.67s · 100% / 42.77s · 100% / 66.97s | 100% / 7.33s · 100% / 23.46s · 100% / 38.14s |
+| Moonveil Necropolis | 100% / 15.95s · 100% / 55.82s · 100% / 85.16s | 100% / 9.28s · 100% / 30.01s · 100% / 48.31s |
+| Verdant Expanse | 100% / 20.33s · 100% / 73.43s · 39.5% / 111.03s | 100% / 11.66s · 100% / 39.23s · 100% / 83.35s |
+| Crystal Rift | 100% / 26.28s · 60.5% / 81.02s · 0% | 100% / 15.03s · 100% / 51.20s · 100% / 76.61s |
+| Voidborne Citadel | 100% / 33.58s · 50% / 90.15s · 0% | 100% / 19.06s · 100% / 67.97s · 100% / 96.63s |
+| Astral Wastes | 100% / 43.17s · 42.5% / 115.82s · 0% | 100% / 24.41s · 100% / 91.37s · 100% / 122.12s |
+
+### What this does and does not establish
+
+1. **The candidate's normal curve is scalable:** even naked all-99 survives final normals, while base-tier-20 gear makes final normals a 24-second clear.
+2. **Equipment is mandatory for endgame elites and bosses:** naked all-99 is not enough after Verdant for bosses or after Moonveil for reliable elites; base Tier-20 lines restore 100% in this full-HP, no-food encounter probe.
+3. **This does not demonstrate a valid hard endgame yet:** base gear clears the final boss in 122 seconds, below the provisional 180–420 second final-boss target. Conversely, the current test ignores sustained-Farm HP, food budgets and the exact target-farmed modifier set. A real final build may either shorten that kill excessively or require defensive substitutions. Both effects must be measured before tuning.
+
+### “Best equipment” is target-specific, not one loadout
+
+The current stat pipeline makes the apparent best line depend on the enemy and the rest of the loadout:
+
+| Encounter objective | Lines that usually gain value | Why a universal best item does not exist |
+|---|---|---|
+| Normal/elite Farm speed | weapon flat attack, weapon/channel attack %, attack speed, physical damage, accuracy or penetration when relevant | `bossDamage` is zero here; extra defense beyond survival is slower than offense. |
+| Boss kill time | boss damage, penetration, attack %, flat weapon attack, attack speed, critical package | Boss damage only applies against bosses. Critical value depends on crit chance, crit damage, caps, hit chance and fight duration. |
+| Long Farm survival | flat/max HP %, defense/MR, damage reduction, evasion, healing received, lifesteal | A theoretically maximal DPS set can fail a multi-encounter Farm because carried HP and the shared food stock are the real constraints. |
+| Specific monster family | the same categories after resistance, accuracy, ability cadence and physical/magic mix are known | Penetration can beat attack % against high defense; accuracy can beat crit when misses are material; no one line dominates without a defender. |
+
+Therefore the next harness must calculate a **Pareto frontier**, not a single “best equipment” number: fastest viable normal Farm set, safest sustained Farm set, entry boss set, and optimized boss-kill set. It must only use templates that can coexist and roll outcomes that are actually obtainable from their source ranks.
+
 ## Files expected to change
 
 - `ad-backend/cmd/balanceaudit/` — reproducible real-engine scenario report.
