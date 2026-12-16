@@ -39,6 +39,18 @@ Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use 
 
 ## Work log
 
+### 2026-12-16 — Source-ranked monster gear line budgets (decision 84)
+
+- **Readability correction:** monster gear now uses both rolled tier and source rank for its modifier count after the permanent base line. Normal drops use 1 / 1 / 2 / 2 / 3 modifiers across tiers 1–3, 4–7, 8–11, 12–15 and 16–20; elite drops use 2 / 2 / 3 / 3 / 4; boss drops use 2 / 3 / 4 / 5 / 6. Existing Field Gear and non-monster legacy/shop profiles retain their separately defined profiles.
+- **Meaning:** a Tier-1 normal shield is now base defense plus one modifier, while higher-rank drops visibly carry more build choices at the same tier. Equipment templates persist `line_rank`, so the server alone selects and freezes the exact source-ranked roll.
+- **Checks:** regenerated canonical content (`528` equipment templates); `python3 tools/validate_content.py`, four region-progression tests, and the 36-test legacy suite passed. Backend `go test ./...`, `go vet ./...`, `go build ./...` and diff checks passed.
+
+### 2026-12-16 — Aether Dust and live Sanctuary status (decision 83)
+
+- **Universal reward:** added account-bound Aether Dust to every defeated monster: 1 from a normal, 5 from an elite and 25 from a boss. The server stores it as a ledger-backed `aether_dust` stack and hard-caps a character at 10,000,000; manual battle, Farm settlement and boss challenge reward paths all report only the amount actually credited.
+- **Frontend:** the left profile card now renders the real `Aether Dust owned / 10,000,000` balance directly beneath the display picture. It refreshes from the server game-state projection after Farm settlement. The Sanctuary `dash-offline-banner` now reflects real active Farm state: a live player-versus-monster treatment during an encounter, a search treatment during the next-monster gap, and an honest idle prompt otherwise.
+- **Checks:** backend `go test ./...`, `go vet ./...`, `go build ./...`; frontend tests (34), TypeScript typecheck, production build and diff checks passed. Live PostgreSQL integration still requires `AETHERDUNGEON_TEST_POSTGRES_DSN`.
+
 ### 2026-12-16 — Hearthmeadow progression correction (decision 82)
 
 - **Regional bands:** replaced one-tier-pair economy regions with overlapping material bands. Hearthmeadow now exposes tiers 1–3 and Ironroot Quarry exposes tiers 2–5; every resource records its source regions and Field Gear validation requires all tier-1/tier-2 inputs to be available in Hearthmeadow.

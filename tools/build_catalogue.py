@@ -203,10 +203,10 @@ for k, (name, target) in enumerate(zip(CONSTELLATIONS, TARGETS)):
     constellations.append({'id': f'const_{k+1:02}', 'name': name, 'tier': t+1, 'required_level': LEVELS[t], 'target_skill': target, 'effect': effect, 'per_rank_percent': round(1 + 0.08*k, 1), 'ranks': 5, 'cycles_per_rank': 120 + 40*t, 'base_action_seconds': idle_action(t, 30, 'starweaving')[0], 'xp_per_action': idle_action(t, 30, 'starweaving')[1], 'uses_primary_action_slot': True, 'bonus_permanent': True, 'status': 'proposed'})
 save('constellations', {'status': 'proposed', 'bonus_cap_percent_per_skill_effect': BONUS_CAP_PERCENT, 'effects': {'yield': 'extra output per gathering cycle, carried fractionally so no randomness is involved', 'speed': 'shorter action cycle: seconds x (1 - bonus)', 'xp': 'more skill XP per cycle: XP x (1 + bonus)'}, 'rules': ['Bonuses apply only to idle training actions, never to instant crafting or enhancing rolls, item caps, attempts, or probabilities.', 'A running action keeps the bonuses it started with; new ranks apply from the next start.', 'Rank progress comes from completed study cycles of that constellation and is never lost.'], 'constellations': constellations})
 
-# Weapon stat lines (decision 68, docs/gameplay/WEAPON_STATS.md). Every
-# weapon, crafted, dropped or bought, rolls the same way: a base line of its
-# channel's flat attack, a fixed number of attribute and offense lines for its
-# tier, and a value for each line inside the tier's range. Maxima run from
+# Weapon stat lines (decision 68, docs/gameplay/WEAPON_STATS.md). Each weapon
+# has a base line of its channel's flat attack. Monster drops additionally use
+# their normal/elite/boss rank to select a smaller visible modifier budget;
+# crafted and shop equipment retain their fixed tier maximum. Maxima run from
 # the tier-1 to the tier-20 value along a curve that is steep in the low tiers
 # and flatter later (TIER_GROWTH_SHAPE, decision 75), so a tier-4 item is
 # clearly stronger than tier 1; the minimum is WEAPON_FLOOR of the maximum. A line's quality band is rolled first, then a position inside it.
@@ -262,8 +262,8 @@ save('weapon_stats', {
     'floor': WEAPON_FLOOR,
     'bands': [{'id': band, 'chance': chance, 'from': low, 'to': high} for band, chance, low, high in WEAPON_BANDS],
     'rules': [
-        'Every weapon rolls the same way whatever its source: crafted, dropped by a monster or boss, or bought.',
-        'The tier fixes how many attribute and offense lines a weapon has; which stat each line gets and its value are random.',
+        'Every weapon has one base attack line. Monster-drop modifier counts depend on both its rolled tier and its normal/elite/boss source rank; crafted and shop equipment use their explicit fixed profile.',
+        'The tier fixes modifier capacity and value ranges; a monster source rank selects how much of that capacity is used. Which stat each modifier gets and its value are random.',
         'A weapon never has the same attribute or offense stat twice. Weapons never roll defense stats, Vitality or Wisdom.',
         'A line first rolls its quality band, then a uniform position inside the band; value = min + (max - min) x position, rounded to a whole number (flat) or one decimal (percent).',
         'Rolled values are final; the colour shown is the rolled band.',
@@ -315,7 +315,8 @@ ACCESSORY_OFFENSE = {
 }
 
 def armour_lines(t):
-    return (1, 1) if t <= 3 else (1, 2) if t <= 11 else (2, 2) if t <= 15 else (2, 3)
+    # Capacity must accommodate the boss modifier budget at each tier band.
+    return (1, 1) if t <= 3 else (1, 2) if t <= 7 else (1, 3) if t <= 11 else (2, 3) if t <= 15 else (2, 4)
 def amulet_lines(t):
     return (1, 2) if t <= 3 else (1, 3) if t <= 11 else (2, 3) if t <= 15 else (2, 4) if t <= 19 else (2, 5)
 def accessory_lines(t):
@@ -456,7 +457,7 @@ for monster_id, item_specs in HEARTHMEADOW_MONSTER_DROPS:
             low, high = armour_tiers[low_tier-1]['base'][kind]['min'], armour_tiers[high_tier-1]['base'][kind]['max']
         stat = 'attack' if kind in WEAPON_TYPES else 'max_hp' if kind in ['amulet', 'ring', 'earring'] else 'defence'
         floor = {'normal': WEAPON_FLOOR, 'elite': 0.82, 'boss': 0.88}[rank]
-        equipment.append({'id':f'gear_hearthmeadow_{slug}_{n+1:02}','equipment_code':f'EQ-T{low_tier:02}-HM-{slug.upper().replace("_", "-")}-{n+1:02}','name':item_name,'tier':low_tier,'tier_weights':tier_weights,'slot':kind,'equip_skill':'combat','equip_level':level,'primary_stat':stat,'initial_min':low,'initial_max':high,'absolute_cap':high,'stat_rules':'weapon_stats' if kind in WEAPON_TYPES else 'armour_stats','roll_floor':floor,'enhancement_attempts':3,'enhancement_skill_required':1,'enhancement_material':'gem_01','enhancement_material_quantity':1,'trade_policy':'free','source':{'type':'monster_drop','monster_id':monster_id},'status':'implemented_first_region'})
+        equipment.append({'id':f'gear_hearthmeadow_{slug}_{n+1:02}','equipment_code':f'EQ-T{low_tier:02}-HM-{slug.upper().replace("_", "-")}-{n+1:02}','name':item_name,'tier':low_tier,'tier_weights':tier_weights,'line_rank':rank,'slot':kind,'equip_skill':'combat','equip_level':level,'primary_stat':stat,'initial_min':low,'initial_max':high,'absolute_cap':high,'stat_rules':'weapon_stats' if kind in WEAPON_TYPES else 'armour_stats','roll_floor':floor,'enhancement_attempts':3,'enhancement_skill_required':1,'enhancement_material':'gem_01','enhancement_material_quantity':1,'trade_policy':'free','source':{'type':'monster_drop','monster_id':monster_id},'status':'implemented_first_region'})
 
 # Full encounter gear catalogue.  Each zone deliberately has only four normal
 # targets, all four elites, and both bosses carrying gear (4 / 8 / 7 templates).
@@ -489,7 +490,7 @@ def monster_template(zone_id, monster, ordinal, item_ordinal, kind, tier, floor)
         'id': f"gear_{zone_id}_{rank}_{ordinal:02}_{item_ordinal:02}",
         'equipment_code': f"EQ-T{tier:02}-{ZONE_CODE[zone_id]}-{rank[0].upper()}{ordinal:02}-{item_ordinal:02}",
         'name': f"Tier {tier} {kind.title()} Placeholder {ZONE_CODE[zone_id]} {rank.title()} {ordinal}-{item_ordinal}",
-        'tier': tier, 'slot': kind, 'equip_skill': 'combat', 'equip_level': LEVELS[tier-1],
+        'tier': tier, 'line_rank': rank, 'slot': kind, 'equip_skill': 'combat', 'equip_level': LEVELS[tier-1],
         'primary_stat': stat, 'initial_min': low, 'initial_max': high, 'absolute_cap': high,
         'stat_rules': rules, 'roll_floor': floor, 'enhancement_attempts': 3+(tier-1)//6,
         'enhancement_skill_required': LEVELS[tier-1], 'enhancement_material': rid('gem', tier-1),

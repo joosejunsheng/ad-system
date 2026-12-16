@@ -2138,7 +2138,7 @@
       "set_defense_max": 199,
       "armour_lines": {
         "attribute": 1,
-        "defense": 2
+        "defense": 3
       },
       "amulet_lines": {
         "attribute": 1,
@@ -2396,7 +2396,7 @@
       "set_defense_max": 237,
       "armour_lines": {
         "attribute": 1,
-        "defense": 2
+        "defense": 3
       },
       "amulet_lines": {
         "attribute": 1,
@@ -2654,7 +2654,7 @@
       "set_defense_max": 284,
       "armour_lines": {
         "attribute": 1,
-        "defense": 2
+        "defense": 3
       },
       "amulet_lines": {
         "attribute": 1,
@@ -2912,7 +2912,7 @@
       "set_defense_max": 343,
       "armour_lines": {
         "attribute": 1,
-        "defense": 2
+        "defense": 3
       },
       "amulet_lines": {
         "attribute": 1,
@@ -3170,7 +3170,7 @@
       "set_defense_max": 411,
       "armour_lines": {
         "attribute": 2,
-        "defense": 2
+        "defense": 3
       },
       "amulet_lines": {
         "attribute": 2,
@@ -3428,7 +3428,7 @@
       "set_defense_max": 491,
       "armour_lines": {
         "attribute": 2,
-        "defense": 2
+        "defense": 3
       },
       "amulet_lines": {
         "attribute": 2,
@@ -3686,7 +3686,7 @@
       "set_defense_max": 588,
       "armour_lines": {
         "attribute": 2,
-        "defense": 2
+        "defense": 3
       },
       "amulet_lines": {
         "attribute": 2,
@@ -3944,7 +3944,7 @@
       "set_defense_max": 704,
       "armour_lines": {
         "attribute": 2,
-        "defense": 2
+        "defense": 3
       },
       "amulet_lines": {
         "attribute": 2,
@@ -4202,7 +4202,7 @@
       "set_defense_max": 839,
       "armour_lines": {
         "attribute": 2,
-        "defense": 3
+        "defense": 4
       },
       "amulet_lines": {
         "attribute": 2,
@@ -4460,7 +4460,7 @@
       "set_defense_max": 1001,
       "armour_lines": {
         "attribute": 2,
-        "defense": 3
+        "defense": 4
       },
       "amulet_lines": {
         "attribute": 2,
@@ -4718,7 +4718,7 @@
       "set_defense_max": 1195,
       "armour_lines": {
         "attribute": 2,
-        "defense": 3
+        "defense": 4
       },
       "amulet_lines": {
         "attribute": 2,
@@ -4976,7 +4976,7 @@
       "set_defense_max": 1427,
       "armour_lines": {
         "attribute": 2,
-        "defense": 3
+        "defense": 4
       },
       "amulet_lines": {
         "attribute": 2,
@@ -5234,7 +5234,7 @@
       "set_defense_max": 1704,
       "armour_lines": {
         "attribute": 2,
-        "defense": 3
+        "defense": 4
       },
       "amulet_lines": {
         "attribute": 2,

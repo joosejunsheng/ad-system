@@ -29,8 +29,8 @@
     }
   ],
   "rules": [
-    "Every weapon rolls the same way whatever its source: crafted, dropped by a monster or boss, or bought.",
-    "The tier fixes how many attribute and offense lines a weapon has; which stat each line gets and its value are random.",
+    "Every weapon has one base attack line. Monster-drop modifier counts depend on both its rolled tier and its normal/elite/boss source rank; crafted and shop equipment use their explicit fixed profile.",
+    "The tier fixes modifier capacity and value ranges; a monster source rank selects how much of that capacity is used. Which stat each modifier gets and its value are random.",
     "A weapon never has the same attribute or offense stat twice. Weapons never roll defense stats, Vitality or Wisdom.",
     "A line first rolls its quality band, then a uniform position inside the band; value = min + (max - min) x position, rounded to a whole number (flat) or one decimal (percent).",
     "Rolled values are final; the colour shown is the rolled band."

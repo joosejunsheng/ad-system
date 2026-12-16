@@ -285,6 +285,7 @@ for profile, table in loot_tables.items():
         assert 0 < drop['chance'] <= 1 and 1 <= drop['min'] <= drop['max'], (profile, drop)
     for drop in table.get('equipment_drops', []):
         assert drop['template_id'] in by_id and by_id[drop['template_id']]['source']['type'] in {'monster_drop', 'zone_rank_drop'}, (profile, drop)
+        assert by_id[drop['template_id']].get('line_rank') in {'normal', 'elite', 'boss'}, (profile, drop)
         assert 0 < drop['chance'] <= 1, (profile, drop)
 
 # Early Field Gear cannot be boss-gated. Hearthmeadow carries tiers 1-3 and
@@ -340,6 +341,7 @@ for monster in first_region_monsters:
         expected = 4 if monster['monster_id']=='hearthmeadow_boss_01_mossback_the_pantry_thief' else 3
     assert len(equipment_drops) == expected, (monster['monster_id'], equipment_drops)
     assert all(by_id[drop['template_id']]['source']['monster_id'] == monster['monster_id'] for drop in equipment_drops), monster['monster_id']
+    assert all(by_id[drop['template_id']]['line_rank'] == monster['rank'] for drop in equipment_drops), monster['monster_id']
     first_region_equipment_template_count += len(equipment_drops)
 assert first_region_equipment_template_count == 19, first_region_equipment_template_count
 

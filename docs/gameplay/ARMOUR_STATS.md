@@ -1,6 +1,6 @@
 # Armour and amulet stat lines
 
-**Status: decided and implemented (decision 69, 2026-12-15).** The numbers are a first balance pass, not final. The rules live in `data/content/armour_stats.json`, which `tools/build_catalogue.py` generates. Weapons are covered in [WEAPON_STATS.md](WEAPON_STATS.md); armour and amulets reuse the same roll mechanics.
+**Status: decided and implemented (decisions 69 and 84, 2026-12-16).** The numbers are a first balance pass, not final. The rules live in `data/content/armour_stats.json`, which `tools/build_catalogue.py` generates. Weapons are covered in [WEAPON_STATS.md](WEAPON_STATS.md); armour and amulets reuse the same roll mechanics.
 
 ## How a piece works
 
@@ -12,12 +12,27 @@ A character wears up to seven items: a weapon, then five armour slots (shield, h
 
 What is fixed and what is random is the same as for weapons:
 
-- **Fixed by tier:** how many attribute and bonus lines a piece has.
+- **Monster drop count:** source rank and rolled tier decide the number of modifiers after the base line.
+- **Non-monster profiles:** Field Gear, legacy gear and shop gear use their separately defined profile.
 - **Random on every craft, drop or purchase:** which stat each line gets (weighted, never the same stat twice) and each line's value.
 - **Final once rolled.** Each stored line keeps its range and roll band.
-- **Same rules for every source.** Crafting level does not change the odds.
+- **Rank is visible power.** Elite and boss monster drops can have more modifiers than normal drops at the same tier. Rank chooses only the modifier budget, never a guaranteed individual stat.
 
-## Lines per tier
+## Monster-drop modifiers per tier
+
+Every monster item has its base line plus this many random modifiers:
+
+| Tier band | Normal | Elite | Boss |
+|---|---:|---:|---:|
+| 1–3 | 1 | 2 | 2 |
+| 4–7 | 1 | 2 | 3 |
+| 8–11 | 2 | 3 | 4 |
+| 12–15 | 2 | 3 | 5 |
+| 16–20 | 3 | 4 | 6 |
+
+One modifier is a defense/utility line. At two to four modifiers, one is an attribute and the rest are defense/utility. At five or more, two are attributes and the rest are defense/utility. Amulets and accessories draw their utility lines from their mixed allowed pools.
+
+## Tier capacity for non-monster profiles
 
 | Tiers | Skill level | Armour: attribute + defense | Amulet: attribute + bonus |
 |---|---|---|---|
