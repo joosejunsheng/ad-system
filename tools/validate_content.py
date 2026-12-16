@@ -25,13 +25,16 @@ assert set(families) == {'ore', 'wood', 'herb', 'fish', 'gem', 'hide', 'fibre', 
 for family in families:
     levels=[x['required_level'] for x in resources if x['family']==family]
     assert levels==MILESTONES
-# Ores and logs are found in their home region plus at most one neighbour; every region offers at least three of each.
-for family in ['ore','wood']:
-    for r in resources:
-        if r['family']==family:
-            assert r['regions'][0]==r['region'] and 1<=len(r['regions'])<=2 and set(r['regions'])<=set(REGIONS)
-            if len(r['regions'])==2: assert abs(REGIONS.index(r['regions'][1])-REGIONS.index(r['region']))==1
-    for region in REGIONS:
+# Resource regions intentionally overlap. Every material declares all regions
+# where it can exist; the first is its canonical home. Each listed band must be
+# contiguous in the progression order, and every region must expose enough raw
+# material tiers to sustain gathering and Field Gear.
+for r in resources:
+    assert r['regions'][0]==r['region'] and r['regions'] and set(r['regions'])<=set(REGIONS), r['id']
+    indices = [REGIONS.index(region) for region in r['regions']]
+    assert indices == list(range(indices[0], indices[-1]+1)), r['id']
+for region in REGIONS:
+    for family in ['ore','wood','herb','fish','gem','hide','fibre']:
         assert sum(region in r['regions'] for r in resources if r['family']==family)>=3, f'{region} has too few {family}'
 for r in resources:
     assert r['required_skill'] in skill_ids and 1<=r['required_level']<=MAX
@@ -284,30 +287,35 @@ for profile, table in loot_tables.items():
         assert drop['template_id'] in by_id and by_id[drop['template_id']]['source']['type'] in {'monster_drop', 'zone_rank_drop'}, (profile, drop)
         assert 0 < drop['chance'] <= 1, (profile, drop)
 
-# Early Field Gear cannot be boss-gated for hides or Quartz. The tier-1/tier-2
-# combat zones give their relevant hides and Quartz on normal and elite tables,
-# while bosses have better yields.
+# Early Field Gear cannot be boss-gated. Hearthmeadow carries tiers 1-3 and
+# every tier-1/tier-2 recipe input is present in that region or below. Combat
+# hides and gems have normal/elite sources, while bosses remain better bundles.
 def combat_drop(profile, item):
     return next(drop for drop in loot_tables[profile]['drops'] if drop['item'] == item)
-early_material_zones = {'hide_01': 'hearthmeadow', 'gem_01': 'hearthmeadow', 'hide_02': 'ironroot_quarry'}
-for item, zone_id in early_material_zones.items():
-    profiles_by_rank = {
-        rank: {m['loot_profile'] for m in monsters if m['zone_id'] == zone_id and m['rank'] == rank}
-        for rank in ('normal', 'elite', 'boss')
-    }
-    assert all(profiles_by_rank.values()), (zone_id, item)
-    for rank in ('normal', 'elite'):
-        for profile in profiles_by_rank[rank]:
-            assert combat_drop(profile, item)['chance'] > 0, (profile, item)
-    elite = combat_drop(next(iter(profiles_by_rank['elite'])), item)
-    for profile in profiles_by_rank['boss']:
-        boss = combat_drop(profile, item)
-        assert boss['chance'] >= elite['chance'] and boss['max'] > elite['max'], (profile, item)
+first_region_zone = 'hearthmeadow'
+profiles_by_rank = {
+    rank: {m['loot_profile'] for m in monsters if m['zone_id'] == first_region_zone and m['rank'] == rank}
+    for rank in ('normal', 'elite', 'boss')
+}
+assert all(profiles_by_rank.values())
+def profiles_with(rank, item):
+    return [profile for profile in profiles_by_rank[rank] if any(drop['item'] == item for drop in loot_tables[profile]['drops'])]
+for item in ('hide_01', 'gem_01', 'hide_02', 'gem_02'):
+    assert profiles_with('normal', item) or profiles_with('elite', item), item
+    family, tier = by_id[item]['family'], by_id[item]['tier']
+    boss_tiers = [by_id[drop['item']]['tier'] for profile in profiles_by_rank['boss'] for drop in loot_tables[profile]['drops'] if by_id.get(drop['item'], {}).get('family') == family]
+    assert boss_tiers and max(boss_tiers) >= tier, item
+field_gear_inputs = {
+    ingredient['item_id']
+    for recipe in recipes
+    if recipe['output_id'] in by_id and by_id[recipe['output_id']].get('source', {}).get('type') == 'recipe' and by_id[recipe['output_id']].get('tier', 99) <= 2
+    for ingredient in recipe['inputs']
+}
+assert all('Hearthmeadow' in by_id[item]['regions'] for item in field_gear_inputs), field_gear_inputs
 
 # The currently active first-region backend zone is Hearthmeadow. Equipment is
 # deliberate target farming: four named normals have one template, each elite
 # has two and the bosses have four/three. Every reference keeps its source.
-first_region_zone = 'hearthmeadow'
 first_region_monsters = [m for m in monsters if m['zone_id'] == first_region_zone]
 assert first_region_monsters, first_region_zone
 targeted_normal_monsters = {
@@ -405,7 +413,7 @@ zone_order = list(dict.fromkeys(m['zone_id'] for m in monsters))
 by_monster = {m['monster_id']: m for m in monsters}
 for zone in boss_challenges['zones']:
     zone_bosses = {m['monster_id'] for m in monsters if m['zone_id'] == zone['zone_id'] and m['rank'] == 'boss'}
-    assert {boss['monster_id'] for boss in zone['bosses']} == zone_bosses and zone['final_boss_id'] in zone_bosses, zone['zone_id']
+    assert {boss['monster_id'] for boss in zone['bosses']} == zone_bosses and zone['first_boss_id'] in zone_bosses and zone['final_boss_id'] in zone_bosses, zone['zone_id']
     assert zone_order.index(zone['unlocks_zone_id']) == zone_order.index(zone['zone_id']) + 1, zone['zone_id']
     assert 0 < zone['sigil_chance'] <= 1, zone['zone_id']
     for monster in monsters:

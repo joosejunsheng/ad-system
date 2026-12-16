@@ -7,6 +7,9 @@
     "required_skill": "mining",
     "required_level": 1,
     "region": "Hearthmeadow",
+    "regions": [
+      "Hearthmeadow"
+    ],
     "use": "Gather at a mineral seam; smelt into matching bars",
     "trade_policy": "free",
     "status": "proposed",
@@ -17,11 +20,7 @@
     },
     "base_action_seconds": 10,
     "xp_per_action": 7,
-    "output_per_action": 1,
-    "regions": [
-      "Hearthmeadow",
-      "Briarwood Hills"
-    ]
+    "output_per_action": 1
   },
   {
     "id": "wood_01",
@@ -31,6 +30,9 @@
     "required_skill": "woodcutting",
     "required_level": 1,
     "region": "Hearthmeadow",
+    "regions": [
+      "Hearthmeadow"
+    ],
     "use": "Gather at a tree stand; direct material for weapons, bows and staves",
     "trade_policy": "free",
     "status": "proposed",
@@ -41,10 +43,7 @@
     },
     "base_action_seconds": 10,
     "xp_per_action": 8,
-    "output_per_action": 1,
-    "regions": [
-      "Hearthmeadow"
-    ]
+    "output_per_action": 1
   },
   {
     "id": "herb_01",
@@ -54,6 +53,9 @@
     "required_skill": "herbalism",
     "required_level": 1,
     "region": "Hearthmeadow",
+    "regions": [
+      "Hearthmeadow"
+    ],
     "use": "Gather at a herb patch; alchemy and enhancement practice",
     "trade_policy": "free",
     "status": "proposed",
@@ -74,6 +76,9 @@
     "required_skill": "fishing",
     "required_level": 1,
     "region": "Hearthmeadow",
+    "regions": [
+      "Hearthmeadow"
+    ],
     "use": "Catch at a fishing spot; food production",
     "trade_policy": "free",
     "status": "proposed",
@@ -94,6 +99,9 @@
     "required_skill": "combat",
     "required_level": 1,
     "region": "Hearthmeadow",
+    "regions": [
+      "Hearthmeadow"
+    ],
     "use": "Combat material drop; bosses yield more for jewellery and enhancement",
     "trade_policy": "free",
     "status": "proposed",
@@ -116,6 +124,9 @@
     "required_skill": "combat",
     "required_level": 1,
     "region": "Hearthmeadow",
+    "regions": [
+      "Hearthmeadow"
+    ],
     "use": "Combat material drop; bosses yield more for equipment crafting",
     "trade_policy": "free",
     "status": "proposed",
@@ -138,6 +149,9 @@
     "required_skill": "herbalism",
     "required_level": 1,
     "region": "Hearthmeadow",
+    "regions": [
+      "Hearthmeadow"
+    ],
     "use": "Gather at a fibre patch; direct equipment crafting material",
     "trade_policy": "free",
     "status": "proposed",
@@ -158,6 +172,9 @@
     "required_skill": "smelting",
     "required_level": 1,
     "region": "Hearthmeadow",
+    "regions": [
+      "Hearthmeadow"
+    ],
     "use": "Instant smelting from same-tier ore; grants Smelting XP",
     "trade_policy": "free",
     "status": "proposed",
@@ -174,6 +191,9 @@
     "required_skill": "cooking",
     "required_level": 1,
     "region": "Hearthmeadow",
+    "regions": [
+      "Hearthmeadow"
+    ],
     "use": "Timed cooking; combat recovery food",
     "trade_policy": "free",
     "status": "proposed",
@@ -195,6 +215,9 @@
     "required_skill": "alchemy",
     "required_level": 1,
     "region": "Hearthmeadow",
+    "regions": [
+      "Hearthmeadow"
+    ],
     "use": "Timed alchemy; temporary consumable",
     "trade_policy": "free",
     "status": "proposed",
@@ -218,6 +241,10 @@
     "required_skill": "mining",
     "required_level": 3,
     "region": "Hearthmeadow",
+    "regions": [
+      "Hearthmeadow",
+      "Ironroot Quarry"
+    ],
     "use": "Gather at a mineral seam; smelt into matching bars",
     "trade_policy": "free",
     "status": "proposed",
@@ -228,10 +255,7 @@
     },
     "base_action_seconds": 12,
     "xp_per_action": 9,
-    "output_per_action": 1,
-    "regions": [
-      "Hearthmeadow"
-    ]
+    "output_per_action": 1
   },
   {
     "id": "wood_02",
@@ -241,6 +265,10 @@
     "required_skill": "woodcutting",
     "required_level": 3,
     "region": "Hearthmeadow",
+    "regions": [
+      "Hearthmeadow",
+      "Ironroot Quarry"
+    ],
     "use": "Gather at a tree stand; direct material for weapons, bows and staves",
     "trade_policy": "free",
     "status": "proposed",
@@ -251,11 +279,7 @@
     },
     "base_action_seconds": 12,
     "xp_per_action": 11,
-    "output_per_action": 1,
-    "regions": [
-      "Hearthmeadow",
-      "Briarwood Hills"
-    ]
+    "output_per_action": 1
   },
   {
     "id": "herb_02",
@@ -265,6 +289,10 @@
     "required_skill": "herbalism",
     "required_level": 3,
     "region": "Hearthmeadow",
+    "regions": [
+      "Hearthmeadow",
+      "Ironroot Quarry"
+    ],
     "use": "Gather at a herb patch; alchemy and enhancement practice",
     "trade_policy": "free",
     "status": "proposed",
@@ -285,6 +313,10 @@
     "required_skill": "fishing",
     "required_level": 3,
     "region": "Hearthmeadow",
+    "regions": [
+      "Hearthmeadow",
+      "Ironroot Quarry"
+    ],
     "use": "Catch at a fishing spot; food production",
     "trade_policy": "free",
     "status": "proposed",
@@ -305,6 +337,10 @@
     "required_skill": "combat",
     "required_level": 3,
     "region": "Hearthmeadow",
+    "regions": [
+      "Hearthmeadow",
+      "Ironroot Quarry"
+    ],
     "use": "Combat material drop; bosses yield more for jewellery and enhancement",
     "trade_policy": "free",
     "status": "proposed",
@@ -327,6 +363,10 @@
     "required_skill": "combat",
     "required_level": 3,
     "region": "Hearthmeadow",
+    "regions": [
+      "Hearthmeadow",
+      "Ironroot Quarry"
+    ],
     "use": "Combat material drop; bosses yield more for equipment crafting",
     "trade_policy": "free",
     "status": "proposed",
@@ -349,6 +389,10 @@
     "required_skill": "herbalism",
     "required_level": 3,
     "region": "Hearthmeadow",
+    "regions": [
+      "Hearthmeadow",
+      "Ironroot Quarry"
+    ],
     "use": "Gather at a fibre patch; direct equipment crafting material",
     "trade_policy": "free",
     "status": "proposed",
@@ -369,6 +413,10 @@
     "required_skill": "smelting",
     "required_level": 3,
     "region": "Hearthmeadow",
+    "regions": [
+      "Hearthmeadow",
+      "Ironroot Quarry"
+    ],
     "use": "Instant smelting from same-tier ore; grants Smelting XP",
     "trade_policy": "free",
     "status": "proposed",
@@ -385,6 +433,10 @@
     "required_skill": "cooking",
     "required_level": 3,
     "region": "Hearthmeadow",
+    "regions": [
+      "Hearthmeadow",
+      "Ironroot Quarry"
+    ],
     "use": "Timed cooking; combat recovery food",
     "trade_policy": "free",
     "status": "proposed",
@@ -406,6 +458,10 @@
     "required_skill": "alchemy",
     "required_level": 3,
     "region": "Hearthmeadow",
+    "regions": [
+      "Hearthmeadow",
+      "Ironroot Quarry"
+    ],
     "use": "Timed alchemy; temporary consumable",
     "trade_policy": "free",
     "status": "proposed",
@@ -426,7 +482,11 @@
     "tier": 3,
     "required_skill": "mining",
     "required_level": 6,
-    "region": "Briarwood Hills",
+    "region": "Hearthmeadow",
+    "regions": [
+      "Hearthmeadow",
+      "Ironroot Quarry"
+    ],
     "use": "Gather at a mineral seam; smelt into matching bars",
     "trade_policy": "free",
     "status": "proposed",
@@ -437,11 +497,7 @@
     },
     "base_action_seconds": 13,
     "xp_per_action": 12,
-    "output_per_action": 1,
-    "regions": [
-      "Briarwood Hills",
-      "Reedwater Marsh"
-    ]
+    "output_per_action": 1
   },
   {
     "id": "wood_03",
@@ -450,7 +506,11 @@
     "tier": 3,
     "required_skill": "woodcutting",
     "required_level": 6,
-    "region": "Briarwood Hills",
+    "region": "Hearthmeadow",
+    "regions": [
+      "Hearthmeadow",
+      "Ironroot Quarry"
+    ],
     "use": "Gather at a tree stand; direct material for weapons, bows and staves",
     "trade_policy": "free",
     "status": "proposed",
@@ -461,11 +521,7 @@
     },
     "base_action_seconds": 13,
     "xp_per_action": 14,
-    "output_per_action": 1,
-    "regions": [
-      "Briarwood Hills",
-      "Hearthmeadow"
-    ]
+    "output_per_action": 1
   },
   {
     "id": "herb_03",
@@ -474,7 +530,11 @@
     "tier": 3,
     "required_skill": "herbalism",
     "required_level": 6,
-    "region": "Briarwood Hills",
+    "region": "Hearthmeadow",
+    "regions": [
+      "Hearthmeadow",
+      "Ironroot Quarry"
+    ],
     "use": "Gather at a herb patch; alchemy and enhancement practice",
     "trade_policy": "free",
     "status": "proposed",
@@ -494,7 +554,11 @@
     "tier": 3,
     "required_skill": "fishing",
     "required_level": 6,
-    "region": "Briarwood Hills",
+    "region": "Hearthmeadow",
+    "regions": [
+      "Hearthmeadow",
+      "Ironroot Quarry"
+    ],
     "use": "Catch at a fishing spot; food production",
     "trade_policy": "free",
     "status": "proposed",
@@ -514,7 +578,11 @@
     "tier": 3,
     "required_skill": "combat",
     "required_level": 6,
-    "region": "Briarwood Hills",
+    "region": "Hearthmeadow",
+    "regions": [
+      "Hearthmeadow",
+      "Ironroot Quarry"
+    ],
     "use": "Combat material drop; bosses yield more for jewellery and enhancement",
     "trade_policy": "free",
     "status": "proposed",
@@ -536,7 +604,11 @@
     "tier": 3,
     "required_skill": "combat",
     "required_level": 6,
-    "region": "Briarwood Hills",
+    "region": "Hearthmeadow",
+    "regions": [
+      "Hearthmeadow",
+      "Ironroot Quarry"
+    ],
     "use": "Combat material drop; bosses yield more for equipment crafting",
     "trade_policy": "free",
     "status": "proposed",
@@ -558,7 +630,11 @@
     "tier": 3,
     "required_skill": "herbalism",
     "required_level": 6,
-    "region": "Briarwood Hills",
+    "region": "Hearthmeadow",
+    "regions": [
+      "Hearthmeadow",
+      "Ironroot Quarry"
+    ],
     "use": "Gather at a fibre patch; direct equipment crafting material",
     "trade_policy": "free",
     "status": "proposed",
@@ -578,7 +654,11 @@
     "tier": 3,
     "required_skill": "smelting",
     "required_level": 6,
-    "region": "Briarwood Hills",
+    "region": "Hearthmeadow",
+    "regions": [
+      "Hearthmeadow",
+      "Ironroot Quarry"
+    ],
     "use": "Instant smelting from same-tier ore; grants Smelting XP",
     "trade_policy": "free",
     "status": "proposed",
@@ -594,7 +674,11 @@
     "tier": 3,
     "required_skill": "cooking",
     "required_level": 6,
-    "region": "Briarwood Hills",
+    "region": "Hearthmeadow",
+    "regions": [
+      "Hearthmeadow",
+      "Ironroot Quarry"
+    ],
     "use": "Timed cooking; combat recovery food",
     "trade_policy": "free",
     "status": "proposed",
@@ -615,7 +699,11 @@
     "tier": 3,
     "required_skill": "alchemy",
     "required_level": 6,
-    "region": "Briarwood Hills",
+    "region": "Hearthmeadow",
+    "regions": [
+      "Hearthmeadow",
+      "Ironroot Quarry"
+    ],
     "use": "Timed alchemy; temporary consumable",
     "trade_policy": "free",
     "status": "proposed",
@@ -638,7 +726,11 @@
     "tier": 4,
     "required_skill": "mining",
     "required_level": 9,
-    "region": "Briarwood Hills",
+    "region": "Ironroot Quarry",
+    "regions": [
+      "Ironroot Quarry",
+      "Tideglass Coast"
+    ],
     "use": "Gather at a mineral seam; smelt into matching bars",
     "trade_policy": "free",
     "status": "proposed",
@@ -649,11 +741,7 @@
     },
     "base_action_seconds": 15,
     "xp_per_action": 16,
-    "output_per_action": 1,
-    "regions": [
-      "Briarwood Hills",
-      "Hearthmeadow"
-    ]
+    "output_per_action": 1
   },
   {
     "id": "wood_04",
@@ -662,7 +750,11 @@
     "tier": 4,
     "required_skill": "woodcutting",
     "required_level": 9,
-    "region": "Briarwood Hills",
+    "region": "Ironroot Quarry",
+    "regions": [
+      "Ironroot Quarry",
+      "Tideglass Coast"
+    ],
     "use": "Gather at a tree stand; direct material for weapons, bows and staves",
     "trade_policy": "free",
     "status": "proposed",
@@ -673,11 +765,7 @@
     },
     "base_action_seconds": 15,
     "xp_per_action": 18,
-    "output_per_action": 1,
-    "regions": [
-      "Briarwood Hills",
-      "Reedwater Marsh"
-    ]
+    "output_per_action": 1
   },
   {
     "id": "herb_04",
@@ -686,7 +774,11 @@
     "tier": 4,
     "required_skill": "herbalism",
     "required_level": 9,
-    "region": "Briarwood Hills",
+    "region": "Ironroot Quarry",
+    "regions": [
+      "Ironroot Quarry",
+      "Tideglass Coast"
+    ],
     "use": "Gather at a herb patch; alchemy and enhancement practice",
     "trade_policy": "free",
     "status": "proposed",
@@ -706,7 +798,11 @@
     "tier": 4,
     "required_skill": "fishing",
     "required_level": 9,
-    "region": "Briarwood Hills",
+    "region": "Ironroot Quarry",
+    "regions": [
+      "Ironroot Quarry",
+      "Tideglass Coast"
+    ],
     "use": "Catch at a fishing spot; food production",
     "trade_policy": "free",
     "status": "proposed",
@@ -726,7 +822,11 @@
     "tier": 4,
     "required_skill": "combat",
     "required_level": 9,
-    "region": "Briarwood Hills",
+    "region": "Ironroot Quarry",
+    "regions": [
+      "Ironroot Quarry",
+      "Tideglass Coast"
+    ],
     "use": "Combat material drop; bosses yield more for jewellery and enhancement",
     "trade_policy": "free",
     "status": "proposed",
@@ -748,7 +848,11 @@
     "tier": 4,
     "required_skill": "combat",
     "required_level": 9,
-    "region": "Briarwood Hills",
+    "region": "Ironroot Quarry",
+    "regions": [
+      "Ironroot Quarry",
+      "Tideglass Coast"
+    ],
     "use": "Combat material drop; bosses yield more for equipment crafting",
     "trade_policy": "free",
     "status": "proposed",
@@ -770,7 +874,11 @@
     "tier": 4,
     "required_skill": "herbalism",
     "required_level": 9,
-    "region": "Briarwood Hills",
+    "region": "Ironroot Quarry",
+    "regions": [
+      "Ironroot Quarry",
+      "Tideglass Coast"
+    ],
     "use": "Gather at a fibre patch; direct equipment crafting material",
     "trade_policy": "free",
     "status": "proposed",
@@ -790,7 +898,11 @@
     "tier": 4,
     "required_skill": "smelting",
     "required_level": 9,
-    "region": "Briarwood Hills",
+    "region": "Ironroot Quarry",
+    "regions": [
+      "Ironroot Quarry",
+      "Tideglass Coast"
+    ],
     "use": "Instant smelting from same-tier ore; grants Smelting XP",
     "trade_policy": "free",
     "status": "proposed",
@@ -806,7 +918,11 @@
     "tier": 4,
     "required_skill": "cooking",
     "required_level": 9,
-    "region": "Briarwood Hills",
+    "region": "Ironroot Quarry",
+    "regions": [
+      "Ironroot Quarry",
+      "Tideglass Coast"
+    ],
     "use": "Timed cooking; combat recovery food",
     "trade_policy": "free",
     "status": "proposed",
@@ -827,7 +943,11 @@
     "tier": 4,
     "required_skill": "alchemy",
     "required_level": 9,
-    "region": "Briarwood Hills",
+    "region": "Ironroot Quarry",
+    "regions": [
+      "Ironroot Quarry",
+      "Tideglass Coast"
+    ],
     "use": "Timed alchemy; temporary consumable",
     "trade_policy": "free",
     "status": "proposed",
@@ -850,7 +970,11 @@
     "tier": 5,
     "required_skill": "mining",
     "required_level": 12,
-    "region": "Reedwater Marsh",
+    "region": "Ironroot Quarry",
+    "regions": [
+      "Ironroot Quarry",
+      "Tideglass Coast"
+    ],
     "use": "Gather at a mineral seam; smelt into matching bars",
     "trade_policy": "free",
     "status": "proposed",
@@ -861,11 +985,7 @@
     },
     "base_action_seconds": 16,
     "xp_per_action": 20,
-    "output_per_action": 1,
-    "regions": [
-      "Reedwater Marsh",
-      "Cinderfall Pass"
-    ]
+    "output_per_action": 1
   },
   {
     "id": "wood_05",
@@ -874,7 +994,11 @@
     "tier": 5,
     "required_skill": "woodcutting",
     "required_level": 12,
-    "region": "Reedwater Marsh",
+    "region": "Ironroot Quarry",
+    "regions": [
+      "Ironroot Quarry",
+      "Tideglass Coast"
+    ],
     "use": "Gather at a tree stand; direct material for weapons, bows and staves",
     "trade_policy": "free",
     "status": "proposed",
@@ -885,11 +1009,7 @@
     },
     "base_action_seconds": 16,
     "xp_per_action": 23,
-    "output_per_action": 1,
-    "regions": [
-      "Reedwater Marsh",
-      "Briarwood Hills"
-    ]
+    "output_per_action": 1
   },
   {
     "id": "herb_05",
@@ -898,7 +1018,11 @@
     "tier": 5,
     "required_skill": "herbalism",
     "required_level": 12,
-    "region": "Reedwater Marsh",
+    "region": "Ironroot Quarry",
+    "regions": [
+      "Ironroot Quarry",
+      "Tideglass Coast"
+    ],
     "use": "Gather at a herb patch; alchemy and enhancement practice",
     "trade_policy": "free",
     "status": "proposed",
@@ -918,7 +1042,11 @@
     "tier": 5,
     "required_skill": "fishing",
     "required_level": 12,
-    "region": "Reedwater Marsh",
+    "region": "Ironroot Quarry",
+    "regions": [
+      "Ironroot Quarry",
+      "Tideglass Coast"
+    ],
     "use": "Catch at a fishing spot; food production",
     "trade_policy": "free",
     "status": "proposed",
@@ -938,7 +1066,11 @@
     "tier": 5,
     "required_skill": "combat",
     "required_level": 12,
-    "region": "Reedwater Marsh",
+    "region": "Ironroot Quarry",
+    "regions": [
+      "Ironroot Quarry",
+      "Tideglass Coast"
+    ],
     "use": "Combat material drop; bosses yield more for jewellery and enhancement",
     "trade_policy": "free",
     "status": "proposed",
@@ -960,7 +1092,11 @@
     "tier": 5,
     "required_skill": "combat",
     "required_level": 12,
-    "region": "Reedwater Marsh",
+    "region": "Ironroot Quarry",
+    "regions": [
+      "Ironroot Quarry",
+      "Tideglass Coast"
+    ],
     "use": "Combat material drop; bosses yield more for equipment crafting",
     "trade_policy": "free",
     "status": "proposed",
@@ -982,7 +1118,11 @@
     "tier": 5,
     "required_skill": "herbalism",
     "required_level": 12,
-    "region": "Reedwater Marsh",
+    "region": "Ironroot Quarry",
+    "regions": [
+      "Ironroot Quarry",
+      "Tideglass Coast"
+    ],
     "use": "Gather at a fibre patch; direct equipment crafting material",
     "trade_policy": "free",
     "status": "proposed",
@@ -1002,7 +1142,11 @@
     "tier": 5,
     "required_skill": "smelting",
     "required_level": 12,
-    "region": "Reedwater Marsh",
+    "region": "Ironroot Quarry",
+    "regions": [
+      "Ironroot Quarry",
+      "Tideglass Coast"
+    ],
     "use": "Instant smelting from same-tier ore; grants Smelting XP",
     "trade_policy": "free",
     "status": "proposed",
@@ -1018,7 +1162,11 @@
     "tier": 5,
     "required_skill": "cooking",
     "required_level": 12,
-    "region": "Reedwater Marsh",
+    "region": "Ironroot Quarry",
+    "regions": [
+      "Ironroot Quarry",
+      "Tideglass Coast"
+    ],
     "use": "Timed cooking; combat recovery food",
     "trade_policy": "free",
     "status": "proposed",
@@ -1039,7 +1187,11 @@
     "tier": 5,
     "required_skill": "alchemy",
     "required_level": 12,
-    "region": "Reedwater Marsh",
+    "region": "Ironroot Quarry",
+    "regions": [
+      "Ironroot Quarry",
+      "Tideglass Coast"
+    ],
     "use": "Timed alchemy; temporary consumable",
     "trade_policy": "free",
     "status": "proposed",
@@ -1062,7 +1214,11 @@
     "tier": 6,
     "required_skill": "mining",
     "required_level": 16,
-    "region": "Reedwater Marsh",
+    "region": "Tideglass Coast",
+    "regions": [
+      "Tideglass Coast",
+      "Thornwatch Marsh"
+    ],
     "use": "Gather at a mineral seam; smelt into matching bars",
     "trade_policy": "free",
     "status": "proposed",
@@ -1073,11 +1229,7 @@
     },
     "base_action_seconds": 18,
     "xp_per_action": 25,
-    "output_per_action": 1,
-    "regions": [
-      "Reedwater Marsh",
-      "Briarwood Hills"
-    ]
+    "output_per_action": 1
   },
   {
     "id": "wood_06",
@@ -1086,7 +1238,11 @@
     "tier": 6,
     "required_skill": "woodcutting",
     "required_level": 16,
-    "region": "Reedwater Marsh",
+    "region": "Tideglass Coast",
+    "regions": [
+      "Tideglass Coast",
+      "Thornwatch Marsh"
+    ],
     "use": "Gather at a tree stand; direct material for weapons, bows and staves",
     "trade_policy": "free",
     "status": "proposed",
@@ -1097,11 +1253,7 @@
     },
     "base_action_seconds": 18,
     "xp_per_action": 29,
-    "output_per_action": 1,
-    "regions": [
-      "Reedwater Marsh",
-      "Cinderfall Pass"
-    ]
+    "output_per_action": 1
   },
   {
     "id": "herb_06",
@@ -1110,7 +1262,11 @@
     "tier": 6,
     "required_skill": "herbalism",
     "required_level": 16,
-    "region": "Reedwater Marsh",
+    "region": "Tideglass Coast",
+    "regions": [
+      "Tideglass Coast",
+      "Thornwatch Marsh"
+    ],
     "use": "Gather at a herb patch; alchemy and enhancement practice",
     "trade_policy": "free",
     "status": "proposed",
@@ -1130,7 +1286,11 @@
     "tier": 6,
     "required_skill": "fishing",
     "required_level": 16,
-    "region": "Reedwater Marsh",
+    "region": "Tideglass Coast",
+    "regions": [
+      "Tideglass Coast",
+      "Thornwatch Marsh"
+    ],
     "use": "Catch at a fishing spot; food production",
     "trade_policy": "free",
     "status": "proposed",
@@ -1150,7 +1310,11 @@
     "tier": 6,
     "required_skill": "combat",
     "required_level": 16,
-    "region": "Reedwater Marsh",
+    "region": "Tideglass Coast",
+    "regions": [
+      "Tideglass Coast",
+      "Thornwatch Marsh"
+    ],
     "use": "Combat material drop; bosses yield more for jewellery and enhancement",
     "trade_policy": "free",
     "status": "proposed",
@@ -1172,7 +1336,11 @@
     "tier": 6,
     "required_skill": "combat",
     "required_level": 16,
-    "region": "Reedwater Marsh",
+    "region": "Tideglass Coast",
+    "regions": [
+      "Tideglass Coast",
+      "Thornwatch Marsh"
+    ],
     "use": "Combat material drop; bosses yield more for equipment crafting",
     "trade_policy": "free",
     "status": "proposed",
@@ -1194,7 +1362,11 @@
     "tier": 6,
     "required_skill": "herbalism",
     "required_level": 16,
-    "region": "Reedwater Marsh",
+    "region": "Tideglass Coast",
+    "regions": [
+      "Tideglass Coast",
+      "Thornwatch Marsh"
+    ],
     "use": "Gather at a fibre patch; direct equipment crafting material",
     "trade_policy": "free",
     "status": "proposed",
@@ -1214,7 +1386,11 @@
     "tier": 6,
     "required_skill": "smelting",
     "required_level": 16,
-    "region": "Reedwater Marsh",
+    "region": "Tideglass Coast",
+    "regions": [
+      "Tideglass Coast",
+      "Thornwatch Marsh"
+    ],
     "use": "Instant smelting from same-tier ore; grants Smelting XP",
     "trade_policy": "free",
     "status": "proposed",
@@ -1230,7 +1406,11 @@
     "tier": 6,
     "required_skill": "cooking",
     "required_level": 16,
-    "region": "Reedwater Marsh",
+    "region": "Tideglass Coast",
+    "regions": [
+      "Tideglass Coast",
+      "Thornwatch Marsh"
+    ],
     "use": "Timed cooking; combat recovery food",
     "trade_policy": "free",
     "status": "proposed",
@@ -1251,7 +1431,11 @@
     "tier": 6,
     "required_skill": "alchemy",
     "required_level": 16,
-    "region": "Reedwater Marsh",
+    "region": "Tideglass Coast",
+    "regions": [
+      "Tideglass Coast",
+      "Thornwatch Marsh"
+    ],
     "use": "Timed alchemy; temporary consumable",
     "trade_policy": "free",
     "status": "proposed",
@@ -1274,7 +1458,11 @@
     "tier": 7,
     "required_skill": "mining",
     "required_level": 20,
-    "region": "Cinderfall Pass",
+    "region": "Tideglass Coast",
+    "regions": [
+      "Tideglass Coast",
+      "Thornwatch Marsh"
+    ],
     "use": "Gather at a mineral seam; smelt into matching bars",
     "trade_policy": "free",
     "status": "proposed",
@@ -1285,11 +1473,7 @@
     },
     "base_action_seconds": 20,
     "xp_per_action": 32,
-    "output_per_action": 1,
-    "regions": [
-      "Cinderfall Pass",
-      "Azure Basin"
-    ]
+    "output_per_action": 1
   },
   {
     "id": "wood_07",
@@ -1298,7 +1482,11 @@
     "tier": 7,
     "required_skill": "woodcutting",
     "required_level": 20,
-    "region": "Cinderfall Pass",
+    "region": "Tideglass Coast",
+    "regions": [
+      "Tideglass Coast",
+      "Thornwatch Marsh"
+    ],
     "use": "Gather at a tree stand; direct material for weapons, bows and staves",
     "trade_policy": "free",
     "status": "proposed",
@@ -1309,11 +1497,7 @@
     },
     "base_action_seconds": 20,
     "xp_per_action": 36,
-    "output_per_action": 1,
-    "regions": [
-      "Cinderfall Pass",
-      "Reedwater Marsh"
-    ]
+    "output_per_action": 1
   },
   {
     "id": "herb_07",
@@ -1322,7 +1506,11 @@
     "tier": 7,
     "required_skill": "herbalism",
     "required_level": 20,
-    "region": "Cinderfall Pass",
+    "region": "Tideglass Coast",
+    "regions": [
+      "Tideglass Coast",
+      "Thornwatch Marsh"
+    ],
     "use": "Gather at a herb patch; alchemy and enhancement practice",
     "trade_policy": "free",
     "status": "proposed",
@@ -1342,7 +1530,11 @@
     "tier": 7,
     "required_skill": "fishing",
     "required_level": 20,
-    "region": "Cinderfall Pass",
+    "region": "Tideglass Coast",
+    "regions": [
+      "Tideglass Coast",
+      "Thornwatch Marsh"
+    ],
     "use": "Catch at a fishing spot; food production",
     "trade_policy": "free",
     "status": "proposed",
@@ -1362,7 +1554,11 @@
     "tier": 7,
     "required_skill": "combat",
     "required_level": 20,
-    "region": "Cinderfall Pass",
+    "region": "Tideglass Coast",
+    "regions": [
+      "Tideglass Coast",
+      "Thornwatch Marsh"
+    ],
     "use": "Combat material drop; bosses yield more for jewellery and enhancement",
     "trade_policy": "free",
     "status": "proposed",
@@ -1384,7 +1580,11 @@
     "tier": 7,
     "required_skill": "combat",
     "required_level": 20,
-    "region": "Cinderfall Pass",
+    "region": "Tideglass Coast",
+    "regions": [
+      "Tideglass Coast",
+      "Thornwatch Marsh"
+    ],
     "use": "Combat material drop; bosses yield more for equipment crafting",
     "trade_policy": "free",
     "status": "proposed",
@@ -1406,7 +1606,11 @@
     "tier": 7,
     "required_skill": "herbalism",
     "required_level": 20,
-    "region": "Cinderfall Pass",
+    "region": "Tideglass Coast",
+    "regions": [
+      "Tideglass Coast",
+      "Thornwatch Marsh"
+    ],
     "use": "Gather at a fibre patch; direct equipment crafting material",
     "trade_policy": "free",
     "status": "proposed",
@@ -1426,7 +1630,11 @@
     "tier": 7,
     "required_skill": "smelting",
     "required_level": 20,
-    "region": "Cinderfall Pass",
+    "region": "Tideglass Coast",
+    "regions": [
+      "Tideglass Coast",
+      "Thornwatch Marsh"
+    ],
     "use": "Instant smelting from same-tier ore; grants Smelting XP",
     "trade_policy": "free",
     "status": "proposed",
@@ -1442,7 +1650,11 @@
     "tier": 7,
     "required_skill": "cooking",
     "required_level": 20,
-    "region": "Cinderfall Pass",
+    "region": "Tideglass Coast",
+    "regions": [
+      "Tideglass Coast",
+      "Thornwatch Marsh"
+    ],
     "use": "Timed cooking; combat recovery food",
     "trade_policy": "free",
     "status": "proposed",
@@ -1463,7 +1675,11 @@
     "tier": 7,
     "required_skill": "alchemy",
     "required_level": 20,
-    "region": "Cinderfall Pass",
+    "region": "Tideglass Coast",
+    "regions": [
+      "Tideglass Coast",
+      "Thornwatch Marsh"
+    ],
     "use": "Timed alchemy; temporary consumable",
     "trade_policy": "free",
     "status": "proposed",
@@ -1486,7 +1702,11 @@
     "tier": 8,
     "required_skill": "mining",
     "required_level": 24,
-    "region": "Cinderfall Pass",
+    "region": "Thornwatch Marsh",
+    "regions": [
+      "Thornwatch Marsh",
+      "Sunken Archive"
+    ],
     "use": "Gather at a mineral seam; smelt into matching bars",
     "trade_policy": "free",
     "status": "proposed",
@@ -1497,11 +1717,7 @@
     },
     "base_action_seconds": 21,
     "xp_per_action": 40,
-    "output_per_action": 1,
-    "regions": [
-      "Cinderfall Pass",
-      "Reedwater Marsh"
-    ]
+    "output_per_action": 1
   },
   {
     "id": "wood_08",
@@ -1510,7 +1726,11 @@
     "tier": 8,
     "required_skill": "woodcutting",
     "required_level": 24,
-    "region": "Cinderfall Pass",
+    "region": "Thornwatch Marsh",
+    "regions": [
+      "Thornwatch Marsh",
+      "Sunken Archive"
+    ],
     "use": "Gather at a tree stand; direct material for weapons, bows and staves",
     "trade_policy": "free",
     "status": "proposed",
@@ -1521,11 +1741,7 @@
     },
     "base_action_seconds": 21,
     "xp_per_action": 45,
-    "output_per_action": 1,
-    "regions": [
-      "Cinderfall Pass",
-      "Azure Basin"
-    ]
+    "output_per_action": 1
   },
   {
     "id": "herb_08",
@@ -1534,7 +1750,11 @@
     "tier": 8,
     "required_skill": "herbalism",
     "required_level": 24,
-    "region": "Cinderfall Pass",
+    "region": "Thornwatch Marsh",
+    "regions": [
+      "Thornwatch Marsh",
+      "Sunken Archive"
+    ],
     "use": "Gather at a herb patch; alchemy and enhancement practice",
     "trade_policy": "free",
     "status": "proposed",
@@ -1554,7 +1774,11 @@
     "tier": 8,
     "required_skill": "fishing",
     "required_level": 24,
-    "region": "Cinderfall Pass",
+    "region": "Thornwatch Marsh",
+    "regions": [
+      "Thornwatch Marsh",
+      "Sunken Archive"
+    ],
     "use": "Catch at a fishing spot; food production",
     "trade_policy": "free",
     "status": "proposed",
@@ -1574,7 +1798,11 @@
     "tier": 8,
     "required_skill": "combat",
     "required_level": 24,
-    "region": "Cinderfall Pass",
+    "region": "Thornwatch Marsh",
+    "regions": [
+      "Thornwatch Marsh",
+      "Sunken Archive"
+    ],
     "use": "Combat material drop; bosses yield more for jewellery and enhancement",
     "trade_policy": "free",
     "status": "proposed",
@@ -1596,7 +1824,11 @@
     "tier": 8,
     "required_skill": "combat",
     "required_level": 24,
-    "region": "Cinderfall Pass",
+    "region": "Thornwatch Marsh",
+    "regions": [
+      "Thornwatch Marsh",
+      "Sunken Archive"
+    ],
     "use": "Combat material drop; bosses yield more for equipment crafting",
     "trade_policy": "free",
     "status": "proposed",
@@ -1618,7 +1850,11 @@
     "tier": 8,
     "required_skill": "herbalism",
     "required_level": 24,
-    "region": "Cinderfall Pass",
+    "region": "Thornwatch Marsh",
+    "regions": [
+      "Thornwatch Marsh",
+      "Sunken Archive"
+    ],
     "use": "Gather at a fibre patch; direct equipment crafting material",
     "trade_policy": "free",
     "status": "proposed",
@@ -1638,7 +1874,11 @@
     "tier": 8,
     "required_skill": "smelting",
     "required_level": 24,
-    "region": "Cinderfall Pass",
+    "region": "Thornwatch Marsh",
+    "regions": [
+      "Thornwatch Marsh",
+      "Sunken Archive"
+    ],
     "use": "Instant smelting from same-tier ore; grants Smelting XP",
     "trade_policy": "free",
     "status": "proposed",
@@ -1654,7 +1894,11 @@
     "tier": 8,
     "required_skill": "cooking",
     "required_level": 24,
-    "region": "Cinderfall Pass",
+    "region": "Thornwatch Marsh",
+    "regions": [
+      "Thornwatch Marsh",
+      "Sunken Archive"
+    ],
     "use": "Timed cooking; combat recovery food",
     "trade_policy": "free",
     "status": "proposed",
@@ -1675,7 +1919,11 @@
     "tier": 8,
     "required_skill": "alchemy",
     "required_level": 24,
-    "region": "Cinderfall Pass",
+    "region": "Thornwatch Marsh",
+    "regions": [
+      "Thornwatch Marsh",
+      "Sunken Archive"
+    ],
     "use": "Timed alchemy; temporary consumable",
     "trade_policy": "free",
     "status": "proposed",
@@ -1698,7 +1946,11 @@
     "tier": 9,
     "required_skill": "mining",
     "required_level": 28,
-    "region": "Azure Basin",
+    "region": "Thornwatch Marsh",
+    "regions": [
+      "Thornwatch Marsh",
+      "Sunken Archive"
+    ],
     "use": "Gather at a mineral seam; smelt into matching bars",
     "trade_policy": "free",
     "status": "proposed",
@@ -1709,11 +1961,7 @@
     },
     "base_action_seconds": 23,
     "xp_per_action": 49,
-    "output_per_action": 1,
-    "regions": [
-      "Azure Basin",
-      "Amberfen"
-    ]
+    "output_per_action": 1
   },
   {
     "id": "wood_09",
@@ -1722,7 +1970,11 @@
     "tier": 9,
     "required_skill": "woodcutting",
     "required_level": 28,
-    "region": "Azure Basin",
+    "region": "Thornwatch Marsh",
+    "regions": [
+      "Thornwatch Marsh",
+      "Sunken Archive"
+    ],
     "use": "Gather at a tree stand; direct material for weapons, bows and staves",
     "trade_policy": "free",
     "status": "proposed",
@@ -1733,11 +1985,7 @@
     },
     "base_action_seconds": 23,
     "xp_per_action": 56,
-    "output_per_action": 1,
-    "regions": [
-      "Azure Basin",
-      "Cinderfall Pass"
-    ]
+    "output_per_action": 1
   },
   {
     "id": "herb_09",
@@ -1746,7 +1994,11 @@
     "tier": 9,
     "required_skill": "herbalism",
     "required_level": 28,
-    "region": "Azure Basin",
+    "region": "Thornwatch Marsh",
+    "regions": [
+      "Thornwatch Marsh",
+      "Sunken Archive"
+    ],
     "use": "Gather at a herb patch; alchemy and enhancement practice",
     "trade_policy": "free",
     "status": "proposed",
@@ -1766,7 +2018,11 @@
     "tier": 9,
     "required_skill": "fishing",
     "required_level": 28,
-    "region": "Azure Basin",
+    "region": "Thornwatch Marsh",
+    "regions": [
+      "Thornwatch Marsh",
+      "Sunken Archive"
+    ],
     "use": "Catch at a fishing spot; food production",
     "trade_policy": "free",
     "status": "proposed",
@@ -1786,7 +2042,11 @@
     "tier": 9,
     "required_skill": "combat",
     "required_level": 28,
-    "region": "Azure Basin",
+    "region": "Thornwatch Marsh",
+    "regions": [
+      "Thornwatch Marsh",
+      "Sunken Archive"
+    ],
     "use": "Combat material drop; bosses yield more for jewellery and enhancement",
     "trade_policy": "free",
     "status": "proposed",
@@ -1808,7 +2068,11 @@
     "tier": 9,
     "required_skill": "combat",
     "required_level": 28,
-    "region": "Azure Basin",
+    "region": "Thornwatch Marsh",
+    "regions": [
+      "Thornwatch Marsh",
+      "Sunken Archive"
+    ],
     "use": "Combat material drop; bosses yield more for equipment crafting",
     "trade_policy": "free",
     "status": "proposed",
@@ -1830,7 +2094,11 @@
     "tier": 9,
     "required_skill": "herbalism",
     "required_level": 28,
-    "region": "Azure Basin",
+    "region": "Thornwatch Marsh",
+    "regions": [
+      "Thornwatch Marsh",
+      "Sunken Archive"
+    ],
     "use": "Gather at a fibre patch; direct equipment crafting material",
     "trade_policy": "free",
     "status": "proposed",
@@ -1850,7 +2118,11 @@
     "tier": 9,
     "required_skill": "smelting",
     "required_level": 28,
-    "region": "Azure Basin",
+    "region": "Thornwatch Marsh",
+    "regions": [
+      "Thornwatch Marsh",
+      "Sunken Archive"
+    ],
     "use": "Instant smelting from same-tier ore; grants Smelting XP",
     "trade_policy": "free",
     "status": "proposed",
@@ -1866,7 +2138,11 @@
     "tier": 9,
     "required_skill": "cooking",
     "required_level": 28,
-    "region": "Azure Basin",
+    "region": "Thornwatch Marsh",
+    "regions": [
+      "Thornwatch Marsh",
+      "Sunken Archive"
+    ],
     "use": "Timed cooking; combat recovery food",
     "trade_policy": "free",
     "status": "proposed",
@@ -1887,7 +2163,11 @@
     "tier": 9,
     "required_skill": "alchemy",
     "required_level": 28,
-    "region": "Azure Basin",
+    "region": "Thornwatch Marsh",
+    "regions": [
+      "Thornwatch Marsh",
+      "Sunken Archive"
+    ],
     "use": "Timed alchemy; temporary consumable",
     "trade_policy": "free",
     "status": "proposed",
@@ -1910,7 +2190,11 @@
     "tier": 10,
     "required_skill": "mining",
     "required_level": 32,
-    "region": "Azure Basin",
+    "region": "Sunken Archive",
+    "regions": [
+      "Sunken Archive",
+      "Stormpeak Range"
+    ],
     "use": "Gather at a mineral seam; smelt into matching bars",
     "trade_policy": "free",
     "status": "proposed",
@@ -1921,11 +2205,7 @@
     },
     "base_action_seconds": 24,
     "xp_per_action": 60,
-    "output_per_action": 1,
-    "regions": [
-      "Azure Basin",
-      "Cinderfall Pass"
-    ]
+    "output_per_action": 1
   },
   {
     "id": "wood_10",
@@ -1934,7 +2214,11 @@
     "tier": 10,
     "required_skill": "woodcutting",
     "required_level": 32,
-    "region": "Azure Basin",
+    "region": "Sunken Archive",
+    "regions": [
+      "Sunken Archive",
+      "Stormpeak Range"
+    ],
     "use": "Gather at a tree stand; direct material for weapons, bows and staves",
     "trade_policy": "free",
     "status": "proposed",
@@ -1945,11 +2229,7 @@
     },
     "base_action_seconds": 24,
     "xp_per_action": 69,
-    "output_per_action": 1,
-    "regions": [
-      "Azure Basin",
-      "Amberfen"
-    ]
+    "output_per_action": 1
   },
   {
     "id": "herb_10",
@@ -1958,7 +2238,11 @@
     "tier": 10,
     "required_skill": "herbalism",
     "required_level": 32,
-    "region": "Azure Basin",
+    "region": "Sunken Archive",
+    "regions": [
+      "Sunken Archive",
+      "Stormpeak Range"
+    ],
     "use": "Gather at a herb patch; alchemy and enhancement practice",
     "trade_policy": "free",
     "status": "proposed",
@@ -1978,7 +2262,11 @@
     "tier": 10,
     "required_skill": "fishing",
     "required_level": 32,
-    "region": "Azure Basin",
+    "region": "Sunken Archive",
+    "regions": [
+      "Sunken Archive",
+      "Stormpeak Range"
+    ],
     "use": "Catch at a fishing spot; food production",
     "trade_policy": "free",
     "status": "proposed",
@@ -1998,7 +2286,11 @@
     "tier": 10,
     "required_skill": "combat",
     "required_level": 32,
-    "region": "Azure Basin",
+    "region": "Sunken Archive",
+    "regions": [
+      "Sunken Archive",
+      "Stormpeak Range"
+    ],
     "use": "Combat material drop; bosses yield more for jewellery and enhancement",
     "trade_policy": "free",
     "status": "proposed",
@@ -2020,7 +2312,11 @@
     "tier": 10,
     "required_skill": "combat",
     "required_level": 32,
-    "region": "Azure Basin",
+    "region": "Sunken Archive",
+    "regions": [
+      "Sunken Archive",
+      "Stormpeak Range"
+    ],
     "use": "Combat material drop; bosses yield more for equipment crafting",
     "trade_policy": "free",
     "status": "proposed",
@@ -2042,7 +2338,11 @@
     "tier": 10,
     "required_skill": "herbalism",
     "required_level": 32,
-    "region": "Azure Basin",
+    "region": "Sunken Archive",
+    "regions": [
+      "Sunken Archive",
+      "Stormpeak Range"
+    ],
     "use": "Gather at a fibre patch; direct equipment crafting material",
     "trade_policy": "free",
     "status": "proposed",
@@ -2062,7 +2362,11 @@
     "tier": 10,
     "required_skill": "smelting",
     "required_level": 32,
-    "region": "Azure Basin",
+    "region": "Sunken Archive",
+    "regions": [
+      "Sunken Archive",
+      "Stormpeak Range"
+    ],
     "use": "Instant smelting from same-tier ore; grants Smelting XP",
     "trade_policy": "free",
     "status": "proposed",
@@ -2078,7 +2382,11 @@
     "tier": 10,
     "required_skill": "cooking",
     "required_level": 32,
-    "region": "Azure Basin",
+    "region": "Sunken Archive",
+    "regions": [
+      "Sunken Archive",
+      "Stormpeak Range"
+    ],
     "use": "Timed cooking; combat recovery food",
     "trade_policy": "free",
     "status": "proposed",
@@ -2099,7 +2407,11 @@
     "tier": 10,
     "required_skill": "alchemy",
     "required_level": 32,
-    "region": "Azure Basin",
+    "region": "Sunken Archive",
+    "regions": [
+      "Sunken Archive",
+      "Stormpeak Range"
+    ],
     "use": "Timed alchemy; temporary consumable",
     "trade_policy": "free",
     "status": "proposed",
@@ -2122,7 +2434,11 @@
     "tier": 11,
     "required_skill": "mining",
     "required_level": 37,
-    "region": "Amberfen",
+    "region": "Sunken Archive",
+    "regions": [
+      "Sunken Archive",
+      "Stormpeak Range"
+    ],
     "use": "Gather at a mineral seam; smelt into matching bars",
     "trade_policy": "free",
     "status": "proposed",
@@ -2133,11 +2449,7 @@
     },
     "base_action_seconds": 26,
     "xp_per_action": 74,
-    "output_per_action": 1,
-    "regions": [
-      "Amberfen",
-      "Moonlit Coast"
-    ]
+    "output_per_action": 1
   },
   {
     "id": "wood_11",
@@ -2146,7 +2458,11 @@
     "tier": 11,
     "required_skill": "woodcutting",
     "required_level": 37,
-    "region": "Amberfen",
+    "region": "Sunken Archive",
+    "regions": [
+      "Sunken Archive",
+      "Stormpeak Range"
+    ],
     "use": "Gather at a tree stand; direct material for weapons, bows and staves",
     "trade_policy": "free",
     "status": "proposed",
@@ -2157,11 +2473,7 @@
     },
     "base_action_seconds": 26,
     "xp_per_action": 84,
-    "output_per_action": 1,
-    "regions": [
-      "Amberfen",
-      "Azure Basin"
-    ]
+    "output_per_action": 1
   },
   {
     "id": "herb_11",
@@ -2170,7 +2482,11 @@
     "tier": 11,
     "required_skill": "herbalism",
     "required_level": 37,
-    "region": "Amberfen",
+    "region": "Sunken Archive",
+    "regions": [
+      "Sunken Archive",
+      "Stormpeak Range"
+    ],
     "use": "Gather at a herb patch; alchemy and enhancement practice",
     "trade_policy": "free",
     "status": "proposed",
@@ -2190,7 +2506,11 @@
     "tier": 11,
     "required_skill": "fishing",
     "required_level": 37,
-    "region": "Amberfen",
+    "region": "Sunken Archive",
+    "regions": [
+      "Sunken Archive",
+      "Stormpeak Range"
+    ],
     "use": "Catch at a fishing spot; food production",
     "trade_policy": "free",
     "status": "proposed",
@@ -2210,7 +2530,11 @@
     "tier": 11,
     "required_skill": "combat",
     "required_level": 37,
-    "region": "Amberfen",
+    "region": "Sunken Archive",
+    "regions": [
+      "Sunken Archive",
+      "Stormpeak Range"
+    ],
     "use": "Combat material drop; bosses yield more for jewellery and enhancement",
     "trade_policy": "free",
     "status": "proposed",
@@ -2232,7 +2556,11 @@
     "tier": 11,
     "required_skill": "combat",
     "required_level": 37,
-    "region": "Amberfen",
+    "region": "Sunken Archive",
+    "regions": [
+      "Sunken Archive",
+      "Stormpeak Range"
+    ],
     "use": "Combat material drop; bosses yield more for equipment crafting",
     "trade_policy": "free",
     "status": "proposed",
@@ -2254,7 +2582,11 @@
     "tier": 11,
     "required_skill": "herbalism",
     "required_level": 37,
-    "region": "Amberfen",
+    "region": "Sunken Archive",
+    "regions": [
+      "Sunken Archive",
+      "Stormpeak Range"
+    ],
     "use": "Gather at a fibre patch; direct equipment crafting material",
     "trade_policy": "free",
     "status": "proposed",
@@ -2274,7 +2606,11 @@
     "tier": 11,
     "required_skill": "smelting",
     "required_level": 37,
-    "region": "Amberfen",
+    "region": "Sunken Archive",
+    "regions": [
+      "Sunken Archive",
+      "Stormpeak Range"
+    ],
     "use": "Instant smelting from same-tier ore; grants Smelting XP",
     "trade_policy": "free",
     "status": "proposed",
@@ -2290,7 +2626,11 @@
     "tier": 11,
     "required_skill": "cooking",
     "required_level": 37,
-    "region": "Amberfen",
+    "region": "Sunken Archive",
+    "regions": [
+      "Sunken Archive",
+      "Stormpeak Range"
+    ],
     "use": "Timed cooking; combat recovery food",
     "trade_policy": "free",
     "status": "proposed",
@@ -2311,7 +2651,11 @@
     "tier": 11,
     "required_skill": "alchemy",
     "required_level": 37,
-    "region": "Amberfen",
+    "region": "Sunken Archive",
+    "regions": [
+      "Sunken Archive",
+      "Stormpeak Range"
+    ],
     "use": "Timed alchemy; temporary consumable",
     "trade_policy": "free",
     "status": "proposed",
@@ -2334,7 +2678,11 @@
     "tier": 12,
     "required_skill": "mining",
     "required_level": 42,
-    "region": "Amberfen",
+    "region": "Stormpeak Range",
+    "regions": [
+      "Stormpeak Range",
+      "Obsidian Foundry"
+    ],
     "use": "Gather at a mineral seam; smelt into matching bars",
     "trade_policy": "free",
     "status": "proposed",
@@ -2345,11 +2693,7 @@
     },
     "base_action_seconds": 28,
     "xp_per_action": 90,
-    "output_per_action": 1,
-    "regions": [
-      "Amberfen",
-      "Azure Basin"
-    ]
+    "output_per_action": 1
   },
   {
     "id": "wood_12",
@@ -2358,7 +2702,11 @@
     "tier": 12,
     "required_skill": "woodcutting",
     "required_level": 42,
-    "region": "Amberfen",
+    "region": "Stormpeak Range",
+    "regions": [
+      "Stormpeak Range",
+      "Obsidian Foundry"
+    ],
     "use": "Gather at a tree stand; direct material for weapons, bows and staves",
     "trade_policy": "free",
     "status": "proposed",
@@ -2369,11 +2717,7 @@
     },
     "base_action_seconds": 28,
     "xp_per_action": 103,
-    "output_per_action": 1,
-    "regions": [
-      "Amberfen",
-      "Moonlit Coast"
-    ]
+    "output_per_action": 1
   },
   {
     "id": "herb_12",
@@ -2382,7 +2726,11 @@
     "tier": 12,
     "required_skill": "herbalism",
     "required_level": 42,
-    "region": "Amberfen",
+    "region": "Stormpeak Range",
+    "regions": [
+      "Stormpeak Range",
+      "Obsidian Foundry"
+    ],
     "use": "Gather at a herb patch; alchemy and enhancement practice",
     "trade_policy": "free",
     "status": "proposed",
@@ -2402,7 +2750,11 @@
     "tier": 12,
     "required_skill": "fishing",
     "required_level": 42,
-    "region": "Amberfen",
+    "region": "Stormpeak Range",
+    "regions": [
+      "Stormpeak Range",
+      "Obsidian Foundry"
+    ],
     "use": "Catch at a fishing spot; food production",
     "trade_policy": "free",
     "status": "proposed",
@@ -2422,7 +2774,11 @@
     "tier": 12,
     "required_skill": "combat",
     "required_level": 42,
-    "region": "Amberfen",
+    "region": "Stormpeak Range",
+    "regions": [
+      "Stormpeak Range",
+      "Obsidian Foundry"
+    ],
     "use": "Combat material drop; bosses yield more for jewellery and enhancement",
     "trade_policy": "free",
     "status": "proposed",
@@ -2444,7 +2800,11 @@
     "tier": 12,
     "required_skill": "combat",
     "required_level": 42,
-    "region": "Amberfen",
+    "region": "Stormpeak Range",
+    "regions": [
+      "Stormpeak Range",
+      "Obsidian Foundry"
+    ],
     "use": "Combat material drop; bosses yield more for equipment crafting",
     "trade_policy": "free",
     "status": "proposed",
@@ -2466,7 +2826,11 @@
     "tier": 12,
     "required_skill": "herbalism",
     "required_level": 42,
-    "region": "Amberfen",
+    "region": "Stormpeak Range",
+    "regions": [
+      "Stormpeak Range",
+      "Obsidian Foundry"
+    ],
     "use": "Gather at a fibre patch; direct equipment crafting material",
     "trade_policy": "free",
     "status": "proposed",
@@ -2486,7 +2850,11 @@
     "tier": 12,
     "required_skill": "smelting",
     "required_level": 42,
-    "region": "Amberfen",
+    "region": "Stormpeak Range",
+    "regions": [
+      "Stormpeak Range",
+      "Obsidian Foundry"
+    ],
     "use": "Instant smelting from same-tier ore; grants Smelting XP",
     "trade_policy": "free",
     "status": "proposed",
@@ -2502,7 +2870,11 @@
     "tier": 12,
     "required_skill": "cooking",
     "required_level": 42,
-    "region": "Amberfen",
+    "region": "Stormpeak Range",
+    "regions": [
+      "Stormpeak Range",
+      "Obsidian Foundry"
+    ],
     "use": "Timed cooking; combat recovery food",
     "trade_policy": "free",
     "status": "proposed",
@@ -2523,7 +2895,11 @@
     "tier": 12,
     "required_skill": "alchemy",
     "required_level": 42,
-    "region": "Amberfen",
+    "region": "Stormpeak Range",
+    "regions": [
+      "Stormpeak Range",
+      "Obsidian Foundry"
+    ],
     "use": "Timed alchemy; temporary consumable",
     "trade_policy": "free",
     "status": "proposed",
@@ -2546,7 +2922,11 @@
     "tier": 13,
     "required_skill": "mining",
     "required_level": 47,
-    "region": "Moonlit Coast",
+    "region": "Stormpeak Range",
+    "regions": [
+      "Stormpeak Range",
+      "Obsidian Foundry"
+    ],
     "use": "Gather at a mineral seam; smelt into matching bars",
     "trade_policy": "free",
     "status": "proposed",
@@ -2557,11 +2937,7 @@
     },
     "base_action_seconds": 29,
     "xp_per_action": 110,
-    "output_per_action": 1,
-    "regions": [
-      "Moonlit Coast",
-      "Hollow Between"
-    ]
+    "output_per_action": 1
   },
   {
     "id": "wood_13",
@@ -2570,7 +2946,11 @@
     "tier": 13,
     "required_skill": "woodcutting",
     "required_level": 47,
-    "region": "Moonlit Coast",
+    "region": "Stormpeak Range",
+    "regions": [
+      "Stormpeak Range",
+      "Obsidian Foundry"
+    ],
     "use": "Gather at a tree stand; direct material for weapons, bows and staves",
     "trade_policy": "free",
     "status": "proposed",
@@ -2581,11 +2961,7 @@
     },
     "base_action_seconds": 29,
     "xp_per_action": 125,
-    "output_per_action": 1,
-    "regions": [
-      "Moonlit Coast",
-      "Amberfen"
-    ]
+    "output_per_action": 1
   },
   {
     "id": "herb_13",
@@ -2594,7 +2970,11 @@
     "tier": 13,
     "required_skill": "herbalism",
     "required_level": 47,
-    "region": "Moonlit Coast",
+    "region": "Stormpeak Range",
+    "regions": [
+      "Stormpeak Range",
+      "Obsidian Foundry"
+    ],
     "use": "Gather at a herb patch; alchemy and enhancement practice",
     "trade_policy": "free",
     "status": "proposed",
@@ -2614,7 +2994,11 @@
     "tier": 13,
     "required_skill": "fishing",
     "required_level": 47,
-    "region": "Moonlit Coast",
+    "region": "Stormpeak Range",
+    "regions": [
+      "Stormpeak Range",
+      "Obsidian Foundry"
+    ],
     "use": "Catch at a fishing spot; food production",
     "trade_policy": "free",
     "status": "proposed",
@@ -2634,7 +3018,11 @@
     "tier": 13,
     "required_skill": "combat",
     "required_level": 47,
-    "region": "Moonlit Coast",
+    "region": "Stormpeak Range",
+    "regions": [
+      "Stormpeak Range",
+      "Obsidian Foundry"
+    ],
     "use": "Combat material drop; bosses yield more for jewellery and enhancement",
     "trade_policy": "free",
     "status": "proposed",
@@ -2656,7 +3044,11 @@
     "tier": 13,
     "required_skill": "combat",
     "required_level": 47,
-    "region": "Moonlit Coast",
+    "region": "Stormpeak Range",
+    "regions": [
+      "Stormpeak Range",
+      "Obsidian Foundry"
+    ],
     "use": "Combat material drop; bosses yield more for equipment crafting",
     "trade_policy": "free",
     "status": "proposed",
@@ -2678,7 +3070,11 @@
     "tier": 13,
     "required_skill": "herbalism",
     "required_level": 47,
-    "region": "Moonlit Coast",
+    "region": "Stormpeak Range",
+    "regions": [
+      "Stormpeak Range",
+      "Obsidian Foundry"
+    ],
     "use": "Gather at a fibre patch; direct equipment crafting material",
     "trade_policy": "free",
     "status": "proposed",
@@ -2698,7 +3094,11 @@
     "tier": 13,
     "required_skill": "smelting",
     "required_level": 47,
-    "region": "Moonlit Coast",
+    "region": "Stormpeak Range",
+    "regions": [
+      "Stormpeak Range",
+      "Obsidian Foundry"
+    ],
     "use": "Instant smelting from same-tier ore; grants Smelting XP",
     "trade_policy": "free",
     "status": "proposed",
@@ -2714,7 +3114,11 @@
     "tier": 13,
     "required_skill": "cooking",
     "required_level": 47,
-    "region": "Moonlit Coast",
+    "region": "Stormpeak Range",
+    "regions": [
+      "Stormpeak Range",
+      "Obsidian Foundry"
+    ],
     "use": "Timed cooking; combat recovery food",
     "trade_policy": "free",
     "status": "proposed",
@@ -2735,7 +3139,11 @@
     "tier": 13,
     "required_skill": "alchemy",
     "required_level": 47,
-    "region": "Moonlit Coast",
+    "region": "Stormpeak Range",
+    "regions": [
+      "Stormpeak Range",
+      "Obsidian Foundry"
+    ],
     "use": "Timed alchemy; temporary consumable",
     "trade_policy": "free",
     "status": "proposed",
@@ -2758,7 +3166,11 @@
     "tier": 14,
     "required_skill": "mining",
     "required_level": 52,
-    "region": "Moonlit Coast",
+    "region": "Obsidian Foundry",
+    "regions": [
+      "Obsidian Foundry",
+      "Moonveil Necropolis"
+    ],
     "use": "Gather at a mineral seam; smelt into matching bars",
     "trade_policy": "free",
     "status": "proposed",
@@ -2769,11 +3181,7 @@
     },
     "base_action_seconds": 31,
     "xp_per_action": 133,
-    "output_per_action": 1,
-    "regions": [
-      "Moonlit Coast",
-      "Amberfen"
-    ]
+    "output_per_action": 1
   },
   {
     "id": "wood_14",
@@ -2782,7 +3190,11 @@
     "tier": 14,
     "required_skill": "woodcutting",
     "required_level": 52,
-    "region": "Moonlit Coast",
+    "region": "Obsidian Foundry",
+    "regions": [
+      "Obsidian Foundry",
+      "Moonveil Necropolis"
+    ],
     "use": "Gather at a tree stand; direct material for weapons, bows and staves",
     "trade_policy": "free",
     "status": "proposed",
@@ -2793,11 +3205,7 @@
     },
     "base_action_seconds": 31,
     "xp_per_action": 152,
-    "output_per_action": 1,
-    "regions": [
-      "Moonlit Coast",
-      "Hollow Between"
-    ]
+    "output_per_action": 1
   },
   {
     "id": "herb_14",
@@ -2806,7 +3214,11 @@
     "tier": 14,
     "required_skill": "herbalism",
     "required_level": 52,
-    "region": "Moonlit Coast",
+    "region": "Obsidian Foundry",
+    "regions": [
+      "Obsidian Foundry",
+      "Moonveil Necropolis"
+    ],
     "use": "Gather at a herb patch; alchemy and enhancement practice",
     "trade_policy": "free",
     "status": "proposed",
@@ -2826,7 +3238,11 @@
     "tier": 14,
     "required_skill": "fishing",
     "required_level": 52,
-    "region": "Moonlit Coast",
+    "region": "Obsidian Foundry",
+    "regions": [
+      "Obsidian Foundry",
+      "Moonveil Necropolis"
+    ],
     "use": "Catch at a fishing spot; food production",
     "trade_policy": "free",
     "status": "proposed",
@@ -2846,7 +3262,11 @@
     "tier": 14,
     "required_skill": "combat",
     "required_level": 52,
-    "region": "Moonlit Coast",
+    "region": "Obsidian Foundry",
+    "regions": [
+      "Obsidian Foundry",
+      "Moonveil Necropolis"
+    ],
     "use": "Combat material drop; bosses yield more for jewellery and enhancement",
     "trade_policy": "free",
     "status": "proposed",
@@ -2868,7 +3288,11 @@
     "tier": 14,
     "required_skill": "combat",
     "required_level": 52,
-    "region": "Moonlit Coast",
+    "region": "Obsidian Foundry",
+    "regions": [
+      "Obsidian Foundry",
+      "Moonveil Necropolis"
+    ],
     "use": "Combat material drop; bosses yield more for equipment crafting",
     "trade_policy": "free",
     "status": "proposed",
@@ -2890,7 +3314,11 @@
     "tier": 14,
     "required_skill": "herbalism",
     "required_level": 52,
-    "region": "Moonlit Coast",
+    "region": "Obsidian Foundry",
+    "regions": [
+      "Obsidian Foundry",
+      "Moonveil Necropolis"
+    ],
     "use": "Gather at a fibre patch; direct equipment crafting material",
     "trade_policy": "free",
     "status": "proposed",
@@ -2910,7 +3338,11 @@
     "tier": 14,
     "required_skill": "smelting",
     "required_level": 52,
-    "region": "Moonlit Coast",
+    "region": "Obsidian Foundry",
+    "regions": [
+      "Obsidian Foundry",
+      "Moonveil Necropolis"
+    ],
     "use": "Instant smelting from same-tier ore; grants Smelting XP",
     "trade_policy": "free",
     "status": "proposed",
@@ -2926,7 +3358,11 @@
     "tier": 14,
     "required_skill": "cooking",
     "required_level": 52,
-    "region": "Moonlit Coast",
+    "region": "Obsidian Foundry",
+    "regions": [
+      "Obsidian Foundry",
+      "Moonveil Necropolis"
+    ],
     "use": "Timed cooking; combat recovery food",
     "trade_policy": "free",
     "status": "proposed",
@@ -2947,7 +3383,11 @@
     "tier": 14,
     "required_skill": "alchemy",
     "required_level": 52,
-    "region": "Moonlit Coast",
+    "region": "Obsidian Foundry",
+    "regions": [
+      "Obsidian Foundry",
+      "Moonveil Necropolis"
+    ],
     "use": "Timed alchemy; temporary consumable",
     "trade_policy": "free",
     "status": "proposed",
@@ -2970,7 +3410,11 @@
     "tier": 15,
     "required_skill": "mining",
     "required_level": 58,
-    "region": "Hollow Between",
+    "region": "Obsidian Foundry",
+    "regions": [
+      "Obsidian Foundry",
+      "Moonveil Necropolis"
+    ],
     "use": "Gather at a mineral seam; smelt into matching bars",
     "trade_policy": "free",
     "status": "proposed",
@@ -2981,11 +3425,7 @@
     },
     "base_action_seconds": 32,
     "xp_per_action": 161,
-    "output_per_action": 1,
-    "regions": [
-      "Hollow Between",
-      "Dragonspire"
-    ]
+    "output_per_action": 1
   },
   {
     "id": "wood_15",
@@ -2994,7 +3434,11 @@
     "tier": 15,
     "required_skill": "woodcutting",
     "required_level": 58,
-    "region": "Hollow Between",
+    "region": "Obsidian Foundry",
+    "regions": [
+      "Obsidian Foundry",
+      "Moonveil Necropolis"
+    ],
     "use": "Gather at a tree stand; direct material for weapons, bows and staves",
     "trade_policy": "free",
     "status": "proposed",
@@ -3005,11 +3449,7 @@
     },
     "base_action_seconds": 32,
     "xp_per_action": 183,
-    "output_per_action": 1,
-    "regions": [
-      "Hollow Between",
-      "Moonlit Coast"
-    ]
+    "output_per_action": 1
   },
   {
     "id": "herb_15",
@@ -3018,7 +3458,11 @@
     "tier": 15,
     "required_skill": "herbalism",
     "required_level": 58,
-    "region": "Hollow Between",
+    "region": "Obsidian Foundry",
+    "regions": [
+      "Obsidian Foundry",
+      "Moonveil Necropolis"
+    ],
     "use": "Gather at a herb patch; alchemy and enhancement practice",
     "trade_policy": "free",
     "status": "proposed",
@@ -3038,7 +3482,11 @@
     "tier": 15,
     "required_skill": "fishing",
     "required_level": 58,
-    "region": "Hollow Between",
+    "region": "Obsidian Foundry",
+    "regions": [
+      "Obsidian Foundry",
+      "Moonveil Necropolis"
+    ],
     "use": "Catch at a fishing spot; food production",
     "trade_policy": "free",
     "status": "proposed",
@@ -3058,7 +3506,11 @@
     "tier": 15,
     "required_skill": "combat",
     "required_level": 58,
-    "region": "Hollow Between",
+    "region": "Obsidian Foundry",
+    "regions": [
+      "Obsidian Foundry",
+      "Moonveil Necropolis"
+    ],
     "use": "Combat material drop; bosses yield more for jewellery and enhancement",
     "trade_policy": "free",
     "status": "proposed",
@@ -3080,7 +3532,11 @@
     "tier": 15,
     "required_skill": "combat",
     "required_level": 58,
-    "region": "Hollow Between",
+    "region": "Obsidian Foundry",
+    "regions": [
+      "Obsidian Foundry",
+      "Moonveil Necropolis"
+    ],
     "use": "Combat material drop; bosses yield more for equipment crafting",
     "trade_policy": "free",
     "status": "proposed",
@@ -3102,7 +3558,11 @@
     "tier": 15,
     "required_skill": "herbalism",
     "required_level": 58,
-    "region": "Hollow Between",
+    "region": "Obsidian Foundry",
+    "regions": [
+      "Obsidian Foundry",
+      "Moonveil Necropolis"
+    ],
     "use": "Gather at a fibre patch; direct equipment crafting material",
     "trade_policy": "free",
     "status": "proposed",
@@ -3122,7 +3582,11 @@
     "tier": 15,
     "required_skill": "smelting",
     "required_level": 58,
-    "region": "Hollow Between",
+    "region": "Obsidian Foundry",
+    "regions": [
+      "Obsidian Foundry",
+      "Moonveil Necropolis"
+    ],
     "use": "Instant smelting from same-tier ore; grants Smelting XP",
     "trade_policy": "free",
     "status": "proposed",
@@ -3138,7 +3602,11 @@
     "tier": 15,
     "required_skill": "cooking",
     "required_level": 58,
-    "region": "Hollow Between",
+    "region": "Obsidian Foundry",
+    "regions": [
+      "Obsidian Foundry",
+      "Moonveil Necropolis"
+    ],
     "use": "Timed cooking; combat recovery food",
     "trade_policy": "free",
     "status": "proposed",
@@ -3159,7 +3627,11 @@
     "tier": 15,
     "required_skill": "alchemy",
     "required_level": 58,
-    "region": "Hollow Between",
+    "region": "Obsidian Foundry",
+    "regions": [
+      "Obsidian Foundry",
+      "Moonveil Necropolis"
+    ],
     "use": "Timed alchemy; temporary consumable",
     "trade_policy": "free",
     "status": "proposed",
@@ -3182,7 +3654,11 @@
     "tier": 16,
     "required_skill": "mining",
     "required_level": 64,
-    "region": "Hollow Between",
+    "region": "Moonveil Necropolis",
+    "regions": [
+      "Moonveil Necropolis",
+      "Verdant Expanse"
+    ],
     "use": "Gather at a mineral seam; smelt into matching bars",
     "trade_policy": "free",
     "status": "proposed",
@@ -3193,11 +3669,7 @@
     },
     "base_action_seconds": 34,
     "xp_per_action": 195,
-    "output_per_action": 1,
-    "regions": [
-      "Hollow Between",
-      "Moonlit Coast"
-    ]
+    "output_per_action": 1
   },
   {
     "id": "wood_16",
@@ -3206,7 +3678,11 @@
     "tier": 16,
     "required_skill": "woodcutting",
     "required_level": 64,
-    "region": "Hollow Between",
+    "region": "Moonveil Necropolis",
+    "regions": [
+      "Moonveil Necropolis",
+      "Verdant Expanse"
+    ],
     "use": "Gather at a tree stand; direct material for weapons, bows and staves",
     "trade_policy": "free",
     "status": "proposed",
@@ -3217,11 +3693,7 @@
     },
     "base_action_seconds": 34,
     "xp_per_action": 221,
-    "output_per_action": 1,
-    "regions": [
-      "Hollow Between",
-      "Dragonspire"
-    ]
+    "output_per_action": 1
   },
   {
     "id": "herb_16",
@@ -3230,7 +3702,11 @@
     "tier": 16,
     "required_skill": "herbalism",
     "required_level": 64,
-    "region": "Hollow Between",
+    "region": "Moonveil Necropolis",
+    "regions": [
+      "Moonveil Necropolis",
+      "Verdant Expanse"
+    ],
     "use": "Gather at a herb patch; alchemy and enhancement practice",
     "trade_policy": "free",
     "status": "proposed",
@@ -3250,7 +3726,11 @@
     "tier": 16,
     "required_skill": "fishing",
     "required_level": 64,
-    "region": "Hollow Between",
+    "region": "Moonveil Necropolis",
+    "regions": [
+      "Moonveil Necropolis",
+      "Verdant Expanse"
+    ],
     "use": "Catch at a fishing spot; food production",
     "trade_policy": "free",
     "status": "proposed",
@@ -3270,7 +3750,11 @@
     "tier": 16,
     "required_skill": "combat",
     "required_level": 64,
-    "region": "Hollow Between",
+    "region": "Moonveil Necropolis",
+    "regions": [
+      "Moonveil Necropolis",
+      "Verdant Expanse"
+    ],
     "use": "Combat material drop; bosses yield more for jewellery and enhancement",
     "trade_policy": "free",
     "status": "proposed",
@@ -3292,7 +3776,11 @@
     "tier": 16,
     "required_skill": "combat",
     "required_level": 64,
-    "region": "Hollow Between",
+    "region": "Moonveil Necropolis",
+    "regions": [
+      "Moonveil Necropolis",
+      "Verdant Expanse"
+    ],
     "use": "Combat material drop; bosses yield more for equipment crafting",
     "trade_policy": "free",
     "status": "proposed",
@@ -3314,7 +3802,11 @@
     "tier": 16,
     "required_skill": "herbalism",
     "required_level": 64,
-    "region": "Hollow Between",
+    "region": "Moonveil Necropolis",
+    "regions": [
+      "Moonveil Necropolis",
+      "Verdant Expanse"
+    ],
     "use": "Gather at a fibre patch; direct equipment crafting material",
     "trade_policy": "free",
     "status": "proposed",
@@ -3334,7 +3826,11 @@
     "tier": 16,
     "required_skill": "smelting",
     "required_level": 64,
-    "region": "Hollow Between",
+    "region": "Moonveil Necropolis",
+    "regions": [
+      "Moonveil Necropolis",
+      "Verdant Expanse"
+    ],
     "use": "Instant smelting from same-tier ore; grants Smelting XP",
     "trade_policy": "free",
     "status": "proposed",
@@ -3350,7 +3846,11 @@
     "tier": 16,
     "required_skill": "cooking",
     "required_level": 64,
-    "region": "Hollow Between",
+    "region": "Moonveil Necropolis",
+    "regions": [
+      "Moonveil Necropolis",
+      "Verdant Expanse"
+    ],
     "use": "Timed cooking; combat recovery food",
     "trade_policy": "free",
     "status": "proposed",
@@ -3371,7 +3871,11 @@
     "tier": 16,
     "required_skill": "alchemy",
     "required_level": 64,
-    "region": "Hollow Between",
+    "region": "Moonveil Necropolis",
+    "regions": [
+      "Moonveil Necropolis",
+      "Verdant Expanse"
+    ],
     "use": "Timed alchemy; temporary consumable",
     "trade_policy": "free",
     "status": "proposed",
@@ -3394,7 +3898,11 @@
     "tier": 17,
     "required_skill": "mining",
     "required_level": 71,
-    "region": "Dragonspire",
+    "region": "Moonveil Necropolis",
+    "regions": [
+      "Moonveil Necropolis",
+      "Verdant Expanse"
+    ],
     "use": "Gather at a mineral seam; smelt into matching bars",
     "trade_policy": "free",
     "status": "proposed",
@@ -3405,11 +3913,7 @@
     },
     "base_action_seconds": 36,
     "xp_per_action": 235,
-    "output_per_action": 1,
-    "regions": [
-      "Dragonspire",
-      "Worldroot Crown"
-    ]
+    "output_per_action": 1
   },
   {
     "id": "wood_17",
@@ -3418,7 +3922,11 @@
     "tier": 17,
     "required_skill": "woodcutting",
     "required_level": 71,
-    "region": "Dragonspire",
+    "region": "Moonveil Necropolis",
+    "regions": [
+      "Moonveil Necropolis",
+      "Verdant Expanse"
+    ],
     "use": "Gather at a tree stand; direct material for weapons, bows and staves",
     "trade_policy": "free",
     "status": "proposed",
@@ -3429,11 +3937,7 @@
     },
     "base_action_seconds": 36,
     "xp_per_action": 267,
-    "output_per_action": 1,
-    "regions": [
-      "Dragonspire",
-      "Hollow Between"
-    ]
+    "output_per_action": 1
   },
   {
     "id": "herb_17",
@@ -3442,7 +3946,11 @@
     "tier": 17,
     "required_skill": "herbalism",
     "required_level": 71,
-    "region": "Dragonspire",
+    "region": "Moonveil Necropolis",
+    "regions": [
+      "Moonveil Necropolis",
+      "Verdant Expanse"
+    ],
     "use": "Gather at a herb patch; alchemy and enhancement practice",
     "trade_policy": "free",
     "status": "proposed",
@@ -3462,7 +3970,11 @@
     "tier": 17,
     "required_skill": "fishing",
     "required_level": 71,
-    "region": "Dragonspire",
+    "region": "Moonveil Necropolis",
+    "regions": [
+      "Moonveil Necropolis",
+      "Verdant Expanse"
+    ],
     "use": "Catch at a fishing spot; food production",
     "trade_policy": "free",
     "status": "proposed",
@@ -3482,7 +3994,11 @@
     "tier": 17,
     "required_skill": "combat",
     "required_level": 71,
-    "region": "Dragonspire",
+    "region": "Moonveil Necropolis",
+    "regions": [
+      "Moonveil Necropolis",
+      "Verdant Expanse"
+    ],
     "use": "Combat material drop; bosses yield more for jewellery and enhancement",
     "trade_policy": "free",
     "status": "proposed",
@@ -3504,7 +4020,11 @@
     "tier": 17,
     "required_skill": "combat",
     "required_level": 71,
-    "region": "Dragonspire",
+    "region": "Moonveil Necropolis",
+    "regions": [
+      "Moonveil Necropolis",
+      "Verdant Expanse"
+    ],
     "use": "Combat material drop; bosses yield more for equipment crafting",
     "trade_policy": "free",
     "status": "proposed",
@@ -3526,7 +4046,11 @@
     "tier": 17,
     "required_skill": "herbalism",
     "required_level": 71,
-    "region": "Dragonspire",
+    "region": "Moonveil Necropolis",
+    "regions": [
+      "Moonveil Necropolis",
+      "Verdant Expanse"
+    ],
     "use": "Gather at a fibre patch; direct equipment crafting material",
     "trade_policy": "free",
     "status": "proposed",
@@ -3546,7 +4070,11 @@
     "tier": 17,
     "required_skill": "smelting",
     "required_level": 71,
-    "region": "Dragonspire",
+    "region": "Moonveil Necropolis",
+    "regions": [
+      "Moonveil Necropolis",
+      "Verdant Expanse"
+    ],
     "use": "Instant smelting from same-tier ore; grants Smelting XP",
     "trade_policy": "free",
     "status": "proposed",
@@ -3562,7 +4090,11 @@
     "tier": 17,
     "required_skill": "cooking",
     "required_level": 71,
-    "region": "Dragonspire",
+    "region": "Moonveil Necropolis",
+    "regions": [
+      "Moonveil Necropolis",
+      "Verdant Expanse"
+    ],
     "use": "Timed cooking; combat recovery food",
     "trade_policy": "free",
     "status": "proposed",
@@ -3583,7 +4115,11 @@
     "tier": 17,
     "required_skill": "alchemy",
     "required_level": 71,
-    "region": "Dragonspire",
+    "region": "Moonveil Necropolis",
+    "regions": [
+      "Moonveil Necropolis",
+      "Verdant Expanse"
+    ],
     "use": "Timed alchemy; temporary consumable",
     "trade_policy": "free",
     "status": "proposed",
@@ -3606,7 +4142,11 @@
     "tier": 18,
     "required_skill": "mining",
     "required_level": 78,
-    "region": "Dragonspire",
+    "region": "Verdant Expanse",
+    "regions": [
+      "Verdant Expanse",
+      "Crystal Rift"
+    ],
     "use": "Gather at a mineral seam; smelt into matching bars",
     "trade_policy": "free",
     "status": "proposed",
@@ -3617,11 +4157,7 @@
     },
     "base_action_seconds": 37,
     "xp_per_action": 282,
-    "output_per_action": 1,
-    "regions": [
-      "Dragonspire",
-      "Hollow Between"
-    ]
+    "output_per_action": 1
   },
   {
     "id": "wood_18",
@@ -3630,7 +4166,11 @@
     "tier": 18,
     "required_skill": "woodcutting",
     "required_level": 78,
-    "region": "Dragonspire",
+    "region": "Verdant Expanse",
+    "regions": [
+      "Verdant Expanse",
+      "Crystal Rift"
+    ],
     "use": "Gather at a tree stand; direct material for weapons, bows and staves",
     "trade_policy": "free",
     "status": "proposed",
@@ -3641,11 +4181,7 @@
     },
     "base_action_seconds": 37,
     "xp_per_action": 320,
-    "output_per_action": 1,
-    "regions": [
-      "Dragonspire",
-      "Worldroot Crown"
-    ]
+    "output_per_action": 1
   },
   {
     "id": "herb_18",
@@ -3654,7 +4190,11 @@
     "tier": 18,
     "required_skill": "herbalism",
     "required_level": 78,
-    "region": "Dragonspire",
+    "region": "Verdant Expanse",
+    "regions": [
+      "Verdant Expanse",
+      "Crystal Rift"
+    ],
     "use": "Gather at a herb patch; alchemy and enhancement practice",
     "trade_policy": "free",
     "status": "proposed",
@@ -3674,7 +4214,11 @@
     "tier": 18,
     "required_skill": "fishing",
     "required_level": 78,
-    "region": "Dragonspire",
+    "region": "Verdant Expanse",
+    "regions": [
+      "Verdant Expanse",
+      "Crystal Rift"
+    ],
     "use": "Catch at a fishing spot; food production",
     "trade_policy": "free",
     "status": "proposed",
@@ -3694,7 +4238,11 @@
     "tier": 18,
     "required_skill": "combat",
     "required_level": 78,
-    "region": "Dragonspire",
+    "region": "Verdant Expanse",
+    "regions": [
+      "Verdant Expanse",
+      "Crystal Rift"
+    ],
     "use": "Combat material drop; bosses yield more for jewellery and enhancement",
     "trade_policy": "free",
     "status": "proposed",
@@ -3716,7 +4264,11 @@
     "tier": 18,
     "required_skill": "combat",
     "required_level": 78,
-    "region": "Dragonspire",
+    "region": "Verdant Expanse",
+    "regions": [
+      "Verdant Expanse",
+      "Crystal Rift"
+    ],
     "use": "Combat material drop; bosses yield more for equipment crafting",
     "trade_policy": "free",
     "status": "proposed",
@@ -3738,7 +4290,11 @@
     "tier": 18,
     "required_skill": "herbalism",
     "required_level": 78,
-    "region": "Dragonspire",
+    "region": "Verdant Expanse",
+    "regions": [
+      "Verdant Expanse",
+      "Crystal Rift"
+    ],
     "use": "Gather at a fibre patch; direct equipment crafting material",
     "trade_policy": "free",
     "status": "proposed",
@@ -3758,7 +4314,11 @@
     "tier": 18,
     "required_skill": "smelting",
     "required_level": 78,
-    "region": "Dragonspire",
+    "region": "Verdant Expanse",
+    "regions": [
+      "Verdant Expanse",
+      "Crystal Rift"
+    ],
     "use": "Instant smelting from same-tier ore; grants Smelting XP",
     "trade_policy": "free",
     "status": "proposed",
@@ -3774,7 +4334,11 @@
     "tier": 18,
     "required_skill": "cooking",
     "required_level": 78,
-    "region": "Dragonspire",
+    "region": "Verdant Expanse",
+    "regions": [
+      "Verdant Expanse",
+      "Crystal Rift"
+    ],
     "use": "Timed cooking; combat recovery food",
     "trade_policy": "free",
     "status": "proposed",
@@ -3795,7 +4359,11 @@
     "tier": 18,
     "required_skill": "alchemy",
     "required_level": 78,
-    "region": "Dragonspire",
+    "region": "Verdant Expanse",
+    "regions": [
+      "Verdant Expanse",
+      "Crystal Rift"
+    ],
     "use": "Timed alchemy; temporary consumable",
     "trade_policy": "free",
     "status": "proposed",
@@ -3818,7 +4386,11 @@
     "tier": 19,
     "required_skill": "mining",
     "required_level": 86,
-    "region": "Worldroot Crown",
+    "region": "Verdant Expanse",
+    "regions": [
+      "Verdant Expanse",
+      "Crystal Rift"
+    ],
     "use": "Gather at a mineral seam; smelt into matching bars",
     "trade_policy": "free",
     "status": "proposed",
@@ -3829,10 +4401,7 @@
     },
     "base_action_seconds": 39,
     "xp_per_action": 338,
-    "output_per_action": 1,
-    "regions": [
-      "Worldroot Crown"
-    ]
+    "output_per_action": 1
   },
   {
     "id": "wood_19",
@@ -3841,7 +4410,11 @@
     "tier": 19,
     "required_skill": "woodcutting",
     "required_level": 86,
-    "region": "Worldroot Crown",
+    "region": "Verdant Expanse",
+    "regions": [
+      "Verdant Expanse",
+      "Crystal Rift"
+    ],
     "use": "Gather at a tree stand; direct material for weapons, bows and staves",
     "trade_policy": "free",
     "status": "proposed",
@@ -3852,11 +4425,7 @@
     },
     "base_action_seconds": 39,
     "xp_per_action": 384,
-    "output_per_action": 1,
-    "regions": [
-      "Worldroot Crown",
-      "Dragonspire"
-    ]
+    "output_per_action": 1
   },
   {
     "id": "herb_19",
@@ -3865,7 +4434,11 @@
     "tier": 19,
     "required_skill": "herbalism",
     "required_level": 86,
-    "region": "Worldroot Crown",
+    "region": "Verdant Expanse",
+    "regions": [
+      "Verdant Expanse",
+      "Crystal Rift"
+    ],
     "use": "Gather at a herb patch; alchemy and enhancement practice",
     "trade_policy": "free",
     "status": "proposed",
@@ -3885,7 +4458,11 @@
     "tier": 19,
     "required_skill": "fishing",
     "required_level": 86,
-    "region": "Worldroot Crown",
+    "region": "Verdant Expanse",
+    "regions": [
+      "Verdant Expanse",
+      "Crystal Rift"
+    ],
     "use": "Catch at a fishing spot; food production",
     "trade_policy": "free",
     "status": "proposed",
@@ -3905,7 +4482,11 @@
     "tier": 19,
     "required_skill": "combat",
     "required_level": 86,
-    "region": "Worldroot Crown",
+    "region": "Verdant Expanse",
+    "regions": [
+      "Verdant Expanse",
+      "Crystal Rift"
+    ],
     "use": "Combat material drop; bosses yield more for jewellery and enhancement",
     "trade_policy": "free",
     "status": "proposed",
@@ -3927,7 +4508,11 @@
     "tier": 19,
     "required_skill": "combat",
     "required_level": 86,
-    "region": "Worldroot Crown",
+    "region": "Verdant Expanse",
+    "regions": [
+      "Verdant Expanse",
+      "Crystal Rift"
+    ],
     "use": "Combat material drop; bosses yield more for equipment crafting",
     "trade_policy": "free",
     "status": "proposed",
@@ -3949,7 +4534,11 @@
     "tier": 19,
     "required_skill": "herbalism",
     "required_level": 86,
-    "region": "Worldroot Crown",
+    "region": "Verdant Expanse",
+    "regions": [
+      "Verdant Expanse",
+      "Crystal Rift"
+    ],
     "use": "Gather at a fibre patch; direct equipment crafting material",
     "trade_policy": "free",
     "status": "proposed",
@@ -3969,7 +4558,11 @@
     "tier": 19,
     "required_skill": "smelting",
     "required_level": 86,
-    "region": "Worldroot Crown",
+    "region": "Verdant Expanse",
+    "regions": [
+      "Verdant Expanse",
+      "Crystal Rift"
+    ],
     "use": "Instant smelting from same-tier ore; grants Smelting XP",
     "trade_policy": "free",
     "status": "proposed",
@@ -3985,7 +4578,11 @@
     "tier": 19,
     "required_skill": "cooking",
     "required_level": 86,
-    "region": "Worldroot Crown",
+    "region": "Verdant Expanse",
+    "regions": [
+      "Verdant Expanse",
+      "Crystal Rift"
+    ],
     "use": "Timed cooking; combat recovery food",
     "trade_policy": "free",
     "status": "proposed",
@@ -4006,7 +4603,11 @@
     "tier": 19,
     "required_skill": "alchemy",
     "required_level": 86,
-    "region": "Worldroot Crown",
+    "region": "Verdant Expanse",
+    "regions": [
+      "Verdant Expanse",
+      "Crystal Rift"
+    ],
     "use": "Timed alchemy; temporary consumable",
     "trade_policy": "free",
     "status": "proposed",
@@ -4029,7 +4630,10 @@
     "tier": 20,
     "required_skill": "mining",
     "required_level": 95,
-    "region": "Worldroot Crown",
+    "region": "Crystal Rift",
+    "regions": [
+      "Crystal Rift"
+    ],
     "use": "Gather at a mineral seam; smelt into matching bars",
     "trade_policy": "free",
     "status": "proposed",
@@ -4040,11 +4644,7 @@
     },
     "base_action_seconds": 40,
     "xp_per_action": 405,
-    "output_per_action": 1,
-    "regions": [
-      "Worldroot Crown",
-      "Dragonspire"
-    ]
+    "output_per_action": 1
   },
   {
     "id": "wood_20",
@@ -4053,7 +4653,10 @@
     "tier": 20,
     "required_skill": "woodcutting",
     "required_level": 95,
-    "region": "Worldroot Crown",
+    "region": "Crystal Rift",
+    "regions": [
+      "Crystal Rift"
+    ],
     "use": "Gather at a tree stand; direct material for weapons, bows and staves",
     "trade_policy": "free",
     "status": "proposed",
@@ -4064,10 +4667,7 @@
     },
     "base_action_seconds": 40,
     "xp_per_action": 460,
-    "output_per_action": 1,
-    "regions": [
-      "Worldroot Crown"
-    ]
+    "output_per_action": 1
   },
   {
     "id": "herb_20",
@@ -4076,7 +4676,10 @@
     "tier": 20,
     "required_skill": "herbalism",
     "required_level": 95,
-    "region": "Worldroot Crown",
+    "region": "Crystal Rift",
+    "regions": [
+      "Crystal Rift"
+    ],
     "use": "Gather at a herb patch; alchemy and enhancement practice",
     "trade_policy": "free",
     "status": "proposed",
@@ -4096,7 +4699,10 @@
     "tier": 20,
     "required_skill": "fishing",
     "required_level": 95,
-    "region": "Worldroot Crown",
+    "region": "Crystal Rift",
+    "regions": [
+      "Crystal Rift"
+    ],
     "use": "Catch at a fishing spot; food production",
     "trade_policy": "free",
     "status": "proposed",
@@ -4116,7 +4722,10 @@
     "tier": 20,
     "required_skill": "combat",
     "required_level": 95,
-    "region": "Worldroot Crown",
+    "region": "Crystal Rift",
+    "regions": [
+      "Crystal Rift"
+    ],
     "use": "Combat material drop; bosses yield more for jewellery and enhancement",
     "trade_policy": "free",
     "status": "proposed",
@@ -4138,7 +4747,10 @@
     "tier": 20,
     "required_skill": "combat",
     "required_level": 95,
-    "region": "Worldroot Crown",
+    "region": "Crystal Rift",
+    "regions": [
+      "Crystal Rift"
+    ],
     "use": "Combat material drop; bosses yield more for equipment crafting",
     "trade_policy": "free",
     "status": "proposed",
@@ -4160,7 +4772,10 @@
     "tier": 20,
     "required_skill": "herbalism",
     "required_level": 95,
-    "region": "Worldroot Crown",
+    "region": "Crystal Rift",
+    "regions": [
+      "Crystal Rift"
+    ],
     "use": "Gather at a fibre patch; direct equipment crafting material",
     "trade_policy": "free",
     "status": "proposed",
@@ -4180,7 +4795,10 @@
     "tier": 20,
     "required_skill": "smelting",
     "required_level": 95,
-    "region": "Worldroot Crown",
+    "region": "Crystal Rift",
+    "regions": [
+      "Crystal Rift"
+    ],
     "use": "Instant smelting from same-tier ore; grants Smelting XP",
     "trade_policy": "free",
     "status": "proposed",
@@ -4196,7 +4814,10 @@
     "tier": 20,
     "required_skill": "cooking",
     "required_level": 95,
-    "region": "Worldroot Crown",
+    "region": "Crystal Rift",
+    "regions": [
+      "Crystal Rift"
+    ],
     "use": "Timed cooking; combat recovery food",
     "trade_policy": "free",
     "status": "proposed",
@@ -4217,7 +4838,10 @@
     "tier": 20,
     "required_skill": "alchemy",
     "required_level": 95,
-    "region": "Worldroot Crown",
+    "region": "Crystal Rift",
+    "regions": [
+      "Crystal Rift"
+    ],
     "use": "Timed alchemy; temporary consumable",
     "trade_policy": "free",
     "status": "proposed",

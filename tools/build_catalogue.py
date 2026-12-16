@@ -22,7 +22,22 @@ FISH = 'Pond Minnow|Brook Perch|River Trout|Silver Carp|Redfin Bass|Marsh Eel|La
 GEM = 'Quartz|Agate|Jasper|Carnelian|Citrine|Garnet|Amethyst|Aquamarine|Sapphire|Ruby|Amber|Opal|Spirit Pearl|Frost Diamond|Ember Topaz|Storm Tourmaline|Moonstone|Sunstone|Dusk Onyx|Dawn Zircon|Void Obsidian|Astral Beryl|Dragon Garnet|Divine Prism|Aether Crystal|Worldheart Diamond'.split('|')
 HIDE = 'Mossrat|Bramble Hare|Grove Boar|Hill Wolf|Reed Stag|Marsh Crocodile|Cave Bear|Ash Jackal|Lake Drake|Ironhide Bison|Amber Manticore|Hex Panther|Spirit Elk|Frost Wyvern|Ember Salamander|Storm Roc|Moon Lynx|Sun Lion|Dusk Basilisk|Dawn Griffin|Void Stalker|Star Wyrm|Ancient Dragon|Temple Chimera|Aether Serpent|Worldroot Behemoth'.split('|')
 FIBRE = 'Flax|Nettle|Hemp|Cotton|River Reed|Marsh Silk|Cave Floss|Ashgrass|Blue Linen|Ironvine|Amber Silk|Witch Thread|Spirit Cotton|Frost Flax|Ember Silk|Storm Floss|Moon Linen|Sun Cotton|Dusk Thread|Dawn Silk|Void Fibre|Star Silk|Dragon Floss|Sacred Linen|Aether Thread|Worldweave'.split('|')
-REGIONS = 'Hearthmeadow|Briarwood Hills|Reedwater Marsh|Cinderfall Pass|Azure Basin|Amberfen|Whispering Vale|Frostfire March|Moonlit Coast|Twilight Highlands|Hollow Between|Dragonspire|Worldroot Crown'.split('|')
+# Resource regions are intentionally overlapping combat-world areas.  A region
+# is a band of available material tiers, not a one-tier corridor: players keep
+# using lower-tier supplies while gaining a small preview of the next tier.
+RESOURCE_REGION_BANDS = [
+    ('Hearthmeadow', 1, 3),
+    ('Ironroot Quarry', 2, 5),
+    ('Tideglass Coast', 4, 7),
+    ('Thornwatch Marsh', 6, 9),
+    ('Sunken Archive', 8, 11),
+    ('Stormpeak Range', 10, 13),
+    ('Obsidian Foundry', 12, 15),
+    ('Moonveil Necropolis', 14, 17),
+    ('Verdant Expanse', 16, 19),
+    ('Crystal Rift', 18, 20),
+]
+REGIONS = [name for name, _, _ in RESOURCE_REGION_BANDS]
 BOSS_NAMES = 'Mossback the Pantry Thief|Bramblehorn|The Orchard Howler|Warden of the Old Well|Reedcrown Stag|Mother of the Mire|The Bellless Bear|Cinderjaw|Keeper of the Drowned Gate|Ironhide Regent|The Amber Widow|The Laughing Hex|The Nameless Shepherd|Winterwing|The Furnace Pilgrim|Tempest Beak|The Moonbound Hunter|Lion of the Empty Sun|The Dusk Librarian|Herald of First Light|The Mouth Between|The Fallen Constellation|Varkhoss the Ancient|The Unanswered Prayer|The Aether Coil|Guardian of the First Root'.split('|')
 HIDDEN = 'Pantry Keyblade|Briar Oath|Howl Between Leaves|Wellkeeper’s Promise|Antler of Returning|Miremother’s Mercy|Silent Bell|Ashen Testament|Drowned Horizon|Regent’s Last Word|Amber Farewell|The Unkind Joke|Shepherd of Names|Winter’s Apology|Pilgrim’s Ember|Thunder Without Rain|Hunter’s Lost Moon|Sunless Crownblade|Index of the Forgotten|Firstlight Vow|Hunger Beyond|Constellation’s Fall|Varkhoss’s Regret|Prayer Without a God|Coil of Becoming|Root of All Roads'.split('|')
 CONSTELLATIONS = 'The Lantern-Bearer|The Willow Crown|The Patient Heron|The Dewdrop Hare|The Iron Kettle|The Twin Vials|The Anvil Star|The Whetstone|The Shield-Maiden|The Deep Pick|The Felling Axe|The Silver Net|The Thorn Rose|The Hearth Ember|The Alembic|The Weaver’s Loom|The Burning Rune|The Wolf Rider|The Ore Serpent|The Elder Oak|The Leviathan|The Moon Garden|The Feast Table|The Philosopher’s Eye|The Forge Giant|The Crowned Gem|The Dragon Herald|The Worldroot'.split('|')
@@ -37,10 +52,9 @@ LEVELS = [1, 3, 6, 9, 12, 16, 20, 24, 28, 32, 37, 42, 47, 52, 58, 64, 71, 78, 86
 REMOVED = {12, 13, 14, 15, 18, 19}
 KEEP = [i for i in range(26) if i not in REMOVED]
 ORE, WOOD, HERB, FISH, GEM, HIDE, FIBRE, BOSS_NAMES, HIDDEN = ([names[i] for i in KEEP] for names in (ORE, WOOD, HERB, FISH, GEM, HIDE, FIBRE, BOSS_NAMES, HIDDEN))
-REGIONS = [region for k, region in enumerate(REGIONS) if k not in (6, 7, 9)]
 CONSTELLATIONS = [name for k, name in enumerate(CONSTELLATIONS) if k < 3 or k - 2 not in REMOVED]
 TIERS = len(LEVELS)
-assert len(ORE) == TIERS == 20 and len(REGIONS) * 2 == TIERS and len(CONSTELLATIONS) == TIERS + 2
+assert len(ORE) == TIERS == 20 and len(REGIONS) == 10 and len(CONSTELLATIONS) == TIERS + 2
 
 # Idle actions of tier i earn 2,880 XP/hour at tier 1 and 15% more per tier,
 # whatever the action length, times the skill's pace (decision 79). Pace 1.0
@@ -59,14 +73,12 @@ def idle_action(i, base_seconds, skill=None):
     raw = base_seconds + 1.6 * i
     return round(raw), round(2880 * 1.15 ** i * raw / 3600 * SKILL_PACE.get(skill, 1.0))
 
-def gather_regions(family, i):
-    """Ores and logs are found in their home region and one neighbour, so a
-    region offers three or four of each instead of exactly two. Ores lean the
-    low tier forward and the high tier back; logs do the opposite."""
-    home = i // 2
-    first = i % 2 == 0
-    neighbour = (home + 1 if first else home - 1) if family == 'ore' else (home - 1 if first else home + 1)
-    return [REGIONS[home]] + ([REGIONS[neighbour]] if 0 <= neighbour < len(REGIONS) else [])
+def regions_for_tier(tier):
+    """Every resource source area that intentionally contains this tier."""
+    return [name for name, low, high in RESOURCE_REGION_BANDS if low <= tier <= high]
+
+def home_region(tier):
+    return regions_for_tier(tier)[0]
 
 def xp_curve():
     """Cumulative XP per level. The time for each level (always using the best
@@ -109,7 +121,7 @@ save('xp_curve', {'status': 'proposed', 'shared_curve_independent_skill_xp': Tru
     'fastest_hours_to_max_by_skill': {skill: round(curve_hours / pace) for skill, pace in SKILL_PACE.items()}, 'levels': [{'level': level, 'cumulative_xp': xp} for level, xp in enumerate(curve, start=1)],
     'at_max_xp': 'XP stops at max_xp; further XP is discarded. Reaching it marks the skill Mastered and grants the mastery buff.',
     'mastery': {'buff_id': 'mastery_placeholder', 'effect': None, 'status': 'placeholder'}})
-tiers = [{'tier': i+1, 'unlock_level': level, 'region': REGIONS[i//2], 'status': 'proposed'} for i, level in enumerate(LEVELS)]
+tiers = [{'tier': i+1, 'unlock_level': level, 'region': home_region(i+1), 'regions': regions_for_tier(i+1), 'status': 'proposed'} for i, level in enumerate(LEVELS)]
 save('tiers', tiers)
 
 resources, recipes = [], []
@@ -135,12 +147,11 @@ for i, level in enumerate(LEVELS):
 
     }
     for family, (name, skill, use) in families.items():
-        row = {'id': rid(family,i), 'name': name, 'family': family, 'tier': t, 'required_skill': skill, 'required_level': level, 'region': REGIONS[i//2], 'use': use, 'trade_policy': 'free', 'status': 'proposed'}
+        row = {'id': rid(family,i), 'name': name, 'family': family, 'tier': t, 'required_skill': skill, 'required_level': level, 'region': home_region(t), 'regions': regions_for_tier(t), 'use': use, 'trade_policy': 'free', 'status': 'proposed'}
         if family in ['ore','wood','herb','fish','fibre']:
             seconds, xp = idle_action(i, 10, skill)
             row.update({'source': {'type': 'gather', 'skill': skill, 'level': level}, 'base_action_seconds': seconds, 'xp_per_action': xp, 'output_per_action': 1})
-            if family in ['ore', 'wood']:
-                row['regions'] = gather_regions(family, i)
+
         elif family in ['gem','hide']:
             row['source'] = {'type': 'combat_loot', 'tier': t, 'ranks': ['normal', 'elite', 'boss'], 'boss_bonus_quantity': 2}
         else:
@@ -513,7 +524,7 @@ bosses=[]
 for i, level in enumerate(LEVELS):
     t=i+1
     blueprints=[r['id'] for r in recipes if r['unlock'].get('boss_id')==f'boss_{t:02}']
-    bosses.append({'id':f'boss_{t:02}','name':BOSS_NAMES[i],'combat_level':level,'minimum_combat_level':level,'region':REGIONS[i//2],'theme':['A stolen household treasure conceals an older oath.','A local guardian has forgotten the people it protects.','An ancient pact resurfaces through ordinary livelihoods.'][i%3],'material_cache':[{'item_id':rid('gem',i),'quantity':1},{'item_id':rid('hide',i),'quantity':2},{'item_id':rid('ore',i),'quantity':3}],'hidden_drop':{'item_id':f'hidden_{t:02}','probability_per_eligible_clear':0.005,'pity':None},'blueprint_pool':blueprints,'blueprint_roll':{'probability_any':0.05 if blueprints else 0,'selection':'uniform_one_from_pool'},'status':'proposed'})
+    bosses.append({'id':f'boss_{t:02}','name':BOSS_NAMES[i],'combat_level':level,'minimum_combat_level':level,'region':home_region(t),'theme':['A stolen household treasure conceals an older oath.','A local guardian has forgotten the people it protects.','An ancient pact resurfaces through ordinary livelihoods.'][i%3],'material_cache':[{'item_id':rid('gem',i),'quantity':1},{'item_id':rid('hide',i),'quantity':2},{'item_id':rid('ore',i),'quantity':3}],'hidden_drop':{'item_id':f'hidden_{t:02}','probability_per_eligible_clear':0.005,'pity':None},'blueprint_pool':blueprints,'blueprint_roll':{'probability_any':0.05 if blueprints else 0,'selection':'uniform_one_from_pool'},'status':'proposed'})
 
 schedule=[]
 for slot in range(36):
@@ -544,6 +555,7 @@ BOSS_CHALLENGE_ACCESSORY_CHANCE = 0.02
 BOSS_CHALLENGE_ZONES = {
     'hearthmeadow': {
         'sigil': ('sigil_hearthmeadow', 'Hearthmeadow Boss Sigil'),
+        'first_boss_id': 'hearthmeadow_boss_01_mossback_the_pantry_thief',
         'final_boss_id': 'hearthmeadow_boss_02_bramblehorn',
         'unlocks_zone_id': 'ironroot_quarry',
         'trophies': {
@@ -569,6 +581,32 @@ loot_tables = {
         {'item': 'gem_01', 'chance': 0.05, 'min': 1, 'max': 1},
     ]},
 }
+
+# Hearthmeadow's Farm remains random-zone only. Normal monsters are not
+# separately selectable, so their material identities must be visible in the
+# encounter feed without becoming a fixed-monster farming exploit. The region
+# covers tiers 1-3; tier-2 hide/gem ingredients come from elites, while bosses
+# offer the tier-3 preview and materially larger bundles.
+HEARTHMEADOW_LOOT = {
+    'hearthmeadow_normal_01_mossrat': [('fish_01', .25, 1, 1), ('hide_01', .70, 1, 1)],
+    'hearthmeadow_normal_02_thistle_sprite': [('herb_01', .65, 1, 1), ('herb_02', .35, 1, 1), ('fibre_01', .50, 1, 1)],
+    'hearthmeadow_normal_03_pantry_imp': [('fish_01', .50, 1, 1), ('herb_01', .25, 1, 1), ('ore_01', .20, 1, 1)],
+    'hearthmeadow_normal_04_thornback_boar': [('fish_01', .40, 1, 1), ('hide_01', .80, 1, 1), ('herb_01', .15, 1, 1)],
+    'hearthmeadow_normal_05_copper_beetle': [('ore_01', .55, 1, 2), ('ore_02', .12, 1, 1), ('gem_01', .12, 1, 1)],
+    'hearthmeadow_normal_06_lantern_moth': [('herb_02', .50, 1, 1), ('gem_01', .15, 1, 1), ('fibre_01', .40, 1, 1)],
+    'hearthmeadow_normal_07_willow_rootlurker': [('wood_01', .65, 1, 1), ('wood_02', .15, 1, 1), ('fibre_01', .30, 1, 1)],
+    'hearthmeadow_normal_08_hollow_wisp': [('gem_01', .35, 1, 1), ('gem_02', .06, 1, 1), ('herb_02', .15, 1, 1)],
+    'hearthmeadow_normal_09_meadow_hare': [('hide_01', .75, 1, 1), ('fibre_01', .30, 1, 1), ('herb_01', .25, 1, 1)],
+    'hearthmeadow_normal_10_barrow_crow': [('fibre_01', .25, 1, 1), ('gem_01', .15, 1, 1), ('hide_01', .20, 1, 1)],
+    'hearthmeadow_normal_11_young_drakelet': [('hide_01', .50, 1, 1), ('gem_01', .15, 1, 1), ('ore_01', .25, 1, 1)],
+    'hearthmeadow_normal_12_bramble_warden': [('wood_01', .35, 1, 1), ('herb_02', .40, 1, 1), ('fibre_01', .40, 1, 1)],
+    'hearthmeadow_elite_01_thornroot_treant': [('wood_02', .65, 1, 2), ('fibre_02', .50, 1, 2), ('hide_02', .40, 1, 2)],
+    'hearthmeadow_elite_02_briarclaw_matriarch': [('hide_02', .75, 1, 2), ('hide_01', .45, 1, 2), ('fibre_02', .30, 1, 1)],
+    'hearthmeadow_elite_03_copperhorn_charger': [('ore_02', .70, 1, 2), ('gem_01', .35, 1, 1), ('hide_02', .35, 1, 2)],
+    'hearthmeadow_elite_04_old_well_warden': [('gem_02', .40, 1, 1), ('gem_01', .50, 1, 2), ('herb_02', .70, 1, 2)],
+    'hearthmeadow_boss_01_mossback_the_pantry_thief': [('fish_01', 1.0, 2, 3), ('herb_01', 1.0, 2, 3), ('herb_02', .75, 1, 2), ('hide_02', 1.0, 2, 3), ('gem_02', .75, 1, 2), ('hide_03', .20, 1, 1), ('gem_03', .12, 1, 1)],
+    'hearthmeadow_boss_02_bramblehorn': [('wood_02', 1.0, 2, 3), ('fibre_02', .80, 1, 2), ('hide_02', 1.0, 2, 3), ('gem_02', .75, 1, 2), ('hide_03', .50, 1, 2), ('gem_03', .35, 1, 1)],
+}
 for monster in MONSTER_CATALOG:
     zone_id, rank = monster['zone_id'], monster['rank']
     tier = ZONE_TIERS[zone_id][0] if rank == 'normal' else ZONE_TIERS[zone_id][1]
@@ -577,31 +615,11 @@ for monster in MONSTER_CATALOG:
     equipment_drops = [{'template_id': item['id'], 'chance': rates[rank] if item['slot'] not in ['amulet', 'ring', 'earring'] else rates[rank] / 2} for item in templates]
     loot_entry = generic_loot(tier, rank, equipment_drops)
     if zone_id == 'hearthmeadow':
-        # Preserve the live first-region resource and gold tables while adding
-        # their reviewed target-farming equipment entries.
-        if rank == 'normal':
-            loot_entry = {'gold': {'min': 2, 'max': 4}, 'drops': [
-                {'item': 'fish_01', 'chance': 0.35, 'min': 1, 'max': 1},
-                {'item': 'herb_01', 'chance': 0.35, 'min': 1, 'max': 1},
-                {'item': 'hide_01', 'chance': 0.35, 'min': 1, 'max': 1},
-                {'item': 'gem_01', 'chance': 0.08, 'min': 1, 'max': 1},
-            ]}
-        elif rank == 'elite':
-            loot_entry = {'gold': {'min': 8, 'max': 12}, 'drops': [
-                {'item': 'fish_01', 'chance': 0.5, 'min': 1, 'max': 2},
-                {'item': 'herb_01', 'chance': 0.65, 'min': 1, 'max': 2},
-                {'item': 'herb_02', 'chance': 0.5, 'min': 1, 'max': 1},
-                {'item': 'hide_01', 'chance': 0.65, 'min': 1, 'max': 2},
-                {'item': 'gem_01', 'chance': 0.25, 'min': 1, 'max': 1},
-            ]}
-        else:
-            loot_entry = {'gold': {'min': 20, 'max': 30}, 'drops': [
-                {'item': 'fish_01', 'chance': 1.0, 'min': 2, 'max': 3},
-                {'item': 'herb_01', 'chance': 1.0, 'min': 2, 'max': 3},
-                {'item': 'herb_02', 'chance': 0.75, 'min': 1, 'max': 2},
-                {'item': 'hide_01', 'chance': 1.0, 'min': 2, 'max': 3},
-                {'item': 'gem_01', 'chance': 0.75, 'min': 1, 'max': 2},
-            ]}
+        gold = {'normal': (2, 4), 'elite': (8, 12), 'boss': (20, 30)}[rank]
+        loot_entry = {'gold': {'min': gold[0], 'max': gold[1]}, 'drops': [
+            {'item': item, 'chance': chance, 'min': minimum, 'max': maximum}
+            for item, chance, minimum, maximum in HEARTHMEADOW_LOOT[monster['monster_id']]
+        ]}
         if equipment_drops:
             loot_entry['equipment_drops'] = equipment_drops
     if zone_id in BOSS_CHALLENGE_ZONES:
@@ -628,6 +646,7 @@ save('boss_challenges', {
             'sigil_item_id': challenge['sigil'][0],
             'sigil_name': challenge['sigil'][1],
             'sigil_chance': BOSS_SIGIL_CHANCE,
+            'first_boss_id': challenge['first_boss_id'],
             'final_boss_id': challenge['final_boss_id'],
             'unlocks_zone_id': challenge['unlocks_zone_id'],
             'bosses': [

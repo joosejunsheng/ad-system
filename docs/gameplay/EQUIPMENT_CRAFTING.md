@@ -82,7 +82,11 @@ This provides a real usable item while keeping monster drops better because thei
 
 ## Early material access
 
-Hearthmeadow normal and elite combat tables both drop Mossrat Hide and Quartz. Bosses drop them at higher rates and quantities, so they remain the best material source without becoming a gate for early Field Gear. This requirement applies to future active starter tiers: a tier's Field Gear prerequisites need normal/elite access before boss rewards are treated as an upgrade source.
+Resource regions deliberately overlap. **Hearthmeadow contains material tiers 1–3; Ironroot Quarry contains tiers 2–5.** A region's Field Gear must be craftable from resources available in that region or an earlier region; no Field Gear recipe may refer to a material first available beyond its regional band.
+
+Hearthmeadow's random Farm has distinct monster material identities rather than a universal drop table: hide-bearing creatures yield Mossrat Hide, Copper Beetles feed ore, Wisps feed Quartz, Rootlurkers feed wood and elites concentrate tier-2 hide/gem access. The Farm remains zone-random—there is no fixed-monster Farm option. Bosses give larger and higher-tier bundles, but tier-1/tier-2 Field Gear remains accessible from gathering plus normal/elite play.
+
+Validation must prove every active Field Gear input is available in its region or below, and must reject a universal normal-material table that erases those monster identities.
 
 ## Future gates
 

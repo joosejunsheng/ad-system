@@ -38,25 +38,13 @@
       "drops": [
         {
           "item": "fish_01",
-          "chance": 0.35,
-          "min": 1,
-          "max": 1
-        },
-        {
-          "item": "herb_01",
-          "chance": 0.35,
+          "chance": 0.25,
           "min": 1,
           "max": 1
         },
         {
           "item": "hide_01",
-          "chance": 0.35,
-          "min": 1,
-          "max": 1
-        },
-        {
-          "item": "gem_01",
-          "chance": 0.08,
+          "chance": 0.7,
           "min": 1,
           "max": 1
         }
@@ -69,26 +57,20 @@
       },
       "drops": [
         {
-          "item": "fish_01",
-          "chance": 0.35,
-          "min": 1,
-          "max": 1
-        },
-        {
           "item": "herb_01",
+          "chance": 0.65,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "herb_02",
           "chance": 0.35,
           "min": 1,
           "max": 1
         },
         {
-          "item": "hide_01",
-          "chance": 0.35,
-          "min": 1,
-          "max": 1
-        },
-        {
-          "item": "gem_01",
-          "chance": 0.08,
+          "item": "fibre_01",
+          "chance": 0.5,
           "min": 1,
           "max": 1
         }
@@ -102,25 +84,19 @@
       "drops": [
         {
           "item": "fish_01",
-          "chance": 0.35,
+          "chance": 0.5,
           "min": 1,
           "max": 1
         },
         {
           "item": "herb_01",
-          "chance": 0.35,
+          "chance": 0.25,
           "min": 1,
           "max": 1
         },
         {
-          "item": "hide_01",
-          "chance": 0.35,
-          "min": 1,
-          "max": 1
-        },
-        {
-          "item": "gem_01",
-          "chance": 0.08,
+          "item": "ore_01",
+          "chance": 0.2,
           "min": 1,
           "max": 1
         }
@@ -134,25 +110,19 @@
       "drops": [
         {
           "item": "fish_01",
-          "chance": 0.35,
-          "min": 1,
-          "max": 1
-        },
-        {
-          "item": "herb_01",
-          "chance": 0.35,
+          "chance": 0.4,
           "min": 1,
           "max": 1
         },
         {
           "item": "hide_01",
-          "chance": 0.35,
+          "chance": 0.8,
           "min": 1,
           "max": 1
         },
         {
-          "item": "gem_01",
-          "chance": 0.08,
+          "item": "herb_01",
+          "chance": 0.15,
           "min": 1,
           "max": 1
         }
@@ -171,26 +141,20 @@
       },
       "drops": [
         {
-          "item": "fish_01",
-          "chance": 0.35,
+          "item": "ore_01",
+          "chance": 0.55,
           "min": 1,
-          "max": 1
+          "max": 2
         },
         {
-          "item": "herb_01",
-          "chance": 0.35,
-          "min": 1,
-          "max": 1
-        },
-        {
-          "item": "hide_01",
-          "chance": 0.35,
+          "item": "ore_02",
+          "chance": 0.12,
           "min": 1,
           "max": 1
         },
         {
           "item": "gem_01",
-          "chance": 0.08,
+          "chance": 0.12,
           "min": 1,
           "max": 1
         }
@@ -209,26 +173,20 @@
       },
       "drops": [
         {
-          "item": "fish_01",
-          "chance": 0.35,
-          "min": 1,
-          "max": 1
-        },
-        {
-          "item": "herb_01",
-          "chance": 0.35,
-          "min": 1,
-          "max": 1
-        },
-        {
-          "item": "hide_01",
-          "chance": 0.35,
+          "item": "herb_02",
+          "chance": 0.5,
           "min": 1,
           "max": 1
         },
         {
           "item": "gem_01",
-          "chance": 0.08,
+          "chance": 0.15,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "fibre_01",
+          "chance": 0.4,
           "min": 1,
           "max": 1
         }
@@ -241,26 +199,20 @@
       },
       "drops": [
         {
-          "item": "fish_01",
-          "chance": 0.35,
+          "item": "wood_01",
+          "chance": 0.65,
           "min": 1,
           "max": 1
         },
         {
-          "item": "herb_01",
-          "chance": 0.35,
+          "item": "wood_02",
+          "chance": 0.15,
           "min": 1,
           "max": 1
         },
         {
-          "item": "hide_01",
-          "chance": 0.35,
-          "min": 1,
-          "max": 1
-        },
-        {
-          "item": "gem_01",
-          "chance": 0.08,
+          "item": "fibre_01",
+          "chance": 0.3,
           "min": 1,
           "max": 1
         }
@@ -279,26 +231,20 @@
       },
       "drops": [
         {
-          "item": "fish_01",
-          "chance": 0.35,
-          "min": 1,
-          "max": 1
-        },
-        {
-          "item": "herb_01",
-          "chance": 0.35,
-          "min": 1,
-          "max": 1
-        },
-        {
-          "item": "hide_01",
-          "chance": 0.35,
-          "min": 1,
-          "max": 1
-        },
-        {
           "item": "gem_01",
-          "chance": 0.08,
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "gem_02",
+          "chance": 0.06,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "herb_02",
+          "chance": 0.15,
           "min": 1,
           "max": 1
         }
@@ -311,26 +257,20 @@
       },
       "drops": [
         {
-          "item": "fish_01",
-          "chance": 0.35,
+          "item": "hide_01",
+          "chance": 0.75,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "fibre_01",
+          "chance": 0.3,
           "min": 1,
           "max": 1
         },
         {
           "item": "herb_01",
-          "chance": 0.35,
-          "min": 1,
-          "max": 1
-        },
-        {
-          "item": "hide_01",
-          "chance": 0.35,
-          "min": 1,
-          "max": 1
-        },
-        {
-          "item": "gem_01",
-          "chance": 0.08,
+          "chance": 0.25,
           "min": 1,
           "max": 1
         }
@@ -343,26 +283,20 @@
       },
       "drops": [
         {
-          "item": "fish_01",
-          "chance": 0.35,
-          "min": 1,
-          "max": 1
-        },
-        {
-          "item": "herb_01",
-          "chance": 0.35,
-          "min": 1,
-          "max": 1
-        },
-        {
-          "item": "hide_01",
-          "chance": 0.35,
+          "item": "fibre_01",
+          "chance": 0.25,
           "min": 1,
           "max": 1
         },
         {
           "item": "gem_01",
-          "chance": 0.08,
+          "chance": 0.15,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "hide_01",
+          "chance": 0.2,
           "min": 1,
           "max": 1
         }
@@ -375,26 +309,20 @@
       },
       "drops": [
         {
-          "item": "fish_01",
-          "chance": 0.35,
-          "min": 1,
-          "max": 1
-        },
-        {
-          "item": "herb_01",
-          "chance": 0.35,
-          "min": 1,
-          "max": 1
-        },
-        {
           "item": "hide_01",
-          "chance": 0.35,
+          "chance": 0.5,
           "min": 1,
           "max": 1
         },
         {
           "item": "gem_01",
-          "chance": 0.08,
+          "chance": 0.15,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "ore_01",
+          "chance": 0.25,
           "min": 1,
           "max": 1
         }
@@ -413,26 +341,20 @@
       },
       "drops": [
         {
-          "item": "fish_01",
+          "item": "wood_01",
           "chance": 0.35,
           "min": 1,
           "max": 1
         },
         {
-          "item": "herb_01",
-          "chance": 0.35,
+          "item": "herb_02",
+          "chance": 0.4,
           "min": 1,
           "max": 1
         },
         {
-          "item": "hide_01",
-          "chance": 0.35,
-          "min": 1,
-          "max": 1
-        },
-        {
-          "item": "gem_01",
-          "chance": 0.08,
+          "item": "fibre_01",
+          "chance": 0.4,
           "min": 1,
           "max": 1
         }
@@ -445,34 +367,22 @@
       },
       "drops": [
         {
-          "item": "fish_01",
-          "chance": 0.5,
-          "min": 1,
-          "max": 2
-        },
-        {
-          "item": "herb_01",
+          "item": "wood_02",
           "chance": 0.65,
           "min": 1,
           "max": 2
         },
         {
-          "item": "herb_02",
+          "item": "fibre_02",
           "chance": 0.5,
-          "min": 1,
-          "max": 1
-        },
-        {
-          "item": "hide_01",
-          "chance": 0.65,
           "min": 1,
           "max": 2
         },
         {
-          "item": "gem_01",
-          "chance": 0.25,
+          "item": "hide_02",
+          "chance": 0.4,
           "min": 1,
-          "max": 1
+          "max": 2
         },
         {
           "item": "sigil_hearthmeadow",
@@ -499,32 +409,20 @@
       },
       "drops": [
         {
-          "item": "fish_01",
-          "chance": 0.5,
+          "item": "hide_02",
+          "chance": 0.75,
           "min": 1,
           "max": 2
-        },
-        {
-          "item": "herb_01",
-          "chance": 0.65,
-          "min": 1,
-          "max": 2
-        },
-        {
-          "item": "herb_02",
-          "chance": 0.5,
-          "min": 1,
-          "max": 1
         },
         {
           "item": "hide_01",
-          "chance": 0.65,
+          "chance": 0.45,
           "min": 1,
           "max": 2
         },
         {
-          "item": "gem_01",
-          "chance": 0.25,
+          "item": "fibre_02",
+          "chance": 0.3,
           "min": 1,
           "max": 1
         },
@@ -553,34 +451,22 @@
       },
       "drops": [
         {
-          "item": "fish_01",
-          "chance": 0.5,
-          "min": 1,
-          "max": 2
-        },
-        {
-          "item": "herb_01",
-          "chance": 0.65,
-          "min": 1,
-          "max": 2
-        },
-        {
-          "item": "herb_02",
-          "chance": 0.5,
-          "min": 1,
-          "max": 1
-        },
-        {
-          "item": "hide_01",
-          "chance": 0.65,
+          "item": "ore_02",
+          "chance": 0.7,
           "min": 1,
           "max": 2
         },
         {
           "item": "gem_01",
-          "chance": 0.25,
+          "chance": 0.35,
           "min": 1,
           "max": 1
+        },
+        {
+          "item": "hide_02",
+          "chance": 0.35,
+          "min": 1,
+          "max": 2
         },
         {
           "item": "sigil_hearthmeadow",
@@ -607,34 +493,22 @@
       },
       "drops": [
         {
-          "item": "fish_01",
-          "chance": 0.5,
+          "item": "gem_02",
+          "chance": 0.4,
           "min": 1,
-          "max": 2
+          "max": 1
         },
         {
-          "item": "herb_01",
-          "chance": 0.65,
+          "item": "gem_01",
+          "chance": 0.5,
           "min": 1,
           "max": 2
         },
         {
           "item": "herb_02",
-          "chance": 0.5,
-          "min": 1,
-          "max": 1
-        },
-        {
-          "item": "hide_01",
-          "chance": 0.65,
+          "chance": 0.7,
           "min": 1,
           "max": 2
-        },
-        {
-          "item": "gem_01",
-          "chance": 0.25,
-          "min": 1,
-          "max": 1
         },
         {
           "item": "sigil_hearthmeadow",
@@ -679,16 +553,28 @@
           "max": 2
         },
         {
-          "item": "hide_01",
+          "item": "hide_02",
           "chance": 1.0,
           "min": 2,
           "max": 3
         },
         {
-          "item": "gem_01",
+          "item": "gem_02",
           "chance": 0.75,
           "min": 1,
           "max": 2
+        },
+        {
+          "item": "hide_03",
+          "chance": 0.2,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "gem_03",
+          "chance": 0.12,
+          "min": 1,
+          "max": 1
         },
         {
           "item": "trophy_pilfered_pantry_hoard",
@@ -723,34 +609,40 @@
       },
       "drops": [
         {
-          "item": "fish_01",
+          "item": "wood_02",
           "chance": 1.0,
           "min": 2,
           "max": 3
         },
         {
-          "item": "herb_01",
+          "item": "fibre_02",
+          "chance": 0.8,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "hide_02",
           "chance": 1.0,
           "min": 2,
           "max": 3
         },
         {
-          "item": "herb_02",
+          "item": "gem_02",
           "chance": 0.75,
           "min": 1,
           "max": 2
         },
         {
-          "item": "hide_01",
-          "chance": 1.0,
-          "min": 2,
-          "max": 3
-        },
-        {
-          "item": "gem_01",
-          "chance": 0.75,
+          "item": "hide_03",
+          "chance": 0.5,
           "min": 1,
           "max": 2
+        },
+        {
+          "item": "gem_03",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
         },
         {
           "item": "trophy_bramblehorn_antler_shard",

@@ -16,6 +16,7 @@
       "sigil_item_id": "sigil_hearthmeadow",
       "sigil_name": "Hearthmeadow Boss Sigil",
       "sigil_chance": 0.05,
+      "first_boss_id": "hearthmeadow_boss_01_mossback_the_pantry_thief",
       "final_boss_id": "hearthmeadow_boss_02_bramblehorn",
       "unlocks_zone_id": "ironroot_quarry",
       "bosses": [

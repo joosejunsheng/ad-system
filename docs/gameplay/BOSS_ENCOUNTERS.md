@@ -18,7 +18,7 @@ This fills the "5-minute Boss Expedition" row of [MONSTER_SYSTEM §10](../catalo
 
 ## The loop: farm elites → earn Sigils → challenge bosses
 
-1. **Boss Sigils.** Each elite win in a Hearthmeadow Farm has a **5%** chance to drop a **Hearthmeadow Boss Sigil**, through the normal loot tables. At decision 73's elite rate that is about 1–2 Sigils per 8-hour run. A character holds at most **5** per zone; drops beyond that are not created when the run settles.
+1. **First Mossback entry, then Sigils.** A character's first won Hearthmeadow elite guarantees a **Hearthmeadow Boss Sigil** when that Farm settles, so the first Mossback attempt is not RNG-gated. The guarantee is owner-scoped and recorded atomically with the Farm settlement; a random Sigil from that same Farm satisfies it rather than adding a duplicate. After that first entry, each elite win has the normal **5%** Sigil chance. At decision 73's elite rate that is about 1–2 later Sigils per 8-hour run. A character holds at most **5** per zone; drops beyond that are not created when the run settles.
 2. **Challenge.** The Combat page lists the zone's bosses. A challenge spends one Sigil and the server works out the whole fight immediately, with the equipped gear and healing item and a fight seed it draws at that moment. The result window shows the outcome, both health bars, heals used and the rewards.
 3. **Fight rules.**
    - At most **30 heals**, from the equipped healing item, at its heal threshold; heals used come out of the Inventory.

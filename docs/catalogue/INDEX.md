@@ -36,26 +36,26 @@ Generated economy tables are proposed and editable. Every individual skill has 9
 
 | Tier | Relevant skill level | Home region | Ores found here | Logs found here |
 |---|---|---|---|---|
-| 1 | 1 | Hearthmeadow | Copper Ore, Tin Ore, Coalstone Ore | Willow Log, Birch Log, Pine Log |
-| 2 | 3 | Hearthmeadow | Copper Ore, Tin Ore, Coalstone Ore | Willow Log, Birch Log, Pine Log |
-| 3 | 6 | Briarwood Hills | Copper Ore, Iron Ore, Coalstone Ore, Gold Ore | Birch Log, Pine Log, Oak Log, Maple Log |
-| 4 | 9 | Briarwood Hills | Copper Ore, Iron Ore, Coalstone Ore, Gold Ore | Birch Log, Pine Log, Oak Log, Maple Log |
-| 5 | 12 | Reedwater Marsh | Iron Ore, Silver Ore, Gold Ore, Nickel Ore | Oak Log, Maple Log, Ash Log, Cedar Log |
-| 6 | 16 | Reedwater Marsh | Iron Ore, Silver Ore, Gold Ore, Nickel Ore | Oak Log, Maple Log, Ash Log, Cedar Log |
-| 7 | 20 | Cinderfall Pass | Silver Ore, Cobalt Ore, Nickel Ore, Titanium Ore | Ash Log, Cedar Log, Walnut Log, Yew Log |
-| 8 | 24 | Cinderfall Pass | Silver Ore, Cobalt Ore, Nickel Ore, Titanium Ore | Ash Log, Cedar Log, Walnut Log, Yew Log |
-| 9 | 28 | Azure Basin | Cobalt Ore, Chromite Ore, Titanium Ore, Adamant Ore | Walnut Log, Yew Log, Ironwood Log, Amberwood Log |
-| 10 | 32 | Azure Basin | Cobalt Ore, Chromite Ore, Titanium Ore, Adamant Ore | Walnut Log, Yew Log, Ironwood Log, Amberwood Log |
-| 11 | 37 | Amberfen | Chromite Ore, Mithril Ore, Adamant Ore, Sunsteel Ore | Ironwood Log, Amberwood Log, Witchhazel Log, Moonwillow Log |
-| 12 | 42 | Amberfen | Chromite Ore, Mithril Ore, Adamant Ore, Sunsteel Ore | Ironwood Log, Amberwood Log, Witchhazel Log, Moonwillow Log |
-| 13 | 47 | Moonlit Coast | Mithril Ore, Mooniron Ore, Sunsteel Ore, Astralite Ore | Witchhazel Log, Moonwillow Log, Sunwood Log, Voidroot Log |
-| 14 | 52 | Moonlit Coast | Mithril Ore, Mooniron Ore, Sunsteel Ore, Astralite Ore | Witchhazel Log, Moonwillow Log, Sunwood Log, Voidroot Log |
-| 15 | 58 | Hollow Between | Mooniron Ore, Voidiron Ore, Astralite Ore, Godglass Ore | Sunwood Log, Voidroot Log, Starbough Log, Dragonwood Log |
-| 16 | 64 | Hollow Between | Mooniron Ore, Voidiron Ore, Astralite Ore, Godglass Ore | Sunwood Log, Voidroot Log, Starbough Log, Dragonwood Log |
-| 17 | 71 | Dragonspire | Voidiron Ore, Dragonite Ore, Godglass Ore, Worldheart Ore | Starbough Log, Dragonwood Log, Godroot Log, Aetherbloom Log |
-| 18 | 78 | Dragonspire | Voidiron Ore, Dragonite Ore, Godglass Ore, Worldheart Ore | Starbough Log, Dragonwood Log, Godroot Log, Aetherbloom Log |
-| 19 | 86 | Worldroot Crown | Dragonite Ore, Aetherium Ore, Worldheart Ore | Godroot Log, Aetherbloom Log, Worldtree Log |
-| 20 | 95 | Worldroot Crown | Dragonite Ore, Aetherium Ore, Worldheart Ore | Godroot Log, Aetherbloom Log, Worldtree Log |
+| 1 | 1 | Hearthmeadow | Copper Ore, Tin Ore, Iron Ore | Willow Log, Birch Log, Pine Log |
+| 2 | 3 | Hearthmeadow | Copper Ore, Tin Ore, Iron Ore | Willow Log, Birch Log, Pine Log |
+| 3 | 6 | Hearthmeadow | Copper Ore, Tin Ore, Iron Ore | Willow Log, Birch Log, Pine Log |
+| 4 | 9 | Ironroot Quarry | Tin Ore, Iron Ore, Coalstone Ore, Silver Ore | Birch Log, Pine Log, Oak Log, Maple Log |
+| 5 | 12 | Ironroot Quarry | Tin Ore, Iron Ore, Coalstone Ore, Silver Ore | Birch Log, Pine Log, Oak Log, Maple Log |
+| 6 | 16 | Tideglass Coast | Coalstone Ore, Silver Ore, Gold Ore, Cobalt Ore | Oak Log, Maple Log, Ash Log, Cedar Log |
+| 7 | 20 | Tideglass Coast | Coalstone Ore, Silver Ore, Gold Ore, Cobalt Ore | Oak Log, Maple Log, Ash Log, Cedar Log |
+| 8 | 24 | Thornwatch Marsh | Gold Ore, Cobalt Ore, Nickel Ore, Chromite Ore | Ash Log, Cedar Log, Walnut Log, Yew Log |
+| 9 | 28 | Thornwatch Marsh | Gold Ore, Cobalt Ore, Nickel Ore, Chromite Ore | Ash Log, Cedar Log, Walnut Log, Yew Log |
+| 10 | 32 | Sunken Archive | Nickel Ore, Chromite Ore, Titanium Ore, Mithril Ore | Walnut Log, Yew Log, Ironwood Log, Amberwood Log |
+| 11 | 37 | Sunken Archive | Nickel Ore, Chromite Ore, Titanium Ore, Mithril Ore | Walnut Log, Yew Log, Ironwood Log, Amberwood Log |
+| 12 | 42 | Stormpeak Range | Titanium Ore, Mithril Ore, Adamant Ore, Mooniron Ore | Ironwood Log, Amberwood Log, Witchhazel Log, Moonwillow Log |
+| 13 | 47 | Stormpeak Range | Titanium Ore, Mithril Ore, Adamant Ore, Mooniron Ore | Ironwood Log, Amberwood Log, Witchhazel Log, Moonwillow Log |
+| 14 | 52 | Obsidian Foundry | Adamant Ore, Mooniron Ore, Sunsteel Ore, Voidiron Ore | Witchhazel Log, Moonwillow Log, Sunwood Log, Voidroot Log |
+| 15 | 58 | Obsidian Foundry | Adamant Ore, Mooniron Ore, Sunsteel Ore, Voidiron Ore | Witchhazel Log, Moonwillow Log, Sunwood Log, Voidroot Log |
+| 16 | 64 | Moonveil Necropolis | Sunsteel Ore, Voidiron Ore, Astralite Ore, Dragonite Ore | Sunwood Log, Voidroot Log, Starbough Log, Dragonwood Log |
+| 17 | 71 | Moonveil Necropolis | Sunsteel Ore, Voidiron Ore, Astralite Ore, Dragonite Ore | Sunwood Log, Voidroot Log, Starbough Log, Dragonwood Log |
+| 18 | 78 | Verdant Expanse | Astralite Ore, Dragonite Ore, Godglass Ore, Aetherium Ore | Starbough Log, Dragonwood Log, Godroot Log, Aetherbloom Log |
+| 19 | 86 | Verdant Expanse | Astralite Ore, Dragonite Ore, Godglass Ore, Aetherium Ore | Starbough Log, Dragonwood Log, Godroot Log, Aetherbloom Log |
+| 20 | 95 | Crystal Rift | Godglass Ore, Aetherium Ore, Worldheart Ore | Godroot Log, Aetherbloom Log, Worldtree Log |
 
 ## XP curve
 

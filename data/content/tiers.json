@@ -3,120 +3,198 @@
     "tier": 1,
     "unlock_level": 1,
     "region": "Hearthmeadow",
+    "regions": [
+      "Hearthmeadow"
+    ],
     "status": "proposed"
   },
   {
     "tier": 2,
     "unlock_level": 3,
     "region": "Hearthmeadow",
+    "regions": [
+      "Hearthmeadow",
+      "Ironroot Quarry"
+    ],
     "status": "proposed"
   },
   {
     "tier": 3,
     "unlock_level": 6,
-    "region": "Briarwood Hills",
+    "region": "Hearthmeadow",
+    "regions": [
+      "Hearthmeadow",
+      "Ironroot Quarry"
+    ],
     "status": "proposed"
   },
   {
     "tier": 4,
     "unlock_level": 9,
-    "region": "Briarwood Hills",
+    "region": "Ironroot Quarry",
+    "regions": [
+      "Ironroot Quarry",
+      "Tideglass Coast"
+    ],
     "status": "proposed"
   },
   {
     "tier": 5,
     "unlock_level": 12,
-    "region": "Reedwater Marsh",
+    "region": "Ironroot Quarry",
+    "regions": [
+      "Ironroot Quarry",
+      "Tideglass Coast"
+    ],
     "status": "proposed"
   },
   {
     "tier": 6,
     "unlock_level": 16,
-    "region": "Reedwater Marsh",
+    "region": "Tideglass Coast",
+    "regions": [
+      "Tideglass Coast",
+      "Thornwatch Marsh"
+    ],
     "status": "proposed"
   },
   {
     "tier": 7,
     "unlock_level": 20,
-    "region": "Cinderfall Pass",
+    "region": "Tideglass Coast",
+    "regions": [
+      "Tideglass Coast",
+      "Thornwatch Marsh"
+    ],
     "status": "proposed"
   },
   {
     "tier": 8,
     "unlock_level": 24,
-    "region": "Cinderfall Pass",
+    "region": "Thornwatch Marsh",
+    "regions": [
+      "Thornwatch Marsh",
+      "Sunken Archive"
+    ],
     "status": "proposed"
   },
   {
     "tier": 9,
     "unlock_level": 28,
-    "region": "Azure Basin",
+    "region": "Thornwatch Marsh",
+    "regions": [
+      "Thornwatch Marsh",
+      "Sunken Archive"
+    ],
     "status": "proposed"
   },
   {
     "tier": 10,
     "unlock_level": 32,
-    "region": "Azure Basin",
+    "region": "Sunken Archive",
+    "regions": [
+      "Sunken Archive",
+      "Stormpeak Range"
+    ],
     "status": "proposed"
   },
   {
     "tier": 11,
     "unlock_level": 37,
-    "region": "Amberfen",
+    "region": "Sunken Archive",
+    "regions": [
+      "Sunken Archive",
+      "Stormpeak Range"
+    ],
     "status": "proposed"
   },
   {
     "tier": 12,
     "unlock_level": 42,
-    "region": "Amberfen",
+    "region": "Stormpeak Range",
+    "regions": [
+      "Stormpeak Range",
+      "Obsidian Foundry"
+    ],
     "status": "proposed"
   },
   {
     "tier": 13,
     "unlock_level": 47,
-    "region": "Moonlit Coast",
+    "region": "Stormpeak Range",
+    "regions": [
+      "Stormpeak Range",
+      "Obsidian Foundry"
+    ],
     "status": "proposed"
   },
   {
     "tier": 14,
     "unlock_level": 52,
-    "region": "Moonlit Coast",
+    "region": "Obsidian Foundry",
+    "regions": [
+      "Obsidian Foundry",
+      "Moonveil Necropolis"
+    ],
     "status": "proposed"
   },
   {
     "tier": 15,
     "unlock_level": 58,
-    "region": "Hollow Between",
+    "region": "Obsidian Foundry",
+    "regions": [
+      "Obsidian Foundry",
+      "Moonveil Necropolis"
+    ],
     "status": "proposed"
   },
   {
     "tier": 16,
     "unlock_level": 64,
-    "region": "Hollow Between",
+    "region": "Moonveil Necropolis",
+    "regions": [
+      "Moonveil Necropolis",
+      "Verdant Expanse"
+    ],
     "status": "proposed"
   },
   {
     "tier": 17,
     "unlock_level": 71,
-    "region": "Dragonspire",
+    "region": "Moonveil Necropolis",
+    "regions": [
+      "Moonveil Necropolis",
+      "Verdant Expanse"
+    ],
     "status": "proposed"
   },
   {
     "tier": 18,
     "unlock_level": 78,
-    "region": "Dragonspire",
+    "region": "Verdant Expanse",
+    "regions": [
+      "Verdant Expanse",
+      "Crystal Rift"
+    ],
     "status": "proposed"
   },
   {
     "tier": 19,
     "unlock_level": 86,
-    "region": "Worldroot Crown",
+    "region": "Verdant Expanse",
+    "regions": [
+      "Verdant Expanse",
+      "Crystal Rift"
+    ],
     "status": "proposed"
   },
   {
     "tier": 20,
     "unlock_level": 95,
-    "region": "Worldroot Crown",
+    "region": "Crystal Rift",
+    "regions": [
+      "Crystal Rift"
+    ],
     "status": "proposed"
   }
 ]

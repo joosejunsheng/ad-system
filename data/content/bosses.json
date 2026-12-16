@@ -70,7 +70,7 @@
     "name": "The Orchard Howler",
     "combat_level": 6,
     "minimum_combat_level": 6,
-    "region": "Briarwood Hills",
+    "region": "Hearthmeadow",
     "theme": "An ancient pact resurfaces through ordinary livelihoods.",
     "material_cache": [
       {
@@ -108,7 +108,7 @@
     "name": "Warden of the Old Well",
     "combat_level": 9,
     "minimum_combat_level": 9,
-    "region": "Briarwood Hills",
+    "region": "Ironroot Quarry",
     "theme": "A stolen household treasure conceals an older oath.",
     "material_cache": [
       {
@@ -146,7 +146,7 @@
     "name": "Reedcrown Stag",
     "combat_level": 12,
     "minimum_combat_level": 12,
-    "region": "Reedwater Marsh",
+    "region": "Ironroot Quarry",
     "theme": "A local guardian has forgotten the people it protects.",
     "material_cache": [
       {
@@ -194,7 +194,7 @@
     "name": "Mother of the Mire",
     "combat_level": 16,
     "minimum_combat_level": 16,
-    "region": "Reedwater Marsh",
+    "region": "Tideglass Coast",
     "theme": "An ancient pact resurfaces through ordinary livelihoods.",
     "material_cache": [
       {
@@ -232,7 +232,7 @@
     "name": "The Bellless Bear",
     "combat_level": 20,
     "minimum_combat_level": 20,
-    "region": "Cinderfall Pass",
+    "region": "Tideglass Coast",
     "theme": "A stolen household treasure conceals an older oath.",
     "material_cache": [
       {
@@ -270,7 +270,7 @@
     "name": "Cinderjaw",
     "combat_level": 24,
     "minimum_combat_level": 24,
-    "region": "Cinderfall Pass",
+    "region": "Thornwatch Marsh",
     "theme": "A local guardian has forgotten the people it protects.",
     "material_cache": [
       {
@@ -318,7 +318,7 @@
     "name": "Keeper of the Drowned Gate",
     "combat_level": 28,
     "minimum_combat_level": 28,
-    "region": "Azure Basin",
+    "region": "Thornwatch Marsh",
     "theme": "An ancient pact resurfaces through ordinary livelihoods.",
     "material_cache": [
       {
@@ -356,7 +356,7 @@
     "name": "Ironhide Regent",
     "combat_level": 32,
     "minimum_combat_level": 32,
-    "region": "Azure Basin",
+    "region": "Sunken Archive",
     "theme": "A stolen household treasure conceals an older oath.",
     "material_cache": [
       {
@@ -394,7 +394,7 @@
     "name": "The Amber Widow",
     "combat_level": 37,
     "minimum_combat_level": 37,
-    "region": "Amberfen",
+    "region": "Sunken Archive",
     "theme": "A local guardian has forgotten the people it protects.",
     "material_cache": [
       {
@@ -442,7 +442,7 @@
     "name": "The Laughing Hex",
     "combat_level": 42,
     "minimum_combat_level": 42,
-    "region": "Amberfen",
+    "region": "Stormpeak Range",
     "theme": "An ancient pact resurfaces through ordinary livelihoods.",
     "material_cache": [
       {
@@ -480,7 +480,7 @@
     "name": "The Moonbound Hunter",
     "combat_level": 47,
     "minimum_combat_level": 47,
-    "region": "Moonlit Coast",
+    "region": "Stormpeak Range",
     "theme": "A stolen household treasure conceals an older oath.",
     "material_cache": [
       {
@@ -518,7 +518,7 @@
     "name": "Lion of the Empty Sun",
     "combat_level": 52,
     "minimum_combat_level": 52,
-    "region": "Moonlit Coast",
+    "region": "Obsidian Foundry",
     "theme": "A local guardian has forgotten the people it protects.",
     "material_cache": [
       {
@@ -566,7 +566,7 @@
     "name": "The Mouth Between",
     "combat_level": 58,
     "minimum_combat_level": 58,
-    "region": "Hollow Between",
+    "region": "Obsidian Foundry",
     "theme": "An ancient pact resurfaces through ordinary livelihoods.",
     "material_cache": [
       {
@@ -604,7 +604,7 @@
     "name": "The Fallen Constellation",
     "combat_level": 64,
     "minimum_combat_level": 64,
-    "region": "Hollow Between",
+    "region": "Moonveil Necropolis",
     "theme": "A stolen household treasure conceals an older oath.",
     "material_cache": [
       {
@@ -642,7 +642,7 @@
     "name": "Varkhoss the Ancient",
     "combat_level": 71,
     "minimum_combat_level": 71,
-    "region": "Dragonspire",
+    "region": "Moonveil Necropolis",
     "theme": "A local guardian has forgotten the people it protects.",
     "material_cache": [
       {
@@ -690,7 +690,7 @@
     "name": "The Unanswered Prayer",
     "combat_level": 78,
     "minimum_combat_level": 78,
-    "region": "Dragonspire",
+    "region": "Verdant Expanse",
     "theme": "An ancient pact resurfaces through ordinary livelihoods.",
     "material_cache": [
       {
@@ -728,7 +728,7 @@
     "name": "The Aether Coil",
     "combat_level": 86,
     "minimum_combat_level": 86,
-    "region": "Worldroot Crown",
+    "region": "Verdant Expanse",
     "theme": "A stolen household treasure conceals an older oath.",
     "material_cache": [
       {
@@ -766,7 +766,7 @@
     "name": "Guardian of the First Root",
     "combat_level": 95,
     "minimum_combat_level": 95,
-    "region": "Worldroot Crown",
+    "region": "Crystal Rift",
     "theme": "A local guardian has forgotten the people it protects.",
     "material_cache": [
       {
