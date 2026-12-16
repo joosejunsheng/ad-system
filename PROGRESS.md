@@ -39,6 +39,15 @@ Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use 
 
 ## Work log
 
+### 2026-12-16 — Sustained Farm audit (decision 85, step 2b)
+
+- `ad-backend`: `balanceaudit.SimulateFarm` and `balanceaudit -mode farm` run whole 8-hour Farms through the production `FarmPlan.AdvanceFromPlayerHP` (carried health, 10% rest, one shared food stock, live zone weights, first loss ends the run) over seeded runs per zone and food stock. The Farm encounter weights moved into `combat` (`FarmEncounterWeight`), and the server reads them from there.
+- Results are in `docs/gameplay/COMBAT_REBALANCE.md` under *Sustained Farm audit*:
+  - In Hearthmeadow from Strength 15, normals cost no food and every run without food ends at the first elite (~15 min). An 8-hour run needs about 100–200 dishes; 300 is safe from Strength 10. The 30 starter Elixirs last 2–3 hours.
+  - Every zone past Ironroot Quarry fails sustained Farms even at all-99 with tier-20 base lines.
+- Proposed (not decided): replace per-fight Farm targets with per-run targets plus a food budget.
+- Checks: `go vet`; `go test` for `balanceaudit`, `combat` and `logic/game` passed. Three handler integration tests (`TestIdleActionFlowOnPostgres`, `TestMiningAndWoodcuttingGatherCanonicalResources`, `TestEquipmentCraftingCreatesDurableFieldGearAtomicallyAndReplays`) already fail on the committed backend because they expect the old starter kit and gathering levels.
+
 ### 2026-12-16 — Combat progression recalibration started (decision 85)
 
 - **Audit evidence:** real-engine deterministic simulations confirmed the curve breaks immediately after starter normals. A fresh starter beats Hearthmeadow normals 100% in 13.84 seconds but has 0% elite/boss wins. At the corresponding Tier-2 profile Ironroot normals win only 7.08%; all normal encounters from Tideglass Coast onward and every elite/boss are 0% at their full-base focused reference profiles.
