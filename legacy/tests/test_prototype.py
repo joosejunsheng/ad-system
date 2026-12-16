@@ -69,11 +69,11 @@ class PrototypeTests(unittest.TestCase):
         self.assertEqual(self.game.transact()['inventory']['ore_01'],1)
 
     def test_material_depletion_stops_training(self):
-        self.seed({'craft_practice_01':2});self.start('train_crafting_01')
+        self.seed({'bar_01':2});self.start('train_crafting_01')
         self.clock.advance(3600);s=self.game.transact()
-        self.assertEqual(s['inventory']['craft_practice_01'],0)
+        self.assertEqual(s['inventory']['bar_01'],0)
         self.assertIsNone(s['action'])
-        self.assertEqual(next(x for x in s['skills'] if x['id']=='crafting')['xp'],30)
+        self.assertEqual(next(x for x in s['skills'] if x['id']=='crafting')['xp'],42)
         self.assertEqual(s['last_action']['cycles'],2)
 
     def test_action_switch_settles_old_and_has_one_action(self):
@@ -138,9 +138,9 @@ class PrototypeTests(unittest.TestCase):
         s=self.act('craft',{'recipe':'recipe_gear_sword_01'});item=s['equipment'][0]
         with patch.object(self.game.rng,'random',return_value=0):
             for _ in range(3):
-                if s['equipment'][0]['stat']>=12: break
+                if s['equipment'][0]['stat']>=item['cap']: break
                 s=self.act('enhance',{'item':item['id']})
-        self.assertLessEqual(s['equipment'][0]['stat'],12)
+        self.assertLessEqual(s['equipment'][0]['stat'],item['cap'])
         with self.assertRaises(GameError): self.act('enhance',{'item':item['id']})
 
     def test_quest_rewards_once_and_complete_workshop_loop(self):
@@ -157,7 +157,7 @@ class PrototypeTests(unittest.TestCase):
         with self.assertRaises(GameError): self.start('ore_02')
         self.seed(xp={'mining':XP[-1]+1000000})
         s=self.start('ore_02')
-        self.assertEqual(next(x for x in s['skills'] if x['id']=='mining')['level'],150)
+        self.assertEqual(next(x for x in s['skills'] if x['id']=='mining')['level'],99)
         self.assertEqual(next(x for x in s['skills'] if x['id']=='woodcutting')['level'],1)
 
     def test_dev_clock_is_opt_in_and_retry_safe(self):
@@ -178,7 +178,7 @@ class PrototypeTests(unittest.TestCase):
         self.start('const_01');self.clock.advance(3600)
         s=self.game.transact()
         self.assertEqual(s['constellations']['const_01'],120)
-        self.assertEqual(next(x for x in s['skills'] if x['id']=='starweaving')['xp'],120*24)
+        self.assertEqual(next(x for x in s['skills'] if x['id']=='starweaving')['xp'],120*16)
         self.assertEqual(s['inventory'],{})
         self.assertEqual(self.game.transact()['constellations']['const_01'],120)
 

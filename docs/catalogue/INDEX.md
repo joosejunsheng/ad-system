@@ -5,16 +5,12 @@ Generated economy tables are proposed and editable. Every individual skill has 9
 | Family | Entries | Catalogue |
 |---|---|---|
 | bar | 20 | [bar](tables/bar.md) |
-| cloth | 20 | [cloth](tables/cloth.md) |
-| craft_practice | 20 | [craft_practice](tables/craft_practice.md) |
-| enhance_practice | 20 | [enhance_practice](tables/enhance_practice.md) |
 | fibre | 20 | [fibre](tables/fibre.md) |
 | fish | 20 | [fish](tables/fish.md) |
 | food | 20 | [food](tables/food.md) |
 | gem | 20 | [gem](tables/gem.md) |
 | herb | 20 | [herb](tables/herb.md) |
 | hide | 20 | [hide](tables/hide.md) |
-| leather | 20 | [leather](tables/leather.md) |
 | ore | 20 | [ore](tables/ore.md) |
 | potion | 20 | [potion](tables/potion.md) |
 | wood | 20 | [wood](tables/wood.md) |
@@ -27,7 +23,7 @@ Generated economy tables are proposed and editable. Every individual skill has 9
 | Weapon stat-line tiers | 20 | [Weapon stat lines](tables/weapon_stats.md) |
 | Armour and accessory stat-line tiers | 20 | [Armour and amulet stat lines](tables/armour_stats.md) |
 | Combat balance anchors | 12 | [Combat balance](tables/combat_balance.md) |
-| All recipes | 420 | [Recipes](tables/recipes.md) |
+| All recipes | 340 | [Recipes](tables/recipes.md) |
 | Training actions | 40 | [Training](tables/training.md) |
 | Starweaving constellations | 22 | [Constellations](tables/constellations.md) |
 | Legacy proposed world bosses | 20 | [Legacy bosses](tables/bosses.md) |

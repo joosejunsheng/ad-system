@@ -42,6 +42,13 @@
     "independent_xp": true
   },
   {
+    "id": "smelting",
+    "name": "Smelting",
+    "min_level": 1,
+    "max_level": 99,
+    "independent_xp": true
+  },
+  {
     "id": "crafting",
     "name": "Crafting",
     "min_level": 1,

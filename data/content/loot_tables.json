@@ -47,6 +47,18 @@
           "chance": 0.35,
           "min": 1,
           "max": 1
+        },
+        {
+          "item": "hide_01",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "gem_01",
+          "chance": 0.08,
+          "min": 1,
+          "max": 1
         }
       ]
     },
@@ -65,6 +77,18 @@
         {
           "item": "herb_01",
           "chance": 0.35,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "hide_01",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "gem_01",
+          "chance": 0.08,
           "min": 1,
           "max": 1
         }
@@ -87,6 +111,18 @@
           "chance": 0.35,
           "min": 1,
           "max": 1
+        },
+        {
+          "item": "hide_01",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "gem_01",
+          "chance": 0.08,
+          "min": 1,
+          "max": 1
         }
       ]
     },
@@ -105,6 +141,18 @@
         {
           "item": "herb_01",
           "chance": 0.35,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "hide_01",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "gem_01",
+          "chance": 0.08,
           "min": 1,
           "max": 1
         }
@@ -133,6 +181,18 @@
           "chance": 0.35,
           "min": 1,
           "max": 1
+        },
+        {
+          "item": "hide_01",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "gem_01",
+          "chance": 0.08,
+          "min": 1,
+          "max": 1
         }
       ],
       "equipment_drops": [
@@ -159,6 +219,18 @@
           "chance": 0.35,
           "min": 1,
           "max": 1
+        },
+        {
+          "item": "hide_01",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "gem_01",
+          "chance": 0.08,
+          "min": 1,
+          "max": 1
         }
       ]
     },
@@ -177,6 +249,18 @@
         {
           "item": "herb_01",
           "chance": 0.35,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "hide_01",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "gem_01",
+          "chance": 0.08,
           "min": 1,
           "max": 1
         }
@@ -205,6 +289,18 @@
           "chance": 0.35,
           "min": 1,
           "max": 1
+        },
+        {
+          "item": "hide_01",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "gem_01",
+          "chance": 0.08,
+          "min": 1,
+          "max": 1
         }
       ]
     },
@@ -223,6 +319,18 @@
         {
           "item": "herb_01",
           "chance": 0.35,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "hide_01",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "gem_01",
+          "chance": 0.08,
           "min": 1,
           "max": 1
         }
@@ -245,6 +353,18 @@
           "chance": 0.35,
           "min": 1,
           "max": 1
+        },
+        {
+          "item": "hide_01",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "gem_01",
+          "chance": 0.08,
+          "min": 1,
+          "max": 1
         }
       ]
     },
@@ -263,6 +383,18 @@
         {
           "item": "herb_01",
           "chance": 0.35,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "hide_01",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "gem_01",
+          "chance": 0.08,
           "min": 1,
           "max": 1
         }
@@ -291,6 +423,18 @@
           "chance": 0.35,
           "min": 1,
           "max": 1
+        },
+        {
+          "item": "hide_01",
+          "chance": 0.35,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "gem_01",
+          "chance": 0.08,
+          "min": 1,
+          "max": 1
         }
       ]
     },
@@ -315,6 +459,18 @@
         {
           "item": "herb_02",
           "chance": 0.5,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "hide_01",
+          "chance": 0.65,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "gem_01",
+          "chance": 0.25,
           "min": 1,
           "max": 1
         },
@@ -361,6 +517,18 @@
           "max": 1
         },
         {
+          "item": "hide_01",
+          "chance": 0.65,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "gem_01",
+          "chance": 0.25,
+          "min": 1,
+          "max": 1
+        },
+        {
           "item": "sigil_hearthmeadow",
           "chance": 0.05,
           "min": 1,
@@ -399,6 +567,18 @@
         {
           "item": "herb_02",
           "chance": 0.5,
+          "min": 1,
+          "max": 1
+        },
+        {
+          "item": "hide_01",
+          "chance": 0.65,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "gem_01",
+          "chance": 0.25,
           "min": 1,
           "max": 1
         },
@@ -445,6 +625,18 @@
           "max": 1
         },
         {
+          "item": "hide_01",
+          "chance": 0.65,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "gem_01",
+          "chance": 0.25,
+          "min": 1,
+          "max": 1
+        },
+        {
           "item": "sigil_hearthmeadow",
           "chance": 0.05,
           "min": 1,
@@ -482,6 +674,18 @@
         },
         {
           "item": "herb_02",
+          "chance": 0.75,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "hide_01",
+          "chance": 1.0,
+          "min": 2,
+          "max": 3
+        },
+        {
+          "item": "gem_01",
           "chance": 0.75,
           "min": 1,
           "max": 2
@@ -532,6 +736,18 @@
         },
         {
           "item": "herb_02",
+          "chance": 0.75,
+          "min": 1,
+          "max": 2
+        },
+        {
+          "item": "hide_01",
+          "chance": 1.0,
+          "min": 2,
+          "max": 3
+        },
+        {
+          "item": "gem_01",
           "chance": 0.75,
           "min": 1,
           "max": 2
@@ -664,9 +880,9 @@
       "drops": [
         {
           "item": "hide_02",
-          "chance": 0.65,
-          "min": 1,
-          "max": 2
+          "chance": 1.0,
+          "min": 2,
+          "max": 3
         },
         {
           "item": "ore_02",
@@ -818,9 +1034,9 @@
       "drops": [
         {
           "item": "hide_04",
-          "chance": 0.65,
-          "min": 1,
-          "max": 2
+          "chance": 1.0,
+          "min": 2,
+          "max": 3
         },
         {
           "item": "ore_04",
@@ -972,9 +1188,9 @@
       "drops": [
         {
           "item": "hide_06",
-          "chance": 0.65,
-          "min": 1,
-          "max": 2
+          "chance": 1.0,
+          "min": 2,
+          "max": 3
         },
         {
           "item": "ore_06",
@@ -1126,9 +1342,9 @@
       "drops": [
         {
           "item": "hide_08",
-          "chance": 0.65,
-          "min": 1,
-          "max": 2
+          "chance": 1.0,
+          "min": 2,
+          "max": 3
         },
         {
           "item": "ore_08",
@@ -1280,9 +1496,9 @@
       "drops": [
         {
           "item": "hide_10",
-          "chance": 0.65,
-          "min": 1,
-          "max": 2
+          "chance": 1.0,
+          "min": 2,
+          "max": 3
         },
         {
           "item": "ore_10",
@@ -1434,9 +1650,9 @@
       "drops": [
         {
           "item": "hide_12",
-          "chance": 0.65,
-          "min": 1,
-          "max": 2
+          "chance": 1.0,
+          "min": 2,
+          "max": 3
         },
         {
           "item": "ore_12",
@@ -1588,9 +1804,9 @@
       "drops": [
         {
           "item": "hide_14",
-          "chance": 0.65,
-          "min": 1,
-          "max": 2
+          "chance": 1.0,
+          "min": 2,
+          "max": 3
         },
         {
           "item": "ore_14",
@@ -1742,9 +1958,9 @@
       "drops": [
         {
           "item": "hide_16",
-          "chance": 0.65,
-          "min": 1,
-          "max": 2
+          "chance": 1.0,
+          "min": 2,
+          "max": 3
         },
         {
           "item": "ore_16",
@@ -1896,9 +2112,9 @@
       "drops": [
         {
           "item": "hide_18",
-          "chance": 0.65,
-          "min": 1,
-          "max": 2
+          "chance": 1.0,
+          "min": 2,
+          "max": 3
         },
         {
           "item": "ore_18",
@@ -2050,9 +2266,9 @@
       "drops": [
         {
           "item": "hide_19",
-          "chance": 0.65,
-          "min": 1,
-          "max": 2
+          "chance": 1.0,
+          "min": 2,
+          "max": 3
         },
         {
           "item": "ore_19",
@@ -2204,9 +2420,9 @@
       "drops": [
         {
           "item": "hide_20",
-          "chance": 0.65,
-          "min": 1,
-          "max": 2
+          "chance": 1.0,
+          "min": 2,
+          "max": 3
         },
         {
           "item": "ore_20",

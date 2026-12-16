@@ -4,23 +4,23 @@ Proposed content. Each skill has 99 levels; these 20 entries mark unlock milesto
 
 | ID | Name | Skill level | Region | Use |
 |---|---|---|---|---|
-| bar_01 | Copper Bar | crafting 1 | Hearthmeadow | Instant refining; no crafting XP |
-| bar_02 | Tin Bar | crafting 3 | Hearthmeadow | Instant refining; no crafting XP |
-| bar_03 | Iron Bar | crafting 6 | Briarwood Hills | Instant refining; no crafting XP |
-| bar_04 | Coalstone Bar | crafting 9 | Briarwood Hills | Instant refining; no crafting XP |
-| bar_05 | Silver Bar | crafting 12 | Reedwater Marsh | Instant refining; no crafting XP |
-| bar_06 | Gold Bar | crafting 16 | Reedwater Marsh | Instant refining; no crafting XP |
-| bar_07 | Cobalt Bar | crafting 20 | Cinderfall Pass | Instant refining; no crafting XP |
-| bar_08 | Nickel Bar | crafting 24 | Cinderfall Pass | Instant refining; no crafting XP |
-| bar_09 | Chromite Bar | crafting 28 | Azure Basin | Instant refining; no crafting XP |
-| bar_10 | Titanium Bar | crafting 32 | Azure Basin | Instant refining; no crafting XP |
-| bar_11 | Mithril Bar | crafting 37 | Amberfen | Instant refining; no crafting XP |
-| bar_12 | Adamant Bar | crafting 42 | Amberfen | Instant refining; no crafting XP |
-| bar_13 | Mooniron Bar | crafting 47 | Moonlit Coast | Instant refining; no crafting XP |
-| bar_14 | Sunsteel Bar | crafting 52 | Moonlit Coast | Instant refining; no crafting XP |
-| bar_15 | Voidiron Bar | crafting 58 | Hollow Between | Instant refining; no crafting XP |
-| bar_16 | Astralite Bar | crafting 64 | Hollow Between | Instant refining; no crafting XP |
-| bar_17 | Dragonite Bar | crafting 71 | Dragonspire | Instant refining; no crafting XP |
-| bar_18 | Godglass Bar | crafting 78 | Dragonspire | Instant refining; no crafting XP |
-| bar_19 | Aetherium Bar | crafting 86 | Worldroot Crown | Instant refining; no crafting XP |
-| bar_20 | Worldheart Bar | crafting 95 | Worldroot Crown | Instant refining; no crafting XP |
+| bar_01 | Copper Bar | smelting 1 | Hearthmeadow | Instant smelting from same-tier ore; grants Smelting XP |
+| bar_02 | Tin Bar | smelting 3 | Hearthmeadow | Instant smelting from same-tier ore; grants Smelting XP |
+| bar_03 | Iron Bar | smelting 6 | Briarwood Hills | Instant smelting from same-tier ore; grants Smelting XP |
+| bar_04 | Coalstone Bar | smelting 9 | Briarwood Hills | Instant smelting from same-tier ore; grants Smelting XP |
+| bar_05 | Silver Bar | smelting 12 | Reedwater Marsh | Instant smelting from same-tier ore; grants Smelting XP |
+| bar_06 | Gold Bar | smelting 16 | Reedwater Marsh | Instant smelting from same-tier ore; grants Smelting XP |
+| bar_07 | Cobalt Bar | smelting 20 | Cinderfall Pass | Instant smelting from same-tier ore; grants Smelting XP |
+| bar_08 | Nickel Bar | smelting 24 | Cinderfall Pass | Instant smelting from same-tier ore; grants Smelting XP |
+| bar_09 | Chromite Bar | smelting 28 | Azure Basin | Instant smelting from same-tier ore; grants Smelting XP |
+| bar_10 | Titanium Bar | smelting 32 | Azure Basin | Instant smelting from same-tier ore; grants Smelting XP |
+| bar_11 | Mithril Bar | smelting 37 | Amberfen | Instant smelting from same-tier ore; grants Smelting XP |
+| bar_12 | Adamant Bar | smelting 42 | Amberfen | Instant smelting from same-tier ore; grants Smelting XP |
+| bar_13 | Mooniron Bar | smelting 47 | Moonlit Coast | Instant smelting from same-tier ore; grants Smelting XP |
+| bar_14 | Sunsteel Bar | smelting 52 | Moonlit Coast | Instant smelting from same-tier ore; grants Smelting XP |
+| bar_15 | Voidiron Bar | smelting 58 | Hollow Between | Instant smelting from same-tier ore; grants Smelting XP |
+| bar_16 | Astralite Bar | smelting 64 | Hollow Between | Instant smelting from same-tier ore; grants Smelting XP |
+| bar_17 | Dragonite Bar | smelting 71 | Dragonspire | Instant smelting from same-tier ore; grants Smelting XP |
+| bar_18 | Godglass Bar | smelting 78 | Dragonspire | Instant smelting from same-tier ore; grants Smelting XP |
+| bar_19 | Aetherium Bar | smelting 86 | Worldroot Crown | Instant smelting from same-tier ore; grants Smelting XP |
+| bar_20 | Worldheart Bar | smelting 95 | Worldroot Crown | Instant smelting from same-tier ore; grants Smelting XP |

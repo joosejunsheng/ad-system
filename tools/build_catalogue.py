@@ -9,6 +9,11 @@ CATALOGUE = ROOT / 'docs/catalogue'
 DOC = CATALOGUE / 'tables'
 DATA.mkdir(parents=True, exist_ok=True)
 DOC.mkdir(parents=True, exist_ok=True)
+# The simplified material model replaces these generated intermediate tables.
+# Remove them on every regeneration so obsolete tanning, weaving and assembly
+# documentation cannot survive beside the canonical catalogue.
+for obsolete in ('cloth.md', 'leather.md', 'craft_practice.md', 'enhance_practice.md'):
+    (DOC / obsolete).unlink(missing_ok=True)
 
 ORE = 'Copper|Tin|Iron|Coalstone|Silver|Gold|Cobalt|Nickel|Chromite|Titanium|Mithril|Adamant|Orichalcum|Froststeel|Embersteel|Stormsilver|Mooniron|Sunsteel|Duskmetal|Dawnmetal|Voidiron|Astralite|Dragonite|Godglass|Aetherium|Worldheart'.split('|')
 WOOD = 'Willow|Birch|Pine|Oak|Maple|Ash|Cedar|Walnut|Yew|Ironwood|Amberwood|Witchhazel|Silverbark|Frostpine|Emberash|Stormcedar|Moonwillow|Sunwood|Duskelm|Dawnbeech|Voidroot|Starbough|Dragonwood|Godroot|Aetherbloom|Worldtree'.split('|')
@@ -48,7 +53,7 @@ BASE_HOURS_TO_MAX = 4000
 CURVE_POWER = 2.0  # time for level L grows as L^2: slow late levels, quick early ones
 SKILL_PACE = {
     'woodcutting': 1.00, 'fishing': 0.95, 'herbalism': 0.92, 'mining': 0.88,
-    'cooking': 1.35, 'alchemy': 1.32, 'crafting': 1.30, 'enhancing': 1.27, 'starweaving': 0.66,
+    'cooking': 1.35, 'alchemy': 1.32, 'smelting': 1.30, 'crafting': 1.30, 'enhancing': 1.27, 'starweaving': 0.66,
 }
 def idle_action(i, base_seconds, skill=None):
     raw = base_seconds + 1.6 * i
@@ -94,7 +99,7 @@ def table(headers, rows):
 def page(name, title, intro, headers, rows):
     (DOC / f'{name}.md').write_text(f'# {title}\n\n{intro}\n\n' + table(headers, rows))
 
-skills = [{'id': x, 'name': x.title(), 'min_level': 1, 'max_level': MAX_LEVEL, 'independent_xp': True} for x in ['mining', 'woodcutting', 'fishing', 'cooking', 'herbalism', 'alchemy', 'crafting', 'enhancing', 'combat', 'starweaving']]
+skills = [{'id': x, 'name': x.title(), 'min_level': 1, 'max_level': MAX_LEVEL, 'independent_xp': True} for x in ['mining', 'woodcutting', 'fishing', 'cooking', 'herbalism', 'alchemy', 'smelting', 'crafting', 'enhancing', 'combat', 'starweaving']]
 save('skills', skills)
 curve, curve_hours = xp_curve()
 save('xp_curve', {'status': 'proposed', 'shared_curve_independent_skill_xp': True, 'max_level': MAX_LEVEL, 'max_xp': curve[-1],
@@ -117,20 +122,17 @@ def recipe(output, skill, level, inputs, method='instant', xp=0, unlock=None):
 for i, level in enumerate(LEVELS):
     t = i+1
     families = {
-        'ore': (f'{ORE[i]} Ore', 'mining', 'Gather at a mineral seam; bars and practice materials'),
-        'wood': (f'{WOOD[i]} Log', 'woodcutting', 'Gather at a tree stand; bows, staves, and practice materials'),
+        'ore': (f'{ORE[i]} Ore', 'mining', 'Gather at a mineral seam; smelt into matching bars'),
+        'wood': (f'{WOOD[i]} Log', 'woodcutting', 'Gather at a tree stand; direct material for weapons, bows and staves'),
         'herb': (HERB[i], 'herbalism', 'Gather at a herb patch; alchemy and enhancement practice'),
         'fish': (FISH[i], 'fishing', 'Catch at a fishing spot; food production'),
-        'gem': (GEM[i], 'combat', 'Boss material cache; jewellery and enhancement'),
-        'hide': (f'{HIDE[i]} Hide', 'combat', 'Boss material cache; leather production'),
-        'fibre': (FIBRE[i], 'herbalism', 'Gather at a fibre patch; cloth production'),
-        'bar': (f'{ORE[i]} Bar', 'crafting', 'Instant refining; no crafting XP'),
-        'leather': (f'{HIDE[i]} Leather', 'crafting', 'Instant tanning; no crafting XP'),
-        'cloth': (f'{FIBRE[i]} Cloth', 'crafting', 'Instant weaving; no crafting XP'),
+        'gem': (GEM[i], 'combat', 'Combat material drop; bosses yield more for jewellery and enhancement'),
+        'hide': (f'{HIDE[i]} Hide', 'combat', 'Combat material drop; bosses yield more for equipment crafting'),
+        'fibre': (FIBRE[i], 'herbalism', 'Gather at a fibre patch; direct equipment crafting material'),
+        'bar': (f'{ORE[i]} Bar', 'smelting', 'Instant smelting from same-tier ore; grants Smelting XP'),
         'food': (f'{FISH[i]} '+['Broth','Skewers','Stew','Pie'][i%4], 'cooking', 'Timed cooking; combat recovery food'),
         'potion': (f'{HERB[i]} '+['Tonic','Elixir','Draught','Essence'][i%4], 'alchemy', 'Timed alchemy; temporary consumable'),
-        'craft_practice': (f'{ORE[i]} Practice Assembly', 'crafting', 'Instant preparation; consumed by idle crafting training'),
-        'enhance_practice': (f'{HERB[i]} Practice Matrix', 'enhancing', 'Instant preparation; consumed by idle enhancing training'),
+
     }
     for family, (name, skill, use) in families.items():
         row = {'id': rid(family,i), 'name': name, 'family': family, 'tier': t, 'required_skill': skill, 'required_level': level, 'region': REGIONS[i//2], 'use': use, 'trade_policy': 'free', 'status': 'proposed'}
@@ -140,17 +142,19 @@ for i, level in enumerate(LEVELS):
             if family in ['ore', 'wood']:
                 row['regions'] = gather_regions(family, i)
         elif family in ['gem','hide']:
-            row['source'] = {'type': 'boss_cache', 'boss_id': f'boss_{t:02}', 'quantity': 1}
+            row['source'] = {'type': 'combat_loot', 'tier': t, 'ranks': ['normal', 'elite', 'boss'], 'boss_bonus_quantity': 2}
         else:
             inputs = {
-                'bar': [(rid('ore',i),3)], 'leather': [(rid('hide',i),2)], 'cloth': [(rid('fibre',i),3)],
+                'bar': [(rid('ore',i),3)],
                 'food': [(rid('fish',i),1)], 'potion': [(rid('herb',i),3)],
-                'craft_practice': [(rid('ore',i),2),(rid('wood',i),1)],
-                'enhance_practice': [(rid('herb',i),2),(rid('ore',i),1)],
             }[family]
             method = 'idle_production' if family in ['food','potion'] else 'instant'
             seconds, xp = idle_action(i, 15, skill)
-            r = recipe(row['id'], skill, level, inputs, method, xp if method == 'idle_production' else 0)
+            # Smelting is the direct ore-to-bar progression action. It is
+            # instant but awards Smelting XP; other instant production stays
+            # XP-neutral and learns through its separate idle training.
+            skill_xp = xp if method == 'idle_production' or family == 'bar' else 0
+            r = recipe(row['id'], skill, level, inputs, method, skill_xp)
             row['source'] = {'type': 'recipe', 'recipe_id': r}
             if method == 'idle_production': row['base_action_seconds'] = seconds
         if family == 'food': row['effect'] = {'type': 'restore_health', 'amount': 150+150*t}  # HP scale of the 2026-12-08 combat spec (1,200 HP at level 1)
@@ -166,7 +170,7 @@ for i, level in enumerate(LEVELS):
 
 training = []
 for i, level in enumerate(LEVELS):
-    for skill, family in [('crafting','craft_practice'),('enhancing','enhance_practice')]:
+    for skill, family in [('crafting','bar'),('enhancing','herb')]:
         seconds, xp = idle_action(i, 20, skill)
         training.append({'id': f'train_{skill}_{i+1:02}', 'skill': skill, 'required_level': level, 'input_item': rid(family,i), 'input_quantity': 1, 'base_action_seconds': seconds, 'xp_per_action': xp, 'uses_primary_action_slot': True, 'status': 'proposed'})
 save('training', training)
@@ -382,9 +386,11 @@ for i, level in enumerate(LEVELS):
         item_id=f'gear_{kind}_{t:02}'
         cap=scale*t
         inputs = [(rid('bar',i),3),(rid('wood',i),1)]
-        if kind in ['bow','staff']: inputs=[(rid('wood',i),3),(rid('cloth',i),1)]
-        elif kind in ['helm','chest','legs','gloves','boots']: inputs=[(rid('bar',i),3),(rid('leather',i),1)]
+        if kind in ['bow','staff']: inputs=[(rid('wood',i),3),(rid('fibre',i),1)]
+        elif kind in ['helm','chest','legs','gloves','boots']: inputs=[(rid('bar',i),3),(rid('hide',i),1)]
         elif kind in ['amulet','ring','earring']: inputs=[(rid('gem',i),1),(rid('bar',i),1)]
+        # Field Gear is automatically known at its required Crafting level.
+        # Blueprint gates begin after the early Field Gear window (tiers 1–2).
         gated = t>=4 and (t%3==0 or kind in ['staff','amulet','ring','earring'])
         unlock={'type':'boss_blueprint','boss_id':f'boss_{t-1:02}','roll_policy':'use_boss_shared_blueprint_pool'} if gated else {'type':'skill_level'}
         recipe_id=recipe(item_id,'crafting',level,inputs,unlock=unlock)
@@ -519,8 +525,9 @@ for slot in range(36):
 def generic_loot(tier, rank, equipment_drops):
     resource_tier = tier - 1
     gold = {'normal': (2*tier, 4*tier), 'elite': (6*tier, 10*tier), 'boss': (15*tier, 25*tier)}[rank]
+    hide = {'normal': (0.35, 1, 1), 'elite': (0.65, 1, 2), 'boss': (1.0, 2, 3)}[rank]
     drops = [
-        {'item': rid('hide', resource_tier), 'chance': 0.35 if rank == 'normal' else 0.65, 'min': 1, 'max': 1 if rank == 'normal' else 2},
+        {'item': rid('hide', resource_tier), 'chance': hide[0], 'min': hide[1], 'max': hide[2]},
         {'item': rid('ore', resource_tier), 'chance': 0.30 if rank == 'normal' else 0.55, 'min': 1, 'max': 1 if rank == 'normal' else 2},
     ]
     if rank != 'normal':
@@ -573,11 +580,28 @@ for monster in MONSTER_CATALOG:
         # Preserve the live first-region resource and gold tables while adding
         # their reviewed target-farming equipment entries.
         if rank == 'normal':
-            loot_entry = {'gold': {'min': 2, 'max': 4}, 'drops': [{'item': 'fish_01', 'chance': 0.35, 'min': 1, 'max': 1}, {'item': 'herb_01', 'chance': 0.35, 'min': 1, 'max': 1}]}
+            loot_entry = {'gold': {'min': 2, 'max': 4}, 'drops': [
+                {'item': 'fish_01', 'chance': 0.35, 'min': 1, 'max': 1},
+                {'item': 'herb_01', 'chance': 0.35, 'min': 1, 'max': 1},
+                {'item': 'hide_01', 'chance': 0.35, 'min': 1, 'max': 1},
+                {'item': 'gem_01', 'chance': 0.08, 'min': 1, 'max': 1},
+            ]}
         elif rank == 'elite':
-            loot_entry = {'gold': {'min': 8, 'max': 12}, 'drops': [{'item': 'fish_01', 'chance': 0.5, 'min': 1, 'max': 2}, {'item': 'herb_01', 'chance': 0.65, 'min': 1, 'max': 2}, {'item': 'herb_02', 'chance': 0.5, 'min': 1, 'max': 1}]}
+            loot_entry = {'gold': {'min': 8, 'max': 12}, 'drops': [
+                {'item': 'fish_01', 'chance': 0.5, 'min': 1, 'max': 2},
+                {'item': 'herb_01', 'chance': 0.65, 'min': 1, 'max': 2},
+                {'item': 'herb_02', 'chance': 0.5, 'min': 1, 'max': 1},
+                {'item': 'hide_01', 'chance': 0.65, 'min': 1, 'max': 2},
+                {'item': 'gem_01', 'chance': 0.25, 'min': 1, 'max': 1},
+            ]}
         else:
-            loot_entry = {'gold': {'min': 20, 'max': 30}, 'drops': [{'item': 'fish_01', 'chance': 1.0, 'min': 2, 'max': 3}, {'item': 'herb_01', 'chance': 1.0, 'min': 2, 'max': 3}, {'item': 'herb_02', 'chance': 0.75, 'min': 1, 'max': 2}]}
+            loot_entry = {'gold': {'min': 20, 'max': 30}, 'drops': [
+                {'item': 'fish_01', 'chance': 1.0, 'min': 2, 'max': 3},
+                {'item': 'herb_01', 'chance': 1.0, 'min': 2, 'max': 3},
+                {'item': 'herb_02', 'chance': 0.75, 'min': 1, 'max': 2},
+                {'item': 'hide_01', 'chance': 1.0, 'min': 2, 'max': 3},
+                {'item': 'gem_01', 'chance': 0.75, 'min': 1, 'max': 2},
+            ]}
         if equipment_drops:
             loot_entry['equipment_drops'] = equipment_drops
     if zone_id in BOSS_CHALLENGE_ZONES:
@@ -665,8 +689,8 @@ def weapon_cell(r, unit):
     return f"{r['min']}{suffix}–{r['max']}{suffix}"
 page('weapon_stats','Weapon stat lines','Proposed (decision 68). Each weapon has a base line, then the attribute and offense lines its tier fixes. Values roll from 75% to 100% of the maximum; the quality band is grey (bottom quarter, 25% of rolls), white (60%), blue (75–95% of the range, 12%) or gold (top 5%, 3%). Base attack shown for swords and bows; axes ×1.15, daggers ×0.85. Offense odds: ' + ', '.join(f"{label.format(channel='Weapon', penetration='Armour/Magic', damage='Physical/Magic')} {weight}" for label, weight, *_ in WEAPON_OFFENSE.values()) + ' (weights, adjusted per weapon type).', ['Tier','Level','Lines (attribute + offense)','Base attack','Attribute']+[WEAPON_OFFENSE[k][0].format(channel='Weapon', penetration='Armour/Magic', damage='Phys/Magic') for k in WEAPON_OFFENSE], [(w['tier'], w['level'], f"{w['attribute_lines']} + {w['offense_lines']}", weapon_cell(w['base']['sword'],'flat'), weapon_cell(w['attribute'],'flat'))+tuple(weapon_cell(w['offense'][k], WEAPON_OFFENSE[k][4]) for k in WEAPON_OFFENSE) for w in weapon_tiers])
 page('armour_stats','Armour and accessory stat lines','Proposed (decisions 69 and 71). Armour, amulets and accessories roll like weapons: a base line, then the attribute and bonus lines their tier fixes, with the same 75% floor and grey/white/blue/gold bands. Armour (shield, helm, chest, legs, gloves, boots) has a Flat Defense base line. An amulet keeps its mixed defense/weapon-offense semantics. Rings and earrings have a channel-neutral, slightly offense-oriented pool. Defense odds: ' + ', '.join(f"{label} {weight}" for label, weight, *_ in ARMOUR_DEFENSE.values()) + ' (weights, adjusted per slot).', ['Tier','Level','Zone K','Armour lines','Amulet lines','Accessory lines','Shield','Helm','Chest','Legs','Gloves','Boots','Amulet base','Ring base','Earring base','Attribute']+[ARMOUR_DEFENSE[k][0] for k in ARMOUR_DEFENSE], [(a['tier'], a['level'], a['zone_k'], f"{a['armour_lines']['attribute']} + {a['armour_lines']['defense']}", f"{a['amulet_lines']['attribute']} + {a['amulet_lines']['bonus']}", f"{a['accessory_lines']['attribute']} + {a['accessory_lines']['bonus']}")+tuple(weapon_cell(a['base'][k],'flat') for k in ['shield','helm','chest','legs','gloves','boots','amulet','ring','earring'])+(weapon_cell(a['attribute'],'flat'),)+tuple(weapon_cell(a['defense'][k], ARMOUR_DEFENSE[k][4]) for k in ARMOUR_DEFENSE) for a in armour_tiers])
-page('recipes','Production and equipment recipes','Proposed ingredients and unlocks. Instant crafting/enhancing preparation grants no skill XP. Boss blueprint entries reference a previous-tier encounter; they do not require the crafted output. Blueprint 5% is the chance of any blueprint from that boss pool, not 5% independently per recipe.', ['Recipe','Output','Skill level','Inputs','Method','Unlock'],[(r['id'],names[r['output_id']],f"{r['skill']} {r['required_level']}",', '.join(f"{x['quantity']} × {names[x['item_id']]}" for x in r['inputs']),r['method'],r['unlock'].get('boss_id','automatic at skill level')) for r in recipes])
-page('training','Crafting and enhancing training','Proposed balance. Each action consumes one practice material. Only one primary idle action can run; maximum session duration is eight hours.', ['ID','Skill level','Material','Seconds','XP'],[(r['id'],f"{r['skill']} {r['required_level']}",names[r['input_item']],r['base_action_seconds'],r['xp_per_action']) for r in training])
+page('recipes','Production and equipment recipes','Proposed ingredients and unlocks. Smelting instantly makes each bar from three of the same-tier ore, grants Smelting XP and never accepts an alloy/mixed-ore input. Tier-1/tier-2 Field Gear is automatically known at its required Crafting level; it has no recipe-drop item. Equipment consumes direct hides or fibre where relevant, never leather or cloth. Boss blueprint entries reference a previous-tier encounter; they do not require the crafted output. Blueprint 5% is the chance of any blueprint from that boss pool, not 5% independently per recipe.', ['Recipe','Output','Skill level','Inputs','Method','Unlock'],[(r['id'],names[r['output_id']],f"{r['skill']} {r['required_level']}",', '.join(f"{x['quantity']} × {names[x['item_id']]}" for x in r['inputs']),r['method'],r['unlock'].get('boss_id','automatic at skill level')) for r in recipes])
+page('training','Crafting and enhancing training','Proposed balance. Smelting gains XP directly while converting ore to bars. Crafting trains from bars and Enhancing from herbs; there is no tanning, weaving or assembly intermediate. Only one primary idle action can run; maximum session duration is eight hours.', ['ID','Skill level','Material','Seconds','XP'],[(r['id'],f"{r['skill']} {r['required_level']}",names[r['input_item']],r['base_action_seconds'],r['xp_per_action']) for r in training])
 page('constellations','Starweaving constellations','Proposed balance. Studying a constellation is an idle action in the one action slot. Each completed study cycle charts its stars; every rank adds a permanent bonus to the target skill. Total bonus per skill and effect is capped at '+str(BONUS_CAP_PERCENT)+'%. See ../../gameplay/STARWEAVING.md.', ['ID','Name','Starweaving level','Target skill','Effect','Per rank','Ranks','Cycles per rank','Seconds','XP'],[(c['id'],c['name'],c['required_level'],c['target_skill'],c['effect'],f"+{c['per_rank_percent']}%",c['ranks'],c['cycles_per_rank'],c['base_action_seconds'],c['xp_per_action']) for c in constellations])
 page('bosses','Legacy world bosses and hidden weapons',f'Superseded {TIERS}-boss proposal retained for history. The final supplied encounter contract is in ../encounters/README.md.', ['Boss ID','Name','Combat level','Region','Hidden weapon','Blueprints'],[(b['id'],b['name'],b['combat_level'],b['region'],names[b['hidden_drop']['item_id']],len(b['blueprint_pool'])) for b in bosses])
 page('boss_schedule','Legacy daily world boss spawn slots','Superseded 36-spawn proposal retained for history. The final supplied World Boss contract is in ../encounters/README.md.', ['Slot','UTC spawn','Day zero boss','Daily rotation formula'],[(s['slot'],s['spawn_utc'],s['day_zero_boss_id'],s['daily_boss_index_formula']) for s in schedule])

@@ -28,7 +28,7 @@ STARS = load('constellations')
 # Prototype content subset: Starweaving constellations from the first two tiers.
 CONSTELLATIONS = {c['id']: c for c in STARS['constellations'] if c['tier'] <= 2}
 BONUS_CAP = STARS['bonus_cap_percent_per_skill_effect']
-CRAFT_IDS = ['recipe_bar_01', 'recipe_craft_practice_01', 'recipe_enhance_practice_01', 'recipe_gear_sword_01']
+CRAFT_IDS = ['recipe_bar_01', 'recipe_gear_sword_01']
 ACTIONS = {}
 for resource in RESOURCES.values():
     if resource['tier'] <= 2 and resource['family'] in ['ore', 'wood', 'fish', 'herb']:
@@ -54,7 +54,7 @@ class GameError(Exception):
     pass
 
 def level(xp):
-    return min(150, bisect.bisect_right(XP, xp))
+    return min(len(XP), bisect.bisect_right(XP, xp))
 
 def fresh():
     return dict(version=1, inventory={}, xp={s:0 for s in SKILLS}, gold=0, equipment=[], equipped=None, action=None, last_action=None, quest=0, offset=0, last_time=0, gathered={}, constellations={}, attributes={}, history=[])
@@ -318,7 +318,7 @@ class Game:
             output = r['output_id']
             if output in GEAR:
                 template = GEAR[output]
-                u = (level(s['xp']['crafting'])-1)/149
+                u = (level(s['xp']['crafting'])-1)/(len(XP)-1)
                 low = math.floor(template['initial_min']+.5*u*(template['initial_max']-template['initial_min']))
                 for _ in range(count):
                     stat = self.rng.randint(low,template['initial_max'])
@@ -345,7 +345,7 @@ class Game:
                     raise GameError('No useful enhancement attempts remain.')
                 spend(s, {template['enhancement_material']:template['enhancement_material_quantity']})
                 item['attempts'] -= 1
-                u=(level(s['xp']['enhancing'])-1)/149
+                u=(level(s['xp']['enhancing'])-1)/(len(XP)-1)
                 if self.rng.random() < .55+.4*u:
                     gain=self.rng.randint(max(1,math.floor(.02*item['cap'])), max(1,math.floor((.04+.04*u)*item['cap'])))
                     old=item['stat']; item['stat']=min(item['cap'],old+gain)
@@ -401,7 +401,7 @@ class Game:
         skills=[]
         for skill,xp in s['xp'].items():
             lvl=level(xp)
-            skills.append(dict(id=skill,level=lvl,xp=xp,floor=XP[lvl-1],next=XP[lvl] if lvl<150 else None))
+            skills.append(dict(id=skill,level=lvl,xp=xp,floor=XP[lvl-1],next=XP[lvl] if lvl<len(XP) else None))
         action = {k: v for k, v in s['action'].items() if k != 'seed'} if s['action'] else None
         stats, attributes = player_stats(s)
         earned, unspent = attribute_points(s)

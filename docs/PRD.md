@@ -14,7 +14,7 @@ Desktop web browser first, mobile later. One creator with AI assistance, includi
 
 ## Independent progression
 
-Mining, woodcutting, fishing, cooking, herbalism, alchemy, crafting, enhancing and starweaving each independently span levels 1–99. The latest combat design uses seven independent primary-attribute skill tracks (Strength, Agility, Dexterity, Intelligence, Vitality, Wisdom and Luck), also 1–99; these are not a shared character level. All tracks share one XP curve whose XP stops at the level-99 threshold (decision 67). Starweaving (added 2026-12-05) trains like gathering and grants permanent, capped bonuses to other idle-trained skills; see [gameplay/STARWEAVING.md](gameplay/STARWEAVING.md). Characters can eventually learn everything. There is no fixed class; equipment selects combat style. Every content requirement names its skill, rather than using an ambiguous player level.
+Mining, woodcutting, fishing, cooking, herbalism, alchemy, smelting, crafting, enhancing and starweaving each independently span levels 1–99. Smelting refines a bar from a few pieces of the same-tier ore; it has no alloy recipes. The latest combat design uses seven independent primary-attribute skill tracks (Strength, Agility, Dexterity, Intelligence, Vitality, Wisdom and Luck), also 1–99; these are not a shared character level. All tracks share one XP curve whose XP stops at the level-99 threshold (decision 67). Starweaving (added 2026-12-05) trains like gathering and grants permanent, capped bonuses to other idle-trained skills; see [gameplay/STARWEAVING.md](gameplay/STARWEAVING.md). Characters can eventually learn everything. There is no fixed class; equipment selects combat style. Every content requirement names its skill, rather than using an ambiguous player level.
 
 Newcomers follow the same progression as veterans without special catch-up bonuses. Permanent chapters and a stable power ceiling allow eventual access to the same content. Additional regions should not automatically raise that ceiling.
 
@@ -77,7 +77,7 @@ If both boosts multiply, XP per hour can rise by 10.25%, not 5%. Model this comb
 ## Milestones
 
 1. Internal proof: persistent action, gathering/consumption, combat, equipment, and one conversation.
-2. External playtest: one region, nine non-combat skills (including Starweaving) plus combat with a narrow tier selection, quest chain, instant crafting/enhancing, and marketplace.
+2. External playtest: one region, ten non-combat skills (including Smelting and Starweaving) plus combat with a narrow tier selection, quest chain, instant crafting/enhancing, and marketplace.
 3. Economy expansion: direct trades, commissions, resource sinks, anti-duplication controls.
 4. Social expansion: guilds, bosses, projects, broader world-boss rollout.
 5. Release readiness: onboarding, support tools, economy simulation, content reserve, and validated production speed.

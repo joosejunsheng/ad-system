@@ -7,8 +7,8 @@
 Equipment crafting must support the Farm-first progression loop rather than replace it.
 
 ```text
-Farm monsters → obtain equipment, materials and duplicates
-Gather materials → make predictable fallback gear and train production
+Farm monsters → obtain equipment, hides/Quartz, materials and duplicates
+Gather and smelt materials → make predictable fallback gear and train production
 Kill elites/bosses → obtain patterns, blueprints and rare components
 Craft late projects → make strong, directed equipment
 Farm again → chase superior boss uniques and salvage duplicates
@@ -48,6 +48,7 @@ Field Gear covers the current earliest content window only: equipment templates 
 | Property | Contract |
 |---|---|
 | Crafting method | Instant; it grants no Crafting XP. Idle Crafting training remains separate. |
+| Recipe knowledge | Automatically known at the recipe's required Crafting level; no Field Gear recipe-drop item exists. |
 | Recipe authority | Client submits only recipe ID, quantity and owner-scoped request ID. Server loads all inputs, output, profile and roll rules. |
 | Output | One owned, durable `equipment_instance` per requested item. Gear is never credited as a stack inventory item. |
 | Profile | `field` rules create a disclosed, deterministic low-end roll. No hidden bonus or quality boost. |
@@ -69,6 +70,19 @@ The field profile is intentionally simple and deterministic:
 - an item remains valid gear and can be equipped, sold or salvaged later.
 
 This provides a real usable item while keeping monster drops better because their normal tier roll package has additional permitted lines and can reach higher disclosed values.
+
+## Smelting and direct material rules
+
+- **Smelting** is a standalone independent skill. A bar is an instant Smelting recipe, not a Crafting output, and grants Smelting XP.
+- Every bar consumes exactly **three pieces of the same-tier ore**. There are no alloys or mixed-tier ore recipes.
+- Smelting gains XP directly through the ore-to-bar conversion; Crafting training consumes bars directly; Enhancing training consumes herbs directly.
+- There is **no tanning, weaving or assembly stage**. Leather, cloth and practice-assembly resources are not part of the canonical catalogue.
+- Equipment uses direct same-tier hides where a hide material is relevant and direct same-tier fibre for bows/staves. Jewellery uses its same-tier gem and bar.
+- The generator must create each equipment tier with all of its same-tier resource prerequisites. Content validation follows every recipe chain (including a bar back to ore) and rejects omitted, cross-tier or mixed-ore dependencies.
+
+## Early material access
+
+Hearthmeadow normal and elite combat tables both drop Mossrat Hide and Quartz. Bosses drop them at higher rates and quantities, so they remain the best material source without becoming a gate for early Field Gear. This requirement applies to future active starter tiers: a tier's Field Gear prerequisites need normal/elite access before boss rewards are treated as an upgrade source.
 
 ## Future gates
 

@@ -7,7 +7,7 @@
     "required_skill": "mining",
     "required_level": 1,
     "region": "Hearthmeadow",
-    "use": "Gather at a mineral seam; bars and practice materials",
+    "use": "Gather at a mineral seam; smelt into matching bars",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -31,7 +31,7 @@
     "required_skill": "woodcutting",
     "required_level": 1,
     "region": "Hearthmeadow",
-    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "use": "Gather at a tree stand; direct material for weapons, bows and staves",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -94,13 +94,18 @@
     "required_skill": "combat",
     "required_level": 1,
     "region": "Hearthmeadow",
-    "use": "Boss material cache; jewellery and enhancement",
+    "use": "Combat material drop; bosses yield more for jewellery and enhancement",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
-      "type": "boss_cache",
-      "boss_id": "boss_01",
-      "quantity": 1
+      "type": "combat_loot",
+      "tier": 1,
+      "ranks": [
+        "normal",
+        "elite",
+        "boss"
+      ],
+      "boss_bonus_quantity": 2
     }
   },
   {
@@ -111,13 +116,18 @@
     "required_skill": "combat",
     "required_level": 1,
     "region": "Hearthmeadow",
-    "use": "Boss material cache; leather production",
+    "use": "Combat material drop; bosses yield more for equipment crafting",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
-      "type": "boss_cache",
-      "boss_id": "boss_01",
-      "quantity": 1
+      "type": "combat_loot",
+      "tier": 1,
+      "ranks": [
+        "normal",
+        "elite",
+        "boss"
+      ],
+      "boss_bonus_quantity": 2
     }
   },
   {
@@ -128,7 +138,7 @@
     "required_skill": "herbalism",
     "required_level": 1,
     "region": "Hearthmeadow",
-    "use": "Gather at a fibre patch; cloth production",
+    "use": "Gather at a fibre patch; direct equipment crafting material",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -145,47 +155,15 @@
     "name": "Copper Bar",
     "family": "bar",
     "tier": 1,
-    "required_skill": "crafting",
+    "required_skill": "smelting",
     "required_level": 1,
     "region": "Hearthmeadow",
-    "use": "Instant refining; no crafting XP",
+    "use": "Instant smelting from same-tier ore; grants Smelting XP",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
       "type": "recipe",
       "recipe_id": "recipe_bar_01"
-    }
-  },
-  {
-    "id": "leather_01",
-    "name": "Mossrat Leather",
-    "family": "leather",
-    "tier": 1,
-    "required_skill": "crafting",
-    "required_level": 1,
-    "region": "Hearthmeadow",
-    "use": "Instant tanning; no crafting XP",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_leather_01"
-    }
-  },
-  {
-    "id": "cloth_01",
-    "name": "Flax Cloth",
-    "family": "cloth",
-    "tier": 1,
-    "required_skill": "crafting",
-    "required_level": 1,
-    "region": "Hearthmeadow",
-    "use": "Instant weaving; no crafting XP",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_cloth_01"
     }
   },
   {
@@ -233,38 +211,6 @@
     }
   },
   {
-    "id": "craft_practice_01",
-    "name": "Copper Practice Assembly",
-    "family": "craft_practice",
-    "tier": 1,
-    "required_skill": "crafting",
-    "required_level": 1,
-    "region": "Hearthmeadow",
-    "use": "Instant preparation; consumed by idle crafting training",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_craft_practice_01"
-    }
-  },
-  {
-    "id": "enhance_practice_01",
-    "name": "Dewmint Practice Matrix",
-    "family": "enhance_practice",
-    "tier": 1,
-    "required_skill": "enhancing",
-    "required_level": 1,
-    "region": "Hearthmeadow",
-    "use": "Instant preparation; consumed by idle enhancing training",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_enhance_practice_01"
-    }
-  },
-  {
     "id": "ore_02",
     "name": "Tin Ore",
     "family": "ore",
@@ -272,7 +218,7 @@
     "required_skill": "mining",
     "required_level": 3,
     "region": "Hearthmeadow",
-    "use": "Gather at a mineral seam; bars and practice materials",
+    "use": "Gather at a mineral seam; smelt into matching bars",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -295,7 +241,7 @@
     "required_skill": "woodcutting",
     "required_level": 3,
     "region": "Hearthmeadow",
-    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "use": "Gather at a tree stand; direct material for weapons, bows and staves",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -359,13 +305,18 @@
     "required_skill": "combat",
     "required_level": 3,
     "region": "Hearthmeadow",
-    "use": "Boss material cache; jewellery and enhancement",
+    "use": "Combat material drop; bosses yield more for jewellery and enhancement",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
-      "type": "boss_cache",
-      "boss_id": "boss_02",
-      "quantity": 1
+      "type": "combat_loot",
+      "tier": 2,
+      "ranks": [
+        "normal",
+        "elite",
+        "boss"
+      ],
+      "boss_bonus_quantity": 2
     }
   },
   {
@@ -376,13 +327,18 @@
     "required_skill": "combat",
     "required_level": 3,
     "region": "Hearthmeadow",
-    "use": "Boss material cache; leather production",
+    "use": "Combat material drop; bosses yield more for equipment crafting",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
-      "type": "boss_cache",
-      "boss_id": "boss_02",
-      "quantity": 1
+      "type": "combat_loot",
+      "tier": 2,
+      "ranks": [
+        "normal",
+        "elite",
+        "boss"
+      ],
+      "boss_bonus_quantity": 2
     }
   },
   {
@@ -393,7 +349,7 @@
     "required_skill": "herbalism",
     "required_level": 3,
     "region": "Hearthmeadow",
-    "use": "Gather at a fibre patch; cloth production",
+    "use": "Gather at a fibre patch; direct equipment crafting material",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -410,47 +366,15 @@
     "name": "Tin Bar",
     "family": "bar",
     "tier": 2,
-    "required_skill": "crafting",
+    "required_skill": "smelting",
     "required_level": 3,
     "region": "Hearthmeadow",
-    "use": "Instant refining; no crafting XP",
+    "use": "Instant smelting from same-tier ore; grants Smelting XP",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
       "type": "recipe",
       "recipe_id": "recipe_bar_02"
-    }
-  },
-  {
-    "id": "leather_02",
-    "name": "Bramble Hare Leather",
-    "family": "leather",
-    "tier": 2,
-    "required_skill": "crafting",
-    "required_level": 3,
-    "region": "Hearthmeadow",
-    "use": "Instant tanning; no crafting XP",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_leather_02"
-    }
-  },
-  {
-    "id": "cloth_02",
-    "name": "Nettle Cloth",
-    "family": "cloth",
-    "tier": 2,
-    "required_skill": "crafting",
-    "required_level": 3,
-    "region": "Hearthmeadow",
-    "use": "Instant weaving; no crafting XP",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_cloth_02"
     }
   },
   {
@@ -496,38 +420,6 @@
     }
   },
   {
-    "id": "craft_practice_02",
-    "name": "Tin Practice Assembly",
-    "family": "craft_practice",
-    "tier": 2,
-    "required_skill": "crafting",
-    "required_level": 3,
-    "region": "Hearthmeadow",
-    "use": "Instant preparation; consumed by idle crafting training",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_craft_practice_02"
-    }
-  },
-  {
-    "id": "enhance_practice_02",
-    "name": "Meadowleaf Practice Matrix",
-    "family": "enhance_practice",
-    "tier": 2,
-    "required_skill": "enhancing",
-    "required_level": 3,
-    "region": "Hearthmeadow",
-    "use": "Instant preparation; consumed by idle enhancing training",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_enhance_practice_02"
-    }
-  },
-  {
     "id": "ore_03",
     "name": "Iron Ore",
     "family": "ore",
@@ -535,7 +427,7 @@
     "required_skill": "mining",
     "required_level": 6,
     "region": "Briarwood Hills",
-    "use": "Gather at a mineral seam; bars and practice materials",
+    "use": "Gather at a mineral seam; smelt into matching bars",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -559,7 +451,7 @@
     "required_skill": "woodcutting",
     "required_level": 6,
     "region": "Briarwood Hills",
-    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "use": "Gather at a tree stand; direct material for weapons, bows and staves",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -623,13 +515,18 @@
     "required_skill": "combat",
     "required_level": 6,
     "region": "Briarwood Hills",
-    "use": "Boss material cache; jewellery and enhancement",
+    "use": "Combat material drop; bosses yield more for jewellery and enhancement",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
-      "type": "boss_cache",
-      "boss_id": "boss_03",
-      "quantity": 1
+      "type": "combat_loot",
+      "tier": 3,
+      "ranks": [
+        "normal",
+        "elite",
+        "boss"
+      ],
+      "boss_bonus_quantity": 2
     }
   },
   {
@@ -640,13 +537,18 @@
     "required_skill": "combat",
     "required_level": 6,
     "region": "Briarwood Hills",
-    "use": "Boss material cache; leather production",
+    "use": "Combat material drop; bosses yield more for equipment crafting",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
-      "type": "boss_cache",
-      "boss_id": "boss_03",
-      "quantity": 1
+      "type": "combat_loot",
+      "tier": 3,
+      "ranks": [
+        "normal",
+        "elite",
+        "boss"
+      ],
+      "boss_bonus_quantity": 2
     }
   },
   {
@@ -657,7 +559,7 @@
     "required_skill": "herbalism",
     "required_level": 6,
     "region": "Briarwood Hills",
-    "use": "Gather at a fibre patch; cloth production",
+    "use": "Gather at a fibre patch; direct equipment crafting material",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -674,47 +576,15 @@
     "name": "Iron Bar",
     "family": "bar",
     "tier": 3,
-    "required_skill": "crafting",
+    "required_skill": "smelting",
     "required_level": 6,
     "region": "Briarwood Hills",
-    "use": "Instant refining; no crafting XP",
+    "use": "Instant smelting from same-tier ore; grants Smelting XP",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
       "type": "recipe",
       "recipe_id": "recipe_bar_03"
-    }
-  },
-  {
-    "id": "leather_03",
-    "name": "Grove Boar Leather",
-    "family": "leather",
-    "tier": 3,
-    "required_skill": "crafting",
-    "required_level": 6,
-    "region": "Briarwood Hills",
-    "use": "Instant tanning; no crafting XP",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_leather_03"
-    }
-  },
-  {
-    "id": "cloth_03",
-    "name": "Hemp Cloth",
-    "family": "cloth",
-    "tier": 3,
-    "required_skill": "crafting",
-    "required_level": 6,
-    "region": "Briarwood Hills",
-    "use": "Instant weaving; no crafting XP",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_cloth_03"
     }
   },
   {
@@ -762,38 +632,6 @@
     }
   },
   {
-    "id": "craft_practice_03",
-    "name": "Iron Practice Assembly",
-    "family": "craft_practice",
-    "tier": 3,
-    "required_skill": "crafting",
-    "required_level": 6,
-    "region": "Briarwood Hills",
-    "use": "Instant preparation; consumed by idle crafting training",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_craft_practice_03"
-    }
-  },
-  {
-    "id": "enhance_practice_03",
-    "name": "Bitterroot Practice Matrix",
-    "family": "enhance_practice",
-    "tier": 3,
-    "required_skill": "enhancing",
-    "required_level": 6,
-    "region": "Briarwood Hills",
-    "use": "Instant preparation; consumed by idle enhancing training",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_enhance_practice_03"
-    }
-  },
-  {
     "id": "ore_04",
     "name": "Coalstone Ore",
     "family": "ore",
@@ -801,7 +639,7 @@
     "required_skill": "mining",
     "required_level": 9,
     "region": "Briarwood Hills",
-    "use": "Gather at a mineral seam; bars and practice materials",
+    "use": "Gather at a mineral seam; smelt into matching bars",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -825,7 +663,7 @@
     "required_skill": "woodcutting",
     "required_level": 9,
     "region": "Briarwood Hills",
-    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "use": "Gather at a tree stand; direct material for weapons, bows and staves",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -889,13 +727,18 @@
     "required_skill": "combat",
     "required_level": 9,
     "region": "Briarwood Hills",
-    "use": "Boss material cache; jewellery and enhancement",
+    "use": "Combat material drop; bosses yield more for jewellery and enhancement",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
-      "type": "boss_cache",
-      "boss_id": "boss_04",
-      "quantity": 1
+      "type": "combat_loot",
+      "tier": 4,
+      "ranks": [
+        "normal",
+        "elite",
+        "boss"
+      ],
+      "boss_bonus_quantity": 2
     }
   },
   {
@@ -906,13 +749,18 @@
     "required_skill": "combat",
     "required_level": 9,
     "region": "Briarwood Hills",
-    "use": "Boss material cache; leather production",
+    "use": "Combat material drop; bosses yield more for equipment crafting",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
-      "type": "boss_cache",
-      "boss_id": "boss_04",
-      "quantity": 1
+      "type": "combat_loot",
+      "tier": 4,
+      "ranks": [
+        "normal",
+        "elite",
+        "boss"
+      ],
+      "boss_bonus_quantity": 2
     }
   },
   {
@@ -923,7 +771,7 @@
     "required_skill": "herbalism",
     "required_level": 9,
     "region": "Briarwood Hills",
-    "use": "Gather at a fibre patch; cloth production",
+    "use": "Gather at a fibre patch; direct equipment crafting material",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -940,47 +788,15 @@
     "name": "Coalstone Bar",
     "family": "bar",
     "tier": 4,
-    "required_skill": "crafting",
+    "required_skill": "smelting",
     "required_level": 9,
     "region": "Briarwood Hills",
-    "use": "Instant refining; no crafting XP",
+    "use": "Instant smelting from same-tier ore; grants Smelting XP",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
       "type": "recipe",
       "recipe_id": "recipe_bar_04"
-    }
-  },
-  {
-    "id": "leather_04",
-    "name": "Hill Wolf Leather",
-    "family": "leather",
-    "tier": 4,
-    "required_skill": "crafting",
-    "required_level": 9,
-    "region": "Briarwood Hills",
-    "use": "Instant tanning; no crafting XP",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_leather_04"
-    }
-  },
-  {
-    "id": "cloth_04",
-    "name": "Cotton Cloth",
-    "family": "cloth",
-    "tier": 4,
-    "required_skill": "crafting",
-    "required_level": 9,
-    "region": "Briarwood Hills",
-    "use": "Instant weaving; no crafting XP",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_cloth_04"
     }
   },
   {
@@ -1028,38 +844,6 @@
     }
   },
   {
-    "id": "craft_practice_04",
-    "name": "Coalstone Practice Assembly",
-    "family": "craft_practice",
-    "tier": 4,
-    "required_skill": "crafting",
-    "required_level": 9,
-    "region": "Briarwood Hills",
-    "use": "Instant preparation; consumed by idle crafting training",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_craft_practice_04"
-    }
-  },
-  {
-    "id": "enhance_practice_04",
-    "name": "Honeybell Practice Matrix",
-    "family": "enhance_practice",
-    "tier": 4,
-    "required_skill": "enhancing",
-    "required_level": 9,
-    "region": "Briarwood Hills",
-    "use": "Instant preparation; consumed by idle enhancing training",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_enhance_practice_04"
-    }
-  },
-  {
     "id": "ore_05",
     "name": "Silver Ore",
     "family": "ore",
@@ -1067,7 +851,7 @@
     "required_skill": "mining",
     "required_level": 12,
     "region": "Reedwater Marsh",
-    "use": "Gather at a mineral seam; bars and practice materials",
+    "use": "Gather at a mineral seam; smelt into matching bars",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -1091,7 +875,7 @@
     "required_skill": "woodcutting",
     "required_level": 12,
     "region": "Reedwater Marsh",
-    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "use": "Gather at a tree stand; direct material for weapons, bows and staves",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -1155,13 +939,18 @@
     "required_skill": "combat",
     "required_level": 12,
     "region": "Reedwater Marsh",
-    "use": "Boss material cache; jewellery and enhancement",
+    "use": "Combat material drop; bosses yield more for jewellery and enhancement",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
-      "type": "boss_cache",
-      "boss_id": "boss_05",
-      "quantity": 1
+      "type": "combat_loot",
+      "tier": 5,
+      "ranks": [
+        "normal",
+        "elite",
+        "boss"
+      ],
+      "boss_bonus_quantity": 2
     }
   },
   {
@@ -1172,13 +961,18 @@
     "required_skill": "combat",
     "required_level": 12,
     "region": "Reedwater Marsh",
-    "use": "Boss material cache; leather production",
+    "use": "Combat material drop; bosses yield more for equipment crafting",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
-      "type": "boss_cache",
-      "boss_id": "boss_05",
-      "quantity": 1
+      "type": "combat_loot",
+      "tier": 5,
+      "ranks": [
+        "normal",
+        "elite",
+        "boss"
+      ],
+      "boss_bonus_quantity": 2
     }
   },
   {
@@ -1189,7 +983,7 @@
     "required_skill": "herbalism",
     "required_level": 12,
     "region": "Reedwater Marsh",
-    "use": "Gather at a fibre patch; cloth production",
+    "use": "Gather at a fibre patch; direct equipment crafting material",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -1206,47 +1000,15 @@
     "name": "Silver Bar",
     "family": "bar",
     "tier": 5,
-    "required_skill": "crafting",
+    "required_skill": "smelting",
     "required_level": 12,
     "region": "Reedwater Marsh",
-    "use": "Instant refining; no crafting XP",
+    "use": "Instant smelting from same-tier ore; grants Smelting XP",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
       "type": "recipe",
       "recipe_id": "recipe_bar_05"
-    }
-  },
-  {
-    "id": "leather_05",
-    "name": "Reed Stag Leather",
-    "family": "leather",
-    "tier": 5,
-    "required_skill": "crafting",
-    "required_level": 12,
-    "region": "Reedwater Marsh",
-    "use": "Instant tanning; no crafting XP",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_leather_05"
-    }
-  },
-  {
-    "id": "cloth_05",
-    "name": "River Reed Cloth",
-    "family": "cloth",
-    "tier": 5,
-    "required_skill": "crafting",
-    "required_level": 12,
-    "region": "Reedwater Marsh",
-    "use": "Instant weaving; no crafting XP",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_cloth_05"
     }
   },
   {
@@ -1294,38 +1056,6 @@
     }
   },
   {
-    "id": "craft_practice_05",
-    "name": "Silver Practice Assembly",
-    "family": "craft_practice",
-    "tier": 5,
-    "required_skill": "crafting",
-    "required_level": 12,
-    "region": "Reedwater Marsh",
-    "use": "Instant preparation; consumed by idle crafting training",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_craft_practice_05"
-    }
-  },
-  {
-    "id": "enhance_practice_05",
-    "name": "Foxsage Practice Matrix",
-    "family": "enhance_practice",
-    "tier": 5,
-    "required_skill": "enhancing",
-    "required_level": 12,
-    "region": "Reedwater Marsh",
-    "use": "Instant preparation; consumed by idle enhancing training",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_enhance_practice_05"
-    }
-  },
-  {
     "id": "ore_06",
     "name": "Gold Ore",
     "family": "ore",
@@ -1333,7 +1063,7 @@
     "required_skill": "mining",
     "required_level": 16,
     "region": "Reedwater Marsh",
-    "use": "Gather at a mineral seam; bars and practice materials",
+    "use": "Gather at a mineral seam; smelt into matching bars",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -1357,7 +1087,7 @@
     "required_skill": "woodcutting",
     "required_level": 16,
     "region": "Reedwater Marsh",
-    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "use": "Gather at a tree stand; direct material for weapons, bows and staves",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -1421,13 +1151,18 @@
     "required_skill": "combat",
     "required_level": 16,
     "region": "Reedwater Marsh",
-    "use": "Boss material cache; jewellery and enhancement",
+    "use": "Combat material drop; bosses yield more for jewellery and enhancement",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
-      "type": "boss_cache",
-      "boss_id": "boss_06",
-      "quantity": 1
+      "type": "combat_loot",
+      "tier": 6,
+      "ranks": [
+        "normal",
+        "elite",
+        "boss"
+      ],
+      "boss_bonus_quantity": 2
     }
   },
   {
@@ -1438,13 +1173,18 @@
     "required_skill": "combat",
     "required_level": 16,
     "region": "Reedwater Marsh",
-    "use": "Boss material cache; leather production",
+    "use": "Combat material drop; bosses yield more for equipment crafting",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
-      "type": "boss_cache",
-      "boss_id": "boss_06",
-      "quantity": 1
+      "type": "combat_loot",
+      "tier": 6,
+      "ranks": [
+        "normal",
+        "elite",
+        "boss"
+      ],
+      "boss_bonus_quantity": 2
     }
   },
   {
@@ -1455,7 +1195,7 @@
     "required_skill": "herbalism",
     "required_level": 16,
     "region": "Reedwater Marsh",
-    "use": "Gather at a fibre patch; cloth production",
+    "use": "Gather at a fibre patch; direct equipment crafting material",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -1472,47 +1212,15 @@
     "name": "Gold Bar",
     "family": "bar",
     "tier": 6,
-    "required_skill": "crafting",
+    "required_skill": "smelting",
     "required_level": 16,
     "region": "Reedwater Marsh",
-    "use": "Instant refining; no crafting XP",
+    "use": "Instant smelting from same-tier ore; grants Smelting XP",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
       "type": "recipe",
       "recipe_id": "recipe_bar_06"
-    }
-  },
-  {
-    "id": "leather_06",
-    "name": "Marsh Crocodile Leather",
-    "family": "leather",
-    "tier": 6,
-    "required_skill": "crafting",
-    "required_level": 16,
-    "region": "Reedwater Marsh",
-    "use": "Instant tanning; no crafting XP",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_leather_06"
-    }
-  },
-  {
-    "id": "cloth_06",
-    "name": "Marsh Silk Cloth",
-    "family": "cloth",
-    "tier": 6,
-    "required_skill": "crafting",
-    "required_level": 16,
-    "region": "Reedwater Marsh",
-    "use": "Instant weaving; no crafting XP",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_cloth_06"
     }
   },
   {
@@ -1560,38 +1268,6 @@
     }
   },
   {
-    "id": "craft_practice_06",
-    "name": "Gold Practice Assembly",
-    "family": "craft_practice",
-    "tier": 6,
-    "required_skill": "crafting",
-    "required_level": 16,
-    "region": "Reedwater Marsh",
-    "use": "Instant preparation; consumed by idle crafting training",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_craft_practice_06"
-    }
-  },
-  {
-    "id": "enhance_practice_06",
-    "name": "Riverbalm Practice Matrix",
-    "family": "enhance_practice",
-    "tier": 6,
-    "required_skill": "enhancing",
-    "required_level": 16,
-    "region": "Reedwater Marsh",
-    "use": "Instant preparation; consumed by idle enhancing training",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_enhance_practice_06"
-    }
-  },
-  {
     "id": "ore_07",
     "name": "Cobalt Ore",
     "family": "ore",
@@ -1599,7 +1275,7 @@
     "required_skill": "mining",
     "required_level": 20,
     "region": "Cinderfall Pass",
-    "use": "Gather at a mineral seam; bars and practice materials",
+    "use": "Gather at a mineral seam; smelt into matching bars",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -1623,7 +1299,7 @@
     "required_skill": "woodcutting",
     "required_level": 20,
     "region": "Cinderfall Pass",
-    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "use": "Gather at a tree stand; direct material for weapons, bows and staves",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -1687,13 +1363,18 @@
     "required_skill": "combat",
     "required_level": 20,
     "region": "Cinderfall Pass",
-    "use": "Boss material cache; jewellery and enhancement",
+    "use": "Combat material drop; bosses yield more for jewellery and enhancement",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
-      "type": "boss_cache",
-      "boss_id": "boss_07",
-      "quantity": 1
+      "type": "combat_loot",
+      "tier": 7,
+      "ranks": [
+        "normal",
+        "elite",
+        "boss"
+      ],
+      "boss_bonus_quantity": 2
     }
   },
   {
@@ -1704,13 +1385,18 @@
     "required_skill": "combat",
     "required_level": 20,
     "region": "Cinderfall Pass",
-    "use": "Boss material cache; leather production",
+    "use": "Combat material drop; bosses yield more for equipment crafting",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
-      "type": "boss_cache",
-      "boss_id": "boss_07",
-      "quantity": 1
+      "type": "combat_loot",
+      "tier": 7,
+      "ranks": [
+        "normal",
+        "elite",
+        "boss"
+      ],
+      "boss_bonus_quantity": 2
     }
   },
   {
@@ -1721,7 +1407,7 @@
     "required_skill": "herbalism",
     "required_level": 20,
     "region": "Cinderfall Pass",
-    "use": "Gather at a fibre patch; cloth production",
+    "use": "Gather at a fibre patch; direct equipment crafting material",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -1738,47 +1424,15 @@
     "name": "Cobalt Bar",
     "family": "bar",
     "tier": 7,
-    "required_skill": "crafting",
+    "required_skill": "smelting",
     "required_level": 20,
     "region": "Cinderfall Pass",
-    "use": "Instant refining; no crafting XP",
+    "use": "Instant smelting from same-tier ore; grants Smelting XP",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
       "type": "recipe",
       "recipe_id": "recipe_bar_07"
-    }
-  },
-  {
-    "id": "leather_07",
-    "name": "Cave Bear Leather",
-    "family": "leather",
-    "tier": 7,
-    "required_skill": "crafting",
-    "required_level": 20,
-    "region": "Cinderfall Pass",
-    "use": "Instant tanning; no crafting XP",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_leather_07"
-    }
-  },
-  {
-    "id": "cloth_07",
-    "name": "Cave Floss Cloth",
-    "family": "cloth",
-    "tier": 7,
-    "required_skill": "crafting",
-    "required_level": 20,
-    "region": "Cinderfall Pass",
-    "use": "Instant weaving; no crafting XP",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_cloth_07"
     }
   },
   {
@@ -1826,38 +1480,6 @@
     }
   },
   {
-    "id": "craft_practice_07",
-    "name": "Cobalt Practice Assembly",
-    "family": "craft_practice",
-    "tier": 7,
-    "required_skill": "crafting",
-    "required_level": 20,
-    "region": "Cinderfall Pass",
-    "use": "Instant preparation; consumed by idle crafting training",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_craft_practice_07"
-    }
-  },
-  {
-    "id": "enhance_practice_07",
-    "name": "Thornmoss Practice Matrix",
-    "family": "enhance_practice",
-    "tier": 7,
-    "required_skill": "enhancing",
-    "required_level": 20,
-    "region": "Cinderfall Pass",
-    "use": "Instant preparation; consumed by idle enhancing training",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_enhance_practice_07"
-    }
-  },
-  {
     "id": "ore_08",
     "name": "Nickel Ore",
     "family": "ore",
@@ -1865,7 +1487,7 @@
     "required_skill": "mining",
     "required_level": 24,
     "region": "Cinderfall Pass",
-    "use": "Gather at a mineral seam; bars and practice materials",
+    "use": "Gather at a mineral seam; smelt into matching bars",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -1889,7 +1511,7 @@
     "required_skill": "woodcutting",
     "required_level": 24,
     "region": "Cinderfall Pass",
-    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "use": "Gather at a tree stand; direct material for weapons, bows and staves",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -1953,13 +1575,18 @@
     "required_skill": "combat",
     "required_level": 24,
     "region": "Cinderfall Pass",
-    "use": "Boss material cache; jewellery and enhancement",
+    "use": "Combat material drop; bosses yield more for jewellery and enhancement",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
-      "type": "boss_cache",
-      "boss_id": "boss_08",
-      "quantity": 1
+      "type": "combat_loot",
+      "tier": 8,
+      "ranks": [
+        "normal",
+        "elite",
+        "boss"
+      ],
+      "boss_bonus_quantity": 2
     }
   },
   {
@@ -1970,13 +1597,18 @@
     "required_skill": "combat",
     "required_level": 24,
     "region": "Cinderfall Pass",
-    "use": "Boss material cache; leather production",
+    "use": "Combat material drop; bosses yield more for equipment crafting",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
-      "type": "boss_cache",
-      "boss_id": "boss_08",
-      "quantity": 1
+      "type": "combat_loot",
+      "tier": 8,
+      "ranks": [
+        "normal",
+        "elite",
+        "boss"
+      ],
+      "boss_bonus_quantity": 2
     }
   },
   {
@@ -1987,7 +1619,7 @@
     "required_skill": "herbalism",
     "required_level": 24,
     "region": "Cinderfall Pass",
-    "use": "Gather at a fibre patch; cloth production",
+    "use": "Gather at a fibre patch; direct equipment crafting material",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -2004,47 +1636,15 @@
     "name": "Nickel Bar",
     "family": "bar",
     "tier": 8,
-    "required_skill": "crafting",
+    "required_skill": "smelting",
     "required_level": 24,
     "region": "Cinderfall Pass",
-    "use": "Instant refining; no crafting XP",
+    "use": "Instant smelting from same-tier ore; grants Smelting XP",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
       "type": "recipe",
       "recipe_id": "recipe_bar_08"
-    }
-  },
-  {
-    "id": "leather_08",
-    "name": "Ash Jackal Leather",
-    "family": "leather",
-    "tier": 8,
-    "required_skill": "crafting",
-    "required_level": 24,
-    "region": "Cinderfall Pass",
-    "use": "Instant tanning; no crafting XP",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_leather_08"
-    }
-  },
-  {
-    "id": "cloth_08",
-    "name": "Ashgrass Cloth",
-    "family": "cloth",
-    "tier": 8,
-    "required_skill": "crafting",
-    "required_level": 24,
-    "region": "Cinderfall Pass",
-    "use": "Instant weaving; no crafting XP",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_cloth_08"
     }
   },
   {
@@ -2092,38 +1692,6 @@
     }
   },
   {
-    "id": "craft_practice_08",
-    "name": "Nickel Practice Assembly",
-    "family": "craft_practice",
-    "tier": 8,
-    "required_skill": "crafting",
-    "required_level": 24,
-    "region": "Cinderfall Pass",
-    "use": "Instant preparation; consumed by idle crafting training",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_craft_practice_08"
-    }
-  },
-  {
-    "id": "enhance_practice_08",
-    "name": "Cinderfern Practice Matrix",
-    "family": "enhance_practice",
-    "tier": 8,
-    "required_skill": "enhancing",
-    "required_level": 24,
-    "region": "Cinderfall Pass",
-    "use": "Instant preparation; consumed by idle enhancing training",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_enhance_practice_08"
-    }
-  },
-  {
     "id": "ore_09",
     "name": "Chromite Ore",
     "family": "ore",
@@ -2131,7 +1699,7 @@
     "required_skill": "mining",
     "required_level": 28,
     "region": "Azure Basin",
-    "use": "Gather at a mineral seam; bars and practice materials",
+    "use": "Gather at a mineral seam; smelt into matching bars",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -2155,7 +1723,7 @@
     "required_skill": "woodcutting",
     "required_level": 28,
     "region": "Azure Basin",
-    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "use": "Gather at a tree stand; direct material for weapons, bows and staves",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -2219,13 +1787,18 @@
     "required_skill": "combat",
     "required_level": 28,
     "region": "Azure Basin",
-    "use": "Boss material cache; jewellery and enhancement",
+    "use": "Combat material drop; bosses yield more for jewellery and enhancement",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
-      "type": "boss_cache",
-      "boss_id": "boss_09",
-      "quantity": 1
+      "type": "combat_loot",
+      "tier": 9,
+      "ranks": [
+        "normal",
+        "elite",
+        "boss"
+      ],
+      "boss_bonus_quantity": 2
     }
   },
   {
@@ -2236,13 +1809,18 @@
     "required_skill": "combat",
     "required_level": 28,
     "region": "Azure Basin",
-    "use": "Boss material cache; leather production",
+    "use": "Combat material drop; bosses yield more for equipment crafting",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
-      "type": "boss_cache",
-      "boss_id": "boss_09",
-      "quantity": 1
+      "type": "combat_loot",
+      "tier": 9,
+      "ranks": [
+        "normal",
+        "elite",
+        "boss"
+      ],
+      "boss_bonus_quantity": 2
     }
   },
   {
@@ -2253,7 +1831,7 @@
     "required_skill": "herbalism",
     "required_level": 28,
     "region": "Azure Basin",
-    "use": "Gather at a fibre patch; cloth production",
+    "use": "Gather at a fibre patch; direct equipment crafting material",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -2270,47 +1848,15 @@
     "name": "Chromite Bar",
     "family": "bar",
     "tier": 9,
-    "required_skill": "crafting",
+    "required_skill": "smelting",
     "required_level": 28,
     "region": "Azure Basin",
-    "use": "Instant refining; no crafting XP",
+    "use": "Instant smelting from same-tier ore; grants Smelting XP",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
       "type": "recipe",
       "recipe_id": "recipe_bar_09"
-    }
-  },
-  {
-    "id": "leather_09",
-    "name": "Lake Drake Leather",
-    "family": "leather",
-    "tier": 9,
-    "required_skill": "crafting",
-    "required_level": 28,
-    "region": "Azure Basin",
-    "use": "Instant tanning; no crafting XP",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_leather_09"
-    }
-  },
-  {
-    "id": "cloth_09",
-    "name": "Blue Linen Cloth",
-    "family": "cloth",
-    "tier": 9,
-    "required_skill": "crafting",
-    "required_level": 28,
-    "region": "Azure Basin",
-    "use": "Instant weaving; no crafting XP",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_cloth_09"
     }
   },
   {
@@ -2358,38 +1904,6 @@
     }
   },
   {
-    "id": "craft_practice_09",
-    "name": "Chromite Practice Assembly",
-    "family": "craft_practice",
-    "tier": 9,
-    "required_skill": "crafting",
-    "required_level": 28,
-    "region": "Azure Basin",
-    "use": "Instant preparation; consumed by idle crafting training",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_craft_practice_09"
-    }
-  },
-  {
-    "id": "enhance_practice_09",
-    "name": "Bluecap Practice Matrix",
-    "family": "enhance_practice",
-    "tier": 9,
-    "required_skill": "enhancing",
-    "required_level": 28,
-    "region": "Azure Basin",
-    "use": "Instant preparation; consumed by idle enhancing training",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_enhance_practice_09"
-    }
-  },
-  {
     "id": "ore_10",
     "name": "Titanium Ore",
     "family": "ore",
@@ -2397,7 +1911,7 @@
     "required_skill": "mining",
     "required_level": 32,
     "region": "Azure Basin",
-    "use": "Gather at a mineral seam; bars and practice materials",
+    "use": "Gather at a mineral seam; smelt into matching bars",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -2421,7 +1935,7 @@
     "required_skill": "woodcutting",
     "required_level": 32,
     "region": "Azure Basin",
-    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "use": "Gather at a tree stand; direct material for weapons, bows and staves",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -2485,13 +1999,18 @@
     "required_skill": "combat",
     "required_level": 32,
     "region": "Azure Basin",
-    "use": "Boss material cache; jewellery and enhancement",
+    "use": "Combat material drop; bosses yield more for jewellery and enhancement",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
-      "type": "boss_cache",
-      "boss_id": "boss_10",
-      "quantity": 1
+      "type": "combat_loot",
+      "tier": 10,
+      "ranks": [
+        "normal",
+        "elite",
+        "boss"
+      ],
+      "boss_bonus_quantity": 2
     }
   },
   {
@@ -2502,13 +2021,18 @@
     "required_skill": "combat",
     "required_level": 32,
     "region": "Azure Basin",
-    "use": "Boss material cache; leather production",
+    "use": "Combat material drop; bosses yield more for equipment crafting",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
-      "type": "boss_cache",
-      "boss_id": "boss_10",
-      "quantity": 1
+      "type": "combat_loot",
+      "tier": 10,
+      "ranks": [
+        "normal",
+        "elite",
+        "boss"
+      ],
+      "boss_bonus_quantity": 2
     }
   },
   {
@@ -2519,7 +2043,7 @@
     "required_skill": "herbalism",
     "required_level": 32,
     "region": "Azure Basin",
-    "use": "Gather at a fibre patch; cloth production",
+    "use": "Gather at a fibre patch; direct equipment crafting material",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -2536,47 +2060,15 @@
     "name": "Titanium Bar",
     "family": "bar",
     "tier": 10,
-    "required_skill": "crafting",
+    "required_skill": "smelting",
     "required_level": 32,
     "region": "Azure Basin",
-    "use": "Instant refining; no crafting XP",
+    "use": "Instant smelting from same-tier ore; grants Smelting XP",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
       "type": "recipe",
       "recipe_id": "recipe_bar_10"
-    }
-  },
-  {
-    "id": "leather_10",
-    "name": "Ironhide Bison Leather",
-    "family": "leather",
-    "tier": 10,
-    "required_skill": "crafting",
-    "required_level": 32,
-    "region": "Azure Basin",
-    "use": "Instant tanning; no crafting XP",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_leather_10"
-    }
-  },
-  {
-    "id": "cloth_10",
-    "name": "Ironvine Cloth",
-    "family": "cloth",
-    "tier": 10,
-    "required_skill": "crafting",
-    "required_level": 32,
-    "region": "Azure Basin",
-    "use": "Instant weaving; no crafting XP",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_cloth_10"
     }
   },
   {
@@ -2624,38 +2116,6 @@
     }
   },
   {
-    "id": "craft_practice_10",
-    "name": "Titanium Practice Assembly",
-    "family": "craft_practice",
-    "tier": 10,
-    "required_skill": "crafting",
-    "required_level": 32,
-    "region": "Azure Basin",
-    "use": "Instant preparation; consumed by idle crafting training",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_craft_practice_10"
-    }
-  },
-  {
-    "id": "enhance_practice_10",
-    "name": "Silvernettle Practice Matrix",
-    "family": "enhance_practice",
-    "tier": 10,
-    "required_skill": "enhancing",
-    "required_level": 32,
-    "region": "Azure Basin",
-    "use": "Instant preparation; consumed by idle enhancing training",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_enhance_practice_10"
-    }
-  },
-  {
     "id": "ore_11",
     "name": "Mithril Ore",
     "family": "ore",
@@ -2663,7 +2123,7 @@
     "required_skill": "mining",
     "required_level": 37,
     "region": "Amberfen",
-    "use": "Gather at a mineral seam; bars and practice materials",
+    "use": "Gather at a mineral seam; smelt into matching bars",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -2687,7 +2147,7 @@
     "required_skill": "woodcutting",
     "required_level": 37,
     "region": "Amberfen",
-    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "use": "Gather at a tree stand; direct material for weapons, bows and staves",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -2751,13 +2211,18 @@
     "required_skill": "combat",
     "required_level": 37,
     "region": "Amberfen",
-    "use": "Boss material cache; jewellery and enhancement",
+    "use": "Combat material drop; bosses yield more for jewellery and enhancement",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
-      "type": "boss_cache",
-      "boss_id": "boss_11",
-      "quantity": 1
+      "type": "combat_loot",
+      "tier": 11,
+      "ranks": [
+        "normal",
+        "elite",
+        "boss"
+      ],
+      "boss_bonus_quantity": 2
     }
   },
   {
@@ -2768,13 +2233,18 @@
     "required_skill": "combat",
     "required_level": 37,
     "region": "Amberfen",
-    "use": "Boss material cache; leather production",
+    "use": "Combat material drop; bosses yield more for equipment crafting",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
-      "type": "boss_cache",
-      "boss_id": "boss_11",
-      "quantity": 1
+      "type": "combat_loot",
+      "tier": 11,
+      "ranks": [
+        "normal",
+        "elite",
+        "boss"
+      ],
+      "boss_bonus_quantity": 2
     }
   },
   {
@@ -2785,7 +2255,7 @@
     "required_skill": "herbalism",
     "required_level": 37,
     "region": "Amberfen",
-    "use": "Gather at a fibre patch; cloth production",
+    "use": "Gather at a fibre patch; direct equipment crafting material",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -2802,47 +2272,15 @@
     "name": "Mithril Bar",
     "family": "bar",
     "tier": 11,
-    "required_skill": "crafting",
+    "required_skill": "smelting",
     "required_level": 37,
     "region": "Amberfen",
-    "use": "Instant refining; no crafting XP",
+    "use": "Instant smelting from same-tier ore; grants Smelting XP",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
       "type": "recipe",
       "recipe_id": "recipe_bar_11"
-    }
-  },
-  {
-    "id": "leather_11",
-    "name": "Amber Manticore Leather",
-    "family": "leather",
-    "tier": 11,
-    "required_skill": "crafting",
-    "required_level": 37,
-    "region": "Amberfen",
-    "use": "Instant tanning; no crafting XP",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_leather_11"
-    }
-  },
-  {
-    "id": "cloth_11",
-    "name": "Amber Silk Cloth",
-    "family": "cloth",
-    "tier": 11,
-    "required_skill": "crafting",
-    "required_level": 37,
-    "region": "Amberfen",
-    "use": "Instant weaving; no crafting XP",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_cloth_11"
     }
   },
   {
@@ -2890,38 +2328,6 @@
     }
   },
   {
-    "id": "craft_practice_11",
-    "name": "Mithril Practice Assembly",
-    "family": "craft_practice",
-    "tier": 11,
-    "required_skill": "crafting",
-    "required_level": 37,
-    "region": "Amberfen",
-    "use": "Instant preparation; consumed by idle crafting training",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_craft_practice_11"
-    }
-  },
-  {
-    "id": "enhance_practice_11",
-    "name": "Amberlotus Practice Matrix",
-    "family": "enhance_practice",
-    "tier": 11,
-    "required_skill": "enhancing",
-    "required_level": 37,
-    "region": "Amberfen",
-    "use": "Instant preparation; consumed by idle enhancing training",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_enhance_practice_11"
-    }
-  },
-  {
     "id": "ore_12",
     "name": "Adamant Ore",
     "family": "ore",
@@ -2929,7 +2335,7 @@
     "required_skill": "mining",
     "required_level": 42,
     "region": "Amberfen",
-    "use": "Gather at a mineral seam; bars and practice materials",
+    "use": "Gather at a mineral seam; smelt into matching bars",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -2953,7 +2359,7 @@
     "required_skill": "woodcutting",
     "required_level": 42,
     "region": "Amberfen",
-    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "use": "Gather at a tree stand; direct material for weapons, bows and staves",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -3017,13 +2423,18 @@
     "required_skill": "combat",
     "required_level": 42,
     "region": "Amberfen",
-    "use": "Boss material cache; jewellery and enhancement",
+    "use": "Combat material drop; bosses yield more for jewellery and enhancement",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
-      "type": "boss_cache",
-      "boss_id": "boss_12",
-      "quantity": 1
+      "type": "combat_loot",
+      "tier": 12,
+      "ranks": [
+        "normal",
+        "elite",
+        "boss"
+      ],
+      "boss_bonus_quantity": 2
     }
   },
   {
@@ -3034,13 +2445,18 @@
     "required_skill": "combat",
     "required_level": 42,
     "region": "Amberfen",
-    "use": "Boss material cache; leather production",
+    "use": "Combat material drop; bosses yield more for equipment crafting",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
-      "type": "boss_cache",
-      "boss_id": "boss_12",
-      "quantity": 1
+      "type": "combat_loot",
+      "tier": 12,
+      "ranks": [
+        "normal",
+        "elite",
+        "boss"
+      ],
+      "boss_bonus_quantity": 2
     }
   },
   {
@@ -3051,7 +2467,7 @@
     "required_skill": "herbalism",
     "required_level": 42,
     "region": "Amberfen",
-    "use": "Gather at a fibre patch; cloth production",
+    "use": "Gather at a fibre patch; direct equipment crafting material",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -3068,47 +2484,15 @@
     "name": "Adamant Bar",
     "family": "bar",
     "tier": 12,
-    "required_skill": "crafting",
+    "required_skill": "smelting",
     "required_level": 42,
     "region": "Amberfen",
-    "use": "Instant refining; no crafting XP",
+    "use": "Instant smelting from same-tier ore; grants Smelting XP",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
       "type": "recipe",
       "recipe_id": "recipe_bar_12"
-    }
-  },
-  {
-    "id": "leather_12",
-    "name": "Hex Panther Leather",
-    "family": "leather",
-    "tier": 12,
-    "required_skill": "crafting",
-    "required_level": 42,
-    "region": "Amberfen",
-    "use": "Instant tanning; no crafting XP",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_leather_12"
-    }
-  },
-  {
-    "id": "cloth_12",
-    "name": "Witch Thread Cloth",
-    "family": "cloth",
-    "tier": 12,
-    "required_skill": "crafting",
-    "required_level": 42,
-    "region": "Amberfen",
-    "use": "Instant weaving; no crafting XP",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_cloth_12"
     }
   },
   {
@@ -3156,38 +2540,6 @@
     }
   },
   {
-    "id": "craft_practice_12",
-    "name": "Adamant Practice Assembly",
-    "family": "craft_practice",
-    "tier": 12,
-    "required_skill": "crafting",
-    "required_level": 42,
-    "region": "Amberfen",
-    "use": "Instant preparation; consumed by idle crafting training",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_craft_practice_12"
-    }
-  },
-  {
-    "id": "enhance_practice_12",
-    "name": "Witchbloom Practice Matrix",
-    "family": "enhance_practice",
-    "tier": 12,
-    "required_skill": "enhancing",
-    "required_level": 42,
-    "region": "Amberfen",
-    "use": "Instant preparation; consumed by idle enhancing training",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_enhance_practice_12"
-    }
-  },
-  {
     "id": "ore_13",
     "name": "Mooniron Ore",
     "family": "ore",
@@ -3195,7 +2547,7 @@
     "required_skill": "mining",
     "required_level": 47,
     "region": "Moonlit Coast",
-    "use": "Gather at a mineral seam; bars and practice materials",
+    "use": "Gather at a mineral seam; smelt into matching bars",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -3219,7 +2571,7 @@
     "required_skill": "woodcutting",
     "required_level": 47,
     "region": "Moonlit Coast",
-    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "use": "Gather at a tree stand; direct material for weapons, bows and staves",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -3283,13 +2635,18 @@
     "required_skill": "combat",
     "required_level": 47,
     "region": "Moonlit Coast",
-    "use": "Boss material cache; jewellery and enhancement",
+    "use": "Combat material drop; bosses yield more for jewellery and enhancement",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
-      "type": "boss_cache",
-      "boss_id": "boss_13",
-      "quantity": 1
+      "type": "combat_loot",
+      "tier": 13,
+      "ranks": [
+        "normal",
+        "elite",
+        "boss"
+      ],
+      "boss_bonus_quantity": 2
     }
   },
   {
@@ -3300,13 +2657,18 @@
     "required_skill": "combat",
     "required_level": 47,
     "region": "Moonlit Coast",
-    "use": "Boss material cache; leather production",
+    "use": "Combat material drop; bosses yield more for equipment crafting",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
-      "type": "boss_cache",
-      "boss_id": "boss_13",
-      "quantity": 1
+      "type": "combat_loot",
+      "tier": 13,
+      "ranks": [
+        "normal",
+        "elite",
+        "boss"
+      ],
+      "boss_bonus_quantity": 2
     }
   },
   {
@@ -3317,7 +2679,7 @@
     "required_skill": "herbalism",
     "required_level": 47,
     "region": "Moonlit Coast",
-    "use": "Gather at a fibre patch; cloth production",
+    "use": "Gather at a fibre patch; direct equipment crafting material",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -3334,47 +2696,15 @@
     "name": "Mooniron Bar",
     "family": "bar",
     "tier": 13,
-    "required_skill": "crafting",
+    "required_skill": "smelting",
     "required_level": 47,
     "region": "Moonlit Coast",
-    "use": "Instant refining; no crafting XP",
+    "use": "Instant smelting from same-tier ore; grants Smelting XP",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
       "type": "recipe",
       "recipe_id": "recipe_bar_13"
-    }
-  },
-  {
-    "id": "leather_13",
-    "name": "Moon Lynx Leather",
-    "family": "leather",
-    "tier": 13,
-    "required_skill": "crafting",
-    "required_level": 47,
-    "region": "Moonlit Coast",
-    "use": "Instant tanning; no crafting XP",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_leather_13"
-    }
-  },
-  {
-    "id": "cloth_13",
-    "name": "Moon Linen Cloth",
-    "family": "cloth",
-    "tier": 13,
-    "required_skill": "crafting",
-    "required_level": 47,
-    "region": "Moonlit Coast",
-    "use": "Instant weaving; no crafting XP",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_cloth_13"
     }
   },
   {
@@ -3422,38 +2752,6 @@
     }
   },
   {
-    "id": "craft_practice_13",
-    "name": "Mooniron Practice Assembly",
-    "family": "craft_practice",
-    "tier": 13,
-    "required_skill": "crafting",
-    "required_level": 47,
-    "region": "Moonlit Coast",
-    "use": "Instant preparation; consumed by idle crafting training",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_craft_practice_13"
-    }
-  },
-  {
-    "id": "enhance_practice_13",
-    "name": "Moonpetal Practice Matrix",
-    "family": "enhance_practice",
-    "tier": 13,
-    "required_skill": "enhancing",
-    "required_level": 47,
-    "region": "Moonlit Coast",
-    "use": "Instant preparation; consumed by idle enhancing training",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_enhance_practice_13"
-    }
-  },
-  {
     "id": "ore_14",
     "name": "Sunsteel Ore",
     "family": "ore",
@@ -3461,7 +2759,7 @@
     "required_skill": "mining",
     "required_level": 52,
     "region": "Moonlit Coast",
-    "use": "Gather at a mineral seam; bars and practice materials",
+    "use": "Gather at a mineral seam; smelt into matching bars",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -3485,7 +2783,7 @@
     "required_skill": "woodcutting",
     "required_level": 52,
     "region": "Moonlit Coast",
-    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "use": "Gather at a tree stand; direct material for weapons, bows and staves",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -3549,13 +2847,18 @@
     "required_skill": "combat",
     "required_level": 52,
     "region": "Moonlit Coast",
-    "use": "Boss material cache; jewellery and enhancement",
+    "use": "Combat material drop; bosses yield more for jewellery and enhancement",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
-      "type": "boss_cache",
-      "boss_id": "boss_14",
-      "quantity": 1
+      "type": "combat_loot",
+      "tier": 14,
+      "ranks": [
+        "normal",
+        "elite",
+        "boss"
+      ],
+      "boss_bonus_quantity": 2
     }
   },
   {
@@ -3566,13 +2869,18 @@
     "required_skill": "combat",
     "required_level": 52,
     "region": "Moonlit Coast",
-    "use": "Boss material cache; leather production",
+    "use": "Combat material drop; bosses yield more for equipment crafting",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
-      "type": "boss_cache",
-      "boss_id": "boss_14",
-      "quantity": 1
+      "type": "combat_loot",
+      "tier": 14,
+      "ranks": [
+        "normal",
+        "elite",
+        "boss"
+      ],
+      "boss_bonus_quantity": 2
     }
   },
   {
@@ -3583,7 +2891,7 @@
     "required_skill": "herbalism",
     "required_level": 52,
     "region": "Moonlit Coast",
-    "use": "Gather at a fibre patch; cloth production",
+    "use": "Gather at a fibre patch; direct equipment crafting material",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -3600,47 +2908,15 @@
     "name": "Sunsteel Bar",
     "family": "bar",
     "tier": 14,
-    "required_skill": "crafting",
+    "required_skill": "smelting",
     "required_level": 52,
     "region": "Moonlit Coast",
-    "use": "Instant refining; no crafting XP",
+    "use": "Instant smelting from same-tier ore; grants Smelting XP",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
       "type": "recipe",
       "recipe_id": "recipe_bar_14"
-    }
-  },
-  {
-    "id": "leather_14",
-    "name": "Sun Lion Leather",
-    "family": "leather",
-    "tier": 14,
-    "required_skill": "crafting",
-    "required_level": 52,
-    "region": "Moonlit Coast",
-    "use": "Instant tanning; no crafting XP",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_leather_14"
-    }
-  },
-  {
-    "id": "cloth_14",
-    "name": "Sun Cotton Cloth",
-    "family": "cloth",
-    "tier": 14,
-    "required_skill": "crafting",
-    "required_level": 52,
-    "region": "Moonlit Coast",
-    "use": "Instant weaving; no crafting XP",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_cloth_14"
     }
   },
   {
@@ -3688,38 +2964,6 @@
     }
   },
   {
-    "id": "craft_practice_14",
-    "name": "Sunsteel Practice Assembly",
-    "family": "craft_practice",
-    "tier": 14,
-    "required_skill": "crafting",
-    "required_level": 52,
-    "region": "Moonlit Coast",
-    "use": "Instant preparation; consumed by idle crafting training",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_craft_practice_14"
-    }
-  },
-  {
-    "id": "enhance_practice_14",
-    "name": "Sunorchid Practice Matrix",
-    "family": "enhance_practice",
-    "tier": 14,
-    "required_skill": "enhancing",
-    "required_level": 52,
-    "region": "Moonlit Coast",
-    "use": "Instant preparation; consumed by idle enhancing training",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_enhance_practice_14"
-    }
-  },
-  {
     "id": "ore_15",
     "name": "Voidiron Ore",
     "family": "ore",
@@ -3727,7 +2971,7 @@
     "required_skill": "mining",
     "required_level": 58,
     "region": "Hollow Between",
-    "use": "Gather at a mineral seam; bars and practice materials",
+    "use": "Gather at a mineral seam; smelt into matching bars",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -3751,7 +2995,7 @@
     "required_skill": "woodcutting",
     "required_level": 58,
     "region": "Hollow Between",
-    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "use": "Gather at a tree stand; direct material for weapons, bows and staves",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -3815,13 +3059,18 @@
     "required_skill": "combat",
     "required_level": 58,
     "region": "Hollow Between",
-    "use": "Boss material cache; jewellery and enhancement",
+    "use": "Combat material drop; bosses yield more for jewellery and enhancement",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
-      "type": "boss_cache",
-      "boss_id": "boss_15",
-      "quantity": 1
+      "type": "combat_loot",
+      "tier": 15,
+      "ranks": [
+        "normal",
+        "elite",
+        "boss"
+      ],
+      "boss_bonus_quantity": 2
     }
   },
   {
@@ -3832,13 +3081,18 @@
     "required_skill": "combat",
     "required_level": 58,
     "region": "Hollow Between",
-    "use": "Boss material cache; leather production",
+    "use": "Combat material drop; bosses yield more for equipment crafting",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
-      "type": "boss_cache",
-      "boss_id": "boss_15",
-      "quantity": 1
+      "type": "combat_loot",
+      "tier": 15,
+      "ranks": [
+        "normal",
+        "elite",
+        "boss"
+      ],
+      "boss_bonus_quantity": 2
     }
   },
   {
@@ -3849,7 +3103,7 @@
     "required_skill": "herbalism",
     "required_level": 58,
     "region": "Hollow Between",
-    "use": "Gather at a fibre patch; cloth production",
+    "use": "Gather at a fibre patch; direct equipment crafting material",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -3866,47 +3120,15 @@
     "name": "Voidiron Bar",
     "family": "bar",
     "tier": 15,
-    "required_skill": "crafting",
+    "required_skill": "smelting",
     "required_level": 58,
     "region": "Hollow Between",
-    "use": "Instant refining; no crafting XP",
+    "use": "Instant smelting from same-tier ore; grants Smelting XP",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
       "type": "recipe",
       "recipe_id": "recipe_bar_15"
-    }
-  },
-  {
-    "id": "leather_15",
-    "name": "Void Stalker Leather",
-    "family": "leather",
-    "tier": 15,
-    "required_skill": "crafting",
-    "required_level": 58,
-    "region": "Hollow Between",
-    "use": "Instant tanning; no crafting XP",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_leather_15"
-    }
-  },
-  {
-    "id": "cloth_15",
-    "name": "Void Fibre Cloth",
-    "family": "cloth",
-    "tier": 15,
-    "required_skill": "crafting",
-    "required_level": 58,
-    "region": "Hollow Between",
-    "use": "Instant weaving; no crafting XP",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_cloth_15"
     }
   },
   {
@@ -3954,38 +3176,6 @@
     }
   },
   {
-    "id": "craft_practice_15",
-    "name": "Voidiron Practice Assembly",
-    "family": "craft_practice",
-    "tier": 15,
-    "required_skill": "crafting",
-    "required_level": 58,
-    "region": "Hollow Between",
-    "use": "Instant preparation; consumed by idle crafting training",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_craft_practice_15"
-    }
-  },
-  {
-    "id": "enhance_practice_15",
-    "name": "Voidmoss Practice Matrix",
-    "family": "enhance_practice",
-    "tier": 15,
-    "required_skill": "enhancing",
-    "required_level": 58,
-    "region": "Hollow Between",
-    "use": "Instant preparation; consumed by idle enhancing training",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_enhance_practice_15"
-    }
-  },
-  {
     "id": "ore_16",
     "name": "Astralite Ore",
     "family": "ore",
@@ -3993,7 +3183,7 @@
     "required_skill": "mining",
     "required_level": 64,
     "region": "Hollow Between",
-    "use": "Gather at a mineral seam; bars and practice materials",
+    "use": "Gather at a mineral seam; smelt into matching bars",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -4017,7 +3207,7 @@
     "required_skill": "woodcutting",
     "required_level": 64,
     "region": "Hollow Between",
-    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "use": "Gather at a tree stand; direct material for weapons, bows and staves",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -4081,13 +3271,18 @@
     "required_skill": "combat",
     "required_level": 64,
     "region": "Hollow Between",
-    "use": "Boss material cache; jewellery and enhancement",
+    "use": "Combat material drop; bosses yield more for jewellery and enhancement",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
-      "type": "boss_cache",
-      "boss_id": "boss_16",
-      "quantity": 1
+      "type": "combat_loot",
+      "tier": 16,
+      "ranks": [
+        "normal",
+        "elite",
+        "boss"
+      ],
+      "boss_bonus_quantity": 2
     }
   },
   {
@@ -4098,13 +3293,18 @@
     "required_skill": "combat",
     "required_level": 64,
     "region": "Hollow Between",
-    "use": "Boss material cache; leather production",
+    "use": "Combat material drop; bosses yield more for equipment crafting",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
-      "type": "boss_cache",
-      "boss_id": "boss_16",
-      "quantity": 1
+      "type": "combat_loot",
+      "tier": 16,
+      "ranks": [
+        "normal",
+        "elite",
+        "boss"
+      ],
+      "boss_bonus_quantity": 2
     }
   },
   {
@@ -4115,7 +3315,7 @@
     "required_skill": "herbalism",
     "required_level": 64,
     "region": "Hollow Between",
-    "use": "Gather at a fibre patch; cloth production",
+    "use": "Gather at a fibre patch; direct equipment crafting material",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -4132,47 +3332,15 @@
     "name": "Astralite Bar",
     "family": "bar",
     "tier": 16,
-    "required_skill": "crafting",
+    "required_skill": "smelting",
     "required_level": 64,
     "region": "Hollow Between",
-    "use": "Instant refining; no crafting XP",
+    "use": "Instant smelting from same-tier ore; grants Smelting XP",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
       "type": "recipe",
       "recipe_id": "recipe_bar_16"
-    }
-  },
-  {
-    "id": "leather_16",
-    "name": "Star Wyrm Leather",
-    "family": "leather",
-    "tier": 16,
-    "required_skill": "crafting",
-    "required_level": 64,
-    "region": "Hollow Between",
-    "use": "Instant tanning; no crafting XP",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_leather_16"
-    }
-  },
-  {
-    "id": "cloth_16",
-    "name": "Star Silk Cloth",
-    "family": "cloth",
-    "tier": 16,
-    "required_skill": "crafting",
-    "required_level": 64,
-    "region": "Hollow Between",
-    "use": "Instant weaving; no crafting XP",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_cloth_16"
     }
   },
   {
@@ -4220,38 +3388,6 @@
     }
   },
   {
-    "id": "craft_practice_16",
-    "name": "Astralite Practice Assembly",
-    "family": "craft_practice",
-    "tier": 16,
-    "required_skill": "crafting",
-    "required_level": 64,
-    "region": "Hollow Between",
-    "use": "Instant preparation; consumed by idle crafting training",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_craft_practice_16"
-    }
-  },
-  {
-    "id": "enhance_practice_16",
-    "name": "Starflower Practice Matrix",
-    "family": "enhance_practice",
-    "tier": 16,
-    "required_skill": "enhancing",
-    "required_level": 64,
-    "region": "Hollow Between",
-    "use": "Instant preparation; consumed by idle enhancing training",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_enhance_practice_16"
-    }
-  },
-  {
     "id": "ore_17",
     "name": "Dragonite Ore",
     "family": "ore",
@@ -4259,7 +3395,7 @@
     "required_skill": "mining",
     "required_level": 71,
     "region": "Dragonspire",
-    "use": "Gather at a mineral seam; bars and practice materials",
+    "use": "Gather at a mineral seam; smelt into matching bars",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -4283,7 +3419,7 @@
     "required_skill": "woodcutting",
     "required_level": 71,
     "region": "Dragonspire",
-    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "use": "Gather at a tree stand; direct material for weapons, bows and staves",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -4347,13 +3483,18 @@
     "required_skill": "combat",
     "required_level": 71,
     "region": "Dragonspire",
-    "use": "Boss material cache; jewellery and enhancement",
+    "use": "Combat material drop; bosses yield more for jewellery and enhancement",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
-      "type": "boss_cache",
-      "boss_id": "boss_17",
-      "quantity": 1
+      "type": "combat_loot",
+      "tier": 17,
+      "ranks": [
+        "normal",
+        "elite",
+        "boss"
+      ],
+      "boss_bonus_quantity": 2
     }
   },
   {
@@ -4364,13 +3505,18 @@
     "required_skill": "combat",
     "required_level": 71,
     "region": "Dragonspire",
-    "use": "Boss material cache; leather production",
+    "use": "Combat material drop; bosses yield more for equipment crafting",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
-      "type": "boss_cache",
-      "boss_id": "boss_17",
-      "quantity": 1
+      "type": "combat_loot",
+      "tier": 17,
+      "ranks": [
+        "normal",
+        "elite",
+        "boss"
+      ],
+      "boss_bonus_quantity": 2
     }
   },
   {
@@ -4381,7 +3527,7 @@
     "required_skill": "herbalism",
     "required_level": 71,
     "region": "Dragonspire",
-    "use": "Gather at a fibre patch; cloth production",
+    "use": "Gather at a fibre patch; direct equipment crafting material",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -4398,47 +3544,15 @@
     "name": "Dragonite Bar",
     "family": "bar",
     "tier": 17,
-    "required_skill": "crafting",
+    "required_skill": "smelting",
     "required_level": 71,
     "region": "Dragonspire",
-    "use": "Instant refining; no crafting XP",
+    "use": "Instant smelting from same-tier ore; grants Smelting XP",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
       "type": "recipe",
       "recipe_id": "recipe_bar_17"
-    }
-  },
-  {
-    "id": "leather_17",
-    "name": "Ancient Dragon Leather",
-    "family": "leather",
-    "tier": 17,
-    "required_skill": "crafting",
-    "required_level": 71,
-    "region": "Dragonspire",
-    "use": "Instant tanning; no crafting XP",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_leather_17"
-    }
-  },
-  {
-    "id": "cloth_17",
-    "name": "Dragon Floss Cloth",
-    "family": "cloth",
-    "tier": 17,
-    "required_skill": "crafting",
-    "required_level": 71,
-    "region": "Dragonspire",
-    "use": "Instant weaving; no crafting XP",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_cloth_17"
     }
   },
   {
@@ -4486,38 +3600,6 @@
     }
   },
   {
-    "id": "craft_practice_17",
-    "name": "Dragonite Practice Assembly",
-    "family": "craft_practice",
-    "tier": 17,
-    "required_skill": "crafting",
-    "required_level": 71,
-    "region": "Dragonspire",
-    "use": "Instant preparation; consumed by idle crafting training",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_craft_practice_17"
-    }
-  },
-  {
-    "id": "enhance_practice_17",
-    "name": "Dragonbasil Practice Matrix",
-    "family": "enhance_practice",
-    "tier": 17,
-    "required_skill": "enhancing",
-    "required_level": 71,
-    "region": "Dragonspire",
-    "use": "Instant preparation; consumed by idle enhancing training",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_enhance_practice_17"
-    }
-  },
-  {
     "id": "ore_18",
     "name": "Godglass Ore",
     "family": "ore",
@@ -4525,7 +3607,7 @@
     "required_skill": "mining",
     "required_level": 78,
     "region": "Dragonspire",
-    "use": "Gather at a mineral seam; bars and practice materials",
+    "use": "Gather at a mineral seam; smelt into matching bars",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -4549,7 +3631,7 @@
     "required_skill": "woodcutting",
     "required_level": 78,
     "region": "Dragonspire",
-    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "use": "Gather at a tree stand; direct material for weapons, bows and staves",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -4613,13 +3695,18 @@
     "required_skill": "combat",
     "required_level": 78,
     "region": "Dragonspire",
-    "use": "Boss material cache; jewellery and enhancement",
+    "use": "Combat material drop; bosses yield more for jewellery and enhancement",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
-      "type": "boss_cache",
-      "boss_id": "boss_18",
-      "quantity": 1
+      "type": "combat_loot",
+      "tier": 18,
+      "ranks": [
+        "normal",
+        "elite",
+        "boss"
+      ],
+      "boss_bonus_quantity": 2
     }
   },
   {
@@ -4630,13 +3717,18 @@
     "required_skill": "combat",
     "required_level": 78,
     "region": "Dragonspire",
-    "use": "Boss material cache; leather production",
+    "use": "Combat material drop; bosses yield more for equipment crafting",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
-      "type": "boss_cache",
-      "boss_id": "boss_18",
-      "quantity": 1
+      "type": "combat_loot",
+      "tier": 18,
+      "ranks": [
+        "normal",
+        "elite",
+        "boss"
+      ],
+      "boss_bonus_quantity": 2
     }
   },
   {
@@ -4647,7 +3739,7 @@
     "required_skill": "herbalism",
     "required_level": 78,
     "region": "Dragonspire",
-    "use": "Gather at a fibre patch; cloth production",
+    "use": "Gather at a fibre patch; direct equipment crafting material",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -4664,47 +3756,15 @@
     "name": "Godglass Bar",
     "family": "bar",
     "tier": 18,
-    "required_skill": "crafting",
+    "required_skill": "smelting",
     "required_level": 78,
     "region": "Dragonspire",
-    "use": "Instant refining; no crafting XP",
+    "use": "Instant smelting from same-tier ore; grants Smelting XP",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
       "type": "recipe",
       "recipe_id": "recipe_bar_18"
-    }
-  },
-  {
-    "id": "leather_18",
-    "name": "Temple Chimera Leather",
-    "family": "leather",
-    "tier": 18,
-    "required_skill": "crafting",
-    "required_level": 78,
-    "region": "Dragonspire",
-    "use": "Instant tanning; no crafting XP",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_leather_18"
-    }
-  },
-  {
-    "id": "cloth_18",
-    "name": "Sacred Linen Cloth",
-    "family": "cloth",
-    "tier": 18,
-    "required_skill": "crafting",
-    "required_level": 78,
-    "region": "Dragonspire",
-    "use": "Instant weaving; no crafting XP",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_cloth_18"
     }
   },
   {
@@ -4752,38 +3812,6 @@
     }
   },
   {
-    "id": "craft_practice_18",
-    "name": "Godglass Practice Assembly",
-    "family": "craft_practice",
-    "tier": 18,
-    "required_skill": "crafting",
-    "required_level": 78,
-    "region": "Dragonspire",
-    "use": "Instant preparation; consumed by idle crafting training",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_craft_practice_18"
-    }
-  },
-  {
-    "id": "enhance_practice_18",
-    "name": "Godtear Practice Matrix",
-    "family": "enhance_practice",
-    "tier": 18,
-    "required_skill": "enhancing",
-    "required_level": 78,
-    "region": "Dragonspire",
-    "use": "Instant preparation; consumed by idle enhancing training",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_enhance_practice_18"
-    }
-  },
-  {
     "id": "ore_19",
     "name": "Aetherium Ore",
     "family": "ore",
@@ -4791,7 +3819,7 @@
     "required_skill": "mining",
     "required_level": 86,
     "region": "Worldroot Crown",
-    "use": "Gather at a mineral seam; bars and practice materials",
+    "use": "Gather at a mineral seam; smelt into matching bars",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -4814,7 +3842,7 @@
     "required_skill": "woodcutting",
     "required_level": 86,
     "region": "Worldroot Crown",
-    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "use": "Gather at a tree stand; direct material for weapons, bows and staves",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -4878,13 +3906,18 @@
     "required_skill": "combat",
     "required_level": 86,
     "region": "Worldroot Crown",
-    "use": "Boss material cache; jewellery and enhancement",
+    "use": "Combat material drop; bosses yield more for jewellery and enhancement",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
-      "type": "boss_cache",
-      "boss_id": "boss_19",
-      "quantity": 1
+      "type": "combat_loot",
+      "tier": 19,
+      "ranks": [
+        "normal",
+        "elite",
+        "boss"
+      ],
+      "boss_bonus_quantity": 2
     }
   },
   {
@@ -4895,13 +3928,18 @@
     "required_skill": "combat",
     "required_level": 86,
     "region": "Worldroot Crown",
-    "use": "Boss material cache; leather production",
+    "use": "Combat material drop; bosses yield more for equipment crafting",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
-      "type": "boss_cache",
-      "boss_id": "boss_19",
-      "quantity": 1
+      "type": "combat_loot",
+      "tier": 19,
+      "ranks": [
+        "normal",
+        "elite",
+        "boss"
+      ],
+      "boss_bonus_quantity": 2
     }
   },
   {
@@ -4912,7 +3950,7 @@
     "required_skill": "herbalism",
     "required_level": 86,
     "region": "Worldroot Crown",
-    "use": "Gather at a fibre patch; cloth production",
+    "use": "Gather at a fibre patch; direct equipment crafting material",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -4929,47 +3967,15 @@
     "name": "Aetherium Bar",
     "family": "bar",
     "tier": 19,
-    "required_skill": "crafting",
+    "required_skill": "smelting",
     "required_level": 86,
     "region": "Worldroot Crown",
-    "use": "Instant refining; no crafting XP",
+    "use": "Instant smelting from same-tier ore; grants Smelting XP",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
       "type": "recipe",
       "recipe_id": "recipe_bar_19"
-    }
-  },
-  {
-    "id": "leather_19",
-    "name": "Aether Serpent Leather",
-    "family": "leather",
-    "tier": 19,
-    "required_skill": "crafting",
-    "required_level": 86,
-    "region": "Worldroot Crown",
-    "use": "Instant tanning; no crafting XP",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_leather_19"
-    }
-  },
-  {
-    "id": "cloth_19",
-    "name": "Aether Thread Cloth",
-    "family": "cloth",
-    "tier": 19,
-    "required_skill": "crafting",
-    "required_level": 86,
-    "region": "Worldroot Crown",
-    "use": "Instant weaving; no crafting XP",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_cloth_19"
     }
   },
   {
@@ -5017,38 +4023,6 @@
     }
   },
   {
-    "id": "craft_practice_19",
-    "name": "Aetherium Practice Assembly",
-    "family": "craft_practice",
-    "tier": 19,
-    "required_skill": "crafting",
-    "required_level": 86,
-    "region": "Worldroot Crown",
-    "use": "Instant preparation; consumed by idle crafting training",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_craft_practice_19"
-    }
-  },
-  {
-    "id": "enhance_practice_19",
-    "name": "Aetherlotus Practice Matrix",
-    "family": "enhance_practice",
-    "tier": 19,
-    "required_skill": "enhancing",
-    "required_level": 86,
-    "region": "Worldroot Crown",
-    "use": "Instant preparation; consumed by idle enhancing training",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_enhance_practice_19"
-    }
-  },
-  {
     "id": "ore_20",
     "name": "Worldheart Ore",
     "family": "ore",
@@ -5056,7 +4030,7 @@
     "required_skill": "mining",
     "required_level": 95,
     "region": "Worldroot Crown",
-    "use": "Gather at a mineral seam; bars and practice materials",
+    "use": "Gather at a mineral seam; smelt into matching bars",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -5080,7 +4054,7 @@
     "required_skill": "woodcutting",
     "required_level": 95,
     "region": "Worldroot Crown",
-    "use": "Gather at a tree stand; bows, staves, and practice materials",
+    "use": "Gather at a tree stand; direct material for weapons, bows and staves",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -5143,13 +4117,18 @@
     "required_skill": "combat",
     "required_level": 95,
     "region": "Worldroot Crown",
-    "use": "Boss material cache; jewellery and enhancement",
+    "use": "Combat material drop; bosses yield more for jewellery and enhancement",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
-      "type": "boss_cache",
-      "boss_id": "boss_20",
-      "quantity": 1
+      "type": "combat_loot",
+      "tier": 20,
+      "ranks": [
+        "normal",
+        "elite",
+        "boss"
+      ],
+      "boss_bonus_quantity": 2
     }
   },
   {
@@ -5160,13 +4139,18 @@
     "required_skill": "combat",
     "required_level": 95,
     "region": "Worldroot Crown",
-    "use": "Boss material cache; leather production",
+    "use": "Combat material drop; bosses yield more for equipment crafting",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
-      "type": "boss_cache",
-      "boss_id": "boss_20",
-      "quantity": 1
+      "type": "combat_loot",
+      "tier": 20,
+      "ranks": [
+        "normal",
+        "elite",
+        "boss"
+      ],
+      "boss_bonus_quantity": 2
     }
   },
   {
@@ -5177,7 +4161,7 @@
     "required_skill": "herbalism",
     "required_level": 95,
     "region": "Worldroot Crown",
-    "use": "Gather at a fibre patch; cloth production",
+    "use": "Gather at a fibre patch; direct equipment crafting material",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
@@ -5194,47 +4178,15 @@
     "name": "Worldheart Bar",
     "family": "bar",
     "tier": 20,
-    "required_skill": "crafting",
+    "required_skill": "smelting",
     "required_level": 95,
     "region": "Worldroot Crown",
-    "use": "Instant refining; no crafting XP",
+    "use": "Instant smelting from same-tier ore; grants Smelting XP",
     "trade_policy": "free",
     "status": "proposed",
     "source": {
       "type": "recipe",
       "recipe_id": "recipe_bar_20"
-    }
-  },
-  {
-    "id": "leather_20",
-    "name": "Worldroot Behemoth Leather",
-    "family": "leather",
-    "tier": 20,
-    "required_skill": "crafting",
-    "required_level": 95,
-    "region": "Worldroot Crown",
-    "use": "Instant tanning; no crafting XP",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_leather_20"
-    }
-  },
-  {
-    "id": "cloth_20",
-    "name": "Worldweave Cloth",
-    "family": "cloth",
-    "tier": 20,
-    "required_skill": "crafting",
-    "required_level": 95,
-    "region": "Worldroot Crown",
-    "use": "Instant weaving; no crafting XP",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_cloth_20"
     }
   },
   {
@@ -5279,38 +4231,6 @@
       "percent": 5.0,
       "duration_seconds": 1800,
       "stacking": "highest_only_per_effect"
-    }
-  },
-  {
-    "id": "craft_practice_20",
-    "name": "Worldheart Practice Assembly",
-    "family": "craft_practice",
-    "tier": 20,
-    "required_skill": "crafting",
-    "required_level": 95,
-    "region": "Worldroot Crown",
-    "use": "Instant preparation; consumed by idle crafting training",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_craft_practice_20"
-    }
-  },
-  {
-    "id": "enhance_practice_20",
-    "name": "Worldseed Practice Matrix",
-    "family": "enhance_practice",
-    "tier": 20,
-    "required_skill": "enhancing",
-    "required_level": 95,
-    "region": "Worldroot Crown",
-    "use": "Instant preparation; consumed by idle enhancing training",
-    "trade_policy": "free",
-    "status": "proposed",
-    "source": {
-      "type": "recipe",
-      "recipe_id": "recipe_enhance_practice_20"
     }
   }
 ]

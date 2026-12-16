@@ -12,7 +12,7 @@ skills=read('skills'); resources=read('resources'); gear=read('equipment'); reci
 MAX=curve_file['max_level']; T=len(tiers); MILESTONES=[t['unlock_level'] for t in tiers]; REGIONS=list(dict.fromkeys(t['region'] for t in tiers))
 skill_ids={x['id'] for x in skills}
 assert MAX==99 and T==20 and MILESTONES[0]==1 and MILESTONES==sorted(set(MILESTONES)) and MILESTONES[-1]<MAX
-assert len(skill_ids)==10 and 'starweaving' in skill_ids and all(x['min_level']==1 and x['max_level']==MAX and x['independent_xp'] for x in skills)
+assert len(skill_ids)==11 and {'starweaving', 'smelting'} <= skill_ids and all(x['min_level']==1 and x['max_level']==MAX and x['independent_xp'] for x in skills)
 assert [x['level'] for x in curve]==list(range(1,MAX+1)) and curve_file['max_xp']==curve[-1]['cumulative_xp']
 assert curve[0]['cumulative_xp']==0 and all(b['cumulative_xp']>a['cumulative_xp'] for a,b in zip(curve,curve[1:]))
 steps=[b['cumulative_xp']-a['cumulative_xp'] for a,b in zip(curve,curve[1:])]
@@ -21,7 +21,7 @@ items=resources+gear
 by_id={x['id']:x for x in items}; by_recipe={x['id']:x for x in recipes}; by_boss={x['id']:x for x in bosses}
 assert len(by_id)==len(items) and len(by_recipe)==len(recipes) and len(by_boss)==len(bosses)
 families=Counter(x['family'] for x in resources)
-assert len(families)==14 and all(n==T for n in families.values())
+assert set(families) == {'ore', 'wood', 'herb', 'fish', 'gem', 'hide', 'fibre', 'bar', 'food', 'potion'} and all(n==T for n in families.values())
 for family in families:
     levels=[x['required_level'] for x in resources if x['family']==family]
     assert levels==MILESTONES
@@ -38,6 +38,7 @@ for r in resources:
     src=r['source']
     if src['type']=='recipe': assert src['recipe_id'] in by_recipe
     if src['type']=='boss_cache': assert src['boss_id'] in by_boss
+    if src['type']=='combat_loot': assert src['tier'] == r['tier'] and set(src['ranks']) == {'normal', 'elite', 'boss'}
 for r in recipes:
     assert r['output_id'] in by_id and r['skill'] in skill_ids and 1<=r['required_level']<=MAX
     for ingredient in r['inputs']:
@@ -47,6 +48,39 @@ for r in recipes:
     if r['unlock']['type']=='boss_blueprint':
         boss=by_boss[r['unlock']['boss_id']]
         assert boss['combat_level']<r['required_level'] and r['id'] in boss['blueprint_pool']
+# Smelting is its own skill: each bar has one same-tier ore input, never an
+# alloy or a mixed-tier recipe. Tanning, weaving and intermediate assembly are
+# intentionally absent from the simplified material model.
+assert not ({'leather', 'cloth', 'craft_practice', 'enhance_practice'} & set(families))
+assert not any((ROOT / 'docs/catalogue/tables' / f'{name}.md').exists() for name in ('leather', 'cloth', 'craft_practice', 'enhance_practice'))
+bars = [r for r in recipes if by_id[r['output_id']].get('family') == 'bar']
+assert len(bars) == T
+for r in bars:
+    output = by_id[r['output_id']]
+    assert r['skill'] == 'smelting' and r['method'] == 'instant' and r['skill_xp'] > 0
+    assert len(r['inputs']) == 1 and r['inputs'][0]['quantity'] == 3
+    ore = by_id[r['inputs'][0]['item_id']]
+    assert ore['family'] == 'ore' and ore['tier'] == output['tier']
+
+# A generated equipment tier must carry its complete same-tier resource chain:
+# recipes can use that tier's bar, but the bar must resolve only to that tier's
+# ore. This makes future equipment-tier expansion generate all prerequisites
+# together and forbids accidental alloys, leather, cloth or assembly stages.
+def recipe_resource_chain(output_id):
+    item = by_id[output_id]
+    if item['source']['type'] != 'recipe':
+        return [item]
+    result = []
+    for ingredient in by_recipe[item['source']['recipe_id']]['inputs']:
+        result.extend(recipe_resource_chain(ingredient['item_id']))
+    return result
+field_gear = [e for e in gear if e['source']['type'] == 'recipe' and e['tier'] <= 2]
+assert field_gear and all(by_recipe[e['source']['recipe_id']]['unlock']['type'] == 'skill_level' for e in field_gear)
+for e in (e for e in gear if e['source']['type'] == 'recipe'):
+    recipe_ = by_recipe[e['source']['recipe_id']]
+    direct = [by_id[input_['item_id']] for input_ in recipe_['inputs']]
+    assert all(item['tier'] == e['tier'] for item in direct), e['id']
+    assert all(item['tier'] == e['tier'] for item in recipe_resource_chain(e['id'])), e['id']
 for e in gear:
     assert e['equip_skill']=='combat' and 1<=e['equip_level']<=MAX
     assert 1<=e['initial_min']<=e['initial_max']<=e['absolute_cap']
@@ -249,6 +283,26 @@ for profile, table in loot_tables.items():
     for drop in table.get('equipment_drops', []):
         assert drop['template_id'] in by_id and by_id[drop['template_id']]['source']['type'] in {'monster_drop', 'zone_rank_drop'}, (profile, drop)
         assert 0 < drop['chance'] <= 1, (profile, drop)
+
+# Early Field Gear cannot be boss-gated for hides or Quartz. The tier-1/tier-2
+# combat zones give their relevant hides and Quartz on normal and elite tables,
+# while bosses have better yields.
+def combat_drop(profile, item):
+    return next(drop for drop in loot_tables[profile]['drops'] if drop['item'] == item)
+early_material_zones = {'hide_01': 'hearthmeadow', 'gem_01': 'hearthmeadow', 'hide_02': 'ironroot_quarry'}
+for item, zone_id in early_material_zones.items():
+    profiles_by_rank = {
+        rank: {m['loot_profile'] for m in monsters if m['zone_id'] == zone_id and m['rank'] == rank}
+        for rank in ('normal', 'elite', 'boss')
+    }
+    assert all(profiles_by_rank.values()), (zone_id, item)
+    for rank in ('normal', 'elite'):
+        for profile in profiles_by_rank[rank]:
+            assert combat_drop(profile, item)['chance'] > 0, (profile, item)
+    elite = combat_drop(next(iter(profiles_by_rank['elite'])), item)
+    for profile in profiles_by_rank['boss']:
+        boss = combat_drop(profile, item)
+        assert boss['chance'] >= elite['chance'] and boss['max'] > elite['max'], (profile, item)
 
 # The currently active first-region backend zone is Hearthmeadow. Equipment is
 # deliberate target farming: four named normals have one template, each elite
