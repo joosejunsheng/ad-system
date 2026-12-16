@@ -31,11 +31,11 @@ class CalibrationTransformTests(unittest.TestCase):
         ]
         calibrated = {m["rank"]: m for m in calibrate.calibrate(monsters, ["hearthmeadow"])}
         self.assertEqual(862, calibrated["normal"]["max_hp"])
-        self.assertEqual(2327, calibrated["elite"]["max_hp"])
-        self.assertEqual(4310, calibrated["boss"]["max_hp"])
+        self.assertEqual(6034, calibrated["elite"]["max_hp"])
+        self.assertEqual(8620, calibrated["boss"]["max_hp"])
         self.assertEqual(16.8, calibrated["normal"]["physical_attack"])
-        self.assertEqual(20.2, calibrated["elite"]["physical_attack"])
-        self.assertEqual(24.4, calibrated["boss"]["physical_attack"])
+        self.assertEqual(17.6, calibrated["elite"]["physical_attack"])
+        self.assertEqual(20.2, calibrated["boss"]["physical_attack"])
 
 
 if __name__ == "__main__":

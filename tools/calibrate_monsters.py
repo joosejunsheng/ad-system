@@ -19,8 +19,12 @@ NORMAL_HP_START = 862.0
 NORMAL_HP_END = 11000.0
 NORMAL_DPS_START = 16.8
 NORMAL_DPS_END = 30.0
-RANK_HP = {"normal": 1.0, "elite": 2.7, "boss": 5.0}
-RANK_OUTGOING = {"normal": 1.0, "elite": 1.20, "boss": 1.45}
+# Elite and boss health carry their intended gear-check identity. Outgoing
+# damage is deliberately restrained: long Farm/boss fights already amplify
+# incoming pressure, while monster source-rank gear creates player-power
+# variance. Health, not arbitrary one-shots, should be the primary check.
+RANK_HP = {"normal": 1.0, "elite": 7.0, "boss": 10.0}
+RANK_OUTGOING = {"normal": 1.0, "elite": 1.05, "boss": 1.20}
 MIN_ARCHETYPE_FACTOR = 0.70
 MAX_ARCHETYPE_FACTOR = 1.35
 

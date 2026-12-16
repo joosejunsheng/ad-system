@@ -178,6 +178,30 @@ The current stat pipeline makes the apparent best line depend on the enemy and t
 
 Therefore the next harness must calculate a **Pareto frontier**, not a single “best equipment” number: fastest viable normal Farm set, safest sustained Farm set, entry boss set, and optimized boss-kill set. It must only use templates that can coexist and roll outcomes that are actually obtainable from their source ranks.
 
+## Candidate v2 — 7× elite HP / 10× boss HP, not applied
+
+Per the revised direction, candidate v2 changes rank health multipliers to **elite 7.0×** and **boss 10.0×**. Its outgoing damage was deliberately kept lower than the former candidate — **elite 1.05×**, **boss 1.20×** of normal — because the longer fight duration itself is additional incoming-pressure and source-ranked gear is expected to create more player-output variation.
+
+This is the best defensible first damage choice for the requested HP jump: it avoids compensating a large health gate with arbitrary one-shot pressure. It did **not** pass the actual engine audit.
+
+| Profile | Result | Decision |
+|---|---|---|
+| Zone-appropriate focused base gear | Hearthmeadow elite 72.25%; Ironroot 44.75%; declines to 0% by Voidborne/Astral. All bosses 0%. | Fails Farm reliability immediately. The HP increase, not outgoing damage, is the primary failure. |
+| Naked all-99 | Late elites/bosses fail from Obsidian/Moonveil onward. | Expected as a no-gear bound; confirms attributes alone do not erase endgame. |
+| All-99 + Tier-20 base lines | Final elite 50%; final boss 0%. Crystal elite already takes 159.87s; Astral elite 166.63s on the wins. | Fails even the generous base-gear cap bound. It cannot be promoted as a normal/elite Farm curve. |
+
+### Consequence of the 7× / 10× choice
+
+The previous elite multiplier was 2.7×. Raising it to 7× is a **2.59×** further health increase. To retain the same elite clear time, the intended gear state must therefore deliver roughly **2.59× more effective DPS** than the old base-only audit profile. Current elite source rank grants more modifier capacity, but that has not yet been shown to produce that scale of attainable DPS after defense, hit, crit and attack-speed interactions.
+
+So there are only three coherent ways to retain this direction:
+
+1. **Make 7× elites opt-in encounters**, not random Farm eligibility. Then they can be genuine gear checks.
+2. **Define and validate a much stronger obtainable elite-ready gear state** — including compatible high-roll modifier sets — and prove it reaches the 2.59× required output while ordinary Farm uses normals only.
+3. **Reduce the rank HP gap for Farm elites** while retaining 7× for elite challenges/dungeons/boss-gate content.
+
+Candidate v2 is retained as evidence and is not applied to canonical content. The next decision must choose one of these activity roles before changing further numbers.
+
 ## Files expected to change
 
 - `ad-backend/cmd/balanceaudit/` — reproducible real-engine scenario report.
