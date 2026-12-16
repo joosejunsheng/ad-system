@@ -39,6 +39,15 @@ Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use 
 
 ## Work log
 
+### 2026-12-16 — Combat progression recalibration started (decision 85)
+
+- **Audit evidence:** real-engine deterministic simulations confirmed the curve breaks immediately after starter normals. A fresh starter beats Hearthmeadow normals 100% in 13.84 seconds but has 0% elite/boss wins. At the corresponding Tier-2 profile Ironroot normals win only 7.08%; all normal encounters from Tideglass Coast onward and every elite/boss are 0% at their full-base focused reference profiles.
+- **Endgame sanity check:** an intentionally generous all-attributes-99 / full-Tier-20-base profile still recorded 0% Astral Wastes wins. A representative normal had 396,313 HP, while the player dealt 439 expected DPS and took 4,207.9 expected DPS with 4,120 HP: about 902.8 seconds to kill versus 0.98 seconds to die.
+- **Working record:** added `docs/gameplay/COMBAT_REBALANCE.md`, including audit evidence, Farm-versus-boss difficulty rules, target scenarios, MMO design references, guardrails and a step ledger that must be updated with each recalibration step.
+- **Reusable audit:** added backend `cmd/balanceaudit` and `internal/balanceaudit`. It creates legal focused melee profiles from canonical gear and the actual 75% weapon / 25% relic XP route, then runs every zone/rank through `combat.EstimateMatchup`; focused audit tests pass.
+- **Candidate calibration:** added `tools/calibrate_monsters.py` with transform tests. It applies a single geometric zone/rank normalization curve while preserving clamped archetype variation. A temporary full-catalogue candidate restored all normal wins but exposed unsafe late Farm elite rates (Verdant 92.5%, Crystal 82.25%, Voidborne/Astral 50% with base-only focused profiles). It is documented but deliberately not applied to canonical content.
+- **Next:** extend the audit to sustained healing/carried HP and rolled-equipment profiles, then add failing target-contract tests and retune the shared elite/boss curve. Do not hand-patch 216 monsters.
+
 ### 2026-12-16 — Source-ranked monster gear line budgets (decision 84)
 
 - **Readability correction:** monster gear now uses both rolled tier and source rank for its modifier count after the permanent base line. Normal drops use 1 / 1 / 2 / 2 / 3 modifiers across tiers 1–3, 4–7, 8–11, 12–15 and 16–20; elite drops use 2 / 2 / 3 / 3 / 4; boss drops use 2 / 3 / 4 / 5 / 6. Existing Field Gear and non-monster legacy/shop profiles retain their separately defined profiles.
