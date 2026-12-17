@@ -39,6 +39,31 @@ Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use 
 
 ## Work log
 
+### 2026-12-17 — Visage-led playable UI layer
+
+- Reworked the React dashboard visual system around the supplied visage art: obsidian surfaces, weathered lilac stone, crystal-amethyst active state, muted parchment text, and restrained aged-gold reward accents.
+- Replaced broad gold/purple gradients, glassy blur, rounded bubble controls, and generic card stacks with compact carved panels, seam highlights, beveled action buttons, square status labels, and a dense game-operating hierarchy.
+- Preserved the existing dashboard, attribute, inventory, combat, and responsive component structure; this is a token/component skin, not a destructive layout rewrite.
+- Added `ad-frontend/src/features/dashboard/visage-theme.css` and imported it after the existing dashboard CSS. Local visual QA covered Sanctuary and Attributes in demo mode; frontend tests (34/34), typecheck, and production build passed.
+
+### 2026-12-17 — Monster health v3 (decision 87)
+
+- `ad-backend`: `balanceaudit -mode health` bisects, in the real combat engine, the largest share of each Farm monster's health that every mixed-gear build (4 weapon kinds × 3 emblems, the zone's entry level) beats in 200 of 200 fights within 450 seconds, with enough food and a 70% heal threshold. Tested.
+- `ad-system`: `tools/rebalance_monster_health.py` applies the committed plan `tools/plans/monster_health_2026_12_17.json`. It only lowers health, keeps monsters that kill through food, scales bosses by their zone's elite change, and keeps `monsters.csv` and the encounter catalogue page in step (the CSV still had Hearthmeadow boss health from before decision 79). Tested.
+- Result (`monster_catalog_v3_health_2026_12_17`): 19 normals and elites lower, mostly the self-shielding fourth elite of each zone, and 12 bosses lower. Mixed gear now finishes every 8-hour Farm from Hearthmeadow through Obsidian Foundry. From Moonveil Necropolis, 58 monsters still kill through the food; damage was left alone. Details in `docs/gameplay/COMBAT_REBALANCE.md`.
+- Checks: content validator PASS; content tool tests pass; `balanceaudit`, `combat` and `logic/...` tests pass.
+
+### 2026-12-17 — Loadout evaluator (decision 85, step 2c)
+
+- `ad-backend`: `balanceaudit -mode loadout` builds legal gear sets from real rolls for every zone, weapon kind (sword/axe, dagger, bow, staff) and emblem. There are six kinds: normal, elite, mixed, boss_dps, defensive and ceiling. Each set then gets the decision 86 Farm check, a per-monster check with enough food (`EvaluateFarmMonsters`) and boss estimates. Audit profiles now carry their weapon kind, so the Farm and encounter audits no longer assume a sword. Tests cover the gear pool, determinism, kind ordering, every weapon/emblem and the legality checker.
+- Results are in `docs/gameplay/COMBAT_REBALANCE.md` under *Loadout evaluator*:
+  - Hearthmeadow and Ironroot pass with any gear. Tideglass Coast passes only with near-best rolls.
+  - From Thornwatch Marsh, no legal loadout beats every elite. The elite_04 shield archetype is the first wall; from Moonveil Necropolis monsters kill through any food.
+  - Elites are 5.6× normal health today; gear cannot carry 7×.
+  - Emblems barely matter at entry levels. Daggers lag the other weapons.
+  - Hearthmeadow bosses fall at levels 15–20 with drop gear, well before decision 79's targets.
+- Checks: `go vet` and `go test` for `balanceaudit`, `combat` and `logic/...` passed. Full audit: `-runs 100 -boss-seeds 400`, about 5 minutes.
+
 ### 2026-12-17 — Farm target decided; a killing blow is death (decision 86)
 
 - **Decision 86 (user):** an 8-hour Farm must last 8 hours. If the player brings enough food, every sampled Farm at a zone's intended profile must finish, with no lost fight and no 10-minute fight timeout. There is no fixed food budget; food use is reported per hour. It replaces decision 85's per-fight Farm win targets.
