@@ -27,8 +27,8 @@
         },
         "boss": {
           "count": 2,
-          "average_hp": 18780,
-          "average_outgoing_attack": 71.0
+          "average_hp": 17852,
+          "average_outgoing_attack": 67.0
         }
       }
     },
@@ -56,8 +56,8 @@
         },
         "boss": {
           "count": 2,
-          "average_hp": 32659,
-          "average_outgoing_attack": 139.5
+          "average_hp": 18494,
+          "average_outgoing_attack": 83.5
         }
       }
     },
@@ -75,18 +75,18 @@
       "monster_ranks": {
         "normal": {
           "count": 12,
-          "average_hp": 4738,
+          "average_hp": 4755,
           "average_outgoing_attack": 235.8
         },
         "elite": {
           "count": 4,
-          "average_hp": 26599,
+          "average_hp": 19438,
           "average_outgoing_attack": 267.5
         },
         "boss": {
           "count": 2,
-          "average_hp": 78260,
-          "average_outgoing_attack": 298.5
+          "average_hp": 29356,
+          "average_outgoing_attack": 111.5
         }
       }
     },
@@ -104,18 +104,18 @@
       "monster_ranks": {
         "normal": {
           "count": 12,
-          "average_hp": 8504,
+          "average_hp": 6299,
           "average_outgoing_attack": 375.2
         },
         "elite": {
           "count": 4,
-          "average_hp": 47782,
+          "average_hp": 25514,
           "average_outgoing_attack": 429.0
         },
         "boss": {
           "count": 2,
-          "average_hp": 140582,
-          "average_outgoing_attack": 453.0
+          "average_hp": 23578,
+          "average_outgoing_attack": 157.5
         }
       }
     },
@@ -133,18 +133,18 @@
       "monster_ranks": {
         "normal": {
           "count": 12,
-          "average_hp": 15362,
+          "average_hp": 8226,
           "average_outgoing_attack": 601.2
         },
         "elite": {
           "count": 4,
-          "average_hp": 86310,
+          "average_hp": 33043,
           "average_outgoing_attack": 690.8
         },
         "boss": {
           "count": 2,
-          "average_hp": 253941,
-          "average_outgoing_attack": 771.5
+          "average_hp": 41302,
+          "average_outgoing_attack": 180.5
         }
       }
     },
@@ -162,18 +162,18 @@
       "monster_ranks": {
         "normal": {
           "count": 12,
-          "average_hp": 23956,
+          "average_hp": 10148,
           "average_outgoing_attack": 859.8
         },
         "elite": {
           "count": 4,
-          "average_hp": 134598,
+          "average_hp": 40611,
           "average_outgoing_attack": 987.8
         },
         "boss": {
           "count": 2,
-          "average_hp": 396014,
-          "average_outgoing_attack": 1043.5
+          "average_hp": 33476,
+          "average_outgoing_attack": 226.5
         }
       }
     },
@@ -191,18 +191,18 @@
       "monster_ranks": {
         "normal": {
           "count": 12,
-          "average_hp": 39084,
+          "average_hp": 13986,
           "average_outgoing_attack": 1275.4
         },
         "elite": {
           "count": 4,
-          "average_hp": 219593,
+          "average_hp": 55527,
           "average_outgoing_attack": 1465.2
         },
         "boss": {
           "count": 2,
-          "average_hp": 646085,
-          "average_outgoing_attack": 1636.5
+          "average_hp": 56802,
+          "average_outgoing_attack": 246.0
         }
       }
     },
@@ -220,18 +220,18 @@
       "monster_ranks": {
         "normal": {
           "count": 12,
-          "average_hp": 61441,
+          "average_hp": 17841,
           "average_outgoing_attack": 1836.1
         },
         "elite": {
           "count": 4,
-          "average_hp": 345206,
+          "average_hp": 69726,
           "average_outgoing_attack": 2109.5
         },
         "boss": {
           "count": 2,
-          "average_hp": 1015663,
-          "average_outgoing_attack": 2355.5
+          "average_hp": 66729,
+          "average_outgoing_attack": 329.0
         }
       }
     },
@@ -249,18 +249,18 @@
       "monster_ranks": {
         "normal": {
           "count": 12,
-          "average_hp": 98022,
+          "average_hp": 24385,
           "average_outgoing_attack": 2674.9
         },
         "elite": {
           "count": 4,
-          "average_hp": 550739,
+          "average_hp": 95292,
           "average_outgoing_attack": 3073.0
         },
         "boss": {
           "count": 2,
-          "average_hp": 1620382,
-          "average_outgoing_attack": 3247.0
+          "average_hp": 58330,
+          "average_outgoing_attack": 323.5
         }
       }
     },
@@ -278,18 +278,18 @@
       "monster_ranks": {
         "normal": {
           "count": 12,
-          "average_hp": 154093,
+          "average_hp": 30353,
           "average_outgoing_attack": 3851.1
         },
         "elite": {
           "count": 4,
-          "average_hp": 865777,
+          "average_hp": 117279,
           "average_outgoing_attack": 4424.2
         },
         "boss": {
           "count": 2,
-          "average_hp": 2547284,
-          "average_outgoing_attack": 4941.0
+          "average_hp": 102540,
+          "average_outgoing_attack": 337.0
         }
       }
     },
@@ -307,18 +307,18 @@
       "monster_ranks": {
         "normal": {
           "count": 12,
-          "average_hp": 243317,
+          "average_hp": 35209,
           "average_outgoing_attack": 5564.4
         },
         "elite": {
           "count": 4,
-          "average_hp": 1367080,
+          "average_hp": 134834,
           "average_outgoing_attack": 6392.5
         },
         "boss": {
           "count": 2,
-          "average_hp": 4022215,
-          "average_outgoing_attack": 7138.5
+          "average_hp": 110115,
+          "average_outgoing_attack": 344.5
         }
       }
     },
@@ -336,18 +336,18 @@
       "monster_ranks": {
         "normal": {
           "count": 12,
-          "average_hp": 386466,
+          "average_hp": 39189,
           "average_outgoing_attack": 8077.6
         },
         "elite": {
           "count": 4,
-          "average_hp": 2171370,
+          "average_hp": 149152,
           "average_outgoing_attack": 9280.0
         },
         "boss": {
           "count": 2,
-          "average_hp": 6388592,
-          "average_outgoing_attack": 10363.0
+          "average_hp": 120262,
+          "average_outgoing_attack": 356.5
         }
       }
     }

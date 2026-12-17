@@ -386,8 +386,12 @@ for zone in combat_balance['zones']:
     assert 1 <= zone['tier_min'] <= zone['tier_max'] <= T and player['equip_level'] == MILESTONES[zone['tier_max']-1]
     assert player['weapon_base_max'] > 0 and player['armour_set_defense_max'] > 0 and 0.75 <= player['accessory_roll_floor_max'] < 1
     assert ranks['normal']['count'] == 12 and ranks['elite']['count'] == 4 and ranks['boss']['count'] == 2
-    assert ranks['elite']['average_hp'] > ranks['normal']['average_hp'] and ranks['boss']['average_hp'] > ranks['elite']['average_hp']
-    assert ranks['elite']['average_outgoing_attack'] >= ranks['normal']['average_outgoing_attack'] and ranks['boss']['average_outgoing_attack'] >= ranks['elite']['average_outgoing_attack']
+    assert ranks['elite']['average_hp'] > ranks['normal']['average_hp']
+    assert ranks['elite']['average_outgoing_attack'] >= ranks['normal']['average_outgoing_attack']
+    # Bosses are not ordered against elites: each is solved for its own
+    # difficulty target under the 30-heal, 5-minute challenge rules
+    # (decision 90), so later bosses can hit softer than Farm elites.
+    assert ranks['boss']['average_hp'] > 0 and ranks['boss']['average_outgoing_attack'] > 0
     if previous:
         assert zone['tier_max'] >= previous['tier_max'] and player['weapon_base_max'] >= previous['reference_player']['weapon_base_max'] and player['armour_set_defense_max'] >= previous['reference_player']['armour_set_defense_max']
     previous = zone

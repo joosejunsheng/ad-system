@@ -37,7 +37,7 @@ Luck's proc chance only affects equipment or passive effects explicitly designed
 |---|---|---|---|
 | Physical Attack | 100 | Evasion | 5% |
 | Magic Attack | 100 | Armor Penetration | 0% |
-| Maximum HP | 1,000 | Magic Penetration | 0% |
+| Maximum HP | 1,000, +3.5% per combat level (decision 89) | Magic Penetration | 0% |
 | Defense | 100 | Critical Resistance | 0% |
 | Magic Resistance | 100 | Lifesteal | 0% |
 | Attack Speed | 1.0/s | Boss Damage | 0% |

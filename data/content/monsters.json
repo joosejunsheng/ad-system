@@ -41,7 +41,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_mossrat_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "hearthmeadow_normal_02_thistle_sprite",
@@ -91,7 +91,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_thistle_sprite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "hearthmeadow_normal_03_pantry_imp",
@@ -141,7 +141,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_pantry_imp_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "hearthmeadow_normal_04_thornback_boar",
@@ -191,7 +191,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_thornback_boar_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "hearthmeadow_normal_05_copper_beetle",
@@ -232,7 +232,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_copper_beetle_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "hearthmeadow_normal_06_lantern_moth",
@@ -282,7 +282,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_lantern_moth_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "hearthmeadow_normal_07_willow_rootlurker",
@@ -332,7 +332,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_willow_rootlurker_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "hearthmeadow_normal_08_hollow_wisp",
@@ -382,7 +382,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_hollow_wisp_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "hearthmeadow_normal_09_meadow_hare",
@@ -432,7 +432,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_meadow_hare_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "hearthmeadow_normal_10_barrow_crow",
@@ -482,7 +482,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_barrow_crow_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "hearthmeadow_normal_11_young_drakelet",
@@ -532,7 +532,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_young_drakelet_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "hearthmeadow_normal_12_bramble_warden",
@@ -582,7 +582,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_bramble_warden_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "hearthmeadow_elite_01_thornroot_treant",
@@ -642,7 +642,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_thornroot_treant_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "hearthmeadow_elite_02_briarclaw_matriarch",
@@ -702,7 +702,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_briarclaw_matriarch_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "hearthmeadow_elite_03_copperhorn_charger",
@@ -762,7 +762,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_copperhorn_charger_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "hearthmeadow_elite_04_old_well_warden",
@@ -822,7 +822,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_old_well_warden_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "hearthmeadow_boss_01_mossback_the_pantry_thief",
@@ -836,9 +836,9 @@
         "mixed_pressure",
         "phase_enrage"
       ],
-      "max_hp": 25225,
-      "physical_attack": 66,
-      "magic_attack": 69,
+      "max_hp": 23416,
+      "physical_attack": 57,
+      "magic_attack": 60,
       "defense": 175,
       "magic_resistance": 193,
       "accuracy": 0.92,
@@ -891,7 +891,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_mossback_the_pantry_thief_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "hearthmeadow_boss_02_bramblehorn",
@@ -905,8 +905,8 @@
         "very_high_physical_defense",
         "physical_pressure"
       ],
-      "max_hp": 12335,
-      "physical_attack": 73,
+      "max_hp": 12289,
+      "physical_attack": 74,
       "magic_attack": 37,
       "defense": 248,
       "magic_resistance": 210,
@@ -960,7 +960,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_bramblehorn_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "ironroot_quarry_normal_01_mole",
@@ -1001,7 +1001,7 @@
         }
       ],
       "loot_profile": "ironroot_quarry_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "ironroot_quarry_normal_02_harrier",
@@ -1051,7 +1051,7 @@
         }
       ],
       "loot_profile": "ironroot_quarry_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "ironroot_quarry_normal_03_driller",
@@ -1101,7 +1101,7 @@
         }
       ],
       "loot_profile": "ironroot_quarry_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "ironroot_quarry_normal_04_gnawer",
@@ -1151,7 +1151,7 @@
         }
       ],
       "loot_profile": "ironroot_quarry_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "ironroot_quarry_normal_05_lizard",
@@ -1201,7 +1201,7 @@
         }
       ],
       "loot_profile": "ironroot_quarry_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "ironroot_quarry_normal_06_wasp",
@@ -1251,7 +1251,7 @@
         }
       ],
       "loot_profile": "ironroot_quarry_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "ironroot_quarry_normal_07_golem",
@@ -1301,7 +1301,7 @@
         }
       ],
       "loot_profile": "ironroot_quarry_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "ironroot_quarry_normal_08_spark",
@@ -1351,7 +1351,7 @@
         }
       ],
       "loot_profile": "ironroot_quarry_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "ironroot_quarry_normal_09_rat",
@@ -1392,7 +1392,7 @@
         }
       ],
       "loot_profile": "ironroot_quarry_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "ironroot_quarry_normal_10_mine",
@@ -1442,7 +1442,7 @@
         }
       ],
       "loot_profile": "ironroot_quarry_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "ironroot_quarry_normal_11_bat",
@@ -1492,7 +1492,7 @@
         }
       ],
       "loot_profile": "ironroot_quarry_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "ironroot_quarry_normal_12_gremlin",
@@ -1542,7 +1542,7 @@
         }
       ],
       "loot_profile": "ironroot_quarry_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "ironroot_quarry_elite_01_forge_warden",
@@ -1602,7 +1602,7 @@
         }
       ],
       "loot_profile": "ironroot_quarry_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "ironroot_quarry_elite_02_quarry_siren",
@@ -1662,7 +1662,7 @@
         }
       ],
       "loot_profile": "ironroot_quarry_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "ironroot_quarry_elite_03_razorwing_foreman",
@@ -1722,7 +1722,7 @@
         }
       ],
       "loot_profile": "ironroot_quarry_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "ironroot_quarry_elite_04_molten_surveyor",
@@ -1782,7 +1782,7 @@
         }
       ],
       "loot_profile": "ironroot_quarry_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "ironroot_quarry_boss_01_the_quarry_king",
@@ -1796,9 +1796,9 @@
         "mixed_pressure",
         "phase_enrage"
       ],
-      "max_hp": 32802,
-      "physical_attack": 130,
-      "magic_attack": 136,
+      "max_hp": 24830,
+      "physical_attack": 73,
+      "magic_attack": 76,
       "defense": 280,
       "magic_resistance": 308,
       "accuracy": 0.926,
@@ -1851,7 +1851,7 @@
         }
       ],
       "loot_profile": "ironroot_quarry_boss_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "ironroot_quarry_boss_02_the_deep_maw",
@@ -1865,9 +1865,9 @@
         "very_high_physical_defense",
         "physical_pressure"
       ],
-      "max_hp": 32516,
-      "physical_attack": 143,
-      "magic_attack": 73,
+      "max_hp": 12157,
+      "physical_attack": 91,
+      "magic_attack": 46,
       "defense": 398,
       "magic_resistance": 266,
       "accuracy": 0.926,
@@ -1920,7 +1920,7 @@
         }
       ],
       "loot_profile": "ironroot_quarry_boss_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "tideglass_coast_normal_01_crab",
@@ -1933,7 +1933,7 @@
       "counter_tags": [
         "high_physical_defense"
       ],
-      "max_hp": 4855,
+      "max_hp": 4324,
       "physical_attack": 221,
       "magic_attack": 21,
       "defense": 610,
@@ -1944,7 +1944,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.732,
-      "base_xp": 40.2,
+      "base_xp": 35.8,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -1961,7 +1961,7 @@
         }
       ],
       "loot_profile": "tideglass_coast_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "tideglass_coast_normal_02_gull",
@@ -1974,7 +1974,7 @@
       "counter_tags": [
         "high_evasion"
       ],
-      "max_hp": 4053,
+      "max_hp": 3621,
       "physical_attack": 226,
       "magic_attack": 27,
       "defense": 296,
@@ -1985,7 +1985,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 1.062,
-      "base_xp": 42,
+      "base_xp": 37.5,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -2011,7 +2011,7 @@
         }
       ],
       "loot_profile": "tideglass_coast_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "tideglass_coast_normal_03_nymph",
@@ -2024,7 +2024,7 @@
       "counter_tags": [
         "high_magic_resistance"
       ],
-      "max_hp": 4825,
+      "max_hp": 5421,
       "physical_attack": 45,
       "magic_attack": 251,
       "defense": 273,
@@ -2035,7 +2035,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.812,
-      "base_xp": 43.8,
+      "base_xp": 49.2,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -2061,7 +2061,7 @@
         }
       ],
       "loot_profile": "tideglass_coast_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "tideglass_coast_normal_04_stalker",
@@ -2074,7 +2074,7 @@
       "counter_tags": [
         "moderate_evasion"
       ],
-      "max_hp": 4704,
+      "max_hp": 4499,
       "physical_attack": 235,
       "magic_attack": 47,
       "defense": 341,
@@ -2085,7 +2085,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.992,
-      "base_xp": 45.6,
+      "base_xp": 43.6,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -2111,7 +2111,7 @@
         }
       ],
       "loot_profile": "tideglass_coast_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "tideglass_coast_normal_05_eel",
@@ -2124,7 +2124,7 @@
       "counter_tags": [
         "magic_pressure"
       ],
-      "max_hp": 4776,
+      "max_hp": 5511,
       "physical_attack": 29,
       "magic_attack": 295,
       "defense": 250,
@@ -2135,7 +2135,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.852,
-      "base_xp": 46.8,
+      "base_xp": 54.0,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -2161,7 +2161,7 @@
         }
       ],
       "loot_profile": "tideglass_coast_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "tideglass_coast_normal_06_brute",
@@ -2174,7 +2174,7 @@
       "counter_tags": [
         "physical_pressure"
       ],
-      "max_hp": 5086,
+      "max_hp": 5492,
       "physical_attack": 272,
       "magic_attack": 26,
       "defense": 341,
@@ -2185,7 +2185,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.832,
-      "base_xp": 40.2,
+      "base_xp": 43.4,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -2211,7 +2211,7 @@
         }
       ],
       "loot_profile": "tideglass_coast_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "tideglass_coast_normal_07_drone",
@@ -2224,7 +2224,7 @@
       "counter_tags": [
         "temporary_shield"
       ],
-      "max_hp": 4825,
+      "max_hp": 4091,
       "physical_attack": 173,
       "magic_attack": 110,
       "defense": 409,
@@ -2235,7 +2235,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.712,
-      "base_xp": 42,
+      "base_xp": 35.6,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -2261,7 +2261,7 @@
         }
       ],
       "loot_profile": "tideglass_coast_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "tideglass_coast_normal_08_lurker",
@@ -2274,7 +2274,7 @@
       "counter_tags": [
         "physical_pressure"
       ],
-      "max_hp": 4624,
+      "max_hp": 5220,
       "physical_attack": 246,
       "magic_attack": 32,
       "defense": 282,
@@ -2285,7 +2285,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.932,
-      "base_xp": 43.8,
+      "base_xp": 49.4,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -2311,7 +2311,7 @@
         }
       ],
       "loot_profile": "tideglass_coast_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "tideglass_coast_normal_09_wisp",
@@ -2324,7 +2324,7 @@
       "counter_tags": [
         "high_evasion"
       ],
-      "max_hp": 4390,
+      "max_hp": 3843,
       "physical_attack": 232,
       "magic_attack": 26,
       "defense": 296,
@@ -2335,7 +2335,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 1.062,
-      "base_xp": 45.6,
+      "base_xp": 39.9,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -2361,7 +2361,7 @@
         }
       ],
       "loot_profile": "tideglass_coast_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "tideglass_coast_normal_10_raider",
@@ -2374,7 +2374,7 @@
       "counter_tags": [
         "mixed_damage"
       ],
-      "max_hp": 5211,
+      "max_hp": 5534,
       "physical_attack": 168,
       "magic_attack": 184,
       "defense": 328,
@@ -2385,7 +2385,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.832,
-      "base_xp": 46.8,
+      "base_xp": 49.7,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -2411,7 +2411,7 @@
         }
       ],
       "loot_profile": "tideglass_coast_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "tideglass_coast_normal_11_ray",
@@ -2424,7 +2424,7 @@
       "counter_tags": [
         "high_magic_resistance"
       ],
-      "max_hp": 4439,
+      "max_hp": 4987,
       "physical_attack": 44,
       "magic_attack": 263,
       "defense": 273,
@@ -2435,7 +2435,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.812,
-      "base_xp": 40.2,
+      "base_xp": 45.2,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -2461,7 +2461,7 @@
         }
       ],
       "loot_profile": "tideglass_coast_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "tideglass_coast_normal_12_mimic",
@@ -2474,7 +2474,7 @@
       "counter_tags": [
         "high_physical_defense"
       ],
-      "max_hp": 5066,
+      "max_hp": 4512,
       "physical_attack": 232,
       "magic_attack": 20,
       "defense": 610,
@@ -2485,7 +2485,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.732,
-      "base_xp": 42,
+      "base_xp": 37.4,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -2502,7 +2502,7 @@
         }
       ],
       "loot_profile": "tideglass_coast_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "tideglass_coast_elite_01_coral_bastion",
@@ -2516,7 +2516,7 @@
         "high_physical_defense",
         "physical_pressure"
       ],
-      "max_hp": 25430,
+      "max_hp": 21374,
       "physical_attack": 240,
       "magic_attack": 118,
       "defense": 628,
@@ -2527,7 +2527,7 @@
       "crit_damage": 1.5,
       "crit_resistance": 0.086,
       "attack_speed": 0.732,
-      "base_xp": 200.4,
+      "base_xp": 168.4,
       "solo_ready": true,
       "coop_allowed": true,
       "party_hp_multiplier_per_extra_member": 0.6,
@@ -2562,7 +2562,7 @@
         }
       ],
       "loot_profile": "tideglass_coast_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "tideglass_coast_elite_02_stormwake_siren",
@@ -2576,7 +2576,7 @@
         "high_magic_resistance",
         "magic_pressure"
       ],
-      "max_hp": 24413,
+      "max_hp": 23761,
       "physical_attack": 98,
       "magic_attack": 295,
       "defense": 364,
@@ -2587,7 +2587,7 @@
       "crit_damage": 1.5,
       "crit_resistance": 0.086,
       "attack_speed": 0.792,
-      "base_xp": 209.4,
+      "base_xp": 203.8,
       "solo_ready": true,
       "coop_allowed": true,
       "party_hp_multiplier_per_extra_member": 0.6,
@@ -2622,7 +2622,7 @@
         }
       ],
       "loot_profile": "tideglass_coast_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "tideglass_coast_elite_03_riptide_stalker",
@@ -2636,7 +2636,7 @@
         "high_evasion",
         "physical_pressure"
       ],
-      "max_hp": 23495,
+      "max_hp": 18455,
       "physical_attack": 257,
       "magic_attack": 115,
       "defense": 355,
@@ -2647,7 +2647,7 @@
       "crit_damage": 1.5,
       "crit_resistance": 0.086,
       "attack_speed": 1.092,
-      "base_xp": 217.8,
+      "base_xp": 171.1,
       "solo_ready": true,
       "coop_allowed": true,
       "party_hp_multiplier_per_extra_member": 0.6,
@@ -2682,7 +2682,7 @@
         }
       ],
       "loot_profile": "tideglass_coast_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "tideglass_coast_elite_04_saltforged_captain",
@@ -2696,7 +2696,7 @@
         "mixed_defense",
         "physical_pressure"
       ],
-      "max_hp": 33059,
+      "max_hp": 14162,
       "physical_attack": 278,
       "magic_attack": 170,
       "defense": 455,
@@ -2707,7 +2707,7 @@
       "crit_damage": 1.5,
       "crit_resistance": 0.086,
       "attack_speed": 0.772,
-      "base_xp": 226.8,
+      "base_xp": 97.2,
       "solo_ready": true,
       "coop_allowed": true,
       "party_hp_multiplier_per_extra_member": 0.6,
@@ -2742,7 +2742,7 @@
         }
       ],
       "loot_profile": "tideglass_coast_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "tideglass_coast_boss_01_the_salt_leviathan",
@@ -2756,9 +2756,9 @@
         "mixed_pressure",
         "phase_enrage"
       ],
-      "max_hp": 78602,
-      "physical_attack": 264,
-      "magic_attack": 275,
+      "max_hp": 27584,
+      "physical_attack": 105,
+      "magic_attack": 109,
       "defense": 455,
       "magic_resistance": 500,
       "accuracy": 0.932,
@@ -2811,7 +2811,7 @@
         }
       ],
       "loot_profile": "tideglass_coast_boss_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "tideglass_coast_boss_02_the_glass_reaper",
@@ -2825,9 +2825,9 @@
         "very_high_magic_resistance",
         "magic_pressure"
       ],
-      "max_hp": 77918,
-      "physical_attack": 135,
-      "magic_attack": 322,
+      "max_hp": 31129,
+      "physical_attack": 48,
+      "magic_attack": 114,
       "defense": 387,
       "magic_resistance": 646,
       "accuracy": 0.932,
@@ -2880,7 +2880,7 @@
         }
       ],
       "loot_profile": "tideglass_coast_boss_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "thornwatch_marsh_normal_01_tortoise",
@@ -2893,7 +2893,7 @@
       "counter_tags": [
         "high_physical_defense"
       ],
-      "max_hp": 8721,
+      "max_hp": 5748,
       "physical_attack": 354,
       "magic_attack": 34,
       "defense": 844,
@@ -2904,7 +2904,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.738,
-      "base_xp": 60,
+      "base_xp": 39.5,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -2921,7 +2921,7 @@
         }
       ],
       "loot_profile": "thornwatch_marsh_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "thornwatch_marsh_normal_02_gnat",
@@ -2934,7 +2934,7 @@
       "counter_tags": [
         "high_evasion"
       ],
-      "max_hp": 7280,
+      "max_hp": 4741,
       "physical_attack": 362,
       "magic_attack": 43,
       "defense": 410,
@@ -2945,7 +2945,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 1.068,
-      "base_xp": 63,
+      "base_xp": 41.0,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -2971,7 +2971,7 @@
         }
       ],
       "loot_profile": "thornwatch_marsh_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "thornwatch_marsh_normal_03_hexer",
@@ -2984,7 +2984,7 @@
       "counter_tags": [
         "high_magic_resistance"
       ],
-      "max_hp": 8667,
+      "max_hp": 7136,
       "physical_attack": 73,
       "magic_attack": 402,
       "defense": 378,
@@ -2995,7 +2995,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.818,
-      "base_xp": 65.4,
+      "base_xp": 53.8,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -3021,7 +3021,7 @@
         }
       ],
       "loot_profile": "thornwatch_marsh_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "thornwatch_marsh_normal_04_toad",
@@ -3034,7 +3034,7 @@
       "counter_tags": [
         "magic_pressure"
       ],
-      "max_hp": 8262,
+      "max_hp": 6979,
       "physical_attack": 46,
       "magic_attack": 462,
       "defense": 346,
@@ -3045,7 +3045,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.858,
-      "base_xp": 67.8,
+      "base_xp": 57.3,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -3071,7 +3071,7 @@
         }
       ],
       "loot_profile": "thornwatch_marsh_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "thornwatch_marsh_normal_05_stalker",
@@ -3084,7 +3084,7 @@
       "counter_tags": [
         "moderate_evasion"
       ],
-      "max_hp": 8775,
+      "max_hp": 6255,
       "physical_attack": 386,
       "magic_attack": 77,
       "defense": 472,
@@ -3095,7 +3095,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.998,
-      "base_xp": 70.8,
+      "base_xp": 50.5,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -3121,7 +3121,7 @@
         }
       ],
       "loot_profile": "thornwatch_marsh_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "thornwatch_marsh_normal_06_crocodile",
@@ -3134,7 +3134,7 @@
       "counter_tags": [
         "physical_pressure"
       ],
-      "max_hp": 9136,
+      "max_hp": 7359,
       "physical_attack": 436,
       "magic_attack": 41,
       "defense": 472,
@@ -3145,7 +3145,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.838,
-      "base_xp": 60,
+      "base_xp": 48.3,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -3171,7 +3171,7 @@
         }
       ],
       "loot_profile": "thornwatch_marsh_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "thornwatch_marsh_normal_07_husk",
@@ -3184,7 +3184,7 @@
       "counter_tags": [
         "temporary_shield"
       ],
-      "max_hp": 8667,
+      "max_hp": 5446,
       "physical_attack": 277,
       "magic_attack": 177,
       "defense": 567,
@@ -3195,7 +3195,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.718,
-      "base_xp": 63,
+      "base_xp": 39.6,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -3221,7 +3221,7 @@
         }
       ],
       "loot_profile": "thornwatch_marsh_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "thornwatch_marsh_normal_08_siltworm",
@@ -3234,7 +3234,7 @@
       "counter_tags": [
         "mixed_damage"
       ],
-      "max_hp": 8667,
+      "max_hp": 6769,
       "physical_attack": 276,
       "magic_attack": 301,
       "defense": 454,
@@ -3245,7 +3245,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.838,
-      "base_xp": 65.4,
+      "base_xp": 51.1,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -3271,7 +3271,7 @@
         }
       ],
       "loot_profile": "thornwatch_marsh_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "thornwatch_marsh_normal_09_kite",
@@ -3284,7 +3284,7 @@
       "counter_tags": [
         "physical_pressure"
       ],
-      "max_hp": 8638,
+      "max_hp": 7115,
       "physical_attack": 404,
       "magic_attack": 49,
       "defense": 391,
@@ -3295,7 +3295,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.938,
-      "base_xp": 67.8,
+      "base_xp": 55.8,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -3321,7 +3321,7 @@
         }
       ],
       "loot_profile": "thornwatch_marsh_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "thornwatch_marsh_normal_10_wisp",
@@ -3334,7 +3334,7 @@
       "counter_tags": [
         "high_evasion"
       ],
-      "max_hp": 8190,
+      "max_hp": 5438,
       "physical_attack": 354,
       "magic_attack": 42,
       "defense": 410,
@@ -3345,7 +3345,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 1.068,
-      "base_xp": 70.8,
+      "base_xp": 47.0,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -3371,7 +3371,7 @@
         }
       ],
       "loot_profile": "thornwatch_marsh_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "thornwatch_marsh_normal_11_ghoul",
@@ -3384,7 +3384,7 @@
       "counter_tags": [
         "high_physical_defense"
       ],
-      "max_hp": 8721,
+      "max_hp": 5748,
       "physical_attack": 362,
       "magic_attack": 34,
       "defense": 844,
@@ -3395,7 +3395,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.738,
-      "base_xp": 60,
+      "base_xp": 39.5,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -3412,7 +3412,7 @@
         }
       ],
       "loot_profile": "thornwatch_marsh_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "thornwatch_marsh_normal_12_slime",
@@ -3425,7 +3425,7 @@
       "counter_tags": [
         "high_magic_resistance"
       ],
-      "max_hp": 8320,
+      "max_hp": 6850,
       "physical_attack": 73,
       "magic_attack": 402,
       "defense": 378,
@@ -3436,7 +3436,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.818,
-      "base_xp": 63,
+      "base_xp": 51.9,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -3462,7 +3462,7 @@
         }
       ],
       "loot_profile": "thornwatch_marsh_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "thornwatch_marsh_elite_01_rotfen_behemoth",
@@ -3476,7 +3476,7 @@
         "high_physical_defense",
         "physical_pressure"
       ],
-      "max_hp": 45681,
+      "max_hp": 28287,
       "physical_attack": 384,
       "magic_attack": 189,
       "defense": 869,
@@ -3487,7 +3487,7 @@
       "crit_damage": 1.5,
       "crit_resistance": 0.089,
       "attack_speed": 0.738,
-      "base_xp": 301.2,
+      "base_xp": 186.5,
       "solo_ready": true,
       "coop_allowed": true,
       "party_hp_multiplier_per_extra_member": 0.6,
@@ -3522,7 +3522,7 @@
         }
       ],
       "loot_profile": "thornwatch_marsh_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "thornwatch_marsh_elite_02_plagueglass_witch",
@@ -3536,7 +3536,7 @@
         "high_magic_resistance",
         "magic_pressure"
       ],
-      "max_hp": 43854,
+      "max_hp": 31085,
       "physical_attack": 158,
       "magic_attack": 474,
       "defense": 504,
@@ -3547,7 +3547,7 @@
       "crit_damage": 1.5,
       "crit_resistance": 0.089,
       "attack_speed": 0.798,
-      "base_xp": 314.4,
+      "base_xp": 222.9,
       "solo_ready": true,
       "coop_allowed": true,
       "party_hp_multiplier_per_extra_member": 0.6,
@@ -3582,7 +3582,7 @@
         }
       ],
       "loot_profile": "thornwatch_marsh_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "thornwatch_marsh_elite_03_needlewing_broodmother",
@@ -3596,7 +3596,7 @@
         "high_evasion",
         "physical_pressure"
       ],
-      "max_hp": 42205,
+      "max_hp": 24068,
       "physical_attack": 412,
       "magic_attack": 185,
       "defense": 491,
@@ -3607,7 +3607,7 @@
       "crit_damage": 1.5,
       "crit_resistance": 0.089,
       "attack_speed": 1.098,
-      "base_xp": 327,
+      "base_xp": 186.5,
       "solo_ready": true,
       "coop_allowed": true,
       "party_hp_multiplier_per_extra_member": 0.6,
@@ -3642,7 +3642,7 @@
         }
       ],
       "loot_profile": "thornwatch_marsh_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "thornwatch_marsh_elite_04_mirewatch_reaper",
@@ -3656,7 +3656,7 @@
         "mixed_defense",
         "physical_pressure"
       ],
-      "max_hp": 59386,
+      "max_hp": 18615,
       "physical_attack": 446,
       "magic_attack": 273,
       "defense": 630,
@@ -3667,7 +3667,7 @@
       "crit_damage": 1.5,
       "crit_resistance": 0.089,
       "attack_speed": 0.778,
-      "base_xp": 340.2,
+      "base_xp": 106.6,
       "solo_ready": true,
       "coop_allowed": true,
       "party_hp_multiplier_per_extra_member": 0.6,
@@ -3702,7 +3702,7 @@
         }
       ],
       "loot_profile": "thornwatch_marsh_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "thornwatch_marsh_boss_01_the_bog_hydra",
@@ -3716,9 +3716,9 @@
         "mixed_pressure",
         "phase_enrage"
       ],
-      "max_hp": 141196,
-      "physical_attack": 423,
-      "magic_attack": 441,
+      "max_hp": 32642,
+      "physical_attack": 138,
+      "magic_attack": 144,
       "defense": 630,
       "magic_resistance": 693,
       "accuracy": 0.938,
@@ -3771,7 +3771,7 @@
         }
       ],
       "loot_profile": "thornwatch_marsh_boss_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "thornwatch_marsh_boss_02_the_thorn_king",
@@ -3785,9 +3785,9 @@
         "very_high_physical_defense",
         "physical_pressure"
       ],
-      "max_hp": 139969,
-      "physical_attack": 465,
-      "magic_attack": 237,
+      "max_hp": 14514,
+      "physical_attack": 171,
+      "magic_attack": 87,
       "defense": 895,
       "magic_resistance": 598,
       "accuracy": 0.938,
@@ -3840,7 +3840,7 @@
         }
       ],
       "loot_profile": "thornwatch_marsh_boss_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "sunken_archive_normal_01_sentinel",
@@ -3853,7 +3853,7 @@
       "counter_tags": [
         "high_physical_defense"
       ],
-      "max_hp": 15753,
+      "max_hp": 7384,
       "physical_attack": 569,
       "magic_attack": 54,
       "defense": 1172,
@@ -3864,7 +3864,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.744,
-      "base_xp": 90.6,
+      "base_xp": 42.5,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -3881,7 +3881,7 @@
         }
       ],
       "loot_profile": "sunken_archive_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "sunken_archive_normal_02_familiar",
@@ -3894,7 +3894,7 @@
       "counter_tags": [
         "high_evasion"
       ],
-      "max_hp": 13150,
+      "max_hp": 6154,
       "physical_attack": 584,
       "magic_attack": 69,
       "defense": 569,
@@ -3905,7 +3905,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 1.074,
-      "base_xp": 94.8,
+      "base_xp": 44.4,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -3931,7 +3931,7 @@
         }
       ],
       "loot_profile": "sunken_archive_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "sunken_archive_normal_03_curator",
@@ -3944,7 +3944,7 @@
       "counter_tags": [
         "high_magic_resistance"
       ],
-      "max_hp": 15655,
+      "max_hp": 9422,
       "physical_attack": 117,
       "magic_attack": 647,
       "defense": 525,
@@ -3955,7 +3955,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.824,
-      "base_xp": 98.4,
+      "base_xp": 59.2,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -3981,7 +3981,7 @@
         }
       ],
       "loot_profile": "sunken_archive_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "sunken_archive_normal_04_gnawer",
@@ -3994,7 +3994,7 @@
       "counter_tags": [
         "moderate_evasion"
       ],
-      "max_hp": 15264,
+      "max_hp": 7920,
       "physical_attack": 607,
       "magic_attack": 122,
       "defense": 656,
@@ -4005,7 +4005,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 1.004,
-      "base_xp": 102.6,
+      "base_xp": 53.2,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -4031,7 +4031,7 @@
         }
       ],
       "loot_profile": "sunken_archive_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "sunken_archive_normal_05_eel",
@@ -4044,7 +4044,7 @@
       "counter_tags": [
         "magic_pressure"
       ],
-      "max_hp": 15499,
+      "max_hp": 9569,
       "physical_attack": 76,
       "magic_attack": 763,
       "defense": 481,
@@ -4055,7 +4055,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.864,
-      "base_xp": 106.8,
+      "base_xp": 65.9,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -4081,7 +4081,7 @@
         }
       ],
       "loot_profile": "sunken_archive_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "sunken_archive_normal_06_golem",
@@ -4094,7 +4094,7 @@
       "counter_tags": [
         "physical_pressure"
       ],
-      "max_hp": 16503,
+      "max_hp": 9513,
       "physical_attack": 702,
       "magic_attack": 66,
       "defense": 656,
@@ -4105,7 +4105,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.844,
-      "base_xp": 90.6,
+      "base_xp": 52.2,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -4131,7 +4131,7 @@
         }
       ],
       "loot_profile": "sunken_archive_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "sunken_archive_normal_07_mimic",
@@ -4144,7 +4144,7 @@
       "counter_tags": [
         "temporary_shield"
       ],
-      "max_hp": 15655,
+      "max_hp": 7059,
       "physical_attack": 446,
       "magic_attack": 284,
       "defense": 788,
@@ -4155,7 +4155,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.724,
-      "base_xp": 94.8,
+      "base_xp": 42.7,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -4181,7 +4181,7 @@
         }
       ],
       "loot_profile": "sunken_archive_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "sunken_archive_normal_08_archer",
@@ -4194,7 +4194,7 @@
       "counter_tags": [
         "physical_pressure"
       ],
-      "max_hp": 15003,
+      "max_hp": 8935,
       "physical_attack": 634,
       "magic_attack": 83,
       "defense": 542,
@@ -4205,7 +4205,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.944,
-      "base_xp": 98.4,
+      "base_xp": 58.6,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -4231,7 +4231,7 @@
         }
       ],
       "loot_profile": "sunken_archive_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "sunken_archive_normal_09_scholar",
@@ -4244,7 +4244,7 @@
       "counter_tags": [
         "mixed_damage"
       ],
-      "max_hp": 16281,
+      "max_hp": 9264,
       "physical_attack": 455,
       "magic_attack": 462,
       "defense": 630,
@@ -4255,7 +4255,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.844,
-      "base_xp": 102.6,
+      "base_xp": 58.4,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -4281,7 +4281,7 @@
         }
       ],
       "loot_profile": "sunken_archive_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "sunken_archive_normal_10_wisp",
@@ -4294,7 +4294,7 @@
       "counter_tags": [
         "high_evasion"
       ],
-      "max_hp": 14794,
+      "max_hp": 7058,
       "physical_attack": 569,
       "magic_attack": 68,
       "defense": 569,
@@ -4305,7 +4305,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 1.074,
-      "base_xp": 106.8,
+      "base_xp": 51.0,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -4331,7 +4331,7 @@
         }
       ],
       "loot_profile": "sunken_archive_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "sunken_archive_normal_11_scarab",
@@ -4344,7 +4344,7 @@
       "counter_tags": [
         "high_physical_defense"
       ],
-      "max_hp": 15753,
+      "max_hp": 7384,
       "physical_attack": 584,
       "magic_attack": 55,
       "defense": 1172,
@@ -4355,7 +4355,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.744,
-      "base_xp": 90.6,
+      "base_xp": 42.5,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -4372,7 +4372,7 @@
         }
       ],
       "loot_profile": "sunken_archive_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "sunken_archive_normal_12_folio",
@@ -4385,7 +4385,7 @@
       "counter_tags": [
         "high_magic_resistance"
       ],
-      "max_hp": 15029,
+      "max_hp": 9045,
       "physical_attack": 117,
       "magic_attack": 647,
       "defense": 525,
@@ -4396,7 +4396,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.824,
-      "base_xp": 94.8,
+      "base_xp": 57.1,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -4422,7 +4422,7 @@
         }
       ],
       "loot_profile": "sunken_archive_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "sunken_archive_elite_01_grand_indexer",
@@ -4436,7 +4436,7 @@
         "high_physical_defense",
         "physical_pressure"
       ],
-      "max_hp": 82516,
+      "max_hp": 35923,
       "physical_attack": 619,
       "magic_attack": 305,
       "defense": 1208,
@@ -4447,7 +4447,7 @@
       "crit_damage": 1.5,
       "crit_resistance": 0.092,
       "attack_speed": 0.744,
-      "base_xp": 454.2,
+      "base_xp": 197.7,
       "solo_ready": true,
       "coop_allowed": true,
       "party_hp_multiplier_per_extra_member": 0.6,
@@ -4482,7 +4482,7 @@
         }
       ],
       "loot_profile": "sunken_archive_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "sunken_archive_elite_02_abyssal_lecturer",
@@ -4496,7 +4496,7 @@
         "high_magic_resistance",
         "magic_pressure"
       ],
-      "max_hp": 79216,
+      "max_hp": 41297,
       "physical_attack": 254,
       "magic_attack": 763,
       "defense": 700,
@@ -4507,7 +4507,7 @@
       "crit_damage": 1.5,
       "crit_resistance": 0.092,
       "attack_speed": 0.804,
-      "base_xp": 474,
+      "base_xp": 247.1,
       "solo_ready": true,
       "coop_allowed": true,
       "party_hp_multiplier_per_extra_member": 0.6,
@@ -4542,7 +4542,7 @@
         }
       ],
       "loot_profile": "sunken_archive_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "sunken_archive_elite_03_margin_stalker",
@@ -4556,7 +4556,7 @@
         "high_evasion",
         "physical_pressure"
       ],
-      "max_hp": 76238,
+      "max_hp": 31181,
       "physical_attack": 663,
       "magic_attack": 297,
       "defense": 682,
@@ -4567,7 +4567,7 @@
       "crit_damage": 1.5,
       "crit_resistance": 0.092,
       "attack_speed": 1.104,
-      "base_xp": 493.2,
+      "base_xp": 201.7,
       "solo_ready": true,
       "coop_allowed": true,
       "party_hp_multiplier_per_extra_member": 0.6,
@@ -4602,7 +4602,7 @@
         }
       ],
       "loot_profile": "sunken_archive_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "sunken_archive_elite_04_flooded_archivist",
@@ -4616,7 +4616,7 @@
         "mixed_defense",
         "physical_pressure"
       ],
-      "max_hp": 107271,
+      "max_hp": 23770,
       "physical_attack": 718,
       "magic_attack": 440,
       "defense": 875,
@@ -4627,7 +4627,7 @@
       "crit_damage": 1.5,
       "crit_resistance": 0.092,
       "attack_speed": 0.784,
-      "base_xp": 513,
+      "base_xp": 113.7,
       "solo_ready": true,
       "coop_allowed": true,
       "party_hp_multiplier_per_extra_member": 0.6,
@@ -4662,7 +4662,7 @@
         }
       ],
       "loot_profile": "sunken_archive_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "sunken_archive_boss_01_the_black_tome",
@@ -4676,9 +4676,9 @@
         "mixed_pressure",
         "phase_enrage"
       ],
-      "max_hp": 255050,
-      "physical_attack": 681,
-      "magic_attack": 711,
+      "max_hp": 40396,
+      "physical_attack": 168,
+      "magic_attack": 176,
       "defense": 875,
       "magic_resistance": 963,
       "accuracy": 0.944,
@@ -4731,7 +4731,7 @@
         }
       ],
       "loot_profile": "sunken_archive_boss_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "sunken_archive_boss_02_the_drowned_librarian",
@@ -4745,9 +4745,9 @@
         "very_high_magic_resistance",
         "magic_pressure"
       ],
-      "max_hp": 252832,
-      "physical_attack": 349,
-      "magic_attack": 832,
+      "max_hp": 42207,
+      "physical_attack": 77,
+      "magic_attack": 185,
       "defense": 744,
       "magic_resistance": 1242,
       "accuracy": 0.944,
@@ -4800,7 +4800,7 @@
         }
       ],
       "loot_profile": "sunken_archive_boss_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "stormpeak_range_normal_01_ram",
@@ -4813,7 +4813,7 @@
       "counter_tags": [
         "high_physical_defense"
       ],
-      "max_hp": 24567,
+      "max_hp": 8986,
       "physical_attack": 815,
       "magic_attack": 77,
       "defense": 1501,
@@ -4824,7 +4824,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.75,
-      "base_xp": 123.6,
+      "base_xp": 45.2,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -4841,7 +4841,7 @@
         }
       ],
       "loot_profile": "stormpeak_range_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "stormpeak_range_normal_02_roc",
@@ -4854,7 +4854,7 @@
       "counter_tags": [
         "high_evasion"
       ],
-      "max_hp": 20508,
+      "max_hp": 7763,
       "physical_attack": 835,
       "magic_attack": 99,
       "defense": 728,
@@ -4865,7 +4865,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 1.08,
-      "base_xp": 129,
+      "base_xp": 48.8,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -4891,7 +4891,7 @@
         }
       ],
       "loot_profile": "stormpeak_range_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "stormpeak_range_normal_03_wisp",
@@ -4904,7 +4904,7 @@
       "counter_tags": [
         "high_magic_resistance"
       ],
-      "max_hp": 24414,
+      "max_hp": 11546,
       "physical_attack": 167,
       "magic_attack": 925,
       "defense": 672,
@@ -4915,7 +4915,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.83,
-      "base_xp": 134.4,
+      "base_xp": 63.6,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -4941,7 +4941,7 @@
         }
       ],
       "loot_profile": "stormpeak_range_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "stormpeak_range_normal_04_lynx",
@@ -4954,7 +4954,7 @@
       "counter_tags": [
         "moderate_evasion"
       ],
-      "max_hp": 23804,
+      "max_hp": 10016,
       "physical_attack": 868,
       "magic_attack": 174,
       "defense": 840,
@@ -4965,7 +4965,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 1.01,
-      "base_xp": 139.8,
+      "base_xp": 58.8,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -4991,7 +4991,7 @@
         }
       ],
       "loot_profile": "stormpeak_range_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "stormpeak_range_normal_05_drake",
@@ -5004,7 +5004,7 @@
       "counter_tags": [
         "magic_pressure"
       ],
-      "max_hp": 24170,
+      "max_hp": 11699,
       "physical_attack": 109,
       "magic_attack": 1091,
       "defense": 616,
@@ -5015,7 +5015,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.87,
-      "base_xp": 145.2,
+      "base_xp": 70.3,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -5041,7 +5041,7 @@
         }
       ],
       "loot_profile": "stormpeak_range_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "stormpeak_range_normal_06_yak",
@@ -5054,7 +5054,7 @@
       "counter_tags": [
         "physical_pressure"
       ],
-      "max_hp": 25736,
+      "max_hp": 11801,
       "physical_attack": 1004,
       "magic_attack": 94,
       "defense": 840,
@@ -5065,7 +5065,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.85,
-      "base_xp": 123.6,
+      "base_xp": 56.7,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -5091,7 +5091,7 @@
         }
       ],
       "loot_profile": "stormpeak_range_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "stormpeak_range_normal_07_golem",
@@ -5104,7 +5104,7 @@
       "counter_tags": [
         "temporary_shield"
       ],
-      "max_hp": 24414,
+      "max_hp": 8701,
       "physical_attack": 637,
       "magic_attack": 407,
       "defense": 1008,
@@ -5115,7 +5115,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.73,
-      "base_xp": 129,
+      "base_xp": 46.0,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -5141,7 +5141,7 @@
         }
       ],
       "loot_profile": "stormpeak_range_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "stormpeak_range_normal_08_stormhunter",
@@ -5154,7 +5154,7 @@
       "counter_tags": [
         "physical_pressure"
       ],
-      "max_hp": 23397,
+      "max_hp": 10961,
       "physical_attack": 907,
       "magic_attack": 119,
       "defense": 694,
@@ -5165,7 +5165,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.95,
-      "base_xp": 134.4,
+      "base_xp": 63.0,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -5191,7 +5191,7 @@
         }
       ],
       "loot_profile": "stormpeak_range_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "stormpeak_range_normal_09_husk",
@@ -5204,7 +5204,7 @@
       "counter_tags": [
         "mixed_damage"
       ],
-      "max_hp": 25390,
+      "max_hp": 11342,
       "physical_attack": 651,
       "magic_attack": 661,
       "defense": 806,
@@ -5215,7 +5215,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.85,
-      "base_xp": 139.8,
+      "base_xp": 62.5,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -5241,7 +5241,7 @@
         }
       ],
       "loot_profile": "stormpeak_range_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "stormpeak_range_normal_10_sprite",
@@ -5254,7 +5254,7 @@
       "counter_tags": [
         "high_evasion"
       ],
-      "max_hp": 23071,
+      "max_hp": 8897,
       "physical_attack": 815,
       "magic_attack": 97,
       "defense": 728,
@@ -5265,7 +5265,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 1.08,
-      "base_xp": 145.2,
+      "base_xp": 56.0,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -5291,7 +5291,7 @@
         }
       ],
       "loot_profile": "stormpeak_range_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "stormpeak_range_normal_11_condor",
@@ -5304,7 +5304,7 @@
       "counter_tags": [
         "high_physical_defense"
       ],
-      "max_hp": 24567,
+      "max_hp": 8986,
       "physical_attack": 835,
       "magic_attack": 79,
       "defense": 1501,
@@ -5315,7 +5315,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.75,
-      "base_xp": 123.6,
+      "base_xp": 45.2,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -5332,7 +5332,7 @@
         }
       ],
       "loot_profile": "stormpeak_range_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "stormpeak_range_normal_12_ibex",
@@ -5345,7 +5345,7 @@
       "counter_tags": [
         "high_magic_resistance"
       ],
-      "max_hp": 23437,
+      "max_hp": 11084,
       "physical_attack": 167,
       "magic_attack": 925,
       "defense": 672,
@@ -5356,7 +5356,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.83,
-      "base_xp": 129,
+      "base_xp": 61.0,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -5382,7 +5382,7 @@
         }
       ],
       "loot_profile": "stormpeak_range_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "stormpeak_range_elite_01_tempest_titan",
@@ -5396,7 +5396,7 @@
         "high_physical_defense",
         "physical_pressure"
       ],
-      "max_hp": 128682,
+      "max_hp": 43986,
       "physical_attack": 885,
       "magic_attack": 436,
       "defense": 1546,
@@ -5407,7 +5407,7 @@
       "crit_damage": 1.5,
       "crit_resistance": 0.095,
       "attack_speed": 0.75,
-      "base_xp": 618,
+      "base_xp": 211.2,
       "solo_ready": true,
       "coop_allowed": true,
       "party_hp_multiplier_per_extra_member": 0.6,
@@ -5442,7 +5442,7 @@
         }
       ],
       "loot_profile": "stormpeak_range_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "stormpeak_range_elite_02_froststorm_oracle",
@@ -5456,7 +5456,7 @@
         "high_magic_resistance",
         "magic_pressure"
       ],
-      "max_hp": 123534,
+      "max_hp": 50060,
       "physical_attack": 363,
       "magic_attack": 1091,
       "defense": 896,
@@ -5467,7 +5467,7 @@
       "crit_damage": 1.5,
       "crit_resistance": 0.095,
       "attack_speed": 0.81,
-      "base_xp": 645,
+      "base_xp": 261.4,
       "solo_ready": true,
       "coop_allowed": true,
       "party_hp_multiplier_per_extra_member": 0.6,
@@ -5502,7 +5502,7 @@
         }
       ],
       "loot_profile": "stormpeak_range_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "stormpeak_range_elite_03_skyfang_alpha",
@@ -5516,7 +5516,7 @@
         "high_evasion",
         "physical_pressure"
       ],
-      "max_hp": 118891,
+      "max_hp": 39228,
       "physical_attack": 948,
       "magic_attack": 425,
       "defense": 874,
@@ -5527,7 +5527,7 @@
       "crit_damage": 1.5,
       "crit_resistance": 0.095,
       "attack_speed": 1.11,
-      "base_xp": 672,
+      "base_xp": 221.7,
       "solo_ready": true,
       "coop_allowed": true,
       "party_hp_multiplier_per_extra_member": 0.6,
@@ -5562,7 +5562,7 @@
         }
       ],
       "loot_profile": "stormpeak_range_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "stormpeak_range_elite_04_thunderclad_champion",
@@ -5576,7 +5576,7 @@
         "mixed_defense",
         "physical_pressure"
       ],
-      "max_hp": 167286,
+      "max_hp": 29170,
       "physical_attack": 1027,
       "magic_attack": 629,
       "defense": 1120,
@@ -5587,7 +5587,7 @@
       "crit_damage": 1.5,
       "crit_resistance": 0.095,
       "attack_speed": 0.79,
-      "base_xp": 699,
+      "base_xp": 121.9,
       "solo_ready": true,
       "coop_allowed": true,
       "party_hp_multiplier_per_extra_member": 0.6,
@@ -5622,7 +5622,7 @@
         }
       ],
       "loot_profile": "stormpeak_range_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "stormpeak_range_boss_01_the_storm_crown",
@@ -5636,9 +5636,9 @@
         "mixed_pressure",
         "phase_enrage"
       ],
-      "max_hp": 397744,
-      "physical_attack": 974,
-      "magic_attack": 1016,
+      "max_hp": 47371,
+      "physical_attack": 201,
+      "magic_attack": 209,
       "defense": 1120,
       "magic_resistance": 1232,
       "accuracy": 0.95,
@@ -5691,7 +5691,7 @@
         }
       ],
       "loot_profile": "stormpeak_range_boss_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "stormpeak_range_boss_02_the_white_death",
@@ -5705,9 +5705,9 @@
         "very_high_physical_defense",
         "physical_pressure"
       ],
-      "max_hp": 394285,
-      "physical_attack": 1071,
-      "magic_attack": 545,
+      "max_hp": 19580,
+      "physical_attack": 244,
+      "magic_attack": 124,
       "defense": 1590,
       "magic_resistance": 1064,
       "accuracy": 0.95,
@@ -5760,7 +5760,7 @@
         }
       ],
       "loot_profile": "stormpeak_range_boss_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "obsidian_foundry_normal_01_hound",
@@ -5773,7 +5773,7 @@
       "counter_tags": [
         "high_physical_defense"
       ],
-      "max_hp": 40080,
+      "max_hp": 12547,
       "physical_attack": 1208,
       "magic_attack": 115,
       "defense": 1970,
@@ -5784,7 +5784,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.756,
-      "base_xp": 173.4,
+      "base_xp": 54.3,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -5801,7 +5801,7 @@
         }
       ],
       "loot_profile": "obsidian_foundry_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "obsidian_foundry_normal_02_drone",
@@ -5814,7 +5814,7 @@
       "counter_tags": [
         "high_evasion"
       ],
-      "max_hp": 33458,
+      "max_hp": 10530,
       "physical_attack": 1238,
       "magic_attack": 147,
       "defense": 956,
@@ -5825,7 +5825,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 1.086,
-      "base_xp": 181.2,
+      "base_xp": 57.0,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -5851,7 +5851,7 @@
         }
       ],
       "loot_profile": "obsidian_foundry_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "obsidian_foundry_normal_03_wisp",
@@ -5864,7 +5864,7 @@
       "counter_tags": [
         "high_magic_resistance"
       ],
-      "max_hp": 39831,
+      "max_hp": 16012,
       "physical_attack": 248,
       "magic_attack": 1373,
       "defense": 882,
@@ -5875,7 +5875,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.836,
-      "base_xp": 189,
+      "base_xp": 76.0,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -5901,7 +5901,7 @@
         }
       ],
       "loot_profile": "obsidian_foundry_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "obsidian_foundry_normal_04_skitterer",
@@ -5914,7 +5914,7 @@
       "counter_tags": [
         "moderate_evasion"
       ],
-      "max_hp": 38835,
+      "max_hp": 13935,
       "physical_attack": 1287,
       "magic_attack": 258,
       "defense": 1102,
@@ -5925,7 +5925,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 1.016,
-      "base_xp": 196.2,
+      "base_xp": 70.4,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -5951,7 +5951,7 @@
         }
       ],
       "loot_profile": "obsidian_foundry_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "obsidian_foundry_normal_05_serpent",
@@ -5964,7 +5964,7 @@
       "counter_tags": [
         "magic_pressure"
       ],
-      "max_hp": 39432,
+      "max_hp": 16226,
       "physical_attack": 162,
       "magic_attack": 1618,
       "defense": 809,
@@ -5975,7 +5975,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.876,
-      "base_xp": 204,
+      "base_xp": 83.9,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -6001,7 +6001,7 @@
         }
       ],
       "loot_profile": "obsidian_foundry_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "obsidian_foundry_normal_06_brute",
@@ -6014,7 +6014,7 @@
       "counter_tags": [
         "physical_pressure"
       ],
-      "max_hp": 41988,
+      "max_hp": 15760,
       "physical_attack": 1489,
       "magic_attack": 140,
       "defense": 1102,
@@ -6025,7 +6025,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.856,
-      "base_xp": 173.4,
+      "base_xp": 65.1,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -6051,7 +6051,7 @@
         }
       ],
       "loot_profile": "obsidian_foundry_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "obsidian_foundry_normal_07_guardian",
@@ -6064,7 +6064,7 @@
       "counter_tags": [
         "temporary_shield"
       ],
-      "max_hp": 39831,
+      "max_hp": 11871,
       "physical_attack": 946,
       "magic_attack": 603,
       "defense": 1323,
@@ -6075,7 +6075,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.736,
-      "base_xp": 181.2,
+      "base_xp": 54.0,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -6101,7 +6101,7 @@
         }
       ],
       "loot_profile": "obsidian_foundry_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "obsidian_foundry_normal_08_rifleman",
@@ -6114,7 +6114,7 @@
       "counter_tags": [
         "physical_pressure"
       ],
-      "max_hp": 38171,
+      "max_hp": 15208,
       "physical_attack": 1346,
       "magic_attack": 177,
       "defense": 911,
@@ -6125,7 +6125,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.956,
-      "base_xp": 189,
+      "base_xp": 75.3,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -6151,7 +6151,7 @@
         }
       ],
       "loot_profile": "obsidian_foundry_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "obsidian_foundry_normal_09_husk",
@@ -6164,7 +6164,7 @@
       "counter_tags": [
         "mixed_damage"
       ],
-      "max_hp": 41424,
+      "max_hp": 15757,
       "physical_attack": 965,
       "magic_attack": 981,
       "defense": 1058,
@@ -6175,7 +6175,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.856,
-      "base_xp": 196.2,
+      "base_xp": 74.6,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -6201,7 +6201,7 @@
         }
       ],
       "loot_profile": "obsidian_foundry_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "obsidian_foundry_normal_10_spark",
@@ -6214,7 +6214,7 @@
       "counter_tags": [
         "high_evasion"
       ],
-      "max_hp": 37640,
+      "max_hp": 12064,
       "physical_attack": 1208,
       "magic_attack": 144,
       "defense": 956,
@@ -6225,7 +6225,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 1.086,
-      "base_xp": 204,
+      "base_xp": 65.4,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -6251,7 +6251,7 @@
         }
       ],
       "loot_profile": "obsidian_foundry_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "obsidian_foundry_normal_11_beetle",
@@ -6264,7 +6264,7 @@
       "counter_tags": [
         "high_physical_defense"
       ],
-      "max_hp": 40080,
+      "max_hp": 12547,
       "physical_attack": 1238,
       "magic_attack": 118,
       "defense": 1970,
@@ -6275,7 +6275,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.756,
-      "base_xp": 173.4,
+      "base_xp": 54.3,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -6292,7 +6292,7 @@
         }
       ],
       "loot_profile": "obsidian_foundry_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "obsidian_foundry_normal_12_shade",
@@ -6305,7 +6305,7 @@
       "counter_tags": [
         "high_magic_resistance"
       ],
-      "max_hp": 38237,
+      "max_hp": 15372,
       "physical_attack": 248,
       "magic_attack": 1373,
       "defense": 882,
@@ -6316,7 +6316,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.836,
-      "base_xp": 181.2,
+      "base_xp": 72.8,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -6342,7 +6342,7 @@
         }
       ],
       "loot_profile": "obsidian_foundry_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "obsidian_foundry_elite_01_obsidian_juggernaut",
@@ -6356,7 +6356,7 @@
         "high_physical_defense",
         "physical_pressure"
       ],
-      "max_hp": 209940,
+      "max_hp": 60270,
       "physical_attack": 1313,
       "magic_attack": 646,
       "defense": 2029,
@@ -6367,7 +6367,7 @@
       "crit_damage": 1.5,
       "crit_resistance": 0.098,
       "attack_speed": 0.756,
-      "base_xp": 868.2,
+      "base_xp": 249.2,
       "solo_ready": true,
       "coop_allowed": true,
       "party_hp_multiplier_per_extra_member": 0.6,
@@ -6402,7 +6402,7 @@
         }
       ],
       "loot_profile": "obsidian_foundry_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "obsidian_foundry_elite_02_crucible_seer",
@@ -6416,7 +6416,7 @@
         "high_magic_resistance",
         "magic_pressure"
       ],
-      "max_hp": 201543,
+      "max_hp": 69867,
       "physical_attack": 538,
       "magic_attack": 1618,
       "defense": 1176,
@@ -6427,7 +6427,7 @@
       "crit_damage": 1.5,
       "crit_resistance": 0.098,
       "attack_speed": 0.816,
-      "base_xp": 906,
+      "base_xp": 314.1,
       "solo_ready": true,
       "coop_allowed": true,
       "party_hp_multiplier_per_extra_member": 0.6,
@@ -6462,7 +6462,7 @@
         }
       ],
       "loot_profile": "obsidian_foundry_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "obsidian_foundry_elite_03_sootstep_executioner",
@@ -6476,7 +6476,7 @@
         "high_evasion",
         "physical_pressure"
       ],
-      "max_hp": 193967,
+      "max_hp": 52526,
       "physical_attack": 1407,
       "magic_attack": 630,
       "defense": 1147,
@@ -6487,7 +6487,7 @@
       "crit_damage": 1.5,
       "crit_resistance": 0.098,
       "attack_speed": 1.116,
-      "base_xp": 943.8,
+      "base_xp": 255.6,
       "solo_ready": true,
       "coop_allowed": true,
       "party_hp_multiplier_per_extra_member": 0.6,
@@ -6522,7 +6522,7 @@
         }
       ],
       "loot_profile": "obsidian_foundry_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "obsidian_foundry_elite_04_forgeheart_marshal",
@@ -6536,7 +6536,7 @@
         "mixed_defense",
         "physical_pressure"
       ],
-      "max_hp": 272922,
+      "max_hp": 39445,
       "physical_attack": 1523,
       "magic_attack": 933,
       "defense": 1470,
@@ -6547,7 +6547,7 @@
       "crit_damage": 1.5,
       "crit_resistance": 0.098,
       "attack_speed": 0.796,
-      "base_xp": 981.6,
+      "base_xp": 141.9,
       "solo_ready": true,
       "coop_allowed": true,
       "party_hp_multiplier_per_extra_member": 0.6,
@@ -6582,7 +6582,7 @@
         }
       ],
       "loot_profile": "obsidian_foundry_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "obsidian_foundry_boss_01_the_world_anvil",
@@ -6596,9 +6596,9 @@
         "mixed_pressure",
         "phase_enrage"
       ],
-      "max_hp": 648906,
-      "physical_attack": 1445,
-      "magic_attack": 1508,
+      "max_hp": 56043,
+      "physical_attack": 230,
+      "magic_attack": 240,
       "defense": 1470,
       "magic_resistance": 1617,
       "accuracy": 0.956,
@@ -6651,7 +6651,7 @@
         }
       ],
       "loot_profile": "obsidian_foundry_boss_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "obsidian_foundry_boss_02_the_cinder_emperor",
@@ -6665,9 +6665,9 @@
         "very_high_magic_resistance",
         "magic_pressure"
       ],
-      "max_hp": 643264,
-      "physical_attack": 740,
-      "magic_attack": 1765,
+      "max_hp": 57562,
+      "physical_attack": 106,
+      "magic_attack": 252,
       "defense": 1250,
       "magic_resistance": 2087,
       "accuracy": 0.956,
@@ -6720,7 +6720,7 @@
         }
       ],
       "loot_profile": "obsidian_foundry_boss_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "moonveil_necropolis_normal_01_revenant",
@@ -6733,7 +6733,7 @@
       "counter_tags": [
         "high_physical_defense"
       ],
-      "max_hp": 63006,
+      "max_hp": 16214,
       "physical_attack": 1739,
       "magic_attack": 165,
       "defense": 2533,
@@ -6744,7 +6744,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.762,
-      "base_xp": 237.6,
+      "base_xp": 61.1,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -6761,7 +6761,7 @@
         }
       ],
       "loot_profile": "moonveil_necropolis_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "moonveil_necropolis_normal_02_moonbat",
@@ -6774,7 +6774,7 @@
       "counter_tags": [
         "high_evasion"
       ],
-      "max_hp": 52596,
+      "max_hp": 12901,
       "physical_attack": 1783,
       "magic_attack": 212,
       "defense": 1228,
@@ -6785,7 +6785,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 1.092,
-      "base_xp": 247.8,
+      "base_xp": 60.8,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -6811,7 +6811,7 @@
         }
       ],
       "loot_profile": "moonveil_necropolis_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "moonveil_necropolis_normal_03_specter",
@@ -6824,7 +6824,7 @@
       "counter_tags": [
         "high_magic_resistance"
       ],
-      "max_hp": 62615,
+      "max_hp": 20452,
       "physical_attack": 357,
       "magic_attack": 1976,
       "defense": 1134,
@@ -6835,7 +6835,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.842,
-      "base_xp": 258.6,
+      "base_xp": 84.5,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -6861,7 +6861,7 @@
         }
       ],
       "loot_profile": "moonveil_necropolis_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "moonveil_necropolis_normal_04_skulker",
@@ -6874,7 +6874,7 @@
       "counter_tags": [
         "moderate_evasion"
       ],
-      "max_hp": 61049,
+      "max_hp": 17846,
       "physical_attack": 1853,
       "magic_attack": 372,
       "defense": 1417,
@@ -6885,7 +6885,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 1.022,
-      "base_xp": 268.8,
+      "base_xp": 78.6,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -6911,7 +6911,7 @@
         }
       ],
       "loot_profile": "moonveil_necropolis_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "moonveil_necropolis_normal_05_soulflame",
@@ -6924,7 +6924,7 @@
       "counter_tags": [
         "magic_pressure"
       ],
-      "max_hp": 61989,
+      "max_hp": 20753,
       "physical_attack": 233,
       "magic_attack": 2329,
       "defense": 1040,
@@ -6935,7 +6935,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.882,
-      "base_xp": 279,
+      "base_xp": 93.4,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -6961,7 +6961,7 @@
         }
       ],
       "loot_profile": "moonveil_necropolis_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "moonveil_necropolis_normal_06_tombbreaker",
@@ -6974,7 +6974,7 @@
       "counter_tags": [
         "physical_pressure"
       ],
-      "max_hp": 66006,
+      "max_hp": 20693,
       "physical_attack": 2144,
       "magic_attack": 202,
       "defense": 1417,
@@ -6985,7 +6985,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.862,
-      "base_xp": 237.6,
+      "base_xp": 74.5,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -7011,7 +7011,7 @@
         }
       ],
       "loot_profile": "moonveil_necropolis_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "moonveil_necropolis_normal_07_mimic",
@@ -7024,7 +7024,7 @@
       "counter_tags": [
         "temporary_shield"
       ],
-      "max_hp": 62615,
+      "max_hp": 15098,
       "physical_attack": 1361,
       "magic_attack": 868,
       "defense": 1701,
@@ -7035,7 +7035,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.742,
-      "base_xp": 247.8,
+      "base_xp": 59.8,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -7061,7 +7061,7 @@
         }
       ],
       "loot_profile": "moonveil_necropolis_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "moonveil_necropolis_normal_08_archer",
@@ -7074,7 +7074,7 @@
       "counter_tags": [
         "physical_pressure"
       ],
-      "max_hp": 60006,
+      "max_hp": 19381,
       "physical_attack": 1938,
       "magic_attack": 254,
       "defense": 1172,
@@ -7085,7 +7085,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.962,
-      "base_xp": 258.6,
+      "base_xp": 83.5,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -7111,7 +7111,7 @@
         }
       ],
       "loot_profile": "moonveil_necropolis_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "moonveil_necropolis_normal_09_shade",
@@ -7124,7 +7124,7 @@
       "counter_tags": [
         "mixed_damage"
       ],
-      "max_hp": 65119,
+      "max_hp": 20085,
       "physical_attack": 1390,
       "magic_attack": 1412,
       "defense": 1361,
@@ -7135,7 +7135,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.862,
-      "base_xp": 268.8,
+      "base_xp": 82.9,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -7161,7 +7161,7 @@
         }
       ],
       "loot_profile": "moonveil_necropolis_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "moonveil_necropolis_normal_10_wisp",
@@ -7174,7 +7174,7 @@
       "counter_tags": [
         "high_evasion"
       ],
-      "max_hp": 59171,
+      "max_hp": 14822,
       "physical_attack": 1739,
       "magic_attack": 207,
       "defense": 1228,
@@ -7185,7 +7185,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 1.092,
-      "base_xp": 279,
+      "base_xp": 69.9,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -7211,7 +7211,7 @@
         }
       ],
       "loot_profile": "moonveil_necropolis_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "moonveil_necropolis_normal_11_scarab",
@@ -7224,7 +7224,7 @@
       "counter_tags": [
         "high_physical_defense"
       ],
-      "max_hp": 63006,
+      "max_hp": 16214,
       "physical_attack": 1783,
       "magic_attack": 169,
       "defense": 2533,
@@ -7235,7 +7235,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.762,
-      "base_xp": 237.6,
+      "base_xp": 61.1,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -7252,7 +7252,7 @@
         }
       ],
       "loot_profile": "moonveil_necropolis_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "moonveil_necropolis_normal_12_priest",
@@ -7265,7 +7265,7 @@
       "counter_tags": [
         "high_magic_resistance"
       ],
-      "max_hp": 60110,
+      "max_hp": 19634,
       "physical_attack": 357,
       "magic_attack": 1976,
       "defense": 1134,
@@ -7276,7 +7276,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.842,
-      "base_xp": 247.8,
+      "base_xp": 80.9,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -7302,7 +7302,7 @@
         }
       ],
       "loot_profile": "moonveil_necropolis_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "moonveil_necropolis_elite_01_mausoleum_guardian",
@@ -7316,7 +7316,7 @@
         "high_physical_defense",
         "physical_pressure"
       ],
-      "max_hp": 330032,
+      "max_hp": 76940,
       "physical_attack": 1891,
       "magic_attack": 930,
       "defense": 2608,
@@ -7327,7 +7327,7 @@
       "crit_damage": 1.5,
       "crit_resistance": 0.101,
       "attack_speed": 0.762,
-      "base_xp": 1188.6,
+      "base_xp": 277.1,
       "solo_ready": true,
       "coop_allowed": true,
       "party_hp_multiplier_per_extra_member": 0.6,
@@ -7362,7 +7362,7 @@
         }
       ],
       "loot_profile": "moonveil_necropolis_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "moonveil_necropolis_elite_02_moonveil_necromancer",
@@ -7376,7 +7376,7 @@
         "high_magic_resistance",
         "magic_pressure"
       ],
-      "max_hp": 316831,
+      "max_hp": 89202,
       "physical_attack": 775,
       "magic_attack": 2329,
       "defense": 1512,
@@ -7387,7 +7387,7 @@
       "crit_damage": 1.5,
       "crit_resistance": 0.101,
       "attack_speed": 0.822,
-      "base_xp": 1240.2,
+      "base_xp": 349.2,
       "solo_ready": true,
       "coop_allowed": true,
       "party_hp_multiplier_per_extra_member": 0.6,
@@ -7422,7 +7422,7 @@
         }
       ],
       "loot_profile": "moonveil_necropolis_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "moonveil_necropolis_elite_03_gravewind_assassin",
@@ -7436,7 +7436,7 @@
         "high_evasion",
         "physical_pressure"
       ],
-      "max_hp": 304921,
+      "max_hp": 62894,
       "physical_attack": 2025,
       "magic_attack": 908,
       "defense": 1474,
@@ -7447,7 +7447,7 @@
       "crit_damage": 1.5,
       "crit_resistance": 0.101,
       "attack_speed": 1.122,
-      "base_xp": 1292.4,
+      "base_xp": 266.6,
       "solo_ready": true,
       "coop_allowed": true,
       "party_hp_multiplier_per_extra_member": 0.6,
@@ -7482,7 +7482,7 @@
         }
       ],
       "loot_profile": "moonveil_necropolis_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "moonveil_necropolis_elite_04_crypt_lord",
@@ -7496,7 +7496,7 @@
         "mixed_defense",
         "physical_pressure"
       ],
-      "max_hp": 429041,
+      "max_hp": 49868,
       "physical_attack": 2193,
       "magic_attack": 1344,
       "defense": 1890,
@@ -7507,7 +7507,7 @@
       "crit_damage": 1.5,
       "crit_resistance": 0.101,
       "attack_speed": 0.802,
-      "base_xp": 1344,
+      "base_xp": 156.2,
       "solo_ready": true,
       "coop_allowed": true,
       "party_hp_multiplier_per_extra_member": 0.6,
@@ -7542,7 +7542,7 @@
         }
       ],
       "loot_profile": "moonveil_necropolis_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "moonveil_necropolis_boss_01_the_pale_regent",
@@ -7556,9 +7556,9 @@
         "mixed_pressure",
         "phase_enrage"
       ],
-      "max_hp": 1020098,
-      "physical_attack": 2080,
-      "magic_attack": 2170,
+      "max_hp": 65899,
+      "physical_attack": 316,
+      "magic_attack": 330,
       "defense": 1890,
       "magic_resistance": 2079,
       "accuracy": 0.962,
@@ -7611,7 +7611,7 @@
         }
       ],
       "loot_profile": "moonveil_necropolis_boss_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "moonveil_necropolis_boss_02_the_moon_eater",
@@ -7625,9 +7625,9 @@
         "very_high_magic_resistance",
         "magic_pressure"
       ],
-      "max_hp": 1011228,
-      "physical_attack": 1066,
-      "magic_attack": 2541,
+      "max_hp": 67559,
+      "physical_attack": 138,
+      "magic_attack": 328,
       "defense": 1606,
       "magic_resistance": 2684,
       "accuracy": 0.962,
@@ -7680,7 +7680,7 @@
         }
       ],
       "loot_profile": "moonveil_necropolis_boss_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "verdant_expanse_normal_01_gorilla",
@@ -7693,7 +7693,7 @@
       "counter_tags": [
         "high_physical_defense"
       ],
-      "max_hp": 100519,
+      "max_hp": 21806,
       "physical_attack": 2534,
       "magic_attack": 241,
       "defense": 3283,
@@ -7704,7 +7704,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.768,
-      "base_xp": 328.8,
+      "base_xp": 71.3,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -7721,7 +7721,7 @@
         }
       ],
       "loot_profile": "verdant_expanse_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "verdant_expanse_normal_02_mantis",
@@ -7734,7 +7734,7 @@
       "counter_tags": [
         "high_evasion"
       ],
-      "max_hp": 83912,
+      "max_hp": 18314,
       "physical_attack": 2597,
       "magic_attack": 308,
       "defense": 1592,
@@ -7745,7 +7745,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 1.098,
-      "base_xp": 343.2,
+      "base_xp": 74.9,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -7771,7 +7771,7 @@
         }
       ],
       "loot_profile": "verdant_expanse_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "verdant_expanse_normal_03_oracle",
@@ -7784,7 +7784,7 @@
       "counter_tags": [
         "high_magic_resistance"
       ],
-      "max_hp": 99895,
+      "max_hp": 27887,
       "physical_attack": 521,
       "magic_attack": 2879,
       "defense": 1470,
@@ -7795,7 +7795,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.848,
-      "base_xp": 357.6,
+      "base_xp": 99.8,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -7821,7 +7821,7 @@
         }
       ],
       "loot_profile": "verdant_expanse_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "verdant_expanse_normal_04_thorncat",
@@ -7834,7 +7834,7 @@
       "counter_tags": [
         "moderate_evasion"
       ],
-      "max_hp": 97398,
+      "max_hp": 24501,
       "physical_attack": 2699,
       "magic_attack": 542,
       "defense": 1838,
@@ -7845,7 +7845,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 1.028,
-      "base_xp": 372,
+      "base_xp": 93.6,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -7871,7 +7871,7 @@
         }
       ],
       "loot_profile": "verdant_expanse_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "verdant_expanse_normal_05_sunspore",
@@ -7884,7 +7884,7 @@
       "counter_tags": [
         "magic_pressure"
       ],
-      "max_hp": 98896,
+      "max_hp": 28234,
       "physical_attack": 339,
       "magic_attack": 3393,
       "defense": 1348,
@@ -7895,7 +7895,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.888,
-      "base_xp": 385.8,
+      "base_xp": 110.1,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -7921,7 +7921,7 @@
         }
       ],
       "loot_profile": "verdant_expanse_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "verdant_expanse_normal_06_brute",
@@ -7934,7 +7934,7 @@
       "counter_tags": [
         "physical_pressure"
       ],
-      "max_hp": 105306,
+      "max_hp": 27626,
       "physical_attack": 3124,
       "magic_attack": 294,
       "defense": 1838,
@@ -7945,7 +7945,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.868,
-      "base_xp": 328.8,
+      "base_xp": 86.3,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -7971,7 +7971,7 @@
         }
       ],
       "loot_profile": "verdant_expanse_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "verdant_expanse_normal_07_guardian",
@@ -7984,7 +7984,7 @@
       "counter_tags": [
         "temporary_shield"
       ],
-      "max_hp": 99895,
+      "max_hp": 20687,
       "physical_attack": 1983,
       "magic_attack": 1265,
       "defense": 2205,
@@ -7995,7 +7995,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.748,
-      "base_xp": 343.2,
+      "base_xp": 71.1,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -8021,7 +8021,7 @@
         }
       ],
       "loot_profile": "verdant_expanse_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "verdant_expanse_normal_08_stalker",
@@ -8034,7 +8034,7 @@
       "counter_tags": [
         "physical_pressure"
       ],
-      "max_hp": 95733,
+      "max_hp": 26485,
       "physical_attack": 2823,
       "magic_attack": 370,
       "defense": 1519,
@@ -8045,7 +8045,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.968,
-      "base_xp": 357.6,
+      "base_xp": 98.9,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -8071,7 +8071,7 @@
         }
       ],
       "loot_profile": "verdant_expanse_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "verdant_expanse_normal_09_husk",
@@ -8084,7 +8084,7 @@
       "counter_tags": [
         "mixed_damage"
       ],
-      "max_hp": 103891,
+      "max_hp": 27498,
       "physical_attack": 2025,
       "magic_attack": 2057,
       "defense": 1764,
@@ -8095,7 +8095,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.868,
-      "base_xp": 372,
+      "base_xp": 98.5,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -8121,7 +8121,7 @@
         }
       ],
       "loot_profile": "verdant_expanse_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "verdant_expanse_normal_10_sprite",
@@ -8134,7 +8134,7 @@
       "counter_tags": [
         "high_evasion"
       ],
-      "max_hp": 94401,
+      "max_hp": 21007,
       "physical_attack": 2534,
       "magic_attack": 301,
       "defense": 1592,
@@ -8145,7 +8145,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 1.098,
-      "base_xp": 385.8,
+      "base_xp": 85.9,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -8171,7 +8171,7 @@
         }
       ],
       "loot_profile": "verdant_expanse_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "verdant_expanse_normal_11_beetle",
@@ -8184,7 +8184,7 @@
       "counter_tags": [
         "high_physical_defense"
       ],
-      "max_hp": 100519,
+      "max_hp": 21806,
       "physical_attack": 2597,
       "magic_attack": 247,
       "defense": 3283,
@@ -8195,7 +8195,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.768,
-      "base_xp": 328.8,
+      "base_xp": 71.3,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -8212,7 +8212,7 @@
         }
       ],
       "loot_profile": "verdant_expanse_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "verdant_expanse_normal_12_slime",
@@ -8225,7 +8225,7 @@
       "counter_tags": [
         "high_magic_resistance"
       ],
-      "max_hp": 95899,
+      "max_hp": 26771,
       "physical_attack": 521,
       "magic_attack": 2879,
       "defense": 1470,
@@ -8236,7 +8236,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.848,
-      "base_xp": 343.2,
+      "base_xp": 95.8,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -8262,7 +8262,7 @@
         }
       ],
       "loot_profile": "verdant_expanse_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "verdant_expanse_elite_01_elder_ironbark",
@@ -8276,7 +8276,7 @@
         "high_physical_defense",
         "physical_pressure"
       ],
-      "max_hp": 526530,
+      "max_hp": 102586,
       "physical_attack": 2754,
       "magic_attack": 1355,
       "defense": 3381,
@@ -8287,7 +8287,7 @@
       "crit_damage": 1.5,
       "crit_resistance": 0.104,
       "attack_speed": 0.768,
-      "base_xp": 1644.6,
+      "base_xp": 320.4,
       "solo_ready": true,
       "coop_allowed": true,
       "party_hp_multiplier_per_extra_member": 0.6,
@@ -8322,7 +8322,7 @@
         }
       ],
       "loot_profile": "verdant_expanse_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "verdant_expanse_elite_02_venom_bloom_seer",
@@ -8336,7 +8336,7 @@
         "high_magic_resistance",
         "magic_pressure"
       ],
-      "max_hp": 505469,
+      "max_hp": 121186,
       "physical_attack": 1129,
       "magic_attack": 3393,
       "defense": 1960,
@@ -8347,7 +8347,7 @@
       "crit_damage": 1.5,
       "crit_resistance": 0.104,
       "attack_speed": 0.828,
-      "base_xp": 1716,
+      "base_xp": 411.4,
       "solo_ready": true,
       "coop_allowed": true,
       "party_hp_multiplier_per_extra_member": 0.6,
@@ -8382,7 +8382,7 @@
         }
       ],
       "loot_profile": "verdant_expanse_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "verdant_expanse_elite_03_razorvine_panther",
@@ -8396,7 +8396,7 @@
         "high_evasion",
         "physical_pressure"
       ],
-      "max_hp": 486468,
+      "max_hp": 90266,
       "physical_attack": 2950,
       "magic_attack": 1322,
       "defense": 1911,
@@ -8407,7 +8407,7 @@
       "crit_damage": 1.5,
       "crit_resistance": 0.104,
       "attack_speed": 1.128,
-      "base_xp": 1787.4,
+      "base_xp": 331.7,
       "solo_ready": true,
       "coop_allowed": true,
       "party_hp_multiplier_per_extra_member": 0.6,
@@ -8442,7 +8442,7 @@
         }
       ],
       "loot_profile": "verdant_expanse_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "verdant_expanse_elite_04_primal_warchief",
@@ -8456,7 +8456,7 @@
         "mixed_defense",
         "physical_pressure"
       ],
-      "max_hp": 684490,
+      "max_hp": 67130,
       "physical_attack": 3195,
       "magic_attack": 1958,
       "defense": 2450,
@@ -8467,7 +8467,7 @@
       "crit_damage": 1.5,
       "crit_resistance": 0.104,
       "attack_speed": 0.808,
-      "base_xp": 1858.8,
+      "base_xp": 182.3,
       "solo_ready": true,
       "coop_allowed": true,
       "party_hp_multiplier_per_extra_member": 0.6,
@@ -8502,7 +8502,7 @@
         }
       ],
       "loot_profile": "verdant_expanse_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "verdant_expanse_boss_01_the_root_king",
@@ -8516,9 +8516,9 @@
         "mixed_pressure",
         "phase_enrage"
       ],
-      "max_hp": 1627458,
-      "physical_attack": 3030,
-      "magic_attack": 3162,
+      "max_hp": 83282,
+      "physical_attack": 288,
+      "magic_attack": 300,
       "defense": 2450,
       "magic_resistance": 2695,
       "accuracy": 0.968,
@@ -8571,7 +8571,7 @@
         }
       ],
       "loot_profile": "verdant_expanse_boss_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "verdant_expanse_boss_02_the_verdant_maw",
@@ -8585,9 +8585,9 @@
         "very_high_physical_defense",
         "physical_pressure"
       ],
-      "max_hp": 1613306,
-      "physical_attack": 3332,
-      "magic_attack": 1697,
+      "max_hp": 33379,
+      "physical_attack": 347,
+      "magic_attack": 176,
       "defense": 3479,
       "magic_resistance": 2328,
       "accuracy": 0.968,
@@ -8640,7 +8640,7 @@
         }
       ],
       "loot_profile": "verdant_expanse_boss_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "crystal_rift_normal_01_golem",
@@ -8653,7 +8653,7 @@
       "counter_tags": [
         "high_physical_defense"
       ],
-      "max_hp": 158019,
+      "max_hp": 27396,
       "physical_attack": 3648,
       "magic_attack": 347,
       "defense": 4221,
@@ -8664,7 +8664,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.774,
-      "base_xp": 450,
+      "base_xp": 78.0,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -8681,7 +8681,7 @@
         }
       ],
       "loot_profile": "crystal_rift_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "crystal_rift_normal_02_shardwing",
@@ -8694,7 +8694,7 @@
       "counter_tags": [
         "high_evasion"
       ],
-      "max_hp": 131912,
+      "max_hp": 20743,
       "physical_attack": 3739,
       "magic_attack": 444,
       "defense": 2048,
@@ -8705,7 +8705,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 1.104,
-      "base_xp": 469.8,
+      "base_xp": 73.9,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -8731,7 +8731,7 @@
         }
       ],
       "loot_profile": "crystal_rift_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "crystal_rift_normal_03_wisp",
@@ -8744,7 +8744,7 @@
       "counter_tags": [
         "high_magic_resistance"
       ],
-      "max_hp": 157038,
+      "max_hp": 35256,
       "physical_attack": 749,
       "magic_attack": 4145,
       "defense": 1890,
@@ -8755,7 +8755,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.854,
-      "base_xp": 489.6,
+      "base_xp": 109.9,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -8781,7 +8781,7 @@
         }
       ],
       "loot_profile": "crystal_rift_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "crystal_rift_normal_04_stalker",
@@ -8794,7 +8794,7 @@
       "counter_tags": [
         "moderate_evasion"
       ],
-      "max_hp": 153112,
+      "max_hp": 29940,
       "physical_attack": 3886,
       "magic_attack": 780,
       "defense": 2362,
@@ -8805,7 +8805,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 1.034,
-      "base_xp": 508.8,
+      "base_xp": 99.5,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -8831,7 +8831,7 @@
         }
       ],
       "loot_profile": "crystal_rift_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "crystal_rift_normal_05_crystal",
@@ -8844,7 +8844,7 @@
       "counter_tags": [
         "magic_pressure"
       ],
-      "max_hp": 155467,
+      "max_hp": 35658,
       "physical_attack": 488,
       "magic_attack": 4885,
       "defense": 1733,
@@ -8855,7 +8855,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.894,
-      "base_xp": 528.6,
+      "base_xp": 121.2,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -8881,7 +8881,7 @@
         }
       ],
       "loot_profile": "crystal_rift_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "crystal_rift_normal_06_brute",
@@ -8894,7 +8894,7 @@
       "counter_tags": [
         "physical_pressure"
       ],
-      "max_hp": 165544,
+      "max_hp": 35155,
       "physical_attack": 4497,
       "magic_attack": 423,
       "defense": 2362,
@@ -8905,7 +8905,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.874,
-      "base_xp": 450,
+      "base_xp": 95.6,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -8931,7 +8931,7 @@
         }
       ],
       "loot_profile": "crystal_rift_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "crystal_rift_normal_07_guardian",
@@ -8944,7 +8944,7 @@
       "counter_tags": [
         "temporary_shield"
       ],
-      "max_hp": 157038,
+      "max_hp": 26368,
       "physical_attack": 2855,
       "magic_attack": 1821,
       "defense": 2835,
@@ -8955,7 +8955,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.754,
-      "base_xp": 469.8,
+      "base_xp": 78.9,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -8981,7 +8981,7 @@
         }
       ],
       "loot_profile": "crystal_rift_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "crystal_rift_normal_08_marksman",
@@ -8994,7 +8994,7 @@
       "counter_tags": [
         "physical_pressure"
       ],
-      "max_hp": 150495,
+      "max_hp": 33627,
       "physical_attack": 4065,
       "magic_attack": 533,
       "defense": 1953,
@@ -9005,7 +9005,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.974,
-      "base_xp": 489.6,
+      "base_xp": 109.4,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -9031,7 +9031,7 @@
         }
       ],
       "loot_profile": "crystal_rift_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "crystal_rift_normal_09_husk",
@@ -9044,7 +9044,7 @@
       "counter_tags": [
         "mixed_damage"
       ],
-      "max_hp": 163319,
+      "max_hp": 35014,
       "physical_attack": 2915,
       "magic_attack": 2961,
       "defense": 2268,
@@ -9055,7 +9055,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.874,
-      "base_xp": 508.8,
+      "base_xp": 109.1,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -9081,7 +9081,7 @@
         }
       ],
       "loot_profile": "crystal_rift_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "crystal_rift_normal_10_sprite",
@@ -9094,7 +9094,7 @@
       "counter_tags": [
         "high_evasion"
       ],
-      "max_hp": 148401,
+      "max_hp": 23839,
       "physical_attack": 3648,
       "magic_attack": 434,
       "defense": 2048,
@@ -9105,7 +9105,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 1.104,
-      "base_xp": 528.6,
+      "base_xp": 84.9,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -9131,7 +9131,7 @@
         }
       ],
       "loot_profile": "crystal_rift_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "crystal_rift_normal_11_scarab",
@@ -9144,7 +9144,7 @@
       "counter_tags": [
         "high_physical_defense"
       ],
-      "max_hp": 158019,
+      "max_hp": 27396,
       "physical_attack": 3739,
       "magic_attack": 355,
       "defense": 4221,
@@ -9155,7 +9155,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.774,
-      "base_xp": 450,
+      "base_xp": 78.0,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -9172,7 +9172,7 @@
         }
       ],
       "loot_profile": "crystal_rift_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "crystal_rift_normal_12_ooze",
@@ -9185,7 +9185,7 @@
       "counter_tags": [
         "high_magic_resistance"
       ],
-      "max_hp": 150756,
+      "max_hp": 33845,
       "physical_attack": 749,
       "magic_attack": 4145,
       "defense": 1890,
@@ -9196,7 +9196,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.854,
-      "base_xp": 469.8,
+      "base_xp": 105.5,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -9222,7 +9222,7 @@
         }
       ],
       "loot_profile": "crystal_rift_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "crystal_rift_elite_01_prismatic_bulwark",
@@ -9236,7 +9236,7 @@
         "high_physical_defense",
         "physical_pressure"
       ],
-      "max_hp": 827720,
+      "max_hp": 130809,
       "physical_attack": 3965,
       "magic_attack": 1951,
       "defense": 4347,
@@ -9247,7 +9247,7 @@
       "crit_damage": 1.5,
       "crit_resistance": 0.107,
       "attack_speed": 0.774,
-      "base_xp": 2251.2,
+      "base_xp": 355.8,
       "solo_ready": true,
       "coop_allowed": true,
       "party_hp_multiplier_per_extra_member": 0.6,
@@ -9282,7 +9282,7 @@
         }
       ],
       "loot_profile": "crystal_rift_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "crystal_rift_elite_02_choir_of_shards",
@@ -9296,7 +9296,7 @@
         "high_magic_resistance",
         "magic_pressure"
       ],
-      "max_hp": 794611,
+      "max_hp": 151835,
       "physical_attack": 1626,
       "magic_attack": 4885,
       "defense": 2520,
@@ -9307,7 +9307,7 @@
       "crit_damage": 1.5,
       "crit_resistance": 0.107,
       "attack_speed": 0.834,
-      "base_xp": 2349,
+      "base_xp": 448.8,
       "solo_ready": true,
       "coop_allowed": true,
       "party_hp_multiplier_per_extra_member": 0.6,
@@ -9342,7 +9342,7 @@
         }
       ],
       "loot_profile": "crystal_rift_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "crystal_rift_elite_03_riftclaw_prowler",
@@ -9356,7 +9356,7 @@
         "high_evasion",
         "physical_pressure"
       ],
-      "max_hp": 764741,
+      "max_hp": 103241,
       "physical_attack": 4247,
       "magic_attack": 1903,
       "defense": 2457,
@@ -9367,7 +9367,7 @@
       "crit_damage": 1.5,
       "crit_resistance": 0.107,
       "attack_speed": 1.134,
-      "base_xp": 2446.8,
+      "base_xp": 330.3,
       "solo_ready": true,
       "coop_allowed": true,
       "party_hp_multiplier_per_extra_member": 0.6,
@@ -9402,7 +9402,7 @@
         }
       ],
       "loot_profile": "crystal_rift_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "crystal_rift_elite_04_crystal_warden",
@@ -9416,7 +9416,7 @@
         "mixed_defense",
         "physical_pressure"
       ],
-      "max_hp": 1076036,
+      "max_hp": 83231,
       "physical_attack": 4600,
       "magic_attack": 2818,
       "defense": 3150,
@@ -9427,7 +9427,7 @@
       "crit_damage": 1.5,
       "crit_resistance": 0.107,
       "attack_speed": 0.814,
-      "base_xp": 2544.6,
+      "base_xp": 196.8,
       "solo_ready": true,
       "coop_allowed": true,
       "party_hp_multiplier_per_extra_member": 0.6,
@@ -9462,7 +9462,7 @@
         }
       ],
       "loot_profile": "crystal_rift_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "crystal_rift_boss_01_the_crystal_king",
@@ -9476,9 +9476,9 @@
         "mixed_pressure",
         "phase_enrage"
       ],
-      "max_hp": 2558408,
-      "physical_attack": 4362,
-      "magic_attack": 4552,
+      "max_hp": 100032,
+      "physical_attack": 314,
+      "magic_attack": 328,
       "defense": 3150,
       "magic_resistance": 3465,
       "accuracy": 0.974,
@@ -9531,7 +9531,7 @@
         }
       ],
       "loot_profile": "crystal_rift_boss_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "crystal_rift_boss_02_the_rift_sovereign",
@@ -9545,9 +9545,9 @@
         "very_high_magic_resistance",
         "magic_pressure"
       ],
-      "max_hp": 2536161,
-      "physical_attack": 2236,
-      "magic_attack": 5330,
+      "max_hp": 105047,
+      "physical_attack": 145,
+      "magic_attack": 346,
       "defense": 2678,
       "magic_resistance": 4473,
       "accuracy": 0.974,
@@ -9600,7 +9600,7 @@
         }
       ],
       "loot_profile": "crystal_rift_boss_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "voidborne_citadel_normal_01_sentinel",
@@ -9613,7 +9613,7 @@
       "counter_tags": [
         "high_physical_defense"
       ],
-      "max_hp": 249516,
+      "max_hp": 30869,
       "physical_attack": 5271,
       "magic_attack": 501,
       "defense": 5440,
@@ -9624,7 +9624,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.78,
-      "base_xp": 618.6,
+      "base_xp": 76.5,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -9641,7 +9641,7 @@
         }
       ],
       "loot_profile": "voidborne_citadel_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "voidborne_citadel_normal_02_imp",
@@ -9654,7 +9654,7 @@
       "counter_tags": [
         "high_evasion"
       ],
-      "max_hp": 208291,
+      "max_hp": 26814,
       "physical_attack": 5403,
       "magic_attack": 642,
       "defense": 2639,
@@ -9665,7 +9665,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 1.11,
-      "base_xp": 645,
+      "base_xp": 83.0,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -9691,7 +9691,7 @@
         }
       ],
       "loot_profile": "voidborne_citadel_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "voidborne_citadel_normal_03_adept",
@@ -9704,7 +9704,7 @@
       "counter_tags": [
         "high_magic_resistance"
       ],
-      "max_hp": 247966,
+      "max_hp": 40194,
       "physical_attack": 1083,
       "magic_attack": 5989,
       "defense": 2436,
@@ -9715,7 +9715,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.86,
-      "base_xp": 672,
+      "base_xp": 108.9,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -9741,7 +9741,7 @@
         }
       ],
       "loot_profile": "voidborne_citadel_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "voidborne_citadel_normal_04_hound",
@@ -9754,7 +9754,7 @@
       "counter_tags": [
         "moderate_evasion"
       ],
-      "max_hp": 241767,
+      "max_hp": 36613,
       "physical_attack": 5615,
       "magic_attack": 1128,
       "defense": 3045,
@@ -9765,7 +9765,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 1.04,
-      "base_xp": 699,
+      "base_xp": 105.9,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -9791,7 +9791,7 @@
         }
       ],
       "loot_profile": "voidborne_citadel_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "voidborne_citadel_normal_05_spark",
@@ -9804,7 +9804,7 @@
       "counter_tags": [
         "magic_pressure"
       ],
-      "max_hp": 245486,
+      "max_hp": 40711,
       "physical_attack": 705,
       "magic_attack": 7059,
       "defense": 2233,
@@ -9815,7 +9815,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.9,
-      "base_xp": 726,
+      "base_xp": 120.4,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -9841,7 +9841,7 @@
         }
       ],
       "loot_profile": "voidborne_citadel_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "voidborne_citadel_normal_06_brute",
@@ -9854,7 +9854,7 @@
       "counter_tags": [
         "physical_pressure"
       ],
-      "max_hp": 261397,
+      "max_hp": 39710,
       "physical_attack": 6497,
       "magic_attack": 611,
       "defense": 3045,
@@ -9865,7 +9865,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.88,
-      "base_xp": 618.6,
+      "base_xp": 94.0,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -9891,7 +9891,7 @@
         }
       ],
       "loot_profile": "voidborne_citadel_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "voidborne_citadel_normal_07_guardian",
@@ -9904,7 +9904,7 @@
       "counter_tags": [
         "temporary_shield"
       ],
-      "max_hp": 247966,
+      "max_hp": 29606,
       "physical_attack": 4125,
       "magic_attack": 2631,
       "defense": 3654,
@@ -9915,7 +9915,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.76,
-      "base_xp": 645,
+      "base_xp": 77.0,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -9941,7 +9941,7 @@
         }
       ],
       "loot_profile": "voidborne_citadel_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "voidborne_citadel_normal_08_cultist",
@@ -9954,7 +9954,7 @@
       "counter_tags": [
         "physical_pressure"
       ],
-      "max_hp": 237634,
+      "max_hp": 38165,
       "physical_attack": 5873,
       "magic_attack": 770,
       "defense": 2517,
@@ -9965,7 +9965,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.98,
-      "base_xp": 672,
+      "base_xp": 107.9,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -9991,7 +9991,7 @@
         }
       ],
       "loot_profile": "voidborne_citadel_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "voidborne_citadel_normal_09_legionnaire",
@@ -10004,7 +10004,7 @@
       "counter_tags": [
         "mixed_damage"
       ],
-      "max_hp": 257885,
+      "max_hp": 39635,
       "physical_attack": 4211,
       "magic_attack": 4278,
       "defense": 2923,
@@ -10015,7 +10015,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.88,
-      "base_xp": 699,
+      "base_xp": 107.4,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -10041,7 +10041,7 @@
         }
       ],
       "loot_profile": "voidborne_citadel_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "voidborne_citadel_normal_10_wisp",
@@ -10054,7 +10054,7 @@
       "counter_tags": [
         "high_evasion"
       ],
-      "max_hp": 234328,
+      "max_hp": 30734,
       "physical_attack": 5271,
       "magic_attack": 626,
       "defense": 2639,
@@ -10065,7 +10065,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 1.11,
-      "base_xp": 726,
+      "base_xp": 95.2,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -10091,7 +10091,7 @@
         }
       ],
       "loot_profile": "voidborne_citadel_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "voidborne_citadel_normal_11_scarab",
@@ -10104,7 +10104,7 @@
       "counter_tags": [
         "high_physical_defense"
       ],
-      "max_hp": 249516,
+      "max_hp": 30869,
       "physical_attack": 5403,
       "magic_attack": 513,
       "defense": 5440,
@@ -10115,7 +10115,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.78,
-      "base_xp": 618.6,
+      "base_xp": 76.5,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -10132,7 +10132,7 @@
         }
       ],
       "loot_profile": "voidborne_citadel_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "voidborne_citadel_normal_12_slime",
@@ -10145,7 +10145,7 @@
       "counter_tags": [
         "high_magic_resistance"
       ],
-      "max_hp": 238047,
+      "max_hp": 38586,
       "physical_attack": 1083,
       "magic_attack": 5989,
       "defense": 2436,
@@ -10156,7 +10156,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.86,
-      "base_xp": 645,
+      "base_xp": 104.6,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -10182,7 +10182,7 @@
         }
       ],
       "loot_profile": "voidborne_citadel_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "voidborne_citadel_elite_01_citadel_bulwark",
@@ -10196,7 +10196,7 @@
         "high_physical_defense",
         "physical_pressure"
       ],
-      "max_hp": 1306987,
+      "max_hp": 146713,
       "physical_attack": 5729,
       "magic_attack": 2819,
       "defense": 5603,
@@ -10207,7 +10207,7 @@
       "crit_damage": 1.5,
       "crit_resistance": 0.11,
       "attack_speed": 0.78,
-      "base_xp": 3091.8,
+      "base_xp": 347.1,
       "solo_ready": true,
       "coop_allowed": true,
       "party_hp_multiplier_per_extra_member": 0.6,
@@ -10242,7 +10242,7 @@
         }
       ],
       "loot_profile": "voidborne_citadel_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "voidborne_citadel_elite_02_void_cantor",
@@ -10256,7 +10256,7 @@
         "high_magic_resistance",
         "magic_pressure"
       ],
-      "max_hp": 1254708,
+      "max_hp": 171522,
       "physical_attack": 2349,
       "magic_attack": 7059,
       "defense": 3248,
@@ -10267,7 +10267,7 @@
       "crit_damage": 1.5,
       "crit_resistance": 0.11,
       "attack_speed": 0.84,
-      "base_xp": 3226.2,
+      "base_xp": 441.0,
       "solo_ready": true,
       "coop_allowed": true,
       "party_hp_multiplier_per_extra_member": 0.6,
@@ -10302,7 +10302,7 @@
         }
       ],
       "loot_profile": "voidborne_citadel_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "voidborne_citadel_elite_03_night_riftstalker",
@@ -10316,7 +10316,7 @@
         "high_evasion",
         "physical_pressure"
       ],
-      "max_hp": 1207543,
+      "max_hp": 127978,
       "physical_attack": 6136,
       "magic_attack": 2750,
       "defense": 3167,
@@ -10327,7 +10327,7 @@
       "crit_damage": 1.5,
       "crit_resistance": 0.11,
       "attack_speed": 1.14,
-      "base_xp": 3360.6,
+      "base_xp": 356.2,
       "solo_ready": true,
       "coop_allowed": true,
       "party_hp_multiplier_per_extra_member": 0.6,
@@ -10362,7 +10362,7 @@
         }
       ],
       "loot_profile": "voidborne_citadel_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "voidborne_citadel_elite_04_dread_marshal",
@@ -10376,7 +10376,7 @@
         "mixed_defense",
         "physical_pressure"
       ],
-      "max_hp": 1699084,
+      "max_hp": 93122,
       "physical_attack": 6646,
       "magic_attack": 4072,
       "defense": 4060,
@@ -10387,7 +10387,7 @@
       "crit_damage": 1.5,
       "crit_resistance": 0.11,
       "attack_speed": 0.82,
-      "base_xp": 3495,
+      "base_xp": 191.6,
       "solo_ready": true,
       "coop_allowed": true,
       "party_hp_multiplier_per_extra_member": 0.6,
@@ -10422,7 +10422,7 @@
         }
       ],
       "loot_profile": "voidborne_citadel_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "voidborne_citadel_boss_01_the_null_commander",
@@ -10436,9 +10436,9 @@
         "mixed_pressure",
         "phase_enrage"
       ],
-      "max_hp": 4039779,
-      "physical_attack": 6302,
-      "magic_attack": 6577,
+      "max_hp": 106553,
+      "physical_attack": 321,
+      "magic_attack": 335,
       "defense": 4060,
       "magic_resistance": 4466,
       "accuracy": 0.98,
@@ -10491,7 +10491,7 @@
         }
       ],
       "loot_profile": "voidborne_citadel_boss_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "voidborne_citadel_boss_02_the_void_herald",
@@ -10505,9 +10505,9 @@
         "very_high_magic_resistance",
         "magic_pressure"
       ],
-      "max_hp": 4004651,
-      "physical_attack": 3230,
-      "magic_attack": 7700,
+      "max_hp": 113677,
+      "physical_attack": 149,
+      "magic_attack": 354,
       "defense": 3451,
       "magic_resistance": 5765,
       "accuracy": 0.98,
@@ -10560,7 +10560,7 @@
         }
       ],
       "loot_profile": "voidborne_citadel_boss_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "astral_wastes_normal_01_carapace",
@@ -10573,7 +10573,7 @@
       "counter_tags": [
         "high_physical_defense"
       ],
-      "max_hp": 396313,
+      "max_hp": 35491,
       "physical_attack": 7652,
       "magic_attack": 727,
       "defense": 7035,
@@ -10584,7 +10584,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.786,
-      "base_xp": 852.6,
+      "base_xp": 76.4,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -10601,7 +10601,7 @@
         }
       ],
       "loot_profile": "astral_wastes_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "astral_wastes_normal_02_wisp",
@@ -10614,7 +10614,7 @@
       "counter_tags": [
         "high_evasion"
       ],
-      "max_hp": 330835,
+      "max_hp": 25820,
       "physical_attack": 7843,
       "magic_attack": 932,
       "defense": 3412,
@@ -10625,7 +10625,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 1.116,
-      "base_xp": 889.8,
+      "base_xp": 69.4,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -10651,7 +10651,7 @@
         }
       ],
       "loot_profile": "astral_wastes_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "astral_wastes_normal_03_acolyte",
@@ -10664,7 +10664,7 @@
       "counter_tags": [
         "high_magic_resistance"
       ],
-      "max_hp": 393851,
+      "max_hp": 45842,
       "physical_attack": 1572,
       "magic_attack": 8694,
       "defense": 3150,
@@ -10675,7 +10675,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.866,
-      "base_xp": 927,
+      "base_xp": 107.9,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -10701,7 +10701,7 @@
         }
       ],
       "loot_profile": "astral_wastes_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "astral_wastes_normal_04_riftstalker",
@@ -10714,7 +10714,7 @@
       "counter_tags": [
         "moderate_evasion"
       ],
-      "max_hp": 384005,
+      "max_hp": 38685,
       "physical_attack": 8151,
       "magic_attack": 1637,
       "defense": 3938,
@@ -10725,7 +10725,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 1.046,
-      "base_xp": 963.6,
+      "base_xp": 97.1,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -10751,7 +10751,7 @@
         }
       ],
       "loot_profile": "astral_wastes_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "astral_wastes_normal_05_drake",
@@ -10764,7 +10764,7 @@
       "counter_tags": [
         "magic_pressure"
       ],
-      "max_hp": 389913,
+      "max_hp": 46339,
       "physical_attack": 1023,
       "magic_attack": 10247,
       "defense": 2888,
@@ -10775,7 +10775,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.906,
-      "base_xp": 1000.8,
+      "base_xp": 118.9,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -10801,7 +10801,7 @@
         }
       ],
       "loot_profile": "astral_wastes_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "astral_wastes_normal_06_brute",
@@ -10814,7 +10814,7 @@
       "counter_tags": [
         "physical_pressure"
       ],
-      "max_hp": 415185,
+      "max_hp": 45813,
       "physical_attack": 9432,
       "magic_attack": 887,
       "defense": 3938,
@@ -10825,7 +10825,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.886,
-      "base_xp": 852.6,
+      "base_xp": 94.1,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -10851,7 +10851,7 @@
         }
       ],
       "loot_profile": "astral_wastes_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "astral_wastes_normal_07_sentinel",
@@ -10864,7 +10864,7 @@
       "counter_tags": [
         "temporary_shield"
       ],
-      "max_hp": 393851,
+      "max_hp": 34080,
       "physical_attack": 5988,
       "magic_attack": 3819,
       "defense": 4725,
@@ -10875,7 +10875,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.766,
-      "base_xp": 889.8,
+      "base_xp": 77.0,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -10901,7 +10901,7 @@
         }
       ],
       "loot_profile": "astral_wastes_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "astral_wastes_normal_08_ranger",
@@ -10914,7 +10914,7 @@
       "counter_tags": [
         "physical_pressure"
       ],
-      "max_hp": 377441,
+      "max_hp": 43594,
       "physical_attack": 8525,
       "magic_attack": 1118,
       "defense": 3255,
@@ -10925,7 +10925,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.986,
-      "base_xp": 927,
+      "base_xp": 107.1,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -10951,7 +10951,7 @@
         }
       ],
       "loot_profile": "astral_wastes_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "astral_wastes_normal_09_constellation",
@@ -10964,7 +10964,7 @@
       "counter_tags": [
         "mixed_damage"
       ],
-      "max_hp": 409605,
+      "max_hp": 45437,
       "physical_attack": 6113,
       "magic_attack": 6210,
       "defense": 3780,
@@ -10975,7 +10975,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.886,
-      "base_xp": 963.6,
+      "base_xp": 106.9,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -11001,7 +11001,7 @@
         }
       ],
       "loot_profile": "astral_wastes_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "astral_wastes_normal_10_sprite",
@@ -11014,7 +11014,7 @@
       "counter_tags": [
         "high_evasion"
       ],
-      "max_hp": 372189,
+      "max_hp": 29667,
       "physical_attack": 7652,
       "magic_attack": 909,
       "defense": 3412,
@@ -11025,7 +11025,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 1.116,
-      "base_xp": 1000.8,
+      "base_xp": 79.8,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -11051,7 +11051,7 @@
         }
       ],
       "loot_profile": "astral_wastes_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "astral_wastes_normal_11_scarab",
@@ -11064,7 +11064,7 @@
       "counter_tags": [
         "high_physical_defense"
       ],
-      "max_hp": 396313,
+      "max_hp": 35491,
       "physical_attack": 7843,
       "magic_attack": 745,
       "defense": 7035,
@@ -11075,7 +11075,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.786,
-      "base_xp": 852.6,
+      "base_xp": 76.4,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -11092,7 +11092,7 @@
         }
       ],
       "loot_profile": "astral_wastes_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "astral_wastes_normal_12_ooze",
@@ -11105,7 +11105,7 @@
       "counter_tags": [
         "high_magic_resistance"
       ],
-      "max_hp": 378097,
+      "max_hp": 44008,
       "physical_attack": 1572,
       "magic_attack": 8694,
       "defense": 3150,
@@ -11116,7 +11116,7 @@
       "crit_damage": 1.4,
       "crit_resistance": 0.0,
       "attack_speed": 0.866,
-      "base_xp": 889.8,
+      "base_xp": 103.6,
       "solo_ready": true,
       "coop_allowed": false,
       "party_hp_multiplier_per_extra_member": 0.0,
@@ -11142,7 +11142,7 @@
         }
       ],
       "loot_profile": "astral_wastes_normal_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "astral_wastes_elite_01_eclipse_arbiter",
@@ -11156,7 +11156,7 @@
         "high_physical_defense",
         "physical_pressure"
       ],
-      "max_hp": 2075923,
+      "max_hp": 169103,
       "physical_attack": 8317,
       "magic_attack": 4092,
       "defense": 7245,
@@ -11167,7 +11167,7 @@
       "crit_damage": 1.5,
       "crit_resistance": 0.113,
       "attack_speed": 0.786,
-      "base_xp": 4263,
+      "base_xp": 347.3,
       "solo_ready": true,
       "coop_allowed": true,
       "party_hp_multiplier_per_extra_member": 0.6,
@@ -11202,7 +11202,7 @@
         }
       ],
       "loot_profile": "astral_wastes_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "astral_wastes_elite_02_astral_seer",
@@ -11216,7 +11216,7 @@
         "high_magic_resistance",
         "magic_pressure"
       ],
-      "max_hp": 1992886,
+      "max_hp": 194724,
       "physical_attack": 3410,
       "magic_attack": 10247,
       "defense": 4200,
@@ -11227,7 +11227,7 @@
       "crit_damage": 1.5,
       "crit_resistance": 0.113,
       "attack_speed": 0.846,
-      "base_xp": 4448.4,
+      "base_xp": 434.7,
       "solo_ready": true,
       "coop_allowed": true,
       "party_hp_multiplier_per_extra_member": 0.6,
@@ -11262,7 +11262,7 @@
         }
       ],
       "loot_profile": "astral_wastes_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "astral_wastes_elite_03_phaseclaw_alpha",
@@ -11276,7 +11276,7 @@
         "high_evasion",
         "physical_pressure"
       ],
-      "max_hp": 1917973,
+      "max_hp": 128188,
       "physical_attack": 8908,
       "magic_attack": 3992,
       "defense": 4095,
@@ -11287,7 +11287,7 @@
       "crit_damage": 1.5,
       "crit_resistance": 0.113,
       "attack_speed": 1.146,
-      "base_xp": 4633.8,
+      "base_xp": 309.7,
       "solo_ready": true,
       "coop_allowed": true,
       "party_hp_multiplier_per_extra_member": 0.6,
@@ -11322,7 +11322,7 @@
         }
       ],
       "loot_profile": "astral_wastes_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "astral_wastes_elite_04_starforged_executioner",
@@ -11336,7 +11336,7 @@
         "mixed_defense",
         "physical_pressure"
       ],
-      "max_hp": 2698700,
+      "max_hp": 104594,
       "physical_attack": 9648,
       "magic_attack": 5911,
       "defense": 5250,
@@ -11347,7 +11347,7 @@
       "crit_damage": 1.5,
       "crit_resistance": 0.113,
       "attack_speed": 0.826,
-      "base_xp": 4819.2,
+      "base_xp": 186.8,
       "solo_ready": true,
       "coop_allowed": true,
       "party_hp_multiplier_per_extra_member": 0.6,
@@ -11382,7 +11382,7 @@
         }
       ],
       "loot_profile": "astral_wastes_elite_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "astral_wastes_boss_01_the_astral_devourer",
@@ -11396,9 +11396,9 @@
         "mixed_pressure",
         "phase_enrage"
       ],
-      "max_hp": 6416490,
-      "physical_attack": 9149,
-      "magic_attack": 9548,
+      "max_hp": 117604,
+      "physical_attack": 329,
+      "magic_attack": 344,
       "defense": 5250,
       "magic_resistance": 5775,
       "accuracy": 0.986,
@@ -11451,7 +11451,7 @@
         }
       ],
       "loot_profile": "astral_wastes_boss_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     },
     {
       "monster_id": "astral_wastes_boss_02_the_last_star",
@@ -11465,9 +11465,9 @@
         "very_high_magic_resistance",
         "magic_pressure"
       ],
-      "max_hp": 6360694,
-      "physical_attack": 4689,
-      "magic_attack": 11178,
+      "max_hp": 122919,
+      "physical_attack": 155,
+      "magic_attack": 369,
       "defense": 4462,
       "magic_resistance": 7455,
       "accuracy": 0.986,
@@ -11520,8 +11520,8 @@
         }
       ],
       "loot_profile": "astral_wastes_boss_loot",
-      "balance_version": "monster_catalog_v2_xp_2026_12_15"
+      "balance_version": "monsters_v4_2026_12_17"
     }
   ],
-  "balance_version": "monster_catalog_v2_xp_2026_12_15"
+  "balance_version": "monsters_v4_2026_12_17"
 }

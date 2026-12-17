@@ -105,6 +105,8 @@ A Farm terminates after defeat. If a randomly selected elite has a 70% win rate,
 | 1. Record baseline simulation failure | done | Results above were run against the real backend engine. |
 | 2. Add a reusable real-engine balance-audit command | done | `ad-backend/cmd/balanceaudit` and `internal/balanceaudit` now derive legal focused builds from the actual 75% / 25% training split and execute the production encounter engine. Initial 100-seed run: Hearthmeadow normal 100%; Ironroot normal 7.08%; every normal from Tideglass Coast through Astral Wastes 0%; every elite and boss 0% at the corresponding full-base reference profile. Healing-use/Farm-sustain reporting is the next extension. |
 | 2b. Add a sustained 8-hour Farm audit | done | `balanceaudit.SimulateFarm` drives the production `FarmPlan.AdvanceFromPlayerHP`; `balanceaudit -mode farm`. Results for live content are under *Sustained Farm audit* below. |
+| 2c. Add a loadout evaluator | done | `balanceaudit -mode loadout` builds legal gear sets from real rolls (normal, elite, mixed, boss DPS, defensive, ceiling) for every weapon kind and emblem, then runs each through the decision 86 Farm check, a per-monster check and boss estimates. Results under *Loadout evaluator*. |
+| 2d. Smooth the monster curve and set boss targets | done | Decisions 87–90. `balanceaudit -mode curve` measures kill times and `tools/smooth_monster_curve.py` sets normal and elite health from a smooth kill-time curve; `balanceaudit -mode boss` and `tools/set_boss_targets.py` give every boss its difficulty target. Auto-heal eats as soon as a serving is not wasted, and character health grows with combat level. Results under *Monster curve v4*. |
 | 3. Add a failing balance-contract regression suite | in progress | The transform now has two unit tests (rank multipliers and archetype-spread preservation). The sustained-Farm fixture exists (step 2b) and the Farm target is decided (decision 86, checked by `MeetsFarmTarget` with enough food); per-zone acceptance tests can now be written against it. |
 
 | 4. Replace raw anchor-only validation with scenario validation | planned | Generated catalogue validation must execute the same scenarios, not compare independent averages. |
@@ -299,6 +301,107 @@ Hearthmeadow to Sunken Archive finish 100%. Stormpeak Range (26.5%) and Obsidian
 1. **Hearthmeadow and Ironroot Quarry already meet the target.** Ironroot uses about 450 dishes an hour at level 3; there is no food budget, but that is heavy.
 2. **Tideglass Coast and Thornwatch Marsh fail on kill speed:** elites outlast the 10-minute limit. From Sunken Archive on, monsters also hit hard enough to kill through healing. Calibration v4 must fix both: elites must die within the limit, and no zone's hits may outpace healing at its intended profile.
 3. **The killing-blow fix changed only zones that were already failing.** Before it, a heal could undo a killing blow, so with enough food no run was ever lost to damage and every failure showed as a timeout. Hearthmeadow, Ironroot, Tideglass and Thornwatch are unchanged. The Mossback and Bramblehorn win chances are also unchanged (same results at Strength 10–30, 2,000 seeds), because boss challenges are decided by the time limit.
+
+## Loadout evaluator — live content, 2026-12-17
+
+**What it does.** `go run ./cmd/balanceaudit -mode loadout` (flags `-zones`, `-weapons`, `-emblems`, `-kinds`, `-primary-level`, `-rolls`, `-runs`, `-boss-seeds`).
+
+- **Gear it can use:** every monster-drop template (`zone_rank_drop`, `monster_drop`) from the zone and every earlier zone, plus the tier-1/2 Field Gear the server can craft. World boss drops and uncraftable recipe templates are left out.
+- **Rolls:** each template is rolled 200 times with the server's own code (`gear.RollWeapon`/`RollArmour` on the same seeded PCG as `NewGearWithSeed`, tier ranges included). Each loadout kind takes one roll per template at a set luck percentile.
+- **Legality** (`GearPool.CheckLegal`, tested): one item per position, two different ring templates, a weapon of the build's kind, every item's required level met, only sources the kind allows and only zones reached.
+- **Character:** the weapon attribute at the zone's entry level (the tier's required level); the emblem's attribute gets the 25% relic share of that XP; everything else is 1.
+- **Checks per loadout:** an 8-hour Farm with enough food (decision 86, 100 runs); every Farm monster fought alone 100 times with enough food; each zone boss under the boss challenge rules (30 heals of the zone dish, 5 minutes, 400 seeds).
+
+| Kind | Sources and roll luck | Built for |
+|---|---|---|
+| normal | normal drops at median rolls, Field Gear | Farm |
+| elite | adds elite drops at top-quarter rolls | Farm |
+| mixed | adds boss drops at top-10% rolls | Farm (a realistic progressed player) |
+| boss_dps | every source, top-10% rolls | damage against the zone's bosses |
+| defensive | every source, top-10% rolls | survival against the zone's elites |
+| ceiling | every source, best of 200 rolls | Farm (the legal upper bound) |
+
+The Farm goal ranks gear with the engine's expected-attack maths against the zone's hardest Farm monster. It counts shields (6% max HP every 14 s) and penalises any hit bigger than half the character's health or one dish's heal. It only ranks gear; the verdicts come from the real fights.
+
+**Why "runs finished" misleads here.** When one Farm monster can never be beaten, the share of runs that finish depends only on how often that monster appears. A faster loadout fights more often in 8 hours, so it meets that monster more and finishes *fewer* runs. The per-monster check is the useful measure.
+
+### Which zones a loadout can pass (all four weapon kinds, best emblem)
+
+| Zone (entry level) | Every Farm monster beaten every time by… | Monsters no loadout beats |
+|---|---|---|
+| Hearthmeadow (1), Ironroot Quarry (3) | every kind, even Field Gear only | — |
+| Tideglass Coast (9) | only `ceiling` (all weapons) and `boss_dps` for 2 of 4 weapons | — (the shield elite Saltforge Captain needs near-best rolls) |
+| Thornwatch Marsh (16) | none | elite_04 Mirewatch Reaper (timeouts) |
+| Sunken Archive (24) | none | elite_04 Flooded Archivist (timeouts) |
+| Stormpeak Range (32) | none | elite_04 Thunderclad Champion. Every other monster can be beaten, but no single loadout does both: damage sets die to normals, defensive sets time out on elites |
+| Obsidian Foundry (42) | none | elite_04 Forgeheart Marshal (timeouts) |
+| Moonveil Necropolis (52) | none | 3 of 4 elites (deaths) |
+| Verdant Expanse (64) | none | all 4 elites (deaths) |
+| Crystal Rift (78) | none | all 4 elites and 4 normals (deaths) |
+| Voidborne Citadel (86), Astral Wastes (95) | none | all but one monster / every monster (deaths) |
+
+### Findings
+
+1. **Gear variation cannot carry the current curve, let alone 7× elites.** Elites today have about 5.6× normal health in every zone (bosses 16.5×, Hearthmeadow 21.8×). From Thornwatch Marsh no legal loadout, even best-of-200 rolls, beats every elite. Candidate v2's 7× elite health would widen that gap, so Farm elites need a smaller health gap or 7× elites must become opt-in content. That is the decision calibration v4 needs.
+2. **The elite_04 "shield" archetype is the first wall.** In Thornwatch to Obsidian it has the most health (about 1.3× the zone's other elites) and re-shields for 6% of max health every 14 seconds. Characters at entry level cannot out-damage that within 10 minutes.
+3. **Tideglass Coast is passable only with exceptional luck;** typical gear (normal, elite, mixed) times out on its shield elite.
+4. **From Moonveil Necropolis, monsters kill through any amount of food:** single hits exceed what one dish heals, so health drains however much food there is.
+5. **Emblems barely matter at entry levels.** Bulwark (Vitality) is best or tied almost everywhere; Ward and Fortune differ by a few points at most until Stormpeak Range.
+6. **Daggers lag.** Dagger builds reach about 60–90% of the other weapons' attack power with the same gear and win boss fights later (Hearthmeadow: sword, bow and staff beat both bosses at level 20 with mixed gear; dagger needs boss_dps or ceiling gear).
+7. **Bosses are 0% at every zone's entry level with every loadout,** which is intended: they are fought later. In Hearthmeadow with mixed gear, which includes Mossback's own drops, sword, bow and staff beat Mossback 100% from level 15 and Bramblehorn 100% from level 20. Decision 79 aimed for Mossback at 50% on level 19 with the starter sword, so drop gear makes the region-1 bosses far easier than those targets.
+
+## Monster curve v4 — decisions 87–90, 2026-12-17
+
+**Why not per-monster cuts.** A first pass (never committed) cut individual monsters' health until mixed gear beat them. It fixed Farms through Obsidian Foundry but left the rank gaps uneven: elites went from 5.5 times a normal's health to 2.3 and back to 5.6, and bosses from 16.5 to 6.8 and back. The cause was zone-to-zone health growing faster than gear, so the fix is the curve itself.
+
+**Order of the work.**
+
+1. **Auto-heal (decision 88)** eats as soon as the health lost covers one serving, so dishes are never wasted and big hits are healed before the next one.
+2. **Character health (decision 89)** grows 3.5% per combat level, so a level-95 character starts from about 25,400 instead of 1,000.
+3. **Normal and elite health (decision 87)** is set from kill time against mixed gear at each zone's entry level: `balanceaudit -mode curve -kinds mixed` measured the committed monsters (`tools/plans/monster_curve_2026_12_17.json`), and `tools/smooth_monster_curve.py` applied 38 seconds per normal from Tideglass Coast, +2% per zone, elites 5.5 times as long, barriers counted. XP per kill scales with health.
+4. **Bosses (decision 90)** were then solved against that content: `balanceaudit -mode boss -kinds elite -emblems vitality -boss-hours 8,72 -boss-heals 25` (`tools/plans/boss_targets_2026_12_17.json`), applied by `tools/set_boss_targets.py`. The table is in [BOSS_ENCOUNTERS.md](BOSS_ENCOUNTERS.md).
+
+**Resulting health** (zone means):
+
+| Zone | Normal | Elite | Elite ÷ normal | Boss |
+|---|---:|---:|---:|---:|
+| Hearthmeadow | 862 | 4,755 | 5.5 | 17,852 |
+| Ironroot Quarry | 2,008 | 11,100 | 5.5 | 18,494 |
+| Tideglass Coast | 4,755 | 19,438 | 4.1 | 29,356 |
+| Thornwatch Marsh | 6,299 | 25,514 | 4.1 | 23,578 |
+| Sunken Archive | 8,226 | 33,043 | 4.0 | 41,302 |
+| Stormpeak Range | 10,148 | 40,611 | 4.0 | 33,476 |
+| Obsidian Foundry | 13,986 | 55,527 | 4.0 | 56,802 |
+| Moonveil Necropolis | 17,841 | 69,726 | 3.9 | 66,729 |
+| Verdant Expanse | 24,385 | 95,292 | 3.9 | 58,330 |
+| Crystal Rift | 30,353 | 117,279 | 3.9 | 102,540 |
+| Voidborne Citadel | 35,209 | 134,834 | 3.8 | 110,115 |
+| Astral Wastes | 39,189 | 149,152 | 3.8 | 120,262 |
+
+**Verification** (`balanceaudit -mode loadout -kinds normal,elite,mixed,ceiling`, 50% threshold, 12 builds per kind: four weapon kinds × three emblems at each zone's entry level, 100 eight-hour Farms each). A cell counts builds that beat every Farm monster in every fight *and* finish every Farm with enough food:
+
+| Zone | normal | elite | mixed | ceiling | Mixed dishes per hour |
+|---|---|---|---|---|---:|
+| Hearthmeadow | 12/12 | 12/12 | 12/12 | 12/12 | 27–33 |
+| Ironroot Quarry | 12/12 | 12/12 | 12/12 | 12/12 | 400–420 |
+| Tideglass Coast | 12/12 | 12/12 | 12/12 | 12/12 | 590–610 |
+| Thornwatch Marsh | 9/12 | 12/12 | 12/12 | 12/12 | 670–710 |
+| Sunken Archive | 0/12 | 12/12 | 12/12 | 12/12 | 850–900 |
+| Stormpeak Range | 0/12 | 12/12 | 12/12 | 12/12 | 980–1,070 |
+| Obsidian Foundry | 0/12 | 12/12 | 12/12 | 12/12 | 1,170–1,310 |
+| Moonveil Necropolis | 0/12 | 9/12 | 12/12 | 12/12 | 1,250–1,420 |
+| Verdant Expanse | 0/12 | 0/12 | 12/12 | 12/12 | 1,510–1,620 |
+| Crystal Rift | 0/12 | 0/12 | 5/12 | 0/12 | 1,830–2,060 |
+| Voidborne Citadel | 0/12 | 0/12 | 0/12 | 0/12 | 2,180–2,460 |
+| Astral Wastes | 0/12 | 0/12 | 0/12 | 0/12 | 2,390–2,570 |
+
+**Findings.**
+
+- **The target, mixed gear, meets decision 86 through Verdant Expanse.** Every failure was a timeout before; now no Farm monster in any zone times out.
+- **From Crystal Rift, characters die through any amount of food:** 1 monster in Crystal Rift (Choir of Shards), 5 in Voidborne Citadel and 14 in Astral Wastes. A hit lands before the dish heals. The dish heal would need to be about 1.3 times today's in Voidborne Citadel (about 3,950 instead of 3,000) and 1.8 times in Astral Wastes (about 5,550 instead of 3,150). Better late food is the planned fix (user direction); lowering health would only flatten those monsters out of the curve.
+- **Food per hour grows from about 30 to 2,500 dishes.** There is no fixed food budget (decision 86), but Cooking and Fishing would have to keep up with this from mid-game on.
+- **Elite drops are enough through Obsidian Foundry,** a few levels above entry from Moonveil Necropolis. Normal drops alone fall behind from Thornwatch Marsh.
+- **Boss wins are nearly all-or-nothing per weapon.** At a boss's target, two weapon kinds win almost every fight and the other two almost never, usually daggers (decision 85's weakest weapon) and, depending on the boss's magic resistance, staves. So "50%" means half the weapon kinds win, not a coin flip for everyone. The emblem changes nothing. A dagger pass would narrow this.
 
 ## Files expected to change
 

@@ -1,0 +1,1829 @@
+{
+  "schemaVersion": "monster-curve-v1",
+  "kind": "mixed",
+  "weapons": [
+    "heavy_melee",
+    "dagger_light",
+    "ranged",
+    "magic"
+  ],
+  "emblems": [
+    "vitality",
+    "wisdom",
+    "luck"
+  ],
+  "zones": [
+    {
+      "zoneId": "hearthmeadow",
+      "level": 1,
+      "normalKillSeconds": 12.1,
+      "monsters": [
+        {
+          "monsterId": "hearthmeadow_normal_01_mossrat",
+          "rank": "normal",
+          "maxHp": 869,
+          "baseXp": 12,
+          "killSeconds": 15.41,
+          "dps": 56.408,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "hearthmeadow_normal_02_thistle_sprite",
+          "rank": "normal",
+          "maxHp": 726,
+          "baseXp": 12.6,
+          "killSeconds": 11.09,
+          "dps": 65.483,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "hearthmeadow_normal_03_pantry_imp",
+          "rank": "normal",
+          "maxHp": 864,
+          "baseXp": 13.2,
+          "killSeconds": 11.42,
+          "dps": 75.679,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "hearthmeadow_normal_04_thornback_boar",
+          "rank": "normal",
+          "maxHp": 1030,
+          "baseXp": 13.8,
+          "killSeconds": 14.32,
+          "dps": 71.947,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "hearthmeadow_normal_05_copper_beetle",
+          "rank": "normal",
+          "maxHp": 1021,
+          "baseXp": 14.4,
+          "killSeconds": 18.1,
+          "dps": 56.408,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "hearthmeadow_normal_06_lantern_moth",
+          "rank": "normal",
+          "maxHp": 696,
+          "baseXp": 12,
+          "killSeconds": 10.83,
+          "dps": 64.281,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "hearthmeadow_normal_07_willow_rootlurker",
+          "rank": "normal",
+          "maxHp": 950,
+          "baseXp": 12.6,
+          "killSeconds": 13.2,
+          "dps": 71.947,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "hearthmeadow_normal_08_hollow_wisp",
+          "rank": "normal",
+          "maxHp": 792,
+          "baseXp": 13.2,
+          "killSeconds": 10.2,
+          "dps": 77.629,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "hearthmeadow_normal_09_meadow_hare",
+          "rank": "normal",
+          "maxHp": 842,
+          "baseXp": 13.8,
+          "killSeconds": 12.41,
+          "dps": 67.864,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "hearthmeadow_normal_10_barrow_crow",
+          "rank": "normal",
+          "maxHp": 894,
+          "baseXp": 14.4,
+          "killSeconds": 11.79,
+          "dps": 75.823,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "hearthmeadow_normal_11_young_drakelet",
+          "rank": "normal",
+          "maxHp": 795,
+          "baseXp": 12,
+          "killSeconds": 11.15,
+          "dps": 71.305,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "hearthmeadow_normal_12_bramble_warden",
+          "rank": "normal",
+          "maxHp": 864,
+          "baseXp": 12.6,
+          "killSeconds": 12.89,
+          "dps": 67.045,
+          "shieldPercentPerSecond": 0.428571
+        },
+        {
+          "monsterId": "hearthmeadow_elite_01_thornroot_treant",
+          "rank": "elite",
+          "maxHp": 4554,
+          "baseXp": 60.6,
+          "killSeconds": 83.8,
+          "dps": 54.349,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "hearthmeadow_elite_02_briarclaw_matriarch",
+          "rank": "elite",
+          "maxHp": 4039,
+          "baseXp": 63.6,
+          "killSeconds": 67,
+          "dps": 60.283,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "hearthmeadow_elite_03_copperhorn_charger",
+          "rank": "elite",
+          "maxHp": 5692,
+          "baseXp": 66,
+          "killSeconds": 91.24,
+          "dps": 62.384,
+          "shieldPercentPerSecond": 0.428571
+        },
+        {
+          "monsterId": "hearthmeadow_elite_04_old_well_warden",
+          "rank": "elite",
+          "maxHp": 4736,
+          "baseXp": 68.4,
+          "killSeconds": 70.38,
+          "dps": 67.299,
+          "shieldPercentPerSecond": 0
+        }
+      ]
+    },
+    {
+      "zoneId": "ironroot_quarry",
+      "level": 3,
+      "normalKillSeconds": 22.01,
+      "monsters": [
+        {
+          "monsterId": "ironroot_quarry_normal_01_mole",
+          "rank": "normal",
+          "maxHp": 2026,
+          "baseXp": 21.6,
+          "killSeconds": 25.24,
+          "dps": 80.351,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "ironroot_quarry_normal_02_harrier",
+          "rank": "normal",
+          "maxHp": 1691,
+          "baseXp": 22.8,
+          "killSeconds": 19.5,
+          "dps": 86.733,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "ironroot_quarry_normal_03_driller",
+          "rank": "normal",
+          "maxHp": 2013,
+          "baseXp": 24,
+          "killSeconds": 19.13,
+          "dps": 105.233,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "ironroot_quarry_normal_04_gnawer",
+          "rank": "normal",
+          "maxHp": 2399,
+          "baseXp": 24.6,
+          "killSeconds": 24.1,
+          "dps": 99.557,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "ironroot_quarry_normal_05_lizard",
+          "rank": "normal",
+          "maxHp": 2039,
+          "baseXp": 25.8,
+          "killSeconds": 22.38,
+          "dps": 91.121,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "ironroot_quarry_normal_06_wasp",
+          "rank": "normal",
+          "maxHp": 1775,
+          "baseXp": 21.6,
+          "killSeconds": 16.87,
+          "dps": 105.227,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "ironroot_quarry_normal_07_golem",
+          "rank": "normal",
+          "maxHp": 2013,
+          "baseXp": 22.8,
+          "killSeconds": 21.99,
+          "dps": 91.561,
+          "shieldPercentPerSecond": 0.428571
+        },
+        {
+          "monsterId": "ironroot_quarry_normal_08_spark",
+          "rank": "normal",
+          "maxHp": 1846,
+          "baseXp": 24,
+          "killSeconds": 17.18,
+          "dps": 107.486,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "ironroot_quarry_normal_09_rat",
+          "rank": "normal",
+          "maxHp": 2290,
+          "baseXp": 24.6,
+          "killSeconds": 28.53,
+          "dps": 80.351,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "ironroot_quarry_normal_10_mine",
+          "rank": "normal",
+          "maxHp": 2174,
+          "baseXp": 25.8,
+          "killSeconds": 22.03,
+          "dps": 98.72,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "ironroot_quarry_normal_11_bat",
+          "rank": "normal",
+          "maxHp": 1621,
+          "baseXp": 21.6,
+          "killSeconds": 18.69,
+          "dps": 86.733,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "ironroot_quarry_normal_12_gremlin",
+          "rank": "normal",
+          "maxHp": 2215,
+          "baseXp": 22.8,
+          "killSeconds": 22.25,
+          "dps": 99.557,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "ironroot_quarry_elite_01_forge_warden",
+          "rank": "elite",
+          "maxHp": 10612,
+          "baseXp": 109.2,
+          "killSeconds": 138.02,
+          "dps": 76.987,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "ironroot_quarry_elite_02_quarry_siren",
+          "rank": "elite",
+          "maxHp": 10188,
+          "baseXp": 114,
+          "killSeconds": 110.06,
+          "dps": 92.59,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "ironroot_quarry_elite_03_razorwing_foreman",
+          "rank": "elite",
+          "maxHp": 9805,
+          "baseXp": 118.8,
+          "killSeconds": 125.44,
+          "dps": 78.179,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "ironroot_quarry_elite_04_molten_surveyor",
+          "rank": "elite",
+          "maxHp": 13796,
+          "baseXp": 123.6,
+          "killSeconds": 162.11,
+          "dps": 85.135,
+          "shieldPercentPerSecond": 0.428571
+        }
+      ]
+    },
+    {
+      "zoneId": "tideglass_coast",
+      "level": 9,
+      "normalKillSeconds": 38.54,
+      "monsters": [
+        {
+          "monsterId": "tideglass_coast_normal_01_crab",
+          "rank": "normal",
+          "maxHp": 4855,
+          "baseXp": 40.2,
+          "killSeconds": 43.74,
+          "dps": 111.036,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "tideglass_coast_normal_02_gull",
+          "rank": "normal",
+          "maxHp": 4053,
+          "baseXp": 42,
+          "killSeconds": 36.49,
+          "dps": 111.384,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "tideglass_coast_normal_03_nymph",
+          "rank": "normal",
+          "maxHp": 4825,
+          "baseXp": 43.8,
+          "killSeconds": 34.57,
+          "dps": 140.085,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "tideglass_coast_normal_04_stalker",
+          "rank": "normal",
+          "maxHp": 4704,
+          "baseXp": 45.6,
+          "killSeconds": 39.56,
+          "dps": 119.24,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "tideglass_coast_normal_05_eel",
+          "rank": "normal",
+          "maxHp": 4776,
+          "baseXp": 46.8,
+          "killSeconds": 33.32,
+          "dps": 143.864,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "tideglass_coast_normal_06_brute",
+          "rank": "normal",
+          "maxHp": 5086,
+          "baseXp": 40.2,
+          "killSeconds": 37.81,
+          "dps": 134.636,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "tideglass_coast_normal_07_drone",
+          "rank": "normal",
+          "maxHp": 4825,
+          "baseXp": 42,
+          "killSeconds": 39.27,
+          "dps": 123.236,
+          "shieldPercentPerSecond": 0.428571
+        },
+        {
+          "monsterId": "tideglass_coast_normal_08_lurker",
+          "rank": "normal",
+          "maxHp": 4624,
+          "baseXp": 43.8,
+          "killSeconds": 32.97,
+          "dps": 140.754,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "tideglass_coast_normal_09_wisp",
+          "rank": "normal",
+          "maxHp": 4390,
+          "baseXp": 45.6,
+          "killSeconds": 40.34,
+          "dps": 109.153,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "tideglass_coast_normal_10_raider",
+          "rank": "normal",
+          "maxHp": 5211,
+          "baseXp": 46.8,
+          "killSeconds": 39.52,
+          "dps": 132.398,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "tideglass_coast_normal_11_ray",
+          "rank": "normal",
+          "maxHp": 4439,
+          "baseXp": 40.2,
+          "killSeconds": 31.8,
+          "dps": 140.085,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "tideglass_coast_normal_12_mimic",
+          "rank": "normal",
+          "maxHp": 5066,
+          "baseXp": 42,
+          "killSeconds": 45.64,
+          "dps": 111.036,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "tideglass_coast_elite_01_coral_bastion",
+          "rank": "elite",
+          "maxHp": 25430,
+          "baseXp": 200.4,
+          "killSeconds": 237.83,
+          "dps": 106.968,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "tideglass_coast_elite_02_stormwake_siren",
+          "rank": "elite",
+          "maxHp": 24413,
+          "baseXp": 209.4,
+          "killSeconds": 197.97,
+          "dps": 123.869,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "tideglass_coast_elite_03_riptide_stalker",
+          "rank": "elite",
+          "maxHp": 23495,
+          "baseXp": 217.8,
+          "killSeconds": 235.75,
+          "dps": 99.967,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "tideglass_coast_elite_04_saltforged_captain",
+          "rank": "elite",
+          "maxHp": 33059,
+          "baseXp": 226.8,
+          "killSeconds": 287.84,
+          "dps": 115.212,
+          "shieldPercentPerSecond": 0.428571
+        }
+      ]
+    },
+    {
+      "zoneId": "thornwatch_marsh",
+      "level": 16,
+      "normalKillSeconds": 51.45,
+      "monsters": [
+        {
+          "monsterId": "thornwatch_marsh_normal_01_tortoise",
+          "rank": "normal",
+          "maxHp": 8721,
+          "baseXp": 60,
+          "killSeconds": 60.31,
+          "dps": 144.609,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "thornwatch_marsh_normal_02_gnat",
+          "rank": "normal",
+          "maxHp": 7280,
+          "baseXp": 63,
+          "killSeconds": 51.13,
+          "dps": 142.878,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "thornwatch_marsh_normal_03_hexer",
+          "rank": "normal",
+          "maxHp": 8667,
+          "baseXp": 65.4,
+          "killSeconds": 48.35,
+          "dps": 180.642,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "thornwatch_marsh_normal_04_toad",
+          "rank": "normal",
+          "maxHp": 8262,
+          "baseXp": 67.8,
+          "killSeconds": 44.94,
+          "dps": 185.322,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "thornwatch_marsh_normal_05_stalker",
+          "rank": "normal",
+          "maxHp": 8775,
+          "baseXp": 70.8,
+          "killSeconds": 56.32,
+          "dps": 156.386,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "thornwatch_marsh_normal_06_crocodile",
+          "rank": "normal",
+          "maxHp": 9136,
+          "baseXp": 60,
+          "killSeconds": 51.76,
+          "dps": 176.731,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "thornwatch_marsh_normal_07_husk",
+          "rank": "normal",
+          "maxHp": 8667,
+          "baseXp": 63,
+          "killSeconds": 53.96,
+          "dps": 161.193,
+          "shieldPercentPerSecond": 0.428571
+        },
+        {
+          "monsterId": "thornwatch_marsh_normal_08_siltworm",
+          "rank": "normal",
+          "maxHp": 8667,
+          "baseXp": 65.4,
+          "killSeconds": 50.92,
+          "dps": 171.336,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "thornwatch_marsh_normal_09_kite",
+          "rank": "normal",
+          "maxHp": 8638,
+          "baseXp": 67.8,
+          "killSeconds": 48.11,
+          "dps": 180.719,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "thornwatch_marsh_normal_10_wisp",
+          "rank": "normal",
+          "maxHp": 8190,
+          "baseXp": 70.8,
+          "killSeconds": 56.42,
+          "dps": 145.66,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "thornwatch_marsh_normal_11_ghoul",
+          "rank": "normal",
+          "maxHp": 8721,
+          "baseXp": 60,
+          "killSeconds": 60.31,
+          "dps": 144.609,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "thornwatch_marsh_normal_12_slime",
+          "rank": "normal",
+          "maxHp": 8320,
+          "baseXp": 63,
+          "killSeconds": 46.41,
+          "dps": 180.642,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "thornwatch_marsh_elite_01_rotfen_behemoth",
+          "rank": "elite",
+          "maxHp": 45681,
+          "baseXp": 301.2,
+          "killSeconds": 329.15,
+          "dps": 138.792,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "thornwatch_marsh_elite_02_plagueglass_witch",
+          "rank": "elite",
+          "maxHp": 43854,
+          "baseXp": 314.4,
+          "killSeconds": 278.33,
+          "dps": 158.877,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "thornwatch_marsh_elite_03_needlewing_broodmother",
+          "rank": "elite",
+          "maxHp": 42205,
+          "baseXp": 327,
+          "killSeconds": 331.48,
+          "dps": 127.817,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "thornwatch_marsh_elite_04_mirewatch_reaper",
+          "rank": "elite",
+          "maxHp": 59386,
+          "baseXp": 340.2,
+          "killSeconds": 397.34,
+          "dps": 150.036,
+          "shieldPercentPerSecond": 0.428571
+        }
+      ]
+    },
+    {
+      "zoneId": "sunken_archive",
+      "level": 24,
+      "normalKillSeconds": 73.68,
+      "monsters": [
+        {
+          "monsterId": "sunken_archive_normal_01_sentinel",
+          "rank": "normal",
+          "maxHp": 15753,
+          "baseXp": 90.6,
+          "killSeconds": 86.53,
+          "dps": 182.123,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "sunken_archive_normal_02_familiar",
+          "rank": "normal",
+          "maxHp": 13150,
+          "baseXp": 94.8,
+          "killSeconds": 72.5,
+          "dps": 181.825,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "sunken_archive_normal_03_curator",
+          "rank": "normal",
+          "maxHp": 15655,
+          "baseXp": 98.4,
+          "killSeconds": 66.99,
+          "dps": 233.852,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "sunken_archive_normal_04_gnawer",
+          "rank": "normal",
+          "maxHp": 15264,
+          "baseXp": 102.6,
+          "killSeconds": 75.88,
+          "dps": 201.618,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "sunken_archive_normal_05_eel",
+          "rank": "normal",
+          "maxHp": 15499,
+          "baseXp": 106.8,
+          "killSeconds": 64.66,
+          "dps": 239.882,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "sunken_archive_normal_06_golem",
+          "rank": "normal",
+          "maxHp": 16503,
+          "baseXp": 90.6,
+          "killSeconds": 73.68,
+          "dps": 223.979,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "sunken_archive_normal_07_mimic",
+          "rank": "normal",
+          "maxHp": 15655,
+          "baseXp": 94.8,
+          "killSeconds": 76.23,
+          "dps": 205.446,
+          "shieldPercentPerSecond": 0.428571
+        },
+        {
+          "monsterId": "sunken_archive_normal_08_archer",
+          "rank": "normal",
+          "maxHp": 15003,
+          "baseXp": 98.4,
+          "killSeconds": 64.88,
+          "dps": 231.412,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "sunken_archive_normal_09_scholar",
+          "rank": "normal",
+          "maxHp": 16281,
+          "baseXp": 102.6,
+          "killSeconds": 73.68,
+          "dps": 221.091,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "sunken_archive_normal_10_wisp",
+          "rank": "normal",
+          "maxHp": 14794,
+          "baseXp": 106.8,
+          "killSeconds": 80,
+          "dps": 185.369,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "sunken_archive_normal_11_scarab",
+          "rank": "normal",
+          "maxHp": 15753,
+          "baseXp": 90.6,
+          "killSeconds": 86.53,
+          "dps": 182.123,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "sunken_archive_normal_12_folio",
+          "rank": "normal",
+          "maxHp": 15029,
+          "baseXp": 94.8,
+          "killSeconds": 64.31,
+          "dps": 233.852,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "sunken_archive_elite_01_grand_indexer",
+          "rank": "elite",
+          "maxHp": 82516,
+          "baseXp": 454.2,
+          "killSeconds": 477.91,
+          "dps": 172.803,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "sunken_archive_elite_02_abyssal_lecturer",
+          "rank": "elite",
+          "maxHp": 79216,
+          "baseXp": 474,
+          "killSeconds": 383,
+          "dps": 206.93,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "sunken_archive_elite_03_margin_stalker",
+          "rank": "elite",
+          "maxHp": 76238,
+          "baseXp": 493.2,
+          "killSeconds": 471.13,
+          "dps": 162.343,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "sunken_archive_elite_04_flooded_archivist",
+          "rank": "elite",
+          "maxHp": 107271,
+          "baseXp": 513,
+          "killSeconds": 565.36,
+          "dps": 189.83,
+          "shieldPercentPerSecond": 0.428571
+        }
+      ]
+    },
+    {
+      "zoneId": "stormpeak_range",
+      "level": 32,
+      "normalKillSeconds": 94.96,
+      "monsters": [
+        {
+          "monsterId": "stormpeak_range_normal_01_ram",
+          "rank": "normal",
+          "maxHp": 24567,
+          "baseXp": 123.6,
+          "killSeconds": 113.21,
+          "dps": 217.295,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "stormpeak_range_normal_02_roc",
+          "rank": "normal",
+          "maxHp": 20508,
+          "baseXp": 129,
+          "killSeconds": 91.46,
+          "dps": 224.88,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "stormpeak_range_normal_03_wisp",
+          "rank": "normal",
+          "maxHp": 24414,
+          "baseXp": 134.4,
+          "killSeconds": 86.9,
+          "dps": 280.958,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "stormpeak_range_normal_04_lynx",
+          "rank": "normal",
+          "maxHp": 23804,
+          "baseXp": 139.8,
+          "killSeconds": 95.37,
+          "dps": 249.977,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "stormpeak_range_normal_05_drake",
+          "rank": "normal",
+          "maxHp": 24170,
+          "baseXp": 145.2,
+          "killSeconds": 84.06,
+          "dps": 287.554,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "stormpeak_range_normal_06_yak",
+          "rank": "normal",
+          "maxHp": 25736,
+          "baseXp": 123.6,
+          "killSeconds": 94.54,
+          "dps": 272.403,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "stormpeak_range_normal_07_golem",
+          "rank": "normal",
+          "maxHp": 24414,
+          "baseXp": 129,
+          "killSeconds": 98.05,
+          "dps": 249,
+          "shieldPercentPerSecond": 0.428571
+        },
+        {
+          "monsterId": "stormpeak_range_normal_08_stormhunter",
+          "rank": "normal",
+          "maxHp": 23397,
+          "baseXp": 134.4,
+          "killSeconds": 84.07,
+          "dps": 278.306,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "stormpeak_range_normal_09_husk",
+          "rank": "normal",
+          "maxHp": 25390,
+          "baseXp": 139.8,
+          "killSeconds": 95.68,
+          "dps": 265.367,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "stormpeak_range_normal_10_sprite",
+          "rank": "normal",
+          "maxHp": 23071,
+          "baseXp": 145.2,
+          "killSeconds": 101,
+          "dps": 229.095,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "stormpeak_range_normal_11_condor",
+          "rank": "normal",
+          "maxHp": 24567,
+          "baseXp": 123.6,
+          "killSeconds": 113.21,
+          "dps": 217.295,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "stormpeak_range_normal_12_ibex",
+          "rank": "normal",
+          "maxHp": 23437,
+          "baseXp": 129,
+          "killSeconds": 83.42,
+          "dps": 280.958,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "stormpeak_range_elite_01_tempest_titan",
+          "rank": "elite",
+          "maxHp": 128682,
+          "baseXp": 618,
+          "killSeconds": 621.55,
+          "dps": 207.44,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "stormpeak_range_elite_02_froststorm_oracle",
+          "rank": "elite",
+          "maxHp": 123534,
+          "baseXp": 645,
+          "killSeconds": 502.33,
+          "dps": 245.92,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "stormpeak_range_elite_03_skyfang_alpha",
+          "rank": "elite",
+          "maxHp": 118891,
+          "baseXp": 672,
+          "killSeconds": 596.38,
+          "dps": 200.235,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "stormpeak_range_elite_04_thunderclad_champion",
+          "rank": "elite",
+          "maxHp": 167286,
+          "baseXp": 699,
+          "killSeconds": 724.72,
+          "dps": 230.834,
+          "shieldPercentPerSecond": 0.428571
+        }
+      ]
+    },
+    {
+      "zoneId": "obsidian_foundry",
+      "level": 42,
+      "normalKillSeconds": 114.3,
+      "monsters": [
+        {
+          "monsterId": "obsidian_foundry_normal_01_hound",
+          "rank": "normal",
+          "maxHp": 40080,
+          "baseXp": 173.4,
+          "killSeconds": 134.8,
+          "dps": 297.451,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "obsidian_foundry_normal_02_drone",
+          "rank": "normal",
+          "maxHp": 33458,
+          "baseXp": 181.2,
+          "killSeconds": 111.96,
+          "dps": 299.043,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "obsidian_foundry_normal_03_wisp",
+          "rank": "normal",
+          "maxHp": 39831,
+          "baseXp": 189,
+          "killSeconds": 104.29,
+          "dps": 381.987,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "obsidian_foundry_normal_04_skitterer",
+          "rank": "normal",
+          "maxHp": 38835,
+          "baseXp": 196.2,
+          "killSeconds": 113.98,
+          "dps": 340.952,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "obsidian_foundry_normal_05_serpent",
+          "rank": "normal",
+          "maxHp": 39432,
+          "baseXp": 204,
+          "killSeconds": 100.86,
+          "dps": 390.998,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "obsidian_foundry_normal_06_brute",
+          "rank": "normal",
+          "maxHp": 41988,
+          "baseXp": 173.4,
+          "killSeconds": 117.74,
+          "dps": 356.653,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "obsidian_foundry_normal_07_guardian",
+          "rank": "normal",
+          "maxHp": 39831,
+          "baseXp": 181.2,
+          "killSeconds": 119.23,
+          "dps": 334.081,
+          "shieldPercentPerSecond": 0.428571
+        },
+        {
+          "monsterId": "obsidian_foundry_normal_08_rifleman",
+          "rank": "normal",
+          "maxHp": 38171,
+          "baseXp": 189,
+          "killSeconds": 100.84,
+          "dps": 378.572,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "obsidian_foundry_normal_09_husk",
+          "rank": "normal",
+          "maxHp": 41424,
+          "baseXp": 196.2,
+          "killSeconds": 114.62,
+          "dps": 361.445,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "obsidian_foundry_normal_10_spark",
+          "rank": "normal",
+          "maxHp": 37640,
+          "baseXp": 204,
+          "killSeconds": 123.68,
+          "dps": 304.544,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "obsidian_foundry_normal_11_beetle",
+          "rank": "normal",
+          "maxHp": 40080,
+          "baseXp": 173.4,
+          "killSeconds": 134.8,
+          "dps": 297.451,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "obsidian_foundry_normal_12_shade",
+          "rank": "normal",
+          "maxHp": 38237,
+          "baseXp": 181.2,
+          "killSeconds": 100.11,
+          "dps": 381.987,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "obsidian_foundry_elite_01_obsidian_juggernaut",
+          "rank": "elite",
+          "maxHp": 209940,
+          "baseXp": 868.2,
+          "killSeconds": 754.04,
+          "dps": 278.661,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "obsidian_foundry_elite_02_crucible_seer",
+          "rank": "elite",
+          "maxHp": 201543,
+          "baseXp": 906,
+          "killSeconds": 599.01,
+          "dps": 336.494,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "obsidian_foundry_elite_03_sootstep_executioner",
+          "rank": "elite",
+          "maxHp": 193967,
+          "baseXp": 943.8,
+          "killSeconds": 739.46,
+          "dps": 262.854,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "obsidian_foundry_elite_04_forgeheart_marshal",
+          "rank": "elite",
+          "maxHp": 272922,
+          "baseXp": 981.6,
+          "killSeconds": 882.34,
+          "dps": 309.336,
+          "shieldPercentPerSecond": 0.428571
+        }
+      ]
+    },
+    {
+      "zoneId": "moonveil_necropolis",
+      "level": 52,
+      "normalKillSeconds": 144,
+      "monsters": [
+        {
+          "monsterId": "moonveil_necropolis_normal_01_revenant",
+          "rank": "normal",
+          "maxHp": 63006,
+          "baseXp": 237.6,
+          "killSeconds": 167.23,
+          "dps": 376.857,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "moonveil_necropolis_normal_02_moonbat",
+          "rank": "normal",
+          "maxHp": 52596,
+          "baseXp": 247.8,
+          "killSeconds": 146.43,
+          "dps": 359.21,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "moonveil_necropolis_normal_03_specter",
+          "rank": "normal",
+          "maxHp": 62615,
+          "baseXp": 258.6,
+          "killSeconds": 130.9,
+          "dps": 478.327,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "moonveil_necropolis_normal_04_skulker",
+          "rank": "normal",
+          "maxHp": 61049,
+          "baseXp": 268.8,
+          "killSeconds": 142.62,
+          "dps": 428.079,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "moonveil_necropolis_normal_05_soulflame",
+          "rank": "normal",
+          "maxHp": 61989,
+          "baseXp": 279,
+          "killSeconds": 126.44,
+          "dps": 490.275,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "moonveil_necropolis_normal_06_tombbreaker",
+          "rank": "normal",
+          "maxHp": 66006,
+          "baseXp": 237.6,
+          "killSeconds": 143.83,
+          "dps": 459.105,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "moonveil_necropolis_normal_07_mimic",
+          "rank": "normal",
+          "maxHp": 62615,
+          "baseXp": 247.8,
+          "killSeconds": 149.86,
+          "dps": 417.824,
+          "shieldPercentPerSecond": 0.428571
+        },
+        {
+          "monsterId": "moonveil_necropolis_normal_08_archer",
+          "rank": "normal",
+          "maxHp": 60006,
+          "baseXp": 258.6,
+          "killSeconds": 126.86,
+          "dps": 472.999,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "moonveil_necropolis_normal_09_shade",
+          "rank": "normal",
+          "maxHp": 65119,
+          "baseXp": 268.8,
+          "killSeconds": 144.17,
+          "dps": 451.686,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "moonveil_necropolis_normal_10_wisp",
+          "rank": "normal",
+          "maxHp": 59171,
+          "baseXp": 279,
+          "killSeconds": 161.32,
+          "dps": 366.827,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "moonveil_necropolis_normal_11_scarab",
+          "rank": "normal",
+          "maxHp": 63006,
+          "baseXp": 237.6,
+          "killSeconds": 167.23,
+          "dps": 376.857,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "moonveil_necropolis_normal_12_priest",
+          "rank": "normal",
+          "maxHp": 60110,
+          "baseXp": 247.8,
+          "killSeconds": 125.67,
+          "dps": 478.327,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "moonveil_necropolis_elite_01_mausoleum_guardian",
+          "rank": "elite",
+          "maxHp": 330032,
+          "baseXp": 1188.6,
+          "killSeconds": 946.41,
+          "dps": 348.76,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "moonveil_necropolis_elite_02_moonveil_necromancer",
+          "rank": "elite",
+          "maxHp": 316831,
+          "baseXp": 1240.2,
+          "killSeconds": 752.22,
+          "dps": 421.192,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "moonveil_necropolis_elite_03_gravewind_assassin",
+          "rank": "elite",
+          "maxHp": 304921,
+          "baseXp": 1292.4,
+          "killSeconds": 988.2,
+          "dps": 308.57,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "moonveil_necropolis_elite_04_crypt_lord",
+          "rank": "elite",
+          "maxHp": 429041,
+          "baseXp": 1344,
+          "killSeconds": 1106.92,
+          "dps": 387.6,
+          "shieldPercentPerSecond": 0.428571
+        }
+      ]
+    },
+    {
+      "zoneId": "verdant_expanse",
+      "level": 64,
+      "normalKillSeconds": 170.21,
+      "monsters": [
+        {
+          "monsterId": "verdant_expanse_normal_01_gorilla",
+          "rank": "normal",
+          "maxHp": 100519,
+          "baseXp": 328.8,
+          "killSeconds": 202.29,
+          "dps": 496.903,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "verdant_expanse_normal_02_mantis",
+          "rank": "normal",
+          "maxHp": 83912,
+          "baseXp": 343.2,
+          "killSeconds": 168.33,
+          "dps": 499.91,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "verdant_expanse_normal_03_oracle",
+          "rank": "normal",
+          "maxHp": 99895,
+          "baseXp": 357.6,
+          "killSeconds": 156.22,
+          "dps": 639.431,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "verdant_expanse_normal_04_thorncat",
+          "rank": "normal",
+          "maxHp": 97398,
+          "baseXp": 372,
+          "killSeconds": 169.05,
+          "dps": 576.189,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "verdant_expanse_normal_05_sunspore",
+          "rank": "normal",
+          "maxHp": 98896,
+          "baseXp": 385.8,
+          "killSeconds": 151.23,
+          "dps": 653.933,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "verdant_expanse_normal_06_brute",
+          "rank": "normal",
+          "maxHp": 105306,
+          "baseXp": 328.8,
+          "killSeconds": 175.25,
+          "dps": 600.907,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "verdant_expanse_normal_07_guardian",
+          "rank": "normal",
+          "maxHp": 99895,
+          "baseXp": 343.2,
+          "killSeconds": 177.43,
+          "dps": 563.008,
+          "shieldPercentPerSecond": 0.428571
+        },
+        {
+          "monsterId": "verdant_expanse_normal_08_stalker",
+          "rank": "normal",
+          "maxHp": 95733,
+          "baseXp": 357.6,
+          "killSeconds": 151.07,
+          "dps": 633.699,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "verdant_expanse_normal_09_husk",
+          "rank": "normal",
+          "maxHp": 103891,
+          "baseXp": 372,
+          "killSeconds": 171.36,
+          "dps": 606.256,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "verdant_expanse_normal_10_sprite",
+          "rank": "normal",
+          "maxHp": 94401,
+          "baseXp": 385.8,
+          "killSeconds": 185.71,
+          "dps": 509.706,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "verdant_expanse_normal_11_beetle",
+          "rank": "normal",
+          "maxHp": 100519,
+          "baseXp": 328.8,
+          "killSeconds": 202.29,
+          "dps": 496.903,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "verdant_expanse_normal_12_slime",
+          "rank": "normal",
+          "maxHp": 95899,
+          "baseXp": 343.2,
+          "killSeconds": 149.98,
+          "dps": 639.431,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "verdant_expanse_elite_01_elder_ironbark",
+          "rank": "elite",
+          "maxHp": 526530,
+          "baseXp": 1644.6,
+          "killSeconds": 1154.94,
+          "dps": 455.892,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "verdant_expanse_elite_02_venom_bloom_seer",
+          "rank": "elite",
+          "maxHp": 505469,
+          "baseXp": 1716,
+          "killSeconds": 901.09,
+          "dps": 560.993,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "verdant_expanse_elite_03_razorvine_panther",
+          "rank": "elite",
+          "maxHp": 486468,
+          "baseXp": 1787.4,
+          "killSeconds": 1121.27,
+          "dps": 434.179,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "verdant_expanse_elite_04_primal_warchief",
+          "rank": "elite",
+          "maxHp": 684490,
+          "baseXp": 1858.8,
+          "killSeconds": 1323.64,
+          "dps": 517.182,
+          "shieldPercentPerSecond": 0.428571
+        }
+      ]
+    },
+    {
+      "zoneId": "crystal_rift",
+      "level": 78,
+      "normalKillSeconds": 221.34,
+      "monsters": [
+        {
+          "monsterId": "crystal_rift_normal_01_golem",
+          "rank": "normal",
+          "maxHp": 158019,
+          "baseXp": 450,
+          "killSeconds": 258.19,
+          "dps": 612.033,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "crystal_rift_normal_02_shardwing",
+          "rank": "normal",
+          "maxHp": 131912,
+          "baseXp": 469.8,
+          "killSeconds": 237.69,
+          "dps": 555.11,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "crystal_rift_normal_03_wisp",
+          "rank": "normal",
+          "maxHp": 157038,
+          "baseXp": 489.6,
+          "killSeconds": 198.14,
+          "dps": 792.545,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "crystal_rift_normal_04_stalker",
+          "rank": "normal",
+          "maxHp": 153112,
+          "baseXp": 508.8,
+          "killSeconds": 221.84,
+          "dps": 690.301,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "crystal_rift_normal_05_crystal",
+          "rank": "normal",
+          "maxHp": 155467,
+          "baseXp": 528.6,
+          "killSeconds": 192.01,
+          "dps": 809.697,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "crystal_rift_normal_06_brute",
+          "rank": "normal",
+          "maxHp": 165544,
+          "baseXp": 450,
+          "killSeconds": 220.84,
+          "dps": 749.673,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "crystal_rift_normal_07_guardian",
+          "rank": "normal",
+          "maxHp": 157038,
+          "baseXp": 469.8,
+          "killSeconds": 222.53,
+          "dps": 705.747,
+          "shieldPercentPerSecond": 0.428571
+        },
+        {
+          "monsterId": "crystal_rift_normal_08_marksman",
+          "rank": "normal",
+          "maxHp": 150495,
+          "baseXp": 489.6,
+          "killSeconds": 190.8,
+          "dps": 788.793,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "crystal_rift_normal_09_husk",
+          "rank": "normal",
+          "maxHp": 163319,
+          "baseXp": 508.8,
+          "killSeconds": 215.8,
+          "dps": 756.83,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "crystal_rift_normal_10_sprite",
+          "rank": "normal",
+          "maxHp": 148401,
+          "baseXp": 528.6,
+          "killSeconds": 261.75,
+          "dps": 567.09,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "crystal_rift_normal_11_scarab",
+          "rank": "normal",
+          "maxHp": 158019,
+          "baseXp": 450,
+          "killSeconds": 258.19,
+          "dps": 612.033,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "crystal_rift_normal_12_ooze",
+          "rank": "normal",
+          "maxHp": 150756,
+          "baseXp": 469.8,
+          "killSeconds": 190.22,
+          "dps": 792.545,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "crystal_rift_elite_01_prismatic_bulwark",
+          "rank": "elite",
+          "maxHp": 827720,
+          "baseXp": 2251.2,
+          "killSeconds": 1452.41,
+          "dps": 569.917,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "crystal_rift_elite_02_choir_of_shards",
+          "rank": "elite",
+          "maxHp": 794611,
+          "baseXp": 2349,
+          "killSeconds": 1153.13,
+          "dps": 689.092,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "crystal_rift_elite_03_riftclaw_prowler",
+          "rank": "elite",
+          "maxHp": 764741,
+          "baseXp": 2446.8,
+          "killSeconds": 1572.71,
+          "dps": 486.853,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "crystal_rift_elite_04_crystal_warden",
+          "rank": "elite",
+          "maxHp": 1076036,
+          "baseXp": 2544.6,
+          "killSeconds": 1692.82,
+          "dps": 635.645,
+          "shieldPercentPerSecond": 0.428571
+        }
+      ]
+    },
+    {
+      "zoneId": "voidborne_citadel",
+      "level": 86,
+      "normalKillSeconds": 301.96,
+      "monsters": [
+        {
+          "monsterId": "voidborne_citadel_normal_01_sentinel",
+          "rank": "normal",
+          "maxHp": 249516,
+          "baseXp": 618.6,
+          "killSeconds": 369.05,
+          "dps": 676.11,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "voidborne_citadel_normal_02_imp",
+          "rank": "normal",
+          "maxHp": 208291,
+          "baseXp": 645,
+          "killSeconds": 296.9,
+          "dps": 703.532,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "voidborne_citadel_normal_03_adept",
+          "rank": "normal",
+          "maxHp": 247966,
+          "baseXp": 672,
+          "killSeconds": 279.92,
+          "dps": 885.844,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "voidborne_citadel_normal_04_hound",
+          "rank": "normal",
+          "maxHp": 241767,
+          "baseXp": 699,
+          "killSeconds": 292.12,
+          "dps": 827.618,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "voidborne_citadel_normal_05_spark",
+          "rank": "normal",
+          "maxHp": 245486,
+          "baseXp": 726,
+          "killSeconds": 270.87,
+          "dps": 906.299,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "voidborne_citadel_normal_06_brute",
+          "rank": "normal",
+          "maxHp": 261397,
+          "baseXp": 618.6,
+          "killSeconds": 314.86,
+          "dps": 830.196,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "voidborne_citadel_normal_07_guardian",
+          "rank": "normal",
+          "maxHp": 247966,
+          "baseXp": 645,
+          "killSeconds": 318.16,
+          "dps": 779.364,
+          "shieldPercentPerSecond": 0.428571
+        },
+        {
+          "monsterId": "voidborne_citadel_normal_08_cultist",
+          "rank": "normal",
+          "maxHp": 237634,
+          "baseXp": 672,
+          "killSeconds": 270.75,
+          "dps": 877.684,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "voidborne_citadel_normal_09_legionnaire",
+          "rank": "normal",
+          "maxHp": 257885,
+          "baseXp": 699,
+          "killSeconds": 307.03,
+          "dps": 839.927,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "voidborne_citadel_normal_10_wisp",
+          "rank": "normal",
+          "maxHp": 234328,
+          "baseXp": 726,
+          "killSeconds": 327.82,
+          "dps": 716.775,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "voidborne_citadel_normal_11_scarab",
+          "rank": "normal",
+          "maxHp": 249516,
+          "baseXp": 618.6,
+          "killSeconds": 369.05,
+          "dps": 676.11,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "voidborne_citadel_normal_12_slime",
+          "rank": "normal",
+          "maxHp": 238047,
+          "baseXp": 645,
+          "killSeconds": 268.72,
+          "dps": 885.844,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "voidborne_citadel_elite_01_citadel_bulwark",
+          "rank": "elite",
+          "maxHp": 1306987,
+          "baseXp": 3091.8,
+          "killSeconds": 2085.59,
+          "dps": 626.676,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "voidborne_citadel_elite_02_void_cantor",
+          "rank": "elite",
+          "maxHp": 1254708,
+          "baseXp": 3226.2,
+          "killSeconds": 1644.78,
+          "dps": 763.173,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "voidborne_citadel_elite_03_night_riftstalker",
+          "rank": "elite",
+          "maxHp": 1207543,
+          "baseXp": 3360.6,
+          "killSeconds": 2043.52,
+          "dps": 591.669,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "voidborne_citadel_elite_04_dread_marshal",
+          "rank": "elite",
+          "maxHp": 1699084,
+          "baseXp": 3495,
+          "killSeconds": 2410.8,
+          "dps": 705.07,
+          "shieldPercentPerSecond": 0.428571
+        }
+      ]
+    },
+    {
+      "zoneId": "astral_wastes",
+      "level": 95,
+      "normalKillSeconds": 444.25,
+      "monsters": [
+        {
+          "monsterId": "astral_wastes_normal_01_carapace",
+          "rank": "normal",
+          "maxHp": 396313,
+          "baseXp": 852.6,
+          "killSeconds": 520.04,
+          "dps": 762.088,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "astral_wastes_normal_02_wisp",
+          "rank": "normal",
+          "maxHp": 330835,
+          "baseXp": 889.8,
+          "killSeconds": 498.12,
+          "dps": 664.171,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "astral_wastes_normal_03_acolyte",
+          "rank": "normal",
+          "maxHp": 393851,
+          "baseXp": 927,
+          "killSeconds": 397.63,
+          "dps": 990.5,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "astral_wastes_normal_04_riftstalker",
+          "rank": "normal",
+          "maxHp": 384005,
+          "baseXp": 963.6,
+          "killSeconds": 447.92,
+          "dps": 857.308,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "astral_wastes_normal_05_drake",
+          "rank": "normal",
+          "maxHp": 389913,
+          "baseXp": 1000.8,
+          "killSeconds": 385.53,
+          "dps": 1011.363,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "astral_wastes_normal_06_brute",
+          "rank": "normal",
+          "maxHp": 415185,
+          "baseXp": 852.6,
+          "killSeconds": 442.17,
+          "dps": 939.014,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "astral_wastes_normal_07_sentinel",
+          "rank": "normal",
+          "maxHp": 393851,
+          "baseXp": 889.8,
+          "killSeconds": 446.33,
+          "dps": 882.418,
+          "shieldPercentPerSecond": 0.428571
+        },
+        {
+          "monsterId": "astral_wastes_normal_08_ranger",
+          "rank": "normal",
+          "maxHp": 377441,
+          "baseXp": 927,
+          "killSeconds": 384.01,
+          "dps": 982.895,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "astral_wastes_normal_09_constellation",
+          "rank": "normal",
+          "maxHp": 409605,
+          "baseXp": 963.6,
+          "killSeconds": 433.91,
+          "dps": 943.996,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "astral_wastes_normal_10_sprite",
+          "rank": "normal",
+          "maxHp": 372189,
+          "baseXp": 1000.8,
+          "killSeconds": 548.68,
+          "dps": 678.334,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "astral_wastes_normal_11_scarab",
+          "rank": "normal",
+          "maxHp": 396313,
+          "baseXp": 852.6,
+          "killSeconds": 520.04,
+          "dps": 762.088,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "astral_wastes_normal_12_ooze",
+          "rank": "normal",
+          "maxHp": 378097,
+          "baseXp": 889.8,
+          "killSeconds": 381.72,
+          "dps": 990.5,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "astral_wastes_elite_01_eclipse_arbiter",
+          "rank": "elite",
+          "maxHp": 2075923,
+          "baseXp": 4263,
+          "killSeconds": 2931.47,
+          "dps": 708.151,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "astral_wastes_elite_02_astral_seer",
+          "rank": "elite",
+          "maxHp": 1992886,
+          "baseXp": 4448.4,
+          "killSeconds": 2346.7,
+          "dps": 849.42,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "astral_wastes_elite_03_phaseclaw_alpha",
+          "rank": "elite",
+          "maxHp": 1917973,
+          "baseXp": 4633.8,
+          "killSeconds": 3301.05,
+          "dps": 581.019,
+          "shieldPercentPerSecond": 0
+        },
+        {
+          "monsterId": "astral_wastes_elite_04_starforged_executioner",
+          "rank": "elite",
+          "maxHp": 2698700,
+          "baseXp": 4819.2,
+          "killSeconds": 3438.49,
+          "dps": 785.187,
+          "shieldPercentPerSecond": 0.428571
+        }
+      ]
+    }
+  ]
+}

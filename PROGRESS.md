@@ -46,12 +46,13 @@ Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use 
 - Preserved the existing dashboard, attribute, inventory, combat, and responsive component structure; this is a token/component skin, not a destructive layout rewrite.
 - Added `ad-frontend/src/features/dashboard/visage-theme.css` and imported it after the existing dashboard CSS. Local visual QA covered Sanctuary and Attributes in demo mode; frontend tests (34/34), typecheck, and production build passed.
 
-### 2026-12-17 — Monster health v3 (decision 87)
+### 2026-12-17 — Smooth monster curve, auto-heal, character health and boss targets (decisions 87–90)
 
-- `ad-backend`: `balanceaudit -mode health` bisects, in the real combat engine, the largest share of each Farm monster's health that every mixed-gear build (4 weapon kinds × 3 emblems, the zone's entry level) beats in 200 of 200 fights within 450 seconds, with enough food and a 70% heal threshold. Tested.
-- `ad-system`: `tools/rebalance_monster_health.py` applies the committed plan `tools/plans/monster_health_2026_12_17.json`. It only lowers health, keeps monsters that kill through food, scales bosses by their zone's elite change, and keeps `monsters.csv` and the encounter catalogue page in step (the CSV still had Hearthmeadow boss health from before decision 79). Tested.
-- Result (`monster_catalog_v3_health_2026_12_17`): 19 normals and elites lower, mostly the self-shielding fourth elite of each zone, and 12 bosses lower. Mixed gear now finishes every 8-hour Farm from Hearthmeadow through Obsidian Foundry. From Moonveil Necropolis, 58 monsters still kill through the food; damage was left alone. Details in `docs/gameplay/COMBAT_REBALANCE.md`.
-- Checks: content validator PASS; content tool tests pass; `balanceaudit`, `combat` and `logic/...` tests pass.
+- `ad-backend`: auto-heal eats as soon as the health lost covers one serving, or at the threshold (`combat.shouldAutoHeal`, decision 88). Base Maximum HP grows 3.5% per combat level (`Config.BaseMaxHP`, shown as a "Combat Level" source in the profile breakdown, decision 89). Content loading rejects a balance version that would not fit the battle record's 64-character column. `balanceaudit` gains `-mode curve` (kill times per Farm monster), `-mode health` (largest beatable health per monster) and `-mode boss` (each boss's damage and health for its difficulty target). Three stale handler integration tests were updated (starter wood, Smelting as the 11th skill, region gathering). Tested.
+- `ad-system`: `tools/smooth_monster_curve.py` sets normal and elite health from a smooth kill-time curve (decision 87); `tools/set_boss_targets.py` applies every boss's target (decision 90); `tools/monster_content.py` regenerates `monsters.csv` and the encounter catalogue page from `monsters.json`, which had drifted (XP, Hearthmeadow attack and names). Committed inputs are under `tools/plans/`. The content validator no longer requires bosses to outrank elites. Tested.
+- `ad-frontend`: the healing picker explains the new auto-heal rule.
+- Result (`monsters_v4_2026_12_17`): mixed gear meets the eight-hour Farm target from Hearthmeadow through Verdant Expanse; from Crystal Rift, 20 monsters kill through food until late dishes heal more. Every boss is a 50% win for elite drops after about 8 (first) or 72 (second) hours in its zone. Details in `docs/gameplay/COMBAT_REBALANCE.md` and `docs/gameplay/BOSS_ENCOUNTERS.md`.
+- Checks: content validator PASS; content tool tests pass; `go vet`, `gofmt` and the full backend suite (with the local test database) pass; frontend type check passes.
 
 ### 2026-12-17 — Loadout evaluator (decision 85, step 2c)
 

@@ -24,7 +24,7 @@ Combat XP uses one encounter result and one allocation function: 75% to the equi
 
 ## Derived statistics
 
-Configurable level-one bases are Attack 100, Maximum HP 1000, Defense 100, Magic Resistance 100, Attack Speed 1.0, Accuracy 95%, Crit Chance 5%, Crit Damage 150%, Evasion 5%, and zero penetration/critical resistance. With all seven attributes at level 1, the expected baseline is Melee/Ranged/Magic Attack 102, Max HP 1020, Defense/MR 102, Attack Speed 1.004, Accuracy 95.1%, Crit Chance 5.1%, Crit Damage 150.5%, Evasion 5.05%, and penetration/critical resistance 0.05%.
+Configurable level-one bases are Attack 100, Maximum HP 1000, Defense 100, Magic Resistance 100, Attack Speed 1.0, Accuracy 95%, Crit Chance 5%, Crit Damage 150%, Evasion 5%, and zero penetration/critical resistance. Maximum HP's base grows 3.5% per combat level, the highest trained Strength, Agility, Dexterity or Intelligence: 1,000 at level 1, about 5,780 at 52 and 25,370 at 95 (decision 89). With all seven attributes at level 1, the expected baseline is Melee/Ranged/Magic Attack 102, Max HP 1020, Defense/MR 102, Attack Speed 1.004, Accuracy 95.1%, Crit Chance 5.1%, Crit Damage 150.5%, Evasion 5.05%, and penetration/critical resistance 0.05%.
 
 The engine applies base + attribute contributions exactly once, then equipment/buff flat and percentage modifiers. Typed attacks are Attack plus their channel's attribute contribution. `Config.Breakdown` explains each derived stat as additive sources (base, each attribute, gear, cap) and is tested to match `Derive`; `POST /v1/api/character/profile` serves it. The implementation is in `ad-backend/internal/combat/config.go`; its defaults are mirrored in `data/balance/combat_system.json`.
 

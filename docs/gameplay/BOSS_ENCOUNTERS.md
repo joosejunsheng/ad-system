@@ -34,12 +34,12 @@ With 30 heals nobody runs out of healing before the 5 minutes are up, so a fight
 
 | Boss | Max HP | Defense | Magic resistance | Change from the catalogue |
 |---|---:|---:|---:|---|
-| Mossback the Pantry Thief | 25,225 | 175 | 193 | HP ×1.79 (decision 79) |
-| Bramblehorn | 12,335 | 248 | 210 | HP ×0.88, magic resistance 166 → 210 (decision 79) |
+| Mossback the Pantry Thief | 23,416 | 175 | 193 | HP ×1.79 (decision 79), then 25,225 → 23,416 and attack ×0.868 (decision 90) |
+| Bramblehorn | 12,289 | 248 | 210 | HP ×0.88, magic resistance 166 → 210 (decision 79), then 12,335 → 12,289 and attack ×1.009 (decision 90) |
 
 Raising Bramblehorn's magic resistance narrows its staff weakness, so swords, bows and staves need similar levels.
 
-**Level where a win becomes likely (50%+)**, with the weapon's attribute as the only one raised (decision 79):
+**Level where a win becomes likely (50%+)**, with the weapon's attribute as the only one raised (decision 79, measured before decisions 88–90 changed healing, character health and the bosses; the current targets are under *Every boss's difficulty target*):
 
 | Boss | Gear | Sword | Bow | Staff |
 |---|---|---|---|---|
@@ -56,6 +56,44 @@ The user set the anchor: Mossback should take **about two days or more with the 
 - **Bramblehorn:** after Mossback. About three days with elite drops, a little sooner once Mossback's own drops are added, and about nine days of nonstop runs on the shop set alone, so region-1 drops are the intended route.
 
 The weapon base curve's tier-20 maximum is 230 (decision 75); the low tiers it feeds are what region-1 gear rolls.
+
+## Every boss's difficulty target (decision 90)
+
+Each zone's **first boss becomes a likely win (50%) after about 8 hours of Combat in that zone, and its second after about 72 hours**, counted from the zone's entry level. Bosses are measured against the *elite* reference build: elite drops at top-quarter rolls, no boss drops, the Vitality Emblem, and the median win chance over swords, daggers, bows and staves, each at the level it reaches by then. A fight is a damage race: the boss is tuned so a full-length fight eats about **25 of the 30 heals**, so the 5-minute limit, not the heal cap, decides it.
+
+The target comes from Hearthmeadow: under decision 79, elite drops made Mossback a likely win at about level 10 (about 8 hours) and Bramblehorn at about 21 (about 72 hours). Decisions 88 and 89 changed healing and character health since, so Hearthmeadow is solved like every other zone: Mossback moves from 25,225 to 23,416 health with 13% less attack, and Bramblehorn barely changes. Every boss is solved in the real fight code by `balanceaudit -mode boss -kinds elite -emblems vitality -boss-hours 8,72 -boss-heals 25`: first its attack (physical and magic scaled together) until a full-length fight eats 25 heals, counting a death as the whole cap, then its health until the build wins half the time. `tools/set_boss_targets.py` applies the committed result `tools/plans/boss_targets_2026_12_17.json`.
+
+| Zone | Boss | Target | Level then | Health | Attack | Heals in a full fight | Win at target |
+|---|---|---:|---:|---:|---:|---:|---:|
+| Hearthmeadow | Mossback the Pantry Thief | 8 h | 11 | 25,225 → 23,416 | ×0.868 | 25.0 | 52% |
+| Hearthmeadow | Bramblehorn | 72 h | 22 | 12,335 → 12,289 | ×1.009 | 24.8 | 53% |
+| Ironroot Quarry | The Quarry King | 8 h | 11 | 32,802 → 24,830 | ×0.561 | 25.0 | 50% |
+| Ironroot Quarry | The Deep Maw | 72 h | 21 | 32,516 → 12,157 | ×0.635 | 24.8 | 50% |
+| Tideglass Coast | The Salt Leviathan | 8 h | 12 | 78,602 → 27,584 | ×0.398 | 24.8 | 50% |
+| Tideglass Coast | The Glass Reaper | 72 h | 21 | 77,918 → 31,129 | ×0.353 | 25.0 | 50% |
+| Thornwatch Marsh | The Bog Hydra | 8 h | 17 | 141,196 → 32,642 | ×0.326 | 24.8 | 50% |
+| Thornwatch Marsh | The Thorn King | 72 h | 22 | 139,969 → 14,514 | ×0.368 | 24.9 | 51% |
+| Sunken Archive | The Black Tome | 8 h | 24 | 255,050 → 40,396 | ×0.247 | 24.8 | 51% |
+| Sunken Archive | The Drowned Librarian | 72 h | 27 | 252,832 → 42,207 | ×0.222 | 25.0 | 50% |
+| Stormpeak Range | The Storm Crown | 8 h | 32 | 397,744 → 47,371 | ×0.206 | 25.0 | 60% |
+| Stormpeak Range | The White Death | 72 h | 33 | 394,285 → 19,580 | ×0.228 | 25.0 | 73% |
+| Obsidian Foundry | The World Anvil | 8 h | 42 | 648,906 → 56,043 | ×0.159 | 25.0 | 50% |
+| Obsidian Foundry | The Cinder Emperor | 72 h | 43 | 643,264 → 57,562 | ×0.143 | 25.1 | 50% |
+| Moonveil Necropolis | The Pale Regent | 8 h | 52 | 1,020,098 → 65,899 | ×0.152 | 25.0 | 52% |
+| Moonveil Necropolis | The Moon Eater | 72 h | 52 | 1,011,228 → 67,559 | ×0.129 | 24.9 | 50% |
+| Verdant Expanse | The Root King | 8 h | 64 | 1,627,458 → 83,282 | ×0.095 | 25.1 | 52% |
+| Verdant Expanse | The Verdant Maw | 72 h | 64 | 1,613,306 → 33,379 | ×0.104 | 24.9 | 73% |
+| Crystal Rift | The Crystal King | 8 h | 78 | 2,558,408 → 100,032 | ×0.072 | 25.0 | 68% |
+| Crystal Rift | The Rift Sovereign | 72 h | 78 | 2,536,161 → 105,047 | ×0.065 | 25.1 | 50% |
+| Voidborne Citadel | The Null Commander | 8 h | 86 | 4,039,779 → 106,553 | ×0.051 | 24.9 | 53% |
+| Voidborne Citadel | The Void Herald | 72 h | 86 | 4,004,651 → 113,677 | ×0.046 | 24.9 | 50% |
+| Astral Wastes | The Astral Devourer | 8 h | 95 | 6,416,490 → 117,604 | ×0.036 | 24.8 | 70% |
+| Astral Wastes | The Last Star | 72 h | 95 | 6,360,694 → 122,919 | ×0.033 | 24.9 | 51% |
+
+- **Combat levels slow down a lot in later zones,** so from Verdant Expanse on, 72 hours in the zone adds no level: both bosses are fought at the entry level, and the second is harder only through its own design.
+- **A boss with a barrier has less health for the same difficulty** (Bramblehorn, The Thorn King, The White Death, The Verdant Maw): the barrier restores health during the fight.
+- **"50%" means half the weapon kinds win.** A fight against the clock is nearly all-or-nothing for each weapon: at its target, two weapon kinds beat a boss almost every time and the other two almost never, usually daggers and, depending on the boss's magic resistance, staves. The emblem changes nothing. Some results land above 50% (up to 73%) because the median of four weapons jumps between steps.
+- **Late bosses can have less health than the zone's elites.** Elites are fought without a time limit; a boss must fall within 5 minutes at the entry level. Their difficulty comes from damage and the clock instead.
 
 ## Rewards
 

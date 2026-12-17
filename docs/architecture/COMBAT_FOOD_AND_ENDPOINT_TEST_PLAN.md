@@ -49,7 +49,7 @@ A manual win allocates monster XP to the equipped weapon attribute; any future e
 
 Food is a persisted, explicit character loadout: `foodItemId` plus `autoHealThresholdPercent` in `(0, 100]`. The selected item must be canonical direct-healing food content; potions are deliberately not part of this feature.
 
-At manual-fight start, the server snapshots food ID, healing amount, threshold and currently available stock. The engine checks auto-heal only **after a damaging monster hit** when player HP is at or below the threshold. It consumes one item if stock remains and heals up to maximum HP. Misses/zero damage do not consume food. A selected food can therefore prevent a lethal hit under the current post-hit/pre-loss rule. Reported consumption is debited through the inventory ledger in the same transaction as the battle/event/XP. Replay uses the stored consumable snapshot and never debits again.
+At manual-fight start, the server snapshots food ID, healing amount, threshold and currently available stock. The engine checks auto-heal only **after a damaging monster hit the player survives**: it consumes one item, if stock remains, when the health lost is at least what one item heals or HP is at or below the threshold (decision 88), and heals up to maximum HP. Misses/zero damage do not consume food. A hit that takes HP to zero is a loss and consumes nothing (decision 86). Reported consumption is debited through the inventory ledger in the same transaction as the battle/event/XP. Replay uses the stored consumable snapshot and never debits again.
 
 ### Farm
 
