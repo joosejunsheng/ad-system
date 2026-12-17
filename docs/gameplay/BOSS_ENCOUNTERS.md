@@ -28,7 +28,17 @@ This fills the "5-minute Boss Expedition" row of [MONSTER_SYSTEM §10](../catalo
 4. **Activity slot.** A challenge is refused while a Combat run is going; the panel offers **Stop Combat** instead. (The run's health and healing stock are only known once it settles, so this keeps the estimate exact.) Gathering and cooking keep running during a challenge.
 5. **Losing.** The Sigil and the healing used are spent. Nothing is refunded and nothing else is lost.
 
-## Boss size: a damage check
+## Authored pressure contract (decisions 92–93; accepted)
+
+Decision 90's timeout-dominated target is superseded. A passing median over weapon styles is no longer accepted: every boss must give **each** legal entry style a meaningful but fail-able chance, and stronger legal gear must improve it. The complete 24-boss matrix and final Farm regression pass. Current values are in [Authored boss contracts](BOSS_PRESSURE_CONTRACTS.md), with evidence in [Boss-pressure acceptance](BOSS_PRESSURE_ACCEPTANCE.md); the historical figures below are not current tuning.
+
+The replacement engine supports a per-boss, snapshotted `boss_pressure` contract. Landed Slam/Nova attacks add temporary Wound, refresh its expiry, and reduce food and lifesteal healing up to the authored cap (hard safety ceiling 80%). Misses and basic attacks do not add Wound; expiry clears it before an action at that timestamp. The hit that applies Wound reduces that hit's automatic heal. A killing blow is still death. Food retains Healing Received; lifesteal retains its existing base rules. There is no cross-encounter Wound, no normal/elite pressure, and no character-dependent boss scaling.
+
+Authored enrage supplies a fixed HP threshold and outgoing-damage bonus. HP, physical/magic attack, Slam/Nova raw damage and readiness/cooldowns, enrage, and Wound are exposed directly from runtime content in the boss card. Raw damage is before mitigation, criticals, and enrage; ready abilities wait for the boss's next attack turn. Legacy snapshots without pressure keep their old rules.
+
+The five-minute limit remains a safety bound, not the intended difficulty mechanism. Acceptance reports must separate wins, deaths and timeouts, check every style rather than aggregate medians, and preserve the Farm-speed frontier's full eight-hour reliability. Potential and pets remain unimplemented; their numeric budgets are deferred, especially where stronger builds are already nearly automatic.
+
+## Historical boss size: damage-check model (superseded)
 
 With 30 heals nobody runs out of healing before the 5 minutes are up, so a fight is decided by dealing enough damage in time. Boss stats are set in `monsters.json`:
 
@@ -57,7 +67,7 @@ The user set the anchor: Mossback should take **about two days or more with the 
 
 The weapon base curve's tier-20 maximum is 230 (decision 75); the low tiers it feeds are what region-1 gear rolls.
 
-## Every boss's difficulty target (decision 90)
+## Historical difficulty targets (decision 90; superseded by decision 92)
 
 Each zone's **first boss becomes a likely win (50%) after about 8 hours of Combat in that zone, and its second after about 72 hours**, counted from the zone's entry level. Bosses are measured against the *elite* reference build: elite drops at top-quarter rolls, no boss drops, the Vitality Emblem, and the median win chance over swords, daggers, bows and staves, each at the level it reaches by then. A fight is a damage race: the boss is tuned so a full-length fight eats about **25 of the 30 heals**, so the 5-minute limit, not the heal cap, decides it.
 

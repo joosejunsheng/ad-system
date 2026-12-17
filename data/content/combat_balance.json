@@ -27,8 +27,8 @@
         },
         "boss": {
           "count": 2,
-          "average_hp": 17852.5,
-          "average_outgoing_attack": 62.5
+          "average_hp": 5519.5,
+          "average_outgoing_attack": 223.4
         }
       }
     },
@@ -56,8 +56,8 @@
         },
         "boss": {
           "count": 2,
-          "average_hp": 18493.5,
-          "average_outgoing_attack": 79.0
+          "average_hp": 6651.5,
+          "average_outgoing_attack": 213.3
         }
       }
     },
@@ -85,8 +85,8 @@
         },
         "boss": {
           "count": 2,
-          "average_hp": 29356.5,
-          "average_outgoing_attack": 105.5
+          "average_hp": 6540.0,
+          "average_outgoing_attack": 433.1
         }
       }
     },
@@ -114,8 +114,8 @@
         },
         "boss": {
           "count": 2,
-          "average_hp": 23578.0,
-          "average_outgoing_attack": 150.5
+          "average_hp": 11323.5,
+          "average_outgoing_attack": 231.6
         }
       }
     },
@@ -143,8 +143,8 @@
         },
         "boss": {
           "count": 2,
-          "average_hp": 41301.5,
-          "average_outgoing_attack": 171.5
+          "average_hp": 15601.5,
+          "average_outgoing_attack": 477.1
         }
       }
     },
@@ -172,8 +172,8 @@
         },
         "boss": {
           "count": 2,
-          "average_hp": 33475.5,
-          "average_outgoing_attack": 214.5
+          "average_hp": 19529.0,
+          "average_outgoing_attack": 421.1
         }
       }
     },
@@ -201,8 +201,8 @@
         },
         "boss": {
           "count": 2,
-          "average_hp": 56802.5,
-          "average_outgoing_attack": 234.0
+          "average_hp": 26110.0,
+          "average_outgoing_attack": 876.1
         }
       }
     },
@@ -230,8 +230,8 @@
         },
         "boss": {
           "count": 2,
-          "average_hp": 66729.0,
-          "average_outgoing_attack": 314.5
+          "average_hp": 30084.0,
+          "average_outgoing_attack": 1282.1
         }
       }
     },
@@ -259,8 +259,8 @@
         },
         "boss": {
           "count": 2,
-          "average_hp": 58330.5,
-          "average_outgoing_attack": 307.5
+          "average_hp": 25363.5,
+          "average_outgoing_attack": 2446.3
         }
       }
     },
@@ -288,8 +288,8 @@
         },
         "boss": {
           "count": 2,
-          "average_hp": 102539.5,
-          "average_outgoing_attack": 321.0
+          "average_hp": 46627.5,
+          "average_outgoing_attack": 3010.1
         }
       }
     },
@@ -317,8 +317,8 @@
         },
         "boss": {
           "count": 2,
-          "average_hp": 110115.0,
-          "average_outgoing_attack": 330.5
+          "average_hp": 37200.0,
+          "average_outgoing_attack": 5252.2
         }
       }
     },
@@ -346,8 +346,8 @@
         },
         "boss": {
           "count": 2,
-          "average_hp": 120261.5,
-          "average_outgoing_attack": 342.5
+          "average_hp": 66581.0,
+          "average_outgoing_attack": 5707.2
         }
       }
     }

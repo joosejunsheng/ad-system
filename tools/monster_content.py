@@ -22,6 +22,9 @@ MAX_COMBINED_VERSION = 64
 
 
 def csv_cell(monster, column):
+    if column == "boss_pressure":
+        value = monster.get(column)
+        return json.dumps(value, separators=(",", ":")) if value is not None else ""
     value = monster[column]
     if column == "counter_tags":
         return json.dumps(value)
@@ -36,6 +39,12 @@ def render_csv(text, monsters):
     by_id = {m["monster_id"]: m for m in monsters}
     lines = text.splitlines(keepends=True)
     header = next(csv.reader([lines[0]]))
+    if any(m.get("boss_pressure") is not None for m in monsters) and "boss_pressure" not in header:
+        header.append("boss_pressure")
+        ending = lines[0][len(lines[0].rstrip("\r\n")):]
+        buffer = io.StringIO()
+        csv.writer(buffer, lineterminator="").writerow(header)
+        lines[0] = buffer.getvalue() + ending
     out = [lines[0]]
     for line in lines[1:]:
         body = line.rstrip("\r\n")

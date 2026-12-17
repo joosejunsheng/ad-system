@@ -81,6 +81,14 @@ Task status and evidence live in [PROGRESS.md](PROGRESS.md). These phases descri
 4. **P1-04 — Architecture choice.** Select the client/server stack, transactional storage, local setup, content-loading approach, deployment path, and tests after checking current documentation. React/Vite and the Go/PostgreSQL API are implemented and connected through account sessions; deployment and production operations remain open. Record reasons and trade-offs; avoid extra services without a demonstrated need.
 5. **P1-05 — Interface and art brief.** Plan the activity panel, offline summary, inventory, equipment, crafting, enhancement, and story journal. Establish a consistent original art direction before generating bulk assets.
 
+### Accepted boss-pressure contract
+
+Decision 92 replaces the median/timeout boss solver with authored fixed boss contracts and boss-only bounded healing pressure. Before promoting or committing the new targets, validate all 24 bosses against heavy melee, dagger, ranged and magic legal source-compatible entry/stronger gear, with independent outcome seeds and preserved eight-hour Farm-speed reliability. Potential/pets remain later work; they must not hide baseline style lockouts. Current evidence and remaining gates are in `PROGRESS.md`, [Boss-pressure acceptance](docs/gameplay/BOSS_PRESSURE_ACCEPTANCE.md), and `docs/gameplay/BOSS_ENCOUNTERS.md`.
+
+The full 24-boss matrix and final Farm regression now pass; authored contracts are promoted. See [fixed boss contracts](docs/gameplay/BOSS_PRESSURE_CONTRACTS.md) and `tools/plans/boss_pressure_targets_2026_12_17.json` for the exact candidate and evidence. Near-automatic stronger builds remain explicit warnings, not proof of future-power headroom.
+
+Decision 93 narrows the calibration process: reuse frozen legal fixtures, preserve passing bosses, locally refine failures with staged seed budgets, and require credible positive paired gear improvement rather than a universal five-point gain. Do not restart global gear searches. Acquisition-time guarantees, near-optimal equipment coverage, and numeric Potential/pet budgets are deferred; the complete final boss/Farm matrix and commit gate remain mandatory.
+
 ### Implementation approach
 
 - Keep runtime formulas and reward settlement on the server. Client clocks and claimed outcomes cannot grant rewards.

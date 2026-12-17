@@ -226,6 +226,10 @@ for path in (ROOT/'docs').rglob('*.md'):
 # cannot silently replace it.
 monsters_catalog = read('monsters')
 monsters = monsters_catalog['monsters']
+# Legacy content may omit pressure, but an authored catalogue must be complete.
+if any(monster.get('boss_pressure') is not None for monster in monsters):
+    from boss_pressure import validate_contracts
+    validate_contracts(monsters)
 monster_ids = {monster['monster_id'] for monster in monsters}
 for entry in gear:
     if entry['source']['type'] == 'monster_drop':

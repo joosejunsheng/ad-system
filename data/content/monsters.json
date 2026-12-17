@@ -836,15 +836,15 @@
         "mixed_pressure",
         "phase_enrage"
       ],
-      "max_hp": 23416,
-      "physical_attack": 53,
-      "magic_attack": 55,
+      "max_hp": 6909,
+      "physical_attack": 133.34,
+      "magic_attack": 154.73,
       "defense": 175,
-      "magic_resistance": 193,
+      "magic_resistance": 170.23,
       "accuracy": 0.92,
       "evasion": 0.008,
-      "crit_chance": 0.05,
-      "crit_damage": 1.5,
+      "crit_chance": 0.13570000000000002,
+      "crit_damage": 1.4636000000000002,
       "crit_resistance": 0.12,
       "attack_speed": 0.76,
       "base_xp": 218.4,
@@ -856,7 +856,7 @@
         {
           "id": "basic_strike",
           "channel": "physical",
-          "coefficient": 1.0,
+          "coefficient": 0.64,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
@@ -865,33 +865,40 @@
         {
           "id": "boss_slam",
           "channel": "physical",
-          "coefficient": 1.8,
-          "cooldown_s": 10,
-          "initial_delay_s": 5,
-          "can_crit": false,
+          "coefficient": 2.17,
+          "cooldown_s": 7.88,
+          "initial_delay_s": 3.13,
+          "can_crit": true,
           "effect": "none"
         },
         {
           "id": "boss_nova",
           "channel": "magic",
-          "coefficient": 2.0,
-          "cooldown_s": 14,
-          "initial_delay_s": 8,
-          "can_crit": false,
+          "coefficient": 2.63,
+          "cooldown_s": 10.11,
+          "initial_delay_s": 6.2,
+          "can_crit": true,
           "effect": "none"
         },
         {
           "id": "phase_enrage",
           "channel": "physical",
-          "coefficient": 0.0,
+          "coefficient": 0,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
-          "effect": "below_35%_hp_outgoing_damage_+12%_nonstacking"
+          "effect": "authored_boss_enrage"
         }
       ],
       "loot_profile": "hearthmeadow_mossback_the_pantry_thief_loot",
-      "balance_version": "combat_damage_calibration_v2"
+      "balance_version": "combat_damage_calibration_v2",
+      "boss_pressure": {
+        "woundPerHitPct": 24.44,
+        "woundCapPct": 61,
+        "woundDurationS": 33.13,
+        "enrageBelowHpPct": 30.56,
+        "enrageOutgoingPct": 22.2
+      }
     },
     {
       "monster_id": "hearthmeadow_boss_02_bramblehorn",
@@ -905,15 +912,15 @@
         "very_high_physical_defense",
         "physical_pressure"
       ],
-      "max_hp": 12289,
-      "physical_attack": 70,
-      "magic_attack": 35,
-      "defense": 248,
-      "magic_resistance": 210,
+      "max_hp": 4130,
+      "physical_attack": 292,
+      "magic_attack": 266.18,
+      "defense": 227.56,
+      "magic_resistance": 242.25,
       "accuracy": 0.92,
       "evasion": 0.018,
-      "crit_chance": 0.05,
-      "crit_damage": 1.5,
+      "crit_chance": 0.0541,
+      "crit_damage": 1.3843,
       "crit_resistance": 0.12,
       "attack_speed": 0.72,
       "base_xp": 228,
@@ -925,42 +932,58 @@
         {
           "id": "basic_strike",
           "channel": "physical",
-          "coefficient": 1.0,
+          "coefficient": 0.32,
           "cooldown_s": 0,
           "initial_delay_s": 0,
-          "can_crit": false,
-          "effect": "none"
-        },
-        {
-          "id": "boss_slam",
-          "channel": "physical",
-          "coefficient": 1.8,
-          "cooldown_s": 10,
-          "initial_delay_s": 5,
           "can_crit": false,
           "effect": "none"
         },
         {
           "id": "short_barrier",
           "channel": "magic",
-          "coefficient": 0.0,
+          "coefficient": 0,
           "cooldown_s": 14,
           "initial_delay_s": 7,
           "can_crit": false,
           "effect": "shield_6%_max_hp_8s_replaces_not_stacks"
         },
         {
+          "id": "boss_slam",
+          "channel": "physical",
+          "coefficient": 3.94,
+          "cooldown_s": 15.56,
+          "initial_delay_s": 3.31,
+          "can_crit": true,
+          "effect": "none"
+        },
+        {
+          "id": "boss_nova",
+          "channel": "magic",
+          "coefficient": 2.81,
+          "cooldown_s": 18.41,
+          "initial_delay_s": 9.4,
+          "can_crit": true,
+          "effect": "none"
+        },
+        {
           "id": "phase_enrage",
           "channel": "physical",
-          "coefficient": 0.0,
+          "coefficient": 0,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
-          "effect": "below_35%_hp_outgoing_damage_+12%_nonstacking"
+          "effect": "authored_boss_enrage"
         }
       ],
       "loot_profile": "hearthmeadow_bramblehorn_loot",
-      "balance_version": "combat_damage_calibration_v2"
+      "balance_version": "combat_damage_calibration_v2",
+      "boss_pressure": {
+        "woundPerHitPct": 36.3,
+        "woundCapPct": 77,
+        "woundDurationS": 35.31,
+        "enrageBelowHpPct": 45.37,
+        "enrageOutgoingPct": 41.4
+      }
     },
     {
       "monster_id": "ironroot_quarry_normal_01_mole",
@@ -1796,15 +1819,15 @@
         "mixed_pressure",
         "phase_enrage"
       ],
-      "max_hp": 24830,
-      "physical_attack": 67,
-      "magic_attack": 70,
+      "max_hp": 8167,
+      "physical_attack": 124.21,
+      "magic_attack": 123.25,
       "defense": 280,
-      "magic_resistance": 308,
+      "magic_resistance": 284.04,
       "accuracy": 0.926,
       "evasion": 0.01,
-      "crit_chance": 0.05,
-      "crit_damage": 1.5,
+      "crit_chance": 0.1471,
+      "crit_damage": 1.4887000000000001,
       "crit_resistance": 0.124,
       "attack_speed": 0.766,
       "base_xp": 393.6,
@@ -1816,7 +1839,7 @@
         {
           "id": "basic_strike",
           "channel": "physical",
-          "coefficient": 1.0,
+          "coefficient": 0.69,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
@@ -1825,33 +1848,40 @@
         {
           "id": "boss_slam",
           "channel": "physical",
-          "coefficient": 1.8,
-          "cooldown_s": 10,
-          "initial_delay_s": 5,
-          "can_crit": false,
+          "coefficient": 2.15,
+          "cooldown_s": 11.16,
+          "initial_delay_s": 4.14,
+          "can_crit": true,
           "effect": "none"
         },
         {
           "id": "boss_nova",
           "channel": "magic",
-          "coefficient": 2.0,
-          "cooldown_s": 14,
-          "initial_delay_s": 8,
-          "can_crit": false,
+          "coefficient": 3.64,
+          "cooldown_s": 10.05,
+          "initial_delay_s": 7.57,
+          "can_crit": true,
           "effect": "none"
         },
         {
           "id": "phase_enrage",
           "channel": "physical",
-          "coefficient": 0.0,
+          "coefficient": 0,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
-          "effect": "below_35%_hp_outgoing_damage_+12%_nonstacking"
+          "effect": "authored_boss_enrage"
         }
       ],
       "loot_profile": "ironroot_quarry_boss_loot",
-      "balance_version": "combat_damage_calibration_v2"
+      "balance_version": "combat_damage_calibration_v2",
+      "boss_pressure": {
+        "woundPerHitPct": 24.36,
+        "woundCapPct": 67.84,
+        "woundDurationS": 45.02,
+        "enrageBelowHpPct": 30.45,
+        "enrageOutgoingPct": 30.41
+      }
     },
     {
       "monster_id": "ironroot_quarry_boss_02_the_deep_maw",
@@ -1865,17 +1895,17 @@
         "very_high_physical_defense",
         "physical_pressure"
       ],
-      "max_hp": 12157,
-      "physical_attack": 88,
-      "magic_attack": 44,
+      "max_hp": 5136,
+      "physical_attack": 302.44,
+      "magic_attack": 254.67,
       "defense": 398,
-      "magic_resistance": 266,
-      "accuracy": 0.926,
+      "magic_resistance": 350.96,
+      "accuracy": 0.9259999999999999,
       "evasion": 0.0225,
-      "crit_chance": 0.05,
-      "crit_damage": 1.5,
+      "crit_chance": 0.10710000000000001,
+      "crit_damage": 1.4091,
       "crit_resistance": 0.124,
-      "attack_speed": 0.726,
+      "attack_speed": 0.73,
       "base_xp": 410.4,
       "solo_ready": true,
       "coop_allowed": true,
@@ -1885,42 +1915,58 @@
         {
           "id": "basic_strike",
           "channel": "physical",
-          "coefficient": 1.0,
+          "coefficient": 0.53,
           "cooldown_s": 0,
           "initial_delay_s": 0,
-          "can_crit": false,
-          "effect": "none"
-        },
-        {
-          "id": "boss_slam",
-          "channel": "physical",
-          "coefficient": 1.8,
-          "cooldown_s": 10,
-          "initial_delay_s": 5,
           "can_crit": false,
           "effect": "none"
         },
         {
           "id": "short_barrier",
           "channel": "magic",
-          "coefficient": 0.0,
+          "coefficient": 0,
           "cooldown_s": 14,
           "initial_delay_s": 7,
           "can_crit": false,
           "effect": "shield_6%_max_hp_8s_replaces_not_stacks"
         },
         {
+          "id": "boss_slam",
+          "channel": "physical",
+          "coefficient": 2.83,
+          "cooldown_s": 14.6,
+          "initial_delay_s": 2.38,
+          "can_crit": true,
+          "effect": "none"
+        },
+        {
+          "id": "boss_nova",
+          "channel": "magic",
+          "coefficient": 1.88,
+          "cooldown_s": 13.22,
+          "initial_delay_s": 9,
+          "can_crit": true,
+          "effect": "none"
+        },
+        {
           "id": "phase_enrage",
           "channel": "physical",
-          "coefficient": 0.0,
+          "coefficient": 0,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
-          "effect": "below_35%_hp_outgoing_damage_+12%_nonstacking"
+          "effect": "authored_boss_enrage"
         }
       ],
       "loot_profile": "ironroot_quarry_boss_loot",
-      "balance_version": "combat_damage_calibration_v2"
+      "balance_version": "combat_damage_calibration_v2",
+      "boss_pressure": {
+        "woundPerHitPct": 28.89,
+        "woundCapPct": 75,
+        "woundDurationS": 24.38,
+        "enrageBelowHpPct": 36.11,
+        "enrageOutgoingPct": 39
+      }
     },
     {
       "monster_id": "tideglass_coast_normal_01_crab",
@@ -2756,17 +2802,17 @@
         "mixed_pressure",
         "phase_enrage"
       ],
-      "max_hp": 27584,
-      "physical_attack": 99,
-      "magic_attack": 102,
-      "defense": 455,
-      "magic_resistance": 500,
-      "accuracy": 0.932,
+      "max_hp": 6214,
+      "physical_attack": 422.06,
+      "magic_attack": 254.13,
+      "defense": 361.67,
+      "magic_resistance": 339,
+      "accuracy": 0.9246,
       "evasion": 0.012,
-      "crit_chance": 0.05,
-      "crit_damage": 1.5,
+      "crit_chance": 0.099,
+      "crit_damage": 1.3595,
       "crit_resistance": 0.128,
-      "attack_speed": 0.772,
+      "attack_speed": 0.74,
       "base_xp": 721.8,
       "solo_ready": true,
       "coop_allowed": true,
@@ -2776,7 +2822,7 @@
         {
           "id": "basic_strike",
           "channel": "physical",
-          "coefficient": 1.0,
+          "coefficient": 0.5,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
@@ -2785,33 +2831,40 @@
         {
           "id": "boss_slam",
           "channel": "physical",
-          "coefficient": 1.8,
-          "cooldown_s": 10,
-          "initial_delay_s": 5,
-          "can_crit": false,
+          "coefficient": 2.39,
+          "cooldown_s": 19.27,
+          "initial_delay_s": 2.28,
+          "can_crit": true,
           "effect": "none"
         },
         {
           "id": "boss_nova",
           "channel": "magic",
-          "coefficient": 2.0,
-          "cooldown_s": 14,
-          "initial_delay_s": 8,
-          "can_crit": false,
+          "coefficient": 1.78,
+          "cooldown_s": 13.01,
+          "initial_delay_s": 9.8,
+          "can_crit": true,
           "effect": "none"
         },
         {
           "id": "phase_enrage",
           "channel": "physical",
-          "coefficient": 0.0,
+          "coefficient": 0,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
-          "effect": "below_35%_hp_outgoing_damage_+12%_nonstacking"
+          "effect": "authored_boss_enrage"
         }
       ],
       "loot_profile": "tideglass_coast_boss_loot",
-      "balance_version": "combat_damage_calibration_v2"
+      "balance_version": "combat_damage_calibration_v2",
+      "boss_pressure": {
+        "woundPerHitPct": 25.93,
+        "woundCapPct": 79,
+        "woundDurationS": 23.28,
+        "enrageBelowHpPct": 32.41,
+        "enrageOutgoingPct": 43.8
+      }
     },
     {
       "monster_id": "tideglass_coast_boss_02_the_glass_reaper",
@@ -2825,17 +2878,17 @@
         "very_high_magic_resistance",
         "magic_pressure"
       ],
-      "max_hp": 31129,
-      "physical_attack": 46,
-      "magic_attack": 109,
+      "max_hp": 6866,
+      "physical_attack": 444.21,
+      "magic_attack": 374.07,
       "defense": 387,
-      "magic_resistance": 646,
-      "accuracy": 0.932,
-      "evasion": 0.027,
-      "crit_chance": 0.05,
-      "crit_damage": 1.5,
+      "magic_resistance": 341.26,
+      "accuracy": 0.924,
+      "evasion": 0.027000000000000003,
+      "crit_chance": 0.10710000000000001,
+      "crit_damage": 1.4091,
       "crit_resistance": 0.128,
-      "attack_speed": 0.752,
+      "attack_speed": 0.75,
       "base_xp": 753,
       "solo_ready": true,
       "coop_allowed": true,
@@ -2845,42 +2898,58 @@
         {
           "id": "basic_bolt",
           "channel": "magic",
-          "coefficient": 0.95,
+          "coefficient": 0.53,
           "cooldown_s": 0,
           "initial_delay_s": 0,
-          "can_crit": false,
-          "effect": "none"
-        },
-        {
-          "id": "boss_nova",
-          "channel": "magic",
-          "coefficient": 2.0,
-          "cooldown_s": 14,
-          "initial_delay_s": 8,
           "can_crit": false,
           "effect": "none"
         },
         {
           "id": "phase_ward",
           "channel": "magic",
-          "coefficient": 0.0,
+          "coefficient": 0,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
           "effect": "at_70%_hp_magic_resistance_+15%_until_end_nonstacking"
         },
         {
+          "id": "boss_slam",
+          "channel": "physical",
+          "coefficient": 2.83,
+          "cooldown_s": 14.6,
+          "initial_delay_s": 1.38,
+          "can_crit": true,
+          "effect": "none"
+        },
+        {
+          "id": "boss_nova",
+          "channel": "magic",
+          "coefficient": 1.88,
+          "cooldown_s": 13.22,
+          "initial_delay_s": 8,
+          "can_crit": true,
+          "effect": "none"
+        },
+        {
           "id": "phase_enrage",
           "channel": "physical",
-          "coefficient": 0.0,
+          "coefficient": 0,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
-          "effect": "below_35%_hp_outgoing_damage_+12%_nonstacking"
+          "effect": "authored_boss_enrage"
         }
       ],
       "loot_profile": "tideglass_coast_boss_loot",
-      "balance_version": "combat_damage_calibration_v2"
+      "balance_version": "combat_damage_calibration_v2",
+      "boss_pressure": {
+        "woundPerHitPct": 28.89,
+        "woundCapPct": 75,
+        "woundDurationS": 24.38,
+        "enrageBelowHpPct": 36.11,
+        "enrageOutgoingPct": 39
+      }
     },
     {
       "monster_id": "thornwatch_marsh_normal_01_tortoise",
@@ -3716,17 +3785,17 @@
         "mixed_pressure",
         "phase_enrage"
       ],
-      "max_hp": 32642,
-      "physical_attack": 130,
-      "magic_attack": 135,
-      "defense": 630,
-      "magic_resistance": 693,
-      "accuracy": 0.938,
-      "evasion": 0.014,
-      "crit_chance": 0.05,
-      "crit_damage": 1.5,
+      "max_hp": 13123,
+      "physical_attack": 217.42,
+      "magic_attack": 195.4,
+      "defense": 996.13,
+      "magic_resistance": 809.01,
+      "accuracy": 0.9370999999999999,
+      "evasion": 0.014000000000000002,
+      "crit_chance": 0.1313,
+      "crit_damage": 1.7298,
       "crit_resistance": 0.132,
-      "attack_speed": 0.778,
+      "attack_speed": 1.05,
       "base_xp": 1084.2,
       "solo_ready": true,
       "coop_allowed": true,
@@ -3736,7 +3805,7 @@
         {
           "id": "basic_strike",
           "channel": "physical",
-          "coefficient": 1.0,
+          "coefficient": 0.32,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
@@ -3745,33 +3814,40 @@
         {
           "id": "boss_slam",
           "channel": "physical",
-          "coefficient": 1.8,
-          "cooldown_s": 10,
-          "initial_delay_s": 5,
-          "can_crit": false,
+          "coefficient": 3.94,
+          "cooldown_s": 13.7,
+          "initial_delay_s": 3.31,
+          "can_crit": true,
           "effect": "none"
         },
         {
           "id": "boss_nova",
           "channel": "magic",
-          "coefficient": 2.0,
-          "cooldown_s": 14,
-          "initial_delay_s": 8,
-          "can_crit": false,
+          "coefficient": 2.81,
+          "cooldown_s": 16.21,
+          "initial_delay_s": 9.4,
+          "can_crit": true,
           "effect": "none"
         },
         {
           "id": "phase_enrage",
           "channel": "physical",
-          "coefficient": 0.0,
+          "coefficient": 0,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
-          "effect": "below_35%_hp_outgoing_damage_+12%_nonstacking"
+          "effect": "authored_boss_enrage"
         }
       ],
       "loot_profile": "thornwatch_marsh_boss_loot",
-      "balance_version": "combat_damage_calibration_v2"
+      "balance_version": "combat_damage_calibration_v2",
+      "boss_pressure": {
+        "woundPerHitPct": 21.6,
+        "woundCapPct": 77,
+        "woundDurationS": 17.5,
+        "enrageBelowHpPct": 45.37,
+        "enrageOutgoingPct": 41.4
+      }
     },
     {
       "monster_id": "thornwatch_marsh_boss_02_the_thorn_king",
@@ -3785,17 +3861,17 @@
         "very_high_physical_defense",
         "physical_pressure"
       ],
-      "max_hp": 14514,
-      "physical_attack": 166,
-      "magic_attack": 84,
-      "defense": 895,
-      "magic_resistance": 598,
-      "accuracy": 0.938,
+      "max_hp": 9524,
+      "physical_attack": 245.79,
+      "magic_attack": 187.88,
+      "defense": 1008.19,
+      "magic_resistance": 793.09,
+      "accuracy": 0.9,
       "evasion": 0.0315,
-      "crit_chance": 0.05,
-      "crit_damage": 1.5,
+      "crit_chance": 0.133,
+      "crit_damage": 2.0586,
       "crit_resistance": 0.132,
-      "attack_speed": 0.738,
+      "attack_speed": 0.52,
       "base_xp": 1131,
       "solo_ready": true,
       "coop_allowed": true,
@@ -3805,42 +3881,58 @@
         {
           "id": "basic_strike",
           "channel": "physical",
-          "coefficient": 1.0,
+          "coefficient": 0.49,
           "cooldown_s": 0,
           "initial_delay_s": 0,
-          "can_crit": false,
-          "effect": "none"
-        },
-        {
-          "id": "boss_slam",
-          "channel": "physical",
-          "coefficient": 1.8,
-          "cooldown_s": 10,
-          "initial_delay_s": 5,
           "can_crit": false,
           "effect": "none"
         },
         {
           "id": "short_barrier",
           "channel": "magic",
-          "coefficient": 0.0,
-          "cooldown_s": 14,
+          "coefficient": 0,
+          "cooldown_s": 10.56,
           "initial_delay_s": 7,
           "can_crit": false,
           "effect": "shield_6%_max_hp_8s_replaces_not_stacks"
         },
         {
+          "id": "boss_slam",
+          "channel": "physical",
+          "coefficient": 3.22,
+          "cooldown_s": 5.14,
+          "initial_delay_s": 4.41,
+          "can_crit": true,
+          "effect": "none"
+        },
+        {
+          "id": "boss_nova",
+          "channel": "magic",
+          "coefficient": 3.91,
+          "cooldown_s": 11.32,
+          "initial_delay_s": 5.76,
+          "can_crit": true,
+          "effect": "none"
+        },
+        {
           "id": "phase_enrage",
           "channel": "physical",
-          "coefficient": 0.0,
+          "coefficient": 0,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
-          "effect": "below_35%_hp_outgoing_damage_+12%_nonstacking"
+          "effect": "authored_boss_enrage"
         }
       ],
       "loot_profile": "thornwatch_marsh_boss_loot",
-      "balance_version": "combat_damage_calibration_v2"
+      "balance_version": "combat_damage_calibration_v2",
+      "boss_pressure": {
+        "woundPerHitPct": 39.07,
+        "woundCapPct": 58.8,
+        "woundDurationS": 35,
+        "enrageBelowHpPct": 39.3,
+        "enrageOutgoingPct": 19.56
+      }
     },
     {
       "monster_id": "sunken_archive_normal_01_sentinel",
@@ -4676,17 +4768,17 @@
         "mixed_pressure",
         "phase_enrage"
       ],
-      "max_hp": 40396,
-      "physical_attack": 158,
-      "magic_attack": 165,
-      "defense": 875,
-      "magic_resistance": 963,
-      "accuracy": 0.944,
+      "max_hp": 16824,
+      "physical_attack": 382.32,
+      "magic_attack": 225.87,
+      "defense": 883.29,
+      "magic_resistance": 758.13,
+      "accuracy": 0.9123,
       "evasion": 0.016,
-      "crit_chance": 0.05,
-      "crit_damage": 1.5,
+      "crit_chance": 0.21719999999999998,
+      "crit_damage": 1.4,
       "crit_resistance": 0.136,
-      "attack_speed": 0.784,
+      "attack_speed": 0.69,
       "base_xp": 1634.4,
       "solo_ready": true,
       "coop_allowed": true,
@@ -4696,7 +4788,7 @@
         {
           "id": "basic_strike",
           "channel": "physical",
-          "coefficient": 1.0,
+          "coefficient": 0.32,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
@@ -4705,33 +4797,40 @@
         {
           "id": "boss_slam",
           "channel": "physical",
-          "coefficient": 1.8,
-          "cooldown_s": 10,
-          "initial_delay_s": 5,
-          "can_crit": false,
+          "coefficient": 3.94,
+          "cooldown_s": 11.51,
+          "initial_delay_s": 3.31,
+          "can_crit": true,
           "effect": "none"
         },
         {
           "id": "boss_nova",
           "channel": "magic",
-          "coefficient": 2.0,
-          "cooldown_s": 14,
-          "initial_delay_s": 8,
-          "can_crit": false,
+          "coefficient": 2.81,
+          "cooldown_s": 13.62,
+          "initial_delay_s": 9.4,
+          "can_crit": true,
           "effect": "none"
         },
         {
           "id": "phase_enrage",
           "channel": "physical",
-          "coefficient": 0.0,
+          "coefficient": 0,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
-          "effect": "below_35%_hp_outgoing_damage_+12%_nonstacking"
+          "effect": "authored_boss_enrage"
         }
       ],
       "loot_profile": "sunken_archive_boss_loot",
-      "balance_version": "combat_damage_calibration_v2"
+      "balance_version": "combat_damage_calibration_v2",
+      "boss_pressure": {
+        "woundPerHitPct": 30.83,
+        "woundCapPct": 77,
+        "woundDurationS": 18.49,
+        "enrageBelowHpPct": 45.37,
+        "enrageOutgoingPct": 41.4
+      }
     },
     {
       "monster_id": "sunken_archive_boss_02_the_drowned_librarian",
@@ -4745,17 +4844,17 @@
         "very_high_magic_resistance",
         "magic_pressure"
       ],
-      "max_hp": 42207,
-      "physical_attack": 74,
-      "magic_attack": 178,
+      "max_hp": 14379,
+      "physical_attack": 540.13,
+      "magic_attack": 571.9,
       "defense": 744,
-      "magic_resistance": 1242,
-      "accuracy": 0.944,
+      "magic_resistance": 616.6,
+      "accuracy": 0.9329999999999999,
       "evasion": 0.036,
-      "crit_chance": 0.05,
-      "crit_damage": 1.5,
+      "crit_chance": 0.0786,
+      "crit_damage": 1.3544999999999998,
       "crit_resistance": 0.136,
-      "attack_speed": 0.764,
+      "attack_speed": 0.76,
       "base_xp": 1705.2,
       "solo_ready": true,
       "coop_allowed": true,
@@ -4765,42 +4864,58 @@
         {
           "id": "basic_bolt",
           "channel": "magic",
-          "coefficient": 0.95,
+          "coefficient": 0.41,
           "cooldown_s": 0,
           "initial_delay_s": 0,
-          "can_crit": false,
-          "effect": "none"
-        },
-        {
-          "id": "boss_nova",
-          "channel": "magic",
-          "coefficient": 2.0,
-          "cooldown_s": 14,
-          "initial_delay_s": 8,
           "can_crit": false,
           "effect": "none"
         },
         {
           "id": "phase_ward",
           "channel": "magic",
-          "coefficient": 0.0,
+          "coefficient": 0,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
           "effect": "at_70%_hp_magic_resistance_+15%_until_end_nonstacking"
         },
         {
+          "id": "boss_slam",
+          "channel": "physical",
+          "coefficient": 3.5,
+          "cooldown_s": 9.8,
+          "initial_delay_s": 2.75,
+          "can_crit": true,
+          "effect": "none"
+        },
+        {
+          "id": "boss_nova",
+          "channel": "magic",
+          "coefficient": 2.25,
+          "cooldown_s": 16.33,
+          "initial_delay_s": 7,
+          "can_crit": true,
+          "effect": "none"
+        },
+        {
           "id": "phase_enrage",
           "channel": "physical",
-          "coefficient": 0.0,
+          "coefficient": 0,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
-          "effect": "below_35%_hp_outgoing_damage_+12%_nonstacking"
+          "effect": "authored_boss_enrage"
         }
       ],
       "loot_profile": "sunken_archive_boss_loot",
-      "balance_version": "combat_damage_calibration_v2"
+      "balance_version": "combat_damage_calibration_v2",
+      "boss_pressure": {
+        "woundPerHitPct": 33.33,
+        "woundCapPct": 69,
+        "woundDurationS": 28.75,
+        "enrageBelowHpPct": 41.67,
+        "enrageOutgoingPct": 27
+      }
     },
     {
       "monster_id": "stormpeak_range_normal_01_ram",
@@ -5636,15 +5751,15 @@
         "mixed_pressure",
         "phase_enrage"
       ],
-      "max_hp": 47371,
-      "physical_attack": 188,
-      "magic_attack": 195,
+      "max_hp": 22500,
+      "physical_attack": 461.34,
+      "magic_attack": 359.14,
       "defense": 1120,
-      "magic_resistance": 1232,
+      "magic_resistance": 964.5,
       "accuracy": 0.95,
       "evasion": 0.018,
-      "crit_chance": 0.05,
-      "crit_damage": 1.5,
+      "crit_chance": 0.1401,
+      "crit_damage": 1.3966999999999998,
       "crit_resistance": 0.14,
       "attack_speed": 0.79,
       "base_xp": 2225.4,
@@ -5656,7 +5771,7 @@
         {
           "id": "basic_strike",
           "channel": "physical",
-          "coefficient": 1.0,
+          "coefficient": 0.66,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
@@ -5665,33 +5780,40 @@
         {
           "id": "boss_slam",
           "channel": "physical",
-          "coefficient": 1.8,
-          "cooldown_s": 10,
-          "initial_delay_s": 5,
-          "can_crit": false,
+          "coefficient": 2.35,
+          "cooldown_s": 16.23,
+          "initial_delay_s": 3.9,
+          "can_crit": true,
           "effect": "none"
         },
         {
           "id": "boss_nova",
           "channel": "magic",
-          "coefficient": 2.0,
-          "cooldown_s": 14,
-          "initial_delay_s": 8,
-          "can_crit": false,
+          "coefficient": 3.4,
+          "cooldown_s": 10.98,
+          "initial_delay_s": 9.68,
+          "can_crit": true,
           "effect": "none"
         },
         {
           "id": "phase_enrage",
           "channel": "physical",
-          "coefficient": 0.0,
+          "coefficient": 0,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
-          "effect": "below_35%_hp_outgoing_damage_+12%_nonstacking"
+          "effect": "authored_boss_enrage"
         }
       ],
       "loot_profile": "stormpeak_range_boss_loot",
-      "balance_version": "combat_damage_calibration_v2"
+      "balance_version": "combat_damage_calibration_v2",
+      "boss_pressure": {
+        "woundPerHitPct": 25.68,
+        "woundCapPct": 78.4,
+        "woundDurationS": 42.15,
+        "enrageBelowHpPct": 32.1,
+        "enrageOutgoingPct": 43.08
+      }
     },
     {
       "monster_id": "stormpeak_range_boss_02_the_white_death",
@@ -5705,15 +5827,15 @@
         "very_high_physical_defense",
         "physical_pressure"
       ],
-      "max_hp": 19580,
-      "physical_attack": 234,
-      "magic_attack": 119,
-      "defense": 1590,
-      "magic_resistance": 1064,
+      "max_hp": 16558,
+      "physical_attack": 322.47,
+      "magic_attack": 380.84,
+      "defense": 2372,
+      "magic_resistance": 1981.43,
       "accuracy": 0.95,
       "evasion": 0.0405,
-      "crit_chance": 0.05,
-      "crit_damage": 1.5,
+      "crit_chance": 0.25,
+      "crit_damage": 1.6,
       "crit_resistance": 0.14,
       "attack_speed": 0.75,
       "base_xp": 2322,
@@ -5725,42 +5847,58 @@
         {
           "id": "basic_strike",
           "channel": "physical",
-          "coefficient": 1.0,
+          "coefficient": 0.53,
           "cooldown_s": 0,
           "initial_delay_s": 0,
-          "can_crit": false,
-          "effect": "none"
-        },
-        {
-          "id": "boss_slam",
-          "channel": "physical",
-          "coefficient": 1.8,
-          "cooldown_s": 10,
-          "initial_delay_s": 5,
           "can_crit": false,
           "effect": "none"
         },
         {
           "id": "short_barrier",
           "channel": "magic",
-          "coefficient": 0.0,
+          "coefficient": 0,
           "cooldown_s": 14,
-          "initial_delay_s": 7,
+          "initial_delay_s": 9,
           "can_crit": false,
           "effect": "shield_6%_max_hp_8s_replaces_not_stacks"
         },
         {
+          "id": "boss_slam",
+          "channel": "physical",
+          "coefficient": 3.36,
+          "cooldown_s": 7.52,
+          "initial_delay_s": 6.73,
+          "can_crit": true,
+          "effect": "none"
+        },
+        {
+          "id": "boss_nova",
+          "channel": "magic",
+          "coefficient": 4.23,
+          "cooldown_s": 15.7,
+          "initial_delay_s": 8.05,
+          "can_crit": true,
+          "effect": "none"
+        },
+        {
           "id": "phase_enrage",
           "channel": "physical",
-          "coefficient": 0.0,
+          "coefficient": 0,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
-          "effect": "below_35%_hp_outgoing_damage_+12%_nonstacking"
+          "effect": "authored_boss_enrage"
         }
       ],
       "loot_profile": "stormpeak_range_boss_loot",
-      "balance_version": "combat_damage_calibration_v2"
+      "balance_version": "combat_damage_calibration_v2",
+      "boss_pressure": {
+        "woundPerHitPct": 55,
+        "woundCapPct": 60.24,
+        "woundDurationS": 16,
+        "enrageBelowHpPct": 40.53,
+        "enrageOutgoingPct": 21.29
+      }
     },
     {
       "monster_id": "obsidian_foundry_normal_01_hound",
@@ -6596,17 +6734,17 @@
         "mixed_pressure",
         "phase_enrage"
       ],
-      "max_hp": 56043,
-      "physical_attack": 216,
-      "magic_attack": 225,
-      "defense": 1470,
-      "magic_resistance": 1617,
-      "accuracy": 0.956,
+      "max_hp": 29372,
+      "physical_attack": 678.33,
+      "magic_attack": 602.22,
+      "defense": 1140.19,
+      "magic_resistance": 1210.89,
+      "accuracy": 0.9414,
       "evasion": 0.02,
-      "crit_chance": 0.05,
-      "crit_damage": 1.5,
+      "crit_chance": 0.1459,
+      "crit_damage": 1.5256,
       "crit_resistance": 0.144,
-      "attack_speed": 0.796,
+      "attack_speed": 0.77,
       "base_xp": 3126,
       "solo_ready": true,
       "coop_allowed": true,
@@ -6616,7 +6754,7 @@
         {
           "id": "basic_strike",
           "channel": "physical",
-          "coefficient": 1.0,
+          "coefficient": 0.68,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
@@ -6625,33 +6763,40 @@
         {
           "id": "boss_slam",
           "channel": "physical",
-          "coefficient": 1.8,
-          "cooldown_s": 10,
-          "initial_delay_s": 5,
-          "can_crit": false,
+          "coefficient": 3.98,
+          "cooldown_s": 7.37,
+          "initial_delay_s": 4.73,
+          "can_crit": true,
           "effect": "none"
         },
         {
           "id": "boss_nova",
           "channel": "magic",
-          "coefficient": 2.0,
-          "cooldown_s": 14,
-          "initial_delay_s": 8,
-          "can_crit": false,
+          "coefficient": 3.23,
+          "cooldown_s": 15.32,
+          "initial_delay_s": 7.64,
+          "can_crit": true,
           "effect": "none"
         },
         {
           "id": "phase_enrage",
           "channel": "physical",
-          "coefficient": 0.0,
+          "coefficient": 0,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
-          "effect": "below_35%_hp_outgoing_damage_+12%_nonstacking"
+          "effect": "authored_boss_enrage"
         }
       ],
       "loot_profile": "obsidian_foundry_boss_loot",
-      "balance_version": "combat_damage_calibration_v2"
+      "balance_version": "combat_damage_calibration_v2",
+      "boss_pressure": {
+        "woundPerHitPct": 36.54,
+        "woundCapPct": 63.2,
+        "woundDurationS": 40.23,
+        "enrageBelowHpPct": 45.68,
+        "enrageOutgoingPct": 24.84
+      }
     },
     {
       "monster_id": "obsidian_foundry_boss_02_the_cinder_emperor",
@@ -6665,17 +6810,17 @@
         "very_high_magic_resistance",
         "magic_pressure"
       ],
-      "max_hp": 57562,
-      "physical_attack": 102,
-      "magic_attack": 243,
-      "defense": 1250,
-      "magic_resistance": 2087,
-      "accuracy": 0.956,
+      "max_hp": 22848,
+      "physical_attack": 1073.83,
+      "magic_attack": 957.74,
+      "defense": 1570.06,
+      "magic_resistance": 885.33,
+      "accuracy": 0.9434999999999999,
       "evasion": 0.045,
-      "crit_chance": 0.05,
-      "crit_damage": 1.5,
+      "crit_chance": 0.0704,
+      "crit_damage": 1.305,
       "crit_resistance": 0.144,
-      "attack_speed": 0.776,
+      "attack_speed": 0.75,
       "base_xp": 3261.6,
       "solo_ready": true,
       "coop_allowed": true,
@@ -6685,42 +6830,58 @@
         {
           "id": "basic_bolt",
           "channel": "magic",
-          "coefficient": 0.95,
+          "coefficient": 0.38,
           "cooldown_s": 0,
           "initial_delay_s": 0,
-          "can_crit": false,
-          "effect": "none"
-        },
-        {
-          "id": "boss_nova",
-          "channel": "magic",
-          "coefficient": 2.0,
-          "cooldown_s": 14,
-          "initial_delay_s": 8,
           "can_crit": false,
           "effect": "none"
         },
         {
           "id": "phase_ward",
           "channel": "magic",
-          "coefficient": 0.0,
+          "coefficient": 0,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
           "effect": "at_70%_hp_magic_resistance_+15%_until_end_nonstacking"
         },
         {
+          "id": "boss_slam",
+          "channel": "physical",
+          "coefficient": 3.06,
+          "cooldown_s": 11.72,
+          "initial_delay_s": 3.22,
+          "can_crit": true,
+          "effect": "none"
+        },
+        {
+          "id": "boss_nova",
+          "channel": "magic",
+          "coefficient": 2.72,
+          "cooldown_s": 14.26,
+          "initial_delay_s": 7.8,
+          "can_crit": true,
+          "effect": "none"
+        },
+        {
           "id": "phase_enrage",
           "channel": "physical",
-          "coefficient": 0.0,
+          "coefficient": 0,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
-          "effect": "below_35%_hp_outgoing_damage_+12%_nonstacking"
+          "effect": "authored_boss_enrage"
         }
       ],
       "loot_profile": "obsidian_foundry_boss_loot",
-      "balance_version": "combat_damage_calibration_v2"
+      "balance_version": "combat_damage_calibration_v2",
+      "boss_pressure": {
+        "woundPerHitPct": 30.37,
+        "woundCapPct": 69,
+        "woundDurationS": 34.22,
+        "enrageBelowHpPct": 37.96,
+        "enrageOutgoingPct": 31.8
+      }
     },
     {
       "monster_id": "moonveil_necropolis_normal_01_revenant",
@@ -7556,17 +7717,17 @@
         "mixed_pressure",
         "phase_enrage"
       ],
-      "max_hp": 65899,
-      "physical_attack": 298,
-      "magic_attack": 311,
-      "defense": 1890,
-      "magic_resistance": 2079,
-      "accuracy": 0.962,
+      "max_hp": 31151,
+      "physical_attack": 945.84,
+      "magic_attack": 1066.82,
+      "defense": 2819.55,
+      "magic_resistance": 2041.76,
+      "accuracy": 0.9495,
       "evasion": 0.022,
-      "crit_chance": 0.05,
-      "crit_damage": 1.5,
+      "crit_chance": 0.055,
+      "crit_damage": 1.4986000000000002,
       "crit_resistance": 0.148,
-      "attack_speed": 0.802,
+      "attack_speed": 0.94,
       "base_xp": 4279.8,
       "solo_ready": true,
       "coop_allowed": true,
@@ -7576,7 +7737,7 @@
         {
           "id": "basic_strike",
           "channel": "physical",
-          "coefficient": 1.0,
+          "coefficient": 0.32,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
@@ -7585,33 +7746,40 @@
         {
           "id": "boss_slam",
           "channel": "physical",
-          "coefficient": 1.8,
-          "cooldown_s": 10,
-          "initial_delay_s": 5,
-          "can_crit": false,
+          "coefficient": 4.48,
+          "cooldown_s": 8.48,
+          "initial_delay_s": 3.56,
+          "can_crit": true,
           "effect": "none"
         },
         {
           "id": "boss_nova",
           "channel": "magic",
-          "coefficient": 2.0,
-          "cooldown_s": 14,
-          "initial_delay_s": 8,
-          "can_crit": false,
+          "coefficient": 3.06,
+          "cooldown_s": 20.88,
+          "initial_delay_s": 6.45,
+          "can_crit": true,
           "effect": "none"
         },
         {
           "id": "phase_enrage",
           "channel": "physical",
-          "coefficient": 0.0,
+          "coefficient": 0,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
-          "effect": "below_35%_hp_outgoing_damage_+12%_nonstacking"
+          "effect": "authored_boss_enrage"
         }
       ],
       "loot_profile": "moonveil_necropolis_boss_loot",
-      "balance_version": "combat_damage_calibration_v2"
+      "balance_version": "combat_damage_calibration_v2",
+      "boss_pressure": {
+        "woundPerHitPct": 39.84,
+        "woundCapPct": 62.24,
+        "woundDurationS": 38.18,
+        "enrageBelowHpPct": 49.79,
+        "enrageOutgoingPct": 23.69
+      }
     },
     {
       "monster_id": "moonveil_necropolis_boss_02_the_moon_eater",
@@ -7625,17 +7793,17 @@
         "very_high_magic_resistance",
         "magic_pressure"
       ],
-      "max_hp": 67559,
-      "physical_attack": 134,
-      "magic_attack": 318,
-      "defense": 1606,
-      "magic_resistance": 2684,
-      "accuracy": 0.962,
+      "max_hp": 29017,
+      "physical_attack": 1497.35,
+      "magic_attack": 1258.98,
+      "defense": 2669.52,
+      "magic_resistance": 1074.99,
+      "accuracy": 0.9213,
       "evasion": 0.0495,
-      "crit_chance": 0.05,
-      "crit_damage": 1.5,
+      "crit_chance": 0.0643,
+      "crit_damage": 1.3273,
       "crit_resistance": 0.148,
-      "attack_speed": 0.782,
+      "attack_speed": 0.55,
       "base_xp": 4465.8,
       "solo_ready": true,
       "coop_allowed": true,
@@ -7645,42 +7813,58 @@
         {
           "id": "basic_bolt",
           "channel": "magic",
-          "coefficient": 0.95,
+          "coefficient": 0.36,
           "cooldown_s": 0,
           "initial_delay_s": 0,
-          "can_crit": false,
-          "effect": "none"
-        },
-        {
-          "id": "boss_nova",
-          "channel": "magic",
-          "coefficient": 2.0,
-          "cooldown_s": 14,
-          "initial_delay_s": 8,
           "can_crit": false,
           "effect": "none"
         },
         {
           "id": "phase_ward",
           "channel": "magic",
-          "coefficient": 0.0,
+          "coefficient": 0,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
           "effect": "at_70%_hp_magic_resistance_+15%_until_end_nonstacking"
         },
         {
+          "id": "boss_slam",
+          "channel": "physical",
+          "coefficient": 2.5,
+          "cooldown_s": 7.91,
+          "initial_delay_s": 3.5,
+          "can_crit": true,
+          "effect": "none"
+        },
+        {
+          "id": "boss_nova",
+          "channel": "magic",
+          "coefficient": 3,
+          "cooldown_s": 12.47,
+          "initial_delay_s": 6,
+          "can_crit": true,
+          "effect": "none"
+        },
+        {
           "id": "phase_enrage",
           "channel": "physical",
-          "coefficient": 0.0,
+          "coefficient": 0,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
-          "effect": "below_35%_hp_outgoing_damage_+12%_nonstacking"
+          "effect": "authored_boss_enrage"
         }
       ],
       "loot_profile": "moonveil_necropolis_boss_loot",
-      "balance_version": "combat_damage_calibration_v2"
+      "balance_version": "combat_damage_calibration_v2",
+      "boss_pressure": {
+        "woundPerHitPct": 26.67,
+        "woundCapPct": 60,
+        "woundDurationS": 37.5,
+        "enrageBelowHpPct": 33.33,
+        "enrageOutgoingPct": 21
+      }
     },
     {
       "monster_id": "verdant_expanse_normal_01_gorilla",
@@ -8516,17 +8700,17 @@
         "mixed_pressure",
         "phase_enrage"
       ],
-      "max_hp": 83282,
-      "physical_attack": 270,
-      "magic_attack": 282,
+      "max_hp": 30480,
+      "physical_attack": 2398.41,
+      "magic_attack": 2019.71,
       "defense": 2450,
-      "magic_resistance": 2695,
+      "magic_resistance": 2510.83,
       "accuracy": 0.968,
       "evasion": 0.024,
-      "crit_chance": 0.05,
-      "crit_damage": 1.5,
+      "crit_chance": 0.10710000000000001,
+      "crit_damage": 1.4091,
       "crit_resistance": 0.152,
-      "attack_speed": 0.808,
+      "attack_speed": 0.81,
       "base_xp": 5919.6,
       "solo_ready": true,
       "coop_allowed": true,
@@ -8536,7 +8720,7 @@
         {
           "id": "basic_strike",
           "channel": "physical",
-          "coefficient": 1.0,
+          "coefficient": 0.53,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
@@ -8545,33 +8729,40 @@
         {
           "id": "boss_slam",
           "channel": "physical",
-          "coefficient": 1.8,
-          "cooldown_s": 10,
-          "initial_delay_s": 5,
-          "can_crit": false,
+          "coefficient": 2.83,
+          "cooldown_s": 14.6,
+          "initial_delay_s": 2.38,
+          "can_crit": true,
           "effect": "none"
         },
         {
           "id": "boss_nova",
           "channel": "magic",
-          "coefficient": 2.0,
-          "cooldown_s": 14,
-          "initial_delay_s": 8,
-          "can_crit": false,
+          "coefficient": 1.88,
+          "cooldown_s": 13.22,
+          "initial_delay_s": 9,
+          "can_crit": true,
           "effect": "none"
         },
         {
           "id": "phase_enrage",
           "channel": "physical",
-          "coefficient": 0.0,
+          "coefficient": 0,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
-          "effect": "below_35%_hp_outgoing_damage_+12%_nonstacking"
+          "effect": "authored_boss_enrage"
         }
       ],
       "loot_profile": "verdant_expanse_boss_loot",
-      "balance_version": "combat_damage_calibration_v2"
+      "balance_version": "combat_damage_calibration_v2",
+      "boss_pressure": {
+        "woundPerHitPct": 28.89,
+        "woundCapPct": 75,
+        "woundDurationS": 24.38,
+        "enrageBelowHpPct": 36.11,
+        "enrageOutgoingPct": 39
+      }
     },
     {
       "monster_id": "verdant_expanse_boss_02_the_verdant_maw",
@@ -8585,17 +8776,17 @@
         "very_high_physical_defense",
         "physical_pressure"
       ],
-      "max_hp": 33379,
-      "physical_attack": 333,
-      "magic_attack": 169,
-      "defense": 3479,
-      "magic_resistance": 2328,
-      "accuracy": 0.968,
-      "evasion": 0.054,
-      "crit_chance": 0.05,
-      "crit_damage": 1.5,
+      "max_hp": 20247,
+      "physical_attack": 2343.76,
+      "magic_attack": 2494.28,
+      "defense": 4905.23,
+      "magic_resistance": 5084.45,
+      "accuracy": 0.9125,
+      "evasion": 0.054000000000000006,
+      "crit_chance": 0.22329999999999997,
+      "crit_damage": 1.4,
       "crit_resistance": 0.152,
-      "attack_speed": 0.768,
+      "attack_speed": 0.7,
       "base_xp": 6177,
       "solo_ready": true,
       "coop_allowed": true,
@@ -8605,42 +8796,58 @@
         {
           "id": "basic_strike",
           "channel": "physical",
-          "coefficient": 1.0,
+          "coefficient": 0.43,
           "cooldown_s": 0,
           "initial_delay_s": 0,
-          "can_crit": false,
-          "effect": "none"
-        },
-        {
-          "id": "boss_slam",
-          "channel": "physical",
-          "coefficient": 1.8,
-          "cooldown_s": 10,
-          "initial_delay_s": 5,
           "can_crit": false,
           "effect": "none"
         },
         {
           "id": "short_barrier",
           "channel": "magic",
-          "coefficient": 0.0,
-          "cooldown_s": 14,
+          "coefficient": 0,
+          "cooldown_s": 17.23,
           "initial_delay_s": 7,
           "can_crit": false,
           "effect": "shield_6%_max_hp_8s_replaces_not_stacks"
         },
         {
+          "id": "boss_slam",
+          "channel": "physical",
+          "coefficient": 3.28,
+          "cooldown_s": 10.87,
+          "initial_delay_s": 2.09,
+          "can_crit": true,
+          "effect": "none"
+        },
+        {
+          "id": "boss_nova",
+          "channel": "magic",
+          "coefficient": 1.59,
+          "cooldown_s": 18.83,
+          "initial_delay_s": 6.6,
+          "can_crit": true,
+          "effect": "none"
+        },
+        {
           "id": "phase_enrage",
           "channel": "physical",
-          "coefficient": 0.0,
+          "coefficient": 0,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
-          "effect": "below_35%_hp_outgoing_damage_+12%_nonstacking"
+          "effect": "authored_boss_enrage"
         }
       ],
       "loot_profile": "verdant_expanse_boss_loot",
-      "balance_version": "combat_damage_calibration_v2"
+      "balance_version": "combat_damage_calibration_v2",
+      "boss_pressure": {
+        "woundPerHitPct": 54.38,
+        "woundCapPct": 63,
+        "woundDurationS": 13.17,
+        "enrageBelowHpPct": 39.81,
+        "enrageOutgoingPct": 24.6
+      }
     },
     {
       "monster_id": "crystal_rift_normal_01_golem",
@@ -9476,17 +9683,17 @@
         "mixed_pressure",
         "phase_enrage"
       ],
-      "max_hp": 100032,
-      "physical_attack": 295,
-      "magic_attack": 308,
-      "defense": 3150,
-      "magic_resistance": 3465,
-      "accuracy": 0.974,
-      "evasion": 0.026,
-      "crit_chance": 0.05,
-      "crit_damage": 1.5,
+      "max_hp": 54020,
+      "physical_attack": 2785.79,
+      "magic_attack": 2683.12,
+      "defense": 5342.08,
+      "magic_resistance": 2406.41,
+      "accuracy": 0.9,
+      "evasion": 0.026000000000000002,
+      "crit_chance": 0.050300000000000004,
+      "crit_damage": 1.4463,
       "crit_resistance": 0.156,
-      "attack_speed": 0.814,
+      "attack_speed": 0.57,
       "base_xp": 8104.2,
       "solo_ready": true,
       "coop_allowed": true,
@@ -9496,7 +9703,7 @@
         {
           "id": "basic_strike",
           "channel": "physical",
-          "coefficient": 1.0,
+          "coefficient": 0.3,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
@@ -9505,33 +9712,40 @@
         {
           "id": "boss_slam",
           "channel": "physical",
-          "coefficient": 1.8,
-          "cooldown_s": 10,
-          "initial_delay_s": 5,
-          "can_crit": false,
+          "coefficient": 3.09,
+          "cooldown_s": 18.6,
+          "initial_delay_s": 3.64,
+          "can_crit": true,
           "effect": "none"
         },
         {
           "id": "boss_nova",
           "channel": "magic",
-          "coefficient": 2.0,
-          "cooldown_s": 14,
-          "initial_delay_s": 8,
-          "can_crit": false,
+          "coefficient": 3.14,
+          "cooldown_s": 16.15,
+          "initial_delay_s": 9.84,
+          "can_crit": true,
           "effect": "none"
         },
         {
           "id": "phase_enrage",
           "channel": "physical",
-          "coefficient": 0.0,
+          "coefficient": 0,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
-          "effect": "below_35%_hp_outgoing_damage_+12%_nonstacking"
+          "effect": "authored_boss_enrage"
         }
       ],
       "loot_profile": "crystal_rift_boss_loot",
-      "balance_version": "combat_damage_calibration_v2"
+      "balance_version": "combat_damage_calibration_v2",
+      "boss_pressure": {
+        "woundPerHitPct": 30.62,
+        "woundCapPct": 79.2,
+        "woundDurationS": 39.14,
+        "enrageBelowHpPct": 38.27,
+        "enrageOutgoingPct": 44.04
+      }
     },
     {
       "monster_id": "crystal_rift_boss_02_the_rift_sovereign",
@@ -9545,17 +9759,17 @@
         "very_high_magic_resistance",
         "magic_pressure"
       ],
-      "max_hp": 105047,
-      "physical_attack": 140,
-      "magic_attack": 334,
-      "defense": 2678,
-      "magic_resistance": 4473,
-      "accuracy": 0.974,
+      "max_hp": 39235,
+      "physical_attack": 3234.49,
+      "magic_attack": 2695.81,
+      "defense": 4002.3,
+      "magic_resistance": 2679.19,
+      "accuracy": 0.9148000000000001,
       "evasion": 0.0585,
-      "crit_chance": 0.05,
-      "crit_damage": 1.5,
+      "crit_chance": 0.0827,
+      "crit_damage": 1.4387999999999999,
       "crit_resistance": 0.156,
-      "attack_speed": 0.794,
+      "attack_speed": 0.85,
       "base_xp": 8457,
       "solo_ready": true,
       "coop_allowed": true,
@@ -9565,42 +9779,58 @@
         {
           "id": "basic_bolt",
           "channel": "magic",
-          "coefficient": 0.95,
+          "coefficient": 0.43,
           "cooldown_s": 0,
           "initial_delay_s": 0,
-          "can_crit": false,
-          "effect": "none"
-        },
-        {
-          "id": "boss_nova",
-          "channel": "magic",
-          "coefficient": 2.0,
-          "cooldown_s": 14,
-          "initial_delay_s": 8,
           "can_crit": false,
           "effect": "none"
         },
         {
           "id": "phase_ward",
           "channel": "magic",
-          "coefficient": 0.0,
+          "coefficient": 0,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
           "effect": "at_70%_hp_magic_resistance_+15%_until_end_nonstacking"
         },
         {
+          "id": "boss_slam",
+          "channel": "physical",
+          "coefficient": 3.28,
+          "cooldown_s": 7.64,
+          "initial_delay_s": 2.09,
+          "can_crit": true,
+          "effect": "none"
+        },
+        {
+          "id": "boss_nova",
+          "channel": "magic",
+          "coefficient": 1.59,
+          "cooldown_s": 13.23,
+          "initial_delay_s": 6.6,
+          "can_crit": true,
+          "effect": "none"
+        },
+        {
           "id": "phase_enrage",
           "channel": "physical",
-          "coefficient": 0.0,
+          "coefficient": 0,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
-          "effect": "below_35%_hp_outgoing_damage_+12%_nonstacking"
+          "effect": "authored_boss_enrage"
         }
       ],
       "loot_profile": "crystal_rift_boss_loot",
-      "balance_version": "combat_damage_calibration_v2"
+      "balance_version": "combat_damage_calibration_v2",
+      "boss_pressure": {
+        "woundPerHitPct": 31.85,
+        "woundCapPct": 63,
+        "woundDurationS": 21.09,
+        "enrageBelowHpPct": 39.81,
+        "enrageOutgoingPct": 24.6
+      }
     },
     {
       "monster_id": "voidborne_citadel_normal_01_sentinel",
@@ -10436,15 +10666,15 @@
         "mixed_pressure",
         "phase_enrage"
       ],
-      "max_hp": 106553,
-      "physical_attack": 304,
-      "magic_attack": 317,
+      "max_hp": 37368,
+      "physical_attack": 4655.49,
+      "magic_attack": 5160.3,
       "defense": 4060,
-      "magic_resistance": 4466,
+      "magic_resistance": 3781.5,
       "accuracy": 0.98,
-      "evasion": 0.028,
-      "crit_chance": 0.05,
-      "crit_damage": 1.5,
+      "evasion": 0.028000000000000004,
+      "crit_chance": 0.0827,
+      "crit_damage": 1.4387999999999999,
       "crit_resistance": 0.16,
       "attack_speed": 0.82,
       "base_xp": 11130,
@@ -10456,7 +10686,7 @@
         {
           "id": "basic_strike",
           "channel": "physical",
-          "coefficient": 1.0,
+          "coefficient": 0.43,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
@@ -10465,33 +10695,40 @@
         {
           "id": "boss_slam",
           "channel": "physical",
-          "coefficient": 1.8,
-          "cooldown_s": 10,
-          "initial_delay_s": 5,
-          "can_crit": false,
+          "coefficient": 3.28,
+          "cooldown_s": 8.84,
+          "initial_delay_s": 2.09,
+          "can_crit": true,
           "effect": "none"
         },
         {
           "id": "boss_nova",
           "channel": "magic",
-          "coefficient": 2.0,
-          "cooldown_s": 14,
-          "initial_delay_s": 8,
-          "can_crit": false,
+          "coefficient": 1.59,
+          "cooldown_s": 15.3,
+          "initial_delay_s": 6.6,
+          "can_crit": true,
           "effect": "none"
         },
         {
           "id": "phase_enrage",
           "channel": "physical",
-          "coefficient": 0.0,
+          "coefficient": 0,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
-          "effect": "below_35%_hp_outgoing_damage_+12%_nonstacking"
+          "effect": "authored_boss_enrage"
         }
       ],
       "loot_profile": "voidborne_citadel_boss_loot",
-      "balance_version": "combat_damage_calibration_v2"
+      "balance_version": "combat_damage_calibration_v2",
+      "boss_pressure": {
+        "woundPerHitPct": 31.85,
+        "woundCapPct": 63,
+        "woundDurationS": 21.09,
+        "enrageBelowHpPct": 39.81,
+        "enrageOutgoingPct": 24.6
+      }
     },
     {
       "monster_id": "voidborne_citadel_boss_02_the_void_herald",
@@ -10505,15 +10742,15 @@
         "very_high_magic_resistance",
         "magic_pressure"
       ],
-      "max_hp": 113677,
-      "physical_attack": 145,
-      "magic_attack": 344,
+      "max_hp": 37032,
+      "physical_attack": 4821.33,
+      "magic_attack": 5344.14,
       "defense": 3451,
-      "magic_resistance": 5765,
+      "magic_resistance": 3214.28,
       "accuracy": 0.98,
       "evasion": 0.063,
-      "crit_chance": 0.05,
-      "crit_damage": 1.5,
+      "crit_chance": 0.0827,
+      "crit_damage": 1.4387999999999999,
       "crit_resistance": 0.16,
       "attack_speed": 0.8,
       "base_xp": 11613.6,
@@ -10525,42 +10762,58 @@
         {
           "id": "basic_bolt",
           "channel": "magic",
-          "coefficient": 0.95,
+          "coefficient": 0.43,
           "cooldown_s": 0,
           "initial_delay_s": 0,
-          "can_crit": false,
-          "effect": "none"
-        },
-        {
-          "id": "boss_nova",
-          "channel": "magic",
-          "coefficient": 2.0,
-          "cooldown_s": 14,
-          "initial_delay_s": 8,
           "can_crit": false,
           "effect": "none"
         },
         {
           "id": "phase_ward",
           "channel": "magic",
-          "coefficient": 0.0,
+          "coefficient": 0,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
           "effect": "at_70%_hp_magic_resistance_+15%_until_end_nonstacking"
         },
         {
+          "id": "boss_slam",
+          "channel": "physical",
+          "coefficient": 3.28,
+          "cooldown_s": 8.84,
+          "initial_delay_s": 2.09,
+          "can_crit": true,
+          "effect": "none"
+        },
+        {
+          "id": "boss_nova",
+          "channel": "magic",
+          "coefficient": 1.59,
+          "cooldown_s": 15.3,
+          "initial_delay_s": 6.6,
+          "can_crit": true,
+          "effect": "none"
+        },
+        {
           "id": "phase_enrage",
           "channel": "physical",
-          "coefficient": 0.0,
+          "coefficient": 0,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
-          "effect": "below_35%_hp_outgoing_damage_+12%_nonstacking"
+          "effect": "authored_boss_enrage"
         }
       ],
       "loot_profile": "voidborne_citadel_boss_loot",
-      "balance_version": "combat_damage_calibration_v2"
+      "balance_version": "combat_damage_calibration_v2",
+      "boss_pressure": {
+        "woundPerHitPct": 31.85,
+        "woundCapPct": 63,
+        "woundDurationS": 21.09,
+        "enrageBelowHpPct": 39.81,
+        "enrageOutgoingPct": 24.6
+      }
     },
     {
       "monster_id": "astral_wastes_normal_01_carapace",
@@ -11396,17 +11649,17 @@
         "mixed_pressure",
         "phase_enrage"
       ],
-      "max_hp": 117604,
-      "physical_attack": 313,
-      "magic_attack": 327,
-      "defense": 5250,
-      "magic_resistance": 5775,
-      "accuracy": 0.986,
+      "max_hp": 76659,
+      "physical_attack": 5740,
+      "magic_attack": 5740,
+      "defense": 5231.04,
+      "magic_resistance": 2090.21,
+      "accuracy": 0.9492,
       "evasion": 0.03,
-      "crit_chance": 0.05,
-      "crit_damage": 1.5,
-      "crit_resistance": 0.164,
-      "attack_speed": 0.826,
+      "crit_chance": 0.24170000000000003,
+      "crit_damage": 1.4,
+      "crit_resistance": 0.16400000000000003,
+      "attack_speed": 0.7,
       "base_xp": 15347.4,
       "solo_ready": true,
       "coop_allowed": true,
@@ -11416,7 +11669,7 @@
         {
           "id": "basic_strike",
           "channel": "physical",
-          "coefficient": 1.0,
+          "coefficient": 0.41,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
@@ -11425,33 +11678,40 @@
         {
           "id": "boss_slam",
           "channel": "physical",
-          "coefficient": 1.8,
-          "cooldown_s": 10,
-          "initial_delay_s": 5,
-          "can_crit": false,
+          "coefficient": 3.5,
+          "cooldown_s": 9.91,
+          "initial_delay_s": 2.75,
+          "can_crit": true,
           "effect": "none"
         },
         {
           "id": "boss_nova",
           "channel": "magic",
-          "coefficient": 2.0,
-          "cooldown_s": 14,
-          "initial_delay_s": 8,
-          "can_crit": false,
+          "coefficient": 2.25,
+          "cooldown_s": 16.51,
+          "initial_delay_s": 7,
+          "can_crit": true,
           "effect": "none"
         },
         {
           "id": "phase_enrage",
           "channel": "physical",
-          "coefficient": 0.0,
+          "coefficient": 0,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
-          "effect": "below_35%_hp_outgoing_damage_+12%_nonstacking"
+          "effect": "authored_boss_enrage"
         }
       ],
       "loot_profile": "astral_wastes_boss_loot",
-      "balance_version": "combat_damage_calibration_v2"
+      "balance_version": "combat_damage_calibration_v2",
+      "boss_pressure": {
+        "woundPerHitPct": 18.12,
+        "woundCapPct": 65,
+        "woundDurationS": 8,
+        "enrageBelowHpPct": 41.67,
+        "enrageOutgoingPct": 27
+      }
     },
     {
       "monster_id": "astral_wastes_boss_02_the_last_star",
@@ -11465,17 +11725,17 @@
         "very_high_magic_resistance",
         "magic_pressure"
       ],
-      "max_hp": 122919,
-      "physical_attack": 151,
-      "magic_attack": 358,
-      "defense": 4462,
-      "magic_resistance": 7455,
+      "max_hp": 56503,
+      "physical_attack": 5674.41,
+      "magic_attack": 5483.12,
+      "defense": 3358.73,
+      "magic_resistance": 3160.28,
       "accuracy": 0.986,
       "evasion": 0.0675,
-      "crit_chance": 0.05,
-      "crit_damage": 1.5,
-      "crit_resistance": 0.164,
-      "attack_speed": 0.806,
+      "crit_chance": 0.0704,
+      "crit_damage": 1.305,
+      "crit_resistance": 0.16400000000000003,
+      "attack_speed": 0.81,
       "base_xp": 16014.6,
       "solo_ready": true,
       "coop_allowed": true,
@@ -11485,43 +11745,59 @@
         {
           "id": "basic_bolt",
           "channel": "magic",
-          "coefficient": 0.95,
+          "coefficient": 0.38,
           "cooldown_s": 0,
           "initial_delay_s": 0,
-          "can_crit": false,
-          "effect": "none"
-        },
-        {
-          "id": "boss_nova",
-          "channel": "magic",
-          "coefficient": 2.0,
-          "cooldown_s": 14,
-          "initial_delay_s": 8,
           "can_crit": false,
           "effect": "none"
         },
         {
           "id": "phase_ward",
           "channel": "magic",
-          "coefficient": 0.0,
+          "coefficient": 0,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
           "effect": "at_70%_hp_magic_resistance_+15%_until_end_nonstacking"
         },
         {
+          "id": "boss_slam",
+          "channel": "physical",
+          "coefficient": 3.06,
+          "cooldown_s": 11.72,
+          "initial_delay_s": 3.22,
+          "can_crit": true,
+          "effect": "none"
+        },
+        {
+          "id": "boss_nova",
+          "channel": "magic",
+          "coefficient": 2.72,
+          "cooldown_s": 14.26,
+          "initial_delay_s": 7.8,
+          "can_crit": true,
+          "effect": "none"
+        },
+        {
           "id": "phase_enrage",
           "channel": "physical",
-          "coefficient": 0.0,
+          "coefficient": 0,
           "cooldown_s": 0,
           "initial_delay_s": 0,
           "can_crit": false,
-          "effect": "below_35%_hp_outgoing_damage_+12%_nonstacking"
+          "effect": "authored_boss_enrage"
         }
       ],
       "loot_profile": "astral_wastes_boss_loot",
-      "balance_version": "combat_damage_calibration_v2"
+      "balance_version": "combat_damage_calibration_v2",
+      "boss_pressure": {
+        "woundPerHitPct": 30.37,
+        "woundCapPct": 69,
+        "woundDurationS": 34.22,
+        "enrageBelowHpPct": 37.96,
+        "enrageOutgoingPct": 31.8
+      }
     }
   ],
-  "balance_version": "combat_damage_calibration_v2"
+  "balance_version": "boss_pressure_v1_2026_12_17"
 }

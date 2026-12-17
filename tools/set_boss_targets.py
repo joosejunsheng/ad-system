@@ -32,6 +32,8 @@ def _scale(value, factor):
 
 def apply(monsters, targets):
     """Return (new monsters, report)."""
+    if any(m.get("boss_pressure") is not None for m in monsters):
+        raise ValueError("legacy median solver cannot overwrite authored boss contracts")
     solved = {}
     for zone in targets["zones"]:
         for boss in zone["bosses"]:
