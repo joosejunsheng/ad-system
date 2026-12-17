@@ -403,6 +403,113 @@ The Farm goal ranks gear with the engine's expected-attack maths against the zon
 - **Elite drops are enough through Obsidian Foundry,** a few levels above entry from Moonveil Necropolis. Normal drops alone fall behind from Thornwatch Marsh.
 - **Boss wins are nearly all-or-nothing per weapon.** At a boss's target, two weapon kinds win almost every fight and the other two almost never, usually daggers (decision 85's weakest weapon) and, depending on the boss's magic resistance, staves. So "50%" means half the weapon kinds win, not a coin flip for everyone. The emblem changes nothing. A dagger pass would narrow this.
 
+## Loadout frontier — live content, 2026-12-17
+
+`balanceaudit -mode frontier` replaces the sampled loadout kinds with the
+legal roll space itself and asks two questions: can the best attainable
+builds farm every zone at its entry level, and do decision 90's boss targets
+hold against them?
+
+**How it works**
+
+1. **Roll space.** Every template a character can own is rolled 200 times
+   with the game's own gear code (Field Gear has its one fixed roll).
+   - On arrival: Field Gear, normal and elite drops from this and earlier
+     zones, and boss drops from earlier zones.
+   - For a zone's second boss, the first boss's drops are added too.
+   - Required levels, weapon kind, the two-different-rings rule and one
+     item per position all apply, as in `CheckLegal`.
+2. **Exact pruning.** A roll is dropped when another roll of the same slot
+   is at least as good on every stat that changes the character's derived
+   stats, and better on one (rings only within a template). Every fight sees
+   gear only through derived stats, so nothing that could win is lost. This
+   leaves 22 rolls in Hearthmeadow and 5,345 in Astral Wastes, or 10^4 to
+   10^30 legal loadouts.
+3. **Four objectives** from the engine's expected-attack maths, all
+   higher-is-better: Farm kills per hour, Farm hours per dish (damage taken
+   less lifesteal), boss health removed per second, and seconds to die
+   without healing against the zone's hardest hitter.
+4. **Search.** 20 weightings of the objectives (every split in thirds), each
+   searched slot by slot from the best Field Gear set and again from the best
+   build any weighting found. The Pareto filter then keeps the builds no other
+   build beats on all four. That gives 2–25 builds per zone, weapon kind and
+   emblem.
+5. **Seeded checks.** Each frontier build fights every Farm monster 400
+   times with enough food. For each boss and weapon kind, the best build of
+   any emblem is found at the boss's target level, then bisected down to the
+   earliest level where it wins at least half of 400 challenges.
+
+The verdicts compare that earliest level's hours in the zone (from the
+committed `tools/plans/boss_targets_2026_12_17.json`) with the boss's target:
+
+- **holds:** at least a quarter of the target's hours (a proposed cut-off);
+- **early:** sooner than that, but not on arrival;
+- **at entry:** already 50% on arrival;
+- **gear only:** the target level is the entry level, because levels barely
+  move in late zones, so the target can only be about gear.
+
+### Farm: every zone, weapon kind and emblem has a passing build
+
+Entry level, 12 specs per zone (4 weapon kinds × Vitality, Wisdom, Luck):
+
+| Zone | Frontier builds | Beat every Farm monster, committed v4 | With the uncommitted late damage cut |
+|---|---:|---:|---:|
+| Hearthmeadow → Obsidian Foundry | 24–223 | all | all |
+| Moonveil Necropolis | 241 | 188 | 188 |
+| Verdant Expanse | 259 | 177 | 177 |
+| Crystal Rift | 231 | 117 | 172 |
+| Voidborne Citadel | 236 | 14 | 218 |
+| Astral Wastes | 238 | **0** | 238 |
+
+- On committed v4 every spec through Voidborne Citadel has at least one
+  build that beats every Farm monster, so decision 86 holds for a well-built
+  character there. In Astral Wastes the best build beats only three
+  quarters of the Farm monsters.
+- With the uncommitted late damage cut (Crystal Rift ×0.8, Voidborne ×0.6,
+  Astral ×0.4 Farm damage), every spec in every zone has a passing build.
+- From Moonveil Necropolis some frontier builds lose a Farm monster. The
+  four objectives do not predict which: in Moonveil no failing build is the
+  slowest or the least defensive of its spec. Expected-attack maths misses
+  monster abilities and fight-to-fight variance, which is why every frontier
+  build is also checked with seeded fights.
+- The slowest win is 582 s (Verdant Expanse), close to the 600 s limit.
+
+### Bosses: the targets do not hold against attainable gear
+
+96 checks (24 bosses × 4 weapon kinds). Both content versions give the same
+verdicts: boss health and target levels are the same in both.
+
+| Verdict | Checks | Where |
+|---|---:|---|
+| holds | 4 | Mossback (sword L8 2.4 h, bow L9 3.5 h, staff L10 5.1 h of 8 h); Bramblehorn with dagger (L20, 52.7 h of 72 h) |
+| early | 5 | Bramblehorn sword, bow, staff (L12, 9.4 h of 72 h); Quarry King staff; Deep Maw sword |
+| at entry | 34 | the rest of Ironroot Quarry, and Tideglass Coast → Obsidian Foundry second bosses |
+| gear only | 52 | Sunken Archive onward; the best build wins 100% for every weapon kind |
+| unreachable | 1 | Mossback with dagger: 0% even at level 11 |
+
+**Why.**
+
+- **The reference gear is far below attainable gear.** Decision 90 solved
+  each boss for a 50% win with elite-kind gear: normal drops at median rolls,
+  elite drops at the top quarter, no boss drops. Even one roll of each
+  obtainable template, best combination chosen, beats the Salt Leviathan
+  every time at level 9 with sword or bow. Earlier zones' boss drops alone
+  take the bow from 74% to 100%. By zone two the best combination of what a
+  player has seen once already clears the zone's bosses on arrival.
+- **"50%" is a median over weapon kinds.** At most target levels two weapon
+  kinds win almost always and two almost never, so the median sits on a
+  cliff. Daggers lose to Mossback even with the best gear.
+- **From Sunken Archive the level targets mean nothing.** 8 or 72 hours in
+  the zone add no level, so both bosses' targets fall on the entry level and
+  the 8 h / 72 h split disappears.
+
+**Needed before boss targets are used again.**
+
+- Set the reference build from what a player has after the target hours of
+  drops (best of N rolls), not a fixed percentile.
+- Give each weapon kind its own target, or fix the weapon gap first.
+- In late zones, set targets in hours of drops rather than levels.
+
 ## Files expected to change
 
 - `ad-backend/cmd/balanceaudit/` — reproducible real-engine scenario report.

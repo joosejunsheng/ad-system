@@ -39,6 +39,13 @@ Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use 
 
 ## Work log
 
+### 2026-12-17 — Loadout frontier audit: Farm holds with good gear, boss targets do not
+
+- Added `balanceaudit -mode frontier` (ad-backend `internal/balanceaudit/frontier.go`, `cmd/balanceaudit/frontier.go`). It rolls every obtainable template 200 times with the game's gear code. Rolls another roll of the same slot matches or beats on every stat that changes derived stats are dropped exactly. It then searches 20 weightings of four objectives (Farm speed, food sustain with lifesteal, boss damage, defense), keeps the Pareto front, and checks every frontier build with 400 seeded Farm fights per monster and 400 boss challenges.
+- Farm (decision 86) at entry level: on committed v4 every zone through Voidborne Citadel has, for every weapon kind and emblem, a build that beats every Farm monster; Astral Wastes has none. With the uncommitted late damage cut, Astral passes too.
+- Bosses (decision 90) do not hold against attainable gear. Of 96 boss × weapon checks: 4 hold, 5 are early, 34 fall on arrival, 52 are in zones where the target level is the entry level (the best build wins 100%), and 1 is unreachable (Mossback with dagger). Results and causes are in `docs/gameplay/COMBAT_REBALANCE.md` → *Loadout frontier*.
+- Boss targets need a new reference build (drops after the target hours, per weapon kind, hours not levels in late zones) before decision 91's gates can be measured.
+
 ### 2026-12-17 — Visage-led playable UI layer
 
 - Reworked the React dashboard visual system around the supplied visage art: obsidian surfaces, weathered lilac stone, crystal-amethyst active state, muted parchment text, and restrained aged-gold reward accents.
