@@ -19,7 +19,7 @@
   },
   "per_point": {
     "strength": {"melee_attack": 2, "armor_penetration": 0.05},
-    "agility": {"attack_speed_percent": 0.4, "evasion_percent": 0.05, "dagger_skill_percent": 0.3},
+    "agility": {"attack_speed_percent": 0.4, "evasion_percent": 0.05, "dagger_skill_percent": 0.5},
     "dexterity": {"ranged_attack": 2, "accuracy_percent": 0.1},
     "intelligence": {"magic_attack": 2, "magic_penetration": 0.05},
     "vitality": {"max_hp": 20, "defense": 2},
@@ -40,7 +40,7 @@
   "mitigation_k": 1000,
   "minimum_damage": 1,
   "basic_attack_coefficient": 1.0,
-  "dagger_skill_per_agility_pct": 0.3,
+  "dagger_skill_per_agility_pct": 0.5,
   "xp_split": {"weapon_skill_percent": 75, "relic_skill_percent": 25},
   "weapon_affinity": {
     "heavy_melee": "strength",

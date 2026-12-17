@@ -1,6 +1,6 @@
 # Weapon stat lines
 
-Proposed (decision 68). Each weapon has a base line, then the attribute and offense lines its tier fixes. Values roll from 75% to 100% of the maximum; the quality band is grey (bottom quarter, 25% of rolls), white (60%), blue (75–95% of the range, 12%) or gold (top 5%, 3%). Base attack shown for swords and bows; axes ×1.15, daggers ×0.85. Offense odds: Flat Attack 17, Flat Weapon Attack 17, Armour/Magic Penetration 15, Accuracy 13, Attack 10, Physical/Magic Damage 8, Attack Speed 7, Crit Chance 5, Crit Damage 4, Lifesteal 2, Boss Damage 1 (weights, adjusted per weapon type).
+Proposed (decision 68). Each weapon has a base line, then the attribute and offense lines its tier fixes. Values roll from 75% to 100% of the maximum; the quality band is grey (bottom quarter, 25% of rolls), white (60%), blue (75–95% of the range, 12%) or gold (top 5%, 3%). Base attack shown for swords and bows; axes ×1.15, daggers ×0.90. Offense odds: Flat Attack 17, Flat Weapon Attack 17, Armour/Magic Penetration 15, Accuracy 13, Attack 10, Physical/Magic Damage 8, Attack Speed 7, Crit Chance 5, Crit Damage 4, Lifesteal 2, Boss Damage 1 (weights, adjusted per weapon type).
 
 | Tier | Level | Lines (attribute + offense) | Base attack | Attribute | Flat Attack | Flat Weapon Attack | Armour/Magic Penetration | Accuracy | Attack | Phys/Magic Damage | Attack Speed | Crit Chance | Crit Damage | Lifesteal | Boss Damage |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|

@@ -109,5 +109,8 @@ def write_monsters(source, version, content=CONTENT, catalogue_page=CATALOGUE_PA
     with open(csv_path, newline="") as handle:
         text = handle.read()
     with open(csv_path, "w", newline="") as handle:
-        handle.write(render_csv(text, source["monsters"]))
+        # Canonical CSV is LF-normalized for stable repository diffs.  The
+        # renderer itself preserves caller-supplied line endings for isolated
+        # transformation tests.
+        handle.write(render_csv(text, source["monsters"]).replace("\r\n", "\n"))
     catalogue_page.write_text(render_catalogue_page(catalogue_page.read_text(), source["monsters"]))

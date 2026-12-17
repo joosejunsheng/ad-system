@@ -41,7 +41,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_mossrat_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "hearthmeadow_normal_02_thistle_sprite",
@@ -91,7 +91,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_thistle_sprite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "hearthmeadow_normal_03_pantry_imp",
@@ -141,7 +141,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_pantry_imp_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "hearthmeadow_normal_04_thornback_boar",
@@ -191,7 +191,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_thornback_boar_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "hearthmeadow_normal_05_copper_beetle",
@@ -232,7 +232,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_copper_beetle_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "hearthmeadow_normal_06_lantern_moth",
@@ -282,7 +282,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_lantern_moth_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "hearthmeadow_normal_07_willow_rootlurker",
@@ -332,7 +332,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_willow_rootlurker_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "hearthmeadow_normal_08_hollow_wisp",
@@ -382,7 +382,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_hollow_wisp_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "hearthmeadow_normal_09_meadow_hare",
@@ -432,7 +432,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_meadow_hare_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "hearthmeadow_normal_10_barrow_crow",
@@ -482,7 +482,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_barrow_crow_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "hearthmeadow_normal_11_young_drakelet",
@@ -532,7 +532,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_young_drakelet_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "hearthmeadow_normal_12_bramble_warden",
@@ -582,7 +582,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_bramble_warden_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "hearthmeadow_elite_01_thornroot_treant",
@@ -642,7 +642,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_thornroot_treant_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "hearthmeadow_elite_02_briarclaw_matriarch",
@@ -702,7 +702,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_briarclaw_matriarch_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "hearthmeadow_elite_03_copperhorn_charger",
@@ -762,7 +762,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_copperhorn_charger_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "hearthmeadow_elite_04_old_well_warden",
@@ -822,7 +822,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_old_well_warden_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "hearthmeadow_boss_01_mossback_the_pantry_thief",
@@ -837,8 +837,8 @@
         "phase_enrage"
       ],
       "max_hp": 23416,
-      "physical_attack": 57,
-      "magic_attack": 60,
+      "physical_attack": 53,
+      "magic_attack": 55,
       "defense": 175,
       "magic_resistance": 193,
       "accuracy": 0.92,
@@ -865,7 +865,7 @@
         {
           "id": "boss_slam",
           "channel": "physical",
-          "coefficient": 1.5,
+          "coefficient": 1.8,
           "cooldown_s": 10,
           "initial_delay_s": 5,
           "can_crit": false,
@@ -874,7 +874,7 @@
         {
           "id": "boss_nova",
           "channel": "magic",
-          "coefficient": 1.6,
+          "coefficient": 2.0,
           "cooldown_s": 14,
           "initial_delay_s": 8,
           "can_crit": false,
@@ -891,7 +891,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_mossback_the_pantry_thief_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "hearthmeadow_boss_02_bramblehorn",
@@ -906,8 +906,8 @@
         "physical_pressure"
       ],
       "max_hp": 12289,
-      "physical_attack": 74,
-      "magic_attack": 37,
+      "physical_attack": 70,
+      "magic_attack": 35,
       "defense": 248,
       "magic_resistance": 210,
       "accuracy": 0.92,
@@ -934,7 +934,7 @@
         {
           "id": "boss_slam",
           "channel": "physical",
-          "coefficient": 1.5,
+          "coefficient": 1.8,
           "cooldown_s": 10,
           "initial_delay_s": 5,
           "can_crit": false,
@@ -960,7 +960,7 @@
         }
       ],
       "loot_profile": "hearthmeadow_bramblehorn_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "ironroot_quarry_normal_01_mole",
@@ -1001,7 +1001,7 @@
         }
       ],
       "loot_profile": "ironroot_quarry_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "ironroot_quarry_normal_02_harrier",
@@ -1051,7 +1051,7 @@
         }
       ],
       "loot_profile": "ironroot_quarry_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "ironroot_quarry_normal_03_driller",
@@ -1101,7 +1101,7 @@
         }
       ],
       "loot_profile": "ironroot_quarry_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "ironroot_quarry_normal_04_gnawer",
@@ -1151,7 +1151,7 @@
         }
       ],
       "loot_profile": "ironroot_quarry_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "ironroot_quarry_normal_05_lizard",
@@ -1201,7 +1201,7 @@
         }
       ],
       "loot_profile": "ironroot_quarry_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "ironroot_quarry_normal_06_wasp",
@@ -1251,7 +1251,7 @@
         }
       ],
       "loot_profile": "ironroot_quarry_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "ironroot_quarry_normal_07_golem",
@@ -1301,7 +1301,7 @@
         }
       ],
       "loot_profile": "ironroot_quarry_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "ironroot_quarry_normal_08_spark",
@@ -1351,7 +1351,7 @@
         }
       ],
       "loot_profile": "ironroot_quarry_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "ironroot_quarry_normal_09_rat",
@@ -1392,7 +1392,7 @@
         }
       ],
       "loot_profile": "ironroot_quarry_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "ironroot_quarry_normal_10_mine",
@@ -1442,7 +1442,7 @@
         }
       ],
       "loot_profile": "ironroot_quarry_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "ironroot_quarry_normal_11_bat",
@@ -1492,7 +1492,7 @@
         }
       ],
       "loot_profile": "ironroot_quarry_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "ironroot_quarry_normal_12_gremlin",
@@ -1542,7 +1542,7 @@
         }
       ],
       "loot_profile": "ironroot_quarry_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "ironroot_quarry_elite_01_forge_warden",
@@ -1602,7 +1602,7 @@
         }
       ],
       "loot_profile": "ironroot_quarry_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "ironroot_quarry_elite_02_quarry_siren",
@@ -1662,7 +1662,7 @@
         }
       ],
       "loot_profile": "ironroot_quarry_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "ironroot_quarry_elite_03_razorwing_foreman",
@@ -1722,7 +1722,7 @@
         }
       ],
       "loot_profile": "ironroot_quarry_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "ironroot_quarry_elite_04_molten_surveyor",
@@ -1782,7 +1782,7 @@
         }
       ],
       "loot_profile": "ironroot_quarry_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "ironroot_quarry_boss_01_the_quarry_king",
@@ -1797,8 +1797,8 @@
         "phase_enrage"
       ],
       "max_hp": 24830,
-      "physical_attack": 73,
-      "magic_attack": 76,
+      "physical_attack": 67,
+      "magic_attack": 70,
       "defense": 280,
       "magic_resistance": 308,
       "accuracy": 0.926,
@@ -1825,7 +1825,7 @@
         {
           "id": "boss_slam",
           "channel": "physical",
-          "coefficient": 1.5,
+          "coefficient": 1.8,
           "cooldown_s": 10,
           "initial_delay_s": 5,
           "can_crit": false,
@@ -1834,7 +1834,7 @@
         {
           "id": "boss_nova",
           "channel": "magic",
-          "coefficient": 1.6,
+          "coefficient": 2.0,
           "cooldown_s": 14,
           "initial_delay_s": 8,
           "can_crit": false,
@@ -1851,7 +1851,7 @@
         }
       ],
       "loot_profile": "ironroot_quarry_boss_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "ironroot_quarry_boss_02_the_deep_maw",
@@ -1866,8 +1866,8 @@
         "physical_pressure"
       ],
       "max_hp": 12157,
-      "physical_attack": 91,
-      "magic_attack": 46,
+      "physical_attack": 88,
+      "magic_attack": 44,
       "defense": 398,
       "magic_resistance": 266,
       "accuracy": 0.926,
@@ -1894,7 +1894,7 @@
         {
           "id": "boss_slam",
           "channel": "physical",
-          "coefficient": 1.5,
+          "coefficient": 1.8,
           "cooldown_s": 10,
           "initial_delay_s": 5,
           "can_crit": false,
@@ -1920,7 +1920,7 @@
         }
       ],
       "loot_profile": "ironroot_quarry_boss_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "tideglass_coast_normal_01_crab",
@@ -1961,7 +1961,7 @@
         }
       ],
       "loot_profile": "tideglass_coast_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "tideglass_coast_normal_02_gull",
@@ -2011,7 +2011,7 @@
         }
       ],
       "loot_profile": "tideglass_coast_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "tideglass_coast_normal_03_nymph",
@@ -2061,7 +2061,7 @@
         }
       ],
       "loot_profile": "tideglass_coast_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "tideglass_coast_normal_04_stalker",
@@ -2111,7 +2111,7 @@
         }
       ],
       "loot_profile": "tideglass_coast_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "tideglass_coast_normal_05_eel",
@@ -2161,7 +2161,7 @@
         }
       ],
       "loot_profile": "tideglass_coast_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "tideglass_coast_normal_06_brute",
@@ -2211,7 +2211,7 @@
         }
       ],
       "loot_profile": "tideglass_coast_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "tideglass_coast_normal_07_drone",
@@ -2261,7 +2261,7 @@
         }
       ],
       "loot_profile": "tideglass_coast_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "tideglass_coast_normal_08_lurker",
@@ -2311,7 +2311,7 @@
         }
       ],
       "loot_profile": "tideglass_coast_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "tideglass_coast_normal_09_wisp",
@@ -2361,7 +2361,7 @@
         }
       ],
       "loot_profile": "tideglass_coast_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "tideglass_coast_normal_10_raider",
@@ -2411,7 +2411,7 @@
         }
       ],
       "loot_profile": "tideglass_coast_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "tideglass_coast_normal_11_ray",
@@ -2461,7 +2461,7 @@
         }
       ],
       "loot_profile": "tideglass_coast_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "tideglass_coast_normal_12_mimic",
@@ -2502,7 +2502,7 @@
         }
       ],
       "loot_profile": "tideglass_coast_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "tideglass_coast_elite_01_coral_bastion",
@@ -2562,7 +2562,7 @@
         }
       ],
       "loot_profile": "tideglass_coast_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "tideglass_coast_elite_02_stormwake_siren",
@@ -2622,7 +2622,7 @@
         }
       ],
       "loot_profile": "tideglass_coast_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "tideglass_coast_elite_03_riptide_stalker",
@@ -2682,7 +2682,7 @@
         }
       ],
       "loot_profile": "tideglass_coast_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "tideglass_coast_elite_04_saltforged_captain",
@@ -2742,7 +2742,7 @@
         }
       ],
       "loot_profile": "tideglass_coast_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "tideglass_coast_boss_01_the_salt_leviathan",
@@ -2757,8 +2757,8 @@
         "phase_enrage"
       ],
       "max_hp": 27584,
-      "physical_attack": 105,
-      "magic_attack": 109,
+      "physical_attack": 99,
+      "magic_attack": 102,
       "defense": 455,
       "magic_resistance": 500,
       "accuracy": 0.932,
@@ -2785,7 +2785,7 @@
         {
           "id": "boss_slam",
           "channel": "physical",
-          "coefficient": 1.5,
+          "coefficient": 1.8,
           "cooldown_s": 10,
           "initial_delay_s": 5,
           "can_crit": false,
@@ -2794,7 +2794,7 @@
         {
           "id": "boss_nova",
           "channel": "magic",
-          "coefficient": 1.6,
+          "coefficient": 2.0,
           "cooldown_s": 14,
           "initial_delay_s": 8,
           "can_crit": false,
@@ -2811,7 +2811,7 @@
         }
       ],
       "loot_profile": "tideglass_coast_boss_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "tideglass_coast_boss_02_the_glass_reaper",
@@ -2826,8 +2826,8 @@
         "magic_pressure"
       ],
       "max_hp": 31129,
-      "physical_attack": 48,
-      "magic_attack": 114,
+      "physical_attack": 46,
+      "magic_attack": 109,
       "defense": 387,
       "magic_resistance": 646,
       "accuracy": 0.932,
@@ -2854,7 +2854,7 @@
         {
           "id": "boss_nova",
           "channel": "magic",
-          "coefficient": 1.6,
+          "coefficient": 2.0,
           "cooldown_s": 14,
           "initial_delay_s": 8,
           "can_crit": false,
@@ -2880,7 +2880,7 @@
         }
       ],
       "loot_profile": "tideglass_coast_boss_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "thornwatch_marsh_normal_01_tortoise",
@@ -2921,7 +2921,7 @@
         }
       ],
       "loot_profile": "thornwatch_marsh_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "thornwatch_marsh_normal_02_gnat",
@@ -2971,7 +2971,7 @@
         }
       ],
       "loot_profile": "thornwatch_marsh_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "thornwatch_marsh_normal_03_hexer",
@@ -3021,7 +3021,7 @@
         }
       ],
       "loot_profile": "thornwatch_marsh_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "thornwatch_marsh_normal_04_toad",
@@ -3071,7 +3071,7 @@
         }
       ],
       "loot_profile": "thornwatch_marsh_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "thornwatch_marsh_normal_05_stalker",
@@ -3121,7 +3121,7 @@
         }
       ],
       "loot_profile": "thornwatch_marsh_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "thornwatch_marsh_normal_06_crocodile",
@@ -3171,7 +3171,7 @@
         }
       ],
       "loot_profile": "thornwatch_marsh_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "thornwatch_marsh_normal_07_husk",
@@ -3221,7 +3221,7 @@
         }
       ],
       "loot_profile": "thornwatch_marsh_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "thornwatch_marsh_normal_08_siltworm",
@@ -3271,7 +3271,7 @@
         }
       ],
       "loot_profile": "thornwatch_marsh_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "thornwatch_marsh_normal_09_kite",
@@ -3321,7 +3321,7 @@
         }
       ],
       "loot_profile": "thornwatch_marsh_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "thornwatch_marsh_normal_10_wisp",
@@ -3371,7 +3371,7 @@
         }
       ],
       "loot_profile": "thornwatch_marsh_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "thornwatch_marsh_normal_11_ghoul",
@@ -3412,7 +3412,7 @@
         }
       ],
       "loot_profile": "thornwatch_marsh_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "thornwatch_marsh_normal_12_slime",
@@ -3462,7 +3462,7 @@
         }
       ],
       "loot_profile": "thornwatch_marsh_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "thornwatch_marsh_elite_01_rotfen_behemoth",
@@ -3522,7 +3522,7 @@
         }
       ],
       "loot_profile": "thornwatch_marsh_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "thornwatch_marsh_elite_02_plagueglass_witch",
@@ -3582,7 +3582,7 @@
         }
       ],
       "loot_profile": "thornwatch_marsh_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "thornwatch_marsh_elite_03_needlewing_broodmother",
@@ -3642,7 +3642,7 @@
         }
       ],
       "loot_profile": "thornwatch_marsh_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "thornwatch_marsh_elite_04_mirewatch_reaper",
@@ -3702,7 +3702,7 @@
         }
       ],
       "loot_profile": "thornwatch_marsh_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "thornwatch_marsh_boss_01_the_bog_hydra",
@@ -3717,8 +3717,8 @@
         "phase_enrage"
       ],
       "max_hp": 32642,
-      "physical_attack": 138,
-      "magic_attack": 144,
+      "physical_attack": 130,
+      "magic_attack": 135,
       "defense": 630,
       "magic_resistance": 693,
       "accuracy": 0.938,
@@ -3745,7 +3745,7 @@
         {
           "id": "boss_slam",
           "channel": "physical",
-          "coefficient": 1.5,
+          "coefficient": 1.8,
           "cooldown_s": 10,
           "initial_delay_s": 5,
           "can_crit": false,
@@ -3754,7 +3754,7 @@
         {
           "id": "boss_nova",
           "channel": "magic",
-          "coefficient": 1.6,
+          "coefficient": 2.0,
           "cooldown_s": 14,
           "initial_delay_s": 8,
           "can_crit": false,
@@ -3771,7 +3771,7 @@
         }
       ],
       "loot_profile": "thornwatch_marsh_boss_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "thornwatch_marsh_boss_02_the_thorn_king",
@@ -3786,8 +3786,8 @@
         "physical_pressure"
       ],
       "max_hp": 14514,
-      "physical_attack": 171,
-      "magic_attack": 87,
+      "physical_attack": 166,
+      "magic_attack": 84,
       "defense": 895,
       "magic_resistance": 598,
       "accuracy": 0.938,
@@ -3814,7 +3814,7 @@
         {
           "id": "boss_slam",
           "channel": "physical",
-          "coefficient": 1.5,
+          "coefficient": 1.8,
           "cooldown_s": 10,
           "initial_delay_s": 5,
           "can_crit": false,
@@ -3840,7 +3840,7 @@
         }
       ],
       "loot_profile": "thornwatch_marsh_boss_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "sunken_archive_normal_01_sentinel",
@@ -3881,7 +3881,7 @@
         }
       ],
       "loot_profile": "sunken_archive_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "sunken_archive_normal_02_familiar",
@@ -3931,7 +3931,7 @@
         }
       ],
       "loot_profile": "sunken_archive_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "sunken_archive_normal_03_curator",
@@ -3981,7 +3981,7 @@
         }
       ],
       "loot_profile": "sunken_archive_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "sunken_archive_normal_04_gnawer",
@@ -4031,7 +4031,7 @@
         }
       ],
       "loot_profile": "sunken_archive_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "sunken_archive_normal_05_eel",
@@ -4081,7 +4081,7 @@
         }
       ],
       "loot_profile": "sunken_archive_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "sunken_archive_normal_06_golem",
@@ -4131,7 +4131,7 @@
         }
       ],
       "loot_profile": "sunken_archive_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "sunken_archive_normal_07_mimic",
@@ -4181,7 +4181,7 @@
         }
       ],
       "loot_profile": "sunken_archive_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "sunken_archive_normal_08_archer",
@@ -4231,7 +4231,7 @@
         }
       ],
       "loot_profile": "sunken_archive_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "sunken_archive_normal_09_scholar",
@@ -4281,7 +4281,7 @@
         }
       ],
       "loot_profile": "sunken_archive_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "sunken_archive_normal_10_wisp",
@@ -4331,7 +4331,7 @@
         }
       ],
       "loot_profile": "sunken_archive_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "sunken_archive_normal_11_scarab",
@@ -4372,7 +4372,7 @@
         }
       ],
       "loot_profile": "sunken_archive_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "sunken_archive_normal_12_folio",
@@ -4422,7 +4422,7 @@
         }
       ],
       "loot_profile": "sunken_archive_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "sunken_archive_elite_01_grand_indexer",
@@ -4482,7 +4482,7 @@
         }
       ],
       "loot_profile": "sunken_archive_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "sunken_archive_elite_02_abyssal_lecturer",
@@ -4542,7 +4542,7 @@
         }
       ],
       "loot_profile": "sunken_archive_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "sunken_archive_elite_03_margin_stalker",
@@ -4602,7 +4602,7 @@
         }
       ],
       "loot_profile": "sunken_archive_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "sunken_archive_elite_04_flooded_archivist",
@@ -4662,7 +4662,7 @@
         }
       ],
       "loot_profile": "sunken_archive_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "sunken_archive_boss_01_the_black_tome",
@@ -4677,8 +4677,8 @@
         "phase_enrage"
       ],
       "max_hp": 40396,
-      "physical_attack": 168,
-      "magic_attack": 176,
+      "physical_attack": 158,
+      "magic_attack": 165,
       "defense": 875,
       "magic_resistance": 963,
       "accuracy": 0.944,
@@ -4705,7 +4705,7 @@
         {
           "id": "boss_slam",
           "channel": "physical",
-          "coefficient": 1.5,
+          "coefficient": 1.8,
           "cooldown_s": 10,
           "initial_delay_s": 5,
           "can_crit": false,
@@ -4714,7 +4714,7 @@
         {
           "id": "boss_nova",
           "channel": "magic",
-          "coefficient": 1.6,
+          "coefficient": 2.0,
           "cooldown_s": 14,
           "initial_delay_s": 8,
           "can_crit": false,
@@ -4731,7 +4731,7 @@
         }
       ],
       "loot_profile": "sunken_archive_boss_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "sunken_archive_boss_02_the_drowned_librarian",
@@ -4746,8 +4746,8 @@
         "magic_pressure"
       ],
       "max_hp": 42207,
-      "physical_attack": 77,
-      "magic_attack": 185,
+      "physical_attack": 74,
+      "magic_attack": 178,
       "defense": 744,
       "magic_resistance": 1242,
       "accuracy": 0.944,
@@ -4774,7 +4774,7 @@
         {
           "id": "boss_nova",
           "channel": "magic",
-          "coefficient": 1.6,
+          "coefficient": 2.0,
           "cooldown_s": 14,
           "initial_delay_s": 8,
           "can_crit": false,
@@ -4800,7 +4800,7 @@
         }
       ],
       "loot_profile": "sunken_archive_boss_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "stormpeak_range_normal_01_ram",
@@ -4841,7 +4841,7 @@
         }
       ],
       "loot_profile": "stormpeak_range_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "stormpeak_range_normal_02_roc",
@@ -4891,7 +4891,7 @@
         }
       ],
       "loot_profile": "stormpeak_range_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "stormpeak_range_normal_03_wisp",
@@ -4941,7 +4941,7 @@
         }
       ],
       "loot_profile": "stormpeak_range_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "stormpeak_range_normal_04_lynx",
@@ -4991,7 +4991,7 @@
         }
       ],
       "loot_profile": "stormpeak_range_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "stormpeak_range_normal_05_drake",
@@ -5041,7 +5041,7 @@
         }
       ],
       "loot_profile": "stormpeak_range_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "stormpeak_range_normal_06_yak",
@@ -5091,7 +5091,7 @@
         }
       ],
       "loot_profile": "stormpeak_range_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "stormpeak_range_normal_07_golem",
@@ -5141,7 +5141,7 @@
         }
       ],
       "loot_profile": "stormpeak_range_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "stormpeak_range_normal_08_stormhunter",
@@ -5191,7 +5191,7 @@
         }
       ],
       "loot_profile": "stormpeak_range_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "stormpeak_range_normal_09_husk",
@@ -5241,7 +5241,7 @@
         }
       ],
       "loot_profile": "stormpeak_range_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "stormpeak_range_normal_10_sprite",
@@ -5291,7 +5291,7 @@
         }
       ],
       "loot_profile": "stormpeak_range_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "stormpeak_range_normal_11_condor",
@@ -5332,7 +5332,7 @@
         }
       ],
       "loot_profile": "stormpeak_range_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "stormpeak_range_normal_12_ibex",
@@ -5382,7 +5382,7 @@
         }
       ],
       "loot_profile": "stormpeak_range_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "stormpeak_range_elite_01_tempest_titan",
@@ -5442,7 +5442,7 @@
         }
       ],
       "loot_profile": "stormpeak_range_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "stormpeak_range_elite_02_froststorm_oracle",
@@ -5502,7 +5502,7 @@
         }
       ],
       "loot_profile": "stormpeak_range_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "stormpeak_range_elite_03_skyfang_alpha",
@@ -5562,7 +5562,7 @@
         }
       ],
       "loot_profile": "stormpeak_range_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "stormpeak_range_elite_04_thunderclad_champion",
@@ -5622,7 +5622,7 @@
         }
       ],
       "loot_profile": "stormpeak_range_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "stormpeak_range_boss_01_the_storm_crown",
@@ -5637,8 +5637,8 @@
         "phase_enrage"
       ],
       "max_hp": 47371,
-      "physical_attack": 201,
-      "magic_attack": 209,
+      "physical_attack": 188,
+      "magic_attack": 195,
       "defense": 1120,
       "magic_resistance": 1232,
       "accuracy": 0.95,
@@ -5665,7 +5665,7 @@
         {
           "id": "boss_slam",
           "channel": "physical",
-          "coefficient": 1.5,
+          "coefficient": 1.8,
           "cooldown_s": 10,
           "initial_delay_s": 5,
           "can_crit": false,
@@ -5674,7 +5674,7 @@
         {
           "id": "boss_nova",
           "channel": "magic",
-          "coefficient": 1.6,
+          "coefficient": 2.0,
           "cooldown_s": 14,
           "initial_delay_s": 8,
           "can_crit": false,
@@ -5691,7 +5691,7 @@
         }
       ],
       "loot_profile": "stormpeak_range_boss_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "stormpeak_range_boss_02_the_white_death",
@@ -5706,8 +5706,8 @@
         "physical_pressure"
       ],
       "max_hp": 19580,
-      "physical_attack": 244,
-      "magic_attack": 124,
+      "physical_attack": 234,
+      "magic_attack": 119,
       "defense": 1590,
       "magic_resistance": 1064,
       "accuracy": 0.95,
@@ -5734,7 +5734,7 @@
         {
           "id": "boss_slam",
           "channel": "physical",
-          "coefficient": 1.5,
+          "coefficient": 1.8,
           "cooldown_s": 10,
           "initial_delay_s": 5,
           "can_crit": false,
@@ -5760,7 +5760,7 @@
         }
       ],
       "loot_profile": "stormpeak_range_boss_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "obsidian_foundry_normal_01_hound",
@@ -5801,7 +5801,7 @@
         }
       ],
       "loot_profile": "obsidian_foundry_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "obsidian_foundry_normal_02_drone",
@@ -5851,7 +5851,7 @@
         }
       ],
       "loot_profile": "obsidian_foundry_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "obsidian_foundry_normal_03_wisp",
@@ -5901,7 +5901,7 @@
         }
       ],
       "loot_profile": "obsidian_foundry_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "obsidian_foundry_normal_04_skitterer",
@@ -5951,7 +5951,7 @@
         }
       ],
       "loot_profile": "obsidian_foundry_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "obsidian_foundry_normal_05_serpent",
@@ -6001,7 +6001,7 @@
         }
       ],
       "loot_profile": "obsidian_foundry_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "obsidian_foundry_normal_06_brute",
@@ -6051,7 +6051,7 @@
         }
       ],
       "loot_profile": "obsidian_foundry_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "obsidian_foundry_normal_07_guardian",
@@ -6101,7 +6101,7 @@
         }
       ],
       "loot_profile": "obsidian_foundry_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "obsidian_foundry_normal_08_rifleman",
@@ -6151,7 +6151,7 @@
         }
       ],
       "loot_profile": "obsidian_foundry_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "obsidian_foundry_normal_09_husk",
@@ -6201,7 +6201,7 @@
         }
       ],
       "loot_profile": "obsidian_foundry_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "obsidian_foundry_normal_10_spark",
@@ -6251,7 +6251,7 @@
         }
       ],
       "loot_profile": "obsidian_foundry_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "obsidian_foundry_normal_11_beetle",
@@ -6292,7 +6292,7 @@
         }
       ],
       "loot_profile": "obsidian_foundry_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "obsidian_foundry_normal_12_shade",
@@ -6342,7 +6342,7 @@
         }
       ],
       "loot_profile": "obsidian_foundry_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "obsidian_foundry_elite_01_obsidian_juggernaut",
@@ -6402,7 +6402,7 @@
         }
       ],
       "loot_profile": "obsidian_foundry_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "obsidian_foundry_elite_02_crucible_seer",
@@ -6462,7 +6462,7 @@
         }
       ],
       "loot_profile": "obsidian_foundry_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "obsidian_foundry_elite_03_sootstep_executioner",
@@ -6522,7 +6522,7 @@
         }
       ],
       "loot_profile": "obsidian_foundry_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "obsidian_foundry_elite_04_forgeheart_marshal",
@@ -6582,7 +6582,7 @@
         }
       ],
       "loot_profile": "obsidian_foundry_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "obsidian_foundry_boss_01_the_world_anvil",
@@ -6597,8 +6597,8 @@
         "phase_enrage"
       ],
       "max_hp": 56043,
-      "physical_attack": 230,
-      "magic_attack": 240,
+      "physical_attack": 216,
+      "magic_attack": 225,
       "defense": 1470,
       "magic_resistance": 1617,
       "accuracy": 0.956,
@@ -6625,7 +6625,7 @@
         {
           "id": "boss_slam",
           "channel": "physical",
-          "coefficient": 1.5,
+          "coefficient": 1.8,
           "cooldown_s": 10,
           "initial_delay_s": 5,
           "can_crit": false,
@@ -6634,7 +6634,7 @@
         {
           "id": "boss_nova",
           "channel": "magic",
-          "coefficient": 1.6,
+          "coefficient": 2.0,
           "cooldown_s": 14,
           "initial_delay_s": 8,
           "can_crit": false,
@@ -6651,7 +6651,7 @@
         }
       ],
       "loot_profile": "obsidian_foundry_boss_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "obsidian_foundry_boss_02_the_cinder_emperor",
@@ -6666,8 +6666,8 @@
         "magic_pressure"
       ],
       "max_hp": 57562,
-      "physical_attack": 106,
-      "magic_attack": 252,
+      "physical_attack": 102,
+      "magic_attack": 243,
       "defense": 1250,
       "magic_resistance": 2087,
       "accuracy": 0.956,
@@ -6694,7 +6694,7 @@
         {
           "id": "boss_nova",
           "channel": "magic",
-          "coefficient": 1.6,
+          "coefficient": 2.0,
           "cooldown_s": 14,
           "initial_delay_s": 8,
           "can_crit": false,
@@ -6720,7 +6720,7 @@
         }
       ],
       "loot_profile": "obsidian_foundry_boss_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "moonveil_necropolis_normal_01_revenant",
@@ -6734,8 +6734,8 @@
         "high_physical_defense"
       ],
       "max_hp": 16214,
-      "physical_attack": 1739,
-      "magic_attack": 165,
+      "physical_attack": 1565,
+      "magic_attack": 148,
       "defense": 2533,
       "magic_resistance": 1134,
       "accuracy": 0.962,
@@ -6761,7 +6761,7 @@
         }
       ],
       "loot_profile": "moonveil_necropolis_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "moonveil_necropolis_normal_02_moonbat",
@@ -6775,8 +6775,8 @@
         "high_evasion"
       ],
       "max_hp": 12901,
-      "physical_attack": 1783,
-      "magic_attack": 212,
+      "physical_attack": 1605,
+      "magic_attack": 191,
       "defense": 1228,
       "magic_resistance": 1228,
       "accuracy": 0.962,
@@ -6811,7 +6811,7 @@
         }
       ],
       "loot_profile": "moonveil_necropolis_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "moonveil_necropolis_normal_03_specter",
@@ -6825,8 +6825,8 @@
         "high_magic_resistance"
       ],
       "max_hp": 20452,
-      "physical_attack": 357,
-      "magic_attack": 1976,
+      "physical_attack": 321,
+      "magic_attack": 1778,
       "defense": 1134,
       "magic_resistance": 2533,
       "accuracy": 0.962,
@@ -6861,7 +6861,7 @@
         }
       ],
       "loot_profile": "moonveil_necropolis_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "moonveil_necropolis_normal_04_skulker",
@@ -6875,8 +6875,8 @@
         "moderate_evasion"
       ],
       "max_hp": 17846,
-      "physical_attack": 1853,
-      "magic_attack": 372,
+      "physical_attack": 1668,
+      "magic_attack": 335,
       "defense": 1417,
       "magic_resistance": 1417,
       "accuracy": 0.962,
@@ -6911,7 +6911,7 @@
         }
       ],
       "loot_profile": "moonveil_necropolis_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "moonveil_necropolis_normal_05_soulflame",
@@ -6925,8 +6925,8 @@
         "magic_pressure"
       ],
       "max_hp": 20753,
-      "physical_attack": 233,
-      "magic_attack": 2329,
+      "physical_attack": 210,
+      "magic_attack": 2096,
       "defense": 1040,
       "magic_resistance": 1795,
       "accuracy": 0.962,
@@ -6961,7 +6961,7 @@
         }
       ],
       "loot_profile": "moonveil_necropolis_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "moonveil_necropolis_normal_06_tombbreaker",
@@ -6975,8 +6975,8 @@
         "physical_pressure"
       ],
       "max_hp": 20693,
-      "physical_attack": 2144,
-      "magic_attack": 202,
+      "physical_attack": 1930,
+      "magic_attack": 182,
       "defense": 1417,
       "magic_resistance": 1228,
       "accuracy": 0.962,
@@ -7011,7 +7011,7 @@
         }
       ],
       "loot_profile": "moonveil_necropolis_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "moonveil_necropolis_normal_07_mimic",
@@ -7025,8 +7025,8 @@
         "temporary_shield"
       ],
       "max_hp": 15098,
-      "physical_attack": 1361,
-      "magic_attack": 868,
+      "physical_attack": 1225,
+      "magic_attack": 781,
       "defense": 1701,
       "magic_resistance": 1701,
       "accuracy": 0.962,
@@ -7061,7 +7061,7 @@
         }
       ],
       "loot_profile": "moonveil_necropolis_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "moonveil_necropolis_normal_08_archer",
@@ -7075,8 +7075,8 @@
         "physical_pressure"
       ],
       "max_hp": 19381,
-      "physical_attack": 1938,
-      "magic_attack": 254,
+      "physical_attack": 1744,
+      "magic_attack": 229,
       "defense": 1172,
       "magic_resistance": 1361,
       "accuracy": 0.962,
@@ -7111,7 +7111,7 @@
         }
       ],
       "loot_profile": "moonveil_necropolis_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "moonveil_necropolis_normal_09_shade",
@@ -7125,8 +7125,8 @@
         "mixed_damage"
       ],
       "max_hp": 20085,
-      "physical_attack": 1390,
-      "magic_attack": 1412,
+      "physical_attack": 1251,
+      "magic_attack": 1271,
       "defense": 1361,
       "magic_resistance": 1550,
       "accuracy": 0.962,
@@ -7161,7 +7161,7 @@
         }
       ],
       "loot_profile": "moonveil_necropolis_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "moonveil_necropolis_normal_10_wisp",
@@ -7175,8 +7175,8 @@
         "high_evasion"
       ],
       "max_hp": 14822,
-      "physical_attack": 1739,
-      "magic_attack": 207,
+      "physical_attack": 1565,
+      "magic_attack": 186,
       "defense": 1228,
       "magic_resistance": 1228,
       "accuracy": 0.962,
@@ -7211,7 +7211,7 @@
         }
       ],
       "loot_profile": "moonveil_necropolis_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "moonveil_necropolis_normal_11_scarab",
@@ -7225,8 +7225,8 @@
         "high_physical_defense"
       ],
       "max_hp": 16214,
-      "physical_attack": 1783,
-      "magic_attack": 169,
+      "physical_attack": 1605,
+      "magic_attack": 152,
       "defense": 2533,
       "magic_resistance": 1134,
       "accuracy": 0.962,
@@ -7252,7 +7252,7 @@
         }
       ],
       "loot_profile": "moonveil_necropolis_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "moonveil_necropolis_normal_12_priest",
@@ -7266,8 +7266,8 @@
         "high_magic_resistance"
       ],
       "max_hp": 19634,
-      "physical_attack": 357,
-      "magic_attack": 1976,
+      "physical_attack": 321,
+      "magic_attack": 1778,
       "defense": 1134,
       "magic_resistance": 2533,
       "accuracy": 0.962,
@@ -7302,7 +7302,7 @@
         }
       ],
       "loot_profile": "moonveil_necropolis_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "moonveil_necropolis_elite_01_mausoleum_guardian",
@@ -7317,8 +7317,8 @@
         "physical_pressure"
       ],
       "max_hp": 76940,
-      "physical_attack": 1891,
-      "magic_attack": 930,
+      "physical_attack": 1702,
+      "magic_attack": 837,
       "defense": 2608,
       "magic_resistance": 1701,
       "accuracy": 0.962,
@@ -7362,7 +7362,7 @@
         }
       ],
       "loot_profile": "moonveil_necropolis_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "moonveil_necropolis_elite_02_moonveil_necromancer",
@@ -7377,8 +7377,8 @@
         "magic_pressure"
       ],
       "max_hp": 89202,
-      "physical_attack": 775,
-      "magic_attack": 2329,
+      "physical_attack": 698,
+      "magic_attack": 2096,
       "defense": 1512,
       "magic_resistance": 2608,
       "accuracy": 0.962,
@@ -7422,7 +7422,7 @@
         }
       ],
       "loot_profile": "moonveil_necropolis_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "moonveil_necropolis_elite_03_gravewind_assassin",
@@ -7437,8 +7437,8 @@
         "physical_pressure"
       ],
       "max_hp": 62894,
-      "physical_attack": 2025,
-      "magic_attack": 908,
+      "physical_attack": 1822,
+      "magic_attack": 817,
       "defense": 1474,
       "magic_resistance": 1474,
       "accuracy": 0.962,
@@ -7482,7 +7482,7 @@
         }
       ],
       "loot_profile": "moonveil_necropolis_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "moonveil_necropolis_elite_04_crypt_lord",
@@ -7497,8 +7497,8 @@
         "physical_pressure"
       ],
       "max_hp": 49868,
-      "physical_attack": 2193,
-      "magic_attack": 1344,
+      "physical_attack": 1974,
+      "magic_attack": 1210,
       "defense": 1890,
       "magic_resistance": 1890,
       "accuracy": 0.962,
@@ -7542,7 +7542,7 @@
         }
       ],
       "loot_profile": "moonveil_necropolis_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "moonveil_necropolis_boss_01_the_pale_regent",
@@ -7557,8 +7557,8 @@
         "phase_enrage"
       ],
       "max_hp": 65899,
-      "physical_attack": 316,
-      "magic_attack": 330,
+      "physical_attack": 298,
+      "magic_attack": 311,
       "defense": 1890,
       "magic_resistance": 2079,
       "accuracy": 0.962,
@@ -7585,7 +7585,7 @@
         {
           "id": "boss_slam",
           "channel": "physical",
-          "coefficient": 1.5,
+          "coefficient": 1.8,
           "cooldown_s": 10,
           "initial_delay_s": 5,
           "can_crit": false,
@@ -7594,7 +7594,7 @@
         {
           "id": "boss_nova",
           "channel": "magic",
-          "coefficient": 1.6,
+          "coefficient": 2.0,
           "cooldown_s": 14,
           "initial_delay_s": 8,
           "can_crit": false,
@@ -7611,7 +7611,7 @@
         }
       ],
       "loot_profile": "moonveil_necropolis_boss_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "moonveil_necropolis_boss_02_the_moon_eater",
@@ -7626,8 +7626,8 @@
         "magic_pressure"
       ],
       "max_hp": 67559,
-      "physical_attack": 138,
-      "magic_attack": 328,
+      "physical_attack": 134,
+      "magic_attack": 318,
       "defense": 1606,
       "magic_resistance": 2684,
       "accuracy": 0.962,
@@ -7654,7 +7654,7 @@
         {
           "id": "boss_nova",
           "channel": "magic",
-          "coefficient": 1.6,
+          "coefficient": 2.0,
           "cooldown_s": 14,
           "initial_delay_s": 8,
           "can_crit": false,
@@ -7680,7 +7680,7 @@
         }
       ],
       "loot_profile": "moonveil_necropolis_boss_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "verdant_expanse_normal_01_gorilla",
@@ -7694,8 +7694,8 @@
         "high_physical_defense"
       ],
       "max_hp": 21806,
-      "physical_attack": 2534,
-      "magic_attack": 241,
+      "physical_attack": 2027,
+      "magic_attack": 193,
       "defense": 3283,
       "magic_resistance": 1470,
       "accuracy": 0.968,
@@ -7721,7 +7721,7 @@
         }
       ],
       "loot_profile": "verdant_expanse_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "verdant_expanse_normal_02_mantis",
@@ -7735,8 +7735,8 @@
         "high_evasion"
       ],
       "max_hp": 18314,
-      "physical_attack": 2597,
-      "magic_attack": 308,
+      "physical_attack": 2078,
+      "magic_attack": 246,
       "defense": 1592,
       "magic_resistance": 1592,
       "accuracy": 0.968,
@@ -7771,7 +7771,7 @@
         }
       ],
       "loot_profile": "verdant_expanse_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "verdant_expanse_normal_03_oracle",
@@ -7785,8 +7785,8 @@
         "high_magic_resistance"
       ],
       "max_hp": 27887,
-      "physical_attack": 521,
-      "magic_attack": 2879,
+      "physical_attack": 417,
+      "magic_attack": 2303,
       "defense": 1470,
       "magic_resistance": 3283,
       "accuracy": 0.968,
@@ -7821,7 +7821,7 @@
         }
       ],
       "loot_profile": "verdant_expanse_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "verdant_expanse_normal_04_thorncat",
@@ -7835,8 +7835,8 @@
         "moderate_evasion"
       ],
       "max_hp": 24501,
-      "physical_attack": 2699,
-      "magic_attack": 542,
+      "physical_attack": 2159,
+      "magic_attack": 434,
       "defense": 1838,
       "magic_resistance": 1838,
       "accuracy": 0.968,
@@ -7871,7 +7871,7 @@
         }
       ],
       "loot_profile": "verdant_expanse_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "verdant_expanse_normal_05_sunspore",
@@ -7885,8 +7885,8 @@
         "magic_pressure"
       ],
       "max_hp": 28234,
-      "physical_attack": 339,
-      "magic_attack": 3393,
+      "physical_attack": 271,
+      "magic_attack": 2714,
       "defense": 1348,
       "magic_resistance": 2328,
       "accuracy": 0.968,
@@ -7921,7 +7921,7 @@
         }
       ],
       "loot_profile": "verdant_expanse_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "verdant_expanse_normal_06_brute",
@@ -7935,8 +7935,8 @@
         "physical_pressure"
       ],
       "max_hp": 27626,
-      "physical_attack": 3124,
-      "magic_attack": 294,
+      "physical_attack": 2499,
+      "magic_attack": 235,
       "defense": 1838,
       "magic_resistance": 1592,
       "accuracy": 0.968,
@@ -7971,7 +7971,7 @@
         }
       ],
       "loot_profile": "verdant_expanse_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "verdant_expanse_normal_07_guardian",
@@ -7985,8 +7985,8 @@
         "temporary_shield"
       ],
       "max_hp": 20687,
-      "physical_attack": 1983,
-      "magic_attack": 1265,
+      "physical_attack": 1586,
+      "magic_attack": 1012,
       "defense": 2205,
       "magic_resistance": 2205,
       "accuracy": 0.968,
@@ -8021,7 +8021,7 @@
         }
       ],
       "loot_profile": "verdant_expanse_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "verdant_expanse_normal_08_stalker",
@@ -8035,8 +8035,8 @@
         "physical_pressure"
       ],
       "max_hp": 26485,
-      "physical_attack": 2823,
-      "magic_attack": 370,
+      "physical_attack": 2258,
+      "magic_attack": 296,
       "defense": 1519,
       "magic_resistance": 1764,
       "accuracy": 0.968,
@@ -8071,7 +8071,7 @@
         }
       ],
       "loot_profile": "verdant_expanse_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "verdant_expanse_normal_09_husk",
@@ -8085,8 +8085,8 @@
         "mixed_damage"
       ],
       "max_hp": 27498,
-      "physical_attack": 2025,
-      "magic_attack": 2057,
+      "physical_attack": 1620,
+      "magic_attack": 1646,
       "defense": 1764,
       "magic_resistance": 2009,
       "accuracy": 0.968,
@@ -8121,7 +8121,7 @@
         }
       ],
       "loot_profile": "verdant_expanse_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "verdant_expanse_normal_10_sprite",
@@ -8135,8 +8135,8 @@
         "high_evasion"
       ],
       "max_hp": 21007,
-      "physical_attack": 2534,
-      "magic_attack": 301,
+      "physical_attack": 2027,
+      "magic_attack": 241,
       "defense": 1592,
       "magic_resistance": 1592,
       "accuracy": 0.968,
@@ -8171,7 +8171,7 @@
         }
       ],
       "loot_profile": "verdant_expanse_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "verdant_expanse_normal_11_beetle",
@@ -8185,8 +8185,8 @@
         "high_physical_defense"
       ],
       "max_hp": 21806,
-      "physical_attack": 2597,
-      "magic_attack": 247,
+      "physical_attack": 2078,
+      "magic_attack": 198,
       "defense": 3283,
       "magic_resistance": 1470,
       "accuracy": 0.968,
@@ -8212,7 +8212,7 @@
         }
       ],
       "loot_profile": "verdant_expanse_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "verdant_expanse_normal_12_slime",
@@ -8226,8 +8226,8 @@
         "high_magic_resistance"
       ],
       "max_hp": 26771,
-      "physical_attack": 521,
-      "magic_attack": 2879,
+      "physical_attack": 417,
+      "magic_attack": 2303,
       "defense": 1470,
       "magic_resistance": 3283,
       "accuracy": 0.968,
@@ -8262,7 +8262,7 @@
         }
       ],
       "loot_profile": "verdant_expanse_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "verdant_expanse_elite_01_elder_ironbark",
@@ -8277,8 +8277,8 @@
         "physical_pressure"
       ],
       "max_hp": 102586,
-      "physical_attack": 2754,
-      "magic_attack": 1355,
+      "physical_attack": 2203,
+      "magic_attack": 1084,
       "defense": 3381,
       "magic_resistance": 2205,
       "accuracy": 0.968,
@@ -8322,7 +8322,7 @@
         }
       ],
       "loot_profile": "verdant_expanse_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "verdant_expanse_elite_02_venom_bloom_seer",
@@ -8337,8 +8337,8 @@
         "magic_pressure"
       ],
       "max_hp": 121186,
-      "physical_attack": 1129,
-      "magic_attack": 3393,
+      "physical_attack": 903,
+      "magic_attack": 2714,
       "defense": 1960,
       "magic_resistance": 3381,
       "accuracy": 0.968,
@@ -8382,7 +8382,7 @@
         }
       ],
       "loot_profile": "verdant_expanse_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "verdant_expanse_elite_03_razorvine_panther",
@@ -8397,8 +8397,8 @@
         "physical_pressure"
       ],
       "max_hp": 90266,
-      "physical_attack": 2950,
-      "magic_attack": 1322,
+      "physical_attack": 2360,
+      "magic_attack": 1058,
       "defense": 1911,
       "magic_resistance": 1911,
       "accuracy": 0.968,
@@ -8442,7 +8442,7 @@
         }
       ],
       "loot_profile": "verdant_expanse_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "verdant_expanse_elite_04_primal_warchief",
@@ -8457,8 +8457,8 @@
         "physical_pressure"
       ],
       "max_hp": 67130,
-      "physical_attack": 3195,
-      "magic_attack": 1958,
+      "physical_attack": 2556,
+      "magic_attack": 1566,
       "defense": 2450,
       "magic_resistance": 2450,
       "accuracy": 0.968,
@@ -8502,7 +8502,7 @@
         }
       ],
       "loot_profile": "verdant_expanse_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "verdant_expanse_boss_01_the_root_king",
@@ -8517,8 +8517,8 @@
         "phase_enrage"
       ],
       "max_hp": 83282,
-      "physical_attack": 288,
-      "magic_attack": 300,
+      "physical_attack": 270,
+      "magic_attack": 282,
       "defense": 2450,
       "magic_resistance": 2695,
       "accuracy": 0.968,
@@ -8545,7 +8545,7 @@
         {
           "id": "boss_slam",
           "channel": "physical",
-          "coefficient": 1.5,
+          "coefficient": 1.8,
           "cooldown_s": 10,
           "initial_delay_s": 5,
           "can_crit": false,
@@ -8554,7 +8554,7 @@
         {
           "id": "boss_nova",
           "channel": "magic",
-          "coefficient": 1.6,
+          "coefficient": 2.0,
           "cooldown_s": 14,
           "initial_delay_s": 8,
           "can_crit": false,
@@ -8571,7 +8571,7 @@
         }
       ],
       "loot_profile": "verdant_expanse_boss_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "verdant_expanse_boss_02_the_verdant_maw",
@@ -8586,8 +8586,8 @@
         "physical_pressure"
       ],
       "max_hp": 33379,
-      "physical_attack": 347,
-      "magic_attack": 176,
+      "physical_attack": 333,
+      "magic_attack": 169,
       "defense": 3479,
       "magic_resistance": 2328,
       "accuracy": 0.968,
@@ -8614,7 +8614,7 @@
         {
           "id": "boss_slam",
           "channel": "physical",
-          "coefficient": 1.5,
+          "coefficient": 1.8,
           "cooldown_s": 10,
           "initial_delay_s": 5,
           "can_crit": false,
@@ -8640,7 +8640,7 @@
         }
       ],
       "loot_profile": "verdant_expanse_boss_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "crystal_rift_normal_01_golem",
@@ -8654,8 +8654,8 @@
         "high_physical_defense"
       ],
       "max_hp": 27396,
-      "physical_attack": 3648,
-      "magic_attack": 347,
+      "physical_attack": 2043,
+      "magic_attack": 195,
       "defense": 4221,
       "magic_resistance": 1890,
       "accuracy": 0.974,
@@ -8681,7 +8681,7 @@
         }
       ],
       "loot_profile": "crystal_rift_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "crystal_rift_normal_02_shardwing",
@@ -8695,8 +8695,8 @@
         "high_evasion"
       ],
       "max_hp": 20743,
-      "physical_attack": 3739,
-      "magic_attack": 444,
+      "physical_attack": 2094,
+      "magic_attack": 248,
       "defense": 2048,
       "magic_resistance": 2048,
       "accuracy": 0.974,
@@ -8731,7 +8731,7 @@
         }
       ],
       "loot_profile": "crystal_rift_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "crystal_rift_normal_03_wisp",
@@ -8745,8 +8745,8 @@
         "high_magic_resistance"
       ],
       "max_hp": 35256,
-      "physical_attack": 749,
-      "magic_attack": 4145,
+      "physical_attack": 419,
+      "magic_attack": 2321,
       "defense": 1890,
       "magic_resistance": 4221,
       "accuracy": 0.974,
@@ -8781,7 +8781,7 @@
         }
       ],
       "loot_profile": "crystal_rift_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "crystal_rift_normal_04_stalker",
@@ -8795,8 +8795,8 @@
         "moderate_evasion"
       ],
       "max_hp": 29940,
-      "physical_attack": 3886,
-      "magic_attack": 780,
+      "physical_attack": 2176,
+      "magic_attack": 437,
       "defense": 2362,
       "magic_resistance": 2362,
       "accuracy": 0.974,
@@ -8831,7 +8831,7 @@
         }
       ],
       "loot_profile": "crystal_rift_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "crystal_rift_normal_05_crystal",
@@ -8845,8 +8845,8 @@
         "magic_pressure"
       ],
       "max_hp": 35658,
-      "physical_attack": 488,
-      "magic_attack": 4885,
+      "physical_attack": 273,
+      "magic_attack": 2736,
       "defense": 1733,
       "magic_resistance": 2992,
       "accuracy": 0.974,
@@ -8881,7 +8881,7 @@
         }
       ],
       "loot_profile": "crystal_rift_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "crystal_rift_normal_06_brute",
@@ -8895,8 +8895,8 @@
         "physical_pressure"
       ],
       "max_hp": 35155,
-      "physical_attack": 4497,
-      "magic_attack": 423,
+      "physical_attack": 2519,
+      "magic_attack": 237,
       "defense": 2362,
       "magic_resistance": 2048,
       "accuracy": 0.974,
@@ -8931,7 +8931,7 @@
         }
       ],
       "loot_profile": "crystal_rift_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "crystal_rift_normal_07_guardian",
@@ -8945,8 +8945,8 @@
         "temporary_shield"
       ],
       "max_hp": 26368,
-      "physical_attack": 2855,
-      "magic_attack": 1821,
+      "physical_attack": 1599,
+      "magic_attack": 1020,
       "defense": 2835,
       "magic_resistance": 2835,
       "accuracy": 0.974,
@@ -8981,7 +8981,7 @@
         }
       ],
       "loot_profile": "crystal_rift_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "crystal_rift_normal_08_marksman",
@@ -8995,8 +8995,8 @@
         "physical_pressure"
       ],
       "max_hp": 33627,
-      "physical_attack": 4065,
-      "magic_attack": 533,
+      "physical_attack": 2276,
+      "magic_attack": 298,
       "defense": 1953,
       "magic_resistance": 2268,
       "accuracy": 0.974,
@@ -9031,7 +9031,7 @@
         }
       ],
       "loot_profile": "crystal_rift_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "crystal_rift_normal_09_husk",
@@ -9045,8 +9045,8 @@
         "mixed_damage"
       ],
       "max_hp": 35014,
-      "physical_attack": 2915,
-      "magic_attack": 2961,
+      "physical_attack": 1632,
+      "magic_attack": 1658,
       "defense": 2268,
       "magic_resistance": 2583,
       "accuracy": 0.974,
@@ -9081,7 +9081,7 @@
         }
       ],
       "loot_profile": "crystal_rift_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "crystal_rift_normal_10_sprite",
@@ -9095,8 +9095,8 @@
         "high_evasion"
       ],
       "max_hp": 23839,
-      "physical_attack": 3648,
-      "magic_attack": 434,
+      "physical_attack": 2043,
+      "magic_attack": 243,
       "defense": 2048,
       "magic_resistance": 2048,
       "accuracy": 0.974,
@@ -9131,7 +9131,7 @@
         }
       ],
       "loot_profile": "crystal_rift_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "crystal_rift_normal_11_scarab",
@@ -9145,8 +9145,8 @@
         "high_physical_defense"
       ],
       "max_hp": 27396,
-      "physical_attack": 3739,
-      "magic_attack": 355,
+      "physical_attack": 2094,
+      "magic_attack": 199,
       "defense": 4221,
       "magic_resistance": 1890,
       "accuracy": 0.974,
@@ -9172,7 +9172,7 @@
         }
       ],
       "loot_profile": "crystal_rift_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "crystal_rift_normal_12_ooze",
@@ -9186,8 +9186,8 @@
         "high_magic_resistance"
       ],
       "max_hp": 33845,
-      "physical_attack": 749,
-      "magic_attack": 4145,
+      "physical_attack": 419,
+      "magic_attack": 2321,
       "defense": 1890,
       "magic_resistance": 4221,
       "accuracy": 0.974,
@@ -9222,7 +9222,7 @@
         }
       ],
       "loot_profile": "crystal_rift_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "crystal_rift_elite_01_prismatic_bulwark",
@@ -9237,8 +9237,8 @@
         "physical_pressure"
       ],
       "max_hp": 130809,
-      "physical_attack": 3965,
-      "magic_attack": 1951,
+      "physical_attack": 2220,
+      "magic_attack": 1093,
       "defense": 4347,
       "magic_resistance": 2835,
       "accuracy": 0.974,
@@ -9282,7 +9282,7 @@
         }
       ],
       "loot_profile": "crystal_rift_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "crystal_rift_elite_02_choir_of_shards",
@@ -9297,8 +9297,8 @@
         "magic_pressure"
       ],
       "max_hp": 151835,
-      "physical_attack": 1626,
-      "magic_attack": 4885,
+      "physical_attack": 911,
+      "magic_attack": 2736,
       "defense": 2520,
       "magic_resistance": 4347,
       "accuracy": 0.974,
@@ -9342,7 +9342,7 @@
         }
       ],
       "loot_profile": "crystal_rift_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "crystal_rift_elite_03_riftclaw_prowler",
@@ -9357,8 +9357,8 @@
         "physical_pressure"
       ],
       "max_hp": 103241,
-      "physical_attack": 4247,
-      "magic_attack": 1903,
+      "physical_attack": 2379,
+      "magic_attack": 1065,
       "defense": 2457,
       "magic_resistance": 2457,
       "accuracy": 0.974,
@@ -9402,7 +9402,7 @@
         }
       ],
       "loot_profile": "crystal_rift_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "crystal_rift_elite_04_crystal_warden",
@@ -9417,8 +9417,8 @@
         "physical_pressure"
       ],
       "max_hp": 83231,
-      "physical_attack": 4600,
-      "magic_attack": 2818,
+      "physical_attack": 2576,
+      "magic_attack": 1578,
       "defense": 3150,
       "magic_resistance": 3150,
       "accuracy": 0.974,
@@ -9462,7 +9462,7 @@
         }
       ],
       "loot_profile": "crystal_rift_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "crystal_rift_boss_01_the_crystal_king",
@@ -9477,8 +9477,8 @@
         "phase_enrage"
       ],
       "max_hp": 100032,
-      "physical_attack": 314,
-      "magic_attack": 328,
+      "physical_attack": 295,
+      "magic_attack": 308,
       "defense": 3150,
       "magic_resistance": 3465,
       "accuracy": 0.974,
@@ -9505,7 +9505,7 @@
         {
           "id": "boss_slam",
           "channel": "physical",
-          "coefficient": 1.5,
+          "coefficient": 1.8,
           "cooldown_s": 10,
           "initial_delay_s": 5,
           "can_crit": false,
@@ -9514,7 +9514,7 @@
         {
           "id": "boss_nova",
           "channel": "magic",
-          "coefficient": 1.6,
+          "coefficient": 2.0,
           "cooldown_s": 14,
           "initial_delay_s": 8,
           "can_crit": false,
@@ -9531,7 +9531,7 @@
         }
       ],
       "loot_profile": "crystal_rift_boss_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "crystal_rift_boss_02_the_rift_sovereign",
@@ -9546,8 +9546,8 @@
         "magic_pressure"
       ],
       "max_hp": 105047,
-      "physical_attack": 145,
-      "magic_attack": 346,
+      "physical_attack": 140,
+      "magic_attack": 334,
       "defense": 2678,
       "magic_resistance": 4473,
       "accuracy": 0.974,
@@ -9574,7 +9574,7 @@
         {
           "id": "boss_nova",
           "channel": "magic",
-          "coefficient": 1.6,
+          "coefficient": 2.0,
           "cooldown_s": 14,
           "initial_delay_s": 8,
           "can_crit": false,
@@ -9600,7 +9600,7 @@
         }
       ],
       "loot_profile": "crystal_rift_boss_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "voidborne_citadel_normal_01_sentinel",
@@ -9614,8 +9614,8 @@
         "high_physical_defense"
       ],
       "max_hp": 30869,
-      "physical_attack": 5271,
-      "magic_attack": 501,
+      "physical_attack": 1582,
+      "magic_attack": 150,
       "defense": 5440,
       "magic_resistance": 2436,
       "accuracy": 0.98,
@@ -9641,7 +9641,7 @@
         }
       ],
       "loot_profile": "voidborne_citadel_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "voidborne_citadel_normal_02_imp",
@@ -9655,8 +9655,8 @@
         "high_evasion"
       ],
       "max_hp": 26814,
-      "physical_attack": 5403,
-      "magic_attack": 642,
+      "physical_attack": 1621,
+      "magic_attack": 192,
       "defense": 2639,
       "magic_resistance": 2639,
       "accuracy": 0.98,
@@ -9691,7 +9691,7 @@
         }
       ],
       "loot_profile": "voidborne_citadel_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "voidborne_citadel_normal_03_adept",
@@ -9705,8 +9705,8 @@
         "high_magic_resistance"
       ],
       "max_hp": 40194,
-      "physical_attack": 1083,
-      "magic_attack": 5989,
+      "physical_attack": 325,
+      "magic_attack": 1796,
       "defense": 2436,
       "magic_resistance": 5440,
       "accuracy": 0.98,
@@ -9741,7 +9741,7 @@
         }
       ],
       "loot_profile": "voidborne_citadel_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "voidborne_citadel_normal_04_hound",
@@ -9755,8 +9755,8 @@
         "moderate_evasion"
       ],
       "max_hp": 36613,
-      "physical_attack": 5615,
-      "magic_attack": 1128,
+      "physical_attack": 1684,
+      "magic_attack": 338,
       "defense": 3045,
       "magic_resistance": 3045,
       "accuracy": 0.98,
@@ -9791,7 +9791,7 @@
         }
       ],
       "loot_profile": "voidborne_citadel_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "voidborne_citadel_normal_05_spark",
@@ -9805,8 +9805,8 @@
         "magic_pressure"
       ],
       "max_hp": 40711,
-      "physical_attack": 705,
-      "magic_attack": 7059,
+      "physical_attack": 212,
+      "magic_attack": 2118,
       "defense": 2233,
       "magic_resistance": 3857,
       "accuracy": 0.98,
@@ -9841,7 +9841,7 @@
         }
       ],
       "loot_profile": "voidborne_citadel_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "voidborne_citadel_normal_06_brute",
@@ -9855,8 +9855,8 @@
         "physical_pressure"
       ],
       "max_hp": 39710,
-      "physical_attack": 6497,
-      "magic_attack": 611,
+      "physical_attack": 1949,
+      "magic_attack": 184,
       "defense": 3045,
       "magic_resistance": 2639,
       "accuracy": 0.98,
@@ -9891,7 +9891,7 @@
         }
       ],
       "loot_profile": "voidborne_citadel_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "voidborne_citadel_normal_07_guardian",
@@ -9905,8 +9905,8 @@
         "temporary_shield"
       ],
       "max_hp": 29606,
-      "physical_attack": 4125,
-      "magic_attack": 2631,
+      "physical_attack": 1238,
+      "magic_attack": 790,
       "defense": 3654,
       "magic_resistance": 3654,
       "accuracy": 0.98,
@@ -9941,7 +9941,7 @@
         }
       ],
       "loot_profile": "voidborne_citadel_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "voidborne_citadel_normal_08_cultist",
@@ -9955,8 +9955,8 @@
         "physical_pressure"
       ],
       "max_hp": 38165,
-      "physical_attack": 5873,
-      "magic_attack": 770,
+      "physical_attack": 1762,
+      "magic_attack": 231,
       "defense": 2517,
       "magic_resistance": 2923,
       "accuracy": 0.98,
@@ -9991,7 +9991,7 @@
         }
       ],
       "loot_profile": "voidborne_citadel_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "voidborne_citadel_normal_09_legionnaire",
@@ -10005,8 +10005,8 @@
         "mixed_damage"
       ],
       "max_hp": 39635,
-      "physical_attack": 4211,
-      "magic_attack": 4278,
+      "physical_attack": 1264,
+      "magic_attack": 1284,
       "defense": 2923,
       "magic_resistance": 3329,
       "accuracy": 0.98,
@@ -10041,7 +10041,7 @@
         }
       ],
       "loot_profile": "voidborne_citadel_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "voidborne_citadel_normal_10_wisp",
@@ -10055,8 +10055,8 @@
         "high_evasion"
       ],
       "max_hp": 30734,
-      "physical_attack": 5271,
-      "magic_attack": 626,
+      "physical_attack": 1582,
+      "magic_attack": 188,
       "defense": 2639,
       "magic_resistance": 2639,
       "accuracy": 0.98,
@@ -10091,7 +10091,7 @@
         }
       ],
       "loot_profile": "voidborne_citadel_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "voidborne_citadel_normal_11_scarab",
@@ -10105,8 +10105,8 @@
         "high_physical_defense"
       ],
       "max_hp": 30869,
-      "physical_attack": 5403,
-      "magic_attack": 513,
+      "physical_attack": 1621,
+      "magic_attack": 154,
       "defense": 5440,
       "magic_resistance": 2436,
       "accuracy": 0.98,
@@ -10132,7 +10132,7 @@
         }
       ],
       "loot_profile": "voidborne_citadel_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "voidborne_citadel_normal_12_slime",
@@ -10146,8 +10146,8 @@
         "high_magic_resistance"
       ],
       "max_hp": 38586,
-      "physical_attack": 1083,
-      "magic_attack": 5989,
+      "physical_attack": 325,
+      "magic_attack": 1796,
       "defense": 2436,
       "magic_resistance": 5440,
       "accuracy": 0.98,
@@ -10182,7 +10182,7 @@
         }
       ],
       "loot_profile": "voidborne_citadel_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "voidborne_citadel_elite_01_citadel_bulwark",
@@ -10197,8 +10197,8 @@
         "physical_pressure"
       ],
       "max_hp": 146713,
-      "physical_attack": 5729,
-      "magic_attack": 2819,
+      "physical_attack": 1718,
+      "magic_attack": 846,
       "defense": 5603,
       "magic_resistance": 3654,
       "accuracy": 0.98,
@@ -10242,7 +10242,7 @@
         }
       ],
       "loot_profile": "voidborne_citadel_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "voidborne_citadel_elite_02_void_cantor",
@@ -10257,8 +10257,8 @@
         "magic_pressure"
       ],
       "max_hp": 171522,
-      "physical_attack": 2349,
-      "magic_attack": 7059,
+      "physical_attack": 704,
+      "magic_attack": 2118,
       "defense": 3248,
       "magic_resistance": 5603,
       "accuracy": 0.98,
@@ -10302,7 +10302,7 @@
         }
       ],
       "loot_profile": "voidborne_citadel_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "voidborne_citadel_elite_03_night_riftstalker",
@@ -10317,8 +10317,8 @@
         "physical_pressure"
       ],
       "max_hp": 127978,
-      "physical_attack": 6136,
-      "magic_attack": 2750,
+      "physical_attack": 1841,
+      "magic_attack": 825,
       "defense": 3167,
       "magic_resistance": 3167,
       "accuracy": 0.98,
@@ -10362,7 +10362,7 @@
         }
       ],
       "loot_profile": "voidborne_citadel_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "voidborne_citadel_elite_04_dread_marshal",
@@ -10377,8 +10377,8 @@
         "physical_pressure"
       ],
       "max_hp": 93122,
-      "physical_attack": 6646,
-      "magic_attack": 4072,
+      "physical_attack": 1994,
+      "magic_attack": 1222,
       "defense": 4060,
       "magic_resistance": 4060,
       "accuracy": 0.98,
@@ -10422,7 +10422,7 @@
         }
       ],
       "loot_profile": "voidborne_citadel_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "voidborne_citadel_boss_01_the_null_commander",
@@ -10437,8 +10437,8 @@
         "phase_enrage"
       ],
       "max_hp": 106553,
-      "physical_attack": 321,
-      "magic_attack": 335,
+      "physical_attack": 304,
+      "magic_attack": 317,
       "defense": 4060,
       "magic_resistance": 4466,
       "accuracy": 0.98,
@@ -10465,7 +10465,7 @@
         {
           "id": "boss_slam",
           "channel": "physical",
-          "coefficient": 1.5,
+          "coefficient": 1.8,
           "cooldown_s": 10,
           "initial_delay_s": 5,
           "can_crit": false,
@@ -10474,7 +10474,7 @@
         {
           "id": "boss_nova",
           "channel": "magic",
-          "coefficient": 1.6,
+          "coefficient": 2.0,
           "cooldown_s": 14,
           "initial_delay_s": 8,
           "can_crit": false,
@@ -10491,7 +10491,7 @@
         }
       ],
       "loot_profile": "voidborne_citadel_boss_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "voidborne_citadel_boss_02_the_void_herald",
@@ -10506,8 +10506,8 @@
         "magic_pressure"
       ],
       "max_hp": 113677,
-      "physical_attack": 149,
-      "magic_attack": 354,
+      "physical_attack": 145,
+      "magic_attack": 344,
       "defense": 3451,
       "magic_resistance": 5765,
       "accuracy": 0.98,
@@ -10534,7 +10534,7 @@
         {
           "id": "boss_nova",
           "channel": "magic",
-          "coefficient": 1.6,
+          "coefficient": 2.0,
           "cooldown_s": 14,
           "initial_delay_s": 8,
           "can_crit": false,
@@ -10560,7 +10560,7 @@
         }
       ],
       "loot_profile": "voidborne_citadel_boss_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "astral_wastes_normal_01_carapace",
@@ -10574,8 +10574,8 @@
         "high_physical_defense"
       ],
       "max_hp": 35491,
-      "physical_attack": 7652,
-      "magic_attack": 727,
+      "physical_attack": 1071,
+      "magic_attack": 102,
       "defense": 7035,
       "magic_resistance": 3150,
       "accuracy": 0.986,
@@ -10601,7 +10601,7 @@
         }
       ],
       "loot_profile": "astral_wastes_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "astral_wastes_normal_02_wisp",
@@ -10615,8 +10615,8 @@
         "high_evasion"
       ],
       "max_hp": 25820,
-      "physical_attack": 7843,
-      "magic_attack": 932,
+      "physical_attack": 1098,
+      "magic_attack": 131,
       "defense": 3412,
       "magic_resistance": 3412,
       "accuracy": 0.986,
@@ -10651,7 +10651,7 @@
         }
       ],
       "loot_profile": "astral_wastes_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "astral_wastes_normal_03_acolyte",
@@ -10665,8 +10665,8 @@
         "high_magic_resistance"
       ],
       "max_hp": 45842,
-      "physical_attack": 1572,
-      "magic_attack": 8694,
+      "physical_attack": 220,
+      "magic_attack": 1217,
       "defense": 3150,
       "magic_resistance": 7035,
       "accuracy": 0.986,
@@ -10701,7 +10701,7 @@
         }
       ],
       "loot_profile": "astral_wastes_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "astral_wastes_normal_04_riftstalker",
@@ -10715,8 +10715,8 @@
         "moderate_evasion"
       ],
       "max_hp": 38685,
-      "physical_attack": 8151,
-      "magic_attack": 1637,
+      "physical_attack": 1141,
+      "magic_attack": 229,
       "defense": 3938,
       "magic_resistance": 3938,
       "accuracy": 0.986,
@@ -10751,7 +10751,7 @@
         }
       ],
       "loot_profile": "astral_wastes_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "astral_wastes_normal_05_drake",
@@ -10765,8 +10765,8 @@
         "magic_pressure"
       ],
       "max_hp": 46339,
-      "physical_attack": 1023,
-      "magic_attack": 10247,
+      "physical_attack": 143,
+      "magic_attack": 1435,
       "defense": 2888,
       "magic_resistance": 4988,
       "accuracy": 0.986,
@@ -10801,7 +10801,7 @@
         }
       ],
       "loot_profile": "astral_wastes_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "astral_wastes_normal_06_brute",
@@ -10815,8 +10815,8 @@
         "physical_pressure"
       ],
       "max_hp": 45813,
-      "physical_attack": 9432,
-      "magic_attack": 887,
+      "physical_attack": 1321,
+      "magic_attack": 124,
       "defense": 3938,
       "magic_resistance": 3412,
       "accuracy": 0.986,
@@ -10851,7 +10851,7 @@
         }
       ],
       "loot_profile": "astral_wastes_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "astral_wastes_normal_07_sentinel",
@@ -10865,8 +10865,8 @@
         "temporary_shield"
       ],
       "max_hp": 34080,
-      "physical_attack": 5988,
-      "magic_attack": 3819,
+      "physical_attack": 838,
+      "magic_attack": 535,
       "defense": 4725,
       "magic_resistance": 4725,
       "accuracy": 0.986,
@@ -10901,7 +10901,7 @@
         }
       ],
       "loot_profile": "astral_wastes_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "astral_wastes_normal_08_ranger",
@@ -10915,8 +10915,8 @@
         "physical_pressure"
       ],
       "max_hp": 43594,
-      "physical_attack": 8525,
-      "magic_attack": 1118,
+      "physical_attack": 1194,
+      "magic_attack": 156,
       "defense": 3255,
       "magic_resistance": 3780,
       "accuracy": 0.986,
@@ -10951,7 +10951,7 @@
         }
       ],
       "loot_profile": "astral_wastes_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "astral_wastes_normal_09_constellation",
@@ -10965,8 +10965,8 @@
         "mixed_damage"
       ],
       "max_hp": 45437,
-      "physical_attack": 6113,
-      "magic_attack": 6210,
+      "physical_attack": 856,
+      "magic_attack": 869,
       "defense": 3780,
       "magic_resistance": 4305,
       "accuracy": 0.986,
@@ -11001,7 +11001,7 @@
         }
       ],
       "loot_profile": "astral_wastes_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "astral_wastes_normal_10_sprite",
@@ -11015,8 +11015,8 @@
         "high_evasion"
       ],
       "max_hp": 29667,
-      "physical_attack": 7652,
-      "magic_attack": 909,
+      "physical_attack": 1071,
+      "magic_attack": 127,
       "defense": 3412,
       "magic_resistance": 3412,
       "accuracy": 0.986,
@@ -11051,7 +11051,7 @@
         }
       ],
       "loot_profile": "astral_wastes_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "astral_wastes_normal_11_scarab",
@@ -11065,8 +11065,8 @@
         "high_physical_defense"
       ],
       "max_hp": 35491,
-      "physical_attack": 7843,
-      "magic_attack": 745,
+      "physical_attack": 1098,
+      "magic_attack": 104,
       "defense": 7035,
       "magic_resistance": 3150,
       "accuracy": 0.986,
@@ -11092,7 +11092,7 @@
         }
       ],
       "loot_profile": "astral_wastes_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "astral_wastes_normal_12_ooze",
@@ -11106,8 +11106,8 @@
         "high_magic_resistance"
       ],
       "max_hp": 44008,
-      "physical_attack": 1572,
-      "magic_attack": 8694,
+      "physical_attack": 220,
+      "magic_attack": 1217,
       "defense": 3150,
       "magic_resistance": 7035,
       "accuracy": 0.986,
@@ -11142,7 +11142,7 @@
         }
       ],
       "loot_profile": "astral_wastes_normal_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "astral_wastes_elite_01_eclipse_arbiter",
@@ -11157,8 +11157,8 @@
         "physical_pressure"
       ],
       "max_hp": 169103,
-      "physical_attack": 8317,
-      "magic_attack": 4092,
+      "physical_attack": 1164,
+      "magic_attack": 573,
       "defense": 7245,
       "magic_resistance": 4725,
       "accuracy": 0.986,
@@ -11202,7 +11202,7 @@
         }
       ],
       "loot_profile": "astral_wastes_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "astral_wastes_elite_02_astral_seer",
@@ -11217,8 +11217,8 @@
         "magic_pressure"
       ],
       "max_hp": 194724,
-      "physical_attack": 3410,
-      "magic_attack": 10247,
+      "physical_attack": 477,
+      "magic_attack": 1435,
       "defense": 4200,
       "magic_resistance": 7245,
       "accuracy": 0.986,
@@ -11262,7 +11262,7 @@
         }
       ],
       "loot_profile": "astral_wastes_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "astral_wastes_elite_03_phaseclaw_alpha",
@@ -11277,8 +11277,8 @@
         "physical_pressure"
       ],
       "max_hp": 128188,
-      "physical_attack": 8908,
-      "magic_attack": 3992,
+      "physical_attack": 1247,
+      "magic_attack": 559,
       "defense": 4095,
       "magic_resistance": 4095,
       "accuracy": 0.986,
@@ -11322,7 +11322,7 @@
         }
       ],
       "loot_profile": "astral_wastes_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "astral_wastes_elite_04_starforged_executioner",
@@ -11337,8 +11337,8 @@
         "physical_pressure"
       ],
       "max_hp": 104594,
-      "physical_attack": 9648,
-      "magic_attack": 5911,
+      "physical_attack": 1351,
+      "magic_attack": 827,
       "defense": 5250,
       "magic_resistance": 5250,
       "accuracy": 0.986,
@@ -11382,7 +11382,7 @@
         }
       ],
       "loot_profile": "astral_wastes_elite_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "astral_wastes_boss_01_the_astral_devourer",
@@ -11397,8 +11397,8 @@
         "phase_enrage"
       ],
       "max_hp": 117604,
-      "physical_attack": 329,
-      "magic_attack": 344,
+      "physical_attack": 313,
+      "magic_attack": 327,
       "defense": 5250,
       "magic_resistance": 5775,
       "accuracy": 0.986,
@@ -11425,7 +11425,7 @@
         {
           "id": "boss_slam",
           "channel": "physical",
-          "coefficient": 1.5,
+          "coefficient": 1.8,
           "cooldown_s": 10,
           "initial_delay_s": 5,
           "can_crit": false,
@@ -11434,7 +11434,7 @@
         {
           "id": "boss_nova",
           "channel": "magic",
-          "coefficient": 1.6,
+          "coefficient": 2.0,
           "cooldown_s": 14,
           "initial_delay_s": 8,
           "can_crit": false,
@@ -11451,7 +11451,7 @@
         }
       ],
       "loot_profile": "astral_wastes_boss_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "astral_wastes_boss_02_the_last_star",
@@ -11466,8 +11466,8 @@
         "magic_pressure"
       ],
       "max_hp": 122919,
-      "physical_attack": 155,
-      "magic_attack": 369,
+      "physical_attack": 151,
+      "magic_attack": 358,
       "defense": 4462,
       "magic_resistance": 7455,
       "accuracy": 0.986,
@@ -11494,7 +11494,7 @@
         {
           "id": "boss_nova",
           "channel": "magic",
-          "coefficient": 1.6,
+          "coefficient": 2.0,
           "cooldown_s": 14,
           "initial_delay_s": 8,
           "can_crit": false,
@@ -11520,8 +11520,8 @@
         }
       ],
       "loot_profile": "astral_wastes_boss_loot",
-      "balance_version": "monsters_v4_2026_12_17"
+      "balance_version": "combat_damage_calibration_v2"
     }
   ],
-  "balance_version": "monsters_v4_2026_12_17"
+  "balance_version": "combat_damage_calibration_v2"
 }

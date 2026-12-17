@@ -21,7 +21,7 @@ Proposed templates. Every template has a stable equipment code and disclosed bas
 | EQ-T01-HIDDEN-SWORD | hidden_01 | Pantry Keyblade | 1 | 1 | attack | 6–8 | 75% | 8 | 4 | seal_eligible_bound | boss_01 |
 | EQ-T02-SWORD-BASE | gear_sword_02 | Tin Sword | 3 | 2 | attack | 13–17 | 75% | 17 | 3 | free | recipe_gear_sword_02 |
 | EQ-T02-AXE-BASE | gear_axe_02 | Tin Axe | 3 | 2 | attack | 15–20 | 75% | 20 | 3 | free | recipe_gear_axe_02 |
-| EQ-T02-DAGGER-BASE | gear_dagger_02 | Tin Dagger | 3 | 2 | attack | 11–15 | 75% | 15 | 3 | free | recipe_gear_dagger_02 |
+| EQ-T02-DAGGER-BASE | gear_dagger_02 | Tin Dagger | 3 | 2 | attack | 12–16 | 75% | 16 | 3 | free | recipe_gear_dagger_02 |
 | EQ-T02-BOW-BASE | gear_bow_02 | Birch Bow | 3 | 2 | attack | 13–17 | 75% | 17 | 3 | free | recipe_gear_bow_02 |
 | EQ-T02-STAFF-BASE | gear_staff_02 | Birch Staff | 3 | 2 | magic | 13–17 | 75% | 17 | 3 | free | recipe_gear_staff_02 |
 | EQ-T02-SHIELD-BASE | gear_shield_02 | Tin Shield | 3 | 2 | defence | 8–11 | 75% | 11 | 3 | free | recipe_gear_shield_02 |
@@ -36,7 +36,7 @@ Proposed templates. Every template has a stable equipment code and disclosed bas
 | EQ-T02-HIDDEN-AXE | hidden_02 | Briar Oath | 3 | 2 | attack | 15–20 | 75% | 20 | 4 | seal_eligible_bound | boss_02 |
 | EQ-T03-SWORD-BASE | gear_sword_03 | Iron Sword | 6 | 3 | attack | 18–24 | 75% | 24 | 3 | free | recipe_gear_sword_03 |
 | EQ-T03-AXE-BASE | gear_axe_03 | Iron Axe | 6 | 3 | attack | 20–27 | 75% | 27 | 3 | free | recipe_gear_axe_03 |
-| EQ-T03-DAGGER-BASE | gear_dagger_03 | Iron Dagger | 6 | 3 | attack | 15–20 | 75% | 20 | 3 | free | recipe_gear_dagger_03 |
+| EQ-T03-DAGGER-BASE | gear_dagger_03 | Iron Dagger | 6 | 3 | attack | 16–21 | 75% | 21 | 3 | free | recipe_gear_dagger_03 |
 | EQ-T03-BOW-BASE | gear_bow_03 | Pine Bow | 6 | 3 | attack | 18–24 | 75% | 24 | 3 | free | recipe_gear_bow_03 |
 | EQ-T03-STAFF-BASE | gear_staff_03 | Pine Staff | 6 | 3 | magic | 18–24 | 75% | 24 | 3 | free | recipe_gear_staff_03 |
 | EQ-T03-SHIELD-BASE | gear_shield_03 | Iron Shield | 6 | 3 | defence | 10–14 | 75% | 14 | 3 | free | recipe_gear_shield_03 |
@@ -48,10 +48,10 @@ Proposed templates. Every template has a stable equipment code and disclosed bas
 | EQ-T03-AMULET-BASE | gear_amulet_03 | Jasper Amulet | 6 | 3 | max_hp | 59–79 | 75% | 79 | 3 | free | recipe_gear_amulet_03 |
 | EQ-T03-RING-BASE | gear_ring_03 | Jasper Ring | 6 | 3 | max_hp | 24–32 | 75% | 32 | 3 | free | recipe_gear_ring_03 |
 | EQ-T03-EARRING-BASE | gear_earring_03 | Jasper Earring | 6 | 3 | max_hp | 30–40 | 75% | 40 | 3 | free | recipe_gear_earring_03 |
-| EQ-T03-HIDDEN-DAGGER | hidden_03 | Howl Between Leaves | 6 | 3 | attack | 15–20 | 75% | 20 | 4 | seal_eligible_bound | boss_03 |
+| EQ-T03-HIDDEN-DAGGER | hidden_03 | Howl Between Leaves | 6 | 3 | attack | 16–21 | 75% | 21 | 4 | seal_eligible_bound | boss_03 |
 | EQ-T04-SWORD-BASE | gear_sword_04 | Coalstone Sword | 9 | 4 | attack | 22–30 | 75% | 30 | 3 | free | recipe_gear_sword_04 |
 | EQ-T04-AXE-BASE | gear_axe_04 | Coalstone Axe | 9 | 4 | attack | 26–35 | 75% | 35 | 3 | free | recipe_gear_axe_04 |
-| EQ-T04-DAGGER-BASE | gear_dagger_04 | Coalstone Dagger | 9 | 4 | attack | 20–26 | 75% | 26 | 3 | free | recipe_gear_dagger_04 |
+| EQ-T04-DAGGER-BASE | gear_dagger_04 | Coalstone Dagger | 9 | 4 | attack | 20–27 | 75% | 27 | 3 | free | recipe_gear_dagger_04 |
 | EQ-T04-BOW-BASE | gear_bow_04 | Oak Bow | 9 | 4 | attack | 22–30 | 75% | 30 | 3 | free | recipe_gear_bow_04 |
 | EQ-T04-STAFF-BASE | gear_staff_04 | Oak Staff | 9 | 4 | magic | 22–30 | 75% | 30 | 3 | free | recipe_gear_staff_04 |
 | EQ-T04-SHIELD-BASE | gear_shield_04 | Coalstone Shield | 9 | 4 | defence | 14–19 | 75% | 19 | 3 | free | recipe_gear_shield_04 |
@@ -66,7 +66,7 @@ Proposed templates. Every template has a stable equipment code and disclosed bas
 | EQ-T04-HIDDEN-BOW | hidden_04 | Wellkeeper’s Promise | 9 | 4 | attack | 22–30 | 75% | 30 | 4 | seal_eligible_bound | boss_04 |
 | EQ-T05-SWORD-BASE | gear_sword_05 | Silver Sword | 12 | 5 | attack | 28–37 | 75% | 37 | 3 | free | recipe_gear_sword_05 |
 | EQ-T05-AXE-BASE | gear_axe_05 | Silver Axe | 12 | 5 | attack | 32–43 | 75% | 43 | 3 | free | recipe_gear_axe_05 |
-| EQ-T05-DAGGER-BASE | gear_dagger_05 | Silver Dagger | 12 | 5 | attack | 24–32 | 75% | 32 | 3 | free | recipe_gear_dagger_05 |
+| EQ-T05-DAGGER-BASE | gear_dagger_05 | Silver Dagger | 12 | 5 | attack | 26–34 | 75% | 34 | 3 | free | recipe_gear_dagger_05 |
 | EQ-T05-BOW-BASE | gear_bow_05 | Maple Bow | 12 | 5 | attack | 28–37 | 75% | 37 | 3 | free | recipe_gear_bow_05 |
 | EQ-T05-STAFF-BASE | gear_staff_05 | Maple Staff | 12 | 5 | magic | 28–37 | 75% | 37 | 3 | free | recipe_gear_staff_05 |
 | EQ-T05-SHIELD-BASE | gear_shield_05 | Silver Shield | 12 | 5 | defence | 18–24 | 75% | 24 | 3 | free | recipe_gear_shield_05 |
@@ -81,7 +81,7 @@ Proposed templates. Every template has a stable equipment code and disclosed bas
 | EQ-T05-HIDDEN-STAFF | hidden_05 | Antler of Returning | 12 | 5 | magic | 28–37 | 75% | 37 | 4 | seal_eligible_bound | boss_05 |
 | EQ-T06-SWORD-BASE | gear_sword_06 | Gold Sword | 16 | 6 | attack | 34–45 | 75% | 45 | 3 | free | recipe_gear_sword_06 |
 | EQ-T06-AXE-BASE | gear_axe_06 | Gold Axe | 16 | 6 | attack | 39–52 | 75% | 52 | 3 | free | recipe_gear_axe_06 |
-| EQ-T06-DAGGER-BASE | gear_dagger_06 | Gold Dagger | 16 | 6 | attack | 28–38 | 75% | 38 | 3 | free | recipe_gear_dagger_06 |
+| EQ-T06-DAGGER-BASE | gear_dagger_06 | Gold Dagger | 16 | 6 | attack | 30–40 | 75% | 40 | 3 | free | recipe_gear_dagger_06 |
 | EQ-T06-BOW-BASE | gear_bow_06 | Ash Bow | 16 | 6 | attack | 34–45 | 75% | 45 | 3 | free | recipe_gear_bow_06 |
 | EQ-T06-STAFF-BASE | gear_staff_06 | Ash Staff | 16 | 6 | magic | 34–45 | 75% | 45 | 3 | free | recipe_gear_staff_06 |
 | EQ-T06-SHIELD-BASE | gear_shield_06 | Gold Shield | 16 | 6 | defence | 22–30 | 75% | 30 | 3 | free | recipe_gear_shield_06 |
@@ -96,7 +96,7 @@ Proposed templates. Every template has a stable equipment code and disclosed bas
 | EQ-T06-HIDDEN-SWORD | hidden_06 | Miremother’s Mercy | 16 | 6 | attack | 34–45 | 75% | 45 | 4 | seal_eligible_bound | boss_06 |
 | EQ-T07-SWORD-BASE | gear_sword_07 | Cobalt Sword | 20 | 7 | attack | 40–53 | 75% | 53 | 4 | free | recipe_gear_sword_07 |
 | EQ-T07-AXE-BASE | gear_axe_07 | Cobalt Axe | 20 | 7 | attack | 46–61 | 75% | 61 | 4 | free | recipe_gear_axe_07 |
-| EQ-T07-DAGGER-BASE | gear_dagger_07 | Cobalt Dagger | 20 | 7 | attack | 34–45 | 75% | 45 | 4 | free | recipe_gear_dagger_07 |
+| EQ-T07-DAGGER-BASE | gear_dagger_07 | Cobalt Dagger | 20 | 7 | attack | 36–48 | 75% | 48 | 4 | free | recipe_gear_dagger_07 |
 | EQ-T07-BOW-BASE | gear_bow_07 | Cedar Bow | 20 | 7 | attack | 40–53 | 75% | 53 | 4 | free | recipe_gear_bow_07 |
 | EQ-T07-STAFF-BASE | gear_staff_07 | Cedar Staff | 20 | 7 | magic | 40–53 | 75% | 53 | 4 | free | recipe_gear_staff_07 |
 | EQ-T07-SHIELD-BASE | gear_shield_07 | Cobalt Shield | 20 | 7 | defence | 28–38 | 75% | 38 | 4 | free | recipe_gear_shield_07 |
@@ -111,7 +111,7 @@ Proposed templates. Every template has a stable equipment code and disclosed bas
 | EQ-T07-HIDDEN-AXE | hidden_07 | Silent Bell | 20 | 7 | attack | 46–61 | 75% | 61 | 5 | seal_eligible_bound | boss_07 |
 | EQ-T08-SWORD-BASE | gear_sword_08 | Nickel Sword | 24 | 8 | attack | 46–61 | 75% | 61 | 4 | free | recipe_gear_sword_08 |
 | EQ-T08-AXE-BASE | gear_axe_08 | Nickel Axe | 24 | 8 | attack | 53–71 | 75% | 71 | 4 | free | recipe_gear_axe_08 |
-| EQ-T08-DAGGER-BASE | gear_dagger_08 | Nickel Dagger | 24 | 8 | attack | 39–52 | 75% | 52 | 4 | free | recipe_gear_dagger_08 |
+| EQ-T08-DAGGER-BASE | gear_dagger_08 | Nickel Dagger | 24 | 8 | attack | 41–55 | 75% | 55 | 4 | free | recipe_gear_dagger_08 |
 | EQ-T08-BOW-BASE | gear_bow_08 | Walnut Bow | 24 | 8 | attack | 46–61 | 75% | 61 | 4 | free | recipe_gear_bow_08 |
 | EQ-T08-STAFF-BASE | gear_staff_08 | Walnut Staff | 24 | 8 | magic | 46–61 | 75% | 61 | 4 | free | recipe_gear_staff_08 |
 | EQ-T08-SHIELD-BASE | gear_shield_08 | Nickel Shield | 24 | 8 | defence | 35–47 | 75% | 47 | 4 | free | recipe_gear_shield_08 |
@@ -123,10 +123,10 @@ Proposed templates. Every template has a stable equipment code and disclosed bas
 | EQ-T08-AMULET-BASE | gear_amulet_08 | Aquamarine Amulet | 24 | 8 | max_hp | 139–185 | 75% | 185 | 4 | free | recipe_gear_amulet_08 |
 | EQ-T08-RING-BASE | gear_ring_08 | Aquamarine Ring | 24 | 8 | max_hp | 56–74 | 75% | 74 | 4 | free | recipe_gear_ring_08 |
 | EQ-T08-EARRING-BASE | gear_earring_08 | Aquamarine Earring | 24 | 8 | max_hp | 69–92 | 75% | 92 | 4 | free | recipe_gear_earring_08 |
-| EQ-T08-HIDDEN-DAGGER | hidden_08 | Ashen Testament | 24 | 8 | attack | 39–52 | 75% | 52 | 5 | seal_eligible_bound | boss_08 |
+| EQ-T08-HIDDEN-DAGGER | hidden_08 | Ashen Testament | 24 | 8 | attack | 41–55 | 75% | 55 | 5 | seal_eligible_bound | boss_08 |
 | EQ-T09-SWORD-BASE | gear_sword_09 | Chromite Sword | 28 | 9 | attack | 53–71 | 75% | 71 | 4 | free | recipe_gear_sword_09 |
 | EQ-T09-AXE-BASE | gear_axe_09 | Chromite Axe | 28 | 9 | attack | 61–81 | 75% | 81 | 4 | free | recipe_gear_axe_09 |
-| EQ-T09-DAGGER-BASE | gear_dagger_09 | Chromite Dagger | 28 | 9 | attack | 45–60 | 75% | 60 | 4 | free | recipe_gear_dagger_09 |
+| EQ-T09-DAGGER-BASE | gear_dagger_09 | Chromite Dagger | 28 | 9 | attack | 48–64 | 75% | 64 | 4 | free | recipe_gear_dagger_09 |
 | EQ-T09-BOW-BASE | gear_bow_09 | Yew Bow | 28 | 9 | attack | 53–71 | 75% | 71 | 4 | free | recipe_gear_bow_09 |
 | EQ-T09-STAFF-BASE | gear_staff_09 | Yew Staff | 28 | 9 | magic | 53–71 | 75% | 71 | 4 | free | recipe_gear_staff_09 |
 | EQ-T09-SHIELD-BASE | gear_shield_09 | Chromite Shield | 28 | 9 | defence | 42–56 | 75% | 56 | 4 | free | recipe_gear_shield_09 |
@@ -141,7 +141,7 @@ Proposed templates. Every template has a stable equipment code and disclosed bas
 | EQ-T09-HIDDEN-BOW | hidden_09 | Drowned Horizon | 28 | 9 | attack | 53–71 | 75% | 71 | 5 | seal_eligible_bound | boss_09 |
 | EQ-T10-SWORD-BASE | gear_sword_10 | Titanium Sword | 32 | 10 | attack | 61–81 | 75% | 81 | 4 | free | recipe_gear_sword_10 |
 | EQ-T10-AXE-BASE | gear_axe_10 | Titanium Axe | 32 | 10 | attack | 70–93 | 75% | 93 | 4 | free | recipe_gear_axe_10 |
-| EQ-T10-DAGGER-BASE | gear_dagger_10 | Titanium Dagger | 32 | 10 | attack | 52–69 | 75% | 69 | 4 | free | recipe_gear_dagger_10 |
+| EQ-T10-DAGGER-BASE | gear_dagger_10 | Titanium Dagger | 32 | 10 | attack | 55–73 | 75% | 73 | 4 | free | recipe_gear_dagger_10 |
 | EQ-T10-BOW-BASE | gear_bow_10 | Ironwood Bow | 32 | 10 | attack | 61–81 | 75% | 81 | 4 | free | recipe_gear_bow_10 |
 | EQ-T10-STAFF-BASE | gear_staff_10 | Ironwood Staff | 32 | 10 | magic | 61–81 | 75% | 81 | 4 | free | recipe_gear_staff_10 |
 | EQ-T10-SHIELD-BASE | gear_shield_10 | Titanium Shield | 32 | 10 | defence | 50–67 | 75% | 67 | 4 | free | recipe_gear_shield_10 |
@@ -156,7 +156,7 @@ Proposed templates. Every template has a stable equipment code and disclosed bas
 | EQ-T10-HIDDEN-STAFF | hidden_10 | Regent’s Last Word | 32 | 10 | magic | 61–81 | 75% | 81 | 5 | seal_eligible_bound | boss_10 |
 | EQ-T11-SWORD-BASE | gear_sword_11 | Mithril Sword | 37 | 11 | attack | 68–91 | 75% | 91 | 4 | free | recipe_gear_sword_11 |
 | EQ-T11-AXE-BASE | gear_axe_11 | Mithril Axe | 37 | 11 | attack | 79–105 | 75% | 105 | 4 | free | recipe_gear_axe_11 |
-| EQ-T11-DAGGER-BASE | gear_dagger_11 | Mithril Dagger | 37 | 11 | attack | 58–78 | 75% | 78 | 4 | free | recipe_gear_dagger_11 |
+| EQ-T11-DAGGER-BASE | gear_dagger_11 | Mithril Dagger | 37 | 11 | attack | 62–82 | 75% | 82 | 4 | free | recipe_gear_dagger_11 |
 | EQ-T11-BOW-BASE | gear_bow_11 | Amberwood Bow | 37 | 11 | attack | 68–91 | 75% | 91 | 4 | free | recipe_gear_bow_11 |
 | EQ-T11-STAFF-BASE | gear_staff_11 | Amberwood Staff | 37 | 11 | magic | 68–91 | 75% | 91 | 4 | free | recipe_gear_staff_11 |
 | EQ-T11-SHIELD-BASE | gear_shield_11 | Mithril Shield | 37 | 11 | defence | 61–81 | 75% | 81 | 4 | free | recipe_gear_shield_11 |
@@ -171,7 +171,7 @@ Proposed templates. Every template has a stable equipment code and disclosed bas
 | EQ-T11-HIDDEN-SWORD | hidden_11 | Amber Farewell | 37 | 11 | attack | 68–91 | 75% | 91 | 5 | seal_eligible_bound | boss_11 |
 | EQ-T12-SWORD-BASE | gear_sword_12 | Adamant Sword | 42 | 12 | attack | 77–103 | 75% | 103 | 4 | free | recipe_gear_sword_12 |
 | EQ-T12-AXE-BASE | gear_axe_12 | Adamant Axe | 42 | 12 | attack | 88–118 | 75% | 118 | 4 | free | recipe_gear_axe_12 |
-| EQ-T12-DAGGER-BASE | gear_dagger_12 | Adamant Dagger | 42 | 12 | attack | 66–88 | 75% | 88 | 4 | free | recipe_gear_dagger_12 |
+| EQ-T12-DAGGER-BASE | gear_dagger_12 | Adamant Dagger | 42 | 12 | attack | 70–93 | 75% | 93 | 4 | free | recipe_gear_dagger_12 |
 | EQ-T12-BOW-BASE | gear_bow_12 | Witchhazel Bow | 42 | 12 | attack | 77–103 | 75% | 103 | 4 | free | recipe_gear_bow_12 |
 | EQ-T12-STAFF-BASE | gear_staff_12 | Witchhazel Staff | 42 | 12 | magic | 77–103 | 75% | 103 | 4 | free | recipe_gear_staff_12 |
 | EQ-T12-SHIELD-BASE | gear_shield_12 | Adamant Shield | 42 | 12 | defence | 73–97 | 75% | 97 | 4 | free | recipe_gear_shield_12 |
@@ -186,7 +186,7 @@ Proposed templates. Every template has a stable equipment code and disclosed bas
 | EQ-T12-HIDDEN-AXE | hidden_12 | The Unkind Joke | 42 | 12 | attack | 88–118 | 75% | 118 | 5 | seal_eligible_bound | boss_12 |
 | EQ-T13-SWORD-BASE | gear_sword_13 | Mooniron Sword | 47 | 13 | attack | 86–115 | 75% | 115 | 5 | free | recipe_gear_sword_13 |
 | EQ-T13-AXE-BASE | gear_axe_13 | Mooniron Axe | 47 | 13 | attack | 100–133 | 75% | 133 | 5 | free | recipe_gear_axe_13 |
-| EQ-T13-DAGGER-BASE | gear_dagger_13 | Mooniron Dagger | 47 | 13 | attack | 74–98 | 75% | 98 | 5 | free | recipe_gear_dagger_13 |
+| EQ-T13-DAGGER-BASE | gear_dagger_13 | Mooniron Dagger | 47 | 13 | attack | 78–104 | 75% | 104 | 5 | free | recipe_gear_dagger_13 |
 | EQ-T13-BOW-BASE | gear_bow_13 | Moonwillow Bow | 47 | 13 | attack | 86–115 | 75% | 115 | 5 | free | recipe_gear_bow_13 |
 | EQ-T13-STAFF-BASE | gear_staff_13 | Moonwillow Staff | 47 | 13 | magic | 86–115 | 75% | 115 | 5 | free | recipe_gear_staff_13 |
 | EQ-T13-SHIELD-BASE | gear_shield_13 | Mooniron Shield | 47 | 13 | defence | 86–115 | 75% | 115 | 5 | free | recipe_gear_shield_13 |
@@ -198,10 +198,10 @@ Proposed templates. Every template has a stable equipment code and disclosed bas
 | EQ-T13-AMULET-BASE | gear_amulet_13 | Moonstone Amulet | 47 | 13 | max_hp | 243–324 | 75% | 324 | 5 | free | recipe_gear_amulet_13 |
 | EQ-T13-RING-BASE | gear_ring_13 | Moonstone Ring | 47 | 13 | max_hp | 98–130 | 75% | 130 | 5 | free | recipe_gear_ring_13 |
 | EQ-T13-EARRING-BASE | gear_earring_13 | Moonstone Earring | 47 | 13 | max_hp | 122–162 | 75% | 162 | 5 | free | recipe_gear_earring_13 |
-| EQ-T13-HIDDEN-DAGGER | hidden_13 | Hunter’s Lost Moon | 47 | 13 | attack | 74–98 | 75% | 98 | 6 | seal_eligible_bound | boss_13 |
+| EQ-T13-HIDDEN-DAGGER | hidden_13 | Hunter’s Lost Moon | 47 | 13 | attack | 78–104 | 75% | 104 | 6 | seal_eligible_bound | boss_13 |
 | EQ-T14-SWORD-BASE | gear_sword_14 | Sunsteel Sword | 52 | 14 | attack | 97–129 | 75% | 129 | 5 | free | recipe_gear_sword_14 |
 | EQ-T14-AXE-BASE | gear_axe_14 | Sunsteel Axe | 52 | 14 | attack | 111–148 | 75% | 148 | 5 | free | recipe_gear_axe_14 |
-| EQ-T14-DAGGER-BASE | gear_dagger_14 | Sunsteel Dagger | 52 | 14 | attack | 82–109 | 75% | 109 | 5 | free | recipe_gear_dagger_14 |
+| EQ-T14-DAGGER-BASE | gear_dagger_14 | Sunsteel Dagger | 52 | 14 | attack | 87–116 | 75% | 116 | 5 | free | recipe_gear_dagger_14 |
 | EQ-T14-BOW-BASE | gear_bow_14 | Sunwood Bow | 52 | 14 | attack | 97–129 | 75% | 129 | 5 | free | recipe_gear_bow_14 |
 | EQ-T14-STAFF-BASE | gear_staff_14 | Sunwood Staff | 52 | 14 | magic | 97–129 | 75% | 129 | 5 | free | recipe_gear_staff_14 |
 | EQ-T14-SHIELD-BASE | gear_shield_14 | Sunsteel Shield | 52 | 14 | defence | 104–138 | 75% | 138 | 5 | free | recipe_gear_shield_14 |
@@ -216,7 +216,7 @@ Proposed templates. Every template has a stable equipment code and disclosed bas
 | EQ-T14-HIDDEN-BOW | hidden_14 | Sunless Crownblade | 52 | 14 | attack | 97–129 | 75% | 129 | 6 | seal_eligible_bound | boss_14 |
 | EQ-T15-SWORD-BASE | gear_sword_15 | Voidiron Sword | 58 | 15 | attack | 107–143 | 75% | 143 | 5 | seal_eligible_bound | recipe_gear_sword_15 |
 | EQ-T15-AXE-BASE | gear_axe_15 | Voidiron Axe | 58 | 15 | attack | 123–164 | 75% | 164 | 5 | seal_eligible_bound | recipe_gear_axe_15 |
-| EQ-T15-DAGGER-BASE | gear_dagger_15 | Voidiron Dagger | 58 | 15 | attack | 92–122 | 75% | 122 | 5 | seal_eligible_bound | recipe_gear_dagger_15 |
+| EQ-T15-DAGGER-BASE | gear_dagger_15 | Voidiron Dagger | 58 | 15 | attack | 97–129 | 75% | 129 | 5 | seal_eligible_bound | recipe_gear_dagger_15 |
 | EQ-T15-BOW-BASE | gear_bow_15 | Voidroot Bow | 58 | 15 | attack | 107–143 | 75% | 143 | 5 | seal_eligible_bound | recipe_gear_bow_15 |
 | EQ-T15-STAFF-BASE | gear_staff_15 | Voidroot Staff | 58 | 15 | magic | 107–143 | 75% | 143 | 5 | seal_eligible_bound | recipe_gear_staff_15 |
 | EQ-T15-SHIELD-BASE | gear_shield_15 | Voidiron Shield | 58 | 15 | defence | 124–166 | 75% | 166 | 5 | seal_eligible_bound | recipe_gear_shield_15 |
@@ -231,7 +231,7 @@ Proposed templates. Every template has a stable equipment code and disclosed bas
 | EQ-T15-HIDDEN-STAFF | hidden_15 | Hunger Beyond | 58 | 15 | magic | 107–143 | 75% | 143 | 6 | seal_eligible_bound | boss_15 |
 | EQ-T16-SWORD-BASE | gear_sword_16 | Astralite Sword | 64 | 16 | attack | 118–158 | 75% | 158 | 5 | seal_eligible_bound | recipe_gear_sword_16 |
 | EQ-T16-AXE-BASE | gear_axe_16 | Astralite Axe | 64 | 16 | attack | 136–182 | 75% | 182 | 5 | seal_eligible_bound | recipe_gear_axe_16 |
-| EQ-T16-DAGGER-BASE | gear_dagger_16 | Astralite Dagger | 64 | 16 | attack | 100–134 | 75% | 134 | 5 | seal_eligible_bound | recipe_gear_dagger_16 |
+| EQ-T16-DAGGER-BASE | gear_dagger_16 | Astralite Dagger | 64 | 16 | attack | 106–142 | 75% | 142 | 5 | seal_eligible_bound | recipe_gear_dagger_16 |
 | EQ-T16-BOW-BASE | gear_bow_16 | Starbough Bow | 64 | 16 | attack | 118–158 | 75% | 158 | 5 | seal_eligible_bound | recipe_gear_bow_16 |
 | EQ-T16-STAFF-BASE | gear_staff_16 | Starbough Staff | 64 | 16 | magic | 118–158 | 75% | 158 | 5 | seal_eligible_bound | recipe_gear_staff_16 |
 | EQ-T16-SHIELD-BASE | gear_shield_16 | Astralite Shield | 64 | 16 | defence | 148–198 | 75% | 198 | 5 | seal_eligible_bound | recipe_gear_shield_16 |
@@ -246,7 +246,7 @@ Proposed templates. Every template has a stable equipment code and disclosed bas
 | EQ-T16-HIDDEN-SWORD | hidden_16 | Constellation’s Fall | 64 | 16 | attack | 118–158 | 75% | 158 | 6 | seal_eligible_bound | boss_16 |
 | EQ-T17-SWORD-BASE | gear_sword_17 | Dragonite Sword | 71 | 17 | attack | 130–174 | 75% | 174 | 5 | seal_eligible_bound | recipe_gear_sword_17 |
 | EQ-T17-AXE-BASE | gear_axe_17 | Dragonite Axe | 71 | 17 | attack | 151–201 | 75% | 201 | 5 | seal_eligible_bound | recipe_gear_axe_17 |
-| EQ-T17-DAGGER-BASE | gear_dagger_17 | Dragonite Dagger | 71 | 17 | attack | 111–148 | 75% | 148 | 5 | seal_eligible_bound | recipe_gear_dagger_17 |
+| EQ-T17-DAGGER-BASE | gear_dagger_17 | Dragonite Dagger | 71 | 17 | attack | 118–157 | 75% | 157 | 5 | seal_eligible_bound | recipe_gear_dagger_17 |
 | EQ-T17-BOW-BASE | gear_bow_17 | Dragonwood Bow | 71 | 17 | attack | 130–174 | 75% | 174 | 5 | seal_eligible_bound | recipe_gear_bow_17 |
 | EQ-T17-STAFF-BASE | gear_staff_17 | Dragonwood Staff | 71 | 17 | magic | 130–174 | 75% | 174 | 5 | seal_eligible_bound | recipe_gear_staff_17 |
 | EQ-T17-SHIELD-BASE | gear_shield_17 | Dragonite Shield | 71 | 17 | defence | 177–236 | 75% | 236 | 5 | seal_eligible_bound | recipe_gear_shield_17 |
@@ -261,7 +261,7 @@ Proposed templates. Every template has a stable equipment code and disclosed bas
 | EQ-T17-HIDDEN-AXE | hidden_17 | Varkhoss’s Regret | 71 | 17 | attack | 151–201 | 75% | 201 | 6 | seal_eligible_bound | boss_17 |
 | EQ-T18-SWORD-BASE | gear_sword_18 | Godglass Sword | 78 | 18 | attack | 144–192 | 75% | 192 | 5 | seal_eligible_bound | recipe_gear_sword_18 |
 | EQ-T18-AXE-BASE | gear_axe_18 | Godglass Axe | 78 | 18 | attack | 166–221 | 75% | 221 | 5 | seal_eligible_bound | recipe_gear_axe_18 |
-| EQ-T18-DAGGER-BASE | gear_dagger_18 | Godglass Dagger | 78 | 18 | attack | 122–163 | 75% | 163 | 5 | seal_eligible_bound | recipe_gear_dagger_18 |
+| EQ-T18-DAGGER-BASE | gear_dagger_18 | Godglass Dagger | 78 | 18 | attack | 130–173 | 75% | 173 | 5 | seal_eligible_bound | recipe_gear_dagger_18 |
 | EQ-T18-BOW-BASE | gear_bow_18 | Godroot Bow | 78 | 18 | attack | 144–192 | 75% | 192 | 5 | seal_eligible_bound | recipe_gear_bow_18 |
 | EQ-T18-STAFF-BASE | gear_staff_18 | Godroot Staff | 78 | 18 | magic | 144–192 | 75% | 192 | 5 | seal_eligible_bound | recipe_gear_staff_18 |
 | EQ-T18-SHIELD-BASE | gear_shield_18 | Godglass Shield | 78 | 18 | defence | 211–281 | 75% | 281 | 5 | seal_eligible_bound | recipe_gear_shield_18 |
@@ -273,10 +273,10 @@ Proposed templates. Every template has a stable equipment code and disclosed bas
 | EQ-T18-AMULET-BASE | gear_amulet_18 | Divine Prism Amulet | 78 | 18 | max_hp | 382–510 | 75% | 510 | 5 | seal_eligible_bound | recipe_gear_amulet_18 |
 | EQ-T18-RING-BASE | gear_ring_18 | Divine Prism Ring | 78 | 18 | max_hp | 153–204 | 75% | 204 | 5 | seal_eligible_bound | recipe_gear_ring_18 |
 | EQ-T18-EARRING-BASE | gear_earring_18 | Divine Prism Earring | 78 | 18 | max_hp | 191–255 | 75% | 255 | 5 | seal_eligible_bound | recipe_gear_earring_18 |
-| EQ-T18-HIDDEN-DAGGER | hidden_18 | Prayer Without a God | 78 | 18 | attack | 122–163 | 75% | 163 | 6 | seal_eligible_bound | boss_18 |
+| EQ-T18-HIDDEN-DAGGER | hidden_18 | Prayer Without a God | 78 | 18 | attack | 130–173 | 75% | 173 | 6 | seal_eligible_bound | boss_18 |
 | EQ-T19-SWORD-BASE | gear_sword_19 | Aetherium Sword | 86 | 19 | attack | 158–210 | 75% | 210 | 6 | seal_eligible_bound | recipe_gear_sword_19 |
 | EQ-T19-AXE-BASE | gear_axe_19 | Aetherium Axe | 86 | 19 | attack | 182–242 | 75% | 242 | 6 | seal_eligible_bound | recipe_gear_axe_19 |
-| EQ-T19-DAGGER-BASE | gear_dagger_19 | Aetherium Dagger | 86 | 19 | attack | 134–179 | 75% | 179 | 6 | seal_eligible_bound | recipe_gear_dagger_19 |
+| EQ-T19-DAGGER-BASE | gear_dagger_19 | Aetherium Dagger | 86 | 19 | attack | 142–189 | 75% | 189 | 6 | seal_eligible_bound | recipe_gear_dagger_19 |
 | EQ-T19-BOW-BASE | gear_bow_19 | Aetherbloom Bow | 86 | 19 | attack | 158–210 | 75% | 210 | 6 | seal_eligible_bound | recipe_gear_bow_19 |
 | EQ-T19-STAFF-BASE | gear_staff_19 | Aetherbloom Staff | 86 | 19 | magic | 158–210 | 75% | 210 | 6 | seal_eligible_bound | recipe_gear_staff_19 |
 | EQ-T19-SHIELD-BASE | gear_shield_19 | Aetherium Shield | 86 | 19 | defence | 252–336 | 75% | 336 | 6 | seal_eligible_bound | recipe_gear_shield_19 |
@@ -291,7 +291,7 @@ Proposed templates. Every template has a stable equipment code and disclosed bas
 | EQ-T19-HIDDEN-BOW | hidden_19 | Coil of Becoming | 86 | 19 | attack | 158–210 | 93% | 210 | 7 | seal_eligible_bound | boss_19 |
 | EQ-T20-SWORD-BASE | gear_sword_20 | Worldheart Sword | 95 | 20 | attack | 172–230 | 75% | 230 | 6 | seal_eligible_bound | recipe_gear_sword_20 |
 | EQ-T20-AXE-BASE | gear_axe_20 | Worldheart Axe | 95 | 20 | attack | 198–264 | 75% | 264 | 6 | seal_eligible_bound | recipe_gear_axe_20 |
-| EQ-T20-DAGGER-BASE | gear_dagger_20 | Worldheart Dagger | 95 | 20 | attack | 147–196 | 75% | 196 | 6 | seal_eligible_bound | recipe_gear_dagger_20 |
+| EQ-T20-DAGGER-BASE | gear_dagger_20 | Worldheart Dagger | 95 | 20 | attack | 155–207 | 75% | 207 | 6 | seal_eligible_bound | recipe_gear_dagger_20 |
 | EQ-T20-BOW-BASE | gear_bow_20 | Worldtree Bow | 95 | 20 | attack | 172–230 | 75% | 230 | 6 | seal_eligible_bound | recipe_gear_bow_20 |
 | EQ-T20-STAFF-BASE | gear_staff_20 | Worldtree Staff | 95 | 20 | magic | 172–230 | 75% | 230 | 6 | seal_eligible_bound | recipe_gear_staff_20 |
 | EQ-T20-SHIELD-BASE | gear_shield_20 | Worldheart Shield | 95 | 20 | defence | 301–401 | 75% | 401 | 6 | seal_eligible_bound | recipe_gear_shield_20 |
@@ -333,7 +333,7 @@ Proposed templates. Every template has a stable equipment code and disclosed bas
 | EQ-T02-IQ-E02-02 | gear_ironroot_quarry_elite_02_02 | Tier 2 Boots Placeholder IQ Elite 2-2 | 3 | 2 | defence | 4–5 | 82% | 5 | 3 | free | None |
 | EQ-T02-IQ-E03-01 | gear_ironroot_quarry_elite_03_01 | Tier 2 Sword Placeholder IQ Elite 3-1 | 3 | 2 | attack | 13–17 | 82% | 17 | 3 | free | None |
 | EQ-T02-IQ-E03-02 | gear_ironroot_quarry_elite_03_02 | Tier 2 Gloves Placeholder IQ Elite 3-2 | 3 | 2 | defence | 3–4 | 82% | 4 | 3 | free | None |
-| EQ-T02-IQ-E04-01 | gear_ironroot_quarry_elite_04_01 | Tier 2 Dagger Placeholder IQ Elite 4-1 | 3 | 2 | attack | 11–15 | 82% | 15 | 3 | free | None |
+| EQ-T02-IQ-E04-01 | gear_ironroot_quarry_elite_04_01 | Tier 2 Dagger Placeholder IQ Elite 4-1 | 3 | 2 | attack | 12–16 | 82% | 16 | 3 | free | None |
 | EQ-T02-IQ-E04-02 | gear_ironroot_quarry_elite_04_02 | Tier 2 Shield Placeholder IQ Elite 4-2 | 3 | 2 | defence | 8–11 | 82% | 11 | 3 | free | None |
 | EQ-T02-IQ-B01-01 | gear_ironroot_quarry_boss_01_01 | Tier 2 Sword Placeholder IQ Boss 1-1 | 3 | 2 | attack | 13–17 | 88% | 17 | 3 | free | None |
 | EQ-T02-IQ-B01-02 | gear_ironroot_quarry_boss_01_02 | Tier 2 Chest Placeholder IQ Boss 1-2 | 3 | 2 | defence | 9–12 | 88% | 12 | 3 | free | None |
@@ -352,7 +352,7 @@ Proposed templates. Every template has a stable equipment code and disclosed bas
 | EQ-T04-TC-E02-02 | gear_tideglass_coast_elite_02_02 | Tier 4 Boots Placeholder TC Elite 2-2 | 9 | 4 | defence | 8–10 | 82% | 10 | 3 | free | None |
 | EQ-T04-TC-E03-01 | gear_tideglass_coast_elite_03_01 | Tier 4 Sword Placeholder TC Elite 3-1 | 9 | 4 | attack | 22–30 | 82% | 30 | 3 | free | None |
 | EQ-T04-TC-E03-02 | gear_tideglass_coast_elite_03_02 | Tier 4 Gloves Placeholder TC Elite 3-2 | 9 | 4 | defence | 5–7 | 82% | 7 | 3 | free | None |
-| EQ-T04-TC-E04-01 | gear_tideglass_coast_elite_04_01 | Tier 4 Dagger Placeholder TC Elite 4-1 | 9 | 4 | attack | 20–26 | 82% | 26 | 3 | free | None |
+| EQ-T04-TC-E04-01 | gear_tideglass_coast_elite_04_01 | Tier 4 Dagger Placeholder TC Elite 4-1 | 9 | 4 | attack | 20–27 | 82% | 27 | 3 | free | None |
 | EQ-T04-TC-E04-02 | gear_tideglass_coast_elite_04_02 | Tier 4 Shield Placeholder TC Elite 4-2 | 9 | 4 | defence | 14–19 | 82% | 19 | 3 | free | None |
 | EQ-T04-TC-B01-01 | gear_tideglass_coast_boss_01_01 | Tier 4 Sword Placeholder TC Boss 1-1 | 9 | 4 | attack | 22–30 | 88% | 30 | 3 | free | None |
 | EQ-T04-TC-B01-02 | gear_tideglass_coast_boss_01_02 | Tier 4 Chest Placeholder TC Boss 1-2 | 9 | 4 | defence | 16–21 | 88% | 21 | 3 | free | None |
@@ -371,7 +371,7 @@ Proposed templates. Every template has a stable equipment code and disclosed bas
 | EQ-T06-TM-E02-02 | gear_thornwatch_marsh_elite_02_02 | Tier 6 Boots Placeholder TM Elite 2-2 | 16 | 6 | defence | 11–15 | 82% | 15 | 3 | free | None |
 | EQ-T06-TM-E03-01 | gear_thornwatch_marsh_elite_03_01 | Tier 6 Sword Placeholder TM Elite 3-1 | 16 | 6 | attack | 34–45 | 82% | 45 | 3 | free | None |
 | EQ-T06-TM-E03-02 | gear_thornwatch_marsh_elite_03_02 | Tier 6 Gloves Placeholder TM Elite 3-2 | 16 | 6 | defence | 8–11 | 82% | 11 | 3 | free | None |
-| EQ-T06-TM-E04-01 | gear_thornwatch_marsh_elite_04_01 | Tier 6 Dagger Placeholder TM Elite 4-1 | 16 | 6 | attack | 28–38 | 82% | 38 | 3 | free | None |
+| EQ-T06-TM-E04-01 | gear_thornwatch_marsh_elite_04_01 | Tier 6 Dagger Placeholder TM Elite 4-1 | 16 | 6 | attack | 30–40 | 82% | 40 | 3 | free | None |
 | EQ-T06-TM-E04-02 | gear_thornwatch_marsh_elite_04_02 | Tier 6 Shield Placeholder TM Elite 4-2 | 16 | 6 | defence | 22–30 | 82% | 30 | 3 | free | None |
 | EQ-T06-TM-B01-01 | gear_thornwatch_marsh_boss_01_01 | Tier 6 Sword Placeholder TM Boss 1-1 | 16 | 6 | attack | 34–45 | 88% | 45 | 3 | free | None |
 | EQ-T06-TM-B01-02 | gear_thornwatch_marsh_boss_01_02 | Tier 6 Chest Placeholder TM Boss 1-2 | 16 | 6 | defence | 26–34 | 88% | 34 | 3 | free | None |
@@ -390,7 +390,7 @@ Proposed templates. Every template has a stable equipment code and disclosed bas
 | EQ-T08-SA-E02-02 | gear_sunken_archive_elite_02_02 | Tier 8 Boots Placeholder SA Elite 2-2 | 24 | 8 | defence | 17–23 | 82% | 23 | 4 | free | None |
 | EQ-T08-SA-E03-01 | gear_sunken_archive_elite_03_01 | Tier 8 Sword Placeholder SA Elite 3-1 | 24 | 8 | attack | 46–61 | 82% | 61 | 4 | free | None |
 | EQ-T08-SA-E03-02 | gear_sunken_archive_elite_03_02 | Tier 8 Gloves Placeholder SA Elite 3-2 | 24 | 8 | defence | 14–18 | 82% | 18 | 4 | free | None |
-| EQ-T08-SA-E04-01 | gear_sunken_archive_elite_04_01 | Tier 8 Dagger Placeholder SA Elite 4-1 | 24 | 8 | attack | 39–52 | 82% | 52 | 4 | free | None |
+| EQ-T08-SA-E04-01 | gear_sunken_archive_elite_04_01 | Tier 8 Dagger Placeholder SA Elite 4-1 | 24 | 8 | attack | 41–55 | 82% | 55 | 4 | free | None |
 | EQ-T08-SA-E04-02 | gear_sunken_archive_elite_04_02 | Tier 8 Shield Placeholder SA Elite 4-2 | 24 | 8 | defence | 35–47 | 82% | 47 | 4 | free | None |
 | EQ-T08-SA-B01-01 | gear_sunken_archive_boss_01_01 | Tier 8 Sword Placeholder SA Boss 1-1 | 24 | 8 | attack | 46–61 | 88% | 61 | 4 | free | None |
 | EQ-T08-SA-B01-02 | gear_sunken_archive_boss_01_02 | Tier 8 Chest Placeholder SA Boss 1-2 | 24 | 8 | defence | 40–53 | 88% | 53 | 4 | free | None |
@@ -409,7 +409,7 @@ Proposed templates. Every template has a stable equipment code and disclosed bas
 | EQ-T10-SR-E02-02 | gear_stormpeak_range_elite_02_02 | Tier 10 Boots Placeholder SR Elite 2-2 | 32 | 10 | defence | 25–33 | 82% | 33 | 4 | free | None |
 | EQ-T10-SR-E03-01 | gear_stormpeak_range_elite_03_01 | Tier 10 Sword Placeholder SR Elite 3-1 | 32 | 10 | attack | 61–81 | 82% | 81 | 4 | free | None |
 | EQ-T10-SR-E03-02 | gear_stormpeak_range_elite_03_02 | Tier 10 Gloves Placeholder SR Elite 3-2 | 32 | 10 | defence | 19–25 | 82% | 25 | 4 | free | None |
-| EQ-T10-SR-E04-01 | gear_stormpeak_range_elite_04_01 | Tier 10 Dagger Placeholder SR Elite 4-1 | 32 | 10 | attack | 52–69 | 82% | 69 | 4 | free | None |
+| EQ-T10-SR-E04-01 | gear_stormpeak_range_elite_04_01 | Tier 10 Dagger Placeholder SR Elite 4-1 | 32 | 10 | attack | 55–73 | 82% | 73 | 4 | free | None |
 | EQ-T10-SR-E04-02 | gear_stormpeak_range_elite_04_02 | Tier 10 Shield Placeholder SR Elite 4-2 | 32 | 10 | defence | 50–67 | 82% | 67 | 4 | free | None |
 | EQ-T10-SR-B01-01 | gear_stormpeak_range_boss_01_01 | Tier 10 Sword Placeholder SR Boss 1-1 | 32 | 10 | attack | 61–81 | 88% | 81 | 4 | free | None |
 | EQ-T10-SR-B01-02 | gear_stormpeak_range_boss_01_02 | Tier 10 Chest Placeholder SR Boss 1-2 | 32 | 10 | defence | 56–75 | 88% | 75 | 4 | free | None |
@@ -428,7 +428,7 @@ Proposed templates. Every template has a stable equipment code and disclosed bas
 | EQ-T12-OF-E02-02 | gear_obsidian_foundry_elite_02_02 | Tier 12 Boots Placeholder OF Elite 2-2 | 42 | 12 | defence | 36–48 | 82% | 48 | 4 | free | None |
 | EQ-T12-OF-E03-01 | gear_obsidian_foundry_elite_03_01 | Tier 12 Sword Placeholder OF Elite 3-1 | 42 | 12 | attack | 77–103 | 82% | 103 | 4 | free | None |
 | EQ-T12-OF-E03-02 | gear_obsidian_foundry_elite_03_02 | Tier 12 Gloves Placeholder OF Elite 3-2 | 42 | 12 | defence | 27–36 | 82% | 36 | 4 | free | None |
-| EQ-T12-OF-E04-01 | gear_obsidian_foundry_elite_04_01 | Tier 12 Dagger Placeholder OF Elite 4-1 | 42 | 12 | attack | 66–88 | 82% | 88 | 4 | free | None |
+| EQ-T12-OF-E04-01 | gear_obsidian_foundry_elite_04_01 | Tier 12 Dagger Placeholder OF Elite 4-1 | 42 | 12 | attack | 70–93 | 82% | 93 | 4 | free | None |
 | EQ-T12-OF-E04-02 | gear_obsidian_foundry_elite_04_02 | Tier 12 Shield Placeholder OF Elite 4-2 | 42 | 12 | defence | 73–97 | 82% | 97 | 4 | free | None |
 | EQ-T12-OF-B01-01 | gear_obsidian_foundry_boss_01_01 | Tier 12 Sword Placeholder OF Boss 1-1 | 42 | 12 | attack | 77–103 | 88% | 103 | 4 | free | None |
 | EQ-T12-OF-B01-02 | gear_obsidian_foundry_boss_01_02 | Tier 12 Chest Placeholder OF Boss 1-2 | 42 | 12 | defence | 82–109 | 88% | 109 | 4 | free | None |
@@ -447,7 +447,7 @@ Proposed templates. Every template has a stable equipment code and disclosed bas
 | EQ-T14-MN-E02-02 | gear_moonveil_necropolis_elite_02_02 | Tier 14 Boots Placeholder MN Elite 2-2 | 52 | 14 | defence | 52–69 | 82% | 69 | 5 | free | None |
 | EQ-T14-MN-E03-01 | gear_moonveil_necropolis_elite_03_01 | Tier 14 Sword Placeholder MN Elite 3-1 | 52 | 14 | attack | 97–129 | 82% | 129 | 5 | free | None |
 | EQ-T14-MN-E03-02 | gear_moonveil_necropolis_elite_03_02 | Tier 14 Gloves Placeholder MN Elite 3-2 | 52 | 14 | defence | 39–52 | 82% | 52 | 5 | free | None |
-| EQ-T14-MN-E04-01 | gear_moonveil_necropolis_elite_04_01 | Tier 14 Dagger Placeholder MN Elite 4-1 | 52 | 14 | attack | 82–109 | 82% | 109 | 5 | free | None |
+| EQ-T14-MN-E04-01 | gear_moonveil_necropolis_elite_04_01 | Tier 14 Dagger Placeholder MN Elite 4-1 | 52 | 14 | attack | 87–116 | 82% | 116 | 5 | free | None |
 | EQ-T14-MN-E04-02 | gear_moonveil_necropolis_elite_04_02 | Tier 14 Shield Placeholder MN Elite 4-2 | 52 | 14 | defence | 104–138 | 82% | 138 | 5 | free | None |
 | EQ-T14-MN-B01-01 | gear_moonveil_necropolis_boss_01_01 | Tier 14 Sword Placeholder MN Boss 1-1 | 52 | 14 | attack | 97–129 | 88% | 129 | 5 | free | None |
 | EQ-T14-MN-B01-02 | gear_moonveil_necropolis_boss_01_02 | Tier 14 Chest Placeholder MN Boss 1-2 | 52 | 14 | defence | 117–156 | 88% | 156 | 5 | free | None |
@@ -466,7 +466,7 @@ Proposed templates. Every template has a stable equipment code and disclosed bas
 | EQ-T16-VE-E02-02 | gear_verdant_expanse_elite_02_02 | Tier 16 Boots Placeholder VE Elite 2-2 | 64 | 16 | defence | 74–99 | 82% | 99 | 5 | seal_eligible_bound | None |
 | EQ-T16-VE-E03-01 | gear_verdant_expanse_elite_03_01 | Tier 16 Sword Placeholder VE Elite 3-1 | 64 | 16 | attack | 118–158 | 82% | 158 | 5 | seal_eligible_bound | None |
 | EQ-T16-VE-E03-02 | gear_verdant_expanse_elite_03_02 | Tier 16 Gloves Placeholder VE Elite 3-2 | 64 | 16 | defence | 56–74 | 82% | 74 | 5 | seal_eligible_bound | None |
-| EQ-T16-VE-E04-01 | gear_verdant_expanse_elite_04_01 | Tier 16 Dagger Placeholder VE Elite 4-1 | 64 | 16 | attack | 100–134 | 82% | 134 | 5 | seal_eligible_bound | None |
+| EQ-T16-VE-E04-01 | gear_verdant_expanse_elite_04_01 | Tier 16 Dagger Placeholder VE Elite 4-1 | 64 | 16 | attack | 106–142 | 82% | 142 | 5 | seal_eligible_bound | None |
 | EQ-T16-VE-E04-02 | gear_verdant_expanse_elite_04_02 | Tier 16 Shield Placeholder VE Elite 4-2 | 64 | 16 | defence | 148–198 | 82% | 198 | 5 | seal_eligible_bound | None |
 | EQ-T16-VE-B01-01 | gear_verdant_expanse_boss_01_01 | Tier 16 Sword Placeholder VE Boss 1-1 | 64 | 16 | attack | 118–158 | 88% | 158 | 5 | seal_eligible_bound | None |
 | EQ-T16-VE-B01-02 | gear_verdant_expanse_boss_01_02 | Tier 16 Chest Placeholder VE Boss 1-2 | 64 | 16 | defence | 166–222 | 88% | 222 | 5 | seal_eligible_bound | None |
@@ -485,7 +485,7 @@ Proposed templates. Every template has a stable equipment code and disclosed bas
 | EQ-T18-CR-E02-02 | gear_crystal_rift_elite_02_02 | Tier 18 Boots Placeholder CR Elite 2-2 | 78 | 18 | defence | 106–141 | 82% | 141 | 5 | seal_eligible_bound | None |
 | EQ-T18-CR-E03-01 | gear_crystal_rift_elite_03_01 | Tier 18 Sword Placeholder CR Elite 3-1 | 78 | 18 | attack | 144–192 | 82% | 192 | 5 | seal_eligible_bound | None |
 | EQ-T18-CR-E03-02 | gear_crystal_rift_elite_03_02 | Tier 18 Gloves Placeholder CR Elite 3-2 | 78 | 18 | defence | 79–105 | 82% | 105 | 5 | seal_eligible_bound | None |
-| EQ-T18-CR-E04-01 | gear_crystal_rift_elite_04_01 | Tier 18 Dagger Placeholder CR Elite 4-1 | 78 | 18 | attack | 122–163 | 82% | 163 | 5 | seal_eligible_bound | None |
+| EQ-T18-CR-E04-01 | gear_crystal_rift_elite_04_01 | Tier 18 Dagger Placeholder CR Elite 4-1 | 78 | 18 | attack | 130–173 | 82% | 173 | 5 | seal_eligible_bound | None |
 | EQ-T18-CR-E04-02 | gear_crystal_rift_elite_04_02 | Tier 18 Shield Placeholder CR Elite 4-2 | 78 | 18 | defence | 211–281 | 82% | 281 | 5 | seal_eligible_bound | None |
 | EQ-T18-CR-B01-01 | gear_crystal_rift_boss_01_01 | Tier 18 Sword Placeholder CR Boss 1-1 | 78 | 18 | attack | 144–192 | 88% | 192 | 5 | seal_eligible_bound | None |
 | EQ-T18-CR-B01-02 | gear_crystal_rift_boss_01_02 | Tier 18 Chest Placeholder CR Boss 1-2 | 78 | 18 | defence | 237–316 | 88% | 316 | 5 | seal_eligible_bound | None |
@@ -504,7 +504,7 @@ Proposed templates. Every template has a stable equipment code and disclosed bas
 | EQ-T19-VC-E02-02 | gear_voidborne_citadel_elite_02_02 | Tier 19 Boots Placeholder VC Elite 2-2 | 86 | 19 | defence | 126–168 | 82% | 168 | 6 | seal_eligible_bound | None |
 | EQ-T19-VC-E03-01 | gear_voidborne_citadel_elite_03_01 | Tier 19 Sword Placeholder VC Elite 3-1 | 86 | 19 | attack | 158–210 | 82% | 210 | 6 | seal_eligible_bound | None |
 | EQ-T19-VC-E03-02 | gear_voidborne_citadel_elite_03_02 | Tier 19 Gloves Placeholder VC Elite 3-2 | 86 | 19 | defence | 94–126 | 82% | 126 | 6 | seal_eligible_bound | None |
-| EQ-T19-VC-E04-01 | gear_voidborne_citadel_elite_04_01 | Tier 19 Dagger Placeholder VC Elite 4-1 | 86 | 19 | attack | 134–179 | 82% | 179 | 6 | seal_eligible_bound | None |
+| EQ-T19-VC-E04-01 | gear_voidborne_citadel_elite_04_01 | Tier 19 Dagger Placeholder VC Elite 4-1 | 86 | 19 | attack | 142–189 | 82% | 189 | 6 | seal_eligible_bound | None |
 | EQ-T19-VC-E04-02 | gear_voidborne_citadel_elite_04_02 | Tier 19 Shield Placeholder VC Elite 4-2 | 86 | 19 | defence | 252–336 | 82% | 336 | 6 | seal_eligible_bound | None |
 | EQ-T19-VC-B01-01 | gear_voidborne_citadel_boss_01_01 | Tier 19 Sword Placeholder VC Boss 1-1 | 86 | 19 | attack | 158–210 | 94% | 210 | 6 | seal_eligible_bound | None |
 | EQ-T19-VC-B01-02 | gear_voidborne_citadel_boss_01_02 | Tier 19 Chest Placeholder VC Boss 1-2 | 86 | 19 | defence | 284–378 | 90% | 378 | 6 | seal_eligible_bound | None |
@@ -523,7 +523,7 @@ Proposed templates. Every template has a stable equipment code and disclosed bas
 | EQ-T20-AW-E02-02 | gear_astral_wastes_elite_02_02 | Tier 20 Boots Placeholder AW Elite 2-2 | 95 | 20 | defence | 151–201 | 82% | 201 | 6 | seal_eligible_bound | None |
 | EQ-T20-AW-E03-01 | gear_astral_wastes_elite_03_01 | Tier 20 Sword Placeholder AW Elite 3-1 | 95 | 20 | attack | 172–230 | 82% | 230 | 6 | seal_eligible_bound | None |
 | EQ-T20-AW-E03-02 | gear_astral_wastes_elite_03_02 | Tier 20 Gloves Placeholder AW Elite 3-2 | 95 | 20 | defence | 112–150 | 82% | 150 | 6 | seal_eligible_bound | None |
-| EQ-T20-AW-E04-01 | gear_astral_wastes_elite_04_01 | Tier 20 Dagger Placeholder AW Elite 4-1 | 95 | 20 | attack | 147–196 | 82% | 196 | 6 | seal_eligible_bound | None |
+| EQ-T20-AW-E04-01 | gear_astral_wastes_elite_04_01 | Tier 20 Dagger Placeholder AW Elite 4-1 | 95 | 20 | attack | 155–207 | 82% | 207 | 6 | seal_eligible_bound | None |
 | EQ-T20-AW-E04-02 | gear_astral_wastes_elite_04_02 | Tier 20 Shield Placeholder AW Elite 4-2 | 95 | 20 | defence | 301–401 | 82% | 401 | 6 | seal_eligible_bound | None |
 | EQ-T20-AW-B01-01 | gear_astral_wastes_boss_01_01 | Tier 20 Sword Placeholder AW Boss 1-1 | 95 | 20 | attack | 172–230 | 94% | 230 | 6 | seal_eligible_bound | None |
 | EQ-T20-AW-B01-02 | gear_astral_wastes_boss_01_02 | Tier 20 Chest Placeholder AW Boss 1-2 | 95 | 20 | defence | 338–451 | 90% | 451 | 6 | seal_eligible_bound | None |

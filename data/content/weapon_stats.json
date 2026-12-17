@@ -138,7 +138,7 @@
       "channel": "Melee",
       "penetration": "Armour",
       "damage": "Physical",
-      "base_multiplier": 0.85,
+      "base_multiplier": 0.9,
       "attributes": {
         "agility": 60,
         "strength": 20,
@@ -276,8 +276,8 @@
           "max": 20
         },
         "dagger": {
-          "min": 11,
-          "max": 15
+          "min": 12,
+          "max": 16
         },
         "bow": {
           "min": 13,
@@ -354,8 +354,8 @@
           "max": 27
         },
         "dagger": {
-          "min": 15,
-          "max": 20
+          "min": 16,
+          "max": 21
         },
         "bow": {
           "min": 18,
@@ -433,7 +433,7 @@
         },
         "dagger": {
           "min": 20,
-          "max": 26
+          "max": 27
         },
         "bow": {
           "min": 22,
@@ -510,8 +510,8 @@
           "max": 43
         },
         "dagger": {
-          "min": 24,
-          "max": 32
+          "min": 26,
+          "max": 34
         },
         "bow": {
           "min": 28,
@@ -588,8 +588,8 @@
           "max": 52
         },
         "dagger": {
-          "min": 28,
-          "max": 38
+          "min": 30,
+          "max": 40
         },
         "bow": {
           "min": 34,
@@ -666,8 +666,8 @@
           "max": 61
         },
         "dagger": {
-          "min": 34,
-          "max": 45
+          "min": 36,
+          "max": 48
         },
         "bow": {
           "min": 40,
@@ -744,8 +744,8 @@
           "max": 71
         },
         "dagger": {
-          "min": 39,
-          "max": 52
+          "min": 41,
+          "max": 55
         },
         "bow": {
           "min": 46,
@@ -822,8 +822,8 @@
           "max": 81
         },
         "dagger": {
-          "min": 45,
-          "max": 60
+          "min": 48,
+          "max": 64
         },
         "bow": {
           "min": 53,
@@ -900,8 +900,8 @@
           "max": 93
         },
         "dagger": {
-          "min": 52,
-          "max": 69
+          "min": 55,
+          "max": 73
         },
         "bow": {
           "min": 61,
@@ -978,8 +978,8 @@
           "max": 105
         },
         "dagger": {
-          "min": 58,
-          "max": 78
+          "min": 62,
+          "max": 82
         },
         "bow": {
           "min": 68,
@@ -1056,8 +1056,8 @@
           "max": 118
         },
         "dagger": {
-          "min": 66,
-          "max": 88
+          "min": 70,
+          "max": 93
         },
         "bow": {
           "min": 77,
@@ -1134,8 +1134,8 @@
           "max": 133
         },
         "dagger": {
-          "min": 74,
-          "max": 98
+          "min": 78,
+          "max": 104
         },
         "bow": {
           "min": 86,
@@ -1212,8 +1212,8 @@
           "max": 148
         },
         "dagger": {
-          "min": 82,
-          "max": 109
+          "min": 87,
+          "max": 116
         },
         "bow": {
           "min": 97,
@@ -1290,8 +1290,8 @@
           "max": 164
         },
         "dagger": {
-          "min": 92,
-          "max": 122
+          "min": 97,
+          "max": 129
         },
         "bow": {
           "min": 107,
@@ -1368,8 +1368,8 @@
           "max": 182
         },
         "dagger": {
-          "min": 100,
-          "max": 134
+          "min": 106,
+          "max": 142
         },
         "bow": {
           "min": 118,
@@ -1446,8 +1446,8 @@
           "max": 201
         },
         "dagger": {
-          "min": 111,
-          "max": 148
+          "min": 118,
+          "max": 157
         },
         "bow": {
           "min": 130,
@@ -1524,8 +1524,8 @@
           "max": 221
         },
         "dagger": {
-          "min": 122,
-          "max": 163
+          "min": 130,
+          "max": 173
         },
         "bow": {
           "min": 144,
@@ -1602,8 +1602,8 @@
           "max": 242
         },
         "dagger": {
-          "min": 134,
-          "max": 179
+          "min": 142,
+          "max": 189
         },
         "bow": {
           "min": 158,
@@ -1680,8 +1680,8 @@
           "max": 264
         },
         "dagger": {
-          "min": 147,
-          "max": 196
+          "min": 155,
+          "max": 207
         },
         "bow": {
           "min": 172,
