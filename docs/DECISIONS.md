@@ -1,6 +1,6 @@
 # Design decisions
 
-Recorded 2026-12-05, last updated 2026-12-15, Asia/Singapore. Confirmed means selected or explicitly stated by the user; proposed means a design default that still needs testing or approval.
+Recorded 2026-12-05, last updated 2026-12-17, Asia/Singapore. Confirmed means selected or explicitly stated by the user; proposed means a design default that still needs testing or approval.
 
 ## Confirmed requirements
 
@@ -157,6 +157,12 @@ Recorded 2026-12-05, last updated 2026-12-15, Asia/Singapore. Confirmed means se
 84. **Source-ranked monster gear line budgets (user decision, 2026-12-16).** Every monster gear item has one permanent base line plus a server-owned modifier budget selected from its rolled tier and source rank. Tier bands are 1–3, 4–7, 8–11, 12–15 and 16–20. Normal drops roll **1 / 1 / 2 / 2 / 3** modifiers; elite drops roll **2 / 2 / 3 / 3 / 4**; boss drops roll **2 / 3 / 4 / 5 / 6**. This replaces the previous tier-only monster-drop line behavior. Templates carry `line_rank`, the server produces and persists the roll, and active Farms preserve the roll in their frozen settlement plan. Field Gear keeps its intentional deterministic low-profile package; legacy/shop profiles are not silently reworked by this decision.
 
 85. **Combat curve recalibration and endgame difficulty (user direction, 2026-12-16).** The combat progression curve must be recalibrated through real-engine simulations from Hearthmeadow to Astral Wastes; raw equipment-versus-monster averages are insufficient evidence. Farm normals and elites must be reliable for their intended prepared profile because a loss terminates a long automatic Farm. Hardness belongs primarily in opt-in boss challenges, bounded healing/supply budgets, target-farmed gear/build efficiency and legible boss mechanics — not impossible raw health/damage inflation or random Farm termination. The implementation must use one generated zone/rank scaling model and a versioned simulation contract, not manual edits to 216 individual monsters. `COMBAT_REBALANCE.md` is the step-by-step evidence ledger.
+
+86. **Farm target: with enough food, the full eight hours (user decision, 2026-12-17; replaces decision 85's per-fight Farm win targets).** An eight-hour Farm must last eight hours. If the player brings enough food, a character at a zone's intended prepared profile must finish every sampled Farm: no fight lost and no fight timed out. A fight times out when it reaches the 10-minute fight limit (`MaxFightDuration`) without either side dying; like a loss, that ends the Farm. There is no fixed food budget: how much food a Farm needs depends on its fights, so the audit reports dishes per hour and sets no limit.
+    - **Healing is not unlimited in the game.** The audit models "enough food" as a stock that never runs out, so only the fights themselves can end a Farm early. Real Farms still use the frozen stock the player starts with.
+    - **A killing blow is death (user decision, 2026-12-17).** Auto-heal fires only after a hit that leaves the character alive at or below the threshold. A hit that takes health to zero ends the fight as a loss, even with food in stock, and eats no food. Before this, a large enough heal could undo a killing blow.
+    - **Check:** `balanceaudit -mode farm -food-stocks unlimited` runs the production `FarmPlan`; `MeetsFarmTarget` passes only when every run completes. Calibration v4 must pass it in every zone before that zone is activated.
+    - **Live result, 2026-12-17** (sword, each tier's required level, zone-tier base gear, 200 runs): Hearthmeadow and Ironroot Quarry pass. Tideglass Coast and Thornwatch Marsh fail on elites that cannot be killed within 10 minutes; from Sunken Archive on, characters also die, mostly to normals. Details in [COMBAT_REBALANCE.md](gameplay/COMBAT_REBALANCE.md).
 
 ## Still open
 

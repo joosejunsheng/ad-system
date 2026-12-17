@@ -2,7 +2,7 @@
 
 This file is the authoritative record of task status and completed work. Read it with [README.md](README.md) at the start of each work session. Update it after meaningful work, including unfinished work and failed verification. Use Asia/Singapore dates.
 
-Last updated: 2026-12-16.
+Last updated: 2026-12-17.
 
 ## Current handoff
 
@@ -38,6 +38,14 @@ Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use 
 | P8 | Operate ongoing story releases and expansions | planned | Cadence must be validated before commitment |
 
 ## Work log
+
+### 2026-12-17 — Farm target decided; a killing blow is death (decision 86)
+
+- **Decision 86 (user):** an 8-hour Farm must last 8 hours. If the player brings enough food, every sampled Farm at a zone's intended profile must finish, with no lost fight and no 10-minute fight timeout. There is no fixed food budget; food use is reported per hour. It replaces decision 85's per-fight Farm win targets.
+- **Killing blow (user):** `ad-backend/internal/combat/monster.go` no longer auto-heals after a hit that takes health to zero; that hit is a loss and eats no food. New test `TestKillingBlowEndsFightWithoutEatingFood`; three combat tests that relied on a heal undoing a one-hit kill now give the player 150 HP so their first hit is survivable.
+- `ad-backend`: the Farm audit takes `-food-stocks unlimited` (enough food: a stock that never runs out; now in the default list), reports `meetsFarmTarget` (`balanceaudit.MeetsFarmTarget`) and counts timeouts on elites (`timedOutOnElite`).
+- Results are in `docs/gameplay/COMBAT_REBALANCE.md` under *Decision 86 target check*: at each tier's required level Hearthmeadow and Ironroot Quarry pass; Tideglass Coast and Thornwatch Marsh fail on elite timeouts; from Sunken Archive characters also die, mostly to normals. The killing-blow fix changed only zones that already failed, and left the Mossback and Bramblehorn win chances unchanged.
+- Checks: `go vet ./...` passed; `go test ./...` passed except the three known stale handler integration tests (`TestIdleActionFlowOnPostgres`, `TestMiningAndWoodcuttingGatherCanonicalResources`, `TestEquipmentCraftingCreatesDurableFieldGearAtomicallyAndReplays`); boss challenge integration tests passed on a local PostgreSQL; content validator passed.
 
 ### 2026-12-16 — Sustained Farm audit (decision 85, step 2b)
 
