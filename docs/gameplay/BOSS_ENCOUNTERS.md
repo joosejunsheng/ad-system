@@ -18,7 +18,7 @@ This fills the "5-minute Boss Expedition" row of [MONSTER_SYSTEM §10](../catalo
 
 ## The loop: farm elites → earn Sigils → challenge bosses
 
-1. **First Mossback entry, then Sigils.** A character's first won Hearthmeadow elite guarantees a **Hearthmeadow Boss Sigil** when that Farm settles, so the first Mossback attempt is not RNG-gated. The guarantee is owner-scoped and recorded atomically with the Farm settlement; a random Sigil from that same Farm satisfies it rather than adding a duplicate. After that first entry, each elite win has the normal **5%** Sigil chance. At decision 73's elite rate that is about 1–2 later Sigils per 8-hour run. A character holds at most **5** per zone; drops beyond that are not created when the run settles.
+1. **First Mossback entry, then Sigils.** A character's first won Hearthmeadow elite guarantees a **Hearthmeadow Boss Sigil** when that Farm settles, so the first Mossback attempt is not RNG-gated. The guarantee is owner-scoped and recorded atomically with the Farm settlement; a random Sigil from that same Farm satisfies it rather than adding a duplicate. After that first entry, each elite win has a **20%** Sigil chance in every challenge zone (decision 117; was 5%). At decision 73's elite rate that is about 4–8 later Sigils per 8-hour run, so the 5-per-zone cap can fill during one run. A character holds at most **5** per zone; drops beyond that are not created when the run settles.
 2. **Challenge.** The Combat page lists the zone's bosses. A challenge spends one Sigil and the server works out the whole fight immediately, with the equipped gear and healing item and a fight seed it draws at that moment. The result window shows the outcome, both health bars, heals used and the rewards.
 3. **Fight rules.**
    - At most **30 heals**, from the equipped healing item, at its heal threshold; heals used come out of the Inventory.
@@ -115,15 +115,17 @@ Every win gives basic drops; equipment is rare.
 
   | Boss | Item | Chance |
   |---|---|---:|
-  | Mossback | Mossback Hood | 3% |
-  | Mossback | Stolen Apron | 3% |
-  | Mossback | Pantry Thief's Locket | 2% |
-  | Mossback | Mossback's Gilded Earrings | 2% |
-  | Mossback | **Any equipment** | **10%** |
-  | Bramblehorn | Bramblehorn Greaves | 3% |
-  | Bramblehorn | Antlered Ring | 2% |
-  | Bramblehorn | Heartbriar Charm | 2% |
-  | Bramblehorn | **Any equipment** | **7%** |
+  | Mossback | Mossback Hood | 17% |
+  | Mossback | Stolen Apron | 17% |
+  | Mossback | Pantry Thief's Locket | 8.5% |
+  | Mossback | Mossback's Gilded Earrings | 8.5% |
+  | Mossback | **Any equipment** | **42.3%** |
+  | Bramblehorn | Bramblehorn Greaves | 25% |
+  | Bramblehorn | Antlered Ring | 12.5% |
+  | Bramblehorn | Heartbriar Charm | 12.5% |
+  | Bramblehorn | **Any equipment** | **42.6%** |
+
+  Decision 117 put these on the same per-win curve as Ironroot (45%) and Tideglass (49%); they were 10% and 7%. Every item rolls separately, so a win can give more than one.
 
 - **Bad-luck protection:** after **10 wins in a row** against the same boss with no equipment, the next win guarantees one of its items, chosen by the drop weights. Each boss keeps its own count, which resets when equipment drops. Losses don't count either way.
 - **No first-kill bonus.**

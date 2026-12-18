@@ -34,7 +34,7 @@ class RegionProgressionTest(unittest.TestCase):
         self.assertEqual((zone["first_boss_id"], zone["final_boss_id"], zone["unlocks_zone_id"]),
                          (salt, glass, "thornwatch_marsh"))
         self.assertEqual((zone["sigil_item_id"], zone["sigil_name"], zone["sigil_chance"]),
-                         ("sigil_tideglass_coast", "Tideglass Coast Boss Sigil", 0.05))
+                         ("sigil_tideglass_coast", "Tideglass Coast Boss Sigil", 0.20))
         self.assertNotIn(zone["sigil_item_id"], content["sell_prices"])
         self.assertEqual([(b["monster_id"], b["trophy_item_id"], b["trophy_name"],
                            content["sell_prices"].get(b["trophy_item_id"])) for b in zone["bosses"]],

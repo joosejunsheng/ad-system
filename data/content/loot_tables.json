@@ -1,8 +1,8 @@
 {
   "schema_version": 3,
   "status": "proposed_unbalanced",
-  "note": "Generated per-monster combat rewards. Equipment is deliberate target farming: four normals per zone have 1% base template rolls, elite templates use 4-8%, and boss templates use 10-20%; accessories use half the corresponding rate. Tiers 19-20 boss weapons have a bounded 94% roll floor. Existing instances are never rerolled.",
-  "balance_version": "loot_tables_v5_all_zones_228_gear",
+  "note": "Generated per-monster combat rewards. Each equipment template rolls independently; accessories use half the gear rate. Later zones share one table per rank, so a kill rolls the whole zone pool: normals 1% per template, elites 4-8%, bosses 10-20%. Hearthmeadow keeps per-monster targets set to the same per-kill odds as a tier-1 pool (decision 117): gear-carrying normals 4%, elites 15% per template, Mossback 17% and Bramblehorn 25% per gear template. Challenge-zone elites drop their Sigil at 20%. Tiers 19-20 boss weapons have a bounded 94% roll floor. Existing instances are never rerolled.",
+  "balance_version": "loot_tables_v7_drop_curve_sigil_20",
   "loot_tables": {
     "training_grounds_mock_loot": {
       "gold": {
@@ -130,7 +130,7 @@
       "equipment_drops": [
         {
           "template_id": "gear_hearthmeadow_thornback_boar_01",
-          "chance": 0.01
+          "chance": 0.04
         }
       ]
     },
@@ -162,7 +162,7 @@
       "equipment_drops": [
         {
           "template_id": "gear_hearthmeadow_copper_beetle_01",
-          "chance": 0.01
+          "chance": 0.04
         }
       ]
     },
@@ -220,7 +220,7 @@
       "equipment_drops": [
         {
           "template_id": "gear_hearthmeadow_willow_rootlurker_01",
-          "chance": 0.01
+          "chance": 0.04
         }
       ]
     },
@@ -330,7 +330,7 @@
       "equipment_drops": [
         {
           "template_id": "gear_hearthmeadow_young_drakelet_01",
-          "chance": 0.01
+          "chance": 0.04
         }
       ]
     },
@@ -386,7 +386,7 @@
         },
         {
           "item": "sigil_hearthmeadow",
-          "chance": 0.05,
+          "chance": 0.2,
           "min": 1,
           "max": 1
         }
@@ -394,11 +394,11 @@
       "equipment_drops": [
         {
           "template_id": "gear_hearthmeadow_thornroot_treant_01",
-          "chance": 0.04
+          "chance": 0.15
         },
         {
           "template_id": "gear_hearthmeadow_thornroot_treant_02",
-          "chance": 0.04
+          "chance": 0.15
         }
       ]
     },
@@ -428,7 +428,7 @@
         },
         {
           "item": "sigil_hearthmeadow",
-          "chance": 0.05,
+          "chance": 0.2,
           "min": 1,
           "max": 1
         }
@@ -436,11 +436,11 @@
       "equipment_drops": [
         {
           "template_id": "gear_hearthmeadow_briarclaw_matriarch_01",
-          "chance": 0.04
+          "chance": 0.15
         },
         {
           "template_id": "gear_hearthmeadow_briarclaw_matriarch_02",
-          "chance": 0.04
+          "chance": 0.15
         }
       ]
     },
@@ -470,7 +470,7 @@
         },
         {
           "item": "sigil_hearthmeadow",
-          "chance": 0.05,
+          "chance": 0.2,
           "min": 1,
           "max": 1
         }
@@ -478,11 +478,11 @@
       "equipment_drops": [
         {
           "template_id": "gear_hearthmeadow_copperhorn_charger_01",
-          "chance": 0.04
+          "chance": 0.15
         },
         {
           "template_id": "gear_hearthmeadow_copperhorn_charger_02",
-          "chance": 0.04
+          "chance": 0.15
         }
       ]
     },
@@ -512,7 +512,7 @@
         },
         {
           "item": "sigil_hearthmeadow",
-          "chance": 0.05,
+          "chance": 0.2,
           "min": 1,
           "max": 1
         }
@@ -520,11 +520,11 @@
       "equipment_drops": [
         {
           "template_id": "gear_hearthmeadow_old_well_warden_01",
-          "chance": 0.04
+          "chance": 0.15
         },
         {
           "template_id": "gear_hearthmeadow_old_well_warden_02",
-          "chance": 0.04
+          "chance": 0.15
         }
       ]
     },
@@ -586,19 +586,19 @@
       "equipment_drops": [
         {
           "template_id": "gear_hearthmeadow_mossback_the_pantry_thief_01",
-          "chance": 0.03
+          "chance": 0.17
         },
         {
           "template_id": "gear_hearthmeadow_mossback_the_pantry_thief_02",
-          "chance": 0.03
+          "chance": 0.17
         },
         {
           "template_id": "gear_hearthmeadow_mossback_the_pantry_thief_03",
-          "chance": 0.02
+          "chance": 0.085
         },
         {
           "template_id": "gear_hearthmeadow_mossback_the_pantry_thief_04",
-          "chance": 0.02
+          "chance": 0.085
         }
       ]
     },
@@ -654,15 +654,15 @@
       "equipment_drops": [
         {
           "template_id": "gear_hearthmeadow_bramblehorn_01",
-          "chance": 0.03
+          "chance": 0.25
         },
         {
           "template_id": "gear_hearthmeadow_bramblehorn_02",
-          "chance": 0.02
+          "chance": 0.125
         },
         {
           "template_id": "gear_hearthmeadow_bramblehorn_03",
-          "chance": 0.02
+          "chance": 0.125
         }
       ]
     },

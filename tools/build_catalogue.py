@@ -550,9 +550,19 @@ def generic_loot(tier, rank, equipment_drops):
 # spending one challenges a zone boss on demand. Each boss win always gives
 # its sell-only trophy and only rarely equipment (bad-luck protection lives in
 # boss_challenges.json). Hearthmeadow is the first zone with challenges.
-BOSS_SIGIL_CHANCE = 0.05
-BOSS_CHALLENGE_GEAR_CHANCE = 0.03
-BOSS_CHALLENGE_ACCESSORY_CHANCE = 0.02
+# Decision 117: every challenge zone's elites drop its Sigil 20% of the time.
+BOSS_SIGIL_CHANCE = 0.20
+# Decision 117: Hearthmeadow is the first step of the other zones' gear curve.
+# Later zones share one pooled table per rank, so a kill rolls the whole pool;
+# Hearthmeadow keeps per-monster targets, so its per-template chances are set
+# to give about the same per-kill odds as a tier-1 pool (normal 4%, elite
+# ~28%, boss ~42%). Values are per gear template; accessories use half.
+HEARTHMEADOW_GEAR_CHANCE = {
+    'normal': 0.04,
+    'elite': 0.15,
+    'hearthmeadow_boss_01_mossback_the_pantry_thief': 0.17,
+    'hearthmeadow_boss_02_bramblehorn': 0.25,
+}
 BOSS_CHALLENGE_ZONES = {
     'hearthmeadow': {
         'sigil': ('sigil_hearthmeadow', 'Hearthmeadow Boss Sigil'),
@@ -587,7 +597,6 @@ BOSS_CHALLENGE_ZONES = {
 }
 BOSS_TROPHY_SELL_PRICE = 30
 RAW_SELL_FAMILIES = ['ore', 'wood', 'herb', 'fish', 'gem', 'hide', 'fibre']
-by_template_id = {template['id']: template for template in equipment}
 
 monster_templates = {}
 for template in equipment:
@@ -634,6 +643,9 @@ for monster in MONSTER_CATALOG:
     templates = monster_templates.get(('monster', monster['monster_id']), []) if zone_id == 'hearthmeadow' else monster_templates.get(('zone_rank', zone_id, rank), [])
     rates = {'normal': 0.01, 'elite': min(0.04 + 0.002*(tier-1), 0.08), 'boss': min(0.10 + 0.005*(tier-1), 0.20)}
     equipment_drops = [{'template_id': item['id'], 'chance': rates[rank] if item['slot'] not in ['amulet', 'ring', 'earring'] else rates[rank] / 2} for item in templates]
+    if zone_id == 'hearthmeadow' and templates:
+        base = HEARTHMEADOW_GEAR_CHANCE[monster['monster_id'] if rank == 'boss' else rank]
+        equipment_drops = [{'template_id': item['id'], 'chance': round(base / 2 if item['slot'] in ['amulet', 'ring', 'earring'] else base, 6)} for item in templates]
     loot_entry = generic_loot(tier, rank, equipment_drops)
     if zone_id == 'hearthmeadow':
         gold = {'normal': (2, 4), 'elite': (8, 12), 'boss': (20, 30)}[rank]
@@ -651,16 +663,13 @@ for monster in MONSTER_CATALOG:
             loot_entry['drops'].append({'item': challenge['sigil'][0], 'chance': BOSS_SIGIL_CHANCE, 'min': 1, 'max': 1})
         elif rank == 'boss':
             loot_entry['drops'].append({'item': challenge['trophies'][monster['monster_id']][0], 'chance': 1.0, 'min': 1, 'max': 1})
-            for drop in loot_entry.get('equipment_drops', []):
-                accessory = by_template_id[drop['template_id']]['slot'] in ['amulet', 'ring', 'earring']
-                drop['chance'] = BOSS_CHALLENGE_ACCESSORY_CHANCE if accessory else BOSS_CHALLENGE_GEAR_CHANCE
     loot_tables[monster['loot_profile']] = loot_entry
-save('loot_tables', {'schema_version': 3, 'status': 'proposed_unbalanced', 'note': 'Generated per-monster combat rewards. Equipment is deliberate target farming: four normals per zone have 1% base template rolls, elite templates use 4-8%, and boss templates use 10-20%; accessories use half the corresponding rate. Tiers 19-20 boss weapons have a bounded 94% roll floor. Existing instances are never rerolled.', 'balance_version': 'loot_tables_v5_all_zones_228_gear', 'loot_tables': loot_tables})
+save('loot_tables', {'schema_version': 3, 'status': 'proposed_unbalanced', 'note': 'Generated per-monster combat rewards. Each equipment template rolls independently; accessories use half the gear rate. Later zones share one table per rank, so a kill rolls the whole zone pool: normals 1% per template, elites 4-8%, bosses 10-20%. Hearthmeadow keeps per-monster targets set to the same per-kill odds as a tier-1 pool (decision 117): gear-carrying normals 4%, elites 15% per template, Mossback 17% and Bramblehorn 25% per gear template. Challenge-zone elites drop their Sigil at 20%. Tiers 19-20 boss weapons have a bounded 94% roll floor. Existing instances are never rerolled.', 'balance_version': 'loot_tables_v7_drop_curve_sigil_20', 'loot_tables': loot_tables})
 
 save('boss_challenges', {
     'schema_version': 1,
     'status': 'proposed',
-    'balance_version': 'boss_challenges_2026_12_18_tideglass',
+    'balance_version': 'boss_challenges_2026_12_18_sigil_20',
     'note': 'Zone boss challenges (decision 76): Sigils from elite wins, on-demand personal boss fights with a heal cap and a time limit, bad-luck protection, trophies and shop sell prices. Boss HP and resistances live in monsters.json.',
     'rules': {'heal_cap': 30, 'time_limit_seconds': 300, 'sigil_cap': 5, 'pity_after_dry_wins': 10, 'estimate_seeds': 10000},
     'zones': [

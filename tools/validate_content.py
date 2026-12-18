@@ -371,10 +371,32 @@ for zone_id in {m['zone_id'] for m in monsters}:
             counts[rank] += len(drops)
             chances[rank] += sum(drop['chance'] for drop in drops)
     assert counts['normal'] == 4 and counts['elite'] == 8 and counts['boss'] == 7, (zone_id, counts)
-    # A zone with boss challenges keeps per-win boss equipment rare on
-    # purpose (decision 76): bad-luck protection guarantees it instead.
+    # Challenge zones are exempt from boss > elite: their bosses are fought
+    # once per Sigil, and Hearthmeadow's per-boss pools are small (decision 117).
     challenge_zone = zone_id in {zone['zone_id'] for zone in boss_challenges['zones']}
     assert chances['elite'] > chances['normal'] and (challenge_zone or chances['boss'] > chances['elite']), (zone_id, chances)
+# Decision 117: every challenge zone's elites drop its Sigil 20% of the time,
+# and Hearthmeadow's per-monster gear odds are the first step of the pooled
+# curve: expected items per kill, by rank, stay at or below Ironroot Quarry's.
+def expected_gear(table):
+    return sum(drop['chance'] for drop in table.get('equipment_drops', []))
+for zone in boss_challenges['zones']:
+    assert zone['sigil_chance'] == 0.20, (zone['zone_id'], zone['sigil_chance'])
+    if zone['zone_id'] == 'hearthmeadow':
+        for monster in monsters:
+            if monster['zone_id'] != 'hearthmeadow' or monster['rank'] != 'elite':
+                continue
+            sigils = [drop for drop in loot_tables[monster['loot_profile']]['drops'] if drop['item'] == zone['sigil_item_id']]
+            assert len(sigils) == 1 and sigils[0]['chance'] == 0.20, (monster['monster_id'], sigils)
+rank_odds = {}
+for monster in monsters:
+    if monster['zone_id'] in ('hearthmeadow', 'ironroot_quarry'):
+        odds = expected_gear(loot_tables[monster['loot_profile']])
+        key = (monster['zone_id'], monster['rank'])
+        rank_odds[key] = max(rank_odds.get(key, 0.0), odds)
+for rank in ['normal', 'elite', 'boss']:
+    first, second = rank_odds[('hearthmeadow', rank)], rank_odds[('ironroot_quarry', rank)]
+    assert 0.5 * second <= first <= second + 1e-9, (rank, first, second)
 endgame_unique = [e for e in gear if e['tier']>=19 and e['slot'] in weapons['types'] and (e['source']['type']=='zone_rank_drop' and e['source']['rank']=='boss' or e['source']['type']=='monster_drop' and '_boss_' in e['source']['monster_id'])]
 assert endgame_unique and all(e['roll_floor']>=0.94 for e in endgame_unique)
 endgame_hidden = [e for e in gear if e['source']['type']=='hidden_boss_drop' and e['tier']>=19]
