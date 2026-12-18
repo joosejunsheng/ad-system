@@ -41,6 +41,13 @@ Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use 
 
 ## Work log
 
+### 2026-12-18 — Dark theme toggle (decision 122; committed with ad-frontend `463b2b5`)
+
+- **What changed:** a sun/moon toggle in the gameplay top bar switches between the parchment theme and a candlelit dark theme; the choice is saved in the browser (`aetherdungeon:theme`), and with no saved choice the game follows the device setting.
+- **Files (ad-frontend):** new `src/shared/theme/useTheme.ts` (theme state, saved choice, device fallback) and `src/features/dashboard/dark-theme.css` (dark tokens plus overrides for hard-coded colours, all scoped to `.dashboard-app[data-theme="dark"]`), new `public/ui/medieval/world-map-dark.svg`; `Dashboard.tsx` renders the toggle and sets `data-theme`; `main.tsx` and the browser fixture load the stylesheet; two new tests in `test/medievalShell.test.mjs`.
+- **Checks:** frontend 135 tests and the build pass. In the browser fixture, a colour scan of every page and tab in dark found no light surfaces and no text below 4.5:1 contrast (3:1 for large text) at 1440×900 and 390×844, after fixing the top bar, sidebar, buttons, progress tracks, selected rows, skill and quality colours, the Sanctuary and the mobile page picker. Layout checks pass in both themes at 1440×900, 1280×720 and 390×844, apart from the existing Inventory rows (lazy Satchel list, failing with or without this change). Visual check of Sanctuary, Attributes, Inventory, Combat, Skills, Workshop, Shop and the purchase dialog.
+- **Not done:** the landing and sign-in pages stay light; item, gear and creature art is not recoloured.
+
 ### 2026-12-18 — Hunting parties implemented and simulated (decision 121; committed with ad-framework `dce7058` tagged `v0.6.0`, ad-backend `0e43be6` and ad-frontend `54a2174`; not pushed)
 
 - **What changed:** 2–6 hunters can share one 8-hour Farm. Each member's Farm run stores the same frozen party plan and seed and replays identical fights, crediting only its own share, so no request writes another character's rows. The `farm_parties` row only coordinates the hunt (start, end by leave, checkpoint and shared report). A death or a leave disbands the party; everyone else continues solo for the time left, and a leaver's name is shown to the others.
