@@ -1,6 +1,6 @@
 # Design decisions
 
-Recorded 2026-12-05, last updated 2026-12-17, Asia/Singapore. Confirmed means selected or explicitly stated by the user; proposed means a design default that still needs testing or approval.
+Recorded 2026-12-05, last updated 2026-12-18, Asia/Singapore. Confirmed means selected or explicitly stated by the user; proposed means a design default that still needs testing or approval.
 
 ## Confirmed requirements
 
@@ -222,6 +222,14 @@ Recorded 2026-12-05, last updated 2026-12-17, Asia/Singapore. Confirmed means se
 110. **Tideglass Coast internal activation (2026-12-18).** Extend decision 109 by one region only: open Tideglass after a persisted Deep Maw challenge victory, apply progression to manual combat as well as Farm, and reserve bosses for challenges. Wire both Tideglass bosses, their Sigil and trophies using the existing rules. Verify the persisted player journey and keep Region 4 inactive. Reuse accepted encounter balance; no natural-play sustainability or production-release claim.
 
 111. **Party boss lobby and rematch flow (design direction; not implemented).** A boss offers Solo or Party. Players can create a public listed party or a private code party, or join either kind without a friend requirement. The dedicated Party page is reachable from the sidebar. Members may leave back to the mode selector; lack of a regional Sigil is visible to everyone and disables that player's Ready button. The leader may kick in the lobby. Everyone readies individually, the fight opens automatically, each member deals and takes damage according to their own stats, and the summary leads back to the same party. This extends the personal challenge with an optional group route; solo balance, party reward tuning and activation are separate.
+
+112. **Inline gear stats and a compact Attributes page (user direction, 2026-12-18; supersedes decision 108's exact-restore lock).** Inventory lists a selected gear item's rolled stat lines directly in the inspector instead of behind an "Inspect stat rolls" dialog button. On Attributes, Primary Attributes rows no longer show the "Weapon training" / "No equipped training route" subtitle, the selected-attribute training/milestone card below the list (`dash-milestone-card`) is removed, and the seven primary attributes are compacted (name, XP and level on one line, then the bar) so all seven fit one screen without scrolling. The hero's Weapon Training figure and the Combat Statistics panel remain. Presentation only; no mechanics, data or API change.
+
+113. **Matched Attributes panels and automatic training highlight (user direction, 2026-12-18; refines decision 112).** On desktop, Primary Attributes and Combat Statistics share one panel height. Rows spread to fill it but never beyond the screen, so all seven stay visible together; Combat Statistics uses three columns where space allows. The attribute(s) the equipped gear trains (weapon, or relic/emblem) are highlighted automatically from the server profile. Rows cannot be clicked or selected and have no hover effect. Presentation only.
+
+114. **Keep Combat Statistics; grow the attribute cards to match it (user direction, 2026-12-18; supersedes decision 113's three-column statistics and spaced rows).** The Combat Statistics panel stays exactly as before (two columns). On desktop, Primary Attributes stretches to the same height, and the seven attribute cards grow evenly to fill it with the original small gap between them, not large spacing. Matching the full statistics height takes priority over decision 112's "fit one screen": where Combat Statistics is taller than the screen, the last attribute card follows it below the fold. The automatic training highlight and non-selectable, hover-free rows from decision 113 remain.
+
+115. **Satchel scrolls with lazy loading (user direction, 2026-12-18; supersedes decision 106's paging for the Inventory Satchel only).** The Satchel item grid scrolls inside its own pane instead of using page buttons, and renders items in batches of 24, loading the next batch as the player scrolls near the bottom; search or category changes return to the top and the first batch. A "Showing N of M · scroll for more" / "All M shown" line reports progress. Other paged lists keep paging. Presentation only.
 
 ## Still open
 
