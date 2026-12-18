@@ -468,7 +468,17 @@ for zone in boss_challenges['zones']:
             validate_challenge_reward(drops, trophy, 1.0)
 assert [zone['zone_id'] for zone in boss_challenges['zones']] == zone_order, 'every zone needs a boss challenge, in zone order'
 for item, price in boss_challenges['sell_prices'].items():
-    assert (item in resource_ids or item in challenge_items) and isinstance(price, int) and price > 0, (item, price)
+    assert (item in resource_ids or item in challenge_items or item == 'aether_dust') and isinstance(price, int) and price > 0, (item, price)
+# Decision 127: the shop buys every stack item and every gear template.
+assert set(boss_challenges['sell_prices']) == set(resource_ids) | set(challenge_items) | {'aether_dust'}, 'every stack item needs a sell price'
+equipment_prices = boss_challenges['equipment_sell_prices']
+assert set(equipment_prices) == {item['id'] for item in gear}, 'every gear template needs a sell price'
+assert all(isinstance(price, int) and price > 0 for price in equipment_prices.values())
+for zone in boss_challenges['zones']:
+    first, final = (boss_challenges['sell_prices'][boss['trophy_item_id']] for boss in zone['bosses'])
+    assert final > first, (zone['zone_id'], 'the final boss trophy is worth more')
+trophy_prices = [max(boss_challenges['sell_prices'][boss['trophy_item_id']] for boss in zone['bosses']) for zone in boss_challenges['zones']]
+assert trophy_prices == sorted(trophy_prices) and trophy_prices[0] < trophy_prices[-1], 'trophy prices rise with zone depth'
 mock = read('mock_monsters')
 assert mock['monster_count'] == len(mock['monsters'])
 catalog_ids = {m['monster_id'] for m in monsters}

@@ -35,11 +35,11 @@ class RegionProgressionTest(unittest.TestCase):
                          (salt, glass, "thornwatch_marsh"))
         self.assertEqual((zone["sigil_item_id"], zone["sigil_name"], zone["sigil_chance"]),
                          ("sigil_tideglass_coast", "Tideglass Coast Boss Sigil", 0.20))
-        self.assertNotIn(zone["sigil_item_id"], content["sell_prices"])
+        self.assertEqual(content["sell_prices"][zone["sigil_item_id"]], 30)
         self.assertEqual([(b["monster_id"], b["trophy_item_id"], b["trophy_name"],
                            content["sell_prices"].get(b["trophy_item_id"])) for b in zone["bosses"]],
-                         [(salt, "trophy_salt_leviathan_scale", "Salt Leviathan Scale", 30),
-                          (glass, "trophy_glass_reaper_shard", "Glass Reaper Shard", 30)])
+                         [(salt, "trophy_salt_leviathan_scale", "Salt Leviathan Scale", 80),
+                          (glass, "trophy_glass_reaper_shard", "Glass Reaper Shard", 120)])
 
     def test_thornwatch_challenge_chain_and_rewards(self):
         """Decision 119: Thornwatch opens behind a Glass Reaper win."""
@@ -50,10 +50,10 @@ class RegionProgressionTest(unittest.TestCase):
         self.assertEqual((zone["first_boss_id"], zone["final_boss_id"], zone["unlocks_zone_id"]),
                          (hydra, king, "sunken_archive"))
         self.assertEqual((zone["sigil_item_id"], zone["sigil_chance"]), ("sigil_thornwatch_marsh", 0.20))
-        self.assertNotIn(zone["sigil_item_id"], content["sell_prices"])
+        self.assertEqual(content["sell_prices"][zone["sigil_item_id"]], 50)
         self.assertEqual([(b["monster_id"], b["trophy_item_id"], content["sell_prices"].get(b["trophy_item_id"]))
                           for b in zone["bosses"]],
-                         [(hydra, "trophy_bog_hydra_fang", 30), (king, "trophy_thorn_king_crown", 30)])
+                         [(hydra, "trophy_bog_hydra_fang", 120), (king, "trophy_thorn_king_crown", 180)])
 
     def test_every_zone_has_named_per_monster_gear(self):
         """Decisions 118 and 120: every zone names its gear and drops it only from its monster."""
@@ -134,6 +134,19 @@ class RegionProgressionTest(unittest.TestCase):
             for row in normals
         }
         self.assertGreaterEqual(len(signatures), 6)
+
+
+    def test_everything_sells(self):
+        """Decision 127: every stack item and gear template has a price; crafting adds value; no shop resale profit."""
+        content = load("boss_challenges.json")
+        stack, gear = content["sell_prices"], content["equipment_sell_prices"]
+        self.assertEqual((stack["ore_05"], stack["bar_05"], stack["food_05"], stack["potion_05"]), (10, 36, 12, 36))
+        self.assertEqual((stack["potion_02"], gear["gear_sword_01"], gear["gear_helm_01"]), (5, 25, 15))
+        self.assertEqual(stack["aether_dust"], 1)
+        self.assertNotIn("emblem_bulwark", gear)
+        for zone in content["zones"]:
+            self.assertGreater(stack[zone["sigil_item_id"]], 0)
+        self.assertEqual(stack["trophy_last_star_ember"], 600)
 
 
 if __name__ == "__main__":

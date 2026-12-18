@@ -130,6 +130,7 @@ Every win gives basic drops; equipment is rare.
 - **Bad-luck protection:** after **10 wins in a row** against the same boss with no equipment, the next win guarantees one of its items, chosen by the drop weights. Each boss keeps its own count, which resets when equipment drops. Losses don't count either way.
 - **No first-kill bonus.**
 - **Selling:** the shop now buys trophies (30 gold) and raw gathered materials (ore, logs, herbs, fish, gems, hides, fibre) at 2 gold × tier. The Inventory shows **Sell 1** and **Sell all** for those items.
+- **Selling (decision 127):** the shop now buys everything except Emblems. Trophies scale with the zone: 30 and 40 gold in Hearthmeadow, up to 400 and 600 in Astral Wastes; Sigils sell for the zone's elite gold. See decision 127 for every price rule.
 
 ## Accurate win-chance estimate
 

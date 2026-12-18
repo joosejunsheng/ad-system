@@ -623,8 +623,23 @@ for _zone_id, _unlocks, _trophy_names, _trophy_ids in zone_content.CHALLENGE_CHA
         'first_boss_id': _first, 'final_boss_id': _final, 'unlocks_zone_id': _unlocks,
         'trophies': {_first: (_trophy_ids[0], _trophy_names[0]), _final: (_trophy_ids[1], _trophy_names[1])},
     }
-BOSS_TROPHY_SELL_PRICE = 30
 RAW_SELL_FAMILIES = ['ore', 'wood', 'herb', 'fish', 'gem', 'hide', 'fibre']
+# Decision 127: the shop buys everything except Emblems (granted once, the
+# only way to train Vitality, Wisdom and Luck). Raw materials pay 2 x tier;
+# anything crafted pays CRAFT_VALUE_ADDED x its ingredients; dropped gear pays
+# the crafted value of its tier and slot times its source rank; anything the
+# shop also sells pays at most half its shop price (mirrors ad-backend
+# basicShopItems), so buying to resell never makes gold.
+CRAFT_VALUE_ADDED = 1.2
+GEAR_RANK_SELL_WEIGHT = {'normal': 1.0, 'elite': 1.25, 'boss': 1.5}
+SHOP_BUY_PRICES = {'potion_02': 10, 'gear_sword_01': 50, 'gear_bow_01': 50, 'gear_staff_01': 50, 'gear_helm_01': 30,
+                   'gear_chest_01': 50, 'gear_legs_01': 40, 'gear_boots_01': 30, 'gear_shield_01': 40, 'gear_amulet_01': 60}
+AETHER_DUST_SELL_PRICE = 1
+TROPHY_SELL_FLOOR = {'first': 30, 'final': 40}
+
+
+def round5(value):
+    return max(5, int(5 * round(value / 5)))
 
 monster_templates = {}
 for template in equipment:
@@ -719,6 +734,50 @@ for monster in MONSTER_CATALOG:
     loot_tables[monster['loot_profile']] = loot_entry
 save('loot_tables', {'schema_version': 3, 'status': 'proposed_unbalanced', 'note': 'Generated combat rewards. Each equipment template rolls independently; accessories use half the gear rate. Every monster has its own table, and its gear drops only from it (decisions 117-120). Hearthmeadow gear-carrying normals 4%, elites 15% per template, Mossback 17% and Bramblehorn 25% per gear template; later zones keep the expected gear per kill of the shared rank pools they replaced (normals 4%, elites four times the pool rate per item, bosses scaled by item weight), so the chance of gear per kill still rises zone by zone. Challenge-zone elites drop their Sigil at 20% (added at runtime outside Hearthmeadow). Tiers 19-20 boss weapons have a bounded 94% roll floor. Existing instances are never rerolled.', 'balance_version': 'loot_tables_v9_named_all_zones', 'loot_tables': loot_tables})
 
+# Decision 127: sell prices for every stack item and gear template.
+recipe_by_output = {recipe['output_id']: recipe for recipe in recipes}
+resource_tier = {resource['id']: resource['tier'] for resource in resources}
+_values = {}
+
+
+def craft_value(item_id):
+    if item_id not in _values:
+        if item_id.rsplit('_', 1)[0] in RAW_SELL_FAMILIES:
+            value = 2 * resource_tier[item_id]
+        else:
+            recipe = recipe_by_output[item_id]
+            ingredients = sum(craft_value(entry['item_id']) * entry['quantity'] for entry in recipe['inputs'])
+            value = max(1, int(-(-CRAFT_VALUE_ADDED * ingredients // recipe['output_quantity'])))
+        _values[item_id] = value
+    return _values[item_id]
+
+
+def sell_cap(item_id, value):
+    return min(value, SHOP_BUY_PRICES[item_id] // 2) if item_id in SHOP_BUY_PRICES else value
+
+
+stack_sell_prices = {resource['id']: sell_cap(resource['id'], craft_value(resource['id'])) for resource in resources}
+stack_sell_prices['aether_dust'] = AETHER_DUST_SELL_PRICE
+monster_rank = {monster['monster_id']: monster['rank'] for monster in MONSTER_CATALOG}
+crafted_value = {(template['tier'], template['slot']): craft_value(template['id']) for template in equipment if template['source']['type'] == 'recipe'}
+equipment_sell_prices = {}
+for template in equipment:
+    source = template['source']
+    rank = {'recipe': 'normal', 'zone_rank_drop': source.get('rank'), 'hidden_boss_drop': 'boss',
+            'monster_drop': monster_rank.get(source.get('monster_id'))}[source['type']]
+    value = crafted_value[(template['tier'], template['slot'])] * GEAR_RANK_SELL_WEIGHT[rank]
+    equipment_sell_prices[template['id']] = sell_cap(template['id'], max(1, round(value)))
+for zone_id, challenge in BOSS_CHALLENGE_ZONES.items():
+    def gold_mid(rank):
+        table = next(loot_tables[m['loot_profile']] for m in MONSTER_CATALOG if m['zone_id'] == zone_id and m['rank'] == rank)
+        return (table['gold']['min'] + table['gold']['max']) / 2
+    boss_mid = gold_mid('boss')
+    stack_sell_prices[challenge['sigil'][0]] = max(10, round5(gold_mid('elite')))
+    stack_sell_prices[challenge['trophies'][challenge['first_boss_id']][0]] = max(TROPHY_SELL_FLOOR['first'], round5(boss_mid))
+    stack_sell_prices[challenge['trophies'][challenge['final_boss_id']][0]] = max(TROPHY_SELL_FLOOR['final'], round5(1.5 * boss_mid))
+stack_sell_prices = dict(sorted(stack_sell_prices.items()))
+equipment_sell_prices = dict(sorted(equipment_sell_prices.items()))
+
 save('boss_challenges', {
     'schema_version': 1,
     'status': 'proposed',
@@ -741,10 +800,8 @@ save('boss_challenges', {
         }
         for zone_id, challenge in BOSS_CHALLENGE_ZONES.items()
     ],
-    'sell_prices': {
-        **{trophy[0]: BOSS_TROPHY_SELL_PRICE for challenge in BOSS_CHALLENGE_ZONES.values() for trophy in challenge['trophies'].values()},
-        **{rid(family, i): 2 * (i + 1) for family in RAW_SELL_FAMILIES for i in range(TIERS)},
-    },
+    'sell_prices': stack_sell_prices,
+    'equipment_sell_prices': equipment_sell_prices,
 })
 
 # A compact, generated balance contract ties the supplied monster curve to the
