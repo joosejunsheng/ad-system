@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "proposed",
-  "balance_version": "boss_challenges_2026_12_18_sigil_20",
+  "balance_version": "boss_challenges_2026_12_18_all_zones",
   "note": "Zone boss challenges (decision 76): Sigils from elite wins, on-demand personal boss fights with a heal cap and a time limit, bad-luck protection, trophies and shop sell prices. Boss HP and resistances live in monsters.json.",
   "rules": {
     "heal_cap": 30,
@@ -73,6 +73,195 @@
           "trophy_name": "Glass Reaper Shard"
         }
       ]
+    },
+    {
+      "zone_id": "thornwatch_marsh",
+      "sigil_item_id": "sigil_thornwatch_marsh",
+      "sigil_name": "Thornwatch Marsh Boss Sigil",
+      "sigil_chance": 0.2,
+      "first_boss_id": "thornwatch_marsh_boss_01_the_bog_hydra",
+      "final_boss_id": "thornwatch_marsh_boss_02_the_thorn_king",
+      "unlocks_zone_id": "sunken_archive",
+      "bosses": [
+        {
+          "monster_id": "thornwatch_marsh_boss_01_the_bog_hydra",
+          "trophy_item_id": "trophy_bog_hydra_fang",
+          "trophy_name": "Bog Hydra Fang"
+        },
+        {
+          "monster_id": "thornwatch_marsh_boss_02_the_thorn_king",
+          "trophy_item_id": "trophy_thorn_king_crown",
+          "trophy_name": "Thorn King Crown"
+        }
+      ]
+    },
+    {
+      "zone_id": "sunken_archive",
+      "sigil_item_id": "sigil_sunken_archive",
+      "sigil_name": "Sunken Archive Boss Sigil",
+      "sigil_chance": 0.2,
+      "first_boss_id": "sunken_archive_boss_01_the_black_tome",
+      "final_boss_id": "sunken_archive_boss_02_the_drowned_librarian",
+      "unlocks_zone_id": "stormpeak_range",
+      "bosses": [
+        {
+          "monster_id": "sunken_archive_boss_01_the_black_tome",
+          "trophy_item_id": "trophy_black_tome_page",
+          "trophy_name": "Black Tome Page"
+        },
+        {
+          "monster_id": "sunken_archive_boss_02_the_drowned_librarian",
+          "trophy_item_id": "trophy_drowned_librarian_key",
+          "trophy_name": "Drowned Librarian's Key"
+        }
+      ]
+    },
+    {
+      "zone_id": "stormpeak_range",
+      "sigil_item_id": "sigil_stormpeak_range",
+      "sigil_name": "Stormpeak Range Boss Sigil",
+      "sigil_chance": 0.2,
+      "first_boss_id": "stormpeak_range_boss_01_the_storm_crown",
+      "final_boss_id": "stormpeak_range_boss_02_the_white_death",
+      "unlocks_zone_id": "obsidian_foundry",
+      "bosses": [
+        {
+          "monster_id": "stormpeak_range_boss_01_the_storm_crown",
+          "trophy_item_id": "trophy_storm_crown_shard",
+          "trophy_name": "Storm Crown Shard"
+        },
+        {
+          "monster_id": "stormpeak_range_boss_02_the_white_death",
+          "trophy_item_id": "trophy_white_death_frost_core",
+          "trophy_name": "White Death Frost Core"
+        }
+      ]
+    },
+    {
+      "zone_id": "obsidian_foundry",
+      "sigil_item_id": "sigil_obsidian_foundry",
+      "sigil_name": "Obsidian Foundry Boss Sigil",
+      "sigil_chance": 0.2,
+      "first_boss_id": "obsidian_foundry_boss_01_the_world_anvil",
+      "final_boss_id": "obsidian_foundry_boss_02_the_cinder_emperor",
+      "unlocks_zone_id": "moonveil_necropolis",
+      "bosses": [
+        {
+          "monster_id": "obsidian_foundry_boss_01_the_world_anvil",
+          "trophy_item_id": "trophy_world_anvil_fragment",
+          "trophy_name": "World Anvil Fragment"
+        },
+        {
+          "monster_id": "obsidian_foundry_boss_02_the_cinder_emperor",
+          "trophy_item_id": "trophy_cinder_emperor_ember",
+          "trophy_name": "Cinder Emperor Ember"
+        }
+      ]
+    },
+    {
+      "zone_id": "moonveil_necropolis",
+      "sigil_item_id": "sigil_moonveil_necropolis",
+      "sigil_name": "Moonveil Necropolis Boss Sigil",
+      "sigil_chance": 0.2,
+      "first_boss_id": "moonveil_necropolis_boss_01_the_pale_regent",
+      "final_boss_id": "moonveil_necropolis_boss_02_the_moon_eater",
+      "unlocks_zone_id": "verdant_expanse",
+      "bosses": [
+        {
+          "monster_id": "moonveil_necropolis_boss_01_the_pale_regent",
+          "trophy_item_id": "trophy_pale_regent_sceptre",
+          "trophy_name": "Pale Regent's Sceptre"
+        },
+        {
+          "monster_id": "moonveil_necropolis_boss_02_the_moon_eater",
+          "trophy_item_id": "trophy_moon_eater_eye",
+          "trophy_name": "Moon Eater Eye"
+        }
+      ]
+    },
+    {
+      "zone_id": "verdant_expanse",
+      "sigil_item_id": "sigil_verdant_expanse",
+      "sigil_name": "Verdant Expanse Boss Sigil",
+      "sigil_chance": 0.2,
+      "first_boss_id": "verdant_expanse_boss_01_the_root_king",
+      "final_boss_id": "verdant_expanse_boss_02_the_verdant_maw",
+      "unlocks_zone_id": "crystal_rift",
+      "bosses": [
+        {
+          "monster_id": "verdant_expanse_boss_01_the_root_king",
+          "trophy_item_id": "trophy_root_king_heartwood",
+          "trophy_name": "Root King's Heartwood"
+        },
+        {
+          "monster_id": "verdant_expanse_boss_02_the_verdant_maw",
+          "trophy_item_id": "trophy_verdant_maw_tusk",
+          "trophy_name": "Verdant Maw Tusk"
+        }
+      ]
+    },
+    {
+      "zone_id": "crystal_rift",
+      "sigil_item_id": "sigil_crystal_rift",
+      "sigil_name": "Crystal Rift Boss Sigil",
+      "sigil_chance": 0.2,
+      "first_boss_id": "crystal_rift_boss_01_the_crystal_king",
+      "final_boss_id": "crystal_rift_boss_02_the_rift_sovereign",
+      "unlocks_zone_id": "voidborne_citadel",
+      "bosses": [
+        {
+          "monster_id": "crystal_rift_boss_01_the_crystal_king",
+          "trophy_item_id": "trophy_crystal_king_prism",
+          "trophy_name": "Crystal King's Prism"
+        },
+        {
+          "monster_id": "crystal_rift_boss_02_the_rift_sovereign",
+          "trophy_item_id": "trophy_rift_sovereign_core",
+          "trophy_name": "Rift Sovereign Core"
+        }
+      ]
+    },
+    {
+      "zone_id": "voidborne_citadel",
+      "sigil_item_id": "sigil_voidborne_citadel",
+      "sigil_name": "Voidborne Citadel Boss Sigil",
+      "sigil_chance": 0.2,
+      "first_boss_id": "voidborne_citadel_boss_01_the_null_commander",
+      "final_boss_id": "voidborne_citadel_boss_02_the_void_herald",
+      "unlocks_zone_id": "astral_wastes",
+      "bosses": [
+        {
+          "monster_id": "voidborne_citadel_boss_01_the_null_commander",
+          "trophy_item_id": "trophy_null_commander_banner",
+          "trophy_name": "Null Commander's Banner"
+        },
+        {
+          "monster_id": "voidborne_citadel_boss_02_the_void_herald",
+          "trophy_item_id": "trophy_void_herald_horn",
+          "trophy_name": "Void Herald's Horn"
+        }
+      ]
+    },
+    {
+      "zone_id": "astral_wastes",
+      "sigil_item_id": "sigil_astral_wastes",
+      "sigil_name": "Astral Wastes Boss Sigil",
+      "sigil_chance": 0.2,
+      "first_boss_id": "astral_wastes_boss_01_the_astral_devourer",
+      "final_boss_id": "astral_wastes_boss_02_the_last_star",
+      "unlocks_zone_id": "",
+      "bosses": [
+        {
+          "monster_id": "astral_wastes_boss_01_the_astral_devourer",
+          "trophy_item_id": "trophy_astral_devourer_maw",
+          "trophy_name": "Astral Devourer's Maw"
+        },
+        {
+          "monster_id": "astral_wastes_boss_02_the_last_star",
+          "trophy_item_id": "trophy_last_star_ember",
+          "trophy_name": "Last Star Ember"
+        }
+      ]
     }
   ],
   "sell_prices": {
@@ -82,6 +271,24 @@
     "trophy_deep_maw_fang": 30,
     "trophy_salt_leviathan_scale": 30,
     "trophy_glass_reaper_shard": 30,
+    "trophy_bog_hydra_fang": 30,
+    "trophy_thorn_king_crown": 30,
+    "trophy_black_tome_page": 30,
+    "trophy_drowned_librarian_key": 30,
+    "trophy_storm_crown_shard": 30,
+    "trophy_white_death_frost_core": 30,
+    "trophy_world_anvil_fragment": 30,
+    "trophy_cinder_emperor_ember": 30,
+    "trophy_pale_regent_sceptre": 30,
+    "trophy_moon_eater_eye": 30,
+    "trophy_root_king_heartwood": 30,
+    "trophy_verdant_maw_tusk": 30,
+    "trophy_crystal_king_prism": 30,
+    "trophy_rift_sovereign_core": 30,
+    "trophy_null_commander_banner": 30,
+    "trophy_void_herald_horn": 30,
+    "trophy_astral_devourer_maw": 30,
+    "trophy_last_star_ember": 30,
     "ore_01": 2,
     "ore_02": 4,
     "ore_03": 6,

@@ -3,6 +3,8 @@ import json
 from collections import Counter
 from pathlib import Path
 
+import zone_content
+
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'data/content'
 CATALOGUE = ROOT / 'docs/catalogue'
@@ -478,6 +480,19 @@ DROP_SLOTS = {
     'boss': [('sword', 'chest', 'amulet', 'earring'), ('axe', 'legs', 'ring')],
 }
 
+# Decisions 118 and 120: every zone's gear is named after, and drops only
+# from, the monster that carries it (like Hearthmeadow). Names live in
+# zone_content.py in DROP_SLOTS order.
+PER_MONSTER_ZONES = set(zone_content.ZONE_GEAR_NAMES)
+NAMED_ZONE_GEAR = {}
+for _zone_id, _names in zone_content.ZONE_GEAR_NAMES.items():
+    _ids = [f"gear_{_zone_id}_{rank}_{ordinal:02}_{item:02}"
+            for rank, groups in DROP_SLOTS.items()
+            for ordinal, group in enumerate(groups, start=1)
+            for item in range(1, len(group) + 1)]
+    assert len(_ids) == len(_names), _zone_id
+    NAMED_ZONE_GEAR.update(zip(_ids, _names))
+
 def monster_template(zone_id, monster, ordinal, item_ordinal, kind, tier, floor):
     if kind in WEAPON_TYPES:
         low, high = weapon_tiers[tier-1]['base'][kind]['min'], weapon_tiers[tier-1]['base'][kind]['max']
@@ -486,17 +501,21 @@ def monster_template(zone_id, monster, ordinal, item_ordinal, kind, tier, floor)
         low, high = armour_tiers[tier-1]['base'][kind]['min'], armour_tiers[tier-1]['base'][kind]['max']
         stat, rules = ('max_hp' if kind in ['amulet', 'ring', 'earring'] else 'defence'), 'armour_stats'
     rank = monster['rank']
+    template_id = f"gear_{zone_id}_{rank}_{ordinal:02}_{item_ordinal:02}"
+    source = {'type': 'zone_rank_drop', 'zone_id': zone_id, 'rank': rank}
+    if zone_id in PER_MONSTER_ZONES:
+        source['monster_id'] = monster['monster_id']
     return {
-        'id': f"gear_{zone_id}_{rank}_{ordinal:02}_{item_ordinal:02}",
+        'id': template_id,
         'equipment_code': f"EQ-T{tier:02}-{ZONE_CODE[zone_id]}-{rank[0].upper()}{ordinal:02}-{item_ordinal:02}",
-        'name': f"Tier {tier} {kind.title()} Placeholder {ZONE_CODE[zone_id]} {rank.title()} {ordinal}-{item_ordinal}",
+        'name': NAMED_ZONE_GEAR.get(template_id, f"Tier {tier} {kind.title()} Placeholder {ZONE_CODE[zone_id]} {rank.title()} {ordinal}-{item_ordinal}"),
         'tier': tier, 'line_rank': rank, 'slot': kind, 'equip_skill': 'combat', 'equip_level': LEVELS[tier-1],
         'primary_stat': stat, 'initial_min': low, 'initial_max': high, 'absolute_cap': high,
         'stat_rules': rules, 'roll_floor': floor, 'enhancement_attempts': 3+(tier-1)//6,
         'enhancement_skill_required': LEVELS[tier-1], 'enhancement_material': rid('gem', tier-1),
         'enhancement_material_quantity': 2 if rank == 'boss' else 1,
         'trade_policy': 'seal_eligible_bound' if tier >= 15 else 'free',
-        'source': {'type': 'zone_rank_drop', 'zone_id': zone_id, 'rank': rank},
+        'source': source,
         'status': 'proposed_full_catalogue',
     }
 
@@ -595,6 +614,15 @@ BOSS_CHALLENGE_ZONES = {
         },
     },
 }
+# Decisions 119-120: Thornwatch through Astral Wastes, each opened by the
+# previous zone's final boss. Astral Wastes is the end of the chain.
+for _zone_id, _unlocks, _trophy_names, _trophy_ids in zone_content.CHALLENGE_CHAIN:
+    _first, _final = (f"{m['monster_id']}" for m in MONSTER_CATALOG if m['zone_id'] == _zone_id and m['rank'] == 'boss')
+    BOSS_CHALLENGE_ZONES[_zone_id] = {
+        'sigil': (f'sigil_{_zone_id}', f"{_zone_id.replace('_', ' ').title()} Boss Sigil"),
+        'first_boss_id': _first, 'final_boss_id': _final, 'unlocks_zone_id': _unlocks,
+        'trophies': {_first: (_trophy_ids[0], _trophy_names[0]), _final: (_trophy_ids[1], _trophy_names[1])},
+    }
 BOSS_TROPHY_SELL_PRICE = 30
 RAW_SELL_FAMILIES = ['ore', 'wood', 'herb', 'fish', 'gem', 'hide', 'fibre']
 
@@ -637,16 +665,41 @@ HEARTHMEADOW_LOOT = {
     'hearthmeadow_boss_01_mossback_the_pantry_thief': [('fish_01', 1.0, 2, 3), ('herb_01', 1.0, 2, 3), ('herb_02', .75, 1, 2), ('hide_02', 1.0, 2, 3), ('gem_02', .75, 1, 2), ('hide_03', .20, 1, 1), ('gem_03', .12, 1, 1)],
     'hearthmeadow_boss_02_bramblehorn': [('wood_02', 1.0, 2, 3), ('fibre_02', .80, 1, 2), ('hide_02', 1.0, 2, 3), ('gem_02', .75, 1, 2), ('hide_03', .50, 1, 2), ('gem_03', .35, 1, 1)],
 }
+# Per-monster material tables (decisions 118 and 120): normals drop the zone
+# tier with a rare next-tier item, elites and bosses the next tier up.
+# Ironroot and Tideglass were authored entry by entry; zones 4-12 expand each
+# monster's families with zone_content.expand_loot. Entries are (family, tier,
+# chance, min, max). Gold stays on the generic per-tier curve.
+ZONE_MONSTER_LOOT = dict(zone_content.EXPLICIT_LOOT)
+for _zone_id in zone_content.ZONE_FAMILIES:
+    ZONE_MONSTER_LOOT.update(zone_content.expand_loot(
+        ZONE_TIERS[_zone_id], _zone_id, [m for m in MONSTER_CATALOG if m['zone_id'] == _zone_id]))
+# Per-monster gear keeps each rank's expected items per kill equal to the
+# shared pool it replaces (decision 118): an item's chance is the pool rate
+# scaled by pool weight / this monster's weight (accessories weigh half).
+def per_monster_equipment(templates, pool, rate):
+    weight = lambda item: 0.5 if item['slot'] in ['amulet', 'ring', 'earring'] else 1.0
+    scale = sum(weight(item) for item in pool) / sum(weight(item) for item in templates)
+    return [{'template_id': item['id'], 'chance': round(rate * weight(item) * scale, 4)} for item in templates]
+
 for monster in MONSTER_CATALOG:
     zone_id, rank = monster['zone_id'], monster['rank']
     tier = ZONE_TIERS[zone_id][0] if rank == 'normal' else ZONE_TIERS[zone_id][1]
     templates = monster_templates.get(('monster', monster['monster_id']), []) if zone_id == 'hearthmeadow' else monster_templates.get(('zone_rank', zone_id, rank), [])
     rates = {'normal': 0.01, 'elite': min(0.04 + 0.002*(tier-1), 0.08), 'boss': min(0.10 + 0.005*(tier-1), 0.20)}
+    if zone_id in PER_MONSTER_ZONES:
+        pool = templates
+        templates = [item for item in pool if item['source'].get('monster_id') == monster['monster_id']]
     equipment_drops = [{'template_id': item['id'], 'chance': rates[rank] if item['slot'] not in ['amulet', 'ring', 'earring'] else rates[rank] / 2} for item in templates]
     if zone_id == 'hearthmeadow' and templates:
         base = HEARTHMEADOW_GEAR_CHANCE[monster['monster_id'] if rank == 'boss' else rank]
         equipment_drops = [{'template_id': item['id'], 'chance': round(base / 2 if item['slot'] in ['amulet', 'ring', 'earring'] else base, 6)} for item in templates]
+    if zone_id in PER_MONSTER_ZONES and templates:
+        equipment_drops = per_monster_equipment(templates, pool, rates[rank])
     loot_entry = generic_loot(tier, rank, equipment_drops)
+    if zone_id in PER_MONSTER_ZONES:
+        loot_entry['drops'] = [{'item': rid(family, item_tier - 1), 'chance': chance, 'min': low, 'max': high}
+                               for family, item_tier, chance, low, high in ZONE_MONSTER_LOOT[monster['monster_id']]]
     if zone_id == 'hearthmeadow':
         gold = {'normal': (2, 4), 'elite': (8, 12), 'boss': (20, 30)}[rank]
         loot_entry = {'gold': {'min': gold[0], 'max': gold[1]}, 'drops': [
@@ -655,8 +708,8 @@ for monster in MONSTER_CATALOG:
         ]}
         if equipment_drops:
             loot_entry['equipment_drops'] = equipment_drops
-    # Later challenge zones share base loot profiles across monsters.
-    # Apply their per-monster rewards at runtime, never to these base tables.
+    # Later challenge zones get their Sigil and trophy drops at runtime
+    # (ApplyChallengeLoot in ad-backend), never in these base tables.
     if zone_id == 'hearthmeadow':
         challenge = BOSS_CHALLENGE_ZONES[zone_id]
         if rank == 'elite':
@@ -664,12 +717,12 @@ for monster in MONSTER_CATALOG:
         elif rank == 'boss':
             loot_entry['drops'].append({'item': challenge['trophies'][monster['monster_id']][0], 'chance': 1.0, 'min': 1, 'max': 1})
     loot_tables[monster['loot_profile']] = loot_entry
-save('loot_tables', {'schema_version': 3, 'status': 'proposed_unbalanced', 'note': 'Generated per-monster combat rewards. Each equipment template rolls independently; accessories use half the gear rate. Later zones share one table per rank, so a kill rolls the whole zone pool: normals 1% per template, elites 4-8%, bosses 10-20%. Hearthmeadow keeps per-monster targets set to the same per-kill odds as a tier-1 pool (decision 117): gear-carrying normals 4%, elites 15% per template, Mossback 17% and Bramblehorn 25% per gear template. Challenge-zone elites drop their Sigil at 20%. Tiers 19-20 boss weapons have a bounded 94% roll floor. Existing instances are never rerolled.', 'balance_version': 'loot_tables_v7_drop_curve_sigil_20', 'loot_tables': loot_tables})
+save('loot_tables', {'schema_version': 3, 'status': 'proposed_unbalanced', 'note': 'Generated combat rewards. Each equipment template rolls independently; accessories use half the gear rate. Every monster has its own table, and its gear drops only from it (decisions 117-120). Hearthmeadow gear-carrying normals 4%, elites 15% per template, Mossback 17% and Bramblehorn 25% per gear template; later zones keep the expected gear per kill of the shared rank pools they replaced (normals 4%, elites four times the pool rate per item, bosses scaled by item weight), so the chance of gear per kill still rises zone by zone. Challenge-zone elites drop their Sigil at 20% (added at runtime outside Hearthmeadow). Tiers 19-20 boss weapons have a bounded 94% roll floor. Existing instances are never rerolled.', 'balance_version': 'loot_tables_v9_named_all_zones', 'loot_tables': loot_tables})
 
 save('boss_challenges', {
     'schema_version': 1,
     'status': 'proposed',
-    'balance_version': 'boss_challenges_2026_12_18_sigil_20',
+    'balance_version': 'boss_challenges_2026_12_18_all_zones',
     'note': 'Zone boss challenges (decision 76): Sigils from elite wins, on-demand personal boss fights with a heal cap and a time limit, bad-luck protection, trophies and shop sell prices. Boss HP and resistances live in monsters.json.',
     'rules': {'heal_cap': 30, 'time_limit_seconds': 300, 'sigil_cap': 5, 'pity_after_dry_wins': 10, 'estimate_seeds': 10000},
     'zones': [

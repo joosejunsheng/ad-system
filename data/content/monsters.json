@@ -987,7 +987,7 @@
     },
     {
       "monster_id": "ironroot_quarry_normal_01_mole",
-      "name": "Mole",
+      "name": "Quarry Mole",
       "zone_id": "ironroot_quarry",
       "zone_name": "Ironroot Quarry",
       "zone_k": 400,
@@ -1023,12 +1023,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "ironroot_quarry_normal_loot",
+      "loot_profile": "ironroot_quarry_mole_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "ironroot_quarry_normal_02_harrier",
-      "name": "Harrier",
+      "name": "Clockwork Harrier",
       "zone_id": "ironroot_quarry",
       "zone_name": "Ironroot Quarry",
       "zone_k": 400,
@@ -1073,12 +1073,12 @@
           "effect": "self_evasion_+10%_for_5s_total_cap_65%"
         }
       ],
-      "loot_profile": "ironroot_quarry_normal_loot",
+      "loot_profile": "ironroot_quarry_harrier_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "ironroot_quarry_normal_03_driller",
-      "name": "Driller",
+      "name": "Drill Automaton",
       "zone_id": "ironroot_quarry",
       "zone_name": "Ironroot Quarry",
       "zone_k": 400,
@@ -1123,12 +1123,12 @@
           "effect": "self_magic_resistance_+15%_for_6s_nonstacking"
         }
       ],
-      "loot_profile": "ironroot_quarry_normal_loot",
+      "loot_profile": "ironroot_quarry_driller_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "ironroot_quarry_normal_04_gnawer",
-      "name": "Gnawer",
+      "name": "Ore Gnawer",
       "zone_id": "ironroot_quarry",
       "zone_name": "Ironroot Quarry",
       "zone_k": 400,
@@ -1173,12 +1173,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "ironroot_quarry_normal_loot",
+      "loot_profile": "ironroot_quarry_gnawer_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "ironroot_quarry_normal_05_lizard",
-      "name": "Lizard",
+      "name": "Slag Lizard",
       "zone_id": "ironroot_quarry",
       "zone_name": "Ironroot Quarry",
       "zone_k": 400,
@@ -1223,12 +1223,12 @@
           "effect": "self_evasion_+10%_for_5s_total_cap_65%"
         }
       ],
-      "loot_profile": "ironroot_quarry_normal_loot",
+      "loot_profile": "ironroot_quarry_lizard_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "ironroot_quarry_normal_06_wasp",
-      "name": "Wasp",
+      "name": "Brass Wasp",
       "zone_id": "ironroot_quarry",
       "zone_name": "Ironroot Quarry",
       "zone_k": 400,
@@ -1273,12 +1273,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "ironroot_quarry_normal_loot",
+      "loot_profile": "ironroot_quarry_wasp_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "ironroot_quarry_normal_07_golem",
-      "name": "Golem",
+      "name": "Rubble Golem",
       "zone_id": "ironroot_quarry",
       "zone_name": "Ironroot Quarry",
       "zone_k": 400,
@@ -1323,12 +1323,12 @@
           "effect": "shield_6%_max_hp_8s_replaces_not_stacks"
         }
       ],
-      "loot_profile": "ironroot_quarry_normal_loot",
+      "loot_profile": "ironroot_quarry_golem_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "ironroot_quarry_normal_08_spark",
-      "name": "Spark",
+      "name": "Fuse Spark",
       "zone_id": "ironroot_quarry",
       "zone_name": "Ironroot Quarry",
       "zone_k": 400,
@@ -1373,12 +1373,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "ironroot_quarry_normal_loot",
+      "loot_profile": "ironroot_quarry_spark_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "ironroot_quarry_normal_09_rat",
-      "name": "Rat",
+      "name": "Tunnel Rat",
       "zone_id": "ironroot_quarry",
       "zone_name": "Ironroot Quarry",
       "zone_k": 400,
@@ -1414,12 +1414,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "ironroot_quarry_normal_loot",
+      "loot_profile": "ironroot_quarry_rat_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "ironroot_quarry_normal_10_mine",
-      "name": "Mine",
+      "name": "Wandering Mine",
       "zone_id": "ironroot_quarry",
       "zone_name": "Ironroot Quarry",
       "zone_k": 400,
@@ -1464,12 +1464,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "ironroot_quarry_normal_loot",
+      "loot_profile": "ironroot_quarry_mine_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "ironroot_quarry_normal_11_bat",
-      "name": "Bat",
+      "name": "Shaft Bat",
       "zone_id": "ironroot_quarry",
       "zone_name": "Ironroot Quarry",
       "zone_k": 400,
@@ -1514,12 +1514,12 @@
           "effect": "self_evasion_+10%_for_5s_total_cap_65%"
         }
       ],
-      "loot_profile": "ironroot_quarry_normal_loot",
+      "loot_profile": "ironroot_quarry_bat_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "ironroot_quarry_normal_12_gremlin",
-      "name": "Gremlin",
+      "name": "Cart Gremlin",
       "zone_id": "ironroot_quarry",
       "zone_name": "Ironroot Quarry",
       "zone_k": 400,
@@ -1564,7 +1564,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "ironroot_quarry_normal_loot",
+      "loot_profile": "ironroot_quarry_gremlin_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -1624,7 +1624,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "ironroot_quarry_elite_loot",
+      "loot_profile": "ironroot_quarry_forge_warden_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -1684,7 +1684,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "ironroot_quarry_elite_loot",
+      "loot_profile": "ironroot_quarry_quarry_siren_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -1744,7 +1744,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "ironroot_quarry_elite_loot",
+      "loot_profile": "ironroot_quarry_razorwing_foreman_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -1804,7 +1804,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "ironroot_quarry_elite_loot",
+      "loot_profile": "ironroot_quarry_molten_surveyor_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -1873,7 +1873,7 @@
           "effect": "authored_boss_enrage"
         }
       ],
-      "loot_profile": "ironroot_quarry_boss_loot",
+      "loot_profile": "ironroot_quarry_the_quarry_king_loot",
       "balance_version": "combat_damage_calibration_v2",
       "boss_pressure": {
         "woundPerHitPct": 24.36,
@@ -1958,7 +1958,7 @@
           "effect": "authored_boss_enrage"
         }
       ],
-      "loot_profile": "ironroot_quarry_boss_loot",
+      "loot_profile": "ironroot_quarry_the_deep_maw_loot",
       "balance_version": "combat_damage_calibration_v2",
       "boss_pressure": {
         "woundPerHitPct": 28.89,
@@ -1970,7 +1970,7 @@
     },
     {
       "monster_id": "tideglass_coast_normal_01_crab",
-      "name": "Crab",
+      "name": "Glassback Crab",
       "zone_id": "tideglass_coast",
       "zone_name": "Tideglass Coast",
       "zone_k": 650,
@@ -2006,12 +2006,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "tideglass_coast_normal_loot",
+      "loot_profile": "tideglass_coast_crab_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "tideglass_coast_normal_02_gull",
-      "name": "Gull",
+      "name": "Brine Gull",
       "zone_id": "tideglass_coast",
       "zone_name": "Tideglass Coast",
       "zone_k": 650,
@@ -2056,12 +2056,12 @@
           "effect": "self_evasion_+10%_for_5s_total_cap_65%"
         }
       ],
-      "loot_profile": "tideglass_coast_normal_loot",
+      "loot_profile": "tideglass_coast_gull_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "tideglass_coast_normal_03_nymph",
-      "name": "Nymph",
+      "name": "Tide Nymph",
       "zone_id": "tideglass_coast",
       "zone_name": "Tideglass Coast",
       "zone_k": 650,
@@ -2106,12 +2106,12 @@
           "effect": "self_magic_resistance_+15%_for_6s_nonstacking"
         }
       ],
-      "loot_profile": "tideglass_coast_normal_loot",
+      "loot_profile": "tideglass_coast_nymph_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "tideglass_coast_normal_04_stalker",
-      "name": "Stalker",
+      "name": "Kelp Stalker",
       "zone_id": "tideglass_coast",
       "zone_name": "Tideglass Coast",
       "zone_k": 650,
@@ -2156,12 +2156,12 @@
           "effect": "self_evasion_+10%_for_5s_total_cap_65%"
         }
       ],
-      "loot_profile": "tideglass_coast_normal_loot",
+      "loot_profile": "tideglass_coast_stalker_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "tideglass_coast_normal_05_eel",
-      "name": "Eel",
+      "name": "Lantern Eel",
       "zone_id": "tideglass_coast",
       "zone_name": "Tideglass Coast",
       "zone_k": 650,
@@ -2206,12 +2206,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "tideglass_coast_normal_loot",
+      "loot_profile": "tideglass_coast_eel_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "tideglass_coast_normal_06_brute",
-      "name": "Brute",
+      "name": "Barnacle Brute",
       "zone_id": "tideglass_coast",
       "zone_name": "Tideglass Coast",
       "zone_k": 650,
@@ -2256,12 +2256,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "tideglass_coast_normal_loot",
+      "loot_profile": "tideglass_coast_brute_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "tideglass_coast_normal_07_drone",
-      "name": "Drone",
+      "name": "Glasswork Drone",
       "zone_id": "tideglass_coast",
       "zone_name": "Tideglass Coast",
       "zone_k": 650,
@@ -2306,12 +2306,12 @@
           "effect": "shield_6%_max_hp_8s_replaces_not_stacks"
         }
       ],
-      "loot_profile": "tideglass_coast_normal_loot",
+      "loot_profile": "tideglass_coast_drone_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "tideglass_coast_normal_08_lurker",
-      "name": "Lurker",
+      "name": "Tidepool Lurker",
       "zone_id": "tideglass_coast",
       "zone_name": "Tideglass Coast",
       "zone_k": 650,
@@ -2356,12 +2356,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "tideglass_coast_normal_loot",
+      "loot_profile": "tideglass_coast_lurker_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "tideglass_coast_normal_09_wisp",
-      "name": "Wisp",
+      "name": "Foam Wisp",
       "zone_id": "tideglass_coast",
       "zone_name": "Tideglass Coast",
       "zone_k": 650,
@@ -2406,12 +2406,12 @@
           "effect": "self_evasion_+10%_for_5s_total_cap_65%"
         }
       ],
-      "loot_profile": "tideglass_coast_normal_loot",
+      "loot_profile": "tideglass_coast_wisp_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "tideglass_coast_normal_10_raider",
-      "name": "Raider",
+      "name": "Drowned Raider",
       "zone_id": "tideglass_coast",
       "zone_name": "Tideglass Coast",
       "zone_k": 650,
@@ -2456,12 +2456,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "tideglass_coast_normal_loot",
+      "loot_profile": "tideglass_coast_raider_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "tideglass_coast_normal_11_ray",
-      "name": "Ray",
+      "name": "Glass Ray",
       "zone_id": "tideglass_coast",
       "zone_name": "Tideglass Coast",
       "zone_k": 650,
@@ -2506,12 +2506,12 @@
           "effect": "self_magic_resistance_+15%_for_6s_nonstacking"
         }
       ],
-      "loot_profile": "tideglass_coast_normal_loot",
+      "loot_profile": "tideglass_coast_ray_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "tideglass_coast_normal_12_mimic",
-      "name": "Mimic",
+      "name": "Shell Mimic",
       "zone_id": "tideglass_coast",
       "zone_name": "Tideglass Coast",
       "zone_k": 650,
@@ -2547,7 +2547,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "tideglass_coast_normal_loot",
+      "loot_profile": "tideglass_coast_mimic_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -2607,7 +2607,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "tideglass_coast_elite_loot",
+      "loot_profile": "tideglass_coast_coral_bastion_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -2667,7 +2667,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "tideglass_coast_elite_loot",
+      "loot_profile": "tideglass_coast_stormwake_siren_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -2727,7 +2727,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "tideglass_coast_elite_loot",
+      "loot_profile": "tideglass_coast_riptide_stalker_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -2787,7 +2787,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "tideglass_coast_elite_loot",
+      "loot_profile": "tideglass_coast_saltforged_captain_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -2856,7 +2856,7 @@
           "effect": "authored_boss_enrage"
         }
       ],
-      "loot_profile": "tideglass_coast_boss_loot",
+      "loot_profile": "tideglass_coast_the_salt_leviathan_loot",
       "balance_version": "combat_damage_calibration_v2",
       "boss_pressure": {
         "woundPerHitPct": 25.93,
@@ -2941,7 +2941,7 @@
           "effect": "authored_boss_enrage"
         }
       ],
-      "loot_profile": "tideglass_coast_boss_loot",
+      "loot_profile": "tideglass_coast_the_glass_reaper_loot",
       "balance_version": "combat_damage_calibration_v2",
       "boss_pressure": {
         "woundPerHitPct": 28.89,
@@ -2953,7 +2953,7 @@
     },
     {
       "monster_id": "thornwatch_marsh_normal_01_tortoise",
-      "name": "Tortoise",
+      "name": "Bogshell Tortoise",
       "zone_id": "thornwatch_marsh",
       "zone_name": "Thornwatch Marsh",
       "zone_k": 900,
@@ -2989,12 +2989,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "thornwatch_marsh_normal_loot",
+      "loot_profile": "thornwatch_marsh_tortoise_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "thornwatch_marsh_normal_02_gnat",
-      "name": "Gnat",
+      "name": "Mire Gnat",
       "zone_id": "thornwatch_marsh",
       "zone_name": "Thornwatch Marsh",
       "zone_k": 900,
@@ -3039,12 +3039,12 @@
           "effect": "self_evasion_+10%_for_5s_total_cap_65%"
         }
       ],
-      "loot_profile": "thornwatch_marsh_normal_loot",
+      "loot_profile": "thornwatch_marsh_gnat_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "thornwatch_marsh_normal_03_hexer",
-      "name": "Hexer",
+      "name": "Fen Hexer",
       "zone_id": "thornwatch_marsh",
       "zone_name": "Thornwatch Marsh",
       "zone_k": 900,
@@ -3089,12 +3089,12 @@
           "effect": "self_magic_resistance_+15%_for_6s_nonstacking"
         }
       ],
-      "loot_profile": "thornwatch_marsh_normal_loot",
+      "loot_profile": "thornwatch_marsh_hexer_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "thornwatch_marsh_normal_04_toad",
-      "name": "Toad",
+      "name": "Bile Toad",
       "zone_id": "thornwatch_marsh",
       "zone_name": "Thornwatch Marsh",
       "zone_k": 900,
@@ -3139,12 +3139,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "thornwatch_marsh_normal_loot",
+      "loot_profile": "thornwatch_marsh_toad_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "thornwatch_marsh_normal_05_stalker",
-      "name": "Stalker",
+      "name": "Reed Stalker",
       "zone_id": "thornwatch_marsh",
       "zone_name": "Thornwatch Marsh",
       "zone_k": 900,
@@ -3189,12 +3189,12 @@
           "effect": "self_evasion_+10%_for_5s_total_cap_65%"
         }
       ],
-      "loot_profile": "thornwatch_marsh_normal_loot",
+      "loot_profile": "thornwatch_marsh_stalker_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "thornwatch_marsh_normal_06_crocodile",
-      "name": "Crocodile",
+      "name": "Marsh Crocodile",
       "zone_id": "thornwatch_marsh",
       "zone_name": "Thornwatch Marsh",
       "zone_k": 900,
@@ -3239,12 +3239,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "thornwatch_marsh_normal_loot",
+      "loot_profile": "thornwatch_marsh_crocodile_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "thornwatch_marsh_normal_07_husk",
-      "name": "Husk",
+      "name": "Bog Husk",
       "zone_id": "thornwatch_marsh",
       "zone_name": "Thornwatch Marsh",
       "zone_k": 900,
@@ -3289,12 +3289,12 @@
           "effect": "shield_6%_max_hp_8s_replaces_not_stacks"
         }
       ],
-      "loot_profile": "thornwatch_marsh_normal_loot",
+      "loot_profile": "thornwatch_marsh_husk_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "thornwatch_marsh_normal_08_siltworm",
-      "name": "Siltworm",
+      "name": "Giant Siltworm",
       "zone_id": "thornwatch_marsh",
       "zone_name": "Thornwatch Marsh",
       "zone_k": 900,
@@ -3339,12 +3339,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "thornwatch_marsh_normal_loot",
+      "loot_profile": "thornwatch_marsh_siltworm_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "thornwatch_marsh_normal_09_kite",
-      "name": "Kite",
+      "name": "Fen Kite",
       "zone_id": "thornwatch_marsh",
       "zone_name": "Thornwatch Marsh",
       "zone_k": 900,
@@ -3389,12 +3389,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "thornwatch_marsh_normal_loot",
+      "loot_profile": "thornwatch_marsh_kite_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "thornwatch_marsh_normal_10_wisp",
-      "name": "Wisp",
+      "name": "Fenlight Wisp",
       "zone_id": "thornwatch_marsh",
       "zone_name": "Thornwatch Marsh",
       "zone_k": 900,
@@ -3439,12 +3439,12 @@
           "effect": "self_evasion_+10%_for_5s_total_cap_65%"
         }
       ],
-      "loot_profile": "thornwatch_marsh_normal_loot",
+      "loot_profile": "thornwatch_marsh_wisp_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "thornwatch_marsh_normal_11_ghoul",
-      "name": "Ghoul",
+      "name": "Mire Ghoul",
       "zone_id": "thornwatch_marsh",
       "zone_name": "Thornwatch Marsh",
       "zone_k": 900,
@@ -3480,12 +3480,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "thornwatch_marsh_normal_loot",
+      "loot_profile": "thornwatch_marsh_ghoul_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "thornwatch_marsh_normal_12_slime",
-      "name": "Slime",
+      "name": "Peat Slime",
       "zone_id": "thornwatch_marsh",
       "zone_name": "Thornwatch Marsh",
       "zone_k": 900,
@@ -3530,7 +3530,7 @@
           "effect": "self_magic_resistance_+15%_for_6s_nonstacking"
         }
       ],
-      "loot_profile": "thornwatch_marsh_normal_loot",
+      "loot_profile": "thornwatch_marsh_slime_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -3590,7 +3590,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "thornwatch_marsh_elite_loot",
+      "loot_profile": "thornwatch_marsh_rotfen_behemoth_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -3650,7 +3650,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "thornwatch_marsh_elite_loot",
+      "loot_profile": "thornwatch_marsh_plagueglass_witch_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -3710,7 +3710,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "thornwatch_marsh_elite_loot",
+      "loot_profile": "thornwatch_marsh_needlewing_broodmother_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -3770,7 +3770,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "thornwatch_marsh_elite_loot",
+      "loot_profile": "thornwatch_marsh_mirewatch_reaper_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -3839,7 +3839,7 @@
           "effect": "authored_boss_enrage"
         }
       ],
-      "loot_profile": "thornwatch_marsh_boss_loot",
+      "loot_profile": "thornwatch_marsh_the_bog_hydra_loot",
       "balance_version": "combat_damage_calibration_v2",
       "boss_pressure": {
         "woundPerHitPct": 21.6,
@@ -3924,7 +3924,7 @@
           "effect": "authored_boss_enrage"
         }
       ],
-      "loot_profile": "thornwatch_marsh_boss_loot",
+      "loot_profile": "thornwatch_marsh_the_thorn_king_loot",
       "balance_version": "combat_damage_calibration_v2",
       "boss_pressure": {
         "woundPerHitPct": 39.07,
@@ -3936,7 +3936,7 @@
     },
     {
       "monster_id": "sunken_archive_normal_01_sentinel",
-      "name": "Sentinel",
+      "name": "Stacks Sentinel",
       "zone_id": "sunken_archive",
       "zone_name": "Sunken Archive",
       "zone_k": 1250,
@@ -3972,12 +3972,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "sunken_archive_normal_loot",
+      "loot_profile": "sunken_archive_sentinel_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "sunken_archive_normal_02_familiar",
-      "name": "Familiar",
+      "name": "Paper Familiar",
       "zone_id": "sunken_archive",
       "zone_name": "Sunken Archive",
       "zone_k": 1250,
@@ -4022,12 +4022,12 @@
           "effect": "self_evasion_+10%_for_5s_total_cap_65%"
         }
       ],
-      "loot_profile": "sunken_archive_normal_loot",
+      "loot_profile": "sunken_archive_familiar_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "sunken_archive_normal_03_curator",
-      "name": "Curator",
+      "name": "Drowned Curator",
       "zone_id": "sunken_archive",
       "zone_name": "Sunken Archive",
       "zone_k": 1250,
@@ -4072,12 +4072,12 @@
           "effect": "self_magic_resistance_+15%_for_6s_nonstacking"
         }
       ],
-      "loot_profile": "sunken_archive_normal_loot",
+      "loot_profile": "sunken_archive_curator_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "sunken_archive_normal_04_gnawer",
-      "name": "Gnawer",
+      "name": "Vellum Gnawer",
       "zone_id": "sunken_archive",
       "zone_name": "Sunken Archive",
       "zone_k": 1250,
@@ -4122,12 +4122,12 @@
           "effect": "self_evasion_+10%_for_5s_total_cap_65%"
         }
       ],
-      "loot_profile": "sunken_archive_normal_loot",
+      "loot_profile": "sunken_archive_gnawer_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "sunken_archive_normal_05_eel",
-      "name": "Eel",
+      "name": "Ink Eel",
       "zone_id": "sunken_archive",
       "zone_name": "Sunken Archive",
       "zone_k": 1250,
@@ -4172,12 +4172,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "sunken_archive_normal_loot",
+      "loot_profile": "sunken_archive_eel_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "sunken_archive_normal_06_golem",
-      "name": "Golem",
+      "name": "Shelf Golem",
       "zone_id": "sunken_archive",
       "zone_name": "Sunken Archive",
       "zone_k": 1250,
@@ -4222,12 +4222,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "sunken_archive_normal_loot",
+      "loot_profile": "sunken_archive_golem_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "sunken_archive_normal_07_mimic",
-      "name": "Mimic",
+      "name": "Tome Mimic",
       "zone_id": "sunken_archive",
       "zone_name": "Sunken Archive",
       "zone_k": 1250,
@@ -4272,12 +4272,12 @@
           "effect": "shield_6%_max_hp_8s_replaces_not_stacks"
         }
       ],
-      "loot_profile": "sunken_archive_normal_loot",
+      "loot_profile": "sunken_archive_mimic_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "sunken_archive_normal_08_archer",
-      "name": "Archer",
+      "name": "Sunken Archer",
       "zone_id": "sunken_archive",
       "zone_name": "Sunken Archive",
       "zone_k": 1250,
@@ -4322,12 +4322,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "sunken_archive_normal_loot",
+      "loot_profile": "sunken_archive_archer_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "sunken_archive_normal_09_scholar",
-      "name": "Scholar",
+      "name": "Hollow Scholar",
       "zone_id": "sunken_archive",
       "zone_name": "Sunken Archive",
       "zone_k": 1250,
@@ -4372,12 +4372,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "sunken_archive_normal_loot",
+      "loot_profile": "sunken_archive_scholar_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "sunken_archive_normal_10_wisp",
-      "name": "Wisp",
+      "name": "Candle Wisp",
       "zone_id": "sunken_archive",
       "zone_name": "Sunken Archive",
       "zone_k": 1250,
@@ -4422,12 +4422,12 @@
           "effect": "self_evasion_+10%_for_5s_total_cap_65%"
         }
       ],
-      "loot_profile": "sunken_archive_normal_loot",
+      "loot_profile": "sunken_archive_wisp_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "sunken_archive_normal_11_scarab",
-      "name": "Scarab",
+      "name": "Gilt Scarab",
       "zone_id": "sunken_archive",
       "zone_name": "Sunken Archive",
       "zone_k": 1250,
@@ -4463,12 +4463,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "sunken_archive_normal_loot",
+      "loot_profile": "sunken_archive_scarab_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "sunken_archive_normal_12_folio",
-      "name": "Folio",
+      "name": "Living Folio",
       "zone_id": "sunken_archive",
       "zone_name": "Sunken Archive",
       "zone_k": 1250,
@@ -4513,7 +4513,7 @@
           "effect": "self_magic_resistance_+15%_for_6s_nonstacking"
         }
       ],
-      "loot_profile": "sunken_archive_normal_loot",
+      "loot_profile": "sunken_archive_folio_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -4573,7 +4573,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "sunken_archive_elite_loot",
+      "loot_profile": "sunken_archive_grand_indexer_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -4633,7 +4633,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "sunken_archive_elite_loot",
+      "loot_profile": "sunken_archive_abyssal_lecturer_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -4693,7 +4693,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "sunken_archive_elite_loot",
+      "loot_profile": "sunken_archive_margin_stalker_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -4753,7 +4753,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "sunken_archive_elite_loot",
+      "loot_profile": "sunken_archive_flooded_archivist_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -4822,7 +4822,7 @@
           "effect": "authored_boss_enrage"
         }
       ],
-      "loot_profile": "sunken_archive_boss_loot",
+      "loot_profile": "sunken_archive_the_black_tome_loot",
       "balance_version": "combat_damage_calibration_v2",
       "boss_pressure": {
         "woundPerHitPct": 30.83,
@@ -4907,7 +4907,7 @@
           "effect": "authored_boss_enrage"
         }
       ],
-      "loot_profile": "sunken_archive_boss_loot",
+      "loot_profile": "sunken_archive_the_drowned_librarian_loot",
       "balance_version": "combat_damage_calibration_v2",
       "boss_pressure": {
         "woundPerHitPct": 33.33,
@@ -4919,7 +4919,7 @@
     },
     {
       "monster_id": "stormpeak_range_normal_01_ram",
-      "name": "Ram",
+      "name": "Thunder Ram",
       "zone_id": "stormpeak_range",
       "zone_name": "Stormpeak Range",
       "zone_k": 1600,
@@ -4955,12 +4955,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "stormpeak_range_normal_loot",
+      "loot_profile": "stormpeak_range_ram_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "stormpeak_range_normal_02_roc",
-      "name": "Roc",
+      "name": "Storm Roc",
       "zone_id": "stormpeak_range",
       "zone_name": "Stormpeak Range",
       "zone_k": 1600,
@@ -5005,12 +5005,12 @@
           "effect": "self_evasion_+10%_for_5s_total_cap_65%"
         }
       ],
-      "loot_profile": "stormpeak_range_normal_loot",
+      "loot_profile": "stormpeak_range_roc_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "stormpeak_range_normal_03_wisp",
-      "name": "Wisp",
+      "name": "Static Wisp",
       "zone_id": "stormpeak_range",
       "zone_name": "Stormpeak Range",
       "zone_k": 1600,
@@ -5055,12 +5055,12 @@
           "effect": "self_magic_resistance_+15%_for_6s_nonstacking"
         }
       ],
-      "loot_profile": "stormpeak_range_normal_loot",
+      "loot_profile": "stormpeak_range_wisp_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "stormpeak_range_normal_04_lynx",
-      "name": "Lynx",
+      "name": "Snow Lynx",
       "zone_id": "stormpeak_range",
       "zone_name": "Stormpeak Range",
       "zone_k": 1600,
@@ -5105,12 +5105,12 @@
           "effect": "self_evasion_+10%_for_5s_total_cap_65%"
         }
       ],
-      "loot_profile": "stormpeak_range_normal_loot",
+      "loot_profile": "stormpeak_range_lynx_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "stormpeak_range_normal_05_drake",
-      "name": "Drake",
+      "name": "Squall Drake",
       "zone_id": "stormpeak_range",
       "zone_name": "Stormpeak Range",
       "zone_k": 1600,
@@ -5155,12 +5155,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "stormpeak_range_normal_loot",
+      "loot_profile": "stormpeak_range_drake_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "stormpeak_range_normal_06_yak",
-      "name": "Yak",
+      "name": "Highland Yak",
       "zone_id": "stormpeak_range",
       "zone_name": "Stormpeak Range",
       "zone_k": 1600,
@@ -5205,12 +5205,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "stormpeak_range_normal_loot",
+      "loot_profile": "stormpeak_range_yak_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "stormpeak_range_normal_07_golem",
-      "name": "Golem",
+      "name": "Granite Golem",
       "zone_id": "stormpeak_range",
       "zone_name": "Stormpeak Range",
       "zone_k": 1600,
@@ -5255,12 +5255,12 @@
           "effect": "shield_6%_max_hp_8s_replaces_not_stacks"
         }
       ],
-      "loot_profile": "stormpeak_range_normal_loot",
+      "loot_profile": "stormpeak_range_golem_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "stormpeak_range_normal_08_stormhunter",
-      "name": "Stormhunter",
+      "name": "Ridge Stormhunter",
       "zone_id": "stormpeak_range",
       "zone_name": "Stormpeak Range",
       "zone_k": 1600,
@@ -5305,12 +5305,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "stormpeak_range_normal_loot",
+      "loot_profile": "stormpeak_range_stormhunter_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "stormpeak_range_normal_09_husk",
-      "name": "Husk",
+      "name": "Frozen Husk",
       "zone_id": "stormpeak_range",
       "zone_name": "Stormpeak Range",
       "zone_k": 1600,
@@ -5355,12 +5355,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "stormpeak_range_normal_loot",
+      "loot_profile": "stormpeak_range_husk_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "stormpeak_range_normal_10_sprite",
-      "name": "Sprite",
+      "name": "Sleet Sprite",
       "zone_id": "stormpeak_range",
       "zone_name": "Stormpeak Range",
       "zone_k": 1600,
@@ -5405,12 +5405,12 @@
           "effect": "self_evasion_+10%_for_5s_total_cap_65%"
         }
       ],
-      "loot_profile": "stormpeak_range_normal_loot",
+      "loot_profile": "stormpeak_range_sprite_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "stormpeak_range_normal_11_condor",
-      "name": "Condor",
+      "name": "Crag Condor",
       "zone_id": "stormpeak_range",
       "zone_name": "Stormpeak Range",
       "zone_k": 1600,
@@ -5446,12 +5446,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "stormpeak_range_normal_loot",
+      "loot_profile": "stormpeak_range_condor_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "stormpeak_range_normal_12_ibex",
-      "name": "Ibex",
+      "name": "Cliff Ibex",
       "zone_id": "stormpeak_range",
       "zone_name": "Stormpeak Range",
       "zone_k": 1600,
@@ -5496,7 +5496,7 @@
           "effect": "self_magic_resistance_+15%_for_6s_nonstacking"
         }
       ],
-      "loot_profile": "stormpeak_range_normal_loot",
+      "loot_profile": "stormpeak_range_ibex_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -5556,7 +5556,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "stormpeak_range_elite_loot",
+      "loot_profile": "stormpeak_range_tempest_titan_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -5616,7 +5616,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "stormpeak_range_elite_loot",
+      "loot_profile": "stormpeak_range_froststorm_oracle_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -5676,7 +5676,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "stormpeak_range_elite_loot",
+      "loot_profile": "stormpeak_range_skyfang_alpha_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -5736,7 +5736,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "stormpeak_range_elite_loot",
+      "loot_profile": "stormpeak_range_thunderclad_champion_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -5805,7 +5805,7 @@
           "effect": "authored_boss_enrage"
         }
       ],
-      "loot_profile": "stormpeak_range_boss_loot",
+      "loot_profile": "stormpeak_range_the_storm_crown_loot",
       "balance_version": "combat_damage_calibration_v2",
       "boss_pressure": {
         "woundPerHitPct": 25.68,
@@ -5890,7 +5890,7 @@
           "effect": "authored_boss_enrage"
         }
       ],
-      "loot_profile": "stormpeak_range_boss_loot",
+      "loot_profile": "stormpeak_range_the_white_death_loot",
       "balance_version": "combat_damage_calibration_v2",
       "boss_pressure": {
         "woundPerHitPct": 55,
@@ -5902,7 +5902,7 @@
     },
     {
       "monster_id": "obsidian_foundry_normal_01_hound",
-      "name": "Hound",
+      "name": "Furnace Hound",
       "zone_id": "obsidian_foundry",
       "zone_name": "Obsidian Foundry",
       "zone_k": 2100,
@@ -5938,12 +5938,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "obsidian_foundry_normal_loot",
+      "loot_profile": "obsidian_foundry_hound_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "obsidian_foundry_normal_02_drone",
-      "name": "Drone",
+      "name": "Bellows Drone",
       "zone_id": "obsidian_foundry",
       "zone_name": "Obsidian Foundry",
       "zone_k": 2100,
@@ -5988,12 +5988,12 @@
           "effect": "self_evasion_+10%_for_5s_total_cap_65%"
         }
       ],
-      "loot_profile": "obsidian_foundry_normal_loot",
+      "loot_profile": "obsidian_foundry_drone_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "obsidian_foundry_normal_03_wisp",
-      "name": "Wisp",
+      "name": "Ember Wisp",
       "zone_id": "obsidian_foundry",
       "zone_name": "Obsidian Foundry",
       "zone_k": 2100,
@@ -6038,12 +6038,12 @@
           "effect": "self_magic_resistance_+15%_for_6s_nonstacking"
         }
       ],
-      "loot_profile": "obsidian_foundry_normal_loot",
+      "loot_profile": "obsidian_foundry_wisp_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "obsidian_foundry_normal_04_skitterer",
-      "name": "Skitterer",
+      "name": "Slag Skitterer",
       "zone_id": "obsidian_foundry",
       "zone_name": "Obsidian Foundry",
       "zone_k": 2100,
@@ -6088,12 +6088,12 @@
           "effect": "self_evasion_+10%_for_5s_total_cap_65%"
         }
       ],
-      "loot_profile": "obsidian_foundry_normal_loot",
+      "loot_profile": "obsidian_foundry_skitterer_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "obsidian_foundry_normal_05_serpent",
-      "name": "Serpent",
+      "name": "Magma Serpent",
       "zone_id": "obsidian_foundry",
       "zone_name": "Obsidian Foundry",
       "zone_k": 2100,
@@ -6138,12 +6138,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "obsidian_foundry_normal_loot",
+      "loot_profile": "obsidian_foundry_serpent_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "obsidian_foundry_normal_06_brute",
-      "name": "Brute",
+      "name": "Anvil Brute",
       "zone_id": "obsidian_foundry",
       "zone_name": "Obsidian Foundry",
       "zone_k": 2100,
@@ -6188,12 +6188,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "obsidian_foundry_normal_loot",
+      "loot_profile": "obsidian_foundry_brute_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "obsidian_foundry_normal_07_guardian",
-      "name": "Guardian",
+      "name": "Foundry Guardian",
       "zone_id": "obsidian_foundry",
       "zone_name": "Obsidian Foundry",
       "zone_k": 2100,
@@ -6238,12 +6238,12 @@
           "effect": "shield_6%_max_hp_8s_replaces_not_stacks"
         }
       ],
-      "loot_profile": "obsidian_foundry_normal_loot",
+      "loot_profile": "obsidian_foundry_guardian_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "obsidian_foundry_normal_08_rifleman",
-      "name": "Rifleman",
+      "name": "Soot Rifleman",
       "zone_id": "obsidian_foundry",
       "zone_name": "Obsidian Foundry",
       "zone_k": 2100,
@@ -6288,12 +6288,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "obsidian_foundry_normal_loot",
+      "loot_profile": "obsidian_foundry_rifleman_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "obsidian_foundry_normal_09_husk",
-      "name": "Husk",
+      "name": "Cinder Husk",
       "zone_id": "obsidian_foundry",
       "zone_name": "Obsidian Foundry",
       "zone_k": 2100,
@@ -6338,12 +6338,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "obsidian_foundry_normal_loot",
+      "loot_profile": "obsidian_foundry_husk_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "obsidian_foundry_normal_10_spark",
-      "name": "Spark",
+      "name": "Forge Spark",
       "zone_id": "obsidian_foundry",
       "zone_name": "Obsidian Foundry",
       "zone_k": 2100,
@@ -6388,12 +6388,12 @@
           "effect": "self_evasion_+10%_for_5s_total_cap_65%"
         }
       ],
-      "loot_profile": "obsidian_foundry_normal_loot",
+      "loot_profile": "obsidian_foundry_spark_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "obsidian_foundry_normal_11_beetle",
-      "name": "Beetle",
+      "name": "Obsidian Beetle",
       "zone_id": "obsidian_foundry",
       "zone_name": "Obsidian Foundry",
       "zone_k": 2100,
@@ -6429,12 +6429,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "obsidian_foundry_normal_loot",
+      "loot_profile": "obsidian_foundry_beetle_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "obsidian_foundry_normal_12_shade",
-      "name": "Shade",
+      "name": "Smoke Shade",
       "zone_id": "obsidian_foundry",
       "zone_name": "Obsidian Foundry",
       "zone_k": 2100,
@@ -6479,7 +6479,7 @@
           "effect": "self_magic_resistance_+15%_for_6s_nonstacking"
         }
       ],
-      "loot_profile": "obsidian_foundry_normal_loot",
+      "loot_profile": "obsidian_foundry_shade_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -6539,7 +6539,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "obsidian_foundry_elite_loot",
+      "loot_profile": "obsidian_foundry_obsidian_juggernaut_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -6599,7 +6599,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "obsidian_foundry_elite_loot",
+      "loot_profile": "obsidian_foundry_crucible_seer_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -6659,7 +6659,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "obsidian_foundry_elite_loot",
+      "loot_profile": "obsidian_foundry_sootstep_executioner_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -6719,7 +6719,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "obsidian_foundry_elite_loot",
+      "loot_profile": "obsidian_foundry_forgeheart_marshal_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -6788,7 +6788,7 @@
           "effect": "authored_boss_enrage"
         }
       ],
-      "loot_profile": "obsidian_foundry_boss_loot",
+      "loot_profile": "obsidian_foundry_the_world_anvil_loot",
       "balance_version": "combat_damage_calibration_v2",
       "boss_pressure": {
         "woundPerHitPct": 36.54,
@@ -6873,7 +6873,7 @@
           "effect": "authored_boss_enrage"
         }
       ],
-      "loot_profile": "obsidian_foundry_boss_loot",
+      "loot_profile": "obsidian_foundry_the_cinder_emperor_loot",
       "balance_version": "combat_damage_calibration_v2",
       "boss_pressure": {
         "woundPerHitPct": 30.37,
@@ -6885,7 +6885,7 @@
     },
     {
       "monster_id": "moonveil_necropolis_normal_01_revenant",
-      "name": "Revenant",
+      "name": "Gravebound Revenant",
       "zone_id": "moonveil_necropolis",
       "zone_name": "Moonveil Necropolis",
       "zone_k": 2700,
@@ -6921,12 +6921,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "moonveil_necropolis_normal_loot",
+      "loot_profile": "moonveil_necropolis_revenant_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "moonveil_necropolis_normal_02_moonbat",
-      "name": "Moonbat",
+      "name": "Silver Moonbat",
       "zone_id": "moonveil_necropolis",
       "zone_name": "Moonveil Necropolis",
       "zone_k": 2700,
@@ -6971,12 +6971,12 @@
           "effect": "self_evasion_+10%_for_5s_total_cap_65%"
         }
       ],
-      "loot_profile": "moonveil_necropolis_normal_loot",
+      "loot_profile": "moonveil_necropolis_moonbat_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "moonveil_necropolis_normal_03_specter",
-      "name": "Specter",
+      "name": "Wailing Specter",
       "zone_id": "moonveil_necropolis",
       "zone_name": "Moonveil Necropolis",
       "zone_k": 2700,
@@ -7021,12 +7021,12 @@
           "effect": "self_magic_resistance_+15%_for_6s_nonstacking"
         }
       ],
-      "loot_profile": "moonveil_necropolis_normal_loot",
+      "loot_profile": "moonveil_necropolis_specter_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "moonveil_necropolis_normal_04_skulker",
-      "name": "Skulker",
+      "name": "Crypt Skulker",
       "zone_id": "moonveil_necropolis",
       "zone_name": "Moonveil Necropolis",
       "zone_k": 2700,
@@ -7071,12 +7071,12 @@
           "effect": "self_evasion_+10%_for_5s_total_cap_65%"
         }
       ],
-      "loot_profile": "moonveil_necropolis_normal_loot",
+      "loot_profile": "moonveil_necropolis_skulker_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "moonveil_necropolis_normal_05_soulflame",
-      "name": "Soulflame",
+      "name": "Pale Soulflame",
       "zone_id": "moonveil_necropolis",
       "zone_name": "Moonveil Necropolis",
       "zone_k": 2700,
@@ -7121,12 +7121,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "moonveil_necropolis_normal_loot",
+      "loot_profile": "moonveil_necropolis_soulflame_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "moonveil_necropolis_normal_06_tombbreaker",
-      "name": "Tombbreaker",
+      "name": "Bone Tombbreaker",
       "zone_id": "moonveil_necropolis",
       "zone_name": "Moonveil Necropolis",
       "zone_k": 2700,
@@ -7171,12 +7171,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "moonveil_necropolis_normal_loot",
+      "loot_profile": "moonveil_necropolis_tombbreaker_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "moonveil_necropolis_normal_07_mimic",
-      "name": "Mimic",
+      "name": "Coffin Mimic",
       "zone_id": "moonveil_necropolis",
       "zone_name": "Moonveil Necropolis",
       "zone_k": 2700,
@@ -7221,12 +7221,12 @@
           "effect": "shield_6%_max_hp_8s_replaces_not_stacks"
         }
       ],
-      "loot_profile": "moonveil_necropolis_normal_loot",
+      "loot_profile": "moonveil_necropolis_mimic_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "moonveil_necropolis_normal_08_archer",
-      "name": "Archer",
+      "name": "Skeletal Archer",
       "zone_id": "moonveil_necropolis",
       "zone_name": "Moonveil Necropolis",
       "zone_k": 2700,
@@ -7271,12 +7271,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "moonveil_necropolis_normal_loot",
+      "loot_profile": "moonveil_necropolis_archer_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "moonveil_necropolis_normal_09_shade",
-      "name": "Shade",
+      "name": "Grave Shade",
       "zone_id": "moonveil_necropolis",
       "zone_name": "Moonveil Necropolis",
       "zone_k": 2700,
@@ -7321,12 +7321,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "moonveil_necropolis_normal_loot",
+      "loot_profile": "moonveil_necropolis_shade_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "moonveil_necropolis_normal_10_wisp",
-      "name": "Wisp",
+      "name": "Moonlit Wisp",
       "zone_id": "moonveil_necropolis",
       "zone_name": "Moonveil Necropolis",
       "zone_k": 2700,
@@ -7371,12 +7371,12 @@
           "effect": "self_evasion_+10%_for_5s_total_cap_65%"
         }
       ],
-      "loot_profile": "moonveil_necropolis_normal_loot",
+      "loot_profile": "moonveil_necropolis_wisp_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "moonveil_necropolis_normal_11_scarab",
-      "name": "Scarab",
+      "name": "Tomb Scarab",
       "zone_id": "moonveil_necropolis",
       "zone_name": "Moonveil Necropolis",
       "zone_k": 2700,
@@ -7412,12 +7412,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "moonveil_necropolis_normal_loot",
+      "loot_profile": "moonveil_necropolis_scarab_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "moonveil_necropolis_normal_12_priest",
-      "name": "Priest",
+      "name": "Ossuary Priest",
       "zone_id": "moonveil_necropolis",
       "zone_name": "Moonveil Necropolis",
       "zone_k": 2700,
@@ -7462,7 +7462,7 @@
           "effect": "self_magic_resistance_+15%_for_6s_nonstacking"
         }
       ],
-      "loot_profile": "moonveil_necropolis_normal_loot",
+      "loot_profile": "moonveil_necropolis_priest_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -7522,7 +7522,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "moonveil_necropolis_elite_loot",
+      "loot_profile": "moonveil_necropolis_mausoleum_guardian_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -7582,7 +7582,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "moonveil_necropolis_elite_loot",
+      "loot_profile": "moonveil_necropolis_moonveil_necromancer_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -7642,7 +7642,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "moonveil_necropolis_elite_loot",
+      "loot_profile": "moonveil_necropolis_gravewind_assassin_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -7702,7 +7702,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "moonveil_necropolis_elite_loot",
+      "loot_profile": "moonveil_necropolis_crypt_lord_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -7771,7 +7771,7 @@
           "effect": "authored_boss_enrage"
         }
       ],
-      "loot_profile": "moonveil_necropolis_boss_loot",
+      "loot_profile": "moonveil_necropolis_the_pale_regent_loot",
       "balance_version": "combat_damage_calibration_v2",
       "boss_pressure": {
         "woundPerHitPct": 39.84,
@@ -7856,7 +7856,7 @@
           "effect": "authored_boss_enrage"
         }
       ],
-      "loot_profile": "moonveil_necropolis_boss_loot",
+      "loot_profile": "moonveil_necropolis_the_moon_eater_loot",
       "balance_version": "combat_damage_calibration_v2",
       "boss_pressure": {
         "woundPerHitPct": 26.67,
@@ -7868,7 +7868,7 @@
     },
     {
       "monster_id": "verdant_expanse_normal_01_gorilla",
-      "name": "Gorilla",
+      "name": "Canopy Gorilla",
       "zone_id": "verdant_expanse",
       "zone_name": "Verdant Expanse",
       "zone_k": 3500,
@@ -7904,12 +7904,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "verdant_expanse_normal_loot",
+      "loot_profile": "verdant_expanse_gorilla_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "verdant_expanse_normal_02_mantis",
-      "name": "Mantis",
+      "name": "Jade Mantis",
       "zone_id": "verdant_expanse",
       "zone_name": "Verdant Expanse",
       "zone_k": 3500,
@@ -7954,12 +7954,12 @@
           "effect": "self_evasion_+10%_for_5s_total_cap_65%"
         }
       ],
-      "loot_profile": "verdant_expanse_normal_loot",
+      "loot_profile": "verdant_expanse_mantis_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "verdant_expanse_normal_03_oracle",
-      "name": "Oracle",
+      "name": "Bloom Oracle",
       "zone_id": "verdant_expanse",
       "zone_name": "Verdant Expanse",
       "zone_k": 3500,
@@ -8004,12 +8004,12 @@
           "effect": "self_magic_resistance_+15%_for_6s_nonstacking"
         }
       ],
-      "loot_profile": "verdant_expanse_normal_loot",
+      "loot_profile": "verdant_expanse_oracle_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "verdant_expanse_normal_04_thorncat",
-      "name": "Thorncat",
+      "name": "Striped Thorncat",
       "zone_id": "verdant_expanse",
       "zone_name": "Verdant Expanse",
       "zone_k": 3500,
@@ -8054,12 +8054,12 @@
           "effect": "self_evasion_+10%_for_5s_total_cap_65%"
         }
       ],
-      "loot_profile": "verdant_expanse_normal_loot",
+      "loot_profile": "verdant_expanse_thorncat_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "verdant_expanse_normal_05_sunspore",
-      "name": "Sunspore",
+      "name": "Drifting Sunspore",
       "zone_id": "verdant_expanse",
       "zone_name": "Verdant Expanse",
       "zone_k": 3500,
@@ -8104,12 +8104,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "verdant_expanse_normal_loot",
+      "loot_profile": "verdant_expanse_sunspore_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "verdant_expanse_normal_06_brute",
-      "name": "Brute",
+      "name": "Jungle Brute",
       "zone_id": "verdant_expanse",
       "zone_name": "Verdant Expanse",
       "zone_k": 3500,
@@ -8154,12 +8154,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "verdant_expanse_normal_loot",
+      "loot_profile": "verdant_expanse_brute_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "verdant_expanse_normal_07_guardian",
-      "name": "Guardian",
+      "name": "Bark Guardian",
       "zone_id": "verdant_expanse",
       "zone_name": "Verdant Expanse",
       "zone_k": 3500,
@@ -8204,12 +8204,12 @@
           "effect": "shield_6%_max_hp_8s_replaces_not_stacks"
         }
       ],
-      "loot_profile": "verdant_expanse_normal_loot",
+      "loot_profile": "verdant_expanse_guardian_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "verdant_expanse_normal_08_stalker",
-      "name": "Stalker",
+      "name": "Vine Stalker",
       "zone_id": "verdant_expanse",
       "zone_name": "Verdant Expanse",
       "zone_k": 3500,
@@ -8254,12 +8254,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "verdant_expanse_normal_loot",
+      "loot_profile": "verdant_expanse_stalker_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "verdant_expanse_normal_09_husk",
-      "name": "Husk",
+      "name": "Overgrown Husk",
       "zone_id": "verdant_expanse",
       "zone_name": "Verdant Expanse",
       "zone_k": 3500,
@@ -8304,12 +8304,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "verdant_expanse_normal_loot",
+      "loot_profile": "verdant_expanse_husk_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "verdant_expanse_normal_10_sprite",
-      "name": "Sprite",
+      "name": "Pollen Sprite",
       "zone_id": "verdant_expanse",
       "zone_name": "Verdant Expanse",
       "zone_k": 3500,
@@ -8354,12 +8354,12 @@
           "effect": "self_evasion_+10%_for_5s_total_cap_65%"
         }
       ],
-      "loot_profile": "verdant_expanse_normal_loot",
+      "loot_profile": "verdant_expanse_sprite_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "verdant_expanse_normal_11_beetle",
-      "name": "Beetle",
+      "name": "Emerald Beetle",
       "zone_id": "verdant_expanse",
       "zone_name": "Verdant Expanse",
       "zone_k": 3500,
@@ -8395,12 +8395,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "verdant_expanse_normal_loot",
+      "loot_profile": "verdant_expanse_beetle_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "verdant_expanse_normal_12_slime",
-      "name": "Slime",
+      "name": "Moss Slime",
       "zone_id": "verdant_expanse",
       "zone_name": "Verdant Expanse",
       "zone_k": 3500,
@@ -8445,7 +8445,7 @@
           "effect": "self_magic_resistance_+15%_for_6s_nonstacking"
         }
       ],
-      "loot_profile": "verdant_expanse_normal_loot",
+      "loot_profile": "verdant_expanse_slime_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -8505,7 +8505,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "verdant_expanse_elite_loot",
+      "loot_profile": "verdant_expanse_elder_ironbark_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -8565,7 +8565,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "verdant_expanse_elite_loot",
+      "loot_profile": "verdant_expanse_venom_bloom_seer_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -8625,7 +8625,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "verdant_expanse_elite_loot",
+      "loot_profile": "verdant_expanse_razorvine_panther_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -8685,7 +8685,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "verdant_expanse_elite_loot",
+      "loot_profile": "verdant_expanse_primal_warchief_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -8754,7 +8754,7 @@
           "effect": "authored_boss_enrage"
         }
       ],
-      "loot_profile": "verdant_expanse_boss_loot",
+      "loot_profile": "verdant_expanse_the_root_king_loot",
       "balance_version": "combat_damage_calibration_v2",
       "boss_pressure": {
         "woundPerHitPct": 28.89,
@@ -8839,7 +8839,7 @@
           "effect": "authored_boss_enrage"
         }
       ],
-      "loot_profile": "verdant_expanse_boss_loot",
+      "loot_profile": "verdant_expanse_the_verdant_maw_loot",
       "balance_version": "combat_damage_calibration_v2",
       "boss_pressure": {
         "woundPerHitPct": 54.38,
@@ -8851,7 +8851,7 @@
     },
     {
       "monster_id": "crystal_rift_normal_01_golem",
-      "name": "Golem",
+      "name": "Quartz Golem",
       "zone_id": "crystal_rift",
       "zone_name": "Crystal Rift",
       "zone_k": 4500,
@@ -8887,12 +8887,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "crystal_rift_normal_loot",
+      "loot_profile": "crystal_rift_golem_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "crystal_rift_normal_02_shardwing",
-      "name": "Shardwing",
+      "name": "Prism Shardwing",
       "zone_id": "crystal_rift",
       "zone_name": "Crystal Rift",
       "zone_k": 4500,
@@ -8937,12 +8937,12 @@
           "effect": "self_evasion_+10%_for_5s_total_cap_65%"
         }
       ],
-      "loot_profile": "crystal_rift_normal_loot",
+      "loot_profile": "crystal_rift_shardwing_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "crystal_rift_normal_03_wisp",
-      "name": "Wisp",
+      "name": "Refracted Wisp",
       "zone_id": "crystal_rift",
       "zone_name": "Crystal Rift",
       "zone_k": 4500,
@@ -8987,12 +8987,12 @@
           "effect": "self_magic_resistance_+15%_for_6s_nonstacking"
         }
       ],
-      "loot_profile": "crystal_rift_normal_loot",
+      "loot_profile": "crystal_rift_wisp_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "crystal_rift_normal_04_stalker",
-      "name": "Stalker",
+      "name": "Glint Stalker",
       "zone_id": "crystal_rift",
       "zone_name": "Crystal Rift",
       "zone_k": 4500,
@@ -9037,12 +9037,12 @@
           "effect": "self_evasion_+10%_for_5s_total_cap_65%"
         }
       ],
-      "loot_profile": "crystal_rift_normal_loot",
+      "loot_profile": "crystal_rift_stalker_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "crystal_rift_normal_05_crystal",
-      "name": "Crystal",
+      "name": "Singing Crystal",
       "zone_id": "crystal_rift",
       "zone_name": "Crystal Rift",
       "zone_k": 4500,
@@ -9087,12 +9087,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "crystal_rift_normal_loot",
+      "loot_profile": "crystal_rift_crystal_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "crystal_rift_normal_06_brute",
-      "name": "Brute",
+      "name": "Geode Brute",
       "zone_id": "crystal_rift",
       "zone_name": "Crystal Rift",
       "zone_k": 4500,
@@ -9137,12 +9137,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "crystal_rift_normal_loot",
+      "loot_profile": "crystal_rift_brute_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "crystal_rift_normal_07_guardian",
-      "name": "Guardian",
+      "name": "Facet Guardian",
       "zone_id": "crystal_rift",
       "zone_name": "Crystal Rift",
       "zone_k": 4500,
@@ -9187,12 +9187,12 @@
           "effect": "shield_6%_max_hp_8s_replaces_not_stacks"
         }
       ],
-      "loot_profile": "crystal_rift_normal_loot",
+      "loot_profile": "crystal_rift_guardian_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "crystal_rift_normal_08_marksman",
-      "name": "Marksman",
+      "name": "Shard Marksman",
       "zone_id": "crystal_rift",
       "zone_name": "Crystal Rift",
       "zone_k": 4500,
@@ -9237,12 +9237,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "crystal_rift_normal_loot",
+      "loot_profile": "crystal_rift_marksman_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "crystal_rift_normal_09_husk",
-      "name": "Husk",
+      "name": "Crystallized Husk",
       "zone_id": "crystal_rift",
       "zone_name": "Crystal Rift",
       "zone_k": 4500,
@@ -9287,12 +9287,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "crystal_rift_normal_loot",
+      "loot_profile": "crystal_rift_husk_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "crystal_rift_normal_10_sprite",
-      "name": "Sprite",
+      "name": "Glimmer Sprite",
       "zone_id": "crystal_rift",
       "zone_name": "Crystal Rift",
       "zone_k": 4500,
@@ -9337,12 +9337,12 @@
           "effect": "self_evasion_+10%_for_5s_total_cap_65%"
         }
       ],
-      "loot_profile": "crystal_rift_normal_loot",
+      "loot_profile": "crystal_rift_sprite_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "crystal_rift_normal_11_scarab",
-      "name": "Scarab",
+      "name": "Crystal Scarab",
       "zone_id": "crystal_rift",
       "zone_name": "Crystal Rift",
       "zone_k": 4500,
@@ -9378,12 +9378,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "crystal_rift_normal_loot",
+      "loot_profile": "crystal_rift_scarab_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "crystal_rift_normal_12_ooze",
-      "name": "Ooze",
+      "name": "Rift Ooze",
       "zone_id": "crystal_rift",
       "zone_name": "Crystal Rift",
       "zone_k": 4500,
@@ -9428,7 +9428,7 @@
           "effect": "self_magic_resistance_+15%_for_6s_nonstacking"
         }
       ],
-      "loot_profile": "crystal_rift_normal_loot",
+      "loot_profile": "crystal_rift_ooze_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -9488,7 +9488,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "crystal_rift_elite_loot",
+      "loot_profile": "crystal_rift_prismatic_bulwark_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -9548,7 +9548,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "crystal_rift_elite_loot",
+      "loot_profile": "crystal_rift_choir_of_shards_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -9608,7 +9608,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "crystal_rift_elite_loot",
+      "loot_profile": "crystal_rift_riftclaw_prowler_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -9668,7 +9668,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "crystal_rift_elite_loot",
+      "loot_profile": "crystal_rift_crystal_warden_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -9737,7 +9737,7 @@
           "effect": "authored_boss_enrage"
         }
       ],
-      "loot_profile": "crystal_rift_boss_loot",
+      "loot_profile": "crystal_rift_the_crystal_king_loot",
       "balance_version": "combat_damage_calibration_v2",
       "boss_pressure": {
         "woundPerHitPct": 30.62,
@@ -9822,7 +9822,7 @@
           "effect": "authored_boss_enrage"
         }
       ],
-      "loot_profile": "crystal_rift_boss_loot",
+      "loot_profile": "crystal_rift_the_rift_sovereign_loot",
       "balance_version": "combat_damage_calibration_v2",
       "boss_pressure": {
         "woundPerHitPct": 31.85,
@@ -9834,7 +9834,7 @@
     },
     {
       "monster_id": "voidborne_citadel_normal_01_sentinel",
-      "name": "Sentinel",
+      "name": "Void Sentinel",
       "zone_id": "voidborne_citadel",
       "zone_name": "Voidborne Citadel",
       "zone_k": 5800,
@@ -9870,12 +9870,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "voidborne_citadel_normal_loot",
+      "loot_profile": "voidborne_citadel_sentinel_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "voidborne_citadel_normal_02_imp",
-      "name": "Imp",
+      "name": "Nether Imp",
       "zone_id": "voidborne_citadel",
       "zone_name": "Voidborne Citadel",
       "zone_k": 5800,
@@ -9920,12 +9920,12 @@
           "effect": "self_evasion_+10%_for_5s_total_cap_65%"
         }
       ],
-      "loot_profile": "voidborne_citadel_normal_loot",
+      "loot_profile": "voidborne_citadel_imp_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "voidborne_citadel_normal_03_adept",
-      "name": "Adept",
+      "name": "Shadow Adept",
       "zone_id": "voidborne_citadel",
       "zone_name": "Voidborne Citadel",
       "zone_k": 5800,
@@ -9970,12 +9970,12 @@
           "effect": "self_magic_resistance_+15%_for_6s_nonstacking"
         }
       ],
-      "loot_profile": "voidborne_citadel_normal_loot",
+      "loot_profile": "voidborne_citadel_adept_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "voidborne_citadel_normal_04_hound",
-      "name": "Hound",
+      "name": "Citadel Hound",
       "zone_id": "voidborne_citadel",
       "zone_name": "Voidborne Citadel",
       "zone_k": 5800,
@@ -10020,12 +10020,12 @@
           "effect": "self_evasion_+10%_for_5s_total_cap_65%"
         }
       ],
-      "loot_profile": "voidborne_citadel_normal_loot",
+      "loot_profile": "voidborne_citadel_hound_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "voidborne_citadel_normal_05_spark",
-      "name": "Spark",
+      "name": "Null Spark",
       "zone_id": "voidborne_citadel",
       "zone_name": "Voidborne Citadel",
       "zone_k": 5800,
@@ -10070,12 +10070,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "voidborne_citadel_normal_loot",
+      "loot_profile": "voidborne_citadel_spark_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "voidborne_citadel_normal_06_brute",
-      "name": "Brute",
+      "name": "Warped Brute",
       "zone_id": "voidborne_citadel",
       "zone_name": "Voidborne Citadel",
       "zone_k": 5800,
@@ -10120,12 +10120,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "voidborne_citadel_normal_loot",
+      "loot_profile": "voidborne_citadel_brute_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "voidborne_citadel_normal_07_guardian",
-      "name": "Guardian",
+      "name": "Gate Guardian",
       "zone_id": "voidborne_citadel",
       "zone_name": "Voidborne Citadel",
       "zone_k": 5800,
@@ -10170,12 +10170,12 @@
           "effect": "shield_6%_max_hp_8s_replaces_not_stacks"
         }
       ],
-      "loot_profile": "voidborne_citadel_normal_loot",
+      "loot_profile": "voidborne_citadel_guardian_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "voidborne_citadel_normal_08_cultist",
-      "name": "Cultist",
+      "name": "Void Cultist",
       "zone_id": "voidborne_citadel",
       "zone_name": "Voidborne Citadel",
       "zone_k": 5800,
@@ -10220,12 +10220,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "voidborne_citadel_normal_loot",
+      "loot_profile": "voidborne_citadel_cultist_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "voidborne_citadel_normal_09_legionnaire",
-      "name": "Legionnaire",
+      "name": "Fallen Legionnaire",
       "zone_id": "voidborne_citadel",
       "zone_name": "Voidborne Citadel",
       "zone_k": 5800,
@@ -10270,12 +10270,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "voidborne_citadel_normal_loot",
+      "loot_profile": "voidborne_citadel_legionnaire_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "voidborne_citadel_normal_10_wisp",
-      "name": "Wisp",
+      "name": "Umbral Wisp",
       "zone_id": "voidborne_citadel",
       "zone_name": "Voidborne Citadel",
       "zone_k": 5800,
@@ -10320,12 +10320,12 @@
           "effect": "self_evasion_+10%_for_5s_total_cap_65%"
         }
       ],
-      "loot_profile": "voidborne_citadel_normal_loot",
+      "loot_profile": "voidborne_citadel_wisp_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "voidborne_citadel_normal_11_scarab",
-      "name": "Scarab",
+      "name": "Abyss Scarab",
       "zone_id": "voidborne_citadel",
       "zone_name": "Voidborne Citadel",
       "zone_k": 5800,
@@ -10361,12 +10361,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "voidborne_citadel_normal_loot",
+      "loot_profile": "voidborne_citadel_scarab_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "voidborne_citadel_normal_12_slime",
-      "name": "Slime",
+      "name": "Void Slime",
       "zone_id": "voidborne_citadel",
       "zone_name": "Voidborne Citadel",
       "zone_k": 5800,
@@ -10411,7 +10411,7 @@
           "effect": "self_magic_resistance_+15%_for_6s_nonstacking"
         }
       ],
-      "loot_profile": "voidborne_citadel_normal_loot",
+      "loot_profile": "voidborne_citadel_slime_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -10471,7 +10471,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "voidborne_citadel_elite_loot",
+      "loot_profile": "voidborne_citadel_citadel_bulwark_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -10531,7 +10531,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "voidborne_citadel_elite_loot",
+      "loot_profile": "voidborne_citadel_void_cantor_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -10591,7 +10591,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "voidborne_citadel_elite_loot",
+      "loot_profile": "voidborne_citadel_night_riftstalker_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -10651,7 +10651,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "voidborne_citadel_elite_loot",
+      "loot_profile": "voidborne_citadel_dread_marshal_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -10720,7 +10720,7 @@
           "effect": "authored_boss_enrage"
         }
       ],
-      "loot_profile": "voidborne_citadel_boss_loot",
+      "loot_profile": "voidborne_citadel_the_null_commander_loot",
       "balance_version": "combat_damage_calibration_v2",
       "boss_pressure": {
         "woundPerHitPct": 31.85,
@@ -10805,7 +10805,7 @@
           "effect": "authored_boss_enrage"
         }
       ],
-      "loot_profile": "voidborne_citadel_boss_loot",
+      "loot_profile": "voidborne_citadel_the_void_herald_loot",
       "balance_version": "combat_damage_calibration_v2",
       "boss_pressure": {
         "woundPerHitPct": 31.85,
@@ -10817,7 +10817,7 @@
     },
     {
       "monster_id": "astral_wastes_normal_01_carapace",
-      "name": "Carapace",
+      "name": "Star Carapace",
       "zone_id": "astral_wastes",
       "zone_name": "Astral Wastes",
       "zone_k": 7500,
@@ -10853,12 +10853,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "astral_wastes_normal_loot",
+      "loot_profile": "astral_wastes_carapace_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "astral_wastes_normal_02_wisp",
-      "name": "Wisp",
+      "name": "Astral Wisp",
       "zone_id": "astral_wastes",
       "zone_name": "Astral Wastes",
       "zone_k": 7500,
@@ -10903,12 +10903,12 @@
           "effect": "self_evasion_+10%_for_5s_total_cap_65%"
         }
       ],
-      "loot_profile": "astral_wastes_normal_loot",
+      "loot_profile": "astral_wastes_wisp_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "astral_wastes_normal_03_acolyte",
-      "name": "Acolyte",
+      "name": "Starfall Acolyte",
       "zone_id": "astral_wastes",
       "zone_name": "Astral Wastes",
       "zone_k": 7500,
@@ -10953,12 +10953,12 @@
           "effect": "self_magic_resistance_+15%_for_6s_nonstacking"
         }
       ],
-      "loot_profile": "astral_wastes_normal_loot",
+      "loot_profile": "astral_wastes_acolyte_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "astral_wastes_normal_04_riftstalker",
-      "name": "Riftstalker",
+      "name": "Dune Riftstalker",
       "zone_id": "astral_wastes",
       "zone_name": "Astral Wastes",
       "zone_k": 7500,
@@ -11003,12 +11003,12 @@
           "effect": "self_evasion_+10%_for_5s_total_cap_65%"
         }
       ],
-      "loot_profile": "astral_wastes_normal_loot",
+      "loot_profile": "astral_wastes_riftstalker_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "astral_wastes_normal_05_drake",
-      "name": "Drake",
+      "name": "Comet Drake",
       "zone_id": "astral_wastes",
       "zone_name": "Astral Wastes",
       "zone_k": 7500,
@@ -11053,12 +11053,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "astral_wastes_normal_loot",
+      "loot_profile": "astral_wastes_drake_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "astral_wastes_normal_06_brute",
-      "name": "Brute",
+      "name": "Hollowstar Brute",
       "zone_id": "astral_wastes",
       "zone_name": "Astral Wastes",
       "zone_k": 7500,
@@ -11103,12 +11103,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "astral_wastes_normal_loot",
+      "loot_profile": "astral_wastes_brute_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "astral_wastes_normal_07_sentinel",
-      "name": "Sentinel",
+      "name": "Orbit Sentinel",
       "zone_id": "astral_wastes",
       "zone_name": "Astral Wastes",
       "zone_k": 7500,
@@ -11153,12 +11153,12 @@
           "effect": "shield_6%_max_hp_8s_replaces_not_stacks"
         }
       ],
-      "loot_profile": "astral_wastes_normal_loot",
+      "loot_profile": "astral_wastes_sentinel_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "astral_wastes_normal_08_ranger",
-      "name": "Ranger",
+      "name": "Wasteland Ranger",
       "zone_id": "astral_wastes",
       "zone_name": "Astral Wastes",
       "zone_k": 7500,
@@ -11203,12 +11203,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "astral_wastes_normal_loot",
+      "loot_profile": "astral_wastes_ranger_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "astral_wastes_normal_09_constellation",
-      "name": "Constellation",
+      "name": "Fallen Constellation",
       "zone_id": "astral_wastes",
       "zone_name": "Astral Wastes",
       "zone_k": 7500,
@@ -11253,12 +11253,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "astral_wastes_normal_loot",
+      "loot_profile": "astral_wastes_constellation_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "astral_wastes_normal_10_sprite",
-      "name": "Sprite",
+      "name": "Stardust Sprite",
       "zone_id": "astral_wastes",
       "zone_name": "Astral Wastes",
       "zone_k": 7500,
@@ -11303,12 +11303,12 @@
           "effect": "self_evasion_+10%_for_5s_total_cap_65%"
         }
       ],
-      "loot_profile": "astral_wastes_normal_loot",
+      "loot_profile": "astral_wastes_sprite_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "astral_wastes_normal_11_scarab",
-      "name": "Scarab",
+      "name": "Meteor Scarab",
       "zone_id": "astral_wastes",
       "zone_name": "Astral Wastes",
       "zone_k": 7500,
@@ -11344,12 +11344,12 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "astral_wastes_normal_loot",
+      "loot_profile": "astral_wastes_scarab_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
       "monster_id": "astral_wastes_normal_12_ooze",
-      "name": "Ooze",
+      "name": "Nebula Ooze",
       "zone_id": "astral_wastes",
       "zone_name": "Astral Wastes",
       "zone_k": 7500,
@@ -11394,7 +11394,7 @@
           "effect": "self_magic_resistance_+15%_for_6s_nonstacking"
         }
       ],
-      "loot_profile": "astral_wastes_normal_loot",
+      "loot_profile": "astral_wastes_ooze_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -11454,7 +11454,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "astral_wastes_elite_loot",
+      "loot_profile": "astral_wastes_eclipse_arbiter_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -11514,7 +11514,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "astral_wastes_elite_loot",
+      "loot_profile": "astral_wastes_astral_seer_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -11574,7 +11574,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "astral_wastes_elite_loot",
+      "loot_profile": "astral_wastes_phaseclaw_alpha_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -11634,7 +11634,7 @@
           "effect": "none"
         }
       ],
-      "loot_profile": "astral_wastes_elite_loot",
+      "loot_profile": "astral_wastes_starforged_executioner_loot",
       "balance_version": "combat_damage_calibration_v2"
     },
     {
@@ -11703,7 +11703,7 @@
           "effect": "authored_boss_enrage"
         }
       ],
-      "loot_profile": "astral_wastes_boss_loot",
+      "loot_profile": "astral_wastes_the_astral_devourer_loot",
       "balance_version": "combat_damage_calibration_v2",
       "boss_pressure": {
         "woundPerHitPct": 18.12,
@@ -11788,7 +11788,7 @@
           "effect": "authored_boss_enrage"
         }
       ],
-      "loot_profile": "astral_wastes_boss_loot",
+      "loot_profile": "astral_wastes_the_last_star_loot",
       "balance_version": "combat_damage_calibration_v2",
       "boss_pressure": {
         "woundPerHitPct": 30.37,

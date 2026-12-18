@@ -29,7 +29,7 @@ Generated economy tables are proposed and editable. Every individual skill has 9
 | Legacy proposed world bosses | 20 | [Legacy bosses](tables/bosses.md) |
 | Legacy daily boss spawns | 36 | [Legacy schedule](tables/boss_schedule.md) |
 | Final catalog monsters | 216 | [Encounter catalogue](encounters/README.md) |
-| Combat loot profiles | 51 | [Encounter catalogue](encounters/README.md#generated-combat-loot-and-active-first-region-scope) |
+| Combat loot profiles | 216 | [Encounter catalogue](encounters/README.md#generated-combat-loot-and-active-first-region-scope) |
 | Final World Bosses | 4 | [World Boss system](encounters/WORLD_BOSS_SYSTEM.md) |
 
 ## Per-skill milestones

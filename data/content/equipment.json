@@ -8186,7 +8186,7 @@
   {
     "id": "gear_ironroot_quarry_normal_01_01",
     "equipment_code": "EQ-T02-IQ-N01-01",
-    "name": "Tier 2 Legs Placeholder IQ Normal 1-1",
+    "name": "Molehide Breeches",
     "tier": 2,
     "line_rank": "normal",
     "slot": "legs",
@@ -8206,14 +8206,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "ironroot_quarry",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "ironroot_quarry_normal_01_mole"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_ironroot_quarry_normal_02_01",
     "equipment_code": "EQ-T02-IQ-N02-01",
-    "name": "Tier 2 Shield Placeholder IQ Normal 2-1",
+    "name": "Harrier Wing Buckler",
     "tier": 2,
     "line_rank": "normal",
     "slot": "shield",
@@ -8233,14 +8234,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "ironroot_quarry",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "ironroot_quarry_normal_02_harrier"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_ironroot_quarry_normal_03_01",
     "equipment_code": "EQ-T02-IQ-N03-01",
-    "name": "Tier 2 Gloves Placeholder IQ Normal 3-1",
+    "name": "Drillbit Gauntlets",
     "tier": 2,
     "line_rank": "normal",
     "slot": "gloves",
@@ -8260,14 +8262,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "ironroot_quarry",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "ironroot_quarry_normal_03_driller"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_ironroot_quarry_normal_04_01",
     "equipment_code": "EQ-T02-IQ-N04-01",
-    "name": "Tier 2 Helm Placeholder IQ Normal 4-1",
+    "name": "Gnawer Tooth Helm",
     "tier": 2,
     "line_rank": "normal",
     "slot": "helm",
@@ -8287,14 +8290,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "ironroot_quarry",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "ironroot_quarry_normal_04_gnawer"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_ironroot_quarry_elite_01_01",
     "equipment_code": "EQ-T02-IQ-E01-01",
-    "name": "Tier 2 Staff Placeholder IQ Elite 1-1",
+    "name": "Wardenflame Staff",
     "tier": 2,
     "line_rank": "elite",
     "slot": "staff",
@@ -8314,14 +8318,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "ironroot_quarry",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "ironroot_quarry_elite_01_forge_warden"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_ironroot_quarry_elite_01_02",
     "equipment_code": "EQ-T02-IQ-E01-02",
-    "name": "Tier 2 Chest Placeholder IQ Elite 1-2",
+    "name": "Forgewarden Cuirass",
     "tier": 2,
     "line_rank": "elite",
     "slot": "chest",
@@ -8341,14 +8346,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "ironroot_quarry",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "ironroot_quarry_elite_01_forge_warden"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_ironroot_quarry_elite_02_01",
     "equipment_code": "EQ-T02-IQ-E02-01",
-    "name": "Tier 2 Bow Placeholder IQ Elite 2-1",
+    "name": "Siren's Echo Bow",
     "tier": 2,
     "line_rank": "elite",
     "slot": "bow",
@@ -8368,14 +8374,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "ironroot_quarry",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "ironroot_quarry_elite_02_quarry_siren"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_ironroot_quarry_elite_02_02",
     "equipment_code": "EQ-T02-IQ-E02-02",
-    "name": "Tier 2 Boots Placeholder IQ Elite 2-2",
+    "name": "Quarrysong Boots",
     "tier": 2,
     "line_rank": "elite",
     "slot": "boots",
@@ -8395,14 +8402,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "ironroot_quarry",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "ironroot_quarry_elite_02_quarry_siren"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_ironroot_quarry_elite_03_01",
     "equipment_code": "EQ-T02-IQ-E03-01",
-    "name": "Tier 2 Sword Placeholder IQ Elite 3-1",
+    "name": "Foreman's Razor",
     "tier": 2,
     "line_rank": "elite",
     "slot": "sword",
@@ -8422,14 +8430,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "ironroot_quarry",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "ironroot_quarry_elite_03_razorwing_foreman"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_ironroot_quarry_elite_03_02",
     "equipment_code": "EQ-T02-IQ-E03-02",
-    "name": "Tier 2 Gloves Placeholder IQ Elite 3-2",
+    "name": "Razorwing Grips",
     "tier": 2,
     "line_rank": "elite",
     "slot": "gloves",
@@ -8449,14 +8458,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "ironroot_quarry",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "ironroot_quarry_elite_03_razorwing_foreman"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_ironroot_quarry_elite_04_01",
     "equipment_code": "EQ-T02-IQ-E04-01",
-    "name": "Tier 2 Dagger Placeholder IQ Elite 4-1",
+    "name": "Surveyor's Spike",
     "tier": 2,
     "line_rank": "elite",
     "slot": "dagger",
@@ -8476,14 +8486,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "ironroot_quarry",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "ironroot_quarry_elite_04_molten_surveyor"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_ironroot_quarry_elite_04_02",
     "equipment_code": "EQ-T02-IQ-E04-02",
-    "name": "Tier 2 Shield Placeholder IQ Elite 4-2",
+    "name": "Slagplate Shield",
     "tier": 2,
     "line_rank": "elite",
     "slot": "shield",
@@ -8503,14 +8514,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "ironroot_quarry",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "ironroot_quarry_elite_04_molten_surveyor"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_ironroot_quarry_boss_01_01",
     "equipment_code": "EQ-T02-IQ-B01-01",
-    "name": "Tier 2 Sword Placeholder IQ Boss 1-1",
+    "name": "Kingsvein Blade",
     "tier": 2,
     "line_rank": "boss",
     "slot": "sword",
@@ -8530,14 +8542,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "ironroot_quarry",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "ironroot_quarry_boss_01_the_quarry_king"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_ironroot_quarry_boss_01_02",
     "equipment_code": "EQ-T02-IQ-B01-02",
-    "name": "Tier 2 Chest Placeholder IQ Boss 1-2",
+    "name": "Bedrock Hauberk",
     "tier": 2,
     "line_rank": "boss",
     "slot": "chest",
@@ -8557,14 +8570,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "ironroot_quarry",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "ironroot_quarry_boss_01_the_quarry_king"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_ironroot_quarry_boss_01_03",
     "equipment_code": "EQ-T02-IQ-B01-03",
-    "name": "Tier 2 Amulet Placeholder IQ Boss 1-3",
+    "name": "Crown Core Amulet",
     "tier": 2,
     "line_rank": "boss",
     "slot": "amulet",
@@ -8584,14 +8598,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "ironroot_quarry",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "ironroot_quarry_boss_01_the_quarry_king"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_ironroot_quarry_boss_01_04",
     "equipment_code": "EQ-T02-IQ-B01-04",
-    "name": "Tier 2 Earring Placeholder IQ Boss 1-4",
+    "name": "Kingsvein Earrings",
     "tier": 2,
     "line_rank": "boss",
     "slot": "earring",
@@ -8611,14 +8626,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "ironroot_quarry",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "ironroot_quarry_boss_01_the_quarry_king"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_ironroot_quarry_boss_02_01",
     "equipment_code": "EQ-T02-IQ-B02-01",
-    "name": "Tier 2 Axe Placeholder IQ Boss 2-1",
+    "name": "Mawsplitter Axe",
     "tier": 2,
     "line_rank": "boss",
     "slot": "axe",
@@ -8638,14 +8654,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "ironroot_quarry",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "ironroot_quarry_boss_02_the_deep_maw"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_ironroot_quarry_boss_02_02",
     "equipment_code": "EQ-T02-IQ-B02-02",
-    "name": "Tier 2 Legs Placeholder IQ Boss 2-2",
+    "name": "Deep Maw Greaves",
     "tier": 2,
     "line_rank": "boss",
     "slot": "legs",
@@ -8665,14 +8682,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "ironroot_quarry",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "ironroot_quarry_boss_02_the_deep_maw"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_ironroot_quarry_boss_02_03",
     "equipment_code": "EQ-T02-IQ-B02-03",
-    "name": "Tier 2 Ring Placeholder IQ Boss 2-3",
+    "name": "Deepfang Ring",
     "tier": 2,
     "line_rank": "boss",
     "slot": "ring",
@@ -8692,14 +8710,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "ironroot_quarry",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "ironroot_quarry_boss_02_the_deep_maw"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_tideglass_coast_normal_01_01",
     "equipment_code": "EQ-T03-TC-N01-01",
-    "name": "Tier 3 Legs Placeholder TC Normal 1-1",
+    "name": "Crabshell Legguards",
     "tier": 3,
     "line_rank": "normal",
     "slot": "legs",
@@ -8719,14 +8738,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "tideglass_coast",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "tideglass_coast_normal_01_crab"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_tideglass_coast_normal_02_01",
     "equipment_code": "EQ-T03-TC-N02-01",
-    "name": "Tier 3 Shield Placeholder TC Normal 2-1",
+    "name": "Gullwing Targe",
     "tier": 3,
     "line_rank": "normal",
     "slot": "shield",
@@ -8746,14 +8766,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "tideglass_coast",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "tideglass_coast_normal_02_gull"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_tideglass_coast_normal_03_01",
     "equipment_code": "EQ-T03-TC-N03-01",
-    "name": "Tier 3 Gloves Placeholder TC Normal 3-1",
+    "name": "Nymphweave Gloves",
     "tier": 3,
     "line_rank": "normal",
     "slot": "gloves",
@@ -8773,14 +8794,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "tideglass_coast",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "tideglass_coast_normal_03_nymph"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_tideglass_coast_normal_04_01",
     "equipment_code": "EQ-T03-TC-N04-01",
-    "name": "Tier 3 Helm Placeholder TC Normal 4-1",
+    "name": "Kelpcrown Helm",
     "tier": 3,
     "line_rank": "normal",
     "slot": "helm",
@@ -8800,14 +8822,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "tideglass_coast",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "tideglass_coast_normal_04_stalker"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_tideglass_coast_elite_01_01",
     "equipment_code": "EQ-T04-TC-E01-01",
-    "name": "Tier 4 Staff Placeholder TC Elite 1-1",
+    "name": "Coralspire Staff",
     "tier": 4,
     "line_rank": "elite",
     "slot": "staff",
@@ -8827,14 +8850,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "tideglass_coast",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "tideglass_coast_elite_01_coral_bastion"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_tideglass_coast_elite_01_02",
     "equipment_code": "EQ-T04-TC-E01-02",
-    "name": "Tier 4 Chest Placeholder TC Elite 1-2",
+    "name": "Bastion Coralplate",
     "tier": 4,
     "line_rank": "elite",
     "slot": "chest",
@@ -8854,14 +8878,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "tideglass_coast",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "tideglass_coast_elite_01_coral_bastion"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_tideglass_coast_elite_02_01",
     "equipment_code": "EQ-T04-TC-E02-01",
-    "name": "Tier 4 Bow Placeholder TC Elite 2-1",
+    "name": "Stormwake Longbow",
     "tier": 4,
     "line_rank": "elite",
     "slot": "bow",
@@ -8881,14 +8906,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "tideglass_coast",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "tideglass_coast_elite_02_stormwake_siren"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_tideglass_coast_elite_02_02",
     "equipment_code": "EQ-T04-TC-E02-02",
-    "name": "Tier 4 Boots Placeholder TC Elite 2-2",
+    "name": "Wavestride Boots",
     "tier": 4,
     "line_rank": "elite",
     "slot": "boots",
@@ -8908,14 +8934,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "tideglass_coast",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "tideglass_coast_elite_02_stormwake_siren"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_tideglass_coast_elite_03_01",
     "equipment_code": "EQ-T04-TC-E03-01",
-    "name": "Tier 4 Sword Placeholder TC Elite 3-1",
+    "name": "Riptide Saber",
     "tier": 4,
     "line_rank": "elite",
     "slot": "sword",
@@ -8935,14 +8962,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "tideglass_coast",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "tideglass_coast_elite_03_riptide_stalker"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_tideglass_coast_elite_03_02",
     "equipment_code": "EQ-T04-TC-E03-02",
-    "name": "Tier 4 Gloves Placeholder TC Elite 3-2",
+    "name": "Undertow Grips",
     "tier": 4,
     "line_rank": "elite",
     "slot": "gloves",
@@ -8962,14 +8990,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "tideglass_coast",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "tideglass_coast_elite_03_riptide_stalker"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_tideglass_coast_elite_04_01",
     "equipment_code": "EQ-T04-TC-E04-01",
-    "name": "Tier 4 Dagger Placeholder TC Elite 4-1",
+    "name": "Captain's Saltknife",
     "tier": 4,
     "line_rank": "elite",
     "slot": "dagger",
@@ -8989,14 +9018,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "tideglass_coast",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "tideglass_coast_elite_04_saltforged_captain"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_tideglass_coast_elite_04_02",
     "equipment_code": "EQ-T04-TC-E04-02",
-    "name": "Tier 4 Shield Placeholder TC Elite 4-2",
+    "name": "Saltforged Bulwark",
     "tier": 4,
     "line_rank": "elite",
     "slot": "shield",
@@ -9016,14 +9046,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "tideglass_coast",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "tideglass_coast_elite_04_saltforged_captain"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_tideglass_coast_boss_01_01",
     "equipment_code": "EQ-T04-TC-B01-01",
-    "name": "Tier 4 Sword Placeholder TC Boss 1-1",
+    "name": "Leviathan Fang Blade",
     "tier": 4,
     "line_rank": "boss",
     "slot": "sword",
@@ -9043,14 +9074,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "tideglass_coast",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "tideglass_coast_boss_01_the_salt_leviathan"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_tideglass_coast_boss_01_02",
     "equipment_code": "EQ-T04-TC-B01-02",
-    "name": "Tier 4 Chest Placeholder TC Boss 1-2",
+    "name": "Saltscale Mail",
     "tier": 4,
     "line_rank": "boss",
     "slot": "chest",
@@ -9070,14 +9102,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "tideglass_coast",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "tideglass_coast_boss_01_the_salt_leviathan"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_tideglass_coast_boss_01_03",
     "equipment_code": "EQ-T04-TC-B01-03",
-    "name": "Tier 4 Amulet Placeholder TC Boss 1-3",
+    "name": "Abyssal Pearl Amulet",
     "tier": 4,
     "line_rank": "boss",
     "slot": "amulet",
@@ -9097,14 +9130,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "tideglass_coast",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "tideglass_coast_boss_01_the_salt_leviathan"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_tideglass_coast_boss_01_04",
     "equipment_code": "EQ-T04-TC-B01-04",
-    "name": "Tier 4 Earring Placeholder TC Boss 1-4",
+    "name": "Tidecaller Earrings",
     "tier": 4,
     "line_rank": "boss",
     "slot": "earring",
@@ -9124,14 +9158,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "tideglass_coast",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "tideglass_coast_boss_01_the_salt_leviathan"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_tideglass_coast_boss_02_01",
     "equipment_code": "EQ-T04-TC-B02-01",
-    "name": "Tier 4 Axe Placeholder TC Boss 2-1",
+    "name": "Glassreap Axe",
     "tier": 4,
     "line_rank": "boss",
     "slot": "axe",
@@ -9151,14 +9186,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "tideglass_coast",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "tideglass_coast_boss_02_the_glass_reaper"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_tideglass_coast_boss_02_02",
     "equipment_code": "EQ-T04-TC-B02-02",
-    "name": "Tier 4 Legs Placeholder TC Boss 2-2",
+    "name": "Shardwoven Greaves",
     "tier": 4,
     "line_rank": "boss",
     "slot": "legs",
@@ -9178,14 +9214,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "tideglass_coast",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "tideglass_coast_boss_02_the_glass_reaper"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_tideglass_coast_boss_02_03",
     "equipment_code": "EQ-T04-TC-B02-03",
-    "name": "Tier 4 Ring Placeholder TC Boss 2-3",
+    "name": "Reaper's Lens Ring",
     "tier": 4,
     "line_rank": "boss",
     "slot": "ring",
@@ -9205,14 +9242,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "tideglass_coast",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "tideglass_coast_boss_02_the_glass_reaper"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_thornwatch_marsh_normal_01_01",
     "equipment_code": "EQ-T05-TM-N01-01",
-    "name": "Tier 5 Legs Placeholder TM Normal 1-1",
+    "name": "Tortoiseshell Legguards",
     "tier": 5,
     "line_rank": "normal",
     "slot": "legs",
@@ -9232,14 +9270,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "thornwatch_marsh",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "thornwatch_marsh_normal_01_tortoise"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_thornwatch_marsh_normal_02_01",
     "equipment_code": "EQ-T05-TM-N02-01",
-    "name": "Tier 5 Shield Placeholder TM Normal 2-1",
+    "name": "Gnatwing Buckler",
     "tier": 5,
     "line_rank": "normal",
     "slot": "shield",
@@ -9259,14 +9298,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "thornwatch_marsh",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "thornwatch_marsh_normal_02_gnat"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_thornwatch_marsh_normal_03_01",
     "equipment_code": "EQ-T05-TM-N03-01",
-    "name": "Tier 5 Gloves Placeholder TM Normal 3-1",
+    "name": "Hexwoven Gloves",
     "tier": 5,
     "line_rank": "normal",
     "slot": "gloves",
@@ -9286,14 +9326,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "thornwatch_marsh",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "thornwatch_marsh_normal_03_hexer"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_thornwatch_marsh_normal_04_01",
     "equipment_code": "EQ-T05-TM-N04-01",
-    "name": "Tier 5 Helm Placeholder TM Normal 4-1",
+    "name": "Bile Toad Hood",
     "tier": 5,
     "line_rank": "normal",
     "slot": "helm",
@@ -9313,14 +9354,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "thornwatch_marsh",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "thornwatch_marsh_normal_04_toad"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_thornwatch_marsh_elite_01_01",
     "equipment_code": "EQ-T06-TM-E01-01",
-    "name": "Tier 6 Staff Placeholder TM Elite 1-1",
+    "name": "Rotfen Staff",
     "tier": 6,
     "line_rank": "elite",
     "slot": "staff",
@@ -9340,14 +9382,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "thornwatch_marsh",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "thornwatch_marsh_elite_01_rotfen_behemoth"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_thornwatch_marsh_elite_01_02",
     "equipment_code": "EQ-T06-TM-E01-02",
-    "name": "Tier 6 Chest Placeholder TM Elite 1-2",
+    "name": "Behemoth Hide Coat",
     "tier": 6,
     "line_rank": "elite",
     "slot": "chest",
@@ -9367,14 +9410,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "thornwatch_marsh",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "thornwatch_marsh_elite_01_rotfen_behemoth"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_thornwatch_marsh_elite_02_01",
     "equipment_code": "EQ-T06-TM-E02-01",
-    "name": "Tier 6 Bow Placeholder TM Elite 2-1",
+    "name": "Plagueglass Bow",
     "tier": 6,
     "line_rank": "elite",
     "slot": "bow",
@@ -9394,14 +9438,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "thornwatch_marsh",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "thornwatch_marsh_elite_02_plagueglass_witch"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_thornwatch_marsh_elite_02_02",
     "equipment_code": "EQ-T06-TM-E02-02",
-    "name": "Tier 6 Boots Placeholder TM Elite 2-2",
+    "name": "Witchwalk Boots",
     "tier": 6,
     "line_rank": "elite",
     "slot": "boots",
@@ -9421,14 +9466,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "thornwatch_marsh",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "thornwatch_marsh_elite_02_plagueglass_witch"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_thornwatch_marsh_elite_03_01",
     "equipment_code": "EQ-T06-TM-E03-01",
-    "name": "Tier 6 Sword Placeholder TM Elite 3-1",
+    "name": "Needlewing Blade",
     "tier": 6,
     "line_rank": "elite",
     "slot": "sword",
@@ -9448,14 +9494,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "thornwatch_marsh",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "thornwatch_marsh_elite_03_needlewing_broodmother"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_thornwatch_marsh_elite_03_02",
     "equipment_code": "EQ-T06-TM-E03-02",
-    "name": "Tier 6 Gloves Placeholder TM Elite 3-2",
+    "name": "Broodsilk Gloves",
     "tier": 6,
     "line_rank": "elite",
     "slot": "gloves",
@@ -9475,14 +9522,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "thornwatch_marsh",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "thornwatch_marsh_elite_03_needlewing_broodmother"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_thornwatch_marsh_elite_04_01",
     "equipment_code": "EQ-T06-TM-E04-01",
-    "name": "Tier 6 Dagger Placeholder TM Elite 4-1",
+    "name": "Mirewatch Sickle",
     "tier": 6,
     "line_rank": "elite",
     "slot": "dagger",
@@ -9502,14 +9550,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "thornwatch_marsh",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "thornwatch_marsh_elite_04_mirewatch_reaper"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_thornwatch_marsh_elite_04_02",
     "equipment_code": "EQ-T06-TM-E04-02",
-    "name": "Tier 6 Shield Placeholder TM Elite 4-2",
+    "name": "Reaper's Mire Shield",
     "tier": 6,
     "line_rank": "elite",
     "slot": "shield",
@@ -9529,14 +9578,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "thornwatch_marsh",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "thornwatch_marsh_elite_04_mirewatch_reaper"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_thornwatch_marsh_boss_01_01",
     "equipment_code": "EQ-T06-TM-B01-01",
-    "name": "Tier 6 Sword Placeholder TM Boss 1-1",
+    "name": "Hydrafang Sword",
     "tier": 6,
     "line_rank": "boss",
     "slot": "sword",
@@ -9556,14 +9606,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "thornwatch_marsh",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "thornwatch_marsh_boss_01_the_bog_hydra"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_thornwatch_marsh_boss_01_02",
     "equipment_code": "EQ-T06-TM-B01-02",
-    "name": "Tier 6 Chest Placeholder TM Boss 1-2",
+    "name": "Hydrascale Hauberk",
     "tier": 6,
     "line_rank": "boss",
     "slot": "chest",
@@ -9583,14 +9634,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "thornwatch_marsh",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "thornwatch_marsh_boss_01_the_bog_hydra"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_thornwatch_marsh_boss_01_03",
     "equipment_code": "EQ-T06-TM-B01-03",
-    "name": "Tier 6 Amulet Placeholder TM Boss 1-3",
+    "name": "Hydra Eye Amulet",
     "tier": 6,
     "line_rank": "boss",
     "slot": "amulet",
@@ -9610,14 +9662,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "thornwatch_marsh",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "thornwatch_marsh_boss_01_the_bog_hydra"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_thornwatch_marsh_boss_01_04",
     "equipment_code": "EQ-T06-TM-B01-04",
-    "name": "Tier 6 Earring Placeholder TM Boss 1-4",
+    "name": "Hydra Tooth Earrings",
     "tier": 6,
     "line_rank": "boss",
     "slot": "earring",
@@ -9637,14 +9690,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "thornwatch_marsh",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "thornwatch_marsh_boss_01_the_bog_hydra"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_thornwatch_marsh_boss_02_01",
     "equipment_code": "EQ-T06-TM-B02-01",
-    "name": "Tier 6 Axe Placeholder TM Boss 2-1",
+    "name": "Thorn King's Axe",
     "tier": 6,
     "line_rank": "boss",
     "slot": "axe",
@@ -9664,14 +9718,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "thornwatch_marsh",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "thornwatch_marsh_boss_02_the_thorn_king"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_thornwatch_marsh_boss_02_02",
     "equipment_code": "EQ-T06-TM-B02-02",
-    "name": "Tier 6 Legs Placeholder TM Boss 2-2",
+    "name": "Briarcrown Greaves",
     "tier": 6,
     "line_rank": "boss",
     "slot": "legs",
@@ -9691,14 +9746,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "thornwatch_marsh",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "thornwatch_marsh_boss_02_the_thorn_king"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_thornwatch_marsh_boss_02_03",
     "equipment_code": "EQ-T06-TM-B02-03",
-    "name": "Tier 6 Ring Placeholder TM Boss 2-3",
+    "name": "Thorn Signet Ring",
     "tier": 6,
     "line_rank": "boss",
     "slot": "ring",
@@ -9718,14 +9774,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "thornwatch_marsh",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "thornwatch_marsh_boss_02_the_thorn_king"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_sunken_archive_normal_01_01",
     "equipment_code": "EQ-T07-SA-N01-01",
-    "name": "Tier 7 Legs Placeholder SA Normal 1-1",
+    "name": "Stacksteel Greaves",
     "tier": 7,
     "line_rank": "normal",
     "slot": "legs",
@@ -9745,14 +9802,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "sunken_archive",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "sunken_archive_normal_01_sentinel"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_sunken_archive_normal_02_01",
     "equipment_code": "EQ-T07-SA-N02-01",
-    "name": "Tier 7 Shield Placeholder SA Normal 2-1",
+    "name": "Origami Buckler",
     "tier": 7,
     "line_rank": "normal",
     "slot": "shield",
@@ -9772,14 +9830,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "sunken_archive",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "sunken_archive_normal_02_familiar"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_sunken_archive_normal_03_01",
     "equipment_code": "EQ-T07-SA-N03-01",
-    "name": "Tier 7 Gloves Placeholder SA Normal 3-1",
+    "name": "Curator's Gloves",
     "tier": 7,
     "line_rank": "normal",
     "slot": "gloves",
@@ -9799,14 +9858,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "sunken_archive",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "sunken_archive_normal_03_curator"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_sunken_archive_normal_04_01",
     "equipment_code": "EQ-T07-SA-N04-01",
-    "name": "Tier 7 Helm Placeholder SA Normal 4-1",
+    "name": "Vellum Helm",
     "tier": 7,
     "line_rank": "normal",
     "slot": "helm",
@@ -9826,14 +9886,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "sunken_archive",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "sunken_archive_normal_04_gnawer"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_sunken_archive_elite_01_01",
     "equipment_code": "EQ-T08-SA-E01-01",
-    "name": "Tier 8 Staff Placeholder SA Elite 1-1",
+    "name": "Indexer's Rod",
     "tier": 8,
     "line_rank": "elite",
     "slot": "staff",
@@ -9853,14 +9914,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "sunken_archive",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "sunken_archive_elite_01_grand_indexer"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_sunken_archive_elite_01_02",
     "equipment_code": "EQ-T08-SA-E01-02",
-    "name": "Tier 8 Chest Placeholder SA Elite 1-2",
+    "name": "Catalogue Cuirass",
     "tier": 8,
     "line_rank": "elite",
     "slot": "chest",
@@ -9880,14 +9942,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "sunken_archive",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "sunken_archive_elite_01_grand_indexer"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_sunken_archive_elite_02_01",
     "equipment_code": "EQ-T08-SA-E02-01",
-    "name": "Tier 8 Bow Placeholder SA Elite 2-1",
+    "name": "Lecturer's Longbow",
     "tier": 8,
     "line_rank": "elite",
     "slot": "bow",
@@ -9907,14 +9970,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "sunken_archive",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "sunken_archive_elite_02_abyssal_lecturer"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_sunken_archive_elite_02_02",
     "equipment_code": "EQ-T08-SA-E02-02",
-    "name": "Tier 8 Boots Placeholder SA Elite 2-2",
+    "name": "Abyssal Slippers",
     "tier": 8,
     "line_rank": "elite",
     "slot": "boots",
@@ -9934,14 +9998,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "sunken_archive",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "sunken_archive_elite_02_abyssal_lecturer"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_sunken_archive_elite_03_01",
     "equipment_code": "EQ-T08-SA-E03-01",
-    "name": "Tier 8 Sword Placeholder SA Elite 3-1",
+    "name": "Marginalia Blade",
     "tier": 8,
     "line_rank": "elite",
     "slot": "sword",
@@ -9961,14 +10026,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "sunken_archive",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "sunken_archive_elite_03_margin_stalker"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_sunken_archive_elite_03_02",
     "equipment_code": "EQ-T08-SA-E03-02",
-    "name": "Tier 8 Gloves Placeholder SA Elite 3-2",
+    "name": "Inkstained Grips",
     "tier": 8,
     "line_rank": "elite",
     "slot": "gloves",
@@ -9988,14 +10054,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "sunken_archive",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "sunken_archive_elite_03_margin_stalker"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_sunken_archive_elite_04_01",
     "equipment_code": "EQ-T08-SA-E04-01",
-    "name": "Tier 8 Dagger Placeholder SA Elite 4-1",
+    "name": "Archivist's Letter Knife",
     "tier": 8,
     "line_rank": "elite",
     "slot": "dagger",
@@ -10015,14 +10082,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "sunken_archive",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "sunken_archive_elite_04_flooded_archivist"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_sunken_archive_elite_04_02",
     "equipment_code": "EQ-T08-SA-E04-02",
-    "name": "Tier 8 Shield Placeholder SA Elite 4-2",
+    "name": "Waterlogged Tome Shield",
     "tier": 8,
     "line_rank": "elite",
     "slot": "shield",
@@ -10042,14 +10110,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "sunken_archive",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "sunken_archive_elite_04_flooded_archivist"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_sunken_archive_boss_01_01",
     "equipment_code": "EQ-T08-SA-B01-01",
-    "name": "Tier 8 Sword Placeholder SA Boss 1-1",
+    "name": "Black Tome Blade",
     "tier": 8,
     "line_rank": "boss",
     "slot": "sword",
@@ -10069,14 +10138,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "sunken_archive",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "sunken_archive_boss_01_the_black_tome"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_sunken_archive_boss_01_02",
     "equipment_code": "EQ-T08-SA-B01-02",
-    "name": "Tier 8 Chest Placeholder SA Boss 1-2",
+    "name": "Blackbinding Mail",
     "tier": 8,
     "line_rank": "boss",
     "slot": "chest",
@@ -10096,14 +10166,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "sunken_archive",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "sunken_archive_boss_01_the_black_tome"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_sunken_archive_boss_01_03",
     "equipment_code": "EQ-T08-SA-B01-03",
-    "name": "Tier 8 Amulet Placeholder SA Boss 1-3",
+    "name": "Ink-Heart Amulet",
     "tier": 8,
     "line_rank": "boss",
     "slot": "amulet",
@@ -10123,14 +10194,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "sunken_archive",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "sunken_archive_boss_01_the_black_tome"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_sunken_archive_boss_01_04",
     "equipment_code": "EQ-T08-SA-B01-04",
-    "name": "Tier 8 Earring Placeholder SA Boss 1-4",
+    "name": "Quill Earrings",
     "tier": 8,
     "line_rank": "boss",
     "slot": "earring",
@@ -10150,14 +10222,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "sunken_archive",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "sunken_archive_boss_01_the_black_tome"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_sunken_archive_boss_02_01",
     "equipment_code": "EQ-T08-SA-B02-01",
-    "name": "Tier 8 Axe Placeholder SA Boss 2-1",
+    "name": "Librarian's Axe",
     "tier": 8,
     "line_rank": "boss",
     "slot": "axe",
@@ -10177,14 +10250,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "sunken_archive",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "sunken_archive_boss_02_the_drowned_librarian"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_sunken_archive_boss_02_02",
     "equipment_code": "EQ-T08-SA-B02-02",
-    "name": "Tier 8 Legs Placeholder SA Boss 2-2",
+    "name": "Drowned Greaves",
     "tier": 8,
     "line_rank": "boss",
     "slot": "legs",
@@ -10204,14 +10278,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "sunken_archive",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "sunken_archive_boss_02_the_drowned_librarian"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_sunken_archive_boss_02_03",
     "equipment_code": "EQ-T08-SA-B02-03",
-    "name": "Tier 8 Ring Placeholder SA Boss 2-3",
+    "name": "Seal of the Stacks",
     "tier": 8,
     "line_rank": "boss",
     "slot": "ring",
@@ -10231,14 +10306,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "sunken_archive",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "sunken_archive_boss_02_the_drowned_librarian"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_stormpeak_range_normal_01_01",
     "equipment_code": "EQ-T09-SR-N01-01",
-    "name": "Tier 9 Legs Placeholder SR Normal 1-1",
+    "name": "Ramhorn Legguards",
     "tier": 9,
     "line_rank": "normal",
     "slot": "legs",
@@ -10258,14 +10334,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "stormpeak_range",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "stormpeak_range_normal_01_ram"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_stormpeak_range_normal_02_01",
     "equipment_code": "EQ-T09-SR-N02-01",
-    "name": "Tier 9 Shield Placeholder SR Normal 2-1",
+    "name": "Rocfeather Shield",
     "tier": 9,
     "line_rank": "normal",
     "slot": "shield",
@@ -10285,14 +10362,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "stormpeak_range",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "stormpeak_range_normal_02_roc"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_stormpeak_range_normal_03_01",
     "equipment_code": "EQ-T09-SR-N03-01",
-    "name": "Tier 9 Gloves Placeholder SR Normal 3-1",
+    "name": "Static Gloves",
     "tier": 9,
     "line_rank": "normal",
     "slot": "gloves",
@@ -10312,14 +10390,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "stormpeak_range",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "stormpeak_range_normal_03_wisp"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_stormpeak_range_normal_04_01",
     "equipment_code": "EQ-T09-SR-N04-01",
-    "name": "Tier 9 Helm Placeholder SR Normal 4-1",
+    "name": "Lynxfur Hood",
     "tier": 9,
     "line_rank": "normal",
     "slot": "helm",
@@ -10339,14 +10418,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "stormpeak_range",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "stormpeak_range_normal_04_lynx"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_stormpeak_range_elite_01_01",
     "equipment_code": "EQ-T10-SR-E01-01",
-    "name": "Tier 10 Staff Placeholder SR Elite 1-1",
+    "name": "Tempest Staff",
     "tier": 10,
     "line_rank": "elite",
     "slot": "staff",
@@ -10366,14 +10446,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "stormpeak_range",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "stormpeak_range_elite_01_tempest_titan"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_stormpeak_range_elite_01_02",
     "equipment_code": "EQ-T10-SR-E01-02",
-    "name": "Tier 10 Chest Placeholder SR Elite 1-2",
+    "name": "Titanplate Cuirass",
     "tier": 10,
     "line_rank": "elite",
     "slot": "chest",
@@ -10393,14 +10474,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "stormpeak_range",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "stormpeak_range_elite_01_tempest_titan"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_stormpeak_range_elite_02_01",
     "equipment_code": "EQ-T10-SR-E02-01",
-    "name": "Tier 10 Bow Placeholder SR Elite 2-1",
+    "name": "Froststorm Bow",
     "tier": 10,
     "line_rank": "elite",
     "slot": "bow",
@@ -10420,14 +10502,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "stormpeak_range",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "stormpeak_range_elite_02_froststorm_oracle"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_stormpeak_range_elite_02_02",
     "equipment_code": "EQ-T10-SR-E02-02",
-    "name": "Tier 10 Boots Placeholder SR Elite 2-2",
+    "name": "Oracle's Snowtreads",
     "tier": 10,
     "line_rank": "elite",
     "slot": "boots",
@@ -10447,14 +10530,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "stormpeak_range",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "stormpeak_range_elite_02_froststorm_oracle"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_stormpeak_range_elite_03_01",
     "equipment_code": "EQ-T10-SR-E03-01",
-    "name": "Tier 10 Sword Placeholder SR Elite 3-1",
+    "name": "Skyfang Sabre",
     "tier": 10,
     "line_rank": "elite",
     "slot": "sword",
@@ -10474,14 +10558,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "stormpeak_range",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "stormpeak_range_elite_03_skyfang_alpha"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_stormpeak_range_elite_03_02",
     "equipment_code": "EQ-T10-SR-E03-02",
-    "name": "Tier 10 Gloves Placeholder SR Elite 3-2",
+    "name": "Alpha Pelt Grips",
     "tier": 10,
     "line_rank": "elite",
     "slot": "gloves",
@@ -10501,14 +10586,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "stormpeak_range",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "stormpeak_range_elite_03_skyfang_alpha"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_stormpeak_range_elite_04_01",
     "equipment_code": "EQ-T10-SR-E04-01",
-    "name": "Tier 10 Dagger Placeholder SR Elite 4-1",
+    "name": "Thunderclad Dirk",
     "tier": 10,
     "line_rank": "elite",
     "slot": "dagger",
@@ -10528,14 +10614,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "stormpeak_range",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "stormpeak_range_elite_04_thunderclad_champion"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_stormpeak_range_elite_04_02",
     "equipment_code": "EQ-T10-SR-E04-02",
-    "name": "Tier 10 Shield Placeholder SR Elite 4-2",
+    "name": "Champion's Stormshield",
     "tier": 10,
     "line_rank": "elite",
     "slot": "shield",
@@ -10555,14 +10642,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "stormpeak_range",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "stormpeak_range_elite_04_thunderclad_champion"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_stormpeak_range_boss_01_01",
     "equipment_code": "EQ-T10-SR-B01-01",
-    "name": "Tier 10 Sword Placeholder SR Boss 1-1",
+    "name": "Stormcrown Blade",
     "tier": 10,
     "line_rank": "boss",
     "slot": "sword",
@@ -10582,14 +10670,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "stormpeak_range",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "stormpeak_range_boss_01_the_storm_crown"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_stormpeak_range_boss_01_02",
     "equipment_code": "EQ-T10-SR-B01-02",
-    "name": "Tier 10 Chest Placeholder SR Boss 1-2",
+    "name": "Squallscale Mail",
     "tier": 10,
     "line_rank": "boss",
     "slot": "chest",
@@ -10609,14 +10698,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "stormpeak_range",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "stormpeak_range_boss_01_the_storm_crown"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_stormpeak_range_boss_01_03",
     "equipment_code": "EQ-T10-SR-B01-03",
-    "name": "Tier 10 Amulet Placeholder SR Boss 1-3",
+    "name": "Eye of the Storm Amulet",
     "tier": 10,
     "line_rank": "boss",
     "slot": "amulet",
@@ -10636,14 +10726,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "stormpeak_range",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "stormpeak_range_boss_01_the_storm_crown"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_stormpeak_range_boss_01_04",
     "equipment_code": "EQ-T10-SR-B01-04",
-    "name": "Tier 10 Earring Placeholder SR Boss 1-4",
+    "name": "Thunderclap Earrings",
     "tier": 10,
     "line_rank": "boss",
     "slot": "earring",
@@ -10663,14 +10754,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "stormpeak_range",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "stormpeak_range_boss_01_the_storm_crown"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_stormpeak_range_boss_02_01",
     "equipment_code": "EQ-T10-SR-B02-01",
-    "name": "Tier 10 Axe Placeholder SR Boss 2-1",
+    "name": "Whiteout Axe",
     "tier": 10,
     "line_rank": "boss",
     "slot": "axe",
@@ -10690,14 +10782,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "stormpeak_range",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "stormpeak_range_boss_02_the_white_death"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_stormpeak_range_boss_02_02",
     "equipment_code": "EQ-T10-SR-B02-02",
-    "name": "Tier 10 Legs Placeholder SR Boss 2-2",
+    "name": "Avalanche Greaves",
     "tier": 10,
     "line_rank": "boss",
     "slot": "legs",
@@ -10717,14 +10810,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "stormpeak_range",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "stormpeak_range_boss_02_the_white_death"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_stormpeak_range_boss_02_03",
     "equipment_code": "EQ-T10-SR-B02-03",
-    "name": "Tier 10 Ring Placeholder SR Boss 2-3",
+    "name": "Frostbite Ring",
     "tier": 10,
     "line_rank": "boss",
     "slot": "ring",
@@ -10744,14 +10838,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "stormpeak_range",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "stormpeak_range_boss_02_the_white_death"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_obsidian_foundry_normal_01_01",
     "equipment_code": "EQ-T11-OF-N01-01",
-    "name": "Tier 11 Legs Placeholder OF Normal 1-1",
+    "name": "Houndplate Greaves",
     "tier": 11,
     "line_rank": "normal",
     "slot": "legs",
@@ -10771,14 +10866,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "obsidian_foundry",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "obsidian_foundry_normal_01_hound"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_obsidian_foundry_normal_02_01",
     "equipment_code": "EQ-T11-OF-N02-01",
-    "name": "Tier 11 Shield Placeholder OF Normal 2-1",
+    "name": "Bellows Buckler",
     "tier": 11,
     "line_rank": "normal",
     "slot": "shield",
@@ -10798,14 +10894,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "obsidian_foundry",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "obsidian_foundry_normal_02_drone"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_obsidian_foundry_normal_03_01",
     "equipment_code": "EQ-T11-OF-N03-01",
-    "name": "Tier 11 Gloves Placeholder OF Normal 3-1",
+    "name": "Emberweave Gloves",
     "tier": 11,
     "line_rank": "normal",
     "slot": "gloves",
@@ -10825,14 +10922,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "obsidian_foundry",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "obsidian_foundry_normal_03_wisp"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_obsidian_foundry_normal_04_01",
     "equipment_code": "EQ-T11-OF-N04-01",
-    "name": "Tier 11 Helm Placeholder OF Normal 4-1",
+    "name": "Slagshell Helm",
     "tier": 11,
     "line_rank": "normal",
     "slot": "helm",
@@ -10852,14 +10950,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "obsidian_foundry",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "obsidian_foundry_normal_04_skitterer"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_obsidian_foundry_elite_01_01",
     "equipment_code": "EQ-T12-OF-E01-01",
-    "name": "Tier 12 Staff Placeholder OF Elite 1-1",
+    "name": "Obsidian Staff",
     "tier": 12,
     "line_rank": "elite",
     "slot": "staff",
@@ -10879,14 +10978,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "obsidian_foundry",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "obsidian_foundry_elite_01_obsidian_juggernaut"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_obsidian_foundry_elite_01_02",
     "equipment_code": "EQ-T12-OF-E01-02",
-    "name": "Tier 12 Chest Placeholder OF Elite 1-2",
+    "name": "Juggernaut Plate",
     "tier": 12,
     "line_rank": "elite",
     "slot": "chest",
@@ -10906,14 +11006,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "obsidian_foundry",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "obsidian_foundry_elite_01_obsidian_juggernaut"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_obsidian_foundry_elite_02_01",
     "equipment_code": "EQ-T12-OF-E02-01",
-    "name": "Tier 12 Bow Placeholder OF Elite 2-1",
+    "name": "Crucible Bow",
     "tier": 12,
     "line_rank": "elite",
     "slot": "bow",
@@ -10933,14 +11034,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "obsidian_foundry",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "obsidian_foundry_elite_02_crucible_seer"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_obsidian_foundry_elite_02_02",
     "equipment_code": "EQ-T12-OF-E02-02",
-    "name": "Tier 12 Boots Placeholder OF Elite 2-2",
+    "name": "Seer's Ashen Boots",
     "tier": 12,
     "line_rank": "elite",
     "slot": "boots",
@@ -10960,14 +11062,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "obsidian_foundry",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "obsidian_foundry_elite_02_crucible_seer"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_obsidian_foundry_elite_03_01",
     "equipment_code": "EQ-T12-OF-E03-01",
-    "name": "Tier 12 Sword Placeholder OF Elite 3-1",
+    "name": "Executioner's Blade",
     "tier": 12,
     "line_rank": "elite",
     "slot": "sword",
@@ -10987,14 +11090,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "obsidian_foundry",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "obsidian_foundry_elite_03_sootstep_executioner"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_obsidian_foundry_elite_03_02",
     "equipment_code": "EQ-T12-OF-E03-02",
-    "name": "Tier 12 Gloves Placeholder OF Elite 3-2",
+    "name": "Sootstep Gauntlets",
     "tier": 12,
     "line_rank": "elite",
     "slot": "gloves",
@@ -11014,14 +11118,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "obsidian_foundry",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "obsidian_foundry_elite_03_sootstep_executioner"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_obsidian_foundry_elite_04_01",
     "equipment_code": "EQ-T12-OF-E04-01",
-    "name": "Tier 12 Dagger Placeholder OF Elite 4-1",
+    "name": "Marshal's Rivet Dagger",
     "tier": 12,
     "line_rank": "elite",
     "slot": "dagger",
@@ -11041,14 +11146,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "obsidian_foundry",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "obsidian_foundry_elite_04_forgeheart_marshal"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_obsidian_foundry_elite_04_02",
     "equipment_code": "EQ-T12-OF-E04-02",
-    "name": "Tier 12 Shield Placeholder OF Elite 4-2",
+    "name": "Forgeheart Bulwark",
     "tier": 12,
     "line_rank": "elite",
     "slot": "shield",
@@ -11068,14 +11174,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "obsidian_foundry",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "obsidian_foundry_elite_04_forgeheart_marshal"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_obsidian_foundry_boss_01_01",
     "equipment_code": "EQ-T12-OF-B01-01",
-    "name": "Tier 12 Sword Placeholder OF Boss 1-1",
+    "name": "Anvilborn Sword",
     "tier": 12,
     "line_rank": "boss",
     "slot": "sword",
@@ -11095,14 +11202,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "obsidian_foundry",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "obsidian_foundry_boss_01_the_world_anvil"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_obsidian_foundry_boss_01_02",
     "equipment_code": "EQ-T12-OF-B01-02",
-    "name": "Tier 12 Chest Placeholder OF Boss 1-2",
+    "name": "Worldforge Cuirass",
     "tier": 12,
     "line_rank": "boss",
     "slot": "chest",
@@ -11122,14 +11230,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "obsidian_foundry",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "obsidian_foundry_boss_01_the_world_anvil"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_obsidian_foundry_boss_01_03",
     "equipment_code": "EQ-T12-OF-B01-03",
-    "name": "Tier 12 Amulet Placeholder OF Boss 1-3",
+    "name": "Anvil Heart Amulet",
     "tier": 12,
     "line_rank": "boss",
     "slot": "amulet",
@@ -11149,14 +11258,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "obsidian_foundry",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "obsidian_foundry_boss_01_the_world_anvil"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_obsidian_foundry_boss_01_04",
     "equipment_code": "EQ-T12-OF-B01-04",
-    "name": "Tier 12 Earring Placeholder OF Boss 1-4",
+    "name": "Hammerspark Earrings",
     "tier": 12,
     "line_rank": "boss",
     "slot": "earring",
@@ -11176,14 +11286,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "obsidian_foundry",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "obsidian_foundry_boss_01_the_world_anvil"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_obsidian_foundry_boss_02_01",
     "equipment_code": "EQ-T12-OF-B02-01",
-    "name": "Tier 12 Axe Placeholder OF Boss 2-1",
+    "name": "Emperor's Cinder Axe",
     "tier": 12,
     "line_rank": "boss",
     "slot": "axe",
@@ -11203,14 +11314,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "obsidian_foundry",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "obsidian_foundry_boss_02_the_cinder_emperor"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_obsidian_foundry_boss_02_02",
     "equipment_code": "EQ-T12-OF-B02-02",
-    "name": "Tier 12 Legs Placeholder OF Boss 2-2",
+    "name": "Cinderguard Greaves",
     "tier": 12,
     "line_rank": "boss",
     "slot": "legs",
@@ -11230,14 +11342,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "obsidian_foundry",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "obsidian_foundry_boss_02_the_cinder_emperor"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_obsidian_foundry_boss_02_03",
     "equipment_code": "EQ-T12-OF-B02-03",
-    "name": "Tier 12 Ring Placeholder OF Boss 2-3",
+    "name": "Ember Crown Ring",
     "tier": 12,
     "line_rank": "boss",
     "slot": "ring",
@@ -11257,14 +11370,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "obsidian_foundry",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "obsidian_foundry_boss_02_the_cinder_emperor"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_moonveil_necropolis_normal_01_01",
     "equipment_code": "EQ-T13-MN-N01-01",
-    "name": "Tier 13 Legs Placeholder MN Normal 1-1",
+    "name": "Gravebound Greaves",
     "tier": 13,
     "line_rank": "normal",
     "slot": "legs",
@@ -11284,14 +11398,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "moonveil_necropolis",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "moonveil_necropolis_normal_01_revenant"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_moonveil_necropolis_normal_02_01",
     "equipment_code": "EQ-T13-MN-N02-01",
-    "name": "Tier 13 Shield Placeholder MN Normal 2-1",
+    "name": "Moonbat Wing Shield",
     "tier": 13,
     "line_rank": "normal",
     "slot": "shield",
@@ -11311,14 +11426,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "moonveil_necropolis",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "moonveil_necropolis_normal_02_moonbat"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_moonveil_necropolis_normal_03_01",
     "equipment_code": "EQ-T13-MN-N03-01",
-    "name": "Tier 13 Gloves Placeholder MN Normal 3-1",
+    "name": "Wailing Wraps",
     "tier": 13,
     "line_rank": "normal",
     "slot": "gloves",
@@ -11338,14 +11454,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "moonveil_necropolis",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "moonveil_necropolis_normal_03_specter"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_moonveil_necropolis_normal_04_01",
     "equipment_code": "EQ-T13-MN-N04-01",
-    "name": "Tier 13 Helm Placeholder MN Normal 4-1",
+    "name": "Skulker's Cowl",
     "tier": 13,
     "line_rank": "normal",
     "slot": "helm",
@@ -11365,14 +11482,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "moonveil_necropolis",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "moonveil_necropolis_normal_04_skulker"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_moonveil_necropolis_elite_01_01",
     "equipment_code": "EQ-T14-MN-E01-01",
-    "name": "Tier 14 Staff Placeholder MN Elite 1-1",
+    "name": "Mausoleum Staff",
     "tier": 14,
     "line_rank": "elite",
     "slot": "staff",
@@ -11392,14 +11510,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "moonveil_necropolis",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "moonveil_necropolis_elite_01_mausoleum_guardian"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_moonveil_necropolis_elite_01_02",
     "equipment_code": "EQ-T14-MN-E01-02",
-    "name": "Tier 14 Chest Placeholder MN Elite 1-2",
+    "name": "Guardian's Tomb Plate",
     "tier": 14,
     "line_rank": "elite",
     "slot": "chest",
@@ -11419,14 +11538,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "moonveil_necropolis",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "moonveil_necropolis_elite_01_mausoleum_guardian"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_moonveil_necropolis_elite_02_01",
     "equipment_code": "EQ-T14-MN-E02-01",
-    "name": "Tier 14 Bow Placeholder MN Elite 2-1",
+    "name": "Necromancer's Bonebow",
     "tier": 14,
     "line_rank": "elite",
     "slot": "bow",
@@ -11446,14 +11566,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "moonveil_necropolis",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "moonveil_necropolis_elite_02_moonveil_necromancer"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_moonveil_necropolis_elite_02_02",
     "equipment_code": "EQ-T14-MN-E02-02",
-    "name": "Tier 14 Boots Placeholder MN Elite 2-2",
+    "name": "Moonveil Slippers",
     "tier": 14,
     "line_rank": "elite",
     "slot": "boots",
@@ -11473,14 +11594,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "moonveil_necropolis",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "moonveil_necropolis_elite_02_moonveil_necromancer"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_moonveil_necropolis_elite_03_01",
     "equipment_code": "EQ-T14-MN-E03-01",
-    "name": "Tier 14 Sword Placeholder MN Elite 3-1",
+    "name": "Gravewind Blade",
     "tier": 14,
     "line_rank": "elite",
     "slot": "sword",
@@ -11500,14 +11622,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "moonveil_necropolis",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "moonveil_necropolis_elite_03_gravewind_assassin"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_moonveil_necropolis_elite_03_02",
     "equipment_code": "EQ-T14-MN-E03-02",
-    "name": "Tier 14 Gloves Placeholder MN Elite 3-2",
+    "name": "Assassin's Grave Gloves",
     "tier": 14,
     "line_rank": "elite",
     "slot": "gloves",
@@ -11527,14 +11650,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "moonveil_necropolis",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "moonveil_necropolis_elite_03_gravewind_assassin"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_moonveil_necropolis_elite_04_01",
     "equipment_code": "EQ-T14-MN-E04-01",
-    "name": "Tier 14 Dagger Placeholder MN Elite 4-1",
+    "name": "Crypt Lord's Stiletto",
     "tier": 14,
     "line_rank": "elite",
     "slot": "dagger",
@@ -11554,14 +11678,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "moonveil_necropolis",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "moonveil_necropolis_elite_04_crypt_lord"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_moonveil_necropolis_elite_04_02",
     "equipment_code": "EQ-T14-MN-E04-02",
-    "name": "Tier 14 Shield Placeholder MN Elite 4-2",
+    "name": "Cryptstone Shield",
     "tier": 14,
     "line_rank": "elite",
     "slot": "shield",
@@ -11581,14 +11706,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "moonveil_necropolis",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "moonveil_necropolis_elite_04_crypt_lord"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_moonveil_necropolis_boss_01_01",
     "equipment_code": "EQ-T14-MN-B01-01",
-    "name": "Tier 14 Sword Placeholder MN Boss 1-1",
+    "name": "Regent's Pale Sword",
     "tier": 14,
     "line_rank": "boss",
     "slot": "sword",
@@ -11608,14 +11734,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "moonveil_necropolis",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "moonveil_necropolis_boss_01_the_pale_regent"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_moonveil_necropolis_boss_01_02",
     "equipment_code": "EQ-T14-MN-B01-02",
-    "name": "Tier 14 Chest Placeholder MN Boss 1-2",
+    "name": "Pale Court Mail",
     "tier": 14,
     "line_rank": "boss",
     "slot": "chest",
@@ -11635,14 +11762,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "moonveil_necropolis",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "moonveil_necropolis_boss_01_the_pale_regent"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_moonveil_necropolis_boss_01_03",
     "equipment_code": "EQ-T14-MN-B01-03",
-    "name": "Tier 14 Amulet Placeholder MN Boss 1-3",
+    "name": "Regent's Locket",
     "tier": 14,
     "line_rank": "boss",
     "slot": "amulet",
@@ -11662,14 +11790,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "moonveil_necropolis",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "moonveil_necropolis_boss_01_the_pale_regent"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_moonveil_necropolis_boss_01_04",
     "equipment_code": "EQ-T14-MN-B01-04",
-    "name": "Tier 14 Earring Placeholder MN Boss 1-4",
+    "name": "Moonpale Earrings",
     "tier": 14,
     "line_rank": "boss",
     "slot": "earring",
@@ -11689,14 +11818,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "moonveil_necropolis",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "moonveil_necropolis_boss_01_the_pale_regent"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_moonveil_necropolis_boss_02_01",
     "equipment_code": "EQ-T14-MN-B02-01",
-    "name": "Tier 14 Axe Placeholder MN Boss 2-1",
+    "name": "Moon Eater Axe",
     "tier": 14,
     "line_rank": "boss",
     "slot": "axe",
@@ -11716,14 +11846,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "moonveil_necropolis",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "moonveil_necropolis_boss_02_the_moon_eater"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_moonveil_necropolis_boss_02_02",
     "equipment_code": "EQ-T14-MN-B02-02",
-    "name": "Tier 14 Legs Placeholder MN Boss 2-2",
+    "name": "Eclipse Greaves",
     "tier": 14,
     "line_rank": "boss",
     "slot": "legs",
@@ -11743,14 +11874,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "moonveil_necropolis",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "moonveil_necropolis_boss_02_the_moon_eater"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_moonveil_necropolis_boss_02_03",
     "equipment_code": "EQ-T14-MN-B02-03",
-    "name": "Tier 14 Ring Placeholder MN Boss 2-3",
+    "name": "Devoured Moon Ring",
     "tier": 14,
     "line_rank": "boss",
     "slot": "ring",
@@ -11770,14 +11902,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "moonveil_necropolis",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "moonveil_necropolis_boss_02_the_moon_eater"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_verdant_expanse_normal_01_01",
     "equipment_code": "EQ-T15-VE-N01-01",
-    "name": "Tier 15 Legs Placeholder VE Normal 1-1",
+    "name": "Gorillahide Greaves",
     "tier": 15,
     "line_rank": "normal",
     "slot": "legs",
@@ -11797,14 +11930,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "verdant_expanse",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "verdant_expanse_normal_01_gorilla"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_verdant_expanse_normal_02_01",
     "equipment_code": "EQ-T15-VE-N02-01",
-    "name": "Tier 15 Shield Placeholder VE Normal 2-1",
+    "name": "Mantis Shell Shield",
     "tier": 15,
     "line_rank": "normal",
     "slot": "shield",
@@ -11824,14 +11958,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "verdant_expanse",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "verdant_expanse_normal_02_mantis"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_verdant_expanse_normal_03_01",
     "equipment_code": "EQ-T15-VE-N03-01",
-    "name": "Tier 15 Gloves Placeholder VE Normal 3-1",
+    "name": "Bloomweave Gloves",
     "tier": 15,
     "line_rank": "normal",
     "slot": "gloves",
@@ -11851,14 +11986,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "verdant_expanse",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "verdant_expanse_normal_03_oracle"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_verdant_expanse_normal_04_01",
     "equipment_code": "EQ-T15-VE-N04-01",
-    "name": "Tier 15 Helm Placeholder VE Normal 4-1",
+    "name": "Thorncat Hood",
     "tier": 15,
     "line_rank": "normal",
     "slot": "helm",
@@ -11878,14 +12014,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "verdant_expanse",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "verdant_expanse_normal_04_thorncat"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_verdant_expanse_elite_01_01",
     "equipment_code": "EQ-T16-VE-E01-01",
-    "name": "Tier 16 Staff Placeholder VE Elite 1-1",
+    "name": "Ironbark Staff",
     "tier": 16,
     "line_rank": "elite",
     "slot": "staff",
@@ -11905,14 +12042,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "verdant_expanse",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "verdant_expanse_elite_01_elder_ironbark"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_verdant_expanse_elite_01_02",
     "equipment_code": "EQ-T16-VE-E01-02",
-    "name": "Tier 16 Chest Placeholder VE Elite 1-2",
+    "name": "Elderbark Cuirass",
     "tier": 16,
     "line_rank": "elite",
     "slot": "chest",
@@ -11932,14 +12070,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "verdant_expanse",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "verdant_expanse_elite_01_elder_ironbark"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_verdant_expanse_elite_02_01",
     "equipment_code": "EQ-T16-VE-E02-01",
-    "name": "Tier 16 Bow Placeholder VE Elite 2-1",
+    "name": "Venombloom Bow",
     "tier": 16,
     "line_rank": "elite",
     "slot": "bow",
@@ -11959,14 +12098,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "verdant_expanse",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "verdant_expanse_elite_02_venom_bloom_seer"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_verdant_expanse_elite_02_02",
     "equipment_code": "EQ-T16-VE-E02-02",
-    "name": "Tier 16 Boots Placeholder VE Elite 2-2",
+    "name": "Seer's Petal Boots",
     "tier": 16,
     "line_rank": "elite",
     "slot": "boots",
@@ -11986,14 +12126,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "verdant_expanse",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "verdant_expanse_elite_02_venom_bloom_seer"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_verdant_expanse_elite_03_01",
     "equipment_code": "EQ-T16-VE-E03-01",
-    "name": "Tier 16 Sword Placeholder VE Elite 3-1",
+    "name": "Razorvine Blade",
     "tier": 16,
     "line_rank": "elite",
     "slot": "sword",
@@ -12013,14 +12154,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "verdant_expanse",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "verdant_expanse_elite_03_razorvine_panther"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_verdant_expanse_elite_03_02",
     "equipment_code": "EQ-T16-VE-E03-02",
-    "name": "Tier 16 Gloves Placeholder VE Elite 3-2",
+    "name": "Panther Claw Grips",
     "tier": 16,
     "line_rank": "elite",
     "slot": "gloves",
@@ -12040,14 +12182,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "verdant_expanse",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "verdant_expanse_elite_03_razorvine_panther"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_verdant_expanse_elite_04_01",
     "equipment_code": "EQ-T16-VE-E04-01",
-    "name": "Tier 16 Dagger Placeholder VE Elite 4-1",
+    "name": "Warchief's Fang Dagger",
     "tier": 16,
     "line_rank": "elite",
     "slot": "dagger",
@@ -12067,14 +12210,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "verdant_expanse",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "verdant_expanse_elite_04_primal_warchief"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_verdant_expanse_elite_04_02",
     "equipment_code": "EQ-T16-VE-E04-02",
-    "name": "Tier 16 Shield Placeholder VE Elite 4-2",
+    "name": "Primal Hide Shield",
     "tier": 16,
     "line_rank": "elite",
     "slot": "shield",
@@ -12094,14 +12238,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "verdant_expanse",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "verdant_expanse_elite_04_primal_warchief"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_verdant_expanse_boss_01_01",
     "equipment_code": "EQ-T16-VE-B01-01",
-    "name": "Tier 16 Sword Placeholder VE Boss 1-1",
+    "name": "Rootking Blade",
     "tier": 16,
     "line_rank": "boss",
     "slot": "sword",
@@ -12121,14 +12266,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "verdant_expanse",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "verdant_expanse_boss_01_the_root_king"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_verdant_expanse_boss_01_02",
     "equipment_code": "EQ-T16-VE-B01-02",
-    "name": "Tier 16 Chest Placeholder VE Boss 1-2",
+    "name": "Heartwood Mail",
     "tier": 16,
     "line_rank": "boss",
     "slot": "chest",
@@ -12148,14 +12294,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "verdant_expanse",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "verdant_expanse_boss_01_the_root_king"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_verdant_expanse_boss_01_03",
     "equipment_code": "EQ-T16-VE-B01-03",
-    "name": "Tier 16 Amulet Placeholder VE Boss 1-3",
+    "name": "Seed of Ages Amulet",
     "tier": 16,
     "line_rank": "boss",
     "slot": "amulet",
@@ -12175,14 +12322,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "verdant_expanse",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "verdant_expanse_boss_01_the_root_king"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_verdant_expanse_boss_01_04",
     "equipment_code": "EQ-T16-VE-B01-04",
-    "name": "Tier 16 Earring Placeholder VE Boss 1-4",
+    "name": "Rootcurl Earrings",
     "tier": 16,
     "line_rank": "boss",
     "slot": "earring",
@@ -12202,14 +12350,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "verdant_expanse",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "verdant_expanse_boss_01_the_root_king"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_verdant_expanse_boss_02_01",
     "equipment_code": "EQ-T16-VE-B02-01",
-    "name": "Tier 16 Axe Placeholder VE Boss 2-1",
+    "name": "Verdant Maw Axe",
     "tier": 16,
     "line_rank": "boss",
     "slot": "axe",
@@ -12229,14 +12378,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "verdant_expanse",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "verdant_expanse_boss_02_the_verdant_maw"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_verdant_expanse_boss_02_02",
     "equipment_code": "EQ-T16-VE-B02-02",
-    "name": "Tier 16 Legs Placeholder VE Boss 2-2",
+    "name": "Mawvine Greaves",
     "tier": 16,
     "line_rank": "boss",
     "slot": "legs",
@@ -12256,14 +12406,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "verdant_expanse",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "verdant_expanse_boss_02_the_verdant_maw"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_verdant_expanse_boss_02_03",
     "equipment_code": "EQ-T16-VE-B02-03",
-    "name": "Tier 16 Ring Placeholder VE Boss 2-3",
+    "name": "Overgrowth Ring",
     "tier": 16,
     "line_rank": "boss",
     "slot": "ring",
@@ -12283,14 +12434,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "verdant_expanse",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "verdant_expanse_boss_02_the_verdant_maw"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_crystal_rift_normal_01_01",
     "equipment_code": "EQ-T17-CR-N01-01",
-    "name": "Tier 17 Legs Placeholder CR Normal 1-1",
+    "name": "Quartzplate Greaves",
     "tier": 17,
     "line_rank": "normal",
     "slot": "legs",
@@ -12310,14 +12462,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "crystal_rift",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "crystal_rift_normal_01_golem"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_crystal_rift_normal_02_01",
     "equipment_code": "EQ-T17-CR-N02-01",
-    "name": "Tier 17 Shield Placeholder CR Normal 2-1",
+    "name": "Shardwing Shield",
     "tier": 17,
     "line_rank": "normal",
     "slot": "shield",
@@ -12337,14 +12490,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "crystal_rift",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "crystal_rift_normal_02_shardwing"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_crystal_rift_normal_03_01",
     "equipment_code": "EQ-T17-CR-N03-01",
-    "name": "Tier 17 Gloves Placeholder CR Normal 3-1",
+    "name": "Refraction Gloves",
     "tier": 17,
     "line_rank": "normal",
     "slot": "gloves",
@@ -12364,14 +12518,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "crystal_rift",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "crystal_rift_normal_03_wisp"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_crystal_rift_normal_04_01",
     "equipment_code": "EQ-T17-CR-N04-01",
-    "name": "Tier 17 Helm Placeholder CR Normal 4-1",
+    "name": "Glint Helm",
     "tier": 17,
     "line_rank": "normal",
     "slot": "helm",
@@ -12391,14 +12546,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "crystal_rift",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "crystal_rift_normal_04_stalker"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_crystal_rift_elite_01_01",
     "equipment_code": "EQ-T18-CR-E01-01",
-    "name": "Tier 18 Staff Placeholder CR Elite 1-1",
+    "name": "Prismatic Staff",
     "tier": 18,
     "line_rank": "elite",
     "slot": "staff",
@@ -12418,14 +12574,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "crystal_rift",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "crystal_rift_elite_01_prismatic_bulwark"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_crystal_rift_elite_01_02",
     "equipment_code": "EQ-T18-CR-E01-02",
-    "name": "Tier 18 Chest Placeholder CR Elite 1-2",
+    "name": "Bulwark Crystal Plate",
     "tier": 18,
     "line_rank": "elite",
     "slot": "chest",
@@ -12445,14 +12602,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "crystal_rift",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "crystal_rift_elite_01_prismatic_bulwark"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_crystal_rift_elite_02_01",
     "equipment_code": "EQ-T18-CR-E02-01",
-    "name": "Tier 18 Bow Placeholder CR Elite 2-1",
+    "name": "Choirsong Bow",
     "tier": 18,
     "line_rank": "elite",
     "slot": "bow",
@@ -12472,14 +12630,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "crystal_rift",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "crystal_rift_elite_02_choir_of_shards"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_crystal_rift_elite_02_02",
     "equipment_code": "EQ-T18-CR-E02-02",
-    "name": "Tier 18 Boots Placeholder CR Elite 2-2",
+    "name": "Shardstep Boots",
     "tier": 18,
     "line_rank": "elite",
     "slot": "boots",
@@ -12499,14 +12658,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "crystal_rift",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "crystal_rift_elite_02_choir_of_shards"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_crystal_rift_elite_03_01",
     "equipment_code": "EQ-T18-CR-E03-01",
-    "name": "Tier 18 Sword Placeholder CR Elite 3-1",
+    "name": "Riftclaw Blade",
     "tier": 18,
     "line_rank": "elite",
     "slot": "sword",
@@ -12526,14 +12686,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "crystal_rift",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "crystal_rift_elite_03_riftclaw_prowler"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_crystal_rift_elite_03_02",
     "equipment_code": "EQ-T18-CR-E03-02",
-    "name": "Tier 18 Gloves Placeholder CR Elite 3-2",
+    "name": "Prowler Grips",
     "tier": 18,
     "line_rank": "elite",
     "slot": "gloves",
@@ -12553,14 +12714,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "crystal_rift",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "crystal_rift_elite_03_riftclaw_prowler"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_crystal_rift_elite_04_01",
     "equipment_code": "EQ-T18-CR-E04-01",
-    "name": "Tier 18 Dagger Placeholder CR Elite 4-1",
+    "name": "Warden's Shard Dagger",
     "tier": 18,
     "line_rank": "elite",
     "slot": "dagger",
@@ -12580,14 +12742,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "crystal_rift",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "crystal_rift_elite_04_crystal_warden"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_crystal_rift_elite_04_02",
     "equipment_code": "EQ-T18-CR-E04-02",
-    "name": "Tier 18 Shield Placeholder CR Elite 4-2",
+    "name": "Crystal Warden Shield",
     "tier": 18,
     "line_rank": "elite",
     "slot": "shield",
@@ -12607,14 +12770,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "crystal_rift",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "crystal_rift_elite_04_crystal_warden"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_crystal_rift_boss_01_01",
     "equipment_code": "EQ-T18-CR-B01-01",
-    "name": "Tier 18 Sword Placeholder CR Boss 1-1",
+    "name": "Crystal King's Sword",
     "tier": 18,
     "line_rank": "boss",
     "slot": "sword",
@@ -12634,14 +12798,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "crystal_rift",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "crystal_rift_boss_01_the_crystal_king"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_crystal_rift_boss_01_02",
     "equipment_code": "EQ-T18-CR-B01-02",
-    "name": "Tier 18 Chest Placeholder CR Boss 1-2",
+    "name": "Faceted Royal Mail",
     "tier": 18,
     "line_rank": "boss",
     "slot": "chest",
@@ -12661,14 +12826,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "crystal_rift",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "crystal_rift_boss_01_the_crystal_king"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_crystal_rift_boss_01_03",
     "equipment_code": "EQ-T18-CR-B01-03",
-    "name": "Tier 18 Amulet Placeholder CR Boss 1-3",
+    "name": "Kingsprism Amulet",
     "tier": 18,
     "line_rank": "boss",
     "slot": "amulet",
@@ -12688,14 +12854,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "crystal_rift",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "crystal_rift_boss_01_the_crystal_king"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_crystal_rift_boss_01_04",
     "equipment_code": "EQ-T18-CR-B01-04",
-    "name": "Tier 18 Earring Placeholder CR Boss 1-4",
+    "name": "Facet Earrings",
     "tier": 18,
     "line_rank": "boss",
     "slot": "earring",
@@ -12715,14 +12882,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "crystal_rift",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "crystal_rift_boss_01_the_crystal_king"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_crystal_rift_boss_02_01",
     "equipment_code": "EQ-T18-CR-B02-01",
-    "name": "Tier 18 Axe Placeholder CR Boss 2-1",
+    "name": "Riftsplitter Axe",
     "tier": 18,
     "line_rank": "boss",
     "slot": "axe",
@@ -12742,14 +12910,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "crystal_rift",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "crystal_rift_boss_02_the_rift_sovereign"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_crystal_rift_boss_02_02",
     "equipment_code": "EQ-T18-CR-B02-02",
-    "name": "Tier 18 Legs Placeholder CR Boss 2-2",
+    "name": "Sovereign Greaves",
     "tier": 18,
     "line_rank": "boss",
     "slot": "legs",
@@ -12769,14 +12938,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "crystal_rift",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "crystal_rift_boss_02_the_rift_sovereign"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_crystal_rift_boss_02_03",
     "equipment_code": "EQ-T18-CR-B02-03",
-    "name": "Tier 18 Ring Placeholder CR Boss 2-3",
+    "name": "Ring of the Rift",
     "tier": 18,
     "line_rank": "boss",
     "slot": "ring",
@@ -12796,14 +12966,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "crystal_rift",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "crystal_rift_boss_02_the_rift_sovereign"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_voidborne_citadel_normal_01_01",
     "equipment_code": "EQ-T19-VC-N01-01",
-    "name": "Tier 19 Legs Placeholder VC Normal 1-1",
+    "name": "Voidplate Greaves",
     "tier": 19,
     "line_rank": "normal",
     "slot": "legs",
@@ -12823,14 +12994,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "voidborne_citadel",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "voidborne_citadel_normal_01_sentinel"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_voidborne_citadel_normal_02_01",
     "equipment_code": "EQ-T19-VC-N02-01",
-    "name": "Tier 19 Shield Placeholder VC Normal 2-1",
+    "name": "Imp Horn Buckler",
     "tier": 19,
     "line_rank": "normal",
     "slot": "shield",
@@ -12850,14 +13022,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "voidborne_citadel",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "voidborne_citadel_normal_02_imp"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_voidborne_citadel_normal_03_01",
     "equipment_code": "EQ-T19-VC-N03-01",
-    "name": "Tier 19 Gloves Placeholder VC Normal 3-1",
+    "name": "Adept's Shadow Gloves",
     "tier": 19,
     "line_rank": "normal",
     "slot": "gloves",
@@ -12877,14 +13050,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "voidborne_citadel",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "voidborne_citadel_normal_03_adept"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_voidborne_citadel_normal_04_01",
     "equipment_code": "EQ-T19-VC-N04-01",
-    "name": "Tier 19 Helm Placeholder VC Normal 4-1",
+    "name": "Houndskull Helm",
     "tier": 19,
     "line_rank": "normal",
     "slot": "helm",
@@ -12904,14 +13078,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "voidborne_citadel",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "voidborne_citadel_normal_04_hound"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_voidborne_citadel_elite_01_01",
     "equipment_code": "EQ-T19-VC-E01-01",
-    "name": "Tier 19 Staff Placeholder VC Elite 1-1",
+    "name": "Citadel Staff",
     "tier": 19,
     "line_rank": "elite",
     "slot": "staff",
@@ -12931,14 +13106,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "voidborne_citadel",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "voidborne_citadel_elite_01_citadel_bulwark"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_voidborne_citadel_elite_01_02",
     "equipment_code": "EQ-T19-VC-E01-02",
-    "name": "Tier 19 Chest Placeholder VC Elite 1-2",
+    "name": "Bulwark Voidmail",
     "tier": 19,
     "line_rank": "elite",
     "slot": "chest",
@@ -12958,14 +13134,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "voidborne_citadel",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "voidborne_citadel_elite_01_citadel_bulwark"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_voidborne_citadel_elite_02_01",
     "equipment_code": "EQ-T19-VC-E02-01",
-    "name": "Tier 19 Bow Placeholder VC Elite 2-1",
+    "name": "Cantor's Hymnbow",
     "tier": 19,
     "line_rank": "elite",
     "slot": "bow",
@@ -12985,14 +13162,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "voidborne_citadel",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "voidborne_citadel_elite_02_void_cantor"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_voidborne_citadel_elite_02_02",
     "equipment_code": "EQ-T19-VC-E02-02",
-    "name": "Tier 19 Boots Placeholder VC Elite 2-2",
+    "name": "Void Cantor Boots",
     "tier": 19,
     "line_rank": "elite",
     "slot": "boots",
@@ -13012,14 +13190,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "voidborne_citadel",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "voidborne_citadel_elite_02_void_cantor"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_voidborne_citadel_elite_03_01",
     "equipment_code": "EQ-T19-VC-E03-01",
-    "name": "Tier 19 Sword Placeholder VC Elite 3-1",
+    "name": "Nightrift Blade",
     "tier": 19,
     "line_rank": "elite",
     "slot": "sword",
@@ -13039,14 +13218,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "voidborne_citadel",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "voidborne_citadel_elite_03_night_riftstalker"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_voidborne_citadel_elite_03_02",
     "equipment_code": "EQ-T19-VC-E03-02",
-    "name": "Tier 19 Gloves Placeholder VC Elite 3-2",
+    "name": "Riftstalker Grips",
     "tier": 19,
     "line_rank": "elite",
     "slot": "gloves",
@@ -13066,14 +13246,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "voidborne_citadel",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "voidborne_citadel_elite_03_night_riftstalker"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_voidborne_citadel_elite_04_01",
     "equipment_code": "EQ-T19-VC-E04-01",
-    "name": "Tier 19 Dagger Placeholder VC Elite 4-1",
+    "name": "Dread Dagger",
     "tier": 19,
     "line_rank": "elite",
     "slot": "dagger",
@@ -13093,14 +13274,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "voidborne_citadel",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "voidborne_citadel_elite_04_dread_marshal"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_voidborne_citadel_elite_04_02",
     "equipment_code": "EQ-T19-VC-E04-02",
-    "name": "Tier 19 Shield Placeholder VC Elite 4-2",
+    "name": "Marshal's Dread Shield",
     "tier": 19,
     "line_rank": "elite",
     "slot": "shield",
@@ -13120,14 +13302,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "voidborne_citadel",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "voidborne_citadel_elite_04_dread_marshal"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_voidborne_citadel_boss_01_01",
     "equipment_code": "EQ-T19-VC-B01-01",
-    "name": "Tier 19 Sword Placeholder VC Boss 1-1",
+    "name": "Null Commander's Blade",
     "tier": 19,
     "line_rank": "boss",
     "slot": "sword",
@@ -13147,14 +13330,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "voidborne_citadel",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "voidborne_citadel_boss_01_the_null_commander"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_voidborne_citadel_boss_01_02",
     "equipment_code": "EQ-T19-VC-B01-02",
-    "name": "Tier 19 Chest Placeholder VC Boss 1-2",
+    "name": "Nullplate Cuirass",
     "tier": 19,
     "line_rank": "boss",
     "slot": "chest",
@@ -13174,14 +13358,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "voidborne_citadel",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "voidborne_citadel_boss_01_the_null_commander"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_voidborne_citadel_boss_01_03",
     "equipment_code": "EQ-T19-VC-B01-03",
-    "name": "Tier 19 Amulet Placeholder VC Boss 1-3",
+    "name": "Null Sigil Amulet",
     "tier": 19,
     "line_rank": "boss",
     "slot": "amulet",
@@ -13201,14 +13386,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "voidborne_citadel",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "voidborne_citadel_boss_01_the_null_commander"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_voidborne_citadel_boss_01_04",
     "equipment_code": "EQ-T19-VC-B01-04",
-    "name": "Tier 19 Earring Placeholder VC Boss 1-4",
+    "name": "Commander's Earrings",
     "tier": 19,
     "line_rank": "boss",
     "slot": "earring",
@@ -13228,14 +13414,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "voidborne_citadel",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "voidborne_citadel_boss_01_the_null_commander"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_voidborne_citadel_boss_02_01",
     "equipment_code": "EQ-T19-VC-B02-01",
-    "name": "Tier 19 Axe Placeholder VC Boss 2-1",
+    "name": "Herald's Void Axe",
     "tier": 19,
     "line_rank": "boss",
     "slot": "axe",
@@ -13255,14 +13442,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "voidborne_citadel",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "voidborne_citadel_boss_02_the_void_herald"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_voidborne_citadel_boss_02_02",
     "equipment_code": "EQ-T19-VC-B02-02",
-    "name": "Tier 19 Legs Placeholder VC Boss 2-2",
+    "name": "Voidwalk Greaves",
     "tier": 19,
     "line_rank": "boss",
     "slot": "legs",
@@ -13282,14 +13470,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "voidborne_citadel",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "voidborne_citadel_boss_02_the_void_herald"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_voidborne_citadel_boss_02_03",
     "equipment_code": "EQ-T19-VC-B02-03",
-    "name": "Tier 19 Ring Placeholder VC Boss 2-3",
+    "name": "Herald's Ring",
     "tier": 19,
     "line_rank": "boss",
     "slot": "ring",
@@ -13309,14 +13498,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "voidborne_citadel",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "voidborne_citadel_boss_02_the_void_herald"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_astral_wastes_normal_01_01",
     "equipment_code": "EQ-T19-AW-N01-01",
-    "name": "Tier 19 Legs Placeholder AW Normal 1-1",
+    "name": "Carapace Greaves",
     "tier": 19,
     "line_rank": "normal",
     "slot": "legs",
@@ -13336,14 +13526,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "astral_wastes",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "astral_wastes_normal_01_carapace"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_astral_wastes_normal_02_01",
     "equipment_code": "EQ-T19-AW-N02-01",
-    "name": "Tier 19 Shield Placeholder AW Normal 2-1",
+    "name": "Wisplight Shield",
     "tier": 19,
     "line_rank": "normal",
     "slot": "shield",
@@ -13363,14 +13554,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "astral_wastes",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "astral_wastes_normal_02_wisp"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_astral_wastes_normal_03_01",
     "equipment_code": "EQ-T19-AW-N03-01",
-    "name": "Tier 19 Gloves Placeholder AW Normal 3-1",
+    "name": "Acolyte's Starwraps",
     "tier": 19,
     "line_rank": "normal",
     "slot": "gloves",
@@ -13390,14 +13582,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "astral_wastes",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "astral_wastes_normal_03_acolyte"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_astral_wastes_normal_04_01",
     "equipment_code": "EQ-T19-AW-N04-01",
-    "name": "Tier 19 Helm Placeholder AW Normal 4-1",
+    "name": "Riftstalker Helm",
     "tier": 19,
     "line_rank": "normal",
     "slot": "helm",
@@ -13417,14 +13610,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "astral_wastes",
-      "rank": "normal"
+      "rank": "normal",
+      "monster_id": "astral_wastes_normal_04_riftstalker"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_astral_wastes_elite_01_01",
     "equipment_code": "EQ-T20-AW-E01-01",
-    "name": "Tier 20 Staff Placeholder AW Elite 1-1",
+    "name": "Eclipse Staff",
     "tier": 20,
     "line_rank": "elite",
     "slot": "staff",
@@ -13444,14 +13638,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "astral_wastes",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "astral_wastes_elite_01_eclipse_arbiter"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_astral_wastes_elite_01_02",
     "equipment_code": "EQ-T20-AW-E01-02",
-    "name": "Tier 20 Chest Placeholder AW Elite 1-2",
+    "name": "Arbiter's Eclipse Plate",
     "tier": 20,
     "line_rank": "elite",
     "slot": "chest",
@@ -13471,14 +13666,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "astral_wastes",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "astral_wastes_elite_01_eclipse_arbiter"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_astral_wastes_elite_02_01",
     "equipment_code": "EQ-T20-AW-E02-01",
-    "name": "Tier 20 Bow Placeholder AW Elite 2-1",
+    "name": "Seer's Starbow",
     "tier": 20,
     "line_rank": "elite",
     "slot": "bow",
@@ -13498,14 +13694,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "astral_wastes",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "astral_wastes_elite_02_astral_seer"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_astral_wastes_elite_02_02",
     "equipment_code": "EQ-T20-AW-E02-02",
-    "name": "Tier 20 Boots Placeholder AW Elite 2-2",
+    "name": "Astral Treads",
     "tier": 20,
     "line_rank": "elite",
     "slot": "boots",
@@ -13525,14 +13722,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "astral_wastes",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "astral_wastes_elite_02_astral_seer"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_astral_wastes_elite_03_01",
     "equipment_code": "EQ-T20-AW-E03-01",
-    "name": "Tier 20 Sword Placeholder AW Elite 3-1",
+    "name": "Phaseclaw Blade",
     "tier": 20,
     "line_rank": "elite",
     "slot": "sword",
@@ -13552,14 +13750,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "astral_wastes",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "astral_wastes_elite_03_phaseclaw_alpha"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_astral_wastes_elite_03_02",
     "equipment_code": "EQ-T20-AW-E03-02",
-    "name": "Tier 20 Gloves Placeholder AW Elite 3-2",
+    "name": "Phase Grips",
     "tier": 20,
     "line_rank": "elite",
     "slot": "gloves",
@@ -13579,14 +13778,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "astral_wastes",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "astral_wastes_elite_03_phaseclaw_alpha"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_astral_wastes_elite_04_01",
     "equipment_code": "EQ-T20-AW-E04-01",
-    "name": "Tier 20 Dagger Placeholder AW Elite 4-1",
+    "name": "Starforged Dirk",
     "tier": 20,
     "line_rank": "elite",
     "slot": "dagger",
@@ -13606,14 +13806,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "astral_wastes",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "astral_wastes_elite_04_starforged_executioner"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_astral_wastes_elite_04_02",
     "equipment_code": "EQ-T20-AW-E04-02",
-    "name": "Tier 20 Shield Placeholder AW Elite 4-2",
+    "name": "Executioner's Starshield",
     "tier": 20,
     "line_rank": "elite",
     "slot": "shield",
@@ -13633,14 +13834,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "astral_wastes",
-      "rank": "elite"
+      "rank": "elite",
+      "monster_id": "astral_wastes_elite_04_starforged_executioner"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_astral_wastes_boss_01_01",
     "equipment_code": "EQ-T20-AW-B01-01",
-    "name": "Tier 20 Sword Placeholder AW Boss 1-1",
+    "name": "Devourer's Fang",
     "tier": 20,
     "line_rank": "boss",
     "slot": "sword",
@@ -13660,14 +13862,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "astral_wastes",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "astral_wastes_boss_01_the_astral_devourer"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_astral_wastes_boss_01_02",
     "equipment_code": "EQ-T20-AW-B01-02",
-    "name": "Tier 20 Chest Placeholder AW Boss 1-2",
+    "name": "Event Horizon Mail",
     "tier": 20,
     "line_rank": "boss",
     "slot": "chest",
@@ -13687,14 +13890,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "astral_wastes",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "astral_wastes_boss_01_the_astral_devourer"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_astral_wastes_boss_01_03",
     "equipment_code": "EQ-T20-AW-B01-03",
-    "name": "Tier 20 Amulet Placeholder AW Boss 1-3",
+    "name": "Singularity Amulet",
     "tier": 20,
     "line_rank": "boss",
     "slot": "amulet",
@@ -13714,14 +13918,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "astral_wastes",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "astral_wastes_boss_01_the_astral_devourer"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_astral_wastes_boss_01_04",
     "equipment_code": "EQ-T20-AW-B01-04",
-    "name": "Tier 20 Earring Placeholder AW Boss 1-4",
+    "name": "Starhunger Earrings",
     "tier": 20,
     "line_rank": "boss",
     "slot": "earring",
@@ -13741,14 +13946,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "astral_wastes",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "astral_wastes_boss_01_the_astral_devourer"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_astral_wastes_boss_02_01",
     "equipment_code": "EQ-T20-AW-B02-01",
-    "name": "Tier 20 Axe Placeholder AW Boss 2-1",
+    "name": "Last Light Axe",
     "tier": 20,
     "line_rank": "boss",
     "slot": "axe",
@@ -13768,14 +13974,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "astral_wastes",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "astral_wastes_boss_02_the_last_star"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_astral_wastes_boss_02_02",
     "equipment_code": "EQ-T20-AW-B02-02",
-    "name": "Tier 20 Legs Placeholder AW Boss 2-2",
+    "name": "Dying Star Greaves",
     "tier": 20,
     "line_rank": "boss",
     "slot": "legs",
@@ -13795,14 +14002,15 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "astral_wastes",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "astral_wastes_boss_02_the_last_star"
     },
     "status": "proposed_full_catalogue"
   },
   {
     "id": "gear_astral_wastes_boss_02_03",
     "equipment_code": "EQ-T20-AW-B02-03",
-    "name": "Tier 20 Ring Placeholder AW Boss 2-3",
+    "name": "Ring of the Last Star",
     "tier": 20,
     "line_rank": "boss",
     "slot": "ring",
@@ -13822,7 +14030,8 @@
     "source": {
       "type": "zone_rank_drop",
       "zone_id": "astral_wastes",
-      "rank": "boss"
+      "rank": "boss",
+      "monster_id": "astral_wastes_boss_02_the_last_star"
     },
     "status": "proposed_full_catalogue"
   }

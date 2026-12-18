@@ -14,7 +14,7 @@ Each of the 12 combat zones has two named bosses. Hearthmeadow's are **Mossback 
 | Rewards | Basic drops and a trophy, rarely the boss's equipment | World Boss rewards |
 | Gate | Sigils dropped by that zone's elites | Schedule and eligibility |
 
-This fills the "5-minute Boss Expedition" row of [MONSTER_SYSTEM §10](../catalogue/encounters/MONSTER_SYSTEM.md). Only Hearthmeadow is configured (`boss_challenges.json`); other zones get Sigils and challenges when they go live.
+This fills the "5-minute Boss Expedition" row of [MONSTER_SYSTEM §10](../catalogue/encounters/MONSTER_SYSTEM.md). All 12 zones are configured (`boss_challenges.json`; decision 120): each final boss opens the next zone, and The Last Star in Astral Wastes ends the chain.
 
 ## The loop: farm elites → earn Sigils → challenge bosses
 

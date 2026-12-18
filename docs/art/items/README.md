@@ -1,5 +1,9 @@
 # Item artwork — First Forge
 
+## Boss Sigil and trophy placeholders — 2026-12-18 (decision 120)
+
+The manifest now lists **241 items: 208 with final art and 33 placeholders** for the Sigils and trophies of Ironroot Quarry through Astral Wastes. Placeholders come from `tools/art_placeholders.py`, carry `art_status: "placeholder"`, have no PNGs, and are synced to the frontend like final art. The full list and replacement steps are in [`../MISSING_ART.md`](../MISSING_ART.md).
+
 ## Current cleanup revision — 2026-12-18
 
 Active library: **208 SVGs and 832 PNGs**, including Aether Dust. Twelve obsolete name-based inventory IDs are retired, not merged; all canonical quantities remain unchanged. Eight unused legacy drawings are archived under `retired-art/`, not exported to the frontend. Parent verification: 107 frontend tests, build, both asset checks, and 17 mounted browser checks passed (208 item + 528 equipment SVGs decoded). Backend targeted disposable-PostgreSQL verification: 80 test/subtest passes plus inventory race test, vet and build. Live rollout has not occurred. The earlier 207-item overview/archive and evidence below describe the historical baseline, not the current cleanup revision.

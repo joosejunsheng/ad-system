@@ -363,6 +363,8 @@ for monster in monsters:
             assert source['monster_id'] == monster['monster_id']
         else:
             assert source['zone_id'] == monster['zone_id'] and source['rank'] == monster['rank']
+            # Decision 118: a zone-rank template with an owner drops only from it.
+            assert source.get('monster_id', monster['monster_id']) == monster['monster_id'], (template['id'], monster['monster_id'])
 for zone_id in {m['zone_id'] for m in monsters}:
     counts, chances = Counter(), Counter()
     for rank in ['normal','elite','boss']:
@@ -446,7 +448,11 @@ by_monster = {m['monster_id']: m for m in monsters}
 for zone in boss_challenges['zones']:
     zone_bosses = {m['monster_id'] for m in monsters if m['zone_id'] == zone['zone_id'] and m['rank'] == 'boss'}
     assert {boss['monster_id'] for boss in zone['bosses']} == zone_bosses and zone['first_boss_id'] in zone_bosses and zone['final_boss_id'] in zone_bosses, zone['zone_id']
-    assert zone_order.index(zone['unlocks_zone_id']) == zone_order.index(zone['zone_id']) + 1, zone['zone_id']
+    # The last supplied zone ends the chain and unlocks nothing (decision 120).
+    if zone['zone_id'] == zone_order[-1]:
+        assert zone['unlocks_zone_id'] == '', zone['zone_id']
+    else:
+        assert zone_order.index(zone['unlocks_zone_id']) == zone_order.index(zone['zone_id']) + 1, zone['zone_id']
     assert 0 < zone['sigil_chance'] <= 1, zone['zone_id']
     # Missing configured rewards are supplied by Catalog.ApplyChallengeLoot;
     # validate authored entries exactly without changing frozen base tables.
@@ -460,6 +466,7 @@ for zone in boss_challenges['zones']:
         else:
             trophy = next(boss['trophy_item_id'] for boss in zone['bosses'] if boss['monster_id'] == monster['monster_id'])
             validate_challenge_reward(drops, trophy, 1.0)
+assert [zone['zone_id'] for zone in boss_challenges['zones']] == zone_order, 'every zone needs a boss challenge, in zone order'
 for item, price in boss_challenges['sell_prices'].items():
     assert (item in resource_ids or item in challenge_items) and isinstance(price, int) and price > 0, (item, price)
 mock = read('mock_monsters')

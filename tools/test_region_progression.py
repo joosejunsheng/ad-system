@@ -26,7 +26,7 @@ class RegionProgressionTest(unittest.TestCase):
     def test_tideglass_challenge_chain_and_rewards(self):
         content = load("boss_challenges.json")
         zones = {z["zone_id"]: z for z in content["zones"]}
-        self.assertEqual(set(zones), {"hearthmeadow", "ironroot_quarry", "tideglass_coast"})
+        self.assertEqual(len(zones), 12)
         self.assertEqual(zones["ironroot_quarry"]["unlocks_zone_id"], "tideglass_coast")
         zone = zones["tideglass_coast"]
         salt = "tideglass_coast_boss_01_the_salt_leviathan"
@@ -40,6 +40,67 @@ class RegionProgressionTest(unittest.TestCase):
                            content["sell_prices"].get(b["trophy_item_id"])) for b in zone["bosses"]],
                          [(salt, "trophy_salt_leviathan_scale", "Salt Leviathan Scale", 30),
                           (glass, "trophy_glass_reaper_shard", "Glass Reaper Shard", 30)])
+
+    def test_thornwatch_challenge_chain_and_rewards(self):
+        """Decision 119: Thornwatch opens behind a Glass Reaper win."""
+        content = load("boss_challenges.json")
+        zone = next(z for z in content["zones"] if z["zone_id"] == "thornwatch_marsh")
+        hydra = "thornwatch_marsh_boss_01_the_bog_hydra"
+        king = "thornwatch_marsh_boss_02_the_thorn_king"
+        self.assertEqual((zone["first_boss_id"], zone["final_boss_id"], zone["unlocks_zone_id"]),
+                         (hydra, king, "sunken_archive"))
+        self.assertEqual((zone["sigil_item_id"], zone["sigil_chance"]), ("sigil_thornwatch_marsh", 0.20))
+        self.assertNotIn(zone["sigil_item_id"], content["sell_prices"])
+        self.assertEqual([(b["monster_id"], b["trophy_item_id"], content["sell_prices"].get(b["trophy_item_id"]))
+                          for b in zone["bosses"]],
+                         [(hydra, "trophy_bog_hydra_fang", 30), (king, "trophy_thorn_king_crown", 30)])
+
+    def test_every_zone_has_named_per_monster_gear(self):
+        """Decisions 118 and 120: every zone names its gear and drops it only from its monster."""
+        monsters = {row["monster_id"]: row for row in load("monsters.json")["monsters"]}
+        loot = load("loot_tables.json")["loot_tables"]
+        gear = [row for row in load("equipment.json") if row["source"]["type"] in ("monster_drop", "zone_rank_drop")]
+        self.assertEqual(len(gear), 12 * 19)
+        self.assertEqual(len({row["name"] for row in gear}), len(gear))
+        owners = {}
+        for monster in monsters.values():
+            for drop in loot[monster["loot_profile"]].get("equipment_drops", []):
+                owners.setdefault(drop["template_id"], []).append(monster["monster_id"])
+        for row in gear:
+            self.assertNotIn("Placeholder", row["name"])
+            self.assertEqual(owners.get(row["id"]), [row["source"]["monster_id"]], row["id"])
+        profiles = [m["loot_profile"] for m in monsters.values()]
+        self.assertEqual(len(profiles), len(set(profiles)))
+
+    def test_challenge_chain_reaches_astral_wastes(self):
+        """Decision 120: each final boss opens the next zone; Astral Wastes ends the chain."""
+        zones = load("boss_challenges.json")["zones"]
+        order = list(dict.fromkeys(m["zone_id"] for m in load("monsters.json")["monsters"]))
+        self.assertEqual([z["zone_id"] for z in zones], order)
+        for zone, following in zip(zones, order[1:] + [""]):
+            self.assertEqual(zone["unlocks_zone_id"], following, zone["zone_id"])
+            self.assertEqual(zone["sigil_chance"], 0.20, zone["zone_id"])
+        self.assertEqual(zones[-1]["final_boss_id"], "astral_wastes_boss_02_the_last_star")
+
+    def test_gear_chance_per_kill_never_falls_zone_to_zone(self):
+        """Decision 120: deeper zones drop gear at least as often, rank by rank."""
+        monsters = load("monsters.json")["monsters"]
+        loot = load("loot_tables.json")["loot_tables"]
+        order = list(dict.fromkeys(m["zone_id"] for m in monsters))
+        previous = {}
+        for zone in order:
+            for rank in ("normal", "elite", "boss"):
+                chances = []
+                for m in monsters:
+                    drops = loot[m["loot_profile"]].get("equipment_drops", []) if m["zone_id"] == zone and m["rank"] == rank else []
+                    if drops:
+                        miss = 1.0
+                        for drop in drops:
+                            miss *= 1 - drop["chance"]
+                        chances.append(1 - miss)
+                self.assertTrue(chances, (zone, rank))
+                self.assertGreaterEqual(min(chances) + 1e-9, previous.get(rank, 0), (zone, rank))
+                previous[rank] = min(chances)
 
     def test_ironroot_exposes_all_tier_two_to_five_raw_families(self):
         resources = load("resources.json")
