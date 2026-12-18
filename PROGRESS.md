@@ -41,6 +41,13 @@ Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use 
 
 ## Work log
 
+### 2026-12-19 — Fix: Combat stuck after the shared status poll (ad-frontend 8c69de7)
+
+- **Problem:** after decision 126, Combat stopped showing a Farm. A run's first status replies carry `feed.events: null` (no kills yet); the new `mergeFarmStatus` spread that `null`, threw, and no screen received the Farm.
+- **Fix (ad-frontend):** `mergeFarmStatus` treats a missing or `null` kill list and fight log as empty; new unit test with a `null` kill list.
+- **Verification:** `npm test` 146 pass, `npm run build`. Against the running local backend (`go run ./cmd/server`, port 8787) with a throwaway local account: the Combat page loads a running Farm, a freshly started Farm plays from its first fight, kills and totals count up and the next monster appears, with no console errors.
+- **Note:** the throwaway account (`combat-check-…@example.test`) stays in the local development database.
+
 ### 2026-12-19 — Everything sells; trophies scale (decision 127; ad-backend 7adbbda, ad-frontend 88528a7)
 
 - **What changed:** every stack item and gear item has a sell price (Emblems excepted); trophies and Sigils scale with the zone; unequipped gear sells from the Inventory inspector with a confirm click.
