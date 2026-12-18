@@ -126,9 +126,13 @@ Normals are solo-only. They exist to make an 8-hour Farm interesting without mak
 
 All normals are solo-only because they populate the long Farm loop. Partying normal content creates carry/alt-account incentives without adding meaningful gameplay.
 
+> **Superseded for Farms by decision 121 (2026-12-18; design, not implemented):** 2–6 players may run one shared 8-hour Farm with monster HP ×(party size), attack +10% per extra member split across members and reduced by each member's own stats, XP +10% per extra member, solo gold, one loot roll per member to a random eligible member, a 40% equal-share eligibility rule, and disbanding into solo Farms for the remaining time on a death or leave. See `docs/DECISIONS.md` decision 121.
+
 ---
 
 ## 6. Elite and boss co-op model
+
+> Decision 121 replaces this section's Farm rules (no party XP multiplier, normals solo-only). Whether party boss challenges move to decision 121's rules is still open; until then the boss rules below stand.
 
 Every Elite and Boss is tuned to be **solo-ready** at the appropriate zone readiness. A party makes the same encounter faster; it does not unlock a separate harder version with exclusive permanent power.
 
