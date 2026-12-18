@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 10 Shield Placeholder SR Elite 4-2</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M128 29 150 51 185 45 181 77 207 96 190 166 128 226 66 166 49 96 75 77 71 45 106 51Z" fill="#577080" />
+<path d="M128 48 170 72 183 111 169 160 128 204 87 160 73 111 86 72Z" fill="#8fabb7" />
+<path d="M128 48V204L87 160 73 111 86 72Z" fill="#d0dad7" />
+<path d="M93 136 128 77 163 136 148 130 128 101 109 137Z" fill="#b4b5a9" />
+<path d="M102 155 128 136 154 155 128 184Z" fill="#577080" />
+<path d="M63 101 75 104M181 104 193 101" fill="none" stroke-width="3"/>
+</g>
+</svg>

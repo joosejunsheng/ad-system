@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Marksman</title>
+<desc>Human archer drawing a mineral bow across angular armour.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<polygon points="105,154 129,158 113,189 89,217 64,215 83,190" fill="#666a88"/>
+<polygon points="136,151 158,145 170,179 179,212 155,218 147,184 129,177" fill="#666a88"/>
+<polygon points="97,92 126,77 155,95 158,143 133,170 102,150 87,123" fill="#788fa7"/>
+<polygon points="106,99 128,92 147,104 135,142 110,136" fill="#83a7a3"/>
+<polygon points="102,70 109,45 133,39 151,57 150,85 133,103 111,91" fill="#b17c63"/>
+<polygon points="100,66 112,36 141,32 161,57 144,72 129,60 110,78" fill="#788fa7"/>
+<polygon points="112,75 124,78 121,85" fill="#d1b77d" stroke="none"/>
+<polygon points="152,75 140,78 143,85" fill="#d1b77d" stroke="none"/>
+<polygon points="96,101 80,118 105,136 131,128 135,115 108,117" fill="#b17c63"/>
+<polygon points="146,99 166,111 184,102 194,113 170,133 146,126" fill="#b17c63"/>
+<polygon points="180,66 201,76 214,123 196,173 180,183 196,125" fill="#83a7a3"/>
+<polyline points="180,66 176,125 180,183" fill="none"/>
+<polyline points="125,124 224,124" fill="none"/>
+<polygon points="211,116 230,124 211,132" fill="#c0d0bd"/>
+<polygon points="85,94 99,82 117,96 109,115 86,113" fill="#9789aa"/>
+</g>
+</svg>

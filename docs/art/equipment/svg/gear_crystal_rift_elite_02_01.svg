@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 18 Bow Placeholder CR Elite 2-1</title>
+<desc>First Forge bow; slate-blue cut plates, amethyst facets and stone prongs. Articulated layered construction. Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M 82 28 L 152 128 L 82 228" fill="none" stroke="#b3c9d7" stroke-width="3.5"/>
+<path d="M 82 28 L 140 46 L 179 89 L 169 115 L 169 141 L 179 167 L 140 210 L 82 228 L 103 202 L 147 163 L 153 141 L 147 128 L 153 115 L 147 93 L 103 54 Z" fill="#6d8199" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 104 39 L 140 46 L 179 89 L 166 104 L 149 83 Z" fill="#af8ac6" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 104 217 L 140 210 L 179 167 L 166 152 L 149 173 Z" fill="#af8ac6" stroke="#603d3c" stroke-width="4.5"/>
+<polygon points="104,39 149,83 179,89 140,46" fill="#b3c9d7"/>
+<polygon points="104,217 149,173 179,167 140,210" fill="#b3c9d7"/>
+<path d="M 142 112 L 173 112 L 173 144 L 142 144 Z" fill="#535f7a" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 148 123 L 167 123 M 148 134 L 167 134" fill="none" stroke="#af8ac6" stroke-width="4"/>
+</g>
+</svg>

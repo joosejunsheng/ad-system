@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+<title id="title">Dragonite Bar</title>
+<desc id="desc">A scale-ridged dragonite casting. First Forge original item illustration; flat facets and a transparent background.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<polygon points="43,171 143,93 174,93 203,122 203,145 96,224 68,208" fill="#853f3d" stroke="#603d3c"/><polygon points="203,127 96,206 96,224 203,145" fill="#853f3d" stroke="#603d3c"/><polygon points="96,206 68,190 68,208 96,224" fill="#853f3d" stroke="#603d3c"/><polygon points="68,190 43,153 43,171 68,208" fill="#853f3d" stroke="#603d3c"/><polygon points="43,153 143,75 174,75 203,104 203,127 96,206 68,190" fill="#bc6950" stroke="#603d3c"/><polygon points="43,153 143,75 140.566,91.2 64.5657,147.36" fill="#e5a175" stroke="none"/><polygon points="64.5657,147.36 140.566,91.2 164.126,91.2 186.166,112.08 186.166,128.64 104.846,185.52 83.5657,174" fill="#e5a175" stroke="none"/><polygon points="96,206 68,190 83.5657,174 104.846,185.52" fill="#bc6950" stroke="none"/><polyline points="64.5657,147.36 140.566,91.2" fill="none" stroke="#e5a175" stroke-width="3"/><polyline points="87,158 110,163 116,141 139,144 147,120 170,123 174,102" fill="none" stroke="#853f3d" stroke-width="4"/><polyline points="93,140 111,144 115,126 137,130 145,108 160,111" fill="none" stroke="#bc6950" stroke-width="4"/>
+</g>
+</svg>

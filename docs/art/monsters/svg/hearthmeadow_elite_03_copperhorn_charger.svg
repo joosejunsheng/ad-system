@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Copperhorn Charger</title>
+<desc>Original creature study. Flat muted material facets on a transparent canvas.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M183 116 L211 108 L221 122 L215 135" fill="none"/>
+<path d="M76 159 L64 201 L90 208 L107 171Z M155 163 L164 207 L192 207 L186 167Z" fill="#8c795f"/>
+<path d="M64 117 Q78 74 144 76 Q196 74 207 122 L201 166 L170 185 L108 179 L68 158Z" fill="#a18d6b"/>
+<path d="M139 88 L182 96 L194 126 L187 158 L161 170 L129 158Z" fill="#82785b" stroke="none"/>
+<path d="M83 105 L74 83 L95 66 L122 77 L145 68 L165 83 L189 85 L194 105 L170 116 L145 108 L121 122Z" fill="#b28b61"/>
+<path d="M75 110 L62 88 L48 81 L48 107 L34 122 L35 151 L62 174 L91 168 L111 144 L102 116Z" fill="#bca47b"/>
+<path d="M58 113 Q23 94 26 58 L39 41 L38 74 L72 88Z" fill="#c39766"/>
+<path d="M93 112 Q125 88 114 54 L101 38 L104 71 L80 90Z" fill="#c39766"/>
+<path d="M37 140 L66 132 L83 144 L78 162 L51 166 L35 155Z" fill="#d2b68b"/>
+<ellipse cx="79" cy="123" rx="4" ry="6" fill="#433638" stroke="none"/><ellipse cx="78" cy="121" rx="1.4" ry="1.8" fill="#f3dfaf" stroke="none"/>
+<path d="M46 146 L46 152 M62 145 L62 151" fill="none"/>
+<polygon points="88,82 97,79 101,97" fill="#d5b17a" stroke="none"/>
+</g></svg>

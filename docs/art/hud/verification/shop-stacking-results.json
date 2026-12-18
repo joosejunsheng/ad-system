@@ -1,0 +1,30 @@
+{
+  "redBaselineZ30": {
+    "passed": false,
+    "error": "Shop close occluded at (333, 59.40625) by H1.dash-current-view"
+  },
+  "green": [
+    {
+      "passed": true,
+      "width": 390,
+      "height": 550,
+      "closeHit": true,
+      "headerCovered": true,
+      "clickDismissed": true
+    },
+    {
+      "passed": true,
+      "width": 1440,
+      "height": 550,
+      "closeHit": true,
+      "headerCovered": true,
+      "clickDismissed": true
+    }
+  ],
+  "nativeClickPoint": {
+    "x": 333,
+    "y": 59.40625,
+    "hit": true
+  },
+  "nativeClickDismissed": true
+}

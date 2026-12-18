@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 14 Axe Placeholder MN Boss 2-1</title>
+<desc>First Forge axe; lavender-grey funerary arches, ivory bone inlay and moon clasps. Ceremonial sculpted construction with a distinct silhouette. Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(-10 128 128)">
+<path d="M 120 64 L 136 64 L 136 217 L 128 228 L 120 217 Z" fill="#6e667e" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 121 174 L 135 169 M 121 190 L 135 185 M 121 206 L 135 201" fill="none" stroke="#ebe0c7" stroke-width="4"/>
+<path d="M 116 55 Q 83 55 62 34 Q 36 77 60 131 Q 84 109 116 111 Z" fill="#9993ad" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 62 34 Q 46 83 60 131 L 76 118 Q 61 78 76 45 Z" fill="#ebe0c7" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 140 55 Q 167 58 187 42 Q 209 76 190 111 Q 163 100 140 111 Z" fill="#d6cfdf" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 112 53 L 128 35 L 145 53 L 145 114 L 128 130 L 112 114 Z" fill="#ebe0c7" stroke="#603d3c" stroke-width="4.5"/>
+<g transform="translate(128 83) scale(0.6)">
+<path d="M 0 -18 C -23 -18 -24 17 -2 20 C 7 20 14 15 17 7 C -1 15 -13 -5 0 -18 Z" fill="#ebe0c7" stroke="#603d3c" stroke-width="4.5"/>
+</g>
+</g>
+</g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+<title id="title">Silver Bar</title>
+<desc id="desc">A long octagonal silver loaf with clipped corners. First Forge original item illustration; flat facets and a transparent background.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<polygon points="45,171 159,108 181,105 207,129 207,149 96,213 70,216 45,197" fill="#929fae" stroke="#603d3c"/><polygon points="207,124 96,188 96,213 207,149" fill="#929fae" stroke="#603d3c"/><polygon points="96,188 70,191 70,216 96,213" fill="#929fae" stroke="#603d3c"/><polygon points="70,191 45,172 45,197 70,216" fill="#929fae" stroke="#603d3c"/><polygon points="45,172 45,146 45,171 45,197" fill="#929fae" stroke="#603d3c"/><polygon points="45,146 159,83 181,80 207,104 207,124 96,188 70,191 45,172" fill="#d3d8da" stroke="#603d3c"/><polygon points="45,146 159,83 151.14,97.84 64.5,143.2" fill="#fff3d9" stroke="none"/><polygon points="64.5,143.2 151.14,97.84 167.86,95.68 187.62,112.96 187.62,127.36 103.26,173.44 83.5,175.6 64.5,161.92" fill="#fff3d9" stroke="none"/><polygon points="70,191 45,172 64.5,161.92 83.5,175.6" fill="#d3d8da" stroke="none"/><polyline points="64.5,143.2 151.14,97.84" fill="none" stroke="#fff3d9" stroke-width="3"/><polyline points="87,149 165,106" fill="none" stroke="#fff3d9" stroke-width="4"/><polyline points="167,121 179,115" fill="none" stroke="#929fae" stroke-width="3"/>
+</g>
+</svg>

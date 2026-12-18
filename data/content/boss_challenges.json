@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "proposed",
-  "balance_version": "boss_challenges_2026_12_15",
+  "balance_version": "boss_challenges_2026_12_18_tideglass",
   "note": "Zone boss challenges (decision 76): Sigils from elite wins, on-demand personal boss fights with a heal cap and a time limit, bad-luck protection, trophies and shop sell prices. Boss HP and resistances live in monsters.json.",
   "rules": {
     "heal_cap": 30,
@@ -31,11 +31,57 @@
           "trophy_name": "Bramblehorn Antler Shard"
         }
       ]
+    },
+    {
+      "zone_id": "ironroot_quarry",
+      "sigil_item_id": "sigil_ironroot_quarry",
+      "sigil_name": "Ironroot Quarry Boss Sigil",
+      "sigil_chance": 0.05,
+      "first_boss_id": "ironroot_quarry_boss_01_the_quarry_king",
+      "final_boss_id": "ironroot_quarry_boss_02_the_deep_maw",
+      "unlocks_zone_id": "tideglass_coast",
+      "bosses": [
+        {
+          "monster_id": "ironroot_quarry_boss_01_the_quarry_king",
+          "trophy_item_id": "trophy_quarry_king_core",
+          "trophy_name": "Quarry King Core"
+        },
+        {
+          "monster_id": "ironroot_quarry_boss_02_the_deep_maw",
+          "trophy_item_id": "trophy_deep_maw_fang",
+          "trophy_name": "Deep Maw Fang"
+        }
+      ]
+    },
+    {
+      "zone_id": "tideglass_coast",
+      "sigil_item_id": "sigil_tideglass_coast",
+      "sigil_name": "Tideglass Coast Boss Sigil",
+      "sigil_chance": 0.05,
+      "first_boss_id": "tideglass_coast_boss_01_the_salt_leviathan",
+      "final_boss_id": "tideglass_coast_boss_02_the_glass_reaper",
+      "unlocks_zone_id": "thornwatch_marsh",
+      "bosses": [
+        {
+          "monster_id": "tideglass_coast_boss_01_the_salt_leviathan",
+          "trophy_item_id": "trophy_salt_leviathan_scale",
+          "trophy_name": "Salt Leviathan Scale"
+        },
+        {
+          "monster_id": "tideglass_coast_boss_02_the_glass_reaper",
+          "trophy_item_id": "trophy_glass_reaper_shard",
+          "trophy_name": "Glass Reaper Shard"
+        }
+      ]
     }
   ],
   "sell_prices": {
     "trophy_pilfered_pantry_hoard": 30,
     "trophy_bramblehorn_antler_shard": 30,
+    "trophy_quarry_king_core": 30,
+    "trophy_deep_maw_fang": 30,
+    "trophy_salt_leviathan_scale": 30,
+    "trophy_glass_reaper_shard": 30,
     "ore_01": 2,
     "ore_02": 4,
     "ore_03": 6,

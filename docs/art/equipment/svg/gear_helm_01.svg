@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc"><title id="title">Copper Helm</title><desc id="desc">Original storybook medieval equipment illustration; transparent background. Catalogue ID gear_helm_01.</desc><g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M57 117 Q53 55 109 39 Q148 26 179 56 Q200 77 197 118 L204 184 L170 212 L144 197 L112 197 L84 211 L52 187Z" fill="#b46e53"/>
+<path d="M65 111 Q61 61 112 47 Q153 35 178 68 Q191 87 190 111Z" fill="#cf9069"/>
+<path d="M75 103 Q75 64 112 54 Q105 75 109 109Z" fill="#edbc8c" stroke="none"/>
+<path d="M144 49 Q175 57 185 86 L190 109 L148 109Z" fill="#b87959" stroke="none"/>
+<path d="M64 114 L111 121 L115 152 L73 143Z M145 121 L192 114 L183 143 L141 152Z" fill="#49383b"/>
+<path d="M111 46 L135 43 L145 116 L139 173 L117 173 L110 117Z" fill="#dca578"/>
+<path d="M117 52 L122 111 L125 162" fill="none" stroke="#ffe0aa" stroke-width="4"/>
+<path d="M65 149 L107 159 L109 192 L86 202 L61 182Z M149 159 L190 148 L195 181 L170 203 L147 192Z" fill="#cf9069"/>
+<path d="M72 160 L93 166 M162 166 L181 160" fill="none" stroke="#f1c596" stroke-width="4"/>
+<path d="M75 179 L95 184 M161 184 L181 178" fill="none" stroke="#8c5747" stroke-width="3.5"/>
+</g></svg>

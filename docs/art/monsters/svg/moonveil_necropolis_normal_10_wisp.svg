@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Wisp</title>
+<desc>Original creature illustration. Transparent flat-facet elemental anatomy; normal silhouette.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M168 45 Q119 31 90 76 Q61 111 85 151 Q100 184 139 184 Q116 199 97 212 Q168 213 185 167 Q191 138 170 119 Q145 145 121 124 Q98 100 121 72 Q139 50 168 45Z" fill="#7b788a"/>
+<path d="M155 56 Q116 57 102 88 Q89 117 109 137 Q127 155 151 145 Q157 168 135 179 Q173 171 171 145 L161 133 Q129 147 111 123 Q92 93 123 68Z" fill="#a9b9aa"/>
+<polygon points="115,80 138,74 156,89 154,112 137,128 116,115 107,97" fill="#b6b6b0"/>
+<polygon points="115,94 128,96 126,105 116,104" fill="#44434e"/>
+<polygon points="137,95 149,92 148,103 137,106" fill="#44434e"/>
+<polygon points="127,112 137,111 133,119" fill="#e5d8b7"/>
+<polygon points="56,68 70,57 77,77 66,87" fill="#d5c7a1"/>
+<polygon points="181,77 195,64 205,83 192,99" fill="#d5c7a1"/>
+<polygon points="47,131 62,123 71,143 58,154" fill="#d5c7a1"/>
+<polygon points="193,178 208,184 200,203 184,199" fill="#d5c7a1"/>
+</g>
+</svg>

@@ -1,0 +1,36 @@
+{
+  "scope": "Ironroot internal activation only",
+  "active_canonical_zones": [
+    "hearthmeadow",
+    "ironroot_quarry"
+  ],
+  "requires": "Bramblehorn victory",
+  "targeted_postgres_tests": 108,
+  "failed": 0,
+  "skipped": 0,
+  "validator_tests": 5,
+  "content_validator": "passed",
+  "accepted_content_sha256": {
+    "monsters.json": "2638d92703b400ffb17373ac17aa3e625e1c1418d64271d21c40013618ee8075",
+    "recipes.json": "ec899531785dec8b8ff6bc271d9eac149c5e62aa287decb16635f736065cb68d",
+    "armour_stats.json": "26c8f2d8665ec68aa5237b265b28827b41c0fd11cf836ef36d4b33ba52fa5abf",
+    "monsters.validation.json": "15c156cabb2ddc3280d0f3403dbe16562d4cb643fd7d4d27020b1fcc943aa66c",
+    "loot_tables.json": "cedf76f0cf65a15c0d2233f182092aa7394056fc09c706a092a5545c10f31ca6",
+    "mock_monsters.json": "80f79bdb2a90e9a76555a67d0090b69f3bd3bbb6d9de156ea22c00e1d94fc854",
+    "combat_balance.json": "261532a1e59a3cc0dfd14dd0bcfe3c9fdc105277d05f6df2725d1ce932cc90bd",
+    "monsters.csv": "4900732390784821df295144473888cf07d2de50228e05324c05e01d36d8ea4e",
+    "equipment.json": "9e63e0e1531b287c3ef970039866ffb131b9920958b4f6b0789b5194ead426ad",
+    "weapon_stats.json": "075aabe751fb38a35c65189584f77e5df57afa831d3e94e389d3d3353f86b6a7"
+  },
+  "accepted_content_unchanged": true,
+  "balance_simulations": "reused accepted December 17 evidence; not rerun",
+  "runtime": {
+    "pid": 14007,
+    "healthz": "ok",
+    "unauthenticated_zones_status": 401,
+    "account_unlock_or_inventory_mutated_for_test": false
+  },
+  "review": "passed_no_blockers; read-only review; Python validator separately verified by parent",
+  "committed": false,
+  "later_zones_active": false
+}

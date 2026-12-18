@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Slime</title>
+<desc>Original creature illustration. normal ooze; transparent background.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M65 162 Q51 138 68 110 L89 105 Q88 77 114 70 Q145 62 159 88 L161 114 Q195 111 202 141 L198 162 Q222 168 220 191 L201 207 L169 205 L153 215 L130 208 L105 213 L86 203 L57 205 L36 191 Q32 168 65 162Z" fill="#879568"/>
+<path d="M56 183 Q73 169 79 141 L90 125 L99 99 L120 87 L134 97 L127 120 L142 141 L138 168 L158 184 L184 181 L202 192 L180 199 L155 195 L133 203 L107 198 L83 195 L57 196Z" fill="#acb581" stroke="none"/>
+<path d="M134 103 Q153 114 160 137 L180 139 L186 164 L174 177 L153 169 L148 145 L134 135Z" fill="#686448" stroke="none"/>
+<ellipse cx="100" cy="138" rx="6" ry="9" fill="#603d3c" stroke="none"/>
+<ellipse cx="142" cy="143" rx="6" ry="9" fill="#603d3c" stroke="none"/>
+<path d="M107 162 Q121 172 135 162" fill="#686448"/>
+<path d="M85 103 L79 78 L90 84 L102 70 L105 91Z" fill="#8d7558"/>
+<path d="M174 149 L181 126 L194 132 L193 152Z" fill="#8d7558"/>
+<polygon points="108,188 119,182 126,192 116,199" fill="#9d9573" stroke="none"/>
+</g></svg>

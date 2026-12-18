@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Ooze</title>
+<desc>Lobed liquid ooze carrying embedded mineral prisms.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M39 182 Q33 151 65 143 Q57 112 76 95 Q94 68 119 82 Q142 49 165 75 Q191 83 186 120 Q214 125 210 154 Q232 167 222 192 Q203 216 174 205 Q152 225 124 211 Q89 225 69 207 Q38 217 30 195 Z" fill="#83a7a3"/>
+<path d="M53 183 Q65 166 91 165 Q102 137 126 149 Q142 128 164 143 Q192 141 201 170 L205 192 174 195 145 207 119 195 88 205 Z" fill="#788fa7" stroke="none"/>
+<polygon points="87,67 108,92.35 101.28,129.4 87,145 72.72,129.4 66,92.35" fill="#9789aa"/>
+<polygon points="87,67 87,145 72.72,129.4 66,92.35" fill="#c0d0bd" stroke="none"/>
+<polyline points="87,67 87,145" fill="none"/>
+<polygon points="145,33 166,64.2 159.28,109.8 145,129 130.72,109.8 124,64.2" fill="#83a7a3"/>
+<polygon points="145,33 145,129 130.72,109.8 124,64.2" fill="#c0d0bd" stroke="none"/>
+<polyline points="145,33 145,129" fill="none"/>
+<polygon points="185,98 204,120.1 197.92,152.4 185,166 172.08,152.4 166,120.1" fill="#788fa7"/>
+<polygon points="185,98 185,166 172.08,152.4 166,120.1" fill="#c0d0bd" stroke="none"/>
+<polyline points="185,98 185,166" fill="none"/>
+<ellipse cx="113" cy="154" rx="6" ry="8" fill="#603d3c" stroke="none"/>
+<ellipse cx="153" cy="154" rx="6" ry="8" fill="#603d3c" stroke="none"/>
+<path d="M119 176 Q133 187 147 174" fill="none"/>
+<polygon points="63,190 80,174 96,194" fill="#c0d0bd" stroke="none"/>
+</g>
+</svg>

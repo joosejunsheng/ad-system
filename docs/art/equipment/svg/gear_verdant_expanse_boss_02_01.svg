@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 16 Axe Placeholder VE Boss 2-1</title>
+<desc>First Forge axe; forest-green living bark, folded vine leaves and old-gold bindings. Ceremonial sculpted construction with a distinct silhouette. Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(-10 128 128)">
+<path d="M 120 64 L 136 64 L 136 217 L 128 228 L 120 217 Z" fill="#795b43" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 121 174 L 135 169 M 121 190 L 135 185 M 121 206 L 135 201" fill="none" stroke="#bda56a" stroke-width="4"/>
+<path d="M 120 58 Q 89 30 57 40 Q 43 79 59 133 Q 86 118 113 106 L 145 93 Q 167 97 184 114 L 194 83 L 181 51 L 145 64 Z" fill="#537756" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 57 40 Q 51 94 59 133 L 77 123 Q 67 77 77 44 Z" fill="#bda56a" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 145 64 L 181 51 L 194 83 L 184 114 L 176 81 Z" fill="#8ca673" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 81 62 Q 105 72 120 86 M 79 107 L 105 93" fill="none" stroke="#8ca673" stroke-width="4"/>
+<path d="M 115 57 L 140 60 L 142 111 L 116 117 Z" fill="#795b43" stroke="#603d3c" stroke-width="4.5"/>
+<g transform="translate(128 84) scale(0.7)">
+<path d="M -15 16 Q -25 -9 17 -23 Q 24 10 -15 16 Z" fill="#8ca673" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M -15 16 L 13 -16 M -2 2 L -11 -5" fill="none" stroke="#603d3c" stroke-width="3"/>
+</g>
+</g>
+</g>
+</svg>

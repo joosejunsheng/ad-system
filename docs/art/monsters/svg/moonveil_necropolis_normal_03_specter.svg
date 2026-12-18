@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Specter</title>
+<desc>Original creature illustration. Transparent flat-facet undead anatomy; normal silhouette.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M88 101 Q89 55 127 45 Q169 53 167 100 L197 131 187 164 165 151 178 210 149 198 131 223 115 201 82 213 93 151 71 167 57 136Z" fill="#777589"/>
+<polygon points="94,103 109,114 104,156 91,191 96,146 78,151 70,137" fill="#7b788a"/>
+<polygon points="143,114 163,103 185,136 177,150 160,144 170,194 147,182 133,209" fill="#44434e"/>
+<polygon points="107,75 128,65 149,76 151,102 139,129 119,129 105,103" fill="#d5c7a1"/>
+<polygon points="111,87 125,84 123,100 111,103" fill="#44434e"/>
+<polygon points="134,84 147,87 146,103 135,100" fill="#44434e"/>
+<polygon points="125,106 133,106 137,119 122,119" fill="#44434e"/>
+<polygon points="80,139 66,152 47,151 37,164 41,176 49,164 58,171 77,165 90,150" fill="#b6b6b0"/>
+<polygon points="178,141 192,152 209,151 219,164 215,176 207,164 198,171 179,165 167,151" fill="#b6b6b0"/>
+<path d="M115 139 L128 151 L143 139 M111 155 L128 166 L146 153" fill="none"/>
+</g>
+</svg>

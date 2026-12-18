@@ -1,0 +1,322 @@
+[
+  {
+    "id": "moonveil_necropolis_normal_03_specter",
+    "svg_sha256": "2788088b04b1612a0d8dcc4ce774863f0ed92aab0564094d826aa44e6aa43caf",
+    "png_sha256": "e812b152d30f4b978c05880895125b199f7be79fa447e7de48883e5fbc95a4db",
+    "size": 40,
+    "opaque": 484,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_normal_03_specter",
+    "svg_sha256": "2788088b04b1612a0d8dcc4ce774863f0ed92aab0564094d826aa44e6aa43caf",
+    "png_sha256": "c29732cdab7d8aa6aeba787b46790a0b293f7da61cdb933b79ec7742806089dc",
+    "size": 64,
+    "opaque": 1142,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_normal_03_specter",
+    "svg_sha256": "2788088b04b1612a0d8dcc4ce774863f0ed92aab0564094d826aa44e6aa43caf",
+    "png_sha256": "974a3ba6b4f91201382153f71120678402d6fc761746a2eb0c5b99bd46201552",
+    "size": 128,
+    "opaque": 4454,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_normal_03_specter",
+    "svg_sha256": "2788088b04b1612a0d8dcc4ce774863f0ed92aab0564094d826aa44e6aa43caf",
+    "png_sha256": "f71d24066767bce38f1ff76b7e43f6b7b867e6896b0e721d432ffbbcfb2baad4",
+    "size": 256,
+    "opaque": 17461,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_normal_04_skulker",
+    "svg_sha256": "c51f8506c2f8d8c9e9d79df736990226f00a1077f9c2728cfff13ce9e784d1ff",
+    "png_sha256": "c049fe5ba81ebbbdcf3c787033621886a9ed24eb5f7846c06c12409f81970e54",
+    "size": 40,
+    "opaque": 412,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_normal_04_skulker",
+    "svg_sha256": "c51f8506c2f8d8c9e9d79df736990226f00a1077f9c2728cfff13ce9e784d1ff",
+    "png_sha256": "a29a52321f09b2cfcddb65085d4987d90caa46453f50499d3b1a503261697f43",
+    "size": 64,
+    "opaque": 987,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_normal_04_skulker",
+    "svg_sha256": "c51f8506c2f8d8c9e9d79df736990226f00a1077f9c2728cfff13ce9e784d1ff",
+    "png_sha256": "48a71b2f2b3896eaddf7cdc771245410392aaf257847f5ef0cf4dd0f263fcb65",
+    "size": 128,
+    "opaque": 3667,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_normal_04_skulker",
+    "svg_sha256": "c51f8506c2f8d8c9e9d79df736990226f00a1077f9c2728cfff13ce9e784d1ff",
+    "png_sha256": "144cac36d3602f4bb14ee83da234ce39410499f32ce124c9c6f72c85283a216d",
+    "size": 256,
+    "opaque": 14344,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_normal_05_soulflame",
+    "svg_sha256": "f6d48e6ff984a22ee6912bb87817516b9f2ec01dffb41ab8c231fd02b1a51800",
+    "png_sha256": "f685d439d802619bdc60182c55b96b2a56d3e40a6efb22b48b11778bb820e203",
+    "size": 40,
+    "opaque": 428,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_normal_05_soulflame",
+    "svg_sha256": "f6d48e6ff984a22ee6912bb87817516b9f2ec01dffb41ab8c231fd02b1a51800",
+    "png_sha256": "3cb50cd36b95304e52e11ed92124694bbff7173bbc490e7a4b3918615ae2386c",
+    "size": 64,
+    "opaque": 1013,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_normal_05_soulflame",
+    "svg_sha256": "f6d48e6ff984a22ee6912bb87817516b9f2ec01dffb41ab8c231fd02b1a51800",
+    "png_sha256": "363015216734c3073cd029c0761a1165a3300cedcab1399e80d51ac88a5c8664",
+    "size": 128,
+    "opaque": 3902,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_normal_05_soulflame",
+    "svg_sha256": "f6d48e6ff984a22ee6912bb87817516b9f2ec01dffb41ab8c231fd02b1a51800",
+    "png_sha256": "32a2381afb9530f8c60c187e9232a8852726cf29c5211dea070bf6555fd08ae2",
+    "size": 256,
+    "opaque": 15120,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_normal_06_tombbreaker",
+    "svg_sha256": "d0b1619ddc17a1294c708dcbb01681ad2bbeb0596421b0e6bf03be57f9c3d2c0",
+    "png_sha256": "cf7fc6c81106c4a8fed467576063f7376c2c91d533e9eb436864a57a97ca08cd",
+    "size": 40,
+    "opaque": 564,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_normal_06_tombbreaker",
+    "svg_sha256": "d0b1619ddc17a1294c708dcbb01681ad2bbeb0596421b0e6bf03be57f9c3d2c0",
+    "png_sha256": "eecfa5a862c1e4f75583bac0337ffe6fe11e8596ece53fd58ee33fb9f71d391b",
+    "size": 64,
+    "opaque": 1375,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_normal_06_tombbreaker",
+    "svg_sha256": "d0b1619ddc17a1294c708dcbb01681ad2bbeb0596421b0e6bf03be57f9c3d2c0",
+    "png_sha256": "d7f6b555b4169242f7e9a9de9e4b2758c5f80d4f932dbfceeca099d056034293",
+    "size": 128,
+    "opaque": 5181,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_normal_06_tombbreaker",
+    "svg_sha256": "d0b1619ddc17a1294c708dcbb01681ad2bbeb0596421b0e6bf03be57f9c3d2c0",
+    "png_sha256": "81936d88f88e4ad32538b2daa87775fab0c52c214d7d599081edb4113bf08864",
+    "size": 256,
+    "opaque": 20223,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_normal_07_mimic",
+    "svg_sha256": "02f68984007f91360724a7529ccfe8c769733b18c6432647941b3b5eb6aae81d",
+    "png_sha256": "0cfaabf4eaed8d29083d024e4c40a9aeabaa975da1ce2405b2202dc655033003",
+    "size": 40,
+    "opaque": 596,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_normal_07_mimic",
+    "svg_sha256": "02f68984007f91360724a7529ccfe8c769733b18c6432647941b3b5eb6aae81d",
+    "png_sha256": "e63efcfb2c5d923983ba69cf0a4c8179085716dd9686373b09bbc5bf8b67ac89",
+    "size": 64,
+    "opaque": 1443,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_normal_07_mimic",
+    "svg_sha256": "02f68984007f91360724a7529ccfe8c769733b18c6432647941b3b5eb6aae81d",
+    "png_sha256": "22ba29a99cc14f7df813ef5fc90810aa94d665aa757bf2a9a78543b3ee116cc3",
+    "size": 128,
+    "opaque": 5625,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_normal_07_mimic",
+    "svg_sha256": "02f68984007f91360724a7529ccfe8c769733b18c6432647941b3b5eb6aae81d",
+    "png_sha256": "1a5c922ad0f3a00c50f521f6842624d4e00d345830ecccf332a198d06fc87eac",
+    "size": 256,
+    "opaque": 22119,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_normal_08_archer",
+    "svg_sha256": "6ff958596a90f005e72255cdb08c8aa9b074ff0d227b569ef1253d8e2fc2df25",
+    "png_sha256": "c8ea600697ac4d5ff31e459781608e071c0dd64883ab9fb70977be6a345d08b7",
+    "size": 40,
+    "opaque": 514,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_normal_08_archer",
+    "svg_sha256": "6ff958596a90f005e72255cdb08c8aa9b074ff0d227b569ef1253d8e2fc2df25",
+    "png_sha256": "da9df6d9e439daea40edc526ea9adb76dfa3a14ad1676db52be31ecda4f8d629",
+    "size": 64,
+    "opaque": 1173,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_normal_08_archer",
+    "svg_sha256": "6ff958596a90f005e72255cdb08c8aa9b074ff0d227b569ef1253d8e2fc2df25",
+    "png_sha256": "362ac75abbe1963df907f651af3778990a1fb0cebcee2ff402be0159d11e90bc",
+    "size": 128,
+    "opaque": 4333,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_normal_08_archer",
+    "svg_sha256": "6ff958596a90f005e72255cdb08c8aa9b074ff0d227b569ef1253d8e2fc2df25",
+    "png_sha256": "8a7ab7e85f55b9b0e56cbeb34e3771692cc76e91f1faa71e796dd5cb90d99b5f",
+    "size": 256,
+    "opaque": 16850,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_normal_09_shade",
+    "svg_sha256": "dd9fa6563b8f7f1088b85c5c6e20f95660ce38077bdc05e72d1622f0d5d012c2",
+    "png_sha256": "ba66eae660395c51edb0df86de4e68ac0888e1ef1f8a9fe198afca4af0675803",
+    "size": 40,
+    "opaque": 493,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_normal_09_shade",
+    "svg_sha256": "dd9fa6563b8f7f1088b85c5c6e20f95660ce38077bdc05e72d1622f0d5d012c2",
+    "png_sha256": "ec9c262d6c0d8f924953032e560520141414b8cc2ebb5caf800d481b0f8a9d0e",
+    "size": 64,
+    "opaque": 1151,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_normal_09_shade",
+    "svg_sha256": "dd9fa6563b8f7f1088b85c5c6e20f95660ce38077bdc05e72d1622f0d5d012c2",
+    "png_sha256": "51f2d1a144de7ebaee1ecf5ddce86e28f589f595be457606ffc4851e7dedf3b3",
+    "size": 128,
+    "opaque": 4426,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_normal_09_shade",
+    "svg_sha256": "dd9fa6563b8f7f1088b85c5c6e20f95660ce38077bdc05e72d1622f0d5d012c2",
+    "png_sha256": "4b5a01e51c28f766f4b9def09afa5313afc88abce496a486df25173214941b66",
+    "size": 256,
+    "opaque": 17392,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_normal_10_wisp",
+    "svg_sha256": "e8b2a286b19dfdd5a4110bd305177284f311a74bfbe09f8dac42ec0977864bcd",
+    "png_sha256": "6c8ba213d35aebc9fedac57db08a07386c290738f549c25131e3154142f5d061",
+    "size": 40,
+    "opaque": 456,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_normal_10_wisp",
+    "svg_sha256": "e8b2a286b19dfdd5a4110bd305177284f311a74bfbe09f8dac42ec0977864bcd",
+    "png_sha256": "e0ce72990225232f74788febc165254d3ea1744eed06745895c5d6d8f60bbffc",
+    "size": 64,
+    "opaque": 1047,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_normal_10_wisp",
+    "svg_sha256": "e8b2a286b19dfdd5a4110bd305177284f311a74bfbe09f8dac42ec0977864bcd",
+    "png_sha256": "ea9a02f1bf92b515ce6d743d973e186290f2b3fc6e2b46bc3e02f3fb0cf6a187",
+    "size": 128,
+    "opaque": 3951,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_normal_10_wisp",
+    "svg_sha256": "e8b2a286b19dfdd5a4110bd305177284f311a74bfbe09f8dac42ec0977864bcd",
+    "png_sha256": "47eec4061cd01ffc9351c1f5819cf6b728cc9335942bfe23f5100781e5a7b7e2",
+    "size": 256,
+    "opaque": 15278,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_normal_11_scarab",
+    "svg_sha256": "f9e946fa10876a2878c348053d393f23e478c034dd292310626c790d334636f3",
+    "png_sha256": "d1501b0ef0ed5f4d8532064aa1d92407f2da36e916a8b3a99758c9678a97cd52",
+    "size": 40,
+    "opaque": 526,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_normal_11_scarab",
+    "svg_sha256": "f9e946fa10876a2878c348053d393f23e478c034dd292310626c790d334636f3",
+    "png_sha256": "2294218d438c4400d940799cfcff16d974328b457c1a7e2b535415fbe488b014",
+    "size": 64,
+    "opaque": 1249,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_normal_11_scarab",
+    "svg_sha256": "f9e946fa10876a2878c348053d393f23e478c034dd292310626c790d334636f3",
+    "png_sha256": "41638e3e54e541eaf9f844a39454258cef0e6e18bdc186543832b49c1feeb721",
+    "size": 128,
+    "opaque": 4674,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_normal_11_scarab",
+    "svg_sha256": "f9e946fa10876a2878c348053d393f23e478c034dd292310626c790d334636f3",
+    "png_sha256": "ea2c1fbe55b42d5c549bc440853aeb032d99f2312b55ed63cdfaf93d94145d2e",
+    "size": 256,
+    "opaque": 18099,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_normal_12_priest",
+    "svg_sha256": "43abe8ce0c924cf48fe66af87aeccdcce7fe7b789d5ce1522a94990ed2ea3e2c",
+    "png_sha256": "9b85bb7d82e1c4c36e49519ca1c820a6afd8b719ff3c070d7dada1f7d684db80",
+    "size": 40,
+    "opaque": 488,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_normal_12_priest",
+    "svg_sha256": "43abe8ce0c924cf48fe66af87aeccdcce7fe7b789d5ce1522a94990ed2ea3e2c",
+    "png_sha256": "5e8b8e54e2f1115ccf3011ae57c18d035d86ab33c3e4e097e9ec7907f347a5e9",
+    "size": 64,
+    "opaque": 1157,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_normal_12_priest",
+    "svg_sha256": "43abe8ce0c924cf48fe66af87aeccdcce7fe7b789d5ce1522a94990ed2ea3e2c",
+    "png_sha256": "fb40ca9dc062ff6c390b0332ddd635032d14859bc96c1c7d992aa5da6faa4291",
+    "size": 128,
+    "opaque": 4328,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_normal_12_priest",
+    "svg_sha256": "43abe8ce0c924cf48fe66af87aeccdcce7fe7b789d5ce1522a94990ed2ea3e2c",
+    "png_sha256": "ca3517c640851d92c325bb75b34eda00a0f479bd2f8a3acc5517f6d2944dd747",
+    "size": 256,
+    "opaque": 16562,
+    "edge": 0
+  }
+]

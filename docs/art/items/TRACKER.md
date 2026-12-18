@@ -1,0 +1,219 @@
+# Item artwork tracker
+
+## Current cleanup revision — 2026-12-18
+
+Active library: **208 SVGs and 832 PNGs**, including Aether Dust. Twelve obsolete name-based inventory IDs are retired, not merged; all canonical quantities remain unchanged. Eight unused legacy drawings are archived under `retired-art/`, not exported to the frontend. Parent verification: 107 frontend tests, build, both asset checks, and 17 mounted browser checks passed (208 item + 528 equipment SVGs decoded). Backend targeted disposable-PostgreSQL verification: 80 test/subtest passes plus inventory race test, vet and build. Live rollout has not occurred. The earlier 207-item overview/archive and evidence below describe the historical baseline, not the current cleanup revision.
+
+## Historical 207-item baseline
+
+
+**207/207 illustrated, raster-verified, frontend-mapped and decoded.** 205 new illustrations, two preserved potion masters; 828 PNGs. All individual new-art approval remains separate. Proposed Trade Writ is artwork only.
+
+- [x] `ore_01` — Copper Ore: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `wood_01` — Willow Log: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `herb_01` — Dewmint: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `fish_01` — Pond Minnow: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `gem_01` — Quartz: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `hide_01` — Mossrat Hide: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `fibre_01` — Flax: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `bar_01` — Copper Bar: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `food_01` — Pond Minnow Broth: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `potion_01` — Dewmint Tonic: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `ore_02` — Tin Ore: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `wood_02` — Birch Log: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `herb_02` — Meadowleaf: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `fish_02` — Brook Perch: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `gem_02` — Agate: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `hide_02` — Bramble Hare Hide: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `fibre_02` — Nettle: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `bar_02` — Tin Bar: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `food_02` — Brook Perch Skewers: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `potion_02` — Meadowleaf Elixir: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `ore_03` — Iron Ore: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `wood_03` — Pine Log: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `herb_03` — Bitterroot: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `fish_03` — River Trout: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `gem_03` — Jasper: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `hide_03` — Grove Boar Hide: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `fibre_03` — Hemp: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `bar_03` — Iron Bar: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `food_03` — River Trout Stew: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `potion_03` — Bitterroot Draught: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `ore_04` — Coalstone Ore: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `wood_04` — Oak Log: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `herb_04` — Honeybell: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `fish_04` — Silver Carp: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `gem_04` — Carnelian: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `hide_04` — Hill Wolf Hide: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `fibre_04` — Cotton: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `bar_04` — Coalstone Bar: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `food_04` — Silver Carp Pie: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `potion_04` — Honeybell Essence: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `ore_05` — Silver Ore: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `wood_05` — Maple Log: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `herb_05` — Foxsage: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `fish_05` — Redfin Bass: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `gem_05` — Citrine: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `hide_05` — Reed Stag Hide: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `fibre_05` — River Reed: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `bar_05` — Silver Bar: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `food_05` — Redfin Bass Broth: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `potion_05` — Foxsage Tonic: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `ore_06` — Gold Ore: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `wood_06` — Ash Log: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `herb_06` — Riverbalm: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `fish_06` — Marsh Eel: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `gem_06` — Garnet: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `hide_06` — Marsh Crocodile Hide: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `fibre_06` — Marsh Silk: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `bar_06` — Gold Bar: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `food_06` — Marsh Eel Skewers: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `potion_06` — Riverbalm Elixir: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `ore_07` — Cobalt Ore: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `wood_07` — Cedar Log: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `herb_07` — Thornmoss: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `fish_07` — Lake Salmon: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `gem_07` — Amethyst: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `hide_07` — Cave Bear Hide: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `fibre_07` — Cave Floss: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `bar_07` — Cobalt Bar: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `food_07` — Lake Salmon Stew: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `potion_07` — Thornmoss Draught: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `ore_08` — Nickel Ore: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `wood_08` — Walnut Log: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `herb_08` — Cinderfern: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `fish_08` — Stone Catfish: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `gem_08` — Aquamarine: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `hide_08` — Ash Jackal Hide: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `fibre_08` — Ashgrass: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `bar_08` — Nickel Bar: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `food_08` — Stone Catfish Pie: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `potion_08` — Cinderfern Essence: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `ore_09` — Chromite Ore: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `wood_09` — Yew Log: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `herb_09` — Bluecap: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `fish_09` — Bluegill Bream: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `gem_09` — Sapphire: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `hide_09` — Lake Drake Hide: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `fibre_09` — Blue Linen: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `bar_09` — Chromite Bar: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `food_09` — Bluegill Bream Broth: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `potion_09` — Bluecap Tonic: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `ore_10` — Titanium Ore: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `wood_10` — Ironwood Log: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `herb_10` — Silvernettle: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `fish_10` — Ironjaw Pike: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `gem_10` — Ruby: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `hide_10` — Ironhide Bison Hide: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `fibre_10` — Ironvine: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `bar_10` — Titanium Bar: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `food_10` — Ironjaw Pike Skewers: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `potion_10` — Silvernettle Elixir: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `ore_11` — Mithril Ore: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `wood_11` — Amberwood Log: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `herb_11` — Amberlotus: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `fish_11` — Amber Koi: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `gem_11` — Amber: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `hide_11` — Amber Manticore Hide: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `fibre_11` — Amber Silk: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `bar_11` — Mithril Bar: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `food_11` — Amber Koi Stew: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `potion_11` — Amberlotus Draught: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `ore_12` — Adamant Ore: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `wood_12` — Witchhazel Log: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `herb_12` — Witchbloom: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `fish_12` — Witchwater Loach: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `gem_12` — Opal: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `hide_12` — Hex Panther Hide: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `fibre_12` — Witch Thread: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `bar_12` — Adamant Bar: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `food_12` — Witchwater Loach Pie: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `potion_12` — Witchbloom Essence: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `ore_13` — Mooniron Ore: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `wood_13` — Moonwillow Log: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `herb_13` — Moonpetal: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `fish_13` — Moon Carp: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `gem_13` — Moonstone: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `hide_13` — Moon Lynx Hide: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `fibre_13` — Moon Linen: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `bar_13` — Mooniron Bar: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `food_13` — Moon Carp Broth: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `potion_13` — Moonpetal Tonic: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `ore_14` — Sunsteel Ore: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `wood_14` — Sunwood Log: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `herb_14` — Sunorchid: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `fish_14` — Sunscale Tuna: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `gem_14` — Sunstone: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `hide_14` — Sun Lion Hide: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `fibre_14` — Sun Cotton: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `bar_14` — Sunsteel Bar: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `food_14` — Sunscale Tuna Skewers: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `potion_14` — Sunorchid Elixir: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `ore_15` — Voidiron Ore: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `wood_15` — Voidroot Log: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `herb_15` — Voidmoss: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `fish_15` — Void Eel: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `gem_15` — Void Obsidian: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `hide_15` — Void Stalker Hide: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `fibre_15` — Void Fibre: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `bar_15` — Voidiron Bar: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `food_15` — Void Eel Stew: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `potion_15` — Voidmoss Draught: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `ore_16` — Astralite Ore: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `wood_16` — Starbough Log: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `herb_16` — Starflower: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `fish_16` — Starfin: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `gem_16` — Astral Beryl: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `hide_16` — Star Wyrm Hide: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `fibre_16` — Star Silk: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `bar_16` — Astralite Bar: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `food_16` — Starfin Pie: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `potion_16` — Starflower Essence: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `ore_17` — Dragonite Ore: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `wood_17` — Dragonwood Log: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `herb_17` — Dragonbasil: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `fish_17` — Dragon Gar: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `gem_17` — Dragon Garnet: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `hide_17` — Ancient Dragon Hide: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `fibre_17` — Dragon Floss: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `bar_17` — Dragonite Bar: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `food_17` — Dragon Gar Broth: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `potion_17` — Dragonbasil Tonic: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `ore_18` — Godglass Ore: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `wood_18` — Godroot Log: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `herb_18` — Godtear: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `fish_18` — Sacred Marlin: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `gem_18` — Divine Prism: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `hide_18` — Temple Chimera Hide: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `fibre_18` — Sacred Linen: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `bar_18` — Godglass Bar: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `food_18` — Sacred Marlin Skewers: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `potion_18` — Godtear Elixir: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `ore_19` — Aetherium Ore: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `wood_19` — Aetherbloom Log: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `herb_19` — Aetherlotus: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `fish_19` — Aether Skate: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `gem_19` — Aether Crystal: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `hide_19` — Aether Serpent Hide: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `fibre_19` — Aether Thread: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `bar_19` — Aetherium Bar: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `food_19` — Aether Skate Stew: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `potion_19` — Aetherlotus Draught: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `ore_20` — Worldheart Ore: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `wood_20` — Worldtree Log: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `herb_20` — Worldseed: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `fish_20` — Worldsea Leviathan Fry: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `gem_20` — Worldheart Diamond: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `hide_20` — Worldroot Behemoth Hide: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `fibre_20` — Worldweave: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `bar_20` — Worldheart Bar: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `food_20` — Worldsea Leviathan Fry Pie: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `potion_20` — Worldseed Essence: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `sigil_hearthmeadow` — Hearthmeadow Boss Sigil: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `trophy_pilfered_pantry_hoard` — Pilfered Pantry Hoard: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `trophy_bramblehorn_antler_shard` — Bramblehorn Antler Shard: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `emblem_bulwark` — Bulwark Emblem: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `emblem_ward` — Ward Emblem: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `emblem_fortune` — Fortune Emblem: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `trade_writ` — Trade Writ: SVG, 40/64/128/256 PNGs, visual/raster checks, frontend mapping and decode.
+- [x] `aether_dust` — Aether Dust: SVG and 40/64/128/256 PNGs, hash-bound raster checks, frontend mapping and decode; individual approval pending.

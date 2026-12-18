@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Beetle</title>
+<desc>Heavy six-legged horned forest beetle.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<polygon points="91,108 58,92 35,109 41,120 62,109 86,131" fill="#94735b"/>
+<polygon points="165,108 198,92 221,109 215,120 194,109 170,131" fill="#94735b"/>
+<polygon points="85,143 50,148 35,177 48,179 62,162 89,164" fill="#94735b"/>
+<polygon points="171,143 206,148 221,177 208,179 194,162 167,164" fill="#94735b"/>
+<polygon points="100,169 70,189 70,216 84,211 89,194 113,185" fill="#94735b"/>
+<polygon points="156,169 186,189 186,216 172,211 167,194 143,185" fill="#94735b"/>
+<path d="M77 124 Q72 82 124 77 Q177 76 181 124 L172 179 128 203 84 180 Z" fill="#596b50"/>
+<polygon points="128,86 99,91 79,121 85,168 127,192" fill="#80915f"/>
+<polygon points="128,86 160,94 178,122 170,168 129,192" fill="#b5be81"/>
+<polygon points="88,122 105,105 119,110 119,170 99,158" fill="#596b50" stroke="none"/>
+<polygon points="102,86 100,65 117,50 137,51 156,67 153,90 129,110" fill="#94735b"/>
+<polygon points="115,58 112,32 124,41 133,27 144,45 137,62" fill="#e3cda0"/>
+<polygon points="106,73 118,76 115,83" fill="#d1b77d" stroke="none"/>
+<polygon points="150,73 138,76 141,83" fill="#d1b77d" stroke="none"/>
+</g>
+</svg>

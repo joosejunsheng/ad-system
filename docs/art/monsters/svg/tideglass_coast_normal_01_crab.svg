@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Crab</title>
+<desc>Original creature illustration. normal beast; transparent background.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M87 153 L59 158 L43 185 L61 177 L78 171 M94 172 L77 184 L73 201 L90 191 L105 183 M161 153 L190 158 L211 184 L191 176 L175 171 M153 174 L174 188 L180 203 L161 194 L146 182" fill="#bc8273"/>
+<path d="M83 133 L59 123 L48 100 L61 88 L77 116 L97 121 M166 132 L189 120 L199 92 L214 96 L209 135 L182 148" fill="#987165"/>
+<path d="M59 108 L37 99 L31 78 L41 58 L48 81 L60 79 L68 57 L78 73 L76 95Z" fill="#bc8273"/>
+<path d="M195 103 L177 83 L181 57 L193 42 L194 70 L208 69 L219 49 L225 73 L218 97Z" fill="#bc8273"/>
+<path d="M69 143 L78 119 L99 108 L153 108 L176 126 L184 150 L171 177 L126 187 L86 176Z" fill="#bc8273"/>
+<polygon points="80,139 99,116 146,116 163,129 125,139" fill="#d5a08a" stroke="none"/>
+<polygon points="125,139 173,133 177,152 163,173 125,180" fill="#987165" stroke="none"/>
+<path d="M109 121 L105 99 M143 120 L149 98" fill="none" stroke="#603d3c"/>
+<ellipse cx="105" cy="97" rx="8" ry="9" fill="#e1d3ab"/>
+<ellipse cx="150" cy="96" rx="8" ry="9" fill="#e1d3ab"/>
+<ellipse cx="104" cy="96" rx="3.5" ry="5" fill="#603d3c" stroke="none"/>
+<ellipse cx="149" cy="95" rx="3.5" ry="5" fill="#603d3c" stroke="none"/>
+<path d="M113 157 Q128 164 142 154" fill="none" stroke="#603d3c"/>
+</g></svg>

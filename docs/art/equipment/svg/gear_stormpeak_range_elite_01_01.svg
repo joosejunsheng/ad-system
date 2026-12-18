@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 10 Staff Placeholder SR Elite 1-1</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(20 128 128)">
+<path d="M121 101H135V226H121Z" fill="#79747a" />
+<path d="M112 105 91 78 101 42 118 63 129 27 143 63 161 45 165 82 143 106Z" fill="#577080" />
+<path d="M110 74 128 42 148 77 128 103Z" fill="#d0dad7" />
+<path d="M128 42V103L148 77Z" fill="#8fabb7" />
+<path d="M113 104H144V120H113Z" fill="#b4b5a9" />
+<path d="M119 141 103 159 107 186 121 171Z" fill="#e0d8c7" />
+<path d="M121 148 110 174M123 199H133M123 211H133" fill="none" stroke-width="3"/>
+</g>
+</g>
+</svg>

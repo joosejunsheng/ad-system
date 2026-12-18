@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Drone</title>
+<desc>Original creature illustration. Transparent flat-facet construct anatomy; normal silhouette.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<polygon points="93,124 53,146 35,135 43,111 76,106" fill="#44434e"/>
+<polygon points="43,111 30,83 70,87 96,111 75,124" fill="#8a8586"/>
+<polygon points="163,124 203,146 221,135 213,111 180,106" fill="#44434e"/>
+<polygon points="213,111 226,83 186,87 160,111 181,124" fill="#8a8586"/>
+<polygon points="91,84 128,66 165,84 176,131 151,167 105,167 80,131" fill="#62616a"/>
+<polygon points="93,84 128,76 163,84 151,108 105,108" fill="#8a8586"/>
+<polygon points="105,108 151,108 160,137 144,154 112,154 96,137" fill="#44434e"/>
+<ellipse cx="128" cy="128" rx="19" ry="19" fill="#c78354" stroke="none"/>
+<ellipse cx="125" cy="124" rx="8" ry="9" fill="#dbb477" stroke="none"/>
+<polygon points="107,167 115,189 104,210 123,199 128,175 135,199 152,210 141,189 149,167" fill="#62616a"/>
+<path d="M128 66 L128 46" fill="none"/>
+<ellipse cx="128" cy="43" rx="7" ry="7" fill="#c78354" stroke="none"/>
+<polygon points="53,103 70,104 77,112 59,115" fill="#996657"/>
+<polygon points="203,103 186,104 179,112 197,115" fill="#996657"/>
+</g>
+</svg>

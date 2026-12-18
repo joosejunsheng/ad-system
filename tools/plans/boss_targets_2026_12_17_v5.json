@@ -1,0 +1,518 @@
+{
+  "schemaVersion": "boss-targets-v1",
+  "kind": "elite",
+  "emblem": "vitality",
+  "weapons": [
+    "heavy_melee",
+    "dagger_light",
+    "ranged",
+    "magic"
+  ],
+  "hours": [
+    8,
+    72
+  ],
+  "seeds": 400,
+  "zones": [
+    {
+      "zoneId": "hearthmeadow",
+      "entryLevel": 1,
+      "hoursToLevel": [
+        0,
+        0.1,
+        0.2,
+        0.5,
+        0.9,
+        1.5,
+        2.4,
+        3.5,
+        5.1,
+        7,
+        9.4,
+        12.4,
+        15.9,
+        20,
+        24.5,
+        30.5,
+        37.1,
+        44.5,
+        52.7,
+        63,
+        74.2
+      ],
+      "bosses": [
+        {
+          "monsterId": "hearthmeadow_boss_01_mossback_the_pantry_thief",
+          "targetHours": 8,
+          "targetLevel": 11,
+          "maxHp": 23416,
+          "killSeconds": 298.1,
+          "newMaxHp": 23416,
+          "damageFactor": 0.923,
+          "healsBefore": 26.78,
+          "healsAfter": 24.5375,
+          "winBefore": 0.52125,
+          "winAfter": 0.52125,
+          "reachable": true
+        },
+        {
+          "monsterId": "hearthmeadow_boss_02_bramblehorn",
+          "targetHours": 72,
+          "targetLevel": 22,
+          "maxHp": 12289,
+          "killSeconds": 388.4,
+          "newMaxHp": 12289,
+          "damageFactor": 0.95,
+          "healsBefore": 26.3775,
+          "healsAfter": 24.61,
+          "winBefore": 0.53375,
+          "winAfter": 0.53375,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "zoneId": "ironroot_quarry",
+      "entryLevel": 3,
+      "hoursToLevel": [
+        0.2,
+        0.5,
+        0.9,
+        1.7,
+        2.7,
+        4,
+        5.9,
+        8.2,
+        10.9,
+        14.6,
+        18.8,
+        23.7,
+        29.2,
+        36.3,
+        44.3,
+        53.1,
+        62.8,
+        75
+      ],
+      "bosses": [
+        {
+          "monsterId": "ironroot_quarry_boss_01_the_quarry_king",
+          "targetHours": 8,
+          "targetLevel": 11,
+          "maxHp": 24830,
+          "killSeconds": 298.5,
+          "newMaxHp": 24830,
+          "damageFactor": 0.923,
+          "healsBefore": 26.8375,
+          "healsAfter": 24.69,
+          "winBefore": 0.5025000000000001,
+          "winAfter": 0.5025000000000001,
+          "reachable": true
+        },
+        {
+          "monsterId": "ironroot_quarry_boss_02_the_deep_maw",
+          "targetHours": 72,
+          "targetLevel": 21,
+          "maxHp": 12157,
+          "killSeconds": 400,
+          "newMaxHp": 12157,
+          "damageFactor": 0.967,
+          "healsBefore": 26.14,
+          "healsAfter": 24.9075,
+          "winBefore": 0.5,
+          "winAfter": 0.5,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "zoneId": "tideglass_coast",
+      "entryLevel": 9,
+      "hoursToLevel": [
+        2,
+        4.5,
+        7.5,
+        11.5,
+        16.2,
+        21.5,
+        27.5,
+        35.4,
+        44.1,
+        53.9,
+        64.6,
+        78.2
+      ],
+      "bosses": [
+        {
+          "monsterId": "tideglass_coast_boss_01_the_salt_leviathan",
+          "targetHours": 8,
+          "targetLevel": 12,
+          "maxHp": 27584,
+          "killSeconds": 295.3,
+          "newMaxHp": 27584,
+          "damageFactor": 0.94,
+          "healsBefore": 26.5475,
+          "healsAfter": 24.9475,
+          "winBefore": 0.505,
+          "winAfter": 0.505,
+          "reachable": true
+        },
+        {
+          "monsterId": "tideglass_coast_boss_02_the_glass_reaper",
+          "targetHours": 72,
+          "targetLevel": 21,
+          "maxHp": 31129,
+          "killSeconds": 302.3,
+          "newMaxHp": 31129,
+          "damageFactor": 0.958,
+          "healsBefore": 25.8925,
+          "healsAfter": 24.9925,
+          "winBefore": 0.5,
+          "winAfter": 0.5,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "zoneId": "thornwatch_marsh",
+      "entryLevel": 16,
+      "hoursToLevel": [
+        8.6,
+        18.3,
+        29,
+        40.9,
+        55.8,
+        72.1
+      ],
+      "bosses": [
+        {
+          "monsterId": "thornwatch_marsh_boss_01_the_bog_hydra",
+          "targetHours": 8,
+          "targetLevel": 17,
+          "maxHp": 32642,
+          "killSeconds": 299.5,
+          "newMaxHp": 32642,
+          "damageFactor": 0.939,
+          "healsBefore": 26.5725,
+          "healsAfter": 24.92,
+          "winBefore": 0.505,
+          "winAfter": 0.505,
+          "reachable": true
+        },
+        {
+          "monsterId": "thornwatch_marsh_boss_02_the_thorn_king",
+          "targetHours": 72,
+          "targetLevel": 22,
+          "maxHp": 14514,
+          "killSeconds": 393.3,
+          "newMaxHp": 14514,
+          "damageFactor": 0.968,
+          "healsBefore": 25.9475,
+          "healsAfter": 24.995,
+          "winBefore": 0.51125,
+          "winAfter": 0.51125,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "zoneId": "sunken_archive",
+      "entryLevel": 24,
+      "hoursToLevel": [
+        24.8,
+        51.5,
+        80
+      ],
+      "bosses": [
+        {
+          "monsterId": "sunken_archive_boss_01_the_black_tome",
+          "targetHours": 8,
+          "targetLevel": 24,
+          "maxHp": 40396,
+          "killSeconds": 299,
+          "newMaxHp": 40396,
+          "damageFactor": 0.939,
+          "healsBefore": 26.5025,
+          "healsAfter": 24.88,
+          "winBefore": 0.50625,
+          "winAfter": 0.50625,
+          "reachable": true
+        },
+        {
+          "monsterId": "sunken_archive_boss_02_the_drowned_librarian",
+          "targetHours": 72,
+          "targetLevel": 27,
+          "maxHp": 42207,
+          "killSeconds": 303.2,
+          "newMaxHp": 42207,
+          "damageFactor": 0.963,
+          "healsBefore": 25.9075,
+          "healsAfter": 24.9375,
+          "winBefore": 0.5,
+          "winAfter": 0.5,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "zoneId": "stormpeak_range",
+      "entryLevel": 32,
+      "hoursToLevel": [
+        57.3,
+        118.1
+      ],
+      "bosses": [
+        {
+          "monsterId": "stormpeak_range_boss_01_the_storm_crown",
+          "targetHours": 8,
+          "targetLevel": 32,
+          "maxHp": 47371,
+          "killSeconds": 300.9,
+          "newMaxHp": 47371,
+          "damageFactor": 0.935,
+          "healsBefore": 26.8125,
+          "healsAfter": 24.9925,
+          "winBefore": 0.605,
+          "winAfter": 0.605,
+          "reachable": true
+        },
+        {
+          "monsterId": "stormpeak_range_boss_02_the_white_death",
+          "targetHours": 72,
+          "targetLevel": 33,
+          "maxHp": 19580,
+          "killSeconds": 355.3,
+          "newMaxHp": 19580,
+          "damageFactor": 0.961,
+          "healsBefore": 25.9825,
+          "healsAfter": 24.875,
+          "winBefore": 0.7262500000000001,
+          "winAfter": 0.7262500000000001,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "zoneId": "obsidian_foundry",
+      "entryLevel": 42,
+      "hoursToLevel": [
+        144
+      ],
+      "bosses": [
+        {
+          "monsterId": "obsidian_foundry_boss_01_the_world_anvil",
+          "targetHours": 8,
+          "targetLevel": 42,
+          "maxHp": 56043,
+          "killSeconds": 297.6,
+          "newMaxHp": 56043,
+          "damageFactor": 0.938,
+          "healsBefore": 26.7075,
+          "healsAfter": 24.9875,
+          "winBefore": 0.5,
+          "winAfter": 0.5,
+          "reachable": true
+        },
+        {
+          "monsterId": "obsidian_foundry_boss_02_the_cinder_emperor",
+          "targetHours": 72,
+          "targetLevel": 43,
+          "maxHp": 57562,
+          "killSeconds": 297.6,
+          "newMaxHp": 57562,
+          "damageFactor": 0.966,
+          "healsBefore": 25.9125,
+          "healsAfter": 25.0925,
+          "winBefore": 0.50125,
+          "winAfter": 0.50125,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "zoneId": "moonveil_necropolis",
+      "entryLevel": 52,
+      "hoursToLevel": [
+        400.7
+      ],
+      "bosses": [
+        {
+          "monsterId": "moonveil_necropolis_boss_01_the_pale_regent",
+          "targetHours": 8,
+          "targetLevel": 52,
+          "maxHp": 65899,
+          "killSeconds": 298,
+          "newMaxHp": 65899,
+          "damageFactor": 0.942,
+          "healsBefore": 26.1975,
+          "healsAfter": 24.9925,
+          "winBefore": 0.5187499999999999,
+          "winAfter": 0.5187499999999999,
+          "reachable": true
+        },
+        {
+          "monsterId": "moonveil_necropolis_boss_02_the_moon_eater",
+          "targetHours": 72,
+          "targetLevel": 52,
+          "maxHp": 67559,
+          "killSeconds": 298.5,
+          "newMaxHp": 67559,
+          "damageFactor": 0.968,
+          "healsBefore": 25.8375,
+          "healsAfter": 24.975,
+          "winBefore": 0.5,
+          "winAfter": 0.5,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "zoneId": "verdant_expanse",
+      "entryLevel": 64,
+      "hoursToLevel": [
+        832353952
+      ],
+      "bosses": [
+        {
+          "monsterId": "verdant_expanse_boss_01_the_root_king",
+          "targetHours": 8,
+          "targetLevel": 64,
+          "maxHp": 83282,
+          "killSeconds": 300.4,
+          "newMaxHp": 83282,
+          "damageFactor": 0.939,
+          "healsBefore": 26.66,
+          "healsAfter": 24.9975,
+          "winBefore": 0.5175,
+          "winAfter": 0.5175,
+          "reachable": true
+        },
+        {
+          "monsterId": "verdant_expanse_boss_02_the_verdant_maw",
+          "targetHours": 72,
+          "targetLevel": 64,
+          "maxHp": 33379,
+          "killSeconds": 361,
+          "newMaxHp": 33379,
+          "damageFactor": 0.961,
+          "healsBefore": 25.9875,
+          "healsAfter": 24.905,
+          "winBefore": 0.7325,
+          "winAfter": 0.7325,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "zoneId": "crystal_rift",
+      "entryLevel": 78,
+      "hoursToLevel": [
+        1869384342.3
+      ],
+      "bosses": [
+        {
+          "monsterId": "crystal_rift_boss_01_the_crystal_king",
+          "targetHours": 8,
+          "targetLevel": 78,
+          "maxHp": 100032,
+          "killSeconds": 299.9,
+          "newMaxHp": 100032,
+          "damageFactor": 0.94,
+          "healsBefore": 26.6125,
+          "healsAfter": 24.9425,
+          "winBefore": 0.685,
+          "winAfter": 0.685,
+          "reachable": true
+        },
+        {
+          "monsterId": "crystal_rift_boss_02_the_rift_sovereign",
+          "targetHours": 72,
+          "targetLevel": 78,
+          "maxHp": 105047,
+          "killSeconds": 302.3,
+          "newMaxHp": 105047,
+          "damageFactor": 0.964,
+          "healsBefore": 25.94,
+          "healsAfter": 24.97,
+          "winBefore": 0.5025,
+          "winAfter": 0.5025,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "zoneId": "voidborne_citadel",
+      "entryLevel": 86,
+      "hoursToLevel": [
+        2888104500
+      ],
+      "bosses": [
+        {
+          "monsterId": "voidborne_citadel_boss_01_the_null_commander",
+          "targetHours": 8,
+          "targetLevel": 86,
+          "maxHp": 106553,
+          "killSeconds": 301.8,
+          "newMaxHp": 106553,
+          "damageFactor": 0.947,
+          "healsBefore": 26.485,
+          "healsAfter": 24.9875,
+          "winBefore": 0.53,
+          "winAfter": 0.53,
+          "reachable": true
+        },
+        {
+          "monsterId": "voidborne_citadel_boss_02_the_void_herald",
+          "targetHours": 72,
+          "targetLevel": 86,
+          "maxHp": 113677,
+          "killSeconds": 303.2,
+          "newMaxHp": 113677,
+          "damageFactor": 0.971,
+          "healsBefore": 25.715,
+          "healsAfter": 24.9425,
+          "winBefore": 0.5,
+          "winAfter": 0.5,
+          "reachable": true
+        }
+      ]
+    },
+    {
+      "zoneId": "astral_wastes",
+      "entryLevel": 95,
+      "hoursToLevel": [
+        4722685611.8
+      ],
+      "bosses": [
+        {
+          "monsterId": "astral_wastes_boss_01_the_astral_devourer",
+          "targetHours": 8,
+          "targetLevel": 95,
+          "maxHp": 117604,
+          "killSeconds": 300.4,
+          "newMaxHp": 117604,
+          "damageFactor": 0.95,
+          "healsBefore": 26.23,
+          "healsAfter": 24.9875,
+          "winBefore": 0.6975,
+          "winAfter": 0.6975,
+          "reachable": true
+        },
+        {
+          "monsterId": "astral_wastes_boss_02_the_last_star",
+          "targetHours": 72,
+          "targetLevel": 95,
+          "maxHp": 122919,
+          "killSeconds": 302.3,
+          "newMaxHp": 122919,
+          "damageFactor": 0.971,
+          "healsBefore": 25.725,
+          "healsAfter": 24.95,
+          "winBefore": 0.51,
+          "winAfter": 0.51,
+          "reachable": true
+        }
+      ]
+    }
+  ]
+}

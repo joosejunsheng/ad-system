@@ -564,6 +564,26 @@ BOSS_CHALLENGE_ZONES = {
             'hearthmeadow_boss_02_bramblehorn': ('trophy_bramblehorn_antler_shard', 'Bramblehorn Antler Shard'),
         },
     },
+    'ironroot_quarry': {
+        'sigil': ('sigil_ironroot_quarry', 'Ironroot Quarry Boss Sigil'),
+        'first_boss_id': 'ironroot_quarry_boss_01_the_quarry_king',
+        'final_boss_id': 'ironroot_quarry_boss_02_the_deep_maw',
+        'unlocks_zone_id': 'tideglass_coast',
+        'trophies': {
+            'ironroot_quarry_boss_01_the_quarry_king': ('trophy_quarry_king_core', 'Quarry King Core'),
+            'ironroot_quarry_boss_02_the_deep_maw': ('trophy_deep_maw_fang', 'Deep Maw Fang'),
+        },
+    },
+    'tideglass_coast': {
+        'sigil': ('sigil_tideglass_coast', 'Tideglass Coast Boss Sigil'),
+        'first_boss_id': 'tideglass_coast_boss_01_the_salt_leviathan',
+        'final_boss_id': 'tideglass_coast_boss_02_the_glass_reaper',
+        'unlocks_zone_id': 'thornwatch_marsh',
+        'trophies': {
+            'tideglass_coast_boss_01_the_salt_leviathan': ('trophy_salt_leviathan_scale', 'Salt Leviathan Scale'),
+            'tideglass_coast_boss_02_the_glass_reaper': ('trophy_glass_reaper_shard', 'Glass Reaper Shard'),
+        },
+    },
 }
 BOSS_TROPHY_SELL_PRICE = 30
 RAW_SELL_FAMILIES = ['ore', 'wood', 'herb', 'fish', 'gem', 'hide', 'fibre']
@@ -623,7 +643,9 @@ for monster in MONSTER_CATALOG:
         ]}
         if equipment_drops:
             loot_entry['equipment_drops'] = equipment_drops
-    if zone_id in BOSS_CHALLENGE_ZONES:
+    # Later challenge zones share base loot profiles across monsters.
+    # Apply their per-monster rewards at runtime, never to these base tables.
+    if zone_id == 'hearthmeadow':
         challenge = BOSS_CHALLENGE_ZONES[zone_id]
         if rank == 'elite':
             loot_entry['drops'].append({'item': challenge['sigil'][0], 'chance': BOSS_SIGIL_CHANCE, 'min': 1, 'max': 1})
@@ -638,7 +660,7 @@ save('loot_tables', {'schema_version': 3, 'status': 'proposed_unbalanced', 'note
 save('boss_challenges', {
     'schema_version': 1,
     'status': 'proposed',
-    'balance_version': 'boss_challenges_2026_12_15',
+    'balance_version': 'boss_challenges_2026_12_18_tideglass',
     'note': 'Zone boss challenges (decision 76): Sigils from elite wins, on-demand personal boss fights with a heal cap and a time limit, bad-luck protection, trophies and shop sell prices. Boss HP and resistances live in monsters.json.',
     'rules': {'heal_cap': 30, 'time_limit_seconds': 300, 'sigil_cap': 5, 'pity_after_dry_wins': 10, 'estimate_seeds': 10000},
     'zones': [

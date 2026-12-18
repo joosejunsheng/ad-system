@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+<title id="title">Nickel Bar</title>
+<desc id="desc">A broad nickel casting with chamfered blunt ends. First Forge original item illustration; flat facets and a transparent background.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<polygon points="43,174 151,113 191,118 210,146 103,211 65,210" fill="#788b7f" stroke="#603d3c"/><polygon points="210,118 103,183 103,211 210,146" fill="#788b7f" stroke="#603d3c"/><polygon points="103,183 65,182 65,210 103,211" fill="#788b7f" stroke="#603d3c"/><polygon points="65,182 43,146 43,174 65,210" fill="#788b7f" stroke="#603d3c"/><polygon points="43,146 151,85 191,90 210,118 103,183 65,182" fill="#abb8a7" stroke="#603d3c"/><polygon points="43,146 151,85 145.28,98.72 63.2,142.64" fill="#dce2ce" stroke="none"/><polygon points="63.2,142.64 145.28,98.72 175.68,102.32 190.12,122.48 108.8,169.28 79.92,168.56" fill="#dce2ce" stroke="none"/><polygon points="103,183 65,182 79.92,168.56 108.8,169.28" fill="#abb8a7" stroke="none"/><polyline points="63.2,142.64 145.28,98.72" fill="none" stroke="#dce2ce" stroke-width="3"/><polyline points="84,149 154,108" fill="none" stroke="#abb8a7" stroke-width="5"/><polyline points="92,158 163,117" fill="none" stroke="#abb8a7" stroke-width="3"/>
+</g>
+</svg>

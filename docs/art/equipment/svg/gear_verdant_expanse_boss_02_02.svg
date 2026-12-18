@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 16 Legs Placeholder VE Boss 2-2</title>
+<desc>First Forge legs; forest-green living bark, folded vine leaves and old-gold bindings. Ceremonial sculpted construction with a distinct silhouette. Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M 73 42 Q 128 52 183 42 L 181 112 L 169 219 L 138 213 L 128 123 L 117 213 L 86 219 L 75 112 Z" fill="#795b43" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 73 42 Q 128 53 183 42 L 182 65 Q 128 77 74 65 Z" fill="#bda56a" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 75 79 Q 107 65 120 87 L 110 116 Q 83 111 75 79 Z" fill="#537756" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 86 82 Q 97 92 110 98" fill="none" stroke="#8ca673" stroke-width="4.5"/>
+<path d="M 75 118 Q 107 104 120 126 L 110 155 Q 83 150 75 118 Z" fill="#537756" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 86 121 Q 97 131 110 137" fill="none" stroke="#8ca673" stroke-width="4.5"/>
+<path d="M 75 157 Q 107 143 120 165 L 110 194 Q 83 189 75 157 Z" fill="#537756" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 86 160 Q 97 170 110 176" fill="none" stroke="#8ca673" stroke-width="4.5"/>
+<path d="M 80 191 L 112 193 L 107 218 L 82 225 Z" fill="#bda56a" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 137 79 Q 169 65 182 87 L 172 116 Q 145 111 137 79 Z" fill="#537756" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 148 82 Q 159 92 172 98" fill="none" stroke="#8ca673" stroke-width="4.5"/>
+<path d="M 137 118 Q 169 104 182 126 L 172 155 Q 145 150 137 118 Z" fill="#537756" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 148 121 Q 159 131 172 137" fill="none" stroke="#8ca673" stroke-width="4.5"/>
+<path d="M 137 157 Q 169 143 182 165 L 172 194 Q 145 189 137 157 Z" fill="#537756" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 148 160 Q 159 170 172 176" fill="none" stroke="#8ca673" stroke-width="4.5"/>
+<path d="M 142 191 L 174 193 L 169 218 L 144 225 Z" fill="#bda56a" stroke="#603d3c" stroke-width="4.5"/>
+<g transform="translate(128 63) scale(0.65)">
+<path d="M -15 16 Q -25 -9 17 -23 Q 24 10 -15 16 Z" fill="#8ca673" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M -15 16 L 13 -16 M -2 2 L -11 -5" fill="none" stroke="#603d3c" stroke-width="3"/>
+</g>
+</g>
+</svg>

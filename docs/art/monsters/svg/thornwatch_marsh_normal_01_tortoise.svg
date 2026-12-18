@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tortoise</title>
+<desc>Original creature illustration. normal beast; transparent background.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M73 153 L59 187 L75 201 L91 193 L99 163 M151 164 L158 197 L181 199 L189 186 L178 156" fill="#8d7558"/>
+<path d="M175 145 L211 159 L224 177 L198 172 L174 163" fill="#686448"/>
+<path d="M68 149 Q69 90 110 75 L139 69 L173 88 L193 120 L190 156 L161 177 L107 179 L75 165Z" fill="#686448"/>
+<polygon points="77,143 89,108 103,103 109,83 132,91 148,78 159,99 179,104 175,127 190,145 163,165 114,170" fill="#879568"/>
+<polygon points="101,116 128,98 155,112 160,143 135,160 107,146" fill="#8d7558"/>
+<polygon points="109,120 131,108 147,118 147,138 132,148 115,139" fill="#9d9573" stroke="none"/>
+<path d="M42 134 L58 122 L79 130 L91 154 L82 177 L58 183 L36 168 L31 148Z" fill="#879568"/>
+<polygon points="38,152 57,154 74,148 82,159 70,175 49,170" fill="#acb581" stroke="none"/>
+<ellipse cx="54" cy="143" rx="3.5" ry="5" fill="#603d3c" stroke="none"/>
+<path d="M35 160 L53 162" fill="none" stroke="#603d3c"/>
+<path d="M96 91 L97 72 L111 81 M157 88 L169 73 L175 94" fill="#8d7558"/>
+<path d="M67 188 L70 196 M80 185 L83 194 M166 187 L167 196 M179 184 L178 193" fill="none" stroke="#603d3c"/>
+</g></svg>

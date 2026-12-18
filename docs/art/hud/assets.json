@@ -1,0 +1,53 @@
+{
+  "theme": "minimal medieval / vellum walnut burgundy brass",
+  "assets": [
+    {
+      "file": "divider.svg",
+      "sha256": "7723a4fd07f34f05a09e0dab008e788288db6a9a1b0a36a42817cd8cf6747867",
+      "width": "320",
+      "height": "12",
+      "browser_decode": "passed"
+    },
+    {
+      "file": "header-band.svg",
+      "sha256": "f4fc2b8f1ce06499c72bc75e69c5a3a75a742999bf639e0a009c2511286595ed",
+      "width": "800",
+      "height": "64",
+      "browser_decode": "passed"
+    },
+    {
+      "file": "panel-frame.svg",
+      "sha256": "d47c28bcd99baeeadcd25f075ce2505f1b5acbd3f8dda1224e04bc7bbb1e989a",
+      "width": "90",
+      "height": "90",
+      "browser_decode": "passed"
+    },
+    {
+      "file": "paper-grain.svg",
+      "sha256": "1ff1f80a9d4f145811669eeaeb9cae55948442ed3355f019565dd9fcf6b02a84",
+      "width": "256",
+      "height": "256",
+      "browser_decode": "passed"
+    },
+    {
+      "file": "selection-mark.svg",
+      "sha256": "95b7ff7d1d494168c5960050c609964992585c0593d81472cb07f211775115c2",
+      "width": "24",
+      "height": "24",
+      "browser_decode": "passed"
+    },
+    {
+      "file": "world-map.svg",
+      "sha256": "40452a86026081a2ed207c4d166b5e9a80bb9ee41ec5cfe036e41b4fecdd6552",
+      "width": "1600",
+      "height": "1000",
+      "browser_decode": "passed"
+    }
+  ],
+  "integration": "implemented_locally_verified",
+  "frontend_tests": 117,
+  "browser_checks_desktop_mobile": 34,
+  "parent_additional_browser_checks": 17,
+  "independent_review": "passed_after_shop_stacking_correction",
+  "deployed": false
+}

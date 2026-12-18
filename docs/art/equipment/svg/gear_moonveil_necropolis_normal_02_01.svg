@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 13 Shield Placeholder MN Normal 2-1</title>
+<desc>First Forge shield; lavender-grey funerary arches, ivory bone inlay and moon clasps. Practical fitted construction. Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M 128 35 Q 162 44 185 83 L 178 157 Q 163 190 128 218 Q 93 190 78 157 L 71 83 Q 94 44 128 35 Z" fill="#9993ad" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 128 57 Q 157 72 164 94 L 158 148 Q 149 173 128 192 Q 107 173 98 148 L 92 94 Q 99 72 128 57 Z" fill="#d6cfdf" stroke="#603d3c" stroke-width="4.5"/>
+<g transform="translate(128 119) scale(1.05)">
+<path d="M 0 -18 C -23 -18 -24 17 -2 20 C 7 20 14 15 17 7 C -1 15 -13 -5 0 -18 Z" fill="#ebe0c7" stroke="#603d3c" stroke-width="4.5"/>
+</g>
+</g>
+</svg>

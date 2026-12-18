@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Drakelet Scale Cap</title>
+<desc>A low drake-scale cap with overlapping green scales, small crest horns and cheek ties.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><path d="M52 151 Q50 61 105 45 Q128 37 151 45 Q206 61 204 151 L190 175 L170 163 L164 183 L92 183 L85 163 L65 175 Z" fill="#92966b"/><path d="M128 45 Q179 57 185 136 L166 157 L128 147 Z" fill="#7b8662" stroke-width="0"/><path d="M54 144 Q128 119 202 144 L197 167 Q128 145 59 167 Z" fill="#825d4d"/><path d="M91 71 L111 64 L129 76 L112 93 Z" fill="#bac09a"/><path d="M129 76 L149 65 L169 78 L150 97 Z" fill="#bac09a"/><path d="M72 103 L92 90 L111 105 L93 126 Z" fill="#bac09a"/><path d="M111 105 L131 92 L151 109 L131 130 Z" fill="#bac09a"/><path d="M151 109 L171 96 L190 113 L172 131 Z" fill="#bac09a"/><path d="M105 45 L111 29 L127 44 L137 29 L149 45" fill="#e0c49a"/><path d="M80 170 L76 196 L93 187 M176 170 L180 196 L164 187" fill="#e0c49a"/></g>
+</svg>

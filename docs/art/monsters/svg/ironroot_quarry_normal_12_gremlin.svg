@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Gremlin</title>
+<desc>Original creature study. Flat muted material facets on a transparent canvas.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M101 168 L88 202 L65 209 L69 219 L108 215 L123 177Z M136 173 L146 210 L178 216 L184 205 L162 198 L157 171Z" fill="#8c9172"/>
+<path d="M94 121 L68 137 L62 169 L77 174 L83 148 L106 142Z M153 125 L178 134 L186 158 L174 169 L162 149 L144 143Z" fill="#a1a480"/>
+<path d="M101 111 L142 111 L161 139 L155 180 L115 186 L92 162Z" fill="#9b8469"/>
+<path d="M111 119 L131 125 L147 116 L145 169 L122 175 L108 156Z" fill="#b4a080"/>
+<path d="M91 85 L54 70 L64 99 L92 111Z M148 83 L180 66 L176 97 L151 110Z" fill="#a1a480"/>
+<path d="M92 67 L115 54 L141 61 L158 84 L149 115 L123 130 L96 114 L83 94Z" fill="#a9aa83"/>
+<path d="M95 81 L115 89 L99 96Z M144 79 L125 89 L141 94Z" fill="#e0c18a"/>
+<path d="M119 87 L107 108 L126 112 L132 104Z" fill="#b6b38c"/>
+<path d="M108 118 L132 118" fill="none"/>
+<polygon points="128,117 133,127 139,115" fill="#e7d3aa"/>
+<path d="M173 109 L183 105 L209 207 L198 211Z" fill="#94775f"/>
+<path d="M158 99 L177 85 L202 83 L228 102 L211 100 L187 96 L170 110Z" fill="#a7a38b"/>
+<path d="M174 155 L188 150 L194 164 L178 172Z" fill="#a1a480"/>
+<ellipse cx="117" cy="139" rx="3" ry="3" fill="#dbc39a" stroke="none"/><ellipse cx="136" cy="158" rx="3" ry="3" fill="#dbc39a" stroke="none"/>
+</g></svg>

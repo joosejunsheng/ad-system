@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Brute</title>
+<desc>Broad muscular tusked beast in natural leaf plating.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<polygon points="76,156 118,163 108,208 62,213 69,192" fill="#94735b"/>
+<polygon points="142,160 184,158 197,210 153,211" fill="#94735b"/>
+<path d="M56 102 Q65 70 107 70 L161 71 Q198 80 208 113 L218 173 198 191 176 180 168 144 91 145 78 187 47 185 37 167 Z" fill="#94735b"/>
+<polygon points="77,89 99,63 129,77 156,61 187,88 167,115 128,104 88,117" fill="#596b50"/>
+<polygon points="86,116 125,101 168,118 173,164 148,188 104,183 80,158" fill="#8e8769"/>
+<polygon points="98,80 108,53 145,51 165,78 158,112 132,126 104,112" fill="#94735b"/>
+<polygon points="103,93 128,83 157,94 150,117 114,117" fill="#b49a72"/>
+<polygon points="107,75 119,78 116,85" fill="#d1b77d" stroke="none"/>
+<polygon points="153,75 141,78 144,85" fill="#d1b77d" stroke="none"/>
+<path d="M110 108 Q77 107 80 75 L91 91 111 94 Z" fill="#e3cda0"/>
+<path d="M148 108 Q183 105 179 74 L169 90 149 94 Z" fill="#e3cda0"/>
+<polygon points="44,144 66,127 80,146 73,175 51,174" fill="#80915f"/>
+<polygon points="212,144 190,127 176,146 183,175 205,174" fill="#80915f"/>
+</g>
+</svg>

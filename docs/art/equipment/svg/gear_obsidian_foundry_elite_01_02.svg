@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 12 Chest Placeholder OF Elite 1-2</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M85 48 106 62H150L171 48 204 62 221 109 192 122 179 103 184 212H72L77 103 64 122 35 109 52 62Z" fill="#3e4146" />
+<path d="M83 75H173L179 165 161 186H95L77 165Z" fill="#626163" />
+<path d="M96 85H160L158 137 128 154 98 137Z" fill="#9b9690" />
+<path d="M55 63 86 56 89 90 64 104 45 96ZM170 56 201 63 211 96 192 104 167 90Z" fill="#b87955" />
+<path d="M75 175H181V192H75Z" fill="#b87955" />
+<path d="M80 194H115V212H80ZM141 194H176V212H141Z" fill="#79584d" />
+<path d="M109 102H147M109 115H147M110 128H146" fill="none" stroke-width="3"/>
+<circle cx="128" cy="181" r="7" fill="#3e4146"/>
+</g>
+</svg>

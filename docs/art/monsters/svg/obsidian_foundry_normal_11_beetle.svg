@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Beetle</title>
+<desc>Original creature illustration. Transparent flat-facet insect anatomy; normal silhouette.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<polygon points="87,110 59,94 40,109 61,110 83,130" fill="#996657"/>
+<polygon points="79,143 47,142 35,161 60,155 83,163" fill="#996657"/>
+<polygon points="95,174 66,188 62,208 81,197 110,188" fill="#996657"/>
+<polygon points="169,110 197,94 216,109 195,110 173,130" fill="#996657"/>
+<polygon points="177,143 209,142 221,161 196,155 173,163" fill="#996657"/>
+<polygon points="161,174 190,188 194,208 175,197 146,188" fill="#996657"/>
+<path d="M128 89 Q77 89 76 141 Q75 190 128 204 Q181 190 180 141 Q179 89 128 89Z" fill="#62616a"/>
+<polygon points="93,110 121,100 121,187 94,170 86,141" fill="#8a8586"/>
+<polygon points="135,100 164,117 170,145 155,180 135,190" fill="#44434e"/>
+<polygon points="100,123 111,115 111,164 100,155" fill="#c78354"/>
+<polygon points="145,117 157,126 155,158 145,169" fill="#c78354"/>
+<polygon points="104,72 128,62 152,72 158,99 138,116 116,114 98,95" fill="#996657"/>
+<polygon points="118,75 111,48 118,32 128,53 138,32 145,48 138,75" fill="#62616a"/>
+<polygon points="106,87 119,88 117,96 107,95" fill="#dbb477"/>
+<polygon points="150,87 137,88 139,96 149,95" fill="#dbb477"/>
+</g>
+</svg>

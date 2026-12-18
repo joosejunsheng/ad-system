@@ -1,0 +1,115 @@
+[
+  {
+    "title": "Sanctuary",
+    "overflow": false,
+    "content": "Live Farm \u00b7 encounter 4\nAether Dust \u00b7 125 / 10,000,000\nYou vs Mossrat\n\nnormal encounter in progress. Health and supplies carry through the entire expedition.\n\nAster\nVS\nMossrat\nInspect live Farm\nSANCTUARY\nPreparations\nNothing starts from this screen\nInspect active Farm\n\nnormal encounter in progress. Health and supplies carry through the entire expedition.\n\nInspect Farm\nReview loadout\n\nInspect equipment and healing supplies. Change gear outside Combat.\n\nOpen Inventory\nWork at the forge\n\nSmelt ore, craft Field Gear and prepare consumables outside your satchel.\n\nOpen Workshop\nChoose work\n\nGathering and training are managed as their own persistent activities.\n\nOpen Skills\n Activity journal",
+    "card": {
+      "bg": "rgb(251, 246, 234)",
+      "fg": "rgb(67, 51, 44)",
+      "font": "\"AD Alegreya\", Georgia, \"Times New Roman\", serif"
+    },
+    "shop": null,
+    "boss": null,
+    "footer": null,
+    "errors": [],
+    "route": "Sanctuary"
+  },
+  {
+    "title": "Attributes",
+    "overflow": false,
+    "content": "Aster\nClassless Adventurer\nCombat profile Explicit fixture\nMAXIMUM HP\n1,000\nPRIMARY CHANNEL\nMelee Attack\nWEAPON TRAINING\nStrength\nATTACK POWER\n126\nPrimary Attributes\nLv. 1 \u2013 99\nStrength\nWeapon training\nLv. 20 / 99\n20 / 100 XP\n20%\nAgility\nNo equipped training route\nLv. 20 / 99\n20 / 100 XP\n20%\nDexterity\nNo equipped training route\nLv. 20 / 99\n20 / 100 XP\n20%\nIntelligence\nNo equipped training route\nLv. 20 / 99\n20 / 100 XP\n20%\nVitality\nNo equipped training route\nLv. 20 / 99\n20 / 100 XP\n20%\nWisdom\nNo equipped training route\nLv. 20 / 99\n20 / 100 XP\n20%\nLuck\nNo equipped training route\nLv. 20 / 99\n20 / 100 XP\n20%\nStrength Training\n\nCombat XP and derived stats are resolved by the server from the equipped loadout.\n\nLv. 20\n\nStrength is the equipped weapon's active training attribute.\n\nCurrent progress\n20 / 100 XP\nCombat Statistics\nAll\nOffense\nDefense\nUtility\nOffense\nWeapon & Spell Channels\nMelee Attack\n126\nDefense\nSurvivability & Mitigation\nMaximum HP\n1,000\nUtility & Special Bonuses\nEquipment, Relics & Effects\nLifesteal\n0\n Activity journal",
+    "card": {
+      "bg": "rgb(251, 246, 234)",
+      "fg": "rgb(67, 51, 44)",
+      "font": "\"AD Alegreya\", Georgia, \"Times New Roman\", serif"
+    },
+    "shop": null,
+    "boss": null,
+    "footer": null,
+    "errors": [],
+    "route": "Attributes"
+  },
+  {
+    "title": "Inventory",
+    "overflow": false,
+    "content": "YOUR BELONGINGS\nInventory\n\nInspect your finds. Prepare for the road.\n\nSatchel\n10 entries\nAll\nGear\nConsumables\nMaterials\nCopper Sword\nWillow Bow\nWillow Staff\nAether Dust\n\u00d7125\nCopper Ore\n\u00d718\nCopper Bar\n\u00d76\nBrookfish\n\u00d720\nBrookfish Broth\n\u00d730\nMeadowleaf Elixir\n\u00d712\nQuartz\n\u00d724\n\nCooking is in Skills. Crafting is in the Workshop.\n\nChoose an item\n\nSelect a belonging from your satchel or equipped gear to inspect it here.\n\nTHE WARDEN\nAster\nHealth\n800 / 1000\nEquipped\n1 / 12\nWeapon\nShield\nHelm\nChest\nLegs\nGloves\nBoots\nAmulet\nRing 1\nRing 2\nEarring\nEmblem\n\nEquipment changes are locked while a Farm or other activity is active. Your weapon cannot be removed.\n\n Activity journal",
+    "card": null,
+    "shop": null,
+    "boss": null,
+    "footer": null,
+    "errors": [],
+    "route": "Inventory"
+  },
+  {
+    "title": "Combat",
+    "overflow": false,
+    "content": "Combat\n\nAutomatic Combat only. Your weapon and healing plan are equipped in Inventory, then freeze when the run starts.\n\nRefresh\nCombat in progress \u00b7 3 kills\nCarried HP 800 / 1000 \u00b7 Restore Potions 30/40\nStop & settle\nTotal Combat time\n0.0%\n479m 55s left\n0m 06s elapsed\nYou\n800 / 1000\n\u2212 damage\nplayer hit for 80 \u00b7 2.0s\nVS\nMossrat\n420 / 500\n\u2212 damage\nnormal \u00b7 player hit for 80 \u00b7 2.0s\n2.0s\nYou\n\u221280\nCurrent monster: Mossrat \u00b7 normal\nEncounter 4 \u00b7 expected to finish 18/12/2026, 12:01:00\nCurrent monster\n8.9%\n0m 55s left\n0m 06s elapsed\nHealing supplies\n\nChoose the food or potion your character eats automatically: as soon as the Health lost is at least what one serving heals, so none is wasted, or when Health drops to 50%. All owned stock of it is packed when Combat starts. After each win your character rests and recovers some Health, and outside Combat Health refills on its own, so healing is spent mostly on elites and bosses.\n\nEQUIPPED\nBrookfish Broth\n+350 HP each \u00b7 30 owned\nLocked for this run \u00b7 changes apply next run\n2 owned \u00b7 2 healing items in the realm\nCatch & cook more food\nBrookfish Broth\n+350 HP \u00b7 Food\n\u00d730\nEQUIPPED\nMeadowleaf Elixir\n+450 HP \u00b7 Potion\n\u00d712\nEquip\nZone bosses\n\nYour first elite victory guarantees a Boss Sigil for Mossback. Later elites may also drop Sigils. Spend one to fight a boss right away: up to 30 heals and 5 minutes to win. A loss spends the Sigil and the healing used.\n\nHealth\n800 / 1000\nNo healing equipped\nCombat is running. Its health and healing are only known once it stops, so win chances appear after you stop it.\nStop Combat\nMossback, the Pantry Thief\nHearthmeadow\n1/10\n20,000 HP\nDef 20\nRes 10\nNo enrage.\nNo healing-reduction Wound.\nFixed boss stats, not scaled to your character. Raw damage is before mitigation, crits and enrage; not guaranteed hit damage. Ready times wait for an attack turn.\nWIN CHANCE NOW\n50%\n40\u201360% \u00b7 100 simulated fights\nPilfered Pantry Hoard every win\nEquipment guaranteed after 10 wins without any:\n0/10\n0 wins\nStop Combat first\nCombat rules\n2-second respawn between monsters\nNormal and elite monsters only\nServer settles rewards and outcomes\nCombat History\n\nEvery completed run, recorded by the server. Select one to reopen its report.\n\nHearthmeadow\nSTOPPED EARLY\n8 kills\n80 gold\n40 XP\nCopper Ore\n\u00d73\n1h ago\n1h 00m\n Activity journal",
+    "card": {
+      "bg": "rgb(251, 246, 234)",
+      "fg": "rgb(67, 51, 44)",
+      "font": "\"AD Alegreya\", Georgia, \"Times New Roman\", serif"
+    },
+    "shop": null,
+    "boss": {
+      "bg": "rgb(238, 228, 208)",
+      "fg": "rgb(67, 51, 44)",
+      "font": "\"AD Alegreya\", Georgia, \"Times New Roman\", serif"
+    },
+    "footer": {
+      "bg": "rgba(0, 0, 0, 0)",
+      "fg": "rgb(67, 51, 44)",
+      "font": "\"AD Alegreya\", Georgia, \"Times New Roman\", serif"
+    },
+    "errors": [],
+    "route": "Combat"
+  },
+  {
+    "title": "Skills",
+    "overflow": false,
+    "content": "Gathering, Cooking & Crafting\n\nGather materials, cook healing food for Combat, or train Crafting with bars from Workshop. One activity runs at a time, for up to eight hours, even with the game closed.\n\nCombat \u00b7 30 food\nFish\nCook\nEquip\nFight\nNothing is running. Pick a spot to begin.\nFishing\nLevel 4 / 99\n20 / 100 XP to level 5\n\nFish are cooked into healing food.\n\nBrookfish\n20s \u00b7 +10 XP \u00b7 18 owned\nStart\nMining\nLevel 4 / 99\n20 / 100 XP to level 5\n\nSmelt ore into bars in Workshop, then use bars for Crafting training or Field Gear.\n\nCopper Ore\n20s \u00b7 +10 XP \u00b7 18 owned\nHearthmeadow\nStart\nWoodcutting\nLevel 4 / 99\n20 / 100 XP to level 5\n\nLogs are used in Field Gear recipes in Workshop.\n\nWillow Log\n20s \u00b7 +10 XP \u00b7 18 owned\nHearthmeadow\nStart\nCooking\nLevel 4 / 99\n20 / 100 XP to level 5\n\nCook fish into food that heals you in Combat.\n\nBrookfish Broth +350 HP\nNeeds\n1 \u00d7 Brookfish\n\u00b7\n20 owned\n\u00b7 20s \u00b7 +10 XP\nStart \u00b7 20\nCrafting\nLevel 4 / 99\n20 / 100 XP to level 5\n\nTraining consumes bars for Crafting XP, not gear. Workshop crafts Field Gear instantly with no Crafting XP.\n\nField Gear training\nNeeds\n1 \u00d7 Copper Bar\n\u00b7\n6 owned\n\u00b7 20s \u00b7 +21 Crafting XP\nCrafting level 1\nStart \u00b7 6\n Activity journal",
+    "card": {
+      "bg": "rgb(251, 246, 234)",
+      "fg": "rgb(67, 51, 44)",
+      "font": "\"AD Alegreya\", Georgia, \"Times New Roman\", serif"
+    },
+    "shop": null,
+    "boss": null,
+    "footer": null,
+    "errors": [],
+    "route": "Skills"
+  },
+  {
+    "title": "Workshop",
+    "overflow": false,
+    "content": "WORKSHOP\nMake preparations outside your satchel\n\nProcessing and crafting belong here. Inventory is reserved for the items you carry, inspect, equip, use, and sell.\n\nSmelting\n\nConvert a few units of one ore tier into its matching bar. Mixed ores are never accepted.\n\nRefresh\nCopper Bar\nSmelting \u00b7 level 1\nUnlocked\nMAKES\n1\u00d7 Copper Bar\n Copper Ore\n18 owned \u00b7 3 each\nQuantity\n1\n2\n3\n4\n5\n10\nSmelt\nKnown Field Gear\n\nBasic blueprints unlock automatically with Crafting level. Craft dependable tier 1\u20132 equipment instantly with no Crafting XP; train Crafting with bars in Skills. Monster drops can roll stronger lines.\n\nRefresh\nSword 01\nField Gear \u00b7 Tier 1 \u00b7 Crafting level 1\nUnlocked\nRESULT\nUnique grey-roll equipment\n Copper Bar\n18 owned \u00b7 3 each\nQuantity\n1\n2\n3\n4\n5\nCraft gear\nAlchemy Recipes\n\nTurn herbs into potions instantly. Food is made through timed Cooking in Skills. Each Alchemy recipe needs its skill level and ingredients.\n\nRefresh\nMeadowleaf Elixir\nAlchemy \u00b7 level 1\nUnlocked\nMAKES\n1\u00d7 Meadowleaf Elixir\n Dewmint\n18 owned \u00b7 3 each\nQuantity\n1\n2\n3\n4\n5\n10\nCraft\n Activity journal",
+    "card": {
+      "bg": "rgb(251, 246, 234)",
+      "fg": "rgb(67, 51, 44)",
+      "font": "\"AD Alegreya\", Georgia, \"Times New Roman\", serif"
+    },
+    "shop": null,
+    "boss": null,
+    "footer": null,
+    "errors": [],
+    "route": "Workshop"
+  },
+  {
+    "title": "Shop",
+    "overflow": false,
+    "content": "HEARTHMEADOW SUPPLY\nField provisions for the next Combat.\n\nPurchases debit your persistent gold and place the item in your persistent inventory. An active Combat keeps its current frozen supplies.\n\nAvailable gold\n1,250\nBasic provision\nMeadowleaf Elixir\n\nRestores Health for the road ahead.\n\nRestores 450 Health\n20 each\nBuy\nTier 1 weapon\nWillow Bow\n\nA simple ranged weapon.\n\nRanged Attack 6\u20138 \u00b7 1 attribute + 1 offense line\n50 each\nBuy\n Activity journal",
+    "card": {
+      "bg": "rgb(251, 246, 234)",
+      "fg": "rgb(67, 51, 44)",
+      "font": "\"AD Alegreya\", Georgia, \"Times New Roman\", serif"
+    },
+    "shop": {
+      "bg": "rgb(238, 228, 208)",
+      "fg": "rgb(67, 51, 44)",
+      "font": "\"AD Alegreya\", Georgia, \"Times New Roman\", serif"
+    },
+    "boss": null,
+    "footer": null,
+    "errors": [],
+    "route": "Shop"
+  }
+]

@@ -1,0 +1,322 @@
+[
+  {
+    "id": "stormpeak_range_boss_01_the_storm_crown",
+    "svg_sha256": "c26aafacffeabdd76ce5bd29c802a8211ad15f0039277692f4a38ad6d94e5bc6",
+    "png_sha256": "6cc1a8aa5942eac18c1e64d27af2f2eb6f1286e4a98dd8c34bb60010d0f5d14f",
+    "size": 40,
+    "opaque": 855,
+    "edge": 0
+  },
+  {
+    "id": "stormpeak_range_boss_01_the_storm_crown",
+    "svg_sha256": "c26aafacffeabdd76ce5bd29c802a8211ad15f0039277692f4a38ad6d94e5bc6",
+    "png_sha256": "d57c4886c496cb889d707fa30ab7cfbcba317f9ab70d4667c657939e96173635",
+    "size": 64,
+    "opaque": 2041,
+    "edge": 0
+  },
+  {
+    "id": "stormpeak_range_boss_01_the_storm_crown",
+    "svg_sha256": "c26aafacffeabdd76ce5bd29c802a8211ad15f0039277692f4a38ad6d94e5bc6",
+    "png_sha256": "9481ec41f9b246337269d15c52b27a72f2b85d31446fa2407989dd5123494fa2",
+    "size": 128,
+    "opaque": 7807,
+    "edge": 0
+  },
+  {
+    "id": "stormpeak_range_boss_01_the_storm_crown",
+    "svg_sha256": "c26aafacffeabdd76ce5bd29c802a8211ad15f0039277692f4a38ad6d94e5bc6",
+    "png_sha256": "34d1630b72f74c11811730a19464c3733e4accdb8cc190f3513db4d126ebddbf",
+    "size": 256,
+    "opaque": 30734,
+    "edge": 0
+  },
+  {
+    "id": "stormpeak_range_boss_02_the_white_death",
+    "svg_sha256": "12f991c286c1918316fc8747191c592eb0670082413085229f72179718efe741",
+    "png_sha256": "f9b4cea27a0cfc1506103ad18aa54d304a5c32aa2f99965134722485fdfa6a3b",
+    "size": 40,
+    "opaque": 742,
+    "edge": 0
+  },
+  {
+    "id": "stormpeak_range_boss_02_the_white_death",
+    "svg_sha256": "12f991c286c1918316fc8747191c592eb0670082413085229f72179718efe741",
+    "png_sha256": "bb15a1f4ae72c0e61e5c27425a6125d620e02ad18687ef5186314030244fb6a2",
+    "size": 64,
+    "opaque": 1851,
+    "edge": 0
+  },
+  {
+    "id": "stormpeak_range_boss_02_the_white_death",
+    "svg_sha256": "12f991c286c1918316fc8747191c592eb0670082413085229f72179718efe741",
+    "png_sha256": "38909c0eaf11f02e60aa8029e485d38240339ae0236dddabd6dd89b9fe9afdc3",
+    "size": 128,
+    "opaque": 7265,
+    "edge": 0
+  },
+  {
+    "id": "stormpeak_range_boss_02_the_white_death",
+    "svg_sha256": "12f991c286c1918316fc8747191c592eb0670082413085229f72179718efe741",
+    "png_sha256": "2ffcb4a3815fd11dcb8dfc00b0a27ac96d21bb767871edff2962bbc90315020d",
+    "size": 256,
+    "opaque": 28707,
+    "edge": 0
+  },
+  {
+    "id": "voidborne_citadel_normal_01_sentinel",
+    "svg_sha256": "79dd868e1e395f2df97978bd847222a51a4c30fab9272a6cea59d2bf322e7a95",
+    "png_sha256": "76954ad7ef1cc2a81a81eda8ae728dc7306c83d43f405955c48f1fec08de11e0",
+    "size": 40,
+    "opaque": 491,
+    "edge": 0
+  },
+  {
+    "id": "voidborne_citadel_normal_01_sentinel",
+    "svg_sha256": "79dd868e1e395f2df97978bd847222a51a4c30fab9272a6cea59d2bf322e7a95",
+    "png_sha256": "a2fd512e77dddc6ebfb1dde1637c7e0bd5170167501b2cf5524369f9598a39d1",
+    "size": 64,
+    "opaque": 1167,
+    "edge": 0
+  },
+  {
+    "id": "voidborne_citadel_normal_01_sentinel",
+    "svg_sha256": "79dd868e1e395f2df97978bd847222a51a4c30fab9272a6cea59d2bf322e7a95",
+    "png_sha256": "5f3185eb88bf3a7f8fa373d3ac551e27199389af44a5240bae2fc6be4c7d7a22",
+    "size": 128,
+    "opaque": 4318,
+    "edge": 0
+  },
+  {
+    "id": "voidborne_citadel_normal_01_sentinel",
+    "svg_sha256": "79dd868e1e395f2df97978bd847222a51a4c30fab9272a6cea59d2bf322e7a95",
+    "png_sha256": "ae39198ebef82c4277df4b5af6bffe3eec150b3370b7f487fe77c4a876cad7b0",
+    "size": 256,
+    "opaque": 16739,
+    "edge": 0
+  },
+  {
+    "id": "voidborne_citadel_normal_02_imp",
+    "svg_sha256": "e4fd07b9a18b7da4508f674a680d50e49803a248645b999312875f62ea7a5dc5",
+    "png_sha256": "40c6976c7135e4339e439020284fc4e10af5790f63c565acccc28cbd692dd68d",
+    "size": 40,
+    "opaque": 604,
+    "edge": 0
+  },
+  {
+    "id": "voidborne_citadel_normal_02_imp",
+    "svg_sha256": "e4fd07b9a18b7da4508f674a680d50e49803a248645b999312875f62ea7a5dc5",
+    "png_sha256": "2d232fb2f91d444772b4864cb1a69a438bc7b153c876c0fdc909b34fd9c9a492",
+    "size": 64,
+    "opaque": 1439,
+    "edge": 0
+  },
+  {
+    "id": "voidborne_citadel_normal_02_imp",
+    "svg_sha256": "e4fd07b9a18b7da4508f674a680d50e49803a248645b999312875f62ea7a5dc5",
+    "png_sha256": "8c825feddcc44dd3fc7f0b28e4efa7c75713150fca3945e757d7a1718ae2a3b1",
+    "size": 128,
+    "opaque": 5326,
+    "edge": 0
+  },
+  {
+    "id": "voidborne_citadel_normal_02_imp",
+    "svg_sha256": "e4fd07b9a18b7da4508f674a680d50e49803a248645b999312875f62ea7a5dc5",
+    "png_sha256": "e8624b302f8e24fabdf96d136b96512a71dba076612b121f808d5872c076bb47",
+    "size": 256,
+    "opaque": 20623,
+    "edge": 0
+  },
+  {
+    "id": "voidborne_citadel_normal_03_adept",
+    "svg_sha256": "ba4c3717973a9cacf61fd83b1ed6491e11a29083ea37f8636c305826870ffabe",
+    "png_sha256": "7680a39a322495b725ab5993de4b7c951f05733e8b3e66f8679b62574648f917",
+    "size": 40,
+    "opaque": 480,
+    "edge": 0
+  },
+  {
+    "id": "voidborne_citadel_normal_03_adept",
+    "svg_sha256": "ba4c3717973a9cacf61fd83b1ed6491e11a29083ea37f8636c305826870ffabe",
+    "png_sha256": "060db736badb3f4af3635d92e58120c0fbe80500a1bb38ced23fdd7649016856",
+    "size": 64,
+    "opaque": 1144,
+    "edge": 0
+  },
+  {
+    "id": "voidborne_citadel_normal_03_adept",
+    "svg_sha256": "ba4c3717973a9cacf61fd83b1ed6491e11a29083ea37f8636c305826870ffabe",
+    "png_sha256": "c77df9f9b7fafdee16e8e9ab50ac860de7af99ffb1fdf329424cffef61c24fcc",
+    "size": 128,
+    "opaque": 4204,
+    "edge": 0
+  },
+  {
+    "id": "voidborne_citadel_normal_03_adept",
+    "svg_sha256": "ba4c3717973a9cacf61fd83b1ed6491e11a29083ea37f8636c305826870ffabe",
+    "png_sha256": "8a861e38cb2e60990b7c45bef402862493917a4f66c9eef1beeccce526df97cb",
+    "size": 256,
+    "opaque": 16288,
+    "edge": 0
+  },
+  {
+    "id": "voidborne_citadel_normal_04_hound",
+    "svg_sha256": "5bafa90042e3df335a49349f54173cbec250910936f91e6e71adc0bfeea34364",
+    "png_sha256": "c66048dbccdaab851b2ab65cc6ec02d53143d717a2c0cfb5ee9df1c51482d1ea",
+    "size": 40,
+    "opaque": 534,
+    "edge": 0
+  },
+  {
+    "id": "voidborne_citadel_normal_04_hound",
+    "svg_sha256": "5bafa90042e3df335a49349f54173cbec250910936f91e6e71adc0bfeea34364",
+    "png_sha256": "48bf479097ebf0eacc43e66ddea4a933349fe5acd9449b7769cb67862c72b2f1",
+    "size": 64,
+    "opaque": 1296,
+    "edge": 0
+  },
+  {
+    "id": "voidborne_citadel_normal_04_hound",
+    "svg_sha256": "5bafa90042e3df335a49349f54173cbec250910936f91e6e71adc0bfeea34364",
+    "png_sha256": "9c20843051eecf4fa004088a8d6b3e5aef072f6a1201c4c0cca6c019ff857eaf",
+    "size": 128,
+    "opaque": 4808,
+    "edge": 0
+  },
+  {
+    "id": "voidborne_citadel_normal_04_hound",
+    "svg_sha256": "5bafa90042e3df335a49349f54173cbec250910936f91e6e71adc0bfeea34364",
+    "png_sha256": "ea17c656aea54ccfeb33c2a3c1ebc325d487a08684cebd475c23e8d22c6974fd",
+    "size": 256,
+    "opaque": 18886,
+    "edge": 0
+  },
+  {
+    "id": "voidborne_citadel_normal_05_spark",
+    "svg_sha256": "e954ac1ebe4f80dc96bf8ecd48e114ce0233a8c7b23a6483e725b36b0b0e603c",
+    "png_sha256": "54506226fbea008b5ff4d7931ed478fdc90bf572a06af57986debe6ec1297e51",
+    "size": 40,
+    "opaque": 491,
+    "edge": 0
+  },
+  {
+    "id": "voidborne_citadel_normal_05_spark",
+    "svg_sha256": "e954ac1ebe4f80dc96bf8ecd48e114ce0233a8c7b23a6483e725b36b0b0e603c",
+    "png_sha256": "b119f909c9e095c884d6428362d349a5d4eb0914c0d425c91e121b9012d43588",
+    "size": 64,
+    "opaque": 1133,
+    "edge": 0
+  },
+  {
+    "id": "voidborne_citadel_normal_05_spark",
+    "svg_sha256": "e954ac1ebe4f80dc96bf8ecd48e114ce0233a8c7b23a6483e725b36b0b0e603c",
+    "png_sha256": "96e6ebf0592b050bd495fe11d2ac797b9dd11cea815475482c57daf9191c08b5",
+    "size": 128,
+    "opaque": 4225,
+    "edge": 0
+  },
+  {
+    "id": "voidborne_citadel_normal_05_spark",
+    "svg_sha256": "e954ac1ebe4f80dc96bf8ecd48e114ce0233a8c7b23a6483e725b36b0b0e603c",
+    "png_sha256": "94ce4f249e197b8abba719dccd20791ac0cd174e9021fb830939dd822c8b8ca3",
+    "size": 256,
+    "opaque": 16192,
+    "edge": 0
+  },
+  {
+    "id": "voidborne_citadel_normal_06_brute",
+    "svg_sha256": "d957d86cb7a21818d509c5eee783cecf7572b0c7aeff93dfa0be4b4f61b964a0",
+    "png_sha256": "701806594e523d85aaddbe55bb0ebb3351de0b7c067a7aee97a7171ab3d0a883",
+    "size": 40,
+    "opaque": 592,
+    "edge": 0
+  },
+  {
+    "id": "voidborne_citadel_normal_06_brute",
+    "svg_sha256": "d957d86cb7a21818d509c5eee783cecf7572b0c7aeff93dfa0be4b4f61b964a0",
+    "png_sha256": "987b39fa3c7317a58aca79ff1f9d438e808b14742be2a9180cd7b4bc7c3737b2",
+    "size": 64,
+    "opaque": 1432,
+    "edge": 0
+  },
+  {
+    "id": "voidborne_citadel_normal_06_brute",
+    "svg_sha256": "d957d86cb7a21818d509c5eee783cecf7572b0c7aeff93dfa0be4b4f61b964a0",
+    "png_sha256": "381452babc3345b4e9b3cdc319f19f8aa8f8c0260eb0ca96c3ac0a4ebadbe34b",
+    "size": 128,
+    "opaque": 5374,
+    "edge": 0
+  },
+  {
+    "id": "voidborne_citadel_normal_06_brute",
+    "svg_sha256": "d957d86cb7a21818d509c5eee783cecf7572b0c7aeff93dfa0be4b4f61b964a0",
+    "png_sha256": "b0c1c67fde7570d6881cfeacf47ad65dda9e07f89cafad8773c4f3b1a5ebc64b",
+    "size": 256,
+    "opaque": 21024,
+    "edge": 0
+  },
+  {
+    "id": "voidborne_citadel_normal_07_guardian",
+    "svg_sha256": "db0b515dc414c1f7b6064f06e86f1fe243a421570b3a839422b4b77d3a44a843",
+    "png_sha256": "3250975558103fa77088e559d5a42b9a37c6d8c614b32da55eb851d4fd7ee7ad",
+    "size": 40,
+    "opaque": 506,
+    "edge": 0
+  },
+  {
+    "id": "voidborne_citadel_normal_07_guardian",
+    "svg_sha256": "db0b515dc414c1f7b6064f06e86f1fe243a421570b3a839422b4b77d3a44a843",
+    "png_sha256": "7420aa67a9662fde48ca0c1a2d09aa3f353e0eb3b25c142f1ae7de9c03040a7a",
+    "size": 64,
+    "opaque": 1263,
+    "edge": 0
+  },
+  {
+    "id": "voidborne_citadel_normal_07_guardian",
+    "svg_sha256": "db0b515dc414c1f7b6064f06e86f1fe243a421570b3a839422b4b77d3a44a843",
+    "png_sha256": "92d63de296696b67ec8873b43ea4ddeb9e9c2b47082de47befc7d0ef4fce8232",
+    "size": 128,
+    "opaque": 4767,
+    "edge": 0
+  },
+  {
+    "id": "voidborne_citadel_normal_07_guardian",
+    "svg_sha256": "db0b515dc414c1f7b6064f06e86f1fe243a421570b3a839422b4b77d3a44a843",
+    "png_sha256": "0104bf520e1d29168d9ad5a9a1ad59f94ebf9fa503ae2e0beb774da6a5c4a051",
+    "size": 256,
+    "opaque": 18715,
+    "edge": 0
+  },
+  {
+    "id": "voidborne_citadel_normal_08_cultist",
+    "svg_sha256": "0021ebe0dc9605698bc484cc63877763903973c98c5c86b7d384f506ba587e9b",
+    "png_sha256": "4a03c9c79f477ac0a6bc74cf3b8e0b9e1c828064a7e6b40891762b1921f38306",
+    "size": 40,
+    "opaque": 511,
+    "edge": 0
+  },
+  {
+    "id": "voidborne_citadel_normal_08_cultist",
+    "svg_sha256": "0021ebe0dc9605698bc484cc63877763903973c98c5c86b7d384f506ba587e9b",
+    "png_sha256": "21ab39ea9fa228e77fa2c223eb746586c509286e71c3b17dfe8e6c568891fe63",
+    "size": 64,
+    "opaque": 1207,
+    "edge": 0
+  },
+  {
+    "id": "voidborne_citadel_normal_08_cultist",
+    "svg_sha256": "0021ebe0dc9605698bc484cc63877763903973c98c5c86b7d384f506ba587e9b",
+    "png_sha256": "84c032cb2bd940cff42b275ecea81cdb21a7713d645c7bdb2488d5f7a2a7b7e9",
+    "size": 128,
+    "opaque": 4561,
+    "edge": 0
+  },
+  {
+    "id": "voidborne_citadel_normal_08_cultist",
+    "svg_sha256": "0021ebe0dc9605698bc484cc63877763903973c98c5c86b7d384f506ba587e9b",
+    "png_sha256": "554594303be164641405e24b21e5aa55f332c09e28ec42c95920fdadee140117",
+    "size": 256,
+    "opaque": 17651,
+    "edge": 0
+  }
+]

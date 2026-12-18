@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Rifleman</title>
+<desc>Original creature illustration. Transparent flat-facet humanoid anatomy; normal silhouette.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<polygon points="107,164 94,211 119,211 133,173" fill="#44434e"/>
+<polygon points="146,164 156,211 183,211 168,163" fill="#44434e"/>
+<polygon points="107,95 149,92 171,114 161,170 132,183 101,161" fill="#996657"/>
+<polygon points="108,105 145,103 154,135 130,151 105,133" fill="#62616a"/>
+<polygon points="97,94 80,102 76,122 100,133 115,110" fill="#8a8586"/>
+<polygon points="152,94 178,99 188,122 162,130 146,110" fill="#62616a"/>
+<polygon points="112,59 144,56 156,76 144,99 120,94 108,78" fill="#a68f80"/>
+<polygon points="104,65 108,47 139,43 157,60 156,70 132,64 109,74" fill="#62616a"/>
+<polygon points="125,72 153,69 149,79 127,82" fill="#44434e"/>
+<polygon points="129,73 141,72 140,77 131,78" fill="#dbb477"/>
+<polygon points="86,123 105,128 123,148 113,159 92,150 78,135" fill="#a68f80"/>
+<polygon points="174,125 186,144 166,155 153,145 168,135" fill="#a68f80"/>
+<polygon points="62,133 87,127 119,143 216,117 220,130 121,158 101,161 98,179 82,176 85,153" fill="#44434e"/>
+<polygon points="144,135 208,117 212,127 146,146" fill="#8a8586"/>
+<polygon points="110,144 135,138 140,150 116,157" fill="#996657"/>
+<polygon points="95,204 118,203 124,218 88,218" fill="#8a8586"/>
+<polygon points="157,204 180,204 192,218 157,218" fill="#8a8586"/>
+</g>
+</svg>

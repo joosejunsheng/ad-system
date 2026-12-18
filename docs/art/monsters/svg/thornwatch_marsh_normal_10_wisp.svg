@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Wisp</title>
+<desc>Original creature illustration. normal elemental; transparent background.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M106 170 Q73 150 80 126 L67 106 L79 79 L83 103 L98 100 L94 69 L109 45 L120 83 L139 88 L157 67 L175 60 L166 87 L178 102 L169 130 L181 152 L161 176 L170 203 L144 191 L126 212 L116 186 L93 191Z" fill="#879568"/>
+<path d="M105 103 L117 87 L138 98 L156 94 L158 117 L149 139 L161 157 L143 177 L128 169 L118 188 L109 166 L93 152 L102 133Z" fill="#9d9573" stroke="none"/>
+<path d="M106 120 L123 110 L145 118 L149 138 L132 156 L111 148 L100 135Z" fill="#686448"/>
+<polygon points="108,127 120,128 115,136" fill="#d7b46c" stroke="none"/>
+<polygon points="134,128 145,123 141,135" fill="#d7b46c" stroke="none"/>
+<path d="M122 145 L128 138 L135 144" fill="#8d7558"/>
+<path d="M81 135 L57 123 L61 149 L81 159 M169 115 L193 98 L195 119 L179 136" fill="#686448"/>
+</g></svg>

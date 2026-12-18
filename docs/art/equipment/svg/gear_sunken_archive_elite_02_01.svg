@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 8 Bow Placeholder SA Elite 2-1</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M77 29Q172 55 179 128 172 201 77 227L88 207Q143 180 151 128 143 76 88 49Z" fill="#916b59" />
+<path d="M77 29Q140 40 166 87L148 96Q130 64 88 49Z" fill="#729494" />
+<path d="M148 160 166 169Q140 216 77 227L88 207Q130 192 148 160Z" fill="#729494" />
+<path d="M149 105H177V151H149Z" fill="#bc9465" />
+<path d="M78 32 116 128 78 224" fill="none" stroke-width="3"/>
+<path d="M112 125H209V131H112Z" fill="#916b59" />
+<path d="M204 116 224 128 204 140Z" fill="#adc1b4" />
+<path d="M158 115H170M158 138H170" fill="none" stroke-width="3"/>
+</g>
+</svg>

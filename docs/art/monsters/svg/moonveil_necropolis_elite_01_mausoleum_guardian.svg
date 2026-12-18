@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Mausoleum Guardian</title>
+<desc>Original creature illustration. Transparent flat-facet construct anatomy; elite silhouette.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<polygon points="81,153 67,212 101,224 122,170" fill="#44434e"/>
+<polygon points="144,169 155,224 190,213 175,151" fill="#44434e"/>
+<polygon points="67,205 100,207 108,231 55,229" fill="#b6b6b0"/>
+<polygon points="155,208 190,204 202,229 151,231" fill="#b6b6b0"/>
+<polygon points="66,88 101,68 156,67 188,90 178,157 153,182 102,182 77,153" fill="#8a8586"/>
+<polygon points="75,94 100,82 107,115 91,134 70,122" fill="#b6b6b0"/>
+<polygon points="155,81 180,94 185,122 163,135 149,115" fill="#b6b6b0"/>
+<polygon points="107,102 148,102 163,132 148,163 110,163 95,133" fill="#44434e"/>
+<polygon points="113,115 142,115 149,130 141,147 114,147 107,130" fill="#d5c7a1"/>
+<polygon points="114,126 124,125 123,134 115,135" fill="#44434e"/>
+<polygon points="132,125 143,126 141,135 133,134" fill="#44434e"/>
+<polygon points="97,66 97,43 128,25 159,44 159,68 142,89 114,87" fill="#b6b6b0"/>
+<polygon points="107,49 128,35 149,50 149,62 107,62" fill="#8a8586"/>
+<polygon points="111,68 145,68 140,79 116,79" fill="#44434e"/>
+<polygon points="116,70 140,70 137,75 119,75" fill="#a9b9aa"/>
+<polygon points="44,89 63,97 76,129 58,151 35,136" fill="#8a8586"/>
+<polygon points="30,143 65,145 77,181 64,202 27,192 24,162" fill="#b6b6b0"/>
+<polygon points="192,97 212,89 222,137 199,151 180,129" fill="#8a8586"/>
+<polygon points="191,145 226,142 232,163 229,193 192,203 180,181" fill="#b6b6b0"/>
+<path d="M37 158 L58 160 L63 182 M199 159 L220 156 L219 182" fill="none"/>
+</g>
+</svg>

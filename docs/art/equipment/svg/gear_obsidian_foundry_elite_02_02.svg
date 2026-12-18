@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 12 Boots Placeholder OF Elite 2-2</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M54 47H109L104 157 120 185V212H33V185L56 165Z" fill="#3e4146" />
+<path d="M52 45H112V73H52Z" fill="#b87955" />
+<path d="M65 81H100L95 147 78 163 62 148Z" fill="#626163" />
+<path d="M61 153 81 166 103 155 107 179 84 191 54 178Z" fill="#b87955" />
+<path d="M50 181 81 192 107 181 120 194V209H33V194Z" fill="#9b9690" />
+<path d="M33 209H120V219H33Z" fill="#79584d" />
+<path d="M74 95H92M73 108H91M72 121H90M46 198H67" fill="none" stroke-width="3"/>
+<g transform="translate(256 0) scale(-1 1)"><path d="M54 47H109L104 157 120 185V212H33V185L56 165Z" fill="#3e4146" /><path d="M52 45H112V73H52Z" fill="#b87955" /><path d="M65 81H100L95 147 78 163 62 148Z" fill="#626163" /><path d="M61 153 81 166 103 155 107 179 84 191 54 178Z" fill="#b87955" /><path d="M50 181 81 192 107 181 120 194V209H33V194Z" fill="#9b9690" /><path d="M33 209H120V219H33Z" fill="#79584d" /><path d="M74 95H92M73 108H91M72 121H90M46 198H67" fill="none" stroke-width="3"/></g>
+</g>
+</svg>

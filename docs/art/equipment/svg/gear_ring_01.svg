@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc"><title id="title">Quartz Ring</title><desc id="desc">Original storybook medieval equipment illustration; transparent background. Catalogue ID gear_ring_01.</desc><g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(-20 128 128)">
+<path d="M128 78 C181 78 207 112 204 158 C200 202 171 227 128 227 C83 227 54 202 51 158 C48 112 76 78 128 78Z M128 108 C93 108 78 130 81 159 C84 185 99 199 128 199 C158 199 174 180 175 155 C177 127 161 108 128 108Z" fill="#c1845e" fill-rule="evenodd"/>
+<path d="M64 146 Q61 189 100 209" fill="none" stroke="#f1c596" stroke-width="6"/>
+<path d="M166 199 Q187 185 190 158" fill="none" stroke="#985b48" stroke-width="5"/>
+<path d="M96 46 L128 30 L161 46 L168 83 L145 109 L112 109 L88 83Z" fill="#dca578"/>
+<path d="M103 52 L128 39 L153 52 L158 78 L140 98 L116 98 L98 78Z" fill="#d3cdd8"/>
+<path d="M128 40 L129 69 L103 53Z" fill="#fff3d6" stroke="none"/>
+<path d="M129 69 L153 53 L158 78 L140 98 L128 87Z" fill="#a89eaf" stroke="none"/>
+<path d="M129 69 L98 78 L116 98 L128 87Z" fill="#e7dfe3" stroke="none"/>
+<path d="M94 76 L103 81 M153 82 L163 77 M125 98 L125 106" fill="none" stroke="#b87959" stroke-width="5"/>
+</g></g></svg>

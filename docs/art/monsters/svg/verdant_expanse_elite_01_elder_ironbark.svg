@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Elder Ironbark</title>
+<desc>Massive branching trunk with bark fists and buttress roots.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<polygon points="108,166 94,201 75,221 34,225 54,207 64,174 77,145" fill="#94735b"/>
+<polygon points="148,166 162,201 181,221 222,225 202,207 192,174 179,145" fill="#94735b"/>
+<polygon points="86,75 54,81 40,114 27,173 47,198 76,183 84,141 104,111" fill="#94735b"/>
+<polygon points="170,75 202,81 216,114 229,173 209,198 180,183 172,141 152,111" fill="#94735b"/>
+<polygon points="49,92 31,65 62,57 88,77 81,121 50,132" fill="#596b50"/>
+<polygon points="207,92 225,65 194,57 168,77 175,121 206,132" fill="#596b50"/>
+<polygon points="84,70 109,48 143,50 177,78 176,154 150,191 107,192 77,154" fill="#94735b"/>
+<polygon points="98,98 127,86 158,100 155,150 130,176 103,151" fill="#b49a72" stroke="none"/>
+<polygon points="101,64 82,49 72,25 61,31 63,54 42,46 49,66 88,86" fill="#94735b"/>
+<polygon points="155,64 174,49 184,25 195,31 193,54 214,46 207,66 168,86" fill="#94735b"/>
+<polygon points="98,70 109,47 128,35 151,53 158,78 145,110 111,110" fill="#596b50"/>
+<polygon points="103,75 115,78 112,85" fill="#d1b77d" stroke="none"/>
+<polygon points="153,75 141,78 144,85" fill="#d1b77d" stroke="none"/>
+<polygon points="119,95 137,95 128,105" fill="#e3cda0" stroke="none"/>
+<polygon points="44,144 73,134 71,174 49,186 36,174" fill="#80915f"/>
+<polygon points="212,144 183,134 185,174 207,186 220,174" fill="#80915f"/>
+<polyline points="117,116 112,149 128,161 143,146 140,117" fill="none"/>
+</g>
+</svg>

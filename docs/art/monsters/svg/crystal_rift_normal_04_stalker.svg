@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Stalker</title>
+<desc>Low quadruped predator with interlocked crystalline back armour.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M167 126 L196 111 211 80 223 87 220 118 188 151 Z" fill="#666a88"/>
+<polygon points="143,154 177,144 188,186 209,203 205,215 171,209 155,183" fill="#666a88"/>
+<polygon points="83,153 110,163 96,189 71,211 44,211 51,199 74,181" fill="#666a88"/>
+<polygon points="57,118 88,95 132,99 173,113 187,148 160,172 110,176 78,154" fill="#788fa7"/>
+<polygon points="93,99 109,68 129,94 144,66 160,100 176,85 181,121 155,142 123,130" fill="#83a7a3"/>
+<polygon points="110,71 114,111 130,129 123,94" fill="#c0d0bd" stroke="none"/>
+<polygon points="50,98 54,70 73,88 92,100 83,134 60,154 37,139 31,116" fill="#666a88"/>
+<polygon points="36,114 54,104 76,119 63,138 43,133" fill="#83a7a3"/>
+<polygon points="39,114 54,117 47,124" fill="#d1b77d" stroke="none"/>
+<polygon points="42,137 51,158 56,137" fill="#e3cda0"/>
+<polygon points="111,155 134,165 133,197 151,208 144,219 115,212 103,191" fill="#666a88"/>
+<polygon points="128,157 138,171.3 134.8,192.2 128,201 121.2,192.2 118,171.3" fill="#9789aa"/>
+<polygon points="128,157 128,201 121.2,192.2 118,171.3" fill="#c0d0bd" stroke="none"/>
+<polyline points="128,157 128,201" fill="none"/>
+</g>
+</svg>

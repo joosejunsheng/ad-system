@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 8 Sword Placeholder SA Boss 1-1</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(29 128 128)">
+<path d="M128 25 153 49 153 133 144 154H112L103 133V49Z" fill="#729494" />
+<path d="M128 25V154H112L103 133V49Z" fill="#adc1b4" />
+<path d="M115 58 128 45 141 58V88L128 101 115 88Z" fill="#46676c" />
+<path d="M80 147 100 133 113 149H143L156 133 176 147 168 175 145 165H111L88 175Z" fill="#bc9465" />
+<path d="M116 165H140V209H116Z" fill="#916b59" />
+<path d="M110 209 128 224 146 209 139 201H117Z" fill="#bc9465" />
+<path d="M119 174H137V193H119Z" fill="#729494" />
+</g>
+</g>
+</svg>

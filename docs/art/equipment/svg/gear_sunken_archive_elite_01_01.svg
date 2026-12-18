@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 8 Staff Placeholder SA Elite 1-1</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(23 128 128)">
+<path d="M120 99H134V226H120Z" fill="#916b59" />
+<path d="M106 101V63Q106 36 127 29 150 36 150 63V101Z" fill="#bc9465" />
+<path d="M116 89V62Q116 48 128 42 140 48 140 62V89Z" fill="#46676c" />
+<path d="M122 57H133V83H122Z" fill="#adc1b4" />
+<path d="M102 92H154V108H102Z" fill="#729494" />
+<path d="M116 136H138V151H116ZM117 205H137V220H117Z" fill="#bc9465" />
+<path d="M126 162V195" fill="none" stroke-width="3"/>
+</g>
+</g>
+</svg>

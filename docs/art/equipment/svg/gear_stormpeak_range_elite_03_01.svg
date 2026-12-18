@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 10 Sword Placeholder SR Elite 3-1</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(30 128 128)">
+<path d="M128 26 146 55 139 122 148 135 137 159H119L112 137 119 124 110 55Z" fill="#8fabb7" />
+<path d="M128 26V159H119L112 137 119 124 110 55Z" fill="#d0dad7" />
+<path d="M85 144 113 157H143L171 144 160 170 140 174H116L96 170Z" fill="#577080" />
+<path d="M118 174H138V209H118Z" fill="#79747a" />
+<path d="M128 225 110 209 128 198 146 209Z" fill="#b4b5a9" />
+<path d="M120 184H136M120 195H136" fill="none" stroke-width="3"/>
+</g>
+</g>
+</svg>

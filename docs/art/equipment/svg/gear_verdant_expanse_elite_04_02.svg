@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 16 Shield Placeholder VE Elite 4-2</title>
+<desc>First Forge shield; forest-green living bark, folded vine leaves and old-gold bindings. Articulated layered construction. Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M 128 27 C 153 56 200 57 194 117 C 190 161 158 212 128 230 C 88 199 63 151 62 112 C 61 68 104 58 128 27 Z" fill="#795b43" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 128 41 Q 113 91 83 107 Q 88 164 128 211 Q 170 164 177 106 Q 142 83 128 41 Z" fill="#537756" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 128 115 Q 91 103 84 81 Q 116 81 128 100 Q 140 81 172 81 Q 164 103 128 115 Z" fill="#8ca673" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 128 154 Q 91 142 84 120 Q 116 120 128 139 Q 140 120 172 120 Q 164 142 128 154 Z" fill="#8ca673" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 128 191 Q 91 179 84 157 Q 116 157 128 176 Q 140 157 172 157 Q 164 179 128 191 Z" fill="#8ca673" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 128 62 L 128 205" fill="none" stroke="#bda56a" stroke-width="6"/>
+</g>
+</svg>

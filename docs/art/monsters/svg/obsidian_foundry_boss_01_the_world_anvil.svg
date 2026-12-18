@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>The World Anvil</title>
+<desc>Original creature illustration. Transparent flat-facet construct anatomy; boss silhouette.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<polygon points="71,160 58,215 96,230 118,176" fill="#44434e"/>
+<polygon points="142,177 162,230 200,216 183,157" fill="#44434e"/>
+<polygon points="58,210 91,212 104,232 48,228" fill="#8a8586"/>
+<polygon points="165,213 198,207 213,229 158,232" fill="#8a8586"/>
+<polygon points="73,83 180,83 194,140 170,183 92,182 62,140" fill="#62616a"/>
+<polygon points="98,94 157,94 171,135 151,169 106,169 86,133" fill="#44434e"/>
+<polygon points="109,109 147,109 155,136 142,155 112,153 101,133" fill="#996657"/>
+<polygon points="118,116 140,116 144,135 135,145 119,144 111,131" fill="#c78354"/>
+<polygon points="124,121 135,122 135,135 124,138" fill="#dbb477"/>
+<polygon points="24,43 80,48 90,25 197,25 218,45 232,49 212,75 172,87 76,85 40,68" fill="#62616a"/>
+<polygon points="28,43 80,49 90,26 197,26 210,42 98,43 88,63 52,58" fill="#8a8586"/>
+<polygon points="94,66 186,66 174,87 93,85" fill="#44434e"/>
+<polygon points="108,68 125,68 123,78 110,78" fill="#dbb477"/>
+<polygon points="140,68 157,68 154,78 142,78" fill="#dbb477"/>
+<polygon points="49,90 69,96 64,157 43,153" fill="#996657"/>
+<polygon points="28,142 62,143 74,174 60,202 25,192" fill="#8a8586"/>
+<polygon points="31,154 57,155 60,181 31,178" fill="#62616a"/>
+<polygon points="188,96 208,90 215,153 192,157" fill="#996657"/>
+<polygon points="194,143 227,141 232,191 197,203 182,175" fill="#8a8586"/>
+<polygon points="199,157 223,153 224,181 198,185" fill="#62616a"/>
+</g>
+</svg>

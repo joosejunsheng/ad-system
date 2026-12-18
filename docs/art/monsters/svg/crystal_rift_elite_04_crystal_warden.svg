@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Crystal Warden</title>
+<desc>Upright armoured construct with paired crystalline cleavers.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<polygon points="107,164 86,188 78,227 115,226 130,184" fill="#666a88"/>
+<polygon points="149,164 170,188 178,227 141,226 126,184" fill="#666a88"/>
+<polygon points="85,85 128,63 173,85 178,143 150,181 109,182 79,140" fill="#788fa7"/>
+<polygon points="97,94 127,78 161,96 150,142 128,166 106,143" fill="#9789aa"/>
+<polygon points="128,91 145,109.85 139.56,137.4 128,149 116.44,137.4 111,109.85" fill="#83a7a3"/>
+<polygon points="128,91 128,149 116.44,137.4 111,109.85" fill="#c0d0bd" stroke="none"/>
+<polyline points="128,91 128,149" fill="none"/>
+<polygon points="105,65 109,35 128,23 149,36 153,64 128,90" fill="#788fa7"/>
+<polygon points="109,35 128,23 128,66 108,66" fill="#c0d0bd" stroke="none"/>
+<polygon points="105,60 117,63 114,70" fill="#d1b77d" stroke="none"/>
+<polygon points="151,60 139,63 142,70" fill="#d1b77d" stroke="none"/>
+<polygon points="84,66 57,43 36,70 40,109 71,127 97,102" fill="#83a7a3"/>
+<polygon points="172,66 199,43 220,70 216,109 185,127 159,102" fill="#83a7a3"/>
+<polygon points="57,43 62,87 40,109 36,70" fill="#c0d0bd" stroke="none"/>
+<polygon points="199,43 194,87 216,109 220,70" fill="#c0d0bd" stroke="none"/>
+<polygon points="54,116 35,133 39,159 60,162 84,136 73,119" fill="#666a88"/>
+<polygon points="202,116 221,133 217,159 196,162 172,136 183,119" fill="#666a88"/>
+<polyline points="41,151 41,218" fill="none"/>
+<polyline points="214,148 214,217" fill="none"/>
+<polygon points="41,103 25,132 26,177 41,189 56,175 55,132" fill="#83a7a3"/>
+<polygon points="214,103 198,132 199,177 214,189 230,175 228,132" fill="#9789aa"/>
+<polygon points="41,103 41,189 26,177 25,132" fill="#c0d0bd" stroke="none"/>
+<polygon points="214,103 214,189 199,177 198,132" fill="#c0d0bd" stroke="none"/>
+</g>
+</svg>

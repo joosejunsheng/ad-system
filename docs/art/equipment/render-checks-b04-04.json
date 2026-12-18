@@ -1,0 +1,322 @@
+[
+  {
+    "id": "gear_sword_13",
+    "size": 40,
+    "opaque": 222,
+    "edge": 0,
+    "svg_sha256": "f4be9cd2b4ccb7e02f47fe14b0e8e55982e7e76cd4afa164dcaeb4e491eef236",
+    "png_sha256": "fbf61a813bd7cb8ae998da4f201ecb1b21562a679a50aee95f4545b2c0108dc2"
+  },
+  {
+    "id": "gear_sword_13",
+    "size": 64,
+    "opaque": 494,
+    "edge": 0,
+    "svg_sha256": "f4be9cd2b4ccb7e02f47fe14b0e8e55982e7e76cd4afa164dcaeb4e491eef236",
+    "png_sha256": "9e6f6607155972cf272b5a844a57b60daec1bd2b410c1311fa5226351b4426ce"
+  },
+  {
+    "id": "gear_sword_13",
+    "size": 128,
+    "opaque": 1825,
+    "edge": 0,
+    "svg_sha256": "f4be9cd2b4ccb7e02f47fe14b0e8e55982e7e76cd4afa164dcaeb4e491eef236",
+    "png_sha256": "874a0961a1d3a5cbde2e56b647b65945af3e6cdb536a5d40012317bb16061808"
+  },
+  {
+    "id": "gear_sword_13",
+    "size": 256,
+    "opaque": 7069,
+    "edge": 0,
+    "svg_sha256": "f4be9cd2b4ccb7e02f47fe14b0e8e55982e7e76cd4afa164dcaeb4e491eef236",
+    "png_sha256": "957ae17b555671264edb7a57dc7e8e267297073106c00b9d64f175dc514ac82a"
+  },
+  {
+    "id": "gear_axe_13",
+    "size": 40,
+    "opaque": 342,
+    "edge": 0,
+    "svg_sha256": "ad15058076b3c6c6a4455dd6ab909356b19abea904f14be0a09dbeaccf3140b4",
+    "png_sha256": "339930356ca07377afb536b5d31362791a4e2f3ce7d852b2a56863d0c45a7d7f"
+  },
+  {
+    "id": "gear_axe_13",
+    "size": 64,
+    "opaque": 771,
+    "edge": 0,
+    "svg_sha256": "ad15058076b3c6c6a4455dd6ab909356b19abea904f14be0a09dbeaccf3140b4",
+    "png_sha256": "61ee9119ca276f38d304a296565d2045dc6f7cd055f77d49bf0a977a9e1bcb13"
+  },
+  {
+    "id": "gear_axe_13",
+    "size": 128,
+    "opaque": 2958,
+    "edge": 0,
+    "svg_sha256": "ad15058076b3c6c6a4455dd6ab909356b19abea904f14be0a09dbeaccf3140b4",
+    "png_sha256": "b8ebac3c15049c59a26272150bfedbddf17ff5c4d14a06c027fe03beb8299a7b"
+  },
+  {
+    "id": "gear_axe_13",
+    "size": 256,
+    "opaque": 11595,
+    "edge": 0,
+    "svg_sha256": "ad15058076b3c6c6a4455dd6ab909356b19abea904f14be0a09dbeaccf3140b4",
+    "png_sha256": "af315b39784746860e52fab170fd9d46c813bdfc120747acf03d50e580c2efa6"
+  },
+  {
+    "id": "gear_dagger_13",
+    "size": 40,
+    "opaque": 186,
+    "edge": 0,
+    "svg_sha256": "f228f775429d6dc2eb00dfb962097dae7cc079294a68dd5acc8b65772eaf56c9",
+    "png_sha256": "a3c1575a08f1626414d48a7440955ad0c564a2009f697c3ec1e7058b71b037d1"
+  },
+  {
+    "id": "gear_dagger_13",
+    "size": 64,
+    "opaque": 408,
+    "edge": 0,
+    "svg_sha256": "f228f775429d6dc2eb00dfb962097dae7cc079294a68dd5acc8b65772eaf56c9",
+    "png_sha256": "722f0f74d71db7b84d50d3abf2fac882e3bdce24f89fe02b7cd5a2ed51d49bc8"
+  },
+  {
+    "id": "gear_dagger_13",
+    "size": 128,
+    "opaque": 1494,
+    "edge": 0,
+    "svg_sha256": "f228f775429d6dc2eb00dfb962097dae7cc079294a68dd5acc8b65772eaf56c9",
+    "png_sha256": "0185ab91784dc5c2cfecf8561c9a6eb47b9429dbdbd75adb72714833963c9288"
+  },
+  {
+    "id": "gear_dagger_13",
+    "size": 256,
+    "opaque": 5716,
+    "edge": 0,
+    "svg_sha256": "f228f775429d6dc2eb00dfb962097dae7cc079294a68dd5acc8b65772eaf56c9",
+    "png_sha256": "66068025903b6462abdf70af04b6eacae59e79bbcf023af1fcf3e72ee75e1077"
+  },
+  {
+    "id": "gear_bow_13",
+    "size": 40,
+    "opaque": 294,
+    "edge": 0,
+    "svg_sha256": "30a2cbe2e653b64a9bab000cff2c44e35add9b4e168f2b55ee8c2ab5634a7299",
+    "png_sha256": "86eb024f15d48bc45d07e9d1b9a24f0b231103f4cd795de1a15282b5fc2b4990"
+  },
+  {
+    "id": "gear_bow_13",
+    "size": 64,
+    "opaque": 622,
+    "edge": 0,
+    "svg_sha256": "30a2cbe2e653b64a9bab000cff2c44e35add9b4e168f2b55ee8c2ab5634a7299",
+    "png_sha256": "cb4c51ec4b43237745f90dcb9116499eed09a30de3c256ff09a65de2ed98e33c"
+  },
+  {
+    "id": "gear_bow_13",
+    "size": 128,
+    "opaque": 2309,
+    "edge": 0,
+    "svg_sha256": "30a2cbe2e653b64a9bab000cff2c44e35add9b4e168f2b55ee8c2ab5634a7299",
+    "png_sha256": "60e5ed8a500e65fe3803bec63c0c1a53ea9d2332734bf8685a1cc57394e8a1ae"
+  },
+  {
+    "id": "gear_bow_13",
+    "size": 256,
+    "opaque": 8675,
+    "edge": 0,
+    "svg_sha256": "30a2cbe2e653b64a9bab000cff2c44e35add9b4e168f2b55ee8c2ab5634a7299",
+    "png_sha256": "395884b0d14cecd79bec99e785560601654e7e34c1f336bda0fd3ea8ebb12db4"
+  },
+  {
+    "id": "gear_staff_13",
+    "size": 40,
+    "opaque": 226,
+    "edge": 0,
+    "svg_sha256": "bb97e54eece8486dc12e79fc586a223067dd64fd0aca5429e5bc3316f63ed0bd",
+    "png_sha256": "4c0597135e67c667e6e9d85de685f40988d20d13f149c894a02d205c34205094"
+  },
+  {
+    "id": "gear_staff_13",
+    "size": 64,
+    "opaque": 538,
+    "edge": 0,
+    "svg_sha256": "bb97e54eece8486dc12e79fc586a223067dd64fd0aca5429e5bc3316f63ed0bd",
+    "png_sha256": "0e81b499d32cfb54478032fa31f7b8f3785275e92217c5e9d7dbc0d05874dbaf"
+  },
+  {
+    "id": "gear_staff_13",
+    "size": 128,
+    "opaque": 1937,
+    "edge": 0,
+    "svg_sha256": "bb97e54eece8486dc12e79fc586a223067dd64fd0aca5429e5bc3316f63ed0bd",
+    "png_sha256": "3788aba5a94bcfae0eb90cc4b3a7df8e0c906b75b3b2cb4155f0d09e6d84d49f"
+  },
+  {
+    "id": "gear_staff_13",
+    "size": 256,
+    "opaque": 7550,
+    "edge": 0,
+    "svg_sha256": "bb97e54eece8486dc12e79fc586a223067dd64fd0aca5429e5bc3316f63ed0bd",
+    "png_sha256": "2cbf8df5d91469de15a64f67b1e27a3d8e877eef78215efda684e69efab3418f"
+  },
+  {
+    "id": "gear_shield_13",
+    "size": 40,
+    "opaque": 584,
+    "edge": 0,
+    "svg_sha256": "1d72c7175a3d2476358cc19926e80fc9ea92e3843dcaa2c1347721ff4022bf2c",
+    "png_sha256": "16694e225d1c3e7b371c90dc4ab9ff5caba4272ee432851282f72bf0c796debf"
+  },
+  {
+    "id": "gear_shield_13",
+    "size": 64,
+    "opaque": 1406,
+    "edge": 0,
+    "svg_sha256": "1d72c7175a3d2476358cc19926e80fc9ea92e3843dcaa2c1347721ff4022bf2c",
+    "png_sha256": "29f1881bdfe75ecac4c7c87281b7e0210821c9dc7595f778bbbde70c4b9de8bd"
+  },
+  {
+    "id": "gear_shield_13",
+    "size": 128,
+    "opaque": 5518,
+    "edge": 0,
+    "svg_sha256": "1d72c7175a3d2476358cc19926e80fc9ea92e3843dcaa2c1347721ff4022bf2c",
+    "png_sha256": "395d624b3806ab7119e7f49850d398299d3de4b06ad3f140fa5441a6b98a0b8a"
+  },
+  {
+    "id": "gear_shield_13",
+    "size": 256,
+    "opaque": 21911,
+    "edge": 0,
+    "svg_sha256": "1d72c7175a3d2476358cc19926e80fc9ea92e3843dcaa2c1347721ff4022bf2c",
+    "png_sha256": "7bcece66b72992e6fc3ba07c1b4e085ae72690a12a22124d08a79d813e1f7416"
+  },
+  {
+    "id": "gear_helm_13",
+    "size": 40,
+    "opaque": 544,
+    "edge": 0,
+    "svg_sha256": "42015719639b0092b5f86b4accec1b122d337009d898dbe56d07db683991d8b3",
+    "png_sha256": "6701166d0c43e756f1eacaabdc27a15b2f40c857215f166b4746fb6efb924f57"
+  },
+  {
+    "id": "gear_helm_13",
+    "size": 64,
+    "opaque": 1302,
+    "edge": 0,
+    "svg_sha256": "42015719639b0092b5f86b4accec1b122d337009d898dbe56d07db683991d8b3",
+    "png_sha256": "5c9ecec06d899d1daabe7032549dc0eb1f19909a9ae529c98e37dd279cb21c92"
+  },
+  {
+    "id": "gear_helm_13",
+    "size": 128,
+    "opaque": 5112,
+    "edge": 0,
+    "svg_sha256": "42015719639b0092b5f86b4accec1b122d337009d898dbe56d07db683991d8b3",
+    "png_sha256": "966fb6b82a4baa2b11941f770b4617ad185f034d999c425d70e28dda10960d69"
+  },
+  {
+    "id": "gear_helm_13",
+    "size": 256,
+    "opaque": 20229,
+    "edge": 0,
+    "svg_sha256": "42015719639b0092b5f86b4accec1b122d337009d898dbe56d07db683991d8b3",
+    "png_sha256": "90350f91aacce96db8b47d12130de5c564c9a35cc969ddc384dfde5a4f09e3d4"
+  },
+  {
+    "id": "gear_chest_13",
+    "size": 40,
+    "opaque": 590,
+    "edge": 0,
+    "svg_sha256": "9b807e4bde372579b64cf7a8286ed3131bc20962ca2892a462af49dbf82b727b",
+    "png_sha256": "80dbcfdd0e2533138480f24c6c5232e1c0b23ee1dcd1203401475a7e804841c0"
+  },
+  {
+    "id": "gear_chest_13",
+    "size": 64,
+    "opaque": 1439,
+    "edge": 0,
+    "svg_sha256": "9b807e4bde372579b64cf7a8286ed3131bc20962ca2892a462af49dbf82b727b",
+    "png_sha256": "66fb5539227db094e54af5f9df5b846d52b99049263512a3a3c6e5898c23dd9f"
+  },
+  {
+    "id": "gear_chest_13",
+    "size": 128,
+    "opaque": 5639,
+    "edge": 0,
+    "svg_sha256": "9b807e4bde372579b64cf7a8286ed3131bc20962ca2892a462af49dbf82b727b",
+    "png_sha256": "0a970b6530ed08fedb1dc48efd8d0354a9cadd19d482a59a8add359c9e034837"
+  },
+  {
+    "id": "gear_chest_13",
+    "size": 256,
+    "opaque": 22282,
+    "edge": 0,
+    "svg_sha256": "9b807e4bde372579b64cf7a8286ed3131bc20962ca2892a462af49dbf82b727b",
+    "png_sha256": "d3f04882e9c610d4f98c2f4b8baea2cb71916d031752ac2c29d3cafd1c0747be"
+  },
+  {
+    "id": "gear_legs_13",
+    "size": 40,
+    "opaque": 532,
+    "edge": 0,
+    "svg_sha256": "896f8ee2c41c0c4d3e8fb1fbf96a900f915dcfc6ea0c8719c54b7b5c85825bee",
+    "png_sha256": "de178c0dff237d73110330e2df3381938f0a1c7d0aea1691535a971b0894f064"
+  },
+  {
+    "id": "gear_legs_13",
+    "size": 64,
+    "opaque": 1308,
+    "edge": 0,
+    "svg_sha256": "896f8ee2c41c0c4d3e8fb1fbf96a900f915dcfc6ea0c8719c54b7b5c85825bee",
+    "png_sha256": "55aecb09f98c024a53deff1347e5fce59bb30346ab6ac6e99b1f7a0ed885eaed"
+  },
+  {
+    "id": "gear_legs_13",
+    "size": 128,
+    "opaque": 5052,
+    "edge": 0,
+    "svg_sha256": "896f8ee2c41c0c4d3e8fb1fbf96a900f915dcfc6ea0c8719c54b7b5c85825bee",
+    "png_sha256": "a6f0e6926c0c0d018d7511f9b6ed1419bec90d9dfd627587a590c56a9cfe3c1a"
+  },
+  {
+    "id": "gear_legs_13",
+    "size": 256,
+    "opaque": 19937,
+    "edge": 0,
+    "svg_sha256": "896f8ee2c41c0c4d3e8fb1fbf96a900f915dcfc6ea0c8719c54b7b5c85825bee",
+    "png_sha256": "c3047dbb278c2342822efd2884228694be698b40833eeb1d3c282003575b6064"
+  },
+  {
+    "id": "gear_gloves_13",
+    "size": 40,
+    "opaque": 506,
+    "edge": 0,
+    "svg_sha256": "b9b5bfcfe8842d00b6f95b409a0f928c58f6116c38de2156d7cca840623c8dc7",
+    "png_sha256": "06b3c6cbb7a9106aa360eb98844bfb4cc9a01cf02998d32d6ffa09eac0b898c5"
+  },
+  {
+    "id": "gear_gloves_13",
+    "size": 64,
+    "opaque": 1229,
+    "edge": 0,
+    "svg_sha256": "b9b5bfcfe8842d00b6f95b409a0f928c58f6116c38de2156d7cca840623c8dc7",
+    "png_sha256": "d2999b0e1d5e3f63d323926bd95c1221658486907b84bde6f5e9eb325990e2c5"
+  },
+  {
+    "id": "gear_gloves_13",
+    "size": 128,
+    "opaque": 4739,
+    "edge": 0,
+    "svg_sha256": "b9b5bfcfe8842d00b6f95b409a0f928c58f6116c38de2156d7cca840623c8dc7",
+    "png_sha256": "a0f301dbb445cff018d8d2da0f2d50b47e1fc7833ae127a15846ad836340a94c"
+  },
+  {
+    "id": "gear_gloves_13",
+    "size": 256,
+    "opaque": 18575,
+    "edge": 0,
+    "svg_sha256": "b9b5bfcfe8842d00b6f95b409a0f928c58f6116c38de2156d7cca840623c8dc7",
+    "png_sha256": "0f04da45b5ebc131ecdf80f3b7b7d2ce7057b8b28ac2657872fe2151f3698274"
+  }
+]

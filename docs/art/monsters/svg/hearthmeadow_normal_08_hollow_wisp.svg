@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Hollow Wisp</title>
+<desc>Original creature study. Flat muted material facets on a transparent canvas.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M167 167 Q213 159 220 125 Q222 101 207 84 Q229 91 229 123 Q231 180 179 188Z" fill="#b6b7a4"/>
+<path d="M83 150 L69 185 L55 195 L79 198 L103 167Z M139 159 L146 187 L136 200 L163 199 L168 167Z" fill="#a5a894"/>
+<path d="M77 104 Q105 88 151 111 Q183 126 184 155 L163 176 L115 173 L79 154Z" fill="#c2c3ae"/>
+<path d="M123 115 Q163 116 173 153 L150 167 L122 155Z" fill="#9a9f8e" stroke="none"/>
+<path d="M69 104 L50 68 L75 78 L86 98 L99 72 L107 109 Q125 131 104 151 L69 146 L48 124Z" fill="#d1cfb6"/>
+<path d="M55 120 Q71 107 82 116 Q94 110 104 123 L98 136 L72 139Z" fill="#797d70" stroke="none"/>
+<ellipse cx="70" cy="122" rx="4" ry="6" fill="#433638" stroke="none"/><ellipse cx="69" cy="120" rx="1.4" ry="1.8" fill="#f3dfaf" stroke="none"/>
+<ellipse cx="96" cy="123" rx="4" ry="6" fill="#433638" stroke="none"/><ellipse cx="95" cy="121" rx="1.4" ry="1.8" fill="#f3dfaf" stroke="none"/>
+<polygon points="46,123 57,119 58,128 50,132" fill="#603d3c"/>
+<path d="M73 145 L81 155 L89 145" fill="none"/>
+</g></svg>

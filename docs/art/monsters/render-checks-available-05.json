@@ -1,0 +1,322 @@
+[
+  {
+    "id": "tideglass_coast_normal_11_ray",
+    "svg_sha256": "550d7848b4ba1fc72665b86b41a88a69329df77bf2f92f7798577f53c0734969",
+    "png_sha256": "9e55947c7ead843cd06f91a88c03493ff8a0645110c5facd0521ed07ea80a882",
+    "size": 40,
+    "opaque": 345,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_11_ray",
+    "svg_sha256": "550d7848b4ba1fc72665b86b41a88a69329df77bf2f92f7798577f53c0734969",
+    "png_sha256": "418d8b642bd11309c79103d48b947d3f430c927408c1c2bbabb177dbaad46d8a",
+    "size": 64,
+    "opaque": 812,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_11_ray",
+    "svg_sha256": "550d7848b4ba1fc72665b86b41a88a69329df77bf2f92f7798577f53c0734969",
+    "png_sha256": "4c2ace83965a693405213c22bd47efd2fa4f3ed80034dd0d9bc466b405cc3731",
+    "size": 128,
+    "opaque": 3097,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_11_ray",
+    "svg_sha256": "550d7848b4ba1fc72665b86b41a88a69329df77bf2f92f7798577f53c0734969",
+    "png_sha256": "d8b8c22c9d51f752ad252c76d1331b0604a6231cf0250a75e41e1a29e152f83c",
+    "size": 256,
+    "opaque": 12195,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_12_mimic",
+    "svg_sha256": "c180446b2c4f4275f85609d09397373face1e33d11878bf706cab28e80a307b6",
+    "png_sha256": "cb389593deba450e3955716529339548ffb8a869bfef3637895fb1449f529d7c",
+    "size": 40,
+    "opaque": 435,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_12_mimic",
+    "svg_sha256": "c180446b2c4f4275f85609d09397373face1e33d11878bf706cab28e80a307b6",
+    "png_sha256": "832c8bc17e8abc0142f95893ad8d591d3434e5372a4d3b66eb89acdd39102d47",
+    "size": 64,
+    "opaque": 1043,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_12_mimic",
+    "svg_sha256": "c180446b2c4f4275f85609d09397373face1e33d11878bf706cab28e80a307b6",
+    "png_sha256": "7ac2a3d8159d9ffa0182b1986a09f9e6d02bcfe3c9370a7995ab1da45d3fd0a0",
+    "size": 128,
+    "opaque": 4059,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_12_mimic",
+    "svg_sha256": "c180446b2c4f4275f85609d09397373face1e33d11878bf706cab28e80a307b6",
+    "png_sha256": "5bf256a39c0b50ea5b52c4160187051fc45e6943ad313fd94b47474e5e2cd72e",
+    "size": 256,
+    "opaque": 16042,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_elite_01_coral_bastion",
+    "svg_sha256": "6bd332aba768c5a9e183528b8c17fac6c35b1687e3ede71b16de91deca5e9a6d",
+    "png_sha256": "174f8049e91047b468b2347152911e643604d4c7fe2d3e9fbd5ba54053a07afa",
+    "size": 40,
+    "opaque": 722,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_elite_01_coral_bastion",
+    "svg_sha256": "6bd332aba768c5a9e183528b8c17fac6c35b1687e3ede71b16de91deca5e9a6d",
+    "png_sha256": "9c45bd6880b530349a6278f0705ce6829767b04ef8c3738ebb79099c6011c7d0",
+    "size": 64,
+    "opaque": 1742,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_elite_01_coral_bastion",
+    "svg_sha256": "6bd332aba768c5a9e183528b8c17fac6c35b1687e3ede71b16de91deca5e9a6d",
+    "png_sha256": "0f17f8970714a3206e380f47dcf35168c84b4052f51fa4cb53c9e29a70617832",
+    "size": 128,
+    "opaque": 6660,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_elite_01_coral_bastion",
+    "svg_sha256": "6bd332aba768c5a9e183528b8c17fac6c35b1687e3ede71b16de91deca5e9a6d",
+    "png_sha256": "3e34dd0d140b56a76c20be917c760f5454a464202a7fc6f26bc79c97e110a318",
+    "size": 256,
+    "opaque": 26297,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_elite_02_stormwake_siren",
+    "svg_sha256": "098d290e12710ea701aa10647a565b7a180239f3b74de0ff7a1cc0eca1083a1e",
+    "png_sha256": "0a46c2061056aa9f5666648824ae329a56646456c25aed1d41d96941be90ec2d",
+    "size": 40,
+    "opaque": 569,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_elite_02_stormwake_siren",
+    "svg_sha256": "098d290e12710ea701aa10647a565b7a180239f3b74de0ff7a1cc0eca1083a1e",
+    "png_sha256": "b8463d05c0031cea01b754facb35e81537dcb9ae9047d2e08fe111a9fadc91c2",
+    "size": 64,
+    "opaque": 1352,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_elite_02_stormwake_siren",
+    "svg_sha256": "098d290e12710ea701aa10647a565b7a180239f3b74de0ff7a1cc0eca1083a1e",
+    "png_sha256": "6f683c089a500139e9aa7b67540d626061bf97a5a664cd0ae2fe95d41718605f",
+    "size": 128,
+    "opaque": 5101,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_elite_02_stormwake_siren",
+    "svg_sha256": "098d290e12710ea701aa10647a565b7a180239f3b74de0ff7a1cc0eca1083a1e",
+    "png_sha256": "d0c818ed1c04c6723ed046da2e0da48fd55d51cf42995e32e5cf1fde059fb4ce",
+    "size": 256,
+    "opaque": 20041,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_elite_03_riptide_stalker",
+    "svg_sha256": "9c88ad87555b65d1bb7420d9f24296cbf5686422a2fd6e711234f0351bf55b90",
+    "png_sha256": "27932a2d748cb85788623a85ddad048dda0addbd5202c0898d266e1190b15aa0",
+    "size": 40,
+    "opaque": 544,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_elite_03_riptide_stalker",
+    "svg_sha256": "9c88ad87555b65d1bb7420d9f24296cbf5686422a2fd6e711234f0351bf55b90",
+    "png_sha256": "e5c08d56b2c3cfc7ca48206f82123d86234556360072911e37b7141658549008",
+    "size": 64,
+    "opaque": 1300,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_elite_03_riptide_stalker",
+    "svg_sha256": "9c88ad87555b65d1bb7420d9f24296cbf5686422a2fd6e711234f0351bf55b90",
+    "png_sha256": "bf3354c1de7ca90bbda8662b7b9c41fe7d8b0584f227f86a9901127f41305c05",
+    "size": 128,
+    "opaque": 4945,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_elite_03_riptide_stalker",
+    "svg_sha256": "9c88ad87555b65d1bb7420d9f24296cbf5686422a2fd6e711234f0351bf55b90",
+    "png_sha256": "9607104ca7e5d72afb16577e3742252d7922d7528e853efffa75f2c49388ff46",
+    "size": 256,
+    "opaque": 19492,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_elite_04_saltforged_captain",
+    "svg_sha256": "5a179d6c153fba694bac85542e6e0168b100db3ceb5e3f6fcbf60a5059ea8742",
+    "png_sha256": "f0121afbf5a5d379d56ebc3299296877059d01f8248b5c68685d993da7027c20",
+    "size": 40,
+    "opaque": 591,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_elite_04_saltforged_captain",
+    "svg_sha256": "5a179d6c153fba694bac85542e6e0168b100db3ceb5e3f6fcbf60a5059ea8742",
+    "png_sha256": "f6168127bab7b7d7091e817215733a02ea0afbcbccfa32a91091e9dae5cfe137",
+    "size": 64,
+    "opaque": 1426,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_elite_04_saltforged_captain",
+    "svg_sha256": "5a179d6c153fba694bac85542e6e0168b100db3ceb5e3f6fcbf60a5059ea8742",
+    "png_sha256": "404b9df8d3d85962c9d25149eeba8e0e71bcd6ce10717a86fe98636295b08a15",
+    "size": 128,
+    "opaque": 5336,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_elite_04_saltforged_captain",
+    "svg_sha256": "5a179d6c153fba694bac85542e6e0168b100db3ceb5e3f6fcbf60a5059ea8742",
+    "png_sha256": "7d82c16feaf14239a29766529a1d463e2e6a624eded329aa1401372fa47ac542",
+    "size": 256,
+    "opaque": 20901,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_boss_01_the_salt_leviathan",
+    "svg_sha256": "591e708255a5f75a8e5f6a2b15800168bd0514fada552837c92f48d342dcedbc",
+    "png_sha256": "66d816b2d8dae68fbd7f99c7462304f5398872ef707225b76f2384dc1668e5f4",
+    "size": 40,
+    "opaque": 725,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_boss_01_the_salt_leviathan",
+    "svg_sha256": "591e708255a5f75a8e5f6a2b15800168bd0514fada552837c92f48d342dcedbc",
+    "png_sha256": "12d328658cd44fb5bdcedbf20b1b7546a1eb910dc0a34926e4fbcca5c11ff2bd",
+    "size": 64,
+    "opaque": 1707,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_boss_01_the_salt_leviathan",
+    "svg_sha256": "591e708255a5f75a8e5f6a2b15800168bd0514fada552837c92f48d342dcedbc",
+    "png_sha256": "910fd97514f2b77df25ad92ad9ae5d40b76cdec91054d0842a5c9349ebeea771",
+    "size": 128,
+    "opaque": 6498,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_boss_01_the_salt_leviathan",
+    "svg_sha256": "591e708255a5f75a8e5f6a2b15800168bd0514fada552837c92f48d342dcedbc",
+    "png_sha256": "9a83b55cce57d0d01a3b36f2a97ebbcfa59188e21de38e96d16cc2b97d51350b",
+    "size": 256,
+    "opaque": 25679,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_boss_02_the_glass_reaper",
+    "svg_sha256": "ff66635f08f4d3e85bc1031a57beb37cb08f30a97af05ef7225731b2cdd42e03",
+    "png_sha256": "b1b9ddffb68d00fdfe604caf85535abcd3abe8193e406cec05bada9502e0ee72",
+    "size": 40,
+    "opaque": 669,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_boss_02_the_glass_reaper",
+    "svg_sha256": "ff66635f08f4d3e85bc1031a57beb37cb08f30a97af05ef7225731b2cdd42e03",
+    "png_sha256": "c0916f71d1dad21071a08215942595bb34234b7e5ef3d9f2d0e172a444f8a062",
+    "size": 64,
+    "opaque": 1555,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_boss_02_the_glass_reaper",
+    "svg_sha256": "ff66635f08f4d3e85bc1031a57beb37cb08f30a97af05ef7225731b2cdd42e03",
+    "png_sha256": "5b42cd4aa42e459749e424e047965cacd9bd9e40d29b729638d33ef4f2f03e74",
+    "size": 128,
+    "opaque": 5735,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_boss_02_the_glass_reaper",
+    "svg_sha256": "ff66635f08f4d3e85bc1031a57beb37cb08f30a97af05ef7225731b2cdd42e03",
+    "png_sha256": "4b9ddc053d3b133976b38205a072b1ea534e542e304b38ee3f3e71a22bef6949",
+    "size": 256,
+    "opaque": 22418,
+    "edge": 0
+  },
+  {
+    "id": "thornwatch_marsh_normal_01_tortoise",
+    "svg_sha256": "4a025ebff0781988263c94fcd7496eff08456a391b38cb27b396bbba13054dc6",
+    "png_sha256": "d7193c41e1a76113c88c19d2924054e9ddf1a593a5f139993a1b6681e4e787b4",
+    "size": 40,
+    "opaque": 451,
+    "edge": 0
+  },
+  {
+    "id": "thornwatch_marsh_normal_01_tortoise",
+    "svg_sha256": "4a025ebff0781988263c94fcd7496eff08456a391b38cb27b396bbba13054dc6",
+    "png_sha256": "cf31df5f7eaff7b596d4c2ad00fa3508a7bf2dfe67de376eb8a7cc8adf7e5ea4",
+    "size": 64,
+    "opaque": 1073,
+    "edge": 0
+  },
+  {
+    "id": "thornwatch_marsh_normal_01_tortoise",
+    "svg_sha256": "4a025ebff0781988263c94fcd7496eff08456a391b38cb27b396bbba13054dc6",
+    "png_sha256": "76c5256db093cc061115d9df0d9c48705d8b483413ae65a431da34215cee1998",
+    "size": 128,
+    "opaque": 4134,
+    "edge": 0
+  },
+  {
+    "id": "thornwatch_marsh_normal_01_tortoise",
+    "svg_sha256": "4a025ebff0781988263c94fcd7496eff08456a391b38cb27b396bbba13054dc6",
+    "png_sha256": "b0799286f8aed4d9850cee9f362e40aa27cb5d679bf52f03fbb85789f0eeacaa",
+    "size": 256,
+    "opaque": 16300,
+    "edge": 0
+  },
+  {
+    "id": "thornwatch_marsh_normal_02_gnat",
+    "svg_sha256": "ecf93937e4c58731427f7f6895255cfbcb8943ea8f1403377ef5ad6e855db351",
+    "png_sha256": "1347c0e932045634839fec8f686be0eae39ca3222f6516b126c23df103a220a7",
+    "size": 40,
+    "opaque": 386,
+    "edge": 0
+  },
+  {
+    "id": "thornwatch_marsh_normal_02_gnat",
+    "svg_sha256": "ecf93937e4c58731427f7f6895255cfbcb8943ea8f1403377ef5ad6e855db351",
+    "png_sha256": "3d8ae81eae7dfafe8a8d653ea428b398f529907b5b2063d1ae3be4f6b2201aea",
+    "size": 64,
+    "opaque": 863,
+    "edge": 0
+  },
+  {
+    "id": "thornwatch_marsh_normal_02_gnat",
+    "svg_sha256": "ecf93937e4c58731427f7f6895255cfbcb8943ea8f1403377ef5ad6e855db351",
+    "png_sha256": "c72db7a0af51c94de12c0b413eaf1637b9e1c87c9704cc875f289b965a17bf7c",
+    "size": 128,
+    "opaque": 3117,
+    "edge": 0
+  },
+  {
+    "id": "thornwatch_marsh_normal_02_gnat",
+    "svg_sha256": "ecf93937e4c58731427f7f6895255cfbcb8943ea8f1403377ef5ad6e855db351",
+    "png_sha256": "83fed5c49f8e60432cd8fe2359ad8eede8310e2b2638c305ff735331e371099e",
+    "size": 256,
+    "opaque": 12091,
+    "edge": 0
+  }
+]

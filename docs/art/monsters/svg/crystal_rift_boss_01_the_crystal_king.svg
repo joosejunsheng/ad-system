@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>The Crystal King</title>
+<desc>Monumental built mineral monarch with radial shoulder buttresses and articulated legs.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<polygon points="112,165 87,183 72,232 118,229 130,188" fill="#666a88"/>
+<polygon points="144,165 169,183 184,232 138,229 126,188" fill="#666a88"/>
+<polygon points="94,83 69,47 28,25 34,78 56,112 83,121" fill="#9789aa"/>
+<polygon points="162,83 187,47 228,25 222,78 200,112 173,121" fill="#9789aa"/>
+<polygon points="28,25 59,66 56,112 34,78" fill="#c0d0bd" stroke="none"/>
+<polygon points="228,25 197,66 200,112 222,78" fill="#c0d0bd" stroke="none"/>
+<polygon points="83,113 51,91 25,111 27,163 53,188 83,166 100,135" fill="#788fa7"/>
+<polygon points="173,113 205,91 231,111 229,163 203,188 173,166 156,135" fill="#788fa7"/>
+<polygon points="25,111 50,127 53,188 27,163" fill="#83a7a3" stroke="none"/>
+<polygon points="231,111 206,127 203,188 229,163" fill="#83a7a3" stroke="none"/>
+<polygon points="79,84 127,60 177,83 188,145 161,185 128,204 95,183 69,145" fill="#788fa7"/>
+<polygon points="91,93 128,74 165,94 153,149 128,182 103,148" fill="#83a7a3"/>
+<polygon points="128,86 153,112.65 145,151.6 128,168 111,151.6 103,112.65" fill="#9789aa"/>
+<polygon points="128,86 128,168 111,151.6 103,112.65" fill="#c0d0bd" stroke="none"/>
+<polyline points="128,86 128,168" fill="none"/>
+<polygon points="96,67 98,37 113,49 128,24 144,49 158,35 160,67 147,94 128,110 109,92" fill="#788fa7"/>
+<polygon points="98,37 113,49 128,24 128,74 108,84" fill="#c0d0bd" stroke="none"/>
+<polygon points="102,74 114,77 111,84" fill="#d1b77d" stroke="none"/>
+<polygon points="154,74 142,77 145,84" fill="#d1b77d" stroke="none"/>
+<polygon points="117,96 128,103 140,95 132,112 125,112" fill="#666a88" stroke="none"/>
+<polygon points="33,147 54,136 70,154 62,176 42,175" fill="#9789aa"/>
+<polygon points="223,147 202,136 186,154 194,176 214,175" fill="#9789aa"/>
+<polygon points="90,207 108,193 115,224 78,227" fill="#83a7a3" stroke="none"/>
+<polygon points="166,207 148,193 141,224 178,227" fill="#83a7a3" stroke="none"/>
+</g>
+</svg>

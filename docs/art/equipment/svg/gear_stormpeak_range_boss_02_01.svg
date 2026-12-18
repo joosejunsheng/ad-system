@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 10 Axe Placeholder SR Boss 2-1</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(10 128 128)">
+<path d="M119 54H137V224H119Z" fill="#79747a" />
+<path d="M117 164H139V180H117ZM117 206H139V222H117Z" fill="#b4b5a9" />
+<path d="M118 67 88 39 59 44 73 76 50 117 68 145 105 128 120 106 140 106 157 128 192 145 210 117 185 76 199 44 170 39 140 67Z" fill="#577080" />
+<path d="M88 52 106 73 108 102 94 118 71 128 63 116 86 78 73 56Z" fill="#d0dad7" />
+<path d="M170 52 152 73 150 102 164 118 189 128 197 116 172 78 185 56Z" fill="#8fabb7" />
+<path d="M116 56 128 42 140 56V112L128 126 116 112Z" fill="#b4b5a9" />
+</g>
+</g>
+</svg>

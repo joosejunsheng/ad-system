@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Enhancing Insight</title>
+<desc>Legacy prototype item; no canonical replacement or new gameplay effect is implied.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M50 52 L160 38 L187 59 L204 190 L191 208 L77 222 L58 206 Z" fill="#e0c89f"/>
+<path d="M160 38 L164 65 L187 59 Z" fill="#b79b79" stroke-width="3"/>
+<path d="M66 68 L140 58 M68 79 L120 72 M82 185 L110 181 M84 196 L120 191" fill="none" stroke="#ac8e70" stroke-width="3"/>
+<path d="M78 120 L96 95 L113 117 L105 147 L87 142 Z" fill="none" stroke-width="3"/>
+<path d="M75 156 L98 162 L114 151 M113 104 L130 101" fill="none" stroke-width="3"/>
+<polygon points="152,82 194,99 213,144 180,208 135,173 126,124" fill="#8e929f"/>
+<polygon points="152,82 158,128 135,173 126,124" fill="#c2c6c6" stroke="none"/>
+<polygon points="152,82 194,99 181,129 158,128" fill="#a9adb8" stroke="none"/>
+<polygon points="181,129 213,144 180,208 174,164" fill="#747b8d" stroke="none"/>
+<path d="M151 150 L166 139 L183 148 L170 174 Z M166 139 L170 174 M154 183 L166 191" fill="none" stroke="#e0d8c4" stroke-width="3"/>
+<path d="M198 121 L202 130" fill="none" stroke-width="3"/>
+</g>
+</svg>

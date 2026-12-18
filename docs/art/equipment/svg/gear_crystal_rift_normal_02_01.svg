@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 17 Shield Placeholder CR Normal 2-1</title>
+<desc>First Forge shield; slate-blue cut plates, amethyst facets and stone prongs. Practical fitted construction. Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M 93 39 L 163 39 L 189 76 L 181 164 L 128 221 L 75 164 L 67 76 Z" fill="#6d8199" stroke="#603d3c" stroke-width="4.5"/>
+<polygon points="93,39 128,61 128,198 89,155 82,81" fill="#b3c9d7"/>
+<path d="M 93 39 L 128 61 L 163 39 M 128 61 L 128 198 M 75 164 L 89 155" fill="none" stroke="#603d3c" stroke-width="3"/>
+<g transform="translate(128 120) scale(0.9)">
+<path d="M 0 -24 L 18 -10 L 14 15 L 0 25 L -16 12 L -19 -10 Z" fill="#af8ac6" stroke="#603d3c" stroke-width="4.5"/>
+<polygon points="0,-24 0,25 14,15 18,-10" fill="#b3c9d7"/>
+<path d="M -19 -10 L 0 -3 L 18 -10 M 0 -24 L 0 25" fill="none" stroke="#603d3c" stroke-width="3"/>
+</g>
+</g>
+</svg>

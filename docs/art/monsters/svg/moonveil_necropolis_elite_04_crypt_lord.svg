@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Crypt Lord</title>
+<desc>Original creature illustration. Transparent flat-facet undead anatomy; elite silhouette.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<polygon points="85,100 158,89 181,120 179,220 149,202 129,221 107,204 79,222" fill="#777589"/>
+<polygon points="108,164 98,212 123,219 136,173" fill="#d5c7a1"/>
+<polygon points="144,171 152,216 178,213 167,164" fill="#d5c7a1"/>
+<polygon points="91,94 129,82 163,95 179,140 152,180 109,172 85,136" fill="#62616a"/>
+<polygon points="108,103 135,95 157,108 152,141 130,158 108,140" fill="#b6b6b0"/>
+<polygon points="119,115 143,113 143,132 132,145 119,133" fill="#44434e"/>
+<polygon points="95,93 77,83 66,106 76,131 99,129 112,107" fill="#d5c7a1"/>
+<polygon points="157,94 179,84 197,108 184,131 160,129 147,108" fill="#d5c7a1"/>
+<polygon points="113,53 143,48 159,65 153,90 136,105 115,94 103,72" fill="#b6b6b0"/>
+<polygon points="112,67 126,69 125,81 114,81" fill="#44434e"/>
+<polygon points="137,68 151,63 147,79 135,82" fill="#44434e"/>
+<polygon points="130,82 137,91 125,91" fill="#44434e"/>
+<polygon points="104,58 104,36 119,48 134,30 147,46 163,34 160,59 136,55 120,62" fill="#62616a"/>
+<polygon points="51,87 61,87 61,216 51,216" fill="#996657"/>
+<polygon points="28,84 42,58 67,54 91,68 88,83 64,72 48,79 38,99" fill="#8a8586"/>
+<polygon points="162,133 191,117 220,132 220,185 193,207 164,185" fill="#62616a"/>
+<polygon points="173,141 192,131 211,143 207,178 192,192 178,177" fill="#d5c7a1"/>
+<polygon points="182,148 189,149 188,160 181,160" fill="#44434e"/>
+<polygon points="198,149 205,148 204,160 198,160" fill="#44434e"/>
+<polygon points="188,168 197,168 201,179 185,179" fill="#44434e"/>
+</g>
+</svg>

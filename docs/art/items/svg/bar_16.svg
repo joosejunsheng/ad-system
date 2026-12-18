@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+<title id="title">Astralite Bar</title>
+<desc id="desc">A star-shouldered astralite ingot with an inset lozenge. First Forge original item illustration; flat facets and a transparent background.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<polygon points="43,173 157,97 180,95 208,122 199,147 86,222 63,207" fill="#435c76" stroke="#603d3c"/><polygon points="199,130 86,205 86,222 199,147" fill="#435c76" stroke="#603d3c"/><polygon points="86,205 63,190 63,207 86,222" fill="#435c76" stroke="#603d3c"/><polygon points="63,190 43,156 43,173 63,207" fill="#435c76" stroke="#603d3c"/><polygon points="43,156 157,80 180,78 208,105 199,130 86,205 63,190" fill="#7594aa" stroke="#603d3c"/><polygon points="43,156 157,80 151.411,95.36 64.7714,150.08" fill="#c4d7df" stroke="none"/><polygon points="64.7714,150.08 151.411,95.36 168.891,93.92 190.171,113.36 183.331,131.36 97.4514,185.36 79.9714,174.56" fill="#c4d7df" stroke="none"/><polygon points="86,205 63,190 79.9714,174.56 97.4514,185.36" fill="#7594aa" stroke="none"/><polyline points="64.7714,150.08 151.411,95.36" fill="none" stroke="#c4d7df" stroke-width="3"/><polygon points="102,151 118,128 145,114 142,132 120,151" fill="#d3bb86" stroke="#603d3c"/><polygon points="118,128 145,114 120,151" fill="#c4d7df" stroke="none"/>
+</g>
+</svg>

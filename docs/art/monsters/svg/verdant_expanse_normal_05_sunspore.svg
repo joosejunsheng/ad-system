@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Sunspore</title>
+<desc>Heavy fruiting sun fungus supported by root legs.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M109 139 L109 177 Q82 183 74 213 L100 207 122 187 139 209 172 214 162 193 147 179 149 139 Z" fill="#94735b"/>
+<polygon points="109,164 77,151 55,166 57,187 83,182 115,181" fill="#80915f"/>
+<polygon points="147,164 179,151 201,166 199,187 173,182 141,181" fill="#80915f"/>
+<polygon points="113,117 70,136 47,117 58,100 35,80 69,76 65,47 97,55 110,31 128,61" fill="#d1b77d"/>
+<polygon points="143,117 186,136 209,117 198,100 221,80 187,76 191,47 159,55 146,31 128,61" fill="#d1b77d"/>
+<path d="M61 113 Q64 64 125 59 Q178 54 196 103 L184 137 148 147 105 143 Z" fill="#b17c63"/>
+<polygon points="70,105 100,77 132,69 169,82 185,104 146,114 107,108" fill="#e3cda0" stroke="none"/>
+<polygon points="94,126 128,116 163,128 149,163 111,160" fill="#b49a72"/>
+<polygon points="105,132 117,135 114,142" fill="#d1b77d" stroke="none"/>
+<polygon points="151,132 139,135 142,142" fill="#d1b77d" stroke="none"/>
+<polyline points="117,151 139,151" fill="none"/>
+</g>
+</svg>

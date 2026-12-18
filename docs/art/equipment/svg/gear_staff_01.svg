@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc"><title id="title">Willow Staff</title><desc id="desc">Original storybook medieval equipment illustration; transparent background. Catalogue ID gear_staff_01.</desc><g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(31 128 128)">
+<path d="M116 101 Q129 88 140 98 L135 138 Q122 180 134 227 Q125 235 115 228 Q106 181 119 137Z" fill="#a97652"/>
+<path d="M124 113 Q129 127 122 153 Q116 184 123 222" fill="none" stroke="#e1b580" stroke-width="4"/>
+<path d="M120 143 L134 146 L129 175 L113 172Z" fill="#8c5350"/>
+<path d="M119 150 L130 156 M116 160 L128 166" fill="none" stroke="#bf8872" stroke-width="3"/>
+<path d="M121 109 Q95 98 97 70 Q99 49 114 37 L115 57 Q105 70 111 83 L120 87 L137 86 Q153 73 145 54 L139 38 Q162 46 165 67 Q171 96 141 110Z" fill="#a97652"/>
+<path d="M104 68 Q98 88 120 100 M151 47 Q166 77 143 95" fill="none" stroke="#e1b580" stroke-width="4"/>
+<path d="M128 30 L146 49 L139 77 L120 81 L111 54Z" fill="#d3cdd8"/>
+<path d="M128 35 L129 60 L115 54Z" fill="#fff3d6" stroke="none"/>
+<path d="M129 60 L140 51 L136 73 L121 77Z" fill="#a89eaf" stroke="none"/>
+<path d="M115 99 L143 98 L140 112 L117 113Z" fill="#cf9069"/>
+<path d="M121 103 L136 102" fill="none" stroke="#f1c596" stroke-width="3"/>
+<path d="M114 219 L132 218 L135 228 L125 235 L115 230Z" fill="#b77a59"/>
+</g></g></svg>

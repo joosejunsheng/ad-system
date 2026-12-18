@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Mossback Hood</title>
+<desc>A drooping moss-covered thief hood with an empty face opening, leafy patches and an uneven mantle.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><path d="M54 197 Q48 131 65 91 Q82 54 121 31 Q161 49 187 85 Q206 126 203 197 L178 218 L146 204 L128 212 L105 203 L76 219 Z" fill="#92966b"/><path d="M121 31 Q125 70 151 91 Q184 121 177 190 L198 198 Q208 132 187 85 Q161 49 121 31 Z" fill="#7c825c" stroke-width="0"/><path d="M82 182 Q78 105 126 79 Q175 104 176 182 Q151 165 128 176 Q104 165 82 182 Z" fill="#825d4d"/><path d="M86 181 Q93 112 126 94 Q159 113 172 180" fill="#bac09a" stroke-width="5"/><path d="M68 104 L57 101 L61 87 L73 87 L73 72 L88 76 L91 61 L105 66 L109 47 L124 52 L131 69 L117 77 L117 89 L96 94 L90 106 L77 101 Z" fill="#bac09a" stroke-width="2.5"/><path d="M164 190 L176 182 L192 188 L188 202 L174 205 Z" fill="#bac09a" stroke-width="2.5"/><path d="M107 193 L122 203 L139 191" fill="none" stroke-width="3"/></g>
+</svg>

@@ -1,0 +1,29 @@
+[
+  {
+    "name": "broken image switches to a non-image slot fallback without retry loops",
+    "passed": true
+  },
+  {
+    "name": "new template ID resets failed image state, including returning to a former ID",
+    "passed": true
+  },
+  {
+    "name": "mounted shop catalogue, confirmation and receipt use API template IDs",
+    "passed": true
+  },
+  {
+    "name": "mounted crafting recipe and result use output and returned template IDs",
+    "passed": true
+  },
+  {
+    "name": "mounted inventory selection changes inspector without using instance IDs",
+    "passed": true
+  },
+  {
+    "name": "all 528 synced SVGs decode from the built frontend",
+    "passed": true,
+    "total": 528,
+    "loaded": 528,
+    "failed": []
+  }
+]

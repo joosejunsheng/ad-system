@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Venom Bloom Seer</title>
+<desc>Single-eyed venom blossom above coiling roots and pincer leaves.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M112 145 Q77 163 72 197 L45 222 81 216 110 190 120 223 144 227 153 191 182 214 215 219 188 194 176 164 145 144 Z" fill="#94735b"/>
+<polygon points="102,124 76,120 49,151 33,184 47,195 67,166 92,152 115,145" fill="#596b50"/>
+<polygon points="154,124 180,120 207,151 223,184 209,195 189,166 164,152 141,145" fill="#596b50"/>
+<polygon points="56,153 26,139 35,112 61,108 77,126" fill="#80915f"/>
+<polygon points="200,153 230,139 221,112 195,108 179,126" fill="#80915f"/>
+<polygon points="122,103 87,113 51,81 41,48 78,51 100,79" fill="#b98b92"/>
+<polygon points="134,103 169,113 205,81 215,48 178,51 156,79" fill="#b98b92"/>
+<polygon points="121,89 92,67 84,27 115,45 128,67" fill="#b17c63"/>
+<polygon points="135,89 164,67 172,27 141,45 128,67" fill="#b17c63"/>
+<polygon points="121,104 78,132 48,113 28,89 75,86 101,94" fill="#80915f"/>
+<polygon points="135,104 178,132 208,113 228,89 181,86 155,94" fill="#80915f"/>
+<polygon points="98,91 105,63 128,44 151,65 160,91 144,126 112,125" fill="#b98b92"/>
+<polygon points="101,93 127,77 154,93 128,111" fill="#e3cda0"/>
+<ellipse cx="128" cy="94" rx="7" ry="12" fill="#603d3c" stroke="none"/>
+<polygon points="128,109 163,134.35 152.5,165.55 128,187 103.5,165.55 93,134.35" fill="#596b50"/>
+<polygon points="128,109 128,187 103.5,165.55 93,134.35" fill="#b5be81" stroke="none"/>
+<polygon points="117,138 128,126 139,139 128,158" fill="#d1b77d" stroke="none"/>
+</g>
+</svg>

@@ -1,0 +1,226 @@
+[
+  {
+    "id": "sigil_hearthmeadow",
+    "size": 40,
+    "opaque": 707,
+    "edge": 0,
+    "svg_sha256": "6153aac57936035f8a0dfa6fb5a45c5f144f2513938ec7c831be71abc0d8ac33",
+    "png_sha256": "1a06c499bf9e1da58b42aa5dbcb4ef9d00f5626accc0037d518d92a2ce63ffe8"
+  },
+  {
+    "id": "sigil_hearthmeadow",
+    "size": 64,
+    "opaque": 1714,
+    "edge": 0,
+    "svg_sha256": "6153aac57936035f8a0dfa6fb5a45c5f144f2513938ec7c831be71abc0d8ac33",
+    "png_sha256": "d8a83bdd170094da2c65a97c84389222b2d66a60d6b41bebdd82cc7f2bfaa6b9"
+  },
+  {
+    "id": "sigil_hearthmeadow",
+    "size": 128,
+    "opaque": 6751,
+    "edge": 0,
+    "svg_sha256": "6153aac57936035f8a0dfa6fb5a45c5f144f2513938ec7c831be71abc0d8ac33",
+    "png_sha256": "31d003b333985f73d29520399446a6cf7beb8f2423c38b0612342bbabbcc8202"
+  },
+  {
+    "id": "sigil_hearthmeadow",
+    "size": 256,
+    "opaque": 26810,
+    "edge": 0,
+    "svg_sha256": "6153aac57936035f8a0dfa6fb5a45c5f144f2513938ec7c831be71abc0d8ac33",
+    "png_sha256": "290d6ae05f89c4b2df63c233273928104447e9435441c1290fb50f0f57c5990d"
+  },
+  {
+    "id": "trophy_pilfered_pantry_hoard",
+    "size": 40,
+    "opaque": 595,
+    "edge": 0,
+    "svg_sha256": "86b564e0540a4330a6b79684f49c1d571dee051d0bca4ad8580ba2e161181183",
+    "png_sha256": "b8374110e05cb83b6b72f633ef988e2de0c6ba9156470e360276041504aeddc5"
+  },
+  {
+    "id": "trophy_pilfered_pantry_hoard",
+    "size": 64,
+    "opaque": 1464,
+    "edge": 0,
+    "svg_sha256": "86b564e0540a4330a6b79684f49c1d571dee051d0bca4ad8580ba2e161181183",
+    "png_sha256": "476e61cf3b01cc61858dcdab3bcb1f1f9f0af40733d281c7fc0a9af2fbef3be9"
+  },
+  {
+    "id": "trophy_pilfered_pantry_hoard",
+    "size": 128,
+    "opaque": 5721,
+    "edge": 0,
+    "svg_sha256": "86b564e0540a4330a6b79684f49c1d571dee051d0bca4ad8580ba2e161181183",
+    "png_sha256": "5c7fc5902ae586ad094f240f67439bf360990f4603887eb0daaa2985480c42a9"
+  },
+  {
+    "id": "trophy_pilfered_pantry_hoard",
+    "size": 256,
+    "opaque": 22753,
+    "edge": 0,
+    "svg_sha256": "86b564e0540a4330a6b79684f49c1d571dee051d0bca4ad8580ba2e161181183",
+    "png_sha256": "40660d88c13bd3a49b6bb884f0b87ca7a86680deb1751a8dce69b257fa278990"
+  },
+  {
+    "id": "trophy_bramblehorn_antler_shard",
+    "size": 40,
+    "opaque": 328,
+    "edge": 0,
+    "svg_sha256": "008e35d6a1f49da4dee88c5b1b13dd7436b662bd570bbd77279b59d3ba8ffca4",
+    "png_sha256": "9f7d536ad107e358eb2e7ea321a63701f7391c8c6e020f27986cd07a0e10b1b6"
+  },
+  {
+    "id": "trophy_bramblehorn_antler_shard",
+    "size": 64,
+    "opaque": 722,
+    "edge": 0,
+    "svg_sha256": "008e35d6a1f49da4dee88c5b1b13dd7436b662bd570bbd77279b59d3ba8ffca4",
+    "png_sha256": "b5180e5f504b1202a1caf5c59fe3d78efe90f0def7680f0e546e90a3b602b76f"
+  },
+  {
+    "id": "trophy_bramblehorn_antler_shard",
+    "size": 128,
+    "opaque": 2739,
+    "edge": 0,
+    "svg_sha256": "008e35d6a1f49da4dee88c5b1b13dd7436b662bd570bbd77279b59d3ba8ffca4",
+    "png_sha256": "3671a61a2fb2c055c723eeb80bbb0123752a5aedc2cfd58a46a03935cc2026ee"
+  },
+  {
+    "id": "trophy_bramblehorn_antler_shard",
+    "size": 256,
+    "opaque": 10706,
+    "edge": 0,
+    "svg_sha256": "008e35d6a1f49da4dee88c5b1b13dd7436b662bd570bbd77279b59d3ba8ffca4",
+    "png_sha256": "c3d68af0c39ba348a267dd35256119290576b30d6c56320edb8d8b4bb080d09e"
+  },
+  {
+    "id": "emblem_bulwark",
+    "size": 40,
+    "opaque": 550,
+    "edge": 0,
+    "svg_sha256": "affff1176bc4d1662747c405a5755ed66e653638a7b83efd4db1cb26576faaae",
+    "png_sha256": "60d49517bfa116adcc11ac2180dc20241714218a373780e40a63f17df4045e77"
+  },
+  {
+    "id": "emblem_bulwark",
+    "size": 64,
+    "opaque": 1326,
+    "edge": 0,
+    "svg_sha256": "affff1176bc4d1662747c405a5755ed66e653638a7b83efd4db1cb26576faaae",
+    "png_sha256": "9a914ee481e55fe5e5c6f89c4e39767a12c15de769c55fe69acadf7c68029769"
+  },
+  {
+    "id": "emblem_bulwark",
+    "size": 128,
+    "opaque": 5205,
+    "edge": 0,
+    "svg_sha256": "affff1176bc4d1662747c405a5755ed66e653638a7b83efd4db1cb26576faaae",
+    "png_sha256": "db3a8622f739462def3e84d974133488a771db3cfa86b23f92f2e5b96d431613"
+  },
+  {
+    "id": "emblem_bulwark",
+    "size": 256,
+    "opaque": 20554,
+    "edge": 0,
+    "svg_sha256": "affff1176bc4d1662747c405a5755ed66e653638a7b83efd4db1cb26576faaae",
+    "png_sha256": "3ae706c56f2d937e93fe4f24076b15aea2a6be471580b2157ed7c09590a722eb"
+  },
+  {
+    "id": "emblem_ward",
+    "size": 40,
+    "opaque": 502,
+    "edge": 0,
+    "svg_sha256": "1d91be3fea510e0ffe8b413956ad074b8e19daae0eeac9c69534a0a7ce4fbcff",
+    "png_sha256": "a420ae037c6ba9b02e6d5458d250d9133e82f63a85078b4c9e00080b36f91270"
+  },
+  {
+    "id": "emblem_ward",
+    "size": 64,
+    "opaque": 1185,
+    "edge": 0,
+    "svg_sha256": "1d91be3fea510e0ffe8b413956ad074b8e19daae0eeac9c69534a0a7ce4fbcff",
+    "png_sha256": "ae7c7512480ddc84a02b0d752c2964b60b06ff9e82ed02790e552b26de43edc5"
+  },
+  {
+    "id": "emblem_ward",
+    "size": 128,
+    "opaque": 4680,
+    "edge": 0,
+    "svg_sha256": "1d91be3fea510e0ffe8b413956ad074b8e19daae0eeac9c69534a0a7ce4fbcff",
+    "png_sha256": "3bfd41111a0179c2affa9922eb6d05a006f412637bf2715e365fefe2387aea85"
+  },
+  {
+    "id": "emblem_ward",
+    "size": 256,
+    "opaque": 18537,
+    "edge": 0,
+    "svg_sha256": "1d91be3fea510e0ffe8b413956ad074b8e19daae0eeac9c69534a0a7ce4fbcff",
+    "png_sha256": "602d44ea003a825e1c6c616ea059992295a1a3b50e11cc692b74c47c2a7f311a"
+  },
+  {
+    "id": "emblem_fortune",
+    "size": 40,
+    "opaque": 498,
+    "edge": 0,
+    "svg_sha256": "d0c864f35b4970b6c79937d35fe5e5ac285ac70ae647cde27a5d086a943878b9",
+    "png_sha256": "f021ca4634394760f3d00051e084a746fefe1a76d94bffb619578c390bb9f0bf"
+  },
+  {
+    "id": "emblem_fortune",
+    "size": 64,
+    "opaque": 1145,
+    "edge": 0,
+    "svg_sha256": "d0c864f35b4970b6c79937d35fe5e5ac285ac70ae647cde27a5d086a943878b9",
+    "png_sha256": "46a2cfa4bd37757961ffeb1109589f5daeb313b7c08ae4c6366ec0c2bf23efc6"
+  },
+  {
+    "id": "emblem_fortune",
+    "size": 128,
+    "opaque": 4354,
+    "edge": 0,
+    "svg_sha256": "d0c864f35b4970b6c79937d35fe5e5ac285ac70ae647cde27a5d086a943878b9",
+    "png_sha256": "74732308547744b31c3306f3e76ad3b0c3a2399024f7a1e27469d5a3d2b43eaa"
+  },
+  {
+    "id": "emblem_fortune",
+    "size": 256,
+    "opaque": 17021,
+    "edge": 0,
+    "svg_sha256": "d0c864f35b4970b6c79937d35fe5e5ac285ac70ae647cde27a5d086a943878b9",
+    "png_sha256": "10cf76b64d8c71819b11b0fd5164f52d0c12bc1a06c755d4ff3cf3a40ee6dbd8"
+  },
+  {
+    "id": "trade_writ",
+    "size": 40,
+    "opaque": 656,
+    "edge": 0,
+    "svg_sha256": "df9372c1a4d26412c64950550777bcdec89a378cbf5daad56db6165086a99bf8",
+    "png_sha256": "a1b203ff5d53ef8d314195164b2aaa124687ae4c4a44dcf8d86cc7d21ba1ed17"
+  },
+  {
+    "id": "trade_writ",
+    "size": 64,
+    "opaque": 1577,
+    "edge": 0,
+    "svg_sha256": "df9372c1a4d26412c64950550777bcdec89a378cbf5daad56db6165086a99bf8",
+    "png_sha256": "62396bd923a2cac5bf22f4df71480fdf9682b99f5104f74f04b14d201402cf52"
+  },
+  {
+    "id": "trade_writ",
+    "size": 128,
+    "opaque": 6178,
+    "edge": 0,
+    "svg_sha256": "df9372c1a4d26412c64950550777bcdec89a378cbf5daad56db6165086a99bf8",
+    "png_sha256": "d88e125c8a2608a63b33b07c11d44e7c3971165ef85362ee755c047e62c071c7"
+  },
+  {
+    "id": "trade_writ",
+    "size": 256,
+    "opaque": 24593,
+    "edge": 0,
+    "svg_sha256": "df9372c1a4d26412c64950550777bcdec89a378cbf5daad56db6165086a99bf8",
+    "png_sha256": "27f0b69492d10bcc2d0ee7b419be3ee7f6b35576fa6ad0c671b18e5caf8fa272"
+  }
+]

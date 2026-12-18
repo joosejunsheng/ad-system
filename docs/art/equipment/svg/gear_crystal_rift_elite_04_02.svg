@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 18 Shield Placeholder CR Elite 4-2</title>
+<desc>First Forge shield; slate-blue cut plates, amethyst facets and stone prongs. Articulated layered construction. Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M 128 25 L 193 61 L 199 131 L 174 182 L 128 230 L 82 182 L 57 131 L 63 61 Z" fill="#535f7a" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 128 42 L 177 72 L 181 125 L 160 169 L 128 207 L 96 169 L 75 125 L 79 72 Z" fill="#6d8199" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 128 57 L 152 109 L 145 164 L 128 197 L 111 164 L 104 109 Z" fill="#af8ac6" stroke="#603d3c" stroke-width="4.5"/>
+<polygon points="128,57 128,197 145,164 152,109" fill="#b3c9d7"/>
+<path d="M 72 98 L 103 111 L 96 140 L 69 125 Z" fill="#b3c9d7" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 184 98 L 153 111 L 160 140 L 187 125 Z" fill="#b3c9d7" stroke="#603d3c" stroke-width="4.5"/>
+</g>
+</svg>

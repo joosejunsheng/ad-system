@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Sprite</title>
+<desc>Winged forest elemental with a pointed layered leaf body.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<polygon points="111,106 77,59 38,50 48,87 81,127" fill="#80915f"/>
+<polygon points="145,106 179,59 218,50 208,87 175,127" fill="#80915f"/>
+<polygon points="108,131 64,117 41,138 61,168 103,157" fill="#b5be81"/>
+<polygon points="148,131 192,117 215,138 195,168 153,157" fill="#b5be81"/>
+<polygon points="84,95 60,70 49,64 58,88 87,111" fill="#b5be81" stroke="none"/>
+<polygon points="172,95 196,70 207,64 198,88 169,111" fill="#b5be81" stroke="none"/>
+<path d="M111 148 Q84 183 111 215 L130 196 151 219 162 194 144 147 Z" fill="#596b50"/>
+<polygon points="105,107 127,92 151,108 150,151 129,173 103,150" fill="#80915f"/>
+<polygon points="111,120 128,109 143,121 128,150" fill="#d1b77d" stroke="none"/>
+<polygon points="107,95 93,72 107,62 117,34 132,53 151,41 156,70 164,82 146,106" fill="#b5be81"/>
+<polygon points="107,77 119,80 116,87" fill="#d1b77d" stroke="none"/>
+<polygon points="151,77 139,80 142,87" fill="#d1b77d" stroke="none"/>
+<polygon points="107,114 87,130 76,156 91,164 112,140" fill="#596b50"/>
+<polygon points="149,114 169,130 180,156 165,164 144,140" fill="#596b50"/>
+</g>
+</svg>

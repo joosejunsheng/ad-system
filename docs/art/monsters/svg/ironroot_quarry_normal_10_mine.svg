@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Mine</title>
+<desc>Original creature study. Flat muted material facets on a transparent canvas.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M80 137 L51 125 L27 145 L31 158 L51 145 L78 160Z M177 137 L205 125 L229 145 L225 158 L205 145 L179 160Z" fill="#8d8e7d"/>
+<path d="M91 164 L64 183 L57 211 L73 211 L81 193 L109 182Z M165 164 L192 183 L199 211 L183 211 L175 193 L147 182Z" fill="#a28b6b"/>
+<path d="M69 130 L89 94 L126 81 L165 92 L188 126 L183 163 L158 184 L105 185 L76 166Z" fill="#a8a087"/>
+<polygon points="135,91 163,103 174,134 166,160 143,174 125,151" fill="#838777" stroke="none"/>
+<path d="M88 98 L83 78 L101 81 L110 92Z M150 89 L162 73 L171 90 L170 106Z M123 84 L118 59 L131 48 L142 63 L136 86Z" fill="#b3946f"/>
+<path d="M87 129 L168 123 L173 143 L88 151Z" fill="#6c7269"/>
+<path d="M100 133 L115 132 L117 143 L101 144Z M143 130 L158 129 L159 139 L143 141Z" fill="#d9b67a"/>
+<path d="M106 164 L151 162" fill="none"/>
+<ellipse cx="88" cy="117" rx="3" ry="3" fill="#dbc39a" stroke="none"/><ellipse cx="160" cy="112" rx="3" ry="3" fill="#dbc39a" stroke="none"/><ellipse cx="90" cy="161" rx="3" ry="3" fill="#dbc39a" stroke="none"/><ellipse cx="164" cy="157" rx="3" ry="3" fill="#dbc39a" stroke="none"/><ellipse cx="124" cy="101" rx="3" ry="3" fill="#dbc39a" stroke="none"/>
+</g></svg>

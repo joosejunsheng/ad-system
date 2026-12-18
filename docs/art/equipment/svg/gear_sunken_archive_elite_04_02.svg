@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 8 Shield Placeholder SA Elite 4-2</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M55 84 75 84V62Q128 26 181 62V84H201V145Q181 191 128 224 75 191 55 145Z" fill="#bc9465" />
+<path d="M75 92V72Q128 43 181 72V138Q165 175 128 202 91 175 75 138Z" fill="#729494" />
+<path d="M91 132V101Q91 75 128 66 165 75 165 101V132H149V104Q149 89 128 84 107 89 107 104V132Z" fill="#adc1b4" />
+<path d="M107 126H149V165L128 182 107 165Z" fill="#46676c" />
+<path d="M57 130H88V149H57ZM168 130H199V149H168Z" fill="#916b59" />
+<circle cx="128" cy="144" r="11" fill="#bc9465"/>
+<path d="M91 162 100 174M158 165 150 176" fill="none" stroke-width="3"/>
+</g>
+</svg>

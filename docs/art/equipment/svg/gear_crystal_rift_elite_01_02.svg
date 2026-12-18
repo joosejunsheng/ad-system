@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 18 Chest Placeholder CR Elite 1-2</title>
+<desc>First Forge chest; slate-blue cut plates, amethyst facets and stone prongs. Articulated layered construction. Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M 93 44 L 128 62 L 163 44 L 196 64 L 217 109 L 184 124 L 172 101 L 179 199 L 151 219 L 128 208 L 105 219 L 77 199 L 84 101 L 72 124 L 39 109 L 60 64 Z" fill="#6d8199" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 87 81 L 128 96 L 169 81 L 165 149 L 128 177 L 91 149 Z" fill="#b3c9d7" stroke="#603d3c" stroke-width="4.5"/>
+<polygon points="128,96 169,81 165,149 128,177" fill="#535f7a"/>
+<path d="M 83 174 L 128 190 L 173 174 L 176 194 L 151 210 L 128 201 L 105 210 L 80 194 Z" fill="#af8ac6" stroke="#603d3c" stroke-width="4.5"/>
+<g transform="translate(128 128) scale(0.65)">
+<path d="M 0 -24 L 18 -10 L 14 15 L 0 25 L -16 12 L -19 -10 Z" fill="#af8ac6" stroke="#603d3c" stroke-width="4.5"/>
+<polygon points="0,-24 0,25 14,15 18,-10" fill="#b3c9d7"/>
+<path d="M -19 -10 L 0 -3 L 18 -10 M 0 -24 L 0 25" fill="none" stroke="#603d3c" stroke-width="3"/>
+</g>
+</g>
+</svg>

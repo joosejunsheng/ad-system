@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 8 Earring Placeholder SA Boss 1-4</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M70 89C43 77 50 38 73 38 96 38 100 66 87 78" fill="none" stroke-width="6"/>
+<path d="M65 84H85V109H65Z" fill="#bc9465" />
+<path d="M43 122Q74 97 106 122V172L74 213 43 172Z" fill="#bc9465" />
+<path d="M54 131Q75 115 95 131V167L74 192 54 167Z" fill="#729494" />
+<path d="M65 137H84V162H65Z" fill="#d8c6a0" />
+<path d="M74 168V182" fill="none" stroke-width="3"/>
+<g transform="translate(256 0) scale(-1 1)"><path d="M70 89C43 77 50 38 73 38 96 38 100 66 87 78" fill="none" stroke-width="6"/><path d="M65 84H85V109H65Z" fill="#bc9465" /><path d="M43 122Q74 97 106 122V172L74 213 43 172Z" fill="#bc9465" /><path d="M54 131Q75 115 95 131V167L74 192 54 167Z" fill="#729494" /><path d="M65 137H84V162H65Z" fill="#d8c6a0" /><path d="M74 168V182" fill="none" stroke-width="3"/></g>
+</g>
+</svg>

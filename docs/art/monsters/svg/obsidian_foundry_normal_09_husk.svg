@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Husk</title>
+<desc>Original creature illustration. Transparent flat-facet undead anatomy; normal silhouette.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<polygon points="106,159 95,181 102,213 117,210 116,182 130,169" fill="#44434e"/>
+<polygon points="140,165 145,187 139,210 157,214 163,184 154,160" fill="#d5c7a1"/>
+<polygon points="96,96 126,84 158,103 167,139 148,175 114,166 92,136" fill="#996657"/>
+<polygon points="111,106 143,106 152,142 131,157 111,140" fill="#34323c"/>
+<path d="M115 114 L137 119 M113 127 L142 132 M122 144 L144 145" fill="none" stroke="#d5c7a1"/>
+<polygon points="93,107 78,126 75,160 60,173 67,180 86,167 92,133 108,118" fill="#d5c7a1"/>
+<polygon points="158,103 181,115 183,143 170,155 151,128" fill="#62616a"/>
+<polygon points="175,146 191,155 184,190 164,188 161,166" fill="#62616a"/>
+<polygon points="116,55 141,52 156,68 151,88 140,96 120,91 110,75" fill="#d5c7a1"/>
+<polygon points="115,68 127,68 127,78 117,79" fill="#34323c"/>
+<polygon points="137,66 149,68 145,77 136,78" fill="#34323c"/>
+<polygon points="130,79 135,85 126,85" fill="#44434e"/>
+<polygon points="108,58 116,44 143,42 155,56 135,53 124,63" fill="#62616a"/>
+<path d="M125 88 L125 95 M136 88 L136 96" fill="none"/>
+</g>
+</svg>

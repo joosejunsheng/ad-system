@@ -1,0 +1,26 @@
+[
+  {
+    "id": "gear_gloves_01",
+    "size": 40,
+    "opaque": 533,
+    "edge": 0
+  },
+  {
+    "id": "gear_gloves_01",
+    "size": 64,
+    "opaque": 1271,
+    "edge": 0
+  },
+  {
+    "id": "gear_gloves_01",
+    "size": 128,
+    "opaque": 4879,
+    "edge": 0
+  },
+  {
+    "id": "gear_gloves_01",
+    "size": 256,
+    "opaque": 19279,
+    "edge": 0
+  }
+]

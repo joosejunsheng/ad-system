@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 10 Boots Placeholder SR Elite 2-2</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M57 66H108L99 164 117 185V211H36V190L58 167Z" fill="#577080" />
+<path d="M53 44 66 49 78 43 91 49 111 44 108 77 97 83 83 77 70 83 54 76Z" fill="#e0d8c7" />
+<path d="M65 87 100 91 94 154 78 168 63 153Z" fill="#8fabb7" />
+<path d="M73 98 88 106 85 148 75 154Z" fill="#d0dad7" />
+<path d="M58 170 78 180 97 175 117 193V202H38V191Z" fill="#b4b5a9" />
+<path d="M36 202H118V216H36Z" fill="#79747a" />
+<path d="M50 207V214M66 207V214M90 207V214" fill="none" stroke-width="3"/>
+<g transform="translate(256 0) scale(-1 1)"><path d="M57 66H108L99 164 117 185V211H36V190L58 167Z" fill="#577080" /><path d="M53 44 66 49 78 43 91 49 111 44 108 77 97 83 83 77 70 83 54 76Z" fill="#e0d8c7" /><path d="M65 87 100 91 94 154 78 168 63 153Z" fill="#8fabb7" /><path d="M73 98 88 106 85 148 75 154Z" fill="#d0dad7" /><path d="M58 170 78 180 97 175 117 193V202H38V191Z" fill="#b4b5a9" /><path d="M36 202H118V216H36Z" fill="#79747a" /><path d="M50 207V214M66 207V214M90 207V214" fill="none" stroke-width="3"/></g>
+</g>
+</svg>

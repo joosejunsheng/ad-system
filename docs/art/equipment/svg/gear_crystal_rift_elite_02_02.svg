@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 18 Boots Placeholder CR Elite 2-2</title>
+<desc>First Forge boots; slate-blue cut plates, amethyst facets and stone prongs. Articulated layered construction. Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M 61 39 L 110 39 L 108 113 L 102 168 L 109 202 L 97 220 L 34 220 L 29 200 L 59 174 L 58 113 Z" fill="#535f7a" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 61 39 L 110 39 L 108 74 L 83 86 L 58 70 Z" fill="#6d8199" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 68 99 L 88 88 L 103 105 L 97 152 L 80 169 L 64 149 Z" fill="#af8ac6" stroke="#603d3c" stroke-width="4.5"/>
+<polygon points="88,88 80,169 97,152 103,105" fill="#b3c9d7"/>
+<path d="M 60 174 L 81 183 L 102 177 L 109 202 L 96 211 L 35 211 L 33 201 Z" fill="#6d8199" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 60 174 L 63 209" fill="none" stroke="#603d3c" stroke-width="3"/>
+<g transform="translate(256 0) scale(-1 1)">
+<path d="M 61 39 L 110 39 L 108 113 L 102 168 L 109 202 L 97 220 L 34 220 L 29 200 L 59 174 L 58 113 Z" fill="#535f7a" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 61 39 L 110 39 L 108 74 L 83 86 L 58 70 Z" fill="#6d8199" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 68 99 L 88 88 L 103 105 L 97 152 L 80 169 L 64 149 Z" fill="#af8ac6" stroke="#603d3c" stroke-width="4.5"/>
+<polygon points="88,88 80,169 97,152 103,105" fill="#b3c9d7"/>
+<path d="M 60 174 L 81 183 L 102 177 L 109 202 L 96 211 L 35 211 L 33 201 Z" fill="#6d8199" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 60 174 L 63 209" fill="none" stroke="#603d3c" stroke-width="3"/>
+</g>
+</g>
+</svg>

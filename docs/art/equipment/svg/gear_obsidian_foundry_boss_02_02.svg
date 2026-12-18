@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 12 Legs Placeholder OF Boss 2-2</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M71 39H185L193 99 177 222H139L128 137 117 222H79L63 99Z" fill="#3e4146" />
+<path d="M69 39H187V68H69Z" fill="#b87955" />
+<path d="M70 77H116V125L99 143H73L63 108ZM140 77H186L193 108 183 143H157L140 125Z" fill="#626163" />
+<path d="M75 141H111L118 158 107 181H79L70 162ZM145 141H181L186 162 177 181H149L138 158Z" fill="#b87955" />
+<path d="M80 185H110L114 216H83ZM146 185H176L173 216H142Z" fill="#9b9690" />
+<path d="M112 41H144V64H112Z" fill="#9b9690" />
+<path d="M81 91H104M81 104H104M152 91H175M152 104H175M86 154H104M152 154H170" fill="none" stroke-width="3"/>
+</g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 18 Earring Placeholder CR Boss 1-4</title>
+<desc>First Forge earring; slate-blue cut plates, amethyst facets and stone prongs. Ceremonial sculpted construction with a distinct silhouette. Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="78" cy="60" rx="20" ry="27" fill="none" stroke="#603d3c" stroke-width="9"/>
+<ellipse cx="78" cy="60" rx="20" ry="27" fill="none" stroke="#af8ac6" stroke-width="4.5"/>
+<ellipse cx="78" cy="91" rx="7" ry="10" fill="#6d8199" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 78 100 L 105 122 L 100 180 L 78 216 L 56 180 L 51 122 Z" fill="#535f7a" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 78 112 L 94 130 L 91 175 L 78 198 L 65 175 L 62 130 Z" fill="#af8ac6" stroke="#603d3c" stroke-width="4.5"/>
+<polygon points="78,112 78,198 91,175 94,130" fill="#b3c9d7"/>
+<path d="M 62 130 L 78 141 L 94 130" fill="none" stroke="#603d3c" stroke-width="3"/>
+<ellipse cx="178" cy="60" rx="20" ry="27" fill="none" stroke="#603d3c" stroke-width="9"/>
+<ellipse cx="178" cy="60" rx="20" ry="27" fill="none" stroke="#af8ac6" stroke-width="4.5"/>
+<ellipse cx="178" cy="91" rx="7" ry="10" fill="#6d8199" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 178 100 L 205 122 L 200 180 L 178 216 L 156 180 L 151 122 Z" fill="#535f7a" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 178 112 L 194 130 L 191 175 L 178 198 L 165 175 L 162 130 Z" fill="#af8ac6" stroke="#603d3c" stroke-width="4.5"/>
+<polygon points="178,112 178,198 191,175 194,130" fill="#b3c9d7"/>
+<path d="M 162 130 L 178 141 L 194 130" fill="none" stroke="#603d3c" stroke-width="3"/>
+</g>
+</svg>

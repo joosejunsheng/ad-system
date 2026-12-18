@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 9 Legs Placeholder SR Normal 1-1</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M78 45H178L185 95 174 211 139 215 128 119 117 215 82 211 71 95Z" fill="#79747a" />
+<path d="M78 45H178V69H78Z" fill="#577080" />
+<path d="M82 79 111 83 109 170 82 169Z" fill="#8fabb7" />
+<path d="M145 83 174 79 174 169 147 170Z" fill="#8fabb7" />
+<path d="M79 175 90 181 101 175 115 182 117 215H80ZM141 182 155 175 166 181 177 175 176 215H139Z" fill="#e0d8c7" />
+<path d="M90 96 104 112M166 96 152 112M121 53H135" fill="none" stroke-width="3"/>
+</g>
+</svg>

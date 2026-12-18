@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Hound</title>
+<desc>Original creature illustration. Transparent flat-facet construct anatomy; normal silhouette.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<polygon points="80,150 76,204 96,210 113,163" fill="#44434e"/>
+<polygon points="162,154 173,207 198,208 189,159" fill="#44434e"/>
+<path d="M181 126 Q219 122 214 88 L225 103 Q230 142 196 151Z" fill="#62616a"/>
+<polygon points="68,116 101,92 162,95 194,125 188,169 148,179 91,162" fill="#62616a"/>
+<polygon points="102,92 122,78 140,91 155,77 172,100 151,115 111,111" fill="#8a8586"/>
+<polygon points="137,119 181,130 176,159 146,170" fill="#44434e"/>
+<polygon points="147,127 165,130 164,150 150,152" fill="#c78354"/>
+<polygon points="75,89 64,63 91,76 108,105 97,144 69,157 40,143 38,122" fill="#62616a"/>
+<polygon points="44,115 75,99 91,114 77,132 42,132" fill="#8a8586"/>
+<polygon points="39,130 64,132 59,143 37,141" fill="#34323c"/>
+<polygon points="75,115 87,112 83,121 74,121" fill="#dbb477"/>
+<polygon points="66,142 74,142 72,151" fill="#d5c7a1"/>
+<polygon points="101,155 110,200 130,204 133,168" fill="#62616a"/>
+<polygon points="84,194 100,193 100,211 76,211" fill="#8a8586"/>
+<path d="M119 120 L119 146 M133 119 L134 146" fill="none"/>
+</g>
+</svg>

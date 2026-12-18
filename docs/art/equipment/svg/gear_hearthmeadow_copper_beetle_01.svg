@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Carapace Buckler</title>
+<desc>Copper beetle carapace buckler with split wing-shell panels and a hexagonal boss.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><path d="M128 35 C174 37 207 74 207 124 C207 170 172 204 128 222 C84 204 49 170 49 124 C49 74 82 37 128 35 Z" fill="#c58e66"/><path d="M128 48 C166 51 194 83 193 123 C191 161 163 190 128 208 Z" fill="#a87357" stroke-width="0"/><path d="M126 49 C91 53 65 83 64 121 C66 154 85 179 111 194 L121 117 Z" fill="#e0c49a" stroke-width="0"/><path d="M128 37 L125 106 M128 155 L128 220" fill="none" stroke-width="4"/><path d="M51 118 Q85 100 107 117 M205 119 Q174 101 149 118 M60 161 Q85 145 110 150 M195 161 Q173 145 147 150" fill="none" stroke-width="3"/><polygon points="128,96 151,114 151,141 128,160 104,141 104,114" fill="#825d4d"/><polygon points="128,105 143,119 140,139 128,148 113,136 114,117" fill="#c58e66"/><path d="M79 81 L86 69 M167 175 L176 166" fill="#e1d7b9" stroke-width="3"/></g>
+</svg>

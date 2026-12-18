@@ -16,6 +16,7 @@ def load(name):
 curve_tool = load("smooth_monster_curve")
 boss_tool = load("set_boss_targets")
 monster_content = load("monster_content")
+damage_tool = load("smooth_monster_damage")
 
 
 def monster(monster_id, zone, rank, hp, xp=10.0):
@@ -78,6 +79,26 @@ class BossTargetTests(unittest.TestCase):
         self.targets["zones"][0]["bosses"][0].update(reachable=True, maxHp=1)
         with self.assertRaises(ValueError):
             boss_tool.apply(self.monsters, self.targets)
+
+
+class SmoothDamageTests(unittest.TestCase):
+    def test_late_farm_damage_scales_by_zone_and_boss_moves_gain_spike_identity(self):
+        monsters = [
+            {**monster("m_n", "moonveil_necropolis", "normal", 100), "physical_attack": 100, "magic_attack": 50, "skills": []},
+            {**monster("v_n", "verdant_expanse", "normal", 100), "physical_attack": 100, "magic_attack": 50, "skills": []},
+            {**monster("c_e", "crystal_rift", "elite", 100), "physical_attack": 100, "magic_attack": 50, "skills": []},
+            {**monster("a_n", "astral_wastes", "normal", 100), "physical_attack": 100, "magic_attack": 50, "skills": []},
+            {**monster("a_b", "astral_wastes", "boss", 100), "physical_attack": 100, "magic_attack": 50, "skills": [{"id": "boss_slam", "coefficient": 1.5}, {"id": "boss_nova", "coefficient": 1.6}]},
+        ]
+        out, report = damage_tool.smooth(monsters)
+        by = {entry["monster_id"]: entry for entry in out}
+        self.assertEqual((90, 45), (by["m_n"]["physical_attack"], by["m_n"]["magic_attack"]))
+        self.assertEqual((80, 40), (by["v_n"]["physical_attack"], by["v_n"]["magic_attack"]))
+        self.assertEqual((70, 35), (by["c_e"]["physical_attack"], by["c_e"]["magic_attack"]))
+        self.assertEqual((35, 18), (by["a_n"]["physical_attack"], by["a_n"]["magic_attack"]))
+        self.assertEqual((100, 50), (by["a_b"]["physical_attack"], by["a_b"]["magic_attack"]))
+        self.assertEqual([1.8, 2.0], [skill["coefficient"] for skill in by["a_b"]["skills"]])
+        self.assertEqual({"moonveil_necropolis": 0.9, "verdant_expanse": 0.8, "crystal_rift": 0.7, "voidborne_citadel": 0.5, "astral_wastes": 0.35}, report["farm_damage_factors"])
 
 
 class MonsterContentTests(unittest.TestCase):

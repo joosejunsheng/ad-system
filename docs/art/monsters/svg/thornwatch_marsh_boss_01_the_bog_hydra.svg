@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>The Bog Hydra</title>
+<desc>Original creature illustration. boss beast; transparent background.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M161 158 Q204 155 230 131 L224 164 L193 191 L163 196Z" fill="#686448"/>
+<path d="M89 171 L56 198 L40 222 L75 228 L104 208 L124 188 M151 184 L176 213 L200 229 L229 220 L207 207 L190 176" fill="#8d7558"/>
+<path d="M74 159 L99 132 L143 128 L177 149 L197 178 L184 207 L139 225 L91 212 L65 188Z" fill="#879568"/>
+<polygon points="101,165 130,153 163,169 175,195 143,216 109,204 88,185" fill="#9d9573" stroke="none"/>
+<path d="M91 177 Q61 159 60 119 L44 91 L64 74 L89 100 L98 129 L119 152Z" fill="#879568"/>
+<path d="M119 167 L108 133 L114 93 L107 64 L127 50 L148 67 L146 106 L153 143 L145 172Z" fill="#879568"/>
+<path d="M151 174 Q185 152 180 111 L168 90 L186 72 L208 97 L213 126 Q215 163 179 190Z" fill="#879568"/>
+<path d="M69 115 L76 138 L96 162 M124 95 L123 124 L132 151 M193 116 L199 135 L186 159" fill="#9d9573"/>
+<path d="M26 68 L32 44 L52 35 L75 43 L89 66 L80 91 L59 102 L35 89Z" fill="#686448"/>
+<path d="M30 68 L57 66 L83 75 L74 97 L52 101 L30 85Z" fill="#879568"/>
+<polygon points="33,77 72,82 61,94 43,90" fill="#603d3c"/>
+<polygon points="41,78 52,80 46,89" fill="#c5b38b" stroke="none"/>
+<polygon points="60,82 69,83 63,90" fill="#c5b38b" stroke="none"/>
+<ellipse cx="56" cy="57" rx="9" ry="8" fill="#d7b46c"/>
+<ellipse cx="55" cy="57" rx="3.5" ry="5" fill="#603d3c" stroke="none"/>
+<path d="M104 51 L103 31 L117 38 L129 24 L145 38 L159 32 L155 54 L164 70 L147 91 L121 88 L103 74Z" fill="#686448"/>
+<path d="M108 66 L128 59 L154 65 L157 80 L139 99 L116 87Z" fill="#879568"/>
+<polygon points="116,76 148,74 140,89 123,86" fill="#603d3c"/>
+<polygon points="121,77 132,77 127,85" fill="#c5b38b" stroke="none"/>
+<ellipse cx="118" cy="55" rx="7" ry="7" fill="#d7b46c"/>
+<ellipse cx="145" cy="53" rx="7" ry="7" fill="#d7b46c"/>
+<ellipse cx="118" cy="55" rx="3.5" ry="5" fill="#603d3c" stroke="none"/>
+<ellipse cx="145" cy="53" rx="3.5" ry="5" fill="#603d3c" stroke="none"/>
+<path d="M172 72 L169 47 L187 39 L212 43 L230 64 L225 88 L206 103 L183 93Z" fill="#686448"/>
+<path d="M179 73 L202 67 L230 73 L230 90 L213 104 L190 98Z" fill="#879568"/>
+<polygon points="188,81 224,80 214,96 198,91" fill="#603d3c"/>
+<polygon points="195,81 206,81 201,89" fill="#c5b38b" stroke="none"/>
+<polygon points="216,81 225,81 219,89" fill="#c5b38b" stroke="none"/>
+<ellipse cx="199" cy="59" rx="9" ry="8" fill="#d7b46c"/>
+<ellipse cx="201" cy="59" rx="3.5" ry="5" fill="#603d3c" stroke="none"/>
+<path d="M91 153 L82 134 L101 140 M151 138 L164 120 L167 145 M172 184 L184 171 L192 186" fill="#686448"/>
+<path d="M57 217 L61 225 M70 210 L76 222 M205 214 L209 225" fill="none" stroke="#603d3c"/>
+</g></svg>

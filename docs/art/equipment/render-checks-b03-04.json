@@ -1,0 +1,322 @@
+[
+  {
+    "id": "gear_boots_07",
+    "size": 40,
+    "opaque": 568,
+    "edge": 0,
+    "svg_sha256": "463763a04ad22a9728a07abb2cf5eb92c2810b2a51778bc45b92b49bb45317b8",
+    "png_sha256": "99183247d17b03d6dd5eee7be035451c4bab6b109fdbfcd83d7107c3b0f4861b"
+  },
+  {
+    "id": "gear_boots_07",
+    "size": 64,
+    "opaque": 1383,
+    "edge": 0,
+    "svg_sha256": "463763a04ad22a9728a07abb2cf5eb92c2810b2a51778bc45b92b49bb45317b8",
+    "png_sha256": "d63a3aff9064dafc5fe0e2ba6813018b52d7559bb6232689482876324dcbf241"
+  },
+  {
+    "id": "gear_boots_07",
+    "size": 128,
+    "opaque": 5323,
+    "edge": 0,
+    "svg_sha256": "463763a04ad22a9728a07abb2cf5eb92c2810b2a51778bc45b92b49bb45317b8",
+    "png_sha256": "76a6d56078da0a7644d2f005a40619adb65d8eac207616fd126b525c3ccdcace"
+  },
+  {
+    "id": "gear_boots_07",
+    "size": 256,
+    "opaque": 20971,
+    "edge": 0,
+    "svg_sha256": "463763a04ad22a9728a07abb2cf5eb92c2810b2a51778bc45b92b49bb45317b8",
+    "png_sha256": "805ad1f3bcaa8f940705ea6435ae6da5712c2c8b6495990cf1558588d82f48d0"
+  },
+  {
+    "id": "gear_amulet_07",
+    "size": 40,
+    "opaque": 396,
+    "edge": 0,
+    "svg_sha256": "13f90ddbab00a20ed301c1b730280c93f879515e562ffcfaebc43ab2d6a13b7f",
+    "png_sha256": "c48dcc5dc6a1b106bd8692a7aa0147b2baf647b668b5f183116277f0fb93a929"
+  },
+  {
+    "id": "gear_amulet_07",
+    "size": 64,
+    "opaque": 894,
+    "edge": 0,
+    "svg_sha256": "13f90ddbab00a20ed301c1b730280c93f879515e562ffcfaebc43ab2d6a13b7f",
+    "png_sha256": "05c9ece25adbedb51c3a7be80d2203aab7dc2d4308f19a85eed18525ff714beb"
+  },
+  {
+    "id": "gear_amulet_07",
+    "size": 128,
+    "opaque": 3365,
+    "edge": 0,
+    "svg_sha256": "13f90ddbab00a20ed301c1b730280c93f879515e562ffcfaebc43ab2d6a13b7f",
+    "png_sha256": "09201272890e9e63daf0158a61d0409dc03195b1ae0e0be15e1c735a63b3b46b"
+  },
+  {
+    "id": "gear_amulet_07",
+    "size": 256,
+    "opaque": 13135,
+    "edge": 0,
+    "svg_sha256": "13f90ddbab00a20ed301c1b730280c93f879515e562ffcfaebc43ab2d6a13b7f",
+    "png_sha256": "0d0fb4845ae54254042ca74534da90725c656c1e1f0cb22ad9ca7b207af2c22b"
+  },
+  {
+    "id": "gear_ring_07",
+    "size": 40,
+    "opaque": 409,
+    "edge": 0,
+    "svg_sha256": "a2136df8f478f94afc560c913d9801834db296fcef41f5ba195dbddf2719ac4e",
+    "png_sha256": "fb4c6843f0c40079c1ac574632917507feb9f76a0eefd35a934d690454995098"
+  },
+  {
+    "id": "gear_ring_07",
+    "size": 64,
+    "opaque": 964,
+    "edge": 0,
+    "svg_sha256": "a2136df8f478f94afc560c913d9801834db296fcef41f5ba195dbddf2719ac4e",
+    "png_sha256": "eb60a1c91e08915703b3336aaa48b46874f1e9f1020feff2d0230f49ebd2ee4d"
+  },
+  {
+    "id": "gear_ring_07",
+    "size": 128,
+    "opaque": 3677,
+    "edge": 0,
+    "svg_sha256": "a2136df8f478f94afc560c913d9801834db296fcef41f5ba195dbddf2719ac4e",
+    "png_sha256": "54d4f04dd6f07917418c4a20b0717649ee43894173855bd9d572b803e2aa9c52"
+  },
+  {
+    "id": "gear_ring_07",
+    "size": 256,
+    "opaque": 14471,
+    "edge": 0,
+    "svg_sha256": "a2136df8f478f94afc560c913d9801834db296fcef41f5ba195dbddf2719ac4e",
+    "png_sha256": "7969459836ee15a851f8e73d732296492172e66468629f7e24aa5ca53f4b5d1b"
+  },
+  {
+    "id": "gear_earring_07",
+    "size": 40,
+    "opaque": 292,
+    "edge": 0,
+    "svg_sha256": "0c42f5e83997f366e8fbeb7dcd4a7765efaf907ad296af39e315ee6d2fc8c501",
+    "png_sha256": "0a3f11454066f3d41ad4739b94301f16325f574260a09375728a88151cafbc76"
+  },
+  {
+    "id": "gear_earring_07",
+    "size": 64,
+    "opaque": 678,
+    "edge": 0,
+    "svg_sha256": "0c42f5e83997f366e8fbeb7dcd4a7765efaf907ad296af39e315ee6d2fc8c501",
+    "png_sha256": "e195ae150550f9eb2d5d5895f63c9d0687b398987877adeda364d67aacc9b18b"
+  },
+  {
+    "id": "gear_earring_07",
+    "size": 128,
+    "opaque": 2359,
+    "edge": 0,
+    "svg_sha256": "0c42f5e83997f366e8fbeb7dcd4a7765efaf907ad296af39e315ee6d2fc8c501",
+    "png_sha256": "5208c88d365fea9c8e57a5ad71f6aab4104cf3ad89f8f4f1136b626a7ebbaa02"
+  },
+  {
+    "id": "gear_earring_07",
+    "size": 256,
+    "opaque": 9124,
+    "edge": 0,
+    "svg_sha256": "0c42f5e83997f366e8fbeb7dcd4a7765efaf907ad296af39e315ee6d2fc8c501",
+    "png_sha256": "d5e89d5cef7d509cd82bd045e7008b6e3929bdc1710e66d186bbae3b2a638e7c"
+  },
+  {
+    "id": "hidden_07",
+    "size": 40,
+    "opaque": 347,
+    "edge": 0,
+    "svg_sha256": "e1ac0ccfbae374e7f3468a86bf3e23a10907b741655770503d9d0bfa0cf2e8c2",
+    "png_sha256": "e9a820bb3cf71917174e86179e42013bb61fdd74f417c3599116da04f563d5d6"
+  },
+  {
+    "id": "hidden_07",
+    "size": 64,
+    "opaque": 812,
+    "edge": 0,
+    "svg_sha256": "e1ac0ccfbae374e7f3468a86bf3e23a10907b741655770503d9d0bfa0cf2e8c2",
+    "png_sha256": "869a2334328b956bd8fe8ce1729c776c29e81169bba30f1b20d71b7b6e05cdf3"
+  },
+  {
+    "id": "hidden_07",
+    "size": 128,
+    "opaque": 3079,
+    "edge": 0,
+    "svg_sha256": "e1ac0ccfbae374e7f3468a86bf3e23a10907b741655770503d9d0bfa0cf2e8c2",
+    "png_sha256": "c725dfc474b0361a9bf151bb508c6b773bb10a4fd2ff102ba117bd2d234512d0"
+  },
+  {
+    "id": "hidden_07",
+    "size": 256,
+    "opaque": 12093,
+    "edge": 0,
+    "svg_sha256": "e1ac0ccfbae374e7f3468a86bf3e23a10907b741655770503d9d0bfa0cf2e8c2",
+    "png_sha256": "948ce7abf96eb746bf8eb7a0f7f56be64a4be80597e265c2afc2b0b23b8a8eaa"
+  },
+  {
+    "id": "gear_sword_08",
+    "size": 40,
+    "opaque": 232,
+    "edge": 0,
+    "svg_sha256": "0f834b2670fe5d35b12282e0fe0d761fb0d01aaeed8d3a2a35a27b9e2e3109c3",
+    "png_sha256": "14d92ccd9bccf00015d9a3970fb3287bf10ec5a1e61e00bc26b2af4719db2024"
+  },
+  {
+    "id": "gear_sword_08",
+    "size": 64,
+    "opaque": 529,
+    "edge": 0,
+    "svg_sha256": "0f834b2670fe5d35b12282e0fe0d761fb0d01aaeed8d3a2a35a27b9e2e3109c3",
+    "png_sha256": "d7ae94490f8e9a06a749636c045e25bff28990610666e58dbbd27b8f92280033"
+  },
+  {
+    "id": "gear_sword_08",
+    "size": 128,
+    "opaque": 1952,
+    "edge": 0,
+    "svg_sha256": "0f834b2670fe5d35b12282e0fe0d761fb0d01aaeed8d3a2a35a27b9e2e3109c3",
+    "png_sha256": "616e3d06af3c1abb3e25598fa7f68bc61a342dd7ed449fc552b512fea5c19e85"
+  },
+  {
+    "id": "gear_sword_08",
+    "size": 256,
+    "opaque": 7606,
+    "edge": 0,
+    "svg_sha256": "0f834b2670fe5d35b12282e0fe0d761fb0d01aaeed8d3a2a35a27b9e2e3109c3",
+    "png_sha256": "98567210e441ed1da5b4b42d352b516ba774333a5cbae84ccb68b0838b349bf1"
+  },
+  {
+    "id": "gear_axe_08",
+    "size": 40,
+    "opaque": 338,
+    "edge": 0,
+    "svg_sha256": "85be66612b03b8f08030b20c71312cff494b17bbc2133970773e344abcdd767d",
+    "png_sha256": "4cbc1ed9fbc3916286827ee959b4f6c392aa03ce7dd739d925e9aabfcc8fea7b"
+  },
+  {
+    "id": "gear_axe_08",
+    "size": 64,
+    "opaque": 766,
+    "edge": 0,
+    "svg_sha256": "85be66612b03b8f08030b20c71312cff494b17bbc2133970773e344abcdd767d",
+    "png_sha256": "16a7e86edaea5d3d80d91a1538d9db75a1bd21c8ac65a0c18360e8e0a11f4a84"
+  },
+  {
+    "id": "gear_axe_08",
+    "size": 128,
+    "opaque": 2972,
+    "edge": 0,
+    "svg_sha256": "85be66612b03b8f08030b20c71312cff494b17bbc2133970773e344abcdd767d",
+    "png_sha256": "c8e62dbc0cc64d6f471ff0236d72766a94af6dc57dff30e27896159a25535f90"
+  },
+  {
+    "id": "gear_axe_08",
+    "size": 256,
+    "opaque": 11712,
+    "edge": 0,
+    "svg_sha256": "85be66612b03b8f08030b20c71312cff494b17bbc2133970773e344abcdd767d",
+    "png_sha256": "36a6268f1cb8f1874ea6c089030fb0d073618bb820eefc964081bae491812886"
+  },
+  {
+    "id": "gear_dagger_08",
+    "size": 40,
+    "opaque": 211,
+    "edge": 0,
+    "svg_sha256": "59f4f6844878eb844f2d092985ae08a8324f0943dea0cedbab38fd9a68afbcf8",
+    "png_sha256": "a7a276a42e56e00f811e40acbd37221547550d8e4b0952bc7f77ec90ab8bc006"
+  },
+  {
+    "id": "gear_dagger_08",
+    "size": 64,
+    "opaque": 485,
+    "edge": 0,
+    "svg_sha256": "59f4f6844878eb844f2d092985ae08a8324f0943dea0cedbab38fd9a68afbcf8",
+    "png_sha256": "db3ddca7d67dc9dfb445d523cf48b75a291fb528b07280d0a5da7fa7153eb38e"
+  },
+  {
+    "id": "gear_dagger_08",
+    "size": 128,
+    "opaque": 1808,
+    "edge": 0,
+    "svg_sha256": "59f4f6844878eb844f2d092985ae08a8324f0943dea0cedbab38fd9a68afbcf8",
+    "png_sha256": "dfd68874460aba75fd4edaeb3cf01f0222c944bbfeb016c72f6f4c1baaf72016"
+  },
+  {
+    "id": "gear_dagger_08",
+    "size": 256,
+    "opaque": 7084,
+    "edge": 0,
+    "svg_sha256": "59f4f6844878eb844f2d092985ae08a8324f0943dea0cedbab38fd9a68afbcf8",
+    "png_sha256": "a2f9c5772738844358cfc71d20725d770a4e044b2220b809c5830ce17b8d314f"
+  },
+  {
+    "id": "gear_bow_08",
+    "size": 40,
+    "opaque": 276,
+    "edge": 0,
+    "svg_sha256": "4e11c233614f1d4a8ec8d24dfc103cc9cf28bea2c0a244912a53b5a16b5d9a02",
+    "png_sha256": "4ba405353f91e5c069b89cd145a019a963587174287b98dfec51c12a418c8496"
+  },
+  {
+    "id": "gear_bow_08",
+    "size": 64,
+    "opaque": 584,
+    "edge": 0,
+    "svg_sha256": "4e11c233614f1d4a8ec8d24dfc103cc9cf28bea2c0a244912a53b5a16b5d9a02",
+    "png_sha256": "ef9a9aabb9f53df8611b12f38574d6e361b09ba148415f5947434aae5b7e6c65"
+  },
+  {
+    "id": "gear_bow_08",
+    "size": 128,
+    "opaque": 2152,
+    "edge": 0,
+    "svg_sha256": "4e11c233614f1d4a8ec8d24dfc103cc9cf28bea2c0a244912a53b5a16b5d9a02",
+    "png_sha256": "67272ad513c52fd509e78fa1a022cd6466ea04c5d02847e8cb1c7d1717970c0e"
+  },
+  {
+    "id": "gear_bow_08",
+    "size": 256,
+    "opaque": 8111,
+    "edge": 0,
+    "svg_sha256": "4e11c233614f1d4a8ec8d24dfc103cc9cf28bea2c0a244912a53b5a16b5d9a02",
+    "png_sha256": "7b8d0f11e9b35b6cea31861888158e881cdd1251557d2dc1c68a4782eff94628"
+  },
+  {
+    "id": "gear_staff_08",
+    "size": 40,
+    "opaque": 234,
+    "edge": 0,
+    "svg_sha256": "dd0f5fbe4ca1a66422134da9326b6e6445ff5bd0dbadd1a8d745c629a2e9fb9f",
+    "png_sha256": "5328f826520dfbb3e8259c8eda48e9d854621eb2c487652dcf5e41ec88ba1993"
+  },
+  {
+    "id": "gear_staff_08",
+    "size": 64,
+    "opaque": 536,
+    "edge": 0,
+    "svg_sha256": "dd0f5fbe4ca1a66422134da9326b6e6445ff5bd0dbadd1a8d745c629a2e9fb9f",
+    "png_sha256": "4dd5cce46835636efb5207e58b748173359295f7d204a456b7ab1b593ffa2998"
+  },
+  {
+    "id": "gear_staff_08",
+    "size": 128,
+    "opaque": 1966,
+    "edge": 0,
+    "svg_sha256": "dd0f5fbe4ca1a66422134da9326b6e6445ff5bd0dbadd1a8d745c629a2e9fb9f",
+    "png_sha256": "abbb9a9097bb262d435265e04d9f612c451c0e55f2a81835419079c8483cc599"
+  },
+  {
+    "id": "gear_staff_08",
+    "size": 256,
+    "opaque": 7605,
+    "edge": 0,
+    "svg_sha256": "dd0f5fbe4ca1a66422134da9326b6e6445ff5bd0dbadd1a8d745c629a2e9fb9f",
+    "png_sha256": "1dd018ea0127adee82ebbc644c7b79bc23c22c973aa9fba07f315c6c1f861c5a"
+  }
+]

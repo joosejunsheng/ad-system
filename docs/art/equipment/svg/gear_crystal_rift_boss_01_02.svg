@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 18 Chest Placeholder CR Boss 1-2</title>
+<desc>First Forge chest; slate-blue cut plates, amethyst facets and stone prongs. Ceremonial sculpted construction with a distinct silhouette. Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M 94 54 L 128 68 L 162 54 L 180 29 L 209 52 L 229 100 L 190 126 L 177 105 L 181 194 L 151 228 L 128 212 L 105 228 L 75 194 L 79 105 L 66 126 L 27 100 L 47 52 L 76 29 Z" fill="#535f7a" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 76 29 L 98 64 L 79 101 L 38 100 L 47 52 Z" fill="#af8ac6" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 180 29 L 158 64 L 177 101 L 218 100 L 209 52 Z" fill="#af8ac6" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 91 88 L 128 70 L 165 88 L 172 154 L 128 189 L 84 154 Z" fill="#6d8199" stroke="#603d3c" stroke-width="4.5"/>
+<polygon points="91,88 128,113 128,189 84,154" fill="#b3c9d7"/>
+<path d="M 82 171 L 128 199 L 174 171 L 177 194 L 151 218 L 128 207 L 105 218 L 79 194 Z" fill="#6d8199" stroke="#603d3c" stroke-width="4.5"/>
+<g transform="translate(128 128) scale(1)">
+<path d="M 0 -24 L 18 -10 L 14 15 L 0 25 L -16 12 L -19 -10 Z" fill="#af8ac6" stroke="#603d3c" stroke-width="4.5"/>
+<polygon points="0,-24 0,25 14,15 18,-10" fill="#b3c9d7"/>
+<path d="M -19 -10 L 0 -3 L 18 -10 M 0 -24 L 0 25" fill="none" stroke="#603d3c" stroke-width="3"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Thornroot Treant</title>
+<desc>Original creature study. Flat muted material facets on a transparent canvas.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M89 166 L73 193 L43 213 L75 216 L92 204 L103 219 L119 217 L126 180Z M142 177 L149 210 L170 218 L184 209 L215 216 L195 193 L173 168Z" fill="#8e795b"/>
+<path d="M91 89 L63 102 L47 139 L28 157 L41 172 L62 162 L82 126 L103 126Z M164 88 L192 101 L211 142 L231 156 L216 173 L195 161 L174 128 L150 127Z" fill="#8e795b"/>
+<path d="M90 68 L70 47 L73 28 L88 46 L108 49 L115 27 L127 54 L151 48 L170 28 L170 54 L190 48 L177 78 L168 167 L143 190 L108 184 L83 154Z" fill="#a08d66"/>
+<polygon points="136,74 158,65 149,148 134,169 119,137" fill="#7c7654" stroke="none"/>
+<path d="M74 90 L57 80 L66 110 L87 117Z M176 86 L197 74 L192 108 L171 119Z" fill="#809064"/>
+<path d="M100 92 L121 104 L104 112Z M151 92 L131 104 L147 112Z" fill="#dfc28c"/>
+<path d="M103 137 L124 144 L148 133 L138 158 L119 163Z" fill="#665242"/>
+<path d="M95 121 L100 133 M158 120 L155 135 M105 62 L101 79 M120 176 L117 190" fill="none"/>
+<polygon points="39,139 28,121 51,129" fill="#8e795b"/>
+<polygon points="206,128 224,114 219,143" fill="#8e795b"/>
+</g></svg>

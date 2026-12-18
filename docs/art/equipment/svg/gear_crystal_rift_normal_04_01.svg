@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 17 Helm Placeholder CR Normal 4-1</title>
+<desc>First Forge helm; slate-blue cut plates, amethyst facets and stone prongs. Practical fitted construction. Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M 61 160 L 66 99 L 93 60 L 155 46 L 190 92 L 197 160 L 178 199 L 155 182 L 128 195 L 101 182 L 78 199 Z" fill="#6d8199" stroke="#603d3c" stroke-width="4.5"/>
+<polygon points="93,60 128,83 128,140 77,147 78,105" fill="#b3c9d7"/>
+<path d="M 128 83 L 155 46 L 160 120 L 145 154 L 128 143 Z" fill="#af8ac6" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 74 151 L 116 153 L 112 171 L 77 167 Z" fill="#535f7a" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 182 151 L 140 153 L 144 171 L 179 167 Z" fill="#535f7a" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 128 143 L 128 183" fill="none" stroke="#603d3c" stroke-width="3"/>
+</g>
+</svg>

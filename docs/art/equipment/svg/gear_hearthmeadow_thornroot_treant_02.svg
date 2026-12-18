@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Treantbark Coat</title>
+<desc>A long treant-bark coat built from uneven vertical bark panels, with twig shoulders and a moss belt.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><path d="M98 40 L77 53 L48 62 L36 105 L65 120 L76 101 L70 209 L105 217 L126 207 L148 218 L185 208 L179 103 L194 120 L221 104 L208 62 L176 53 L157 40 L148 60 L108 60 Z" fill="#a9825e"/><polygon points="79,69 103,63 112,190 104,212 78,204" fill="#825d4d"/><polygon points="114,70 137,70 148,213 127,201 118,185" fill="#e0c49a"/><polygon points="148,68 174,71 176,202 158,208 151,166" fill="#ad7958"/><path d="M53 72 L65 102 M191 73 L202 101 M88 90 L92 133 L86 151 L94 184 M157 85 L162 123 L156 141 L166 177" fill="none" stroke-width="3"/><path d="M73 157 Q126 170 182 157 L183 174 Q127 184 72 173 Z" fill="#92966b"/><polygon points="116,160 138,160 138,178 117,178" fill="#c58e66"/><path d="M77 55 L65 39 L91 45 M176 54 L191 37 L194 58" fill="#825d4d"/></g>
+</svg>

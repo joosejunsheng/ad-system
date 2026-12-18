@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+<title id="title">Mooniron Bar</title>
+<desc id="desc">A crescent-shouldered mooniron casting. First Forge original item illustration; flat facets and a transparent background.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<polygon points="45,172 111,126 170,94 195,104 208,126 178,139 130,175 91,215 66,214" fill="#89879f" stroke="#603d3c"/><polygon points="130,151 91,191 91,215 130,175" fill="#89879f" stroke="#603d3c"/><polygon points="91,191 66,190 66,214 91,215" fill="#89879f" stroke="#603d3c"/><polygon points="66,190 45,148 45,172 66,214" fill="#89879f" stroke="#603d3c"/><polygon points="45,148 111,102 170,70 195,80 208,102 178,115 130,151 91,191 66,190" fill="#bbb8cf" stroke="#603d3c"/><polygon points="45,148 111,102 116.2,109.187 66.04,142.307" fill="#eee7e7" stroke="none"/><polygon points="66.04,142.307 116.2,109.187 161.04,86.1467 180.04,93.3467 189.92,109.187 167.12,118.547 130.64,144.467 101,173.267 82,172.547" fill="#eee7e7" stroke="none"/><polygon points="91,191 66,190 82,172.547 101,173.267" fill="#bbb8cf" stroke="none"/><polyline points="66.04,142.307 116.2,109.187" fill="none" stroke="#eee7e7" stroke-width="3"/><path d="M98 163 Q109 133 151 111 Q136 138 98 163Z" fill="#bbb8cf" stroke="none" stroke-width="4.5"/>
+</g>
+</svg>

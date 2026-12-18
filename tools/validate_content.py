@@ -426,15 +426,18 @@ for zone in boss_challenges['zones']:
     assert {boss['monster_id'] for boss in zone['bosses']} == zone_bosses and zone['first_boss_id'] in zone_bosses and zone['final_boss_id'] in zone_bosses, zone['zone_id']
     assert zone_order.index(zone['unlocks_zone_id']) == zone_order.index(zone['zone_id']) + 1, zone['zone_id']
     assert 0 < zone['sigil_chance'] <= 1, zone['zone_id']
+    # Missing configured rewards are supplied by Catalog.ApplyChallengeLoot;
+    # validate authored entries exactly without changing frozen base tables.
+    from challenge_reward_validation import validate_challenge_reward
     for monster in monsters:
         if monster['zone_id'] != zone['zone_id'] or monster['rank'] == 'normal':
             continue
-        items = {drop['item']: drop for drop in loot_tables[monster['loot_profile']]['drops']}
+        drops = loot_tables[monster['loot_profile']]['drops']
         if monster['rank'] == 'elite':
-            assert items[zone['sigil_item_id']]['chance'] == zone['sigil_chance'], monster['monster_id']
+            validate_challenge_reward(drops, zone['sigil_item_id'], zone['sigil_chance'])
         else:
             trophy = next(boss['trophy_item_id'] for boss in zone['bosses'] if boss['monster_id'] == monster['monster_id'])
-            assert items[trophy]['chance'] == 1.0, monster['monster_id']
+            validate_challenge_reward(drops, trophy, 1.0)
 for item, price in boss_challenges['sell_prices'].items():
     assert (item in resource_ids or item in challenge_items) and isinstance(price, int) and price > 0, (item, price)
 mock = read('mock_monsters')

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+<title id="title">Copper Bar</title>
+<desc id="desc">A single squat, bevel-ended copper casting. First Forge original item illustration; flat facets and a transparent background.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<polygon points="48,159 166,103 204,127 193,166 82,220 43,196" fill="#b46e53" stroke="#603d3c"/><polygon points="193,146 82,200 82,220 193,166" fill="#b46e53" stroke="#603d3c"/><polygon points="82,200 43,176 43,196 82,220" fill="#b46e53" stroke="#603d3c"/><polygon points="43,176 48,139 48,159 43,196" fill="#b46e53" stroke="#603d3c"/><polygon points="48,139 166,83 204,107 193,146 82,200 43,176" fill="#cf9069" stroke="#603d3c"/><polygon points="48,139 166,83 155.6,99.4733 65.92,139.793" fill="#f1c596" stroke="none"/><polygon points="65.92,139.793 155.6,99.4733 184.48,116.753 176.12,144.833 91.76,183.713 62.12,166.433" fill="#f1c596" stroke="none"/><polygon points="82,200 43,176 62.12,166.433 91.76,183.713" fill="#cf9069" stroke="none"/><polyline points="65.92,139.793 155.6,99.4733" fill="none" stroke="#f1c596" stroke-width="3"/><polyline points="99,143 124,131" fill="none" stroke="#cf9069" stroke-width="4"/><polyline points="151,116 164,110" fill="none" stroke="#cf9069" stroke-width="3"/>
+</g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Primal Warchief</title>
+<desc>Broad human war leader with paired stone axes and tusk armour.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<polygon points="89,157 120,167 106,201 109,224 69,224 73,206" fill="#b17c63"/>
+<polygon points="137,165 167,155 180,200 197,222 157,224 145,201" fill="#b17c63"/>
+<polygon points="75,94 102,74 148,72 182,96 171,159 141,181 106,174 82,147" fill="#b17c63"/>
+<polygon points="78,99 53,112 43,148 61,169 89,151 99,119" fill="#b17c63"/>
+<polygon points="178,99 203,112 213,148 195,169 167,151 157,119" fill="#b17c63"/>
+<polygon points="73,84 45,70 35,100 47,125 78,117 93,95" fill="#80915f"/>
+<polygon points="183,84 211,70 221,100 209,125 178,117 163,95" fill="#80915f"/>
+<polygon points="54,79 47,52 66,67 77,59 80,86" fill="#e3cda0"/>
+<polygon points="202,79 209,52 190,67 179,59 176,86" fill="#e3cda0"/>
+<polygon points="103,62 107,39 143,37 158,59 149,91 130,107 108,88" fill="#b17c63"/>
+<polygon points="101,57 128,29 154,53 145,67 125,57 112,70" fill="#596b50"/>
+<polygon points="107,70 119,73 116,80" fill="#d1b77d" stroke="none"/>
+<polygon points="151,70 139,73 142,80" fill="#d1b77d" stroke="none"/>
+<polygon points="111,88 118,104 123,88" fill="#e3cda0"/>
+<polygon points="139,88 144,104 151,86" fill="#e3cda0"/>
+<polygon points="88,141 126,148 166,137 169,169 141,190 127,174 110,190 84,169" fill="#80915f"/>
+<polyline points="33,165 101,93" fill="none"/>
+<polygon points="31,130 48,111 74,113 83,134 64,154 39,153" fill="#94735b"/>
+<polygon points="31,130 48,111 66,114 45,146" fill="#e3cda0" stroke="none"/>
+<polyline points="177,126 219,202" fill="none"/>
+<polygon points="184,157 213,149 229,173 217,194 194,187" fill="#94735b"/>
+<polygon points="213,149 229,173 217,194 207,173" fill="#e3cda0" stroke="none"/>
+</g>
+</svg>

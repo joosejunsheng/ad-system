@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Shade</title>
+<desc>Original creature illustration. Transparent flat-facet undead anatomy; normal silhouette.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M114 51 Q148 41 164 71 L157 113 179 145 165 172 182 210 148 199 127 218 116 194 77 207 92 174 77 148 100 105Z" fill="#44434e"/>
+<polygon points="107,60 139,50 157,65 150,100 128,118 106,99" fill="#62616a"/>
+<polygon points="111,63 126,58 125,99 113,91" fill="#8a8586"/>
+<polygon points="112,77 123,79 121,86 112,85" fill="#dbb477"/>
+<polygon points="137,79 149,75 146,85 136,88" fill="#dbb477"/>
+<polygon points="107,118 126,130 148,117 157,144 137,174 119,172 99,146" fill="#996657"/>
+<polygon points="87,113 65,127 68,149 84,153 98,130" fill="#62616a"/>
+<polygon points="67,149 53,166 57,184 71,183 80,165" fill="#62616a"/>
+<polygon points="57,179 43,189 46,204 55,194 63,206 68,187" fill="#d5c7a1"/>
+<polygon points="164,114 186,127 183,149 167,153 153,130" fill="#62616a"/>
+<polygon points="185,148 202,164 198,182 184,184 175,166" fill="#62616a"/>
+<polygon points="198,178 212,189 209,204 200,194 192,206 187,187" fill="#d5c7a1"/>
+<polygon points="123,138 137,138 139,153 128,161 118,153" fill="#c78354"/>
+</g>
+</svg>

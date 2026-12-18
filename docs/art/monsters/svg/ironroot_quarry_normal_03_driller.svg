@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Driller</title>
+<desc>Original creature study. Flat muted material facets on a transparent canvas.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M83 162 L65 184 L69 198 L165 198 L181 179 L165 159Z" fill="#77766c"/>
+<ellipse cx="85" cy="182" rx="10" ry="10" fill="#ad9473"/>
+<ellipse cx="112" cy="182" rx="10" ry="10" fill="#ad9473"/>
+<ellipse cx="141" cy="182" rx="10" ry="10" fill="#ad9473"/>
+<ellipse cx="163" cy="177" rx="8" ry="8" fill="#ad9473"/>
+<path d="M75 113 L87 88 L138 82 L168 104 L174 152 L159 173 L86 171 L65 150Z" fill="#a79a7e"/>
+<polygon points="136,91 158,111 160,149 139,158 127,119" fill="#858475" stroke="none"/>
+<path d="M78 119 L48 122 L24 148 L48 159 L81 151Z" fill="#b5a889"/>
+<path d="M48 123 L48 158 M61 121 L61 155" fill="none"/>
+<path d="M167 114 L184 108 L192 118 L190 151 L174 157Z" fill="#b58964"/>
+<path d="M190 115 L231 137 L190 154Z" fill="#bcb7a2"/>
+<path d="M198 121 L202 148 M212 128 L215 143" fill="none"/>
+<path d="M94 90 L96 69 L119 63 L135 75 L133 85Z" fill="#9a9a88"/>
+<path d="M91 110 L121 107 L127 127 L94 132Z" fill="#686f69"/>
+<polygon points="99,114 107,113 109,124 101,125" fill="#d5b477" stroke="none"/>
+<ellipse cx="83" cy="143" rx="3" ry="3" fill="#dbc39a" stroke="none"/><ellipse cx="141" cy="104" rx="3" ry="3" fill="#dbc39a" stroke="none"/><ellipse cx="148" cy="148" rx="3" ry="3" fill="#dbc39a" stroke="none"/><ellipse cx="180" cy="124" rx="3" ry="3" fill="#dbc39a" stroke="none"/>
+</g></svg>

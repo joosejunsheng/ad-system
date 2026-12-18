@@ -1,0 +1,322 @@
+[
+  {
+    "id": "tideglass_coast_normal_01_crab",
+    "svg_sha256": "d19a2b7a0a78b5da1902abf90d0c6b32ee8ff383e5f451e22159f4c00caf51e0",
+    "png_sha256": "264f01c7a552cbb350e9f36b4eb7df7a3aeb3a2c72833301199ca472d8a698d6",
+    "size": 40,
+    "opaque": 490,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_01_crab",
+    "svg_sha256": "d19a2b7a0a78b5da1902abf90d0c6b32ee8ff383e5f451e22159f4c00caf51e0",
+    "png_sha256": "89c85a7dbecf2a08fc7deb1fdb256c358d6144494e82fdaace5910712f3c8bb4",
+    "size": 64,
+    "opaque": 1143,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_01_crab",
+    "svg_sha256": "d19a2b7a0a78b5da1902abf90d0c6b32ee8ff383e5f451e22159f4c00caf51e0",
+    "png_sha256": "031c93791bbd93609aaea81c2780ab322c4f164597f684548200f83696602cfe",
+    "size": 128,
+    "opaque": 4279,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_01_crab",
+    "svg_sha256": "d19a2b7a0a78b5da1902abf90d0c6b32ee8ff383e5f451e22159f4c00caf51e0",
+    "png_sha256": "90a7de1e17e6201757b0bd6d1990567396093d4804eb8b21002a20bdcda577d3",
+    "size": 256,
+    "opaque": 16587,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_02_gull",
+    "svg_sha256": "ddd2a78414170d79ff6a76c2d5015c26209357c5e6c9f67a7d37873240eb6064",
+    "png_sha256": "802c1bb60ba3f1f10d0da83ae12c25c44dd5dd5288639511c837a19d06b44455",
+    "size": 40,
+    "opaque": 392,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_02_gull",
+    "svg_sha256": "ddd2a78414170d79ff6a76c2d5015c26209357c5e6c9f67a7d37873240eb6064",
+    "png_sha256": "3f169e926473953399be207dc2379c97e31b076d9de301e51895ea63722b3b41",
+    "size": 64,
+    "opaque": 927,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_02_gull",
+    "svg_sha256": "ddd2a78414170d79ff6a76c2d5015c26209357c5e6c9f67a7d37873240eb6064",
+    "png_sha256": "b4c93e677efd7f595b31c9a67a58986d198c0211632b8e633b0cdd20c8aa071c",
+    "size": 128,
+    "opaque": 3400,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_02_gull",
+    "svg_sha256": "ddd2a78414170d79ff6a76c2d5015c26209357c5e6c9f67a7d37873240eb6064",
+    "png_sha256": "663db7adb894c04fb62ba9bba623ef9a2d74aa383a37000557140a44f70834cd",
+    "size": 256,
+    "opaque": 13328,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_03_nymph",
+    "svg_sha256": "a3a603993f7fcb1172ed4ace30d99c02aaf48226ad9fb64b991e85886a0bbea1",
+    "png_sha256": "48753a372126e330dd1e9ac7e52b075e01857ece583bd242f32dc1cef72298a6",
+    "size": 40,
+    "opaque": 344,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_03_nymph",
+    "svg_sha256": "a3a603993f7fcb1172ed4ace30d99c02aaf48226ad9fb64b991e85886a0bbea1",
+    "png_sha256": "0d7dd8cfe578d68621dc5314eb9736d2f60dd526b9503ff5df43df710b42c01b",
+    "size": 64,
+    "opaque": 796,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_03_nymph",
+    "svg_sha256": "a3a603993f7fcb1172ed4ace30d99c02aaf48226ad9fb64b991e85886a0bbea1",
+    "png_sha256": "f49084b9489e3d96ab8ad9eff504af30d80525d74401263e988505884bed68ed",
+    "size": 128,
+    "opaque": 2952,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_03_nymph",
+    "svg_sha256": "a3a603993f7fcb1172ed4ace30d99c02aaf48226ad9fb64b991e85886a0bbea1",
+    "png_sha256": "76f64e43df51bc878d4d51ff41a3f43b6faf8a7c00b10af2aac45a994cf5321a",
+    "size": 256,
+    "opaque": 11564,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_04_stalker",
+    "svg_sha256": "c652cdaa7ffd639dd6405d4b57630677f0ad3882a84bafdafd1e3022f9a63407",
+    "png_sha256": "5c39249ab819a9bbccc53180d4c2f1c4817998c49b1ab20b1c3266e2ce24e106",
+    "size": 40,
+    "opaque": 395,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_04_stalker",
+    "svg_sha256": "c652cdaa7ffd639dd6405d4b57630677f0ad3882a84bafdafd1e3022f9a63407",
+    "png_sha256": "6fb0a600e44979ed7beb0663f6e8bb7498bea7798b3847d3ffd121ede5ff91dc",
+    "size": 64,
+    "opaque": 897,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_04_stalker",
+    "svg_sha256": "c652cdaa7ffd639dd6405d4b57630677f0ad3882a84bafdafd1e3022f9a63407",
+    "png_sha256": "82a221d37acee7c5e58bda42230663aa7e1ef485295d58ef85303956bcd0b5f8",
+    "size": 128,
+    "opaque": 3284,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_04_stalker",
+    "svg_sha256": "c652cdaa7ffd639dd6405d4b57630677f0ad3882a84bafdafd1e3022f9a63407",
+    "png_sha256": "2cff269df2e2a01e09861a469837386b14ae471e7bf3a12e1a856c33fe91e024",
+    "size": 256,
+    "opaque": 12825,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_05_eel",
+    "svg_sha256": "ed0ad08787bbc3badef5011968b437a3363000f136c4ff7215fccb6a2753001d",
+    "png_sha256": "fe6b2ee82012367a54e62127a2927eda1e94eac395c8da632383cf5840e86efa",
+    "size": 40,
+    "opaque": 452,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_05_eel",
+    "svg_sha256": "ed0ad08787bbc3badef5011968b437a3363000f136c4ff7215fccb6a2753001d",
+    "png_sha256": "e871de1a603768c3308f7120862a0978ab9ba19099c62bbeb70e9306350c8d1e",
+    "size": 64,
+    "opaque": 1052,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_05_eel",
+    "svg_sha256": "ed0ad08787bbc3badef5011968b437a3363000f136c4ff7215fccb6a2753001d",
+    "png_sha256": "6334bfa02601260d594379f068352a85f3933a062b7d1feb15cb5fd1ec84ab37",
+    "size": 128,
+    "opaque": 4058,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_05_eel",
+    "svg_sha256": "ed0ad08787bbc3badef5011968b437a3363000f136c4ff7215fccb6a2753001d",
+    "png_sha256": "ac0e79d32e8c2324d23d27e7657b35c7a7aa540fa9f77668ff911df6c4cbc40d",
+    "size": 256,
+    "opaque": 16009,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_06_brute",
+    "svg_sha256": "58973d42effe394018d14c2e726ee942d92bda37812edc7ef2f747f939b34a79",
+    "png_sha256": "25ebc3b384be78e7d845ed258bddb264cd31b6819f5844dd73e5e37205ec8ea3",
+    "size": 40,
+    "opaque": 423,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_06_brute",
+    "svg_sha256": "58973d42effe394018d14c2e726ee942d92bda37812edc7ef2f747f939b34a79",
+    "png_sha256": "a07c546d78aa60536d1b98b913ba06785f8bdcab0b8b1960e27e398787b96a3b",
+    "size": 64,
+    "opaque": 1026,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_06_brute",
+    "svg_sha256": "58973d42effe394018d14c2e726ee942d92bda37812edc7ef2f747f939b34a79",
+    "png_sha256": "3385f2319a6667a019adab5ca174c334e2ec0912582f09f03acb820e3fa4b0b8",
+    "size": 128,
+    "opaque": 3932,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_06_brute",
+    "svg_sha256": "58973d42effe394018d14c2e726ee942d92bda37812edc7ef2f747f939b34a79",
+    "png_sha256": "fead408e8b7a6873a09da9c0e93ad13516713e9cef83585af860b5cf68b85995",
+    "size": 256,
+    "opaque": 15568,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_07_drone",
+    "svg_sha256": "f2e8b0c73675e2c0640031fce5671be1e15559f0ccf569365eb0134426927e0a",
+    "png_sha256": "665d36a319400a763543677145cc6dd6c90317da4412112169bae993065b9019",
+    "size": 40,
+    "opaque": 357,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_07_drone",
+    "svg_sha256": "f2e8b0c73675e2c0640031fce5671be1e15559f0ccf569365eb0134426927e0a",
+    "png_sha256": "c46e68e8e1363f5405f4827948f074b8678f919819b2470ea5e19aee2412aaab",
+    "size": 64,
+    "opaque": 828,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_07_drone",
+    "svg_sha256": "f2e8b0c73675e2c0640031fce5671be1e15559f0ccf569365eb0134426927e0a",
+    "png_sha256": "cbe3f3bcabfbaf33b11867c059c8fdc152aaaf562a68884898023d8b7db8d632",
+    "size": 128,
+    "opaque": 3102,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_07_drone",
+    "svg_sha256": "f2e8b0c73675e2c0640031fce5671be1e15559f0ccf569365eb0134426927e0a",
+    "png_sha256": "c733ca09df017de3ee87b3787dbaab981afefa1d167e1a43bae3526df1afb603",
+    "size": 256,
+    "opaque": 12135,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_08_lurker",
+    "svg_sha256": "134780999aec4c34db968d9d14b5a8cf0a1a4200864ed3fa5b405491bdbef049",
+    "png_sha256": "d021c98cb2cad68b2da08ceb0d01e1760cf1385ea2b87c6a4271806e142d815a",
+    "size": 40,
+    "opaque": 388,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_08_lurker",
+    "svg_sha256": "134780999aec4c34db968d9d14b5a8cf0a1a4200864ed3fa5b405491bdbef049",
+    "png_sha256": "6011b24e431c51b8ceb46c927a0752f9aaddb5cee5ede58bcb793cc8395bbc8b",
+    "size": 64,
+    "opaque": 929,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_08_lurker",
+    "svg_sha256": "134780999aec4c34db968d9d14b5a8cf0a1a4200864ed3fa5b405491bdbef049",
+    "png_sha256": "cbc59f7be591659766c5f26d8160fccd63bb606a917a8053bc5324d2669d0924",
+    "size": 128,
+    "opaque": 3471,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_08_lurker",
+    "svg_sha256": "134780999aec4c34db968d9d14b5a8cf0a1a4200864ed3fa5b405491bdbef049",
+    "png_sha256": "70823d0dfc710061adf034dc5067eafa6130e72dc9139b948a6794d620acb812",
+    "size": 256,
+    "opaque": 13642,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_09_wisp",
+    "svg_sha256": "2220fd568161c627d5f11b32527902d6db3f95c97506d309512d3557fe3c84ac",
+    "png_sha256": "651d399b56f56a2b895134019cbec9c415256c64f16029fef4dd0b2f69428908",
+    "size": 40,
+    "opaque": 316,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_09_wisp",
+    "svg_sha256": "2220fd568161c627d5f11b32527902d6db3f95c97506d309512d3557fe3c84ac",
+    "png_sha256": "1e84dc78080488589b496f847b7de402d157fdccaba0d5ee8f1b3afd27d5327c",
+    "size": 64,
+    "opaque": 739,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_09_wisp",
+    "svg_sha256": "2220fd568161c627d5f11b32527902d6db3f95c97506d309512d3557fe3c84ac",
+    "png_sha256": "47d5d6ac6e92a2596839eb4a7594ae4b74be6f4cfca5facb82d6098b36578c66",
+    "size": 128,
+    "opaque": 2855,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_09_wisp",
+    "svg_sha256": "2220fd568161c627d5f11b32527902d6db3f95c97506d309512d3557fe3c84ac",
+    "png_sha256": "8b399f9981bc0ed8d40034d5cd71be1ead6824ea29fb36d90d07cd082ac3a852",
+    "size": 256,
+    "opaque": 11147,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_10_raider",
+    "svg_sha256": "18fad5748d6297bf84895b439e36b34f0a7dc416f7c0312c79041d4ec40beb3b",
+    "png_sha256": "a1eb3a6c66ee1374ba797ce67fae3ef55f6f3d2f51aa7989a29cdbd09f517056",
+    "size": 40,
+    "opaque": 386,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_10_raider",
+    "svg_sha256": "18fad5748d6297bf84895b439e36b34f0a7dc416f7c0312c79041d4ec40beb3b",
+    "png_sha256": "bcff676b4e644fd52fe04908dac0fa26a8ac2f64697621ae5860181514343679",
+    "size": 64,
+    "opaque": 897,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_10_raider",
+    "svg_sha256": "18fad5748d6297bf84895b439e36b34f0a7dc416f7c0312c79041d4ec40beb3b",
+    "png_sha256": "79f536b9d81c74ec47fe065dcf117d84ea122594f86d7d092def534412480601",
+    "size": 128,
+    "opaque": 3304,
+    "edge": 0
+  },
+  {
+    "id": "tideglass_coast_normal_10_raider",
+    "svg_sha256": "18fad5748d6297bf84895b439e36b34f0a7dc416f7c0312c79041d4ec40beb3b",
+    "png_sha256": "ba5796f74d69775f73c40718f856e7cc0ed31be8e9d2ac047b3e1be7d8f83829",
+    "size": 256,
+    "opaque": 12894,
+    "edge": 0
+  }
+]

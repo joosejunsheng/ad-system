@@ -1,0 +1,322 @@
+[
+  {
+    "id": "gear_verdant_expanse_boss_02_03",
+    "size": 40,
+    "opaque": 455,
+    "edge": 0,
+    "svg_sha256": "601b991112cfe797d9a4fd5189865d9a9301b3d1cccfcf7348e8166179194535",
+    "png_sha256": "a007ef52b5b2a1e9d3de45136e6c95f50eb3ca28abcee450f0eb7e67b080e751"
+  },
+  {
+    "id": "gear_verdant_expanse_boss_02_03",
+    "size": 64,
+    "opaque": 1074,
+    "edge": 0,
+    "svg_sha256": "601b991112cfe797d9a4fd5189865d9a9301b3d1cccfcf7348e8166179194535",
+    "png_sha256": "5a80a850ac56ea4046984aea53ad688b57884b6468e186acbb28b7c752c7eb4c"
+  },
+  {
+    "id": "gear_verdant_expanse_boss_02_03",
+    "size": 128,
+    "opaque": 4119,
+    "edge": 0,
+    "svg_sha256": "601b991112cfe797d9a4fd5189865d9a9301b3d1cccfcf7348e8166179194535",
+    "png_sha256": "a6f939a0e30e45de34646911221e485f673d02f8ba73911b2c210bdb50e6b267"
+  },
+  {
+    "id": "gear_verdant_expanse_boss_02_03",
+    "size": 256,
+    "opaque": 16269,
+    "edge": 0,
+    "svg_sha256": "601b991112cfe797d9a4fd5189865d9a9301b3d1cccfcf7348e8166179194535",
+    "png_sha256": "766b272b4a305ee59eb41cad215d4e8c2d4555a06b0c887c6e14ad7de49de6bf"
+  },
+  {
+    "id": "gear_crystal_rift_normal_01_01",
+    "size": 40,
+    "opaque": 532,
+    "edge": 0,
+    "svg_sha256": "7d83e23f398d5e582fe6a0d5eb001bd8db66c835f31e2da223de63f037bd055b",
+    "png_sha256": "07506a565753e0fceff28a7f8774b9fce60770c5569ddc4ba458f3c490ee0b09"
+  },
+  {
+    "id": "gear_crystal_rift_normal_01_01",
+    "size": 64,
+    "opaque": 1271,
+    "edge": 0,
+    "svg_sha256": "7d83e23f398d5e582fe6a0d5eb001bd8db66c835f31e2da223de63f037bd055b",
+    "png_sha256": "0d75ed2075f5834cd23571c60d943f2b30c81a74a1b017d4431c8127e06babd8"
+  },
+  {
+    "id": "gear_crystal_rift_normal_01_01",
+    "size": 128,
+    "opaque": 4963,
+    "edge": 0,
+    "svg_sha256": "7d83e23f398d5e582fe6a0d5eb001bd8db66c835f31e2da223de63f037bd055b",
+    "png_sha256": "51b6bb20d2b9ac2444e7379f57dc3e51b5833befef647df32734c615530fb1da"
+  },
+  {
+    "id": "gear_crystal_rift_normal_01_01",
+    "size": 256,
+    "opaque": 19654,
+    "edge": 0,
+    "svg_sha256": "7d83e23f398d5e582fe6a0d5eb001bd8db66c835f31e2da223de63f037bd055b",
+    "png_sha256": "7cf32295228daafe55d62ffd1dc9008d2ec69c5017a399e3de31fea1dfc4d3bc"
+  },
+  {
+    "id": "gear_crystal_rift_normal_02_01",
+    "size": 40,
+    "opaque": 478,
+    "edge": 0,
+    "svg_sha256": "973ed10d4a67916972c143c63ffad320992a67bf1898dd09a45eb8d65cf41e73",
+    "png_sha256": "97bed585b56a07e986e38bfbf43edcc84462e1396765b04b91a26755304c82aa"
+  },
+  {
+    "id": "gear_crystal_rift_normal_02_01",
+    "size": 64,
+    "opaque": 1151,
+    "edge": 0,
+    "svg_sha256": "973ed10d4a67916972c143c63ffad320992a67bf1898dd09a45eb8d65cf41e73",
+    "png_sha256": "fb60ff7e9955c7a4f2d89a541c54dbb4ab2876e3b914049b692ce4b861eccb90"
+  },
+  {
+    "id": "gear_crystal_rift_normal_02_01",
+    "size": 128,
+    "opaque": 4524,
+    "edge": 0,
+    "svg_sha256": "973ed10d4a67916972c143c63ffad320992a67bf1898dd09a45eb8d65cf41e73",
+    "png_sha256": "40c2a8a8b4ba4ddd337701d4a2edb522af1f503ce96db3b9a1b02e78f322ad2c"
+  },
+  {
+    "id": "gear_crystal_rift_normal_02_01",
+    "size": 256,
+    "opaque": 17938,
+    "edge": 0,
+    "svg_sha256": "973ed10d4a67916972c143c63ffad320992a67bf1898dd09a45eb8d65cf41e73",
+    "png_sha256": "c4c8a72af8d77954273a4e69050dc8529b23413587ca9b248f583ac4bec3aae7"
+  },
+  {
+    "id": "gear_crystal_rift_normal_03_01",
+    "size": 40,
+    "opaque": 475,
+    "edge": 0,
+    "svg_sha256": "b314a71f1e817159f394cb6918f0b2dfeb43aaad062e1f881d10b6b865d28597",
+    "png_sha256": "9a70fd85e85617c17698423ba6d6c3c9b61355f5fed04c612523dbc2da4afec7"
+  },
+  {
+    "id": "gear_crystal_rift_normal_03_01",
+    "size": 64,
+    "opaque": 1071,
+    "edge": 0,
+    "svg_sha256": "b314a71f1e817159f394cb6918f0b2dfeb43aaad062e1f881d10b6b865d28597",
+    "png_sha256": "fac8fa479e305d076be8f31697b8bc337406a3f678968c9a39329f6c584bf706"
+  },
+  {
+    "id": "gear_crystal_rift_normal_03_01",
+    "size": 128,
+    "opaque": 4241,
+    "edge": 0,
+    "svg_sha256": "b314a71f1e817159f394cb6918f0b2dfeb43aaad062e1f881d10b6b865d28597",
+    "png_sha256": "eaae5ca85ba75c608bd337aaf831bf22204908a81c6d4f89873bb281e80945f8"
+  },
+  {
+    "id": "gear_crystal_rift_normal_03_01",
+    "size": 256,
+    "opaque": 16631,
+    "edge": 0,
+    "svg_sha256": "b314a71f1e817159f394cb6918f0b2dfeb43aaad062e1f881d10b6b865d28597",
+    "png_sha256": "c02ec7428a37238c1a9b34ce4a10eeedaa576f23c8b0a8f43bef7ae433516fa3"
+  },
+  {
+    "id": "gear_crystal_rift_normal_04_01",
+    "size": 40,
+    "opaque": 470,
+    "edge": 0,
+    "svg_sha256": "dafa0e635f63f91d3b4192b536afa2126739ec6384f88728da2cd23e7e44b379",
+    "png_sha256": "28def2e0001e94bd2b0bf6994f3ce136bab17ae238c3a3705152103ba105cf7e"
+  },
+  {
+    "id": "gear_crystal_rift_normal_04_01",
+    "size": 64,
+    "opaque": 1122,
+    "edge": 0,
+    "svg_sha256": "dafa0e635f63f91d3b4192b536afa2126739ec6384f88728da2cd23e7e44b379",
+    "png_sha256": "2377349b2fa2c79f74d8bdd6b7cdc39789af6cd8e8144ac42c83a4b12b724501"
+  },
+  {
+    "id": "gear_crystal_rift_normal_04_01",
+    "size": 128,
+    "opaque": 4386,
+    "edge": 0,
+    "svg_sha256": "dafa0e635f63f91d3b4192b536afa2126739ec6384f88728da2cd23e7e44b379",
+    "png_sha256": "807f229bcc461cf51f661386d62c4c14dce266bc0bb31780b087b1b1ac8425a1"
+  },
+  {
+    "id": "gear_crystal_rift_normal_04_01",
+    "size": 256,
+    "opaque": 17352,
+    "edge": 0,
+    "svg_sha256": "dafa0e635f63f91d3b4192b536afa2126739ec6384f88728da2cd23e7e44b379",
+    "png_sha256": "951c1cf769fe068c49e6fbee00d27bc0b8b555c691ff6973947ab067e6f63a47"
+  },
+  {
+    "id": "gear_crystal_rift_elite_01_01",
+    "size": 40,
+    "opaque": 221,
+    "edge": 0,
+    "svg_sha256": "7d80a0db2cc29e43ec4d33478b87278e58acadb1d46125776e7b180bfe935a3c",
+    "png_sha256": "548311e290b37f343d8cd39fe169aad35969d3118e27a4da36abdf40aaadf844"
+  },
+  {
+    "id": "gear_crystal_rift_elite_01_01",
+    "size": 64,
+    "opaque": 510,
+    "edge": 0,
+    "svg_sha256": "7d80a0db2cc29e43ec4d33478b87278e58acadb1d46125776e7b180bfe935a3c",
+    "png_sha256": "f75df543cc6332a463a5215e2d0e58c43ec067ddc97746b9ca4463120a3612bd"
+  },
+  {
+    "id": "gear_crystal_rift_elite_01_01",
+    "size": 128,
+    "opaque": 1830,
+    "edge": 0,
+    "svg_sha256": "7d80a0db2cc29e43ec4d33478b87278e58acadb1d46125776e7b180bfe935a3c",
+    "png_sha256": "1d2e70ee52adea85f4b116105244060e7b1b26e344f5d7a177a85025cf0c0b0c"
+  },
+  {
+    "id": "gear_crystal_rift_elite_01_01",
+    "size": 256,
+    "opaque": 7100,
+    "edge": 0,
+    "svg_sha256": "7d80a0db2cc29e43ec4d33478b87278e58acadb1d46125776e7b180bfe935a3c",
+    "png_sha256": "2f515080ad9c732c0746187072731bb311c1bc8ba1d8453bf9590e2ead6f06ca"
+  },
+  {
+    "id": "gear_crystal_rift_elite_01_02",
+    "size": 40,
+    "opaque": 561,
+    "edge": 0,
+    "svg_sha256": "01c2f7f73ac2eb62038baa802c6e2b8cf908ca8d02c3713a21d431710477f0b3",
+    "png_sha256": "390196ffc43a296d07784ee8fcffde37ad8e7a0e28c8722e6ec962fbce1f593b"
+  },
+  {
+    "id": "gear_crystal_rift_elite_01_02",
+    "size": 64,
+    "opaque": 1339,
+    "edge": 0,
+    "svg_sha256": "01c2f7f73ac2eb62038baa802c6e2b8cf908ca8d02c3713a21d431710477f0b3",
+    "png_sha256": "c6d35df637dbab4158ea0c03793e4278f2b4dd51fa6c96f6263d91c5202fcb51"
+  },
+  {
+    "id": "gear_crystal_rift_elite_01_02",
+    "size": 128,
+    "opaque": 5228,
+    "edge": 0,
+    "svg_sha256": "01c2f7f73ac2eb62038baa802c6e2b8cf908ca8d02c3713a21d431710477f0b3",
+    "png_sha256": "dc7d7258efa290137c5bbb57919f6687e2d0999a09d9613f9cbd04aff7dc1d4d"
+  },
+  {
+    "id": "gear_crystal_rift_elite_01_02",
+    "size": 256,
+    "opaque": 20687,
+    "edge": 0,
+    "svg_sha256": "01c2f7f73ac2eb62038baa802c6e2b8cf908ca8d02c3713a21d431710477f0b3",
+    "png_sha256": "898e1ed6854bbfa2fb84c2b4dfd89d894c6208893a07c625d9721bb1a3e438c0"
+  },
+  {
+    "id": "gear_crystal_rift_elite_02_01",
+    "size": 40,
+    "opaque": 254,
+    "edge": 0,
+    "svg_sha256": "979b633da03f0be128c0e6b743bc33c7ef1699c7d9502a4a337147c5b0333ac6",
+    "png_sha256": "c273b6b1333d7858d2383d3528ec87aeaf7d20a93a810bbd75821cd33b4c5f5b"
+  },
+  {
+    "id": "gear_crystal_rift_elite_02_01",
+    "size": 64,
+    "opaque": 609,
+    "edge": 0,
+    "svg_sha256": "979b633da03f0be128c0e6b743bc33c7ef1699c7d9502a4a337147c5b0333ac6",
+    "png_sha256": "4f468d81625e086c3fd4cc095ae3c3c59142d3f46ef44c4bceffdd96bfee436d"
+  },
+  {
+    "id": "gear_crystal_rift_elite_02_01",
+    "size": 128,
+    "opaque": 2246,
+    "edge": 0,
+    "svg_sha256": "979b633da03f0be128c0e6b743bc33c7ef1699c7d9502a4a337147c5b0333ac6",
+    "png_sha256": "47317b9500b5fcbfe4664c21155ed7837118bdcf724f6e9b5764d86b68044f13"
+  },
+  {
+    "id": "gear_crystal_rift_elite_02_01",
+    "size": 256,
+    "opaque": 8678,
+    "edge": 0,
+    "svg_sha256": "979b633da03f0be128c0e6b743bc33c7ef1699c7d9502a4a337147c5b0333ac6",
+    "png_sha256": "2a87543424762d06961ef76f56c0225f87411e07855f2a345ca2dba11c1918d0"
+  },
+  {
+    "id": "gear_crystal_rift_elite_02_02",
+    "size": 40,
+    "opaque": 621,
+    "edge": 0,
+    "svg_sha256": "a9de95048bb19216102294db5552e3acc5206358a7cc698d21de443c8b51aec0",
+    "png_sha256": "3301e6edc83eec805db64cd3345520a42cfedab88cc2361537d2d7ac8ec1e382"
+  },
+  {
+    "id": "gear_crystal_rift_elite_02_02",
+    "size": 64,
+    "opaque": 1416,
+    "edge": 0,
+    "svg_sha256": "a9de95048bb19216102294db5552e3acc5206358a7cc698d21de443c8b51aec0",
+    "png_sha256": "f26b54f3df945a9f07744ffe6ed97657691ec4444a07d1d7d2cea193fb0ed5c9"
+  },
+  {
+    "id": "gear_crystal_rift_elite_02_02",
+    "size": 128,
+    "opaque": 5496,
+    "edge": 0,
+    "svg_sha256": "a9de95048bb19216102294db5552e3acc5206358a7cc698d21de443c8b51aec0",
+    "png_sha256": "ccd9b74b0f3285a61086f98f6ff7161cda74c32a787119fd3b326b03a3b89e62"
+  },
+  {
+    "id": "gear_crystal_rift_elite_02_02",
+    "size": 256,
+    "opaque": 21835,
+    "edge": 0,
+    "svg_sha256": "a9de95048bb19216102294db5552e3acc5206358a7cc698d21de443c8b51aec0",
+    "png_sha256": "c1ce4f7cf03f5e6b57d6b89751bcfe5efe4661eff8471214764d47b732bc3b96"
+  },
+  {
+    "id": "gear_crystal_rift_elite_03_01",
+    "size": 40,
+    "opaque": 221,
+    "edge": 0,
+    "svg_sha256": "83137453f42060e38b0bc3516afdf884d97f4b559099424f8ed2acd33c3aa9e5",
+    "png_sha256": "735578aee58ee4cf9c1436ad6e26a525021413a34bf833b52fcf1db5f41a69c3"
+  },
+  {
+    "id": "gear_crystal_rift_elite_03_01",
+    "size": 64,
+    "opaque": 517,
+    "edge": 0,
+    "svg_sha256": "83137453f42060e38b0bc3516afdf884d97f4b559099424f8ed2acd33c3aa9e5",
+    "png_sha256": "c3845a9f6d289b3686fd431e5098085929dadc0a659630a6f6184aa44541de2d"
+  },
+  {
+    "id": "gear_crystal_rift_elite_03_01",
+    "size": 128,
+    "opaque": 1901,
+    "edge": 0,
+    "svg_sha256": "83137453f42060e38b0bc3516afdf884d97f4b559099424f8ed2acd33c3aa9e5",
+    "png_sha256": "653318dab518c237e82dde059d747f9fa1752ddb49fd9aff358ae163709b7d9d"
+  },
+  {
+    "id": "gear_crystal_rift_elite_03_01",
+    "size": 256,
+    "opaque": 7355,
+    "edge": 0,
+    "svg_sha256": "83137453f42060e38b0bc3516afdf884d97f4b559099424f8ed2acd33c3aa9e5",
+    "png_sha256": "9805a5f7151ab9f59bdde86b3ba139bc7ff8899b3312091f819328574c5f7a8f"
+  }
+]

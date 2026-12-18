@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Mimic</title>
+<desc>Original creature illustration. Transparent flat-facet construct anatomy; normal silhouette.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<polygon points="69,164 48,191 34,189 27,204 55,210 82,188" fill="#44434e"/>
+<polygon points="176,165 199,190 216,187 229,201 211,211 180,188" fill="#44434e"/>
+<polygon points="60,120 98,99 169,107 199,132 187,187 153,209 82,194 57,169" fill="#777589"/>
+<polygon points="67,144 185,151 179,181 151,197 87,184 67,167" fill="#b6b6b0"/>
+<polygon points="69,124 184,129 185,159 149,175 85,162 63,145" fill="#44434e"/>
+<polygon points="73,128 91,131 85,148" fill="#d5c7a1"/>
+<polygon points="100,131 118,132 110,151" fill="#d5c7a1"/>
+<polygon points="129,134 147,135 138,153" fill="#d5c7a1"/>
+<polygon points="160,134 177,132 172,151" fill="#d5c7a1"/>
+<polygon points="86,159 97,146 105,165" fill="#d5c7a1"/>
+<polygon points="118,168 129,153 138,170" fill="#d5c7a1"/>
+<polygon points="149,167 161,150 169,160" fill="#d5c7a1"/>
+<polygon points="65,118 54,77 89,45 161,50 190,87 183,126 145,141 96,132" fill="#8a8586"/>
+<polygon points="66,83 94,57 153,61 177,89 172,112 143,126 100,120 77,109" fill="#b6b6b0"/>
+<polygon points="102,68 133,64 150,80 146,99 158,111 117,116 105,101 91,91" fill="#7b788a"/>
+<polygon points="108,80 120,80 118,91 109,91" fill="#44434e"/>
+<polygon points="132,79 144,82 140,91 130,90" fill="#44434e"/>
+<polygon points="126,179 143,181 142,194 125,190" fill="#dbb477"/>
+</g>
+</svg>

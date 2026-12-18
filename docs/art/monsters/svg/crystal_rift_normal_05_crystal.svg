@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Crystal</title>
+<desc>Walking central obelisk construct with articulated stone limbs.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<polygon points="111,146 78,167 63,202 85,215 116,180" fill="#788fa7"/>
+<polygon points="145,146 178,167 193,202 171,215 140,180" fill="#788fa7"/>
+<polygon points="99,115 71,100 43,123 38,154 61,166 88,145" fill="#666a88"/>
+<polygon points="157,115 185,100 213,123 218,154 195,166 168,145" fill="#666a88"/>
+<polygon points="128,36 170,88 156.56,164 128,196 99.44,164 86,88" fill="#83a7a3"/>
+<polygon points="128,36 128,196 99.44,164 86,88" fill="#c0d0bd" stroke="none"/>
+<polyline points="128,36 128,196" fill="none"/>
+<polygon points="128,36 153,65 143,115 128,129" fill="#c0d0bd" stroke="none"/>
+<polygon points="102,106 118,109 112,120" fill="#603d3c" stroke="none"/>
+<polygon points="154,106 138,109 144,120" fill="#603d3c" stroke="none"/>
+<polygon points="58,106 74,122.25 68.88,146 58,156 47.12,146 42,122.25" fill="#9789aa"/>
+<polygon points="58,106 58,156 47.12,146 42,122.25" fill="#c0d0bd" stroke="none"/>
+<polyline points="58,106 58,156" fill="none"/>
+<polygon points="199,106 215,122.25 209.88,146 199,156 188.12,146 183,122.25" fill="#9789aa"/>
+<polygon points="199,106 199,156 188.12,146 183,122.25" fill="#c0d0bd" stroke="none"/>
+<polyline points="199,106 199,156" fill="none"/>
+<polygon points="116,139 128,151 140,139 137,159 128,168 119,159" fill="#666a88" stroke="none"/>
+</g>
+</svg>

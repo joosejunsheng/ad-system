@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Shardwing</title>
+<desc>Membrane-winged beast with prism-edged wings and a narrow tail.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<polygon points="117,99 87,55 28,37 40,83 57,75 60,111 78,102 91,141 116,136" fill="#788fa7"/>
+<polygon points="139,99 169,55 228,37 216,83 199,75 196,111 178,102 165,141 140,136" fill="#788fa7"/>
+<polygon points="100,102 78,72 40,49 58,84 77,89 84,115" fill="#c0d0bd" stroke="none"/>
+<polygon points="156,102 178,72 216,49 198,84 179,89 172,115" fill="#c0d0bd" stroke="none"/>
+<polygon points="113,91 137,86 154,120 144,164 128,187 107,160 101,128" fill="#666a88"/>
+<polygon points="113,153 104,181 84,195 101,202 123,179" fill="#788fa7"/>
+<polygon points="136,155 147,179 170,190 155,202 131,181" fill="#788fa7"/>
+<polygon points="118,174 123,211 139,225 137,197 142,178" fill="#788fa7"/>
+<polygon points="104,83 105,56 123,69 144,54 151,85 132,109 112,102" fill="#788fa7"/>
+<polygon points="106,82 118,85 115,92" fill="#d1b77d" stroke="none"/>
+<polygon points="150,82 138,85 141,92" fill="#d1b77d" stroke="none"/>
+<polygon points="121,98 131,112 141,97" fill="#e3cda0"/>
+<polygon points="129,109 144,127.2 139.2,153.8 129,165 118.8,153.8 114,127.2" fill="#83a7a3"/>
+<polygon points="129,109 129,165 118.8,153.8 114,127.2" fill="#c0d0bd" stroke="none"/>
+<polyline points="129,109 129,165" fill="none"/>
+</g>
+</svg>

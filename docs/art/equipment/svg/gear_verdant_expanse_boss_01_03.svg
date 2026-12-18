@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 16 Amulet Placeholder VE Boss 1-3</title>
+<desc>First Forge amulet; forest-green living bark, folded vine leaves and old-gold bindings. Ceremonial sculpted construction with a distinct silhouette. Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M 99 137 C 70 110 56 68 79 43 Q 128 22 177 43 C 200 68 186 110 157 137" fill="none" stroke="#603d3c" stroke-width="9"/>
+<path d="M 99 137 C 70 110 56 68 79 43 Q 128 22 177 43 C 200 68 186 110 157 137" fill="none" stroke="#bda56a" stroke-width="4.5"/>
+<ellipse cx="128" cy="127" rx="12" ry="17" fill="none" stroke="#bda56a" stroke-width="5"/>
+<path d="M 128 130 Q 171 133 175 170 Q 175 204 128 229 Q 81 204 81 170 Q 85 133 128 130 Z" fill="#795b43" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 128 143 Q 163 151 157 179 Q 152 201 128 215 Q 104 201 99 179 Q 93 151 128 143 Z" fill="#bda56a" stroke="#603d3c" stroke-width="4.5"/>
+<g transform="translate(128 180) scale(1.05)">
+<path d="M -15 16 Q -25 -9 17 -23 Q 24 10 -15 16 Z" fill="#8ca673" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M -15 16 L 13 -16 M -2 2 L -11 -5" fill="none" stroke="#603d3c" stroke-width="3"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Ghoul</title>
+<desc>Original creature illustration. normal undead; transparent background.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M112 159 L96 185 L73 197 L73 211 L103 208 L128 181 M155 158 L177 183 L187 207 L215 213 L208 198 L192 173 L176 147" fill="#686448"/>
+<path d="M103 112 Q89 139 112 166 L142 181 L173 160 L177 124 L151 106Z" fill="#9d9573"/>
+<polygon points="119,127 137,139 151,128 164,143 153,166 141,173 121,156" fill="#686448" stroke="none"/>
+<path d="M107 117 L82 130 L72 162 L50 183 L29 190 L34 202 L62 195 L89 177 L103 149 L121 139 M158 115 L182 113 L198 135 L196 164 L210 174 L224 171 L224 184 L202 191 L182 175 L180 145 L156 138" fill="#9d9573"/>
+<path d="M83 89 L88 65 L110 52 L137 62 L152 89 L145 115 L120 132 L95 115Z" fill="#c5b38b"/>
+<polygon points="89,88 109,86 108,99 96,103" fill="#603d3c" stroke="none"/>
+<polygon points="126,85 145,90 136,104 123,99" fill="#603d3c" stroke="none"/>
+<path d="M99 110 L117 105 L138 113 L129 127 L113 126Z" fill="#603d3c"/>
+<polygon points="104,111 115,109 110,119" fill="#c5b38b" stroke="none"/>
+<polygon points="124,111 134,113 127,121" fill="#c5b38b" stroke="none"/>
+<path d="M87 76 L81 59 L95 45 L111 52 L127 42 L139 57 L144 75 L120 66 L105 76Z" fill="#879568"/>
+<path d="M35 192 L38 199 M48 188 L51 196 M211 179 L213 187" fill="none" stroke="#603d3c"/>
+</g></svg>

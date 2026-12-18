@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Plagueglass Witch</title>
+<desc>Original creature illustration. elite humanoid; transparent background.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M107 171 L88 220 L120 217 L133 192 L145 219 L179 220 L157 169" fill="#686448"/>
+<path d="M91 97 L64 118 L47 158 L63 171 L87 145 L110 129 M163 95 L187 114 L207 146 L195 165 L176 144 L151 129" fill="#927b87"/>
+<polygon points="79,99 95,82 117,100 111,126 83,135 62,121" fill="#686448"/>
+<polygon points="146,101 166,83 190,101 198,123 172,135 151,121" fill="#686448"/>
+<path d="M106 101 L130 93 L153 103 L163 150 L186 200 L156 192 L136 212 L110 196 L76 202 L96 157Z" fill="#927b87"/>
+<polygon points="114,119 133,127 148,118 151,157 136,190 116,176 108,150" fill="#987165" stroke="none"/>
+<path d="M103 67 L119 52 L143 56 L156 79 L149 103 L133 118 L111 104Z" fill="#9d9573"/>
+<path d="M93 72 L102 49 L103 27 L124 42 L145 29 L154 48 L168 66 L161 83 L140 70 L124 77 L109 68Z" fill="#686448"/>
+<polygon points="109,84 122,88 114,95" fill="#603d3c" stroke="none"/>
+<polygon points="137,86 150,80 146,94" fill="#603d3c" stroke="none"/>
+<path d="M124 104 L139 102" fill="none" stroke="#603d3c"/>
+<path d="M48 139 L35 153 L31 185 L45 204 L66 199 L75 176 L67 149 L59 140Z" fill="#6f898f"/>
+<polygon points="43,161 61,158 67,179 59,190 44,193 37,182" fill="#acb581"/>
+<path d="M195 138 L185 154 L185 183 L201 202 L220 194 L225 173 L216 149 L208 140Z" fill="#6f898f"/>
+<polygon points="196,162 212,158 219,177 214,188 202,194 191,180" fill="#acb581"/>
+<path d="M100 117 L117 132 L132 120 L148 134 L163 118" fill="#c5b38b"/>
+</g></svg>

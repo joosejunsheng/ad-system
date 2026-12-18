@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc"><title id="title">Tin Dagger</title><desc id="desc">Original storybook medieval equipment illustration; transparent background. Catalogue ID gear_dagger_02.</desc><g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(36 128 128)">
+<path d="M117 160 L138 160 L139 207 L117 208Z" fill="#69756b"/>
+<path d="M120 173 L136 179 M120 187 L136 193" fill="none" stroke="#a9b39a" stroke-width="3.5"/>
+<path d="M138 35 Q122 62 110 77 L105 130 L118 158 L139 158 L150 128 L145 72Z" fill="#bcc2bf"/>
+<path d="M137 44 L127 141 L114 128 L118 80Z" fill="#edf0dc" stroke="none"/>
+<path d="M137 44 L139 77 L143 126 L127 141Z" fill="#899a99" stroke="none"/>
+<path d="M94 151 L162 151 L159 168 L139 172 L117 172 L97 168Z" fill="#899a99"/>
+<path d="M102 157 L154 157" fill="none" stroke="#edf0dc" stroke-width="4"/>
+<path d="M118 151 L138 151 L140 172 L116 172Z" fill="#c1845e"/>
+<path d="M128 204 C146 204 151 216 146 228 Q128 244 111 228 C105 216 111 204 128 204Z M128 215 Q119 214 119 221 Q128 232 137 221 Q137 214 128 215Z" fill="#bcc2bf" fill-rule="evenodd"/>
+</g></g></svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 18 Legs Placeholder CR Boss 2-2</title>
+<desc>First Forge legs; slate-blue cut plates, amethyst facets and stone prongs. Ceremonial sculpted construction with a distinct silhouette. Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M 76 39 L 180 39 L 186 91 L 172 219 L 139 219 L 128 123 L 117 219 L 84 219 L 70 91 Z" fill="#535f7a" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 76 39 L 180 39 L 183 66 L 128 77 L 73 66 Z" fill="#6d8199" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 76 85 L 115 76 L 117 117 L 97 149 L 75 122 Z" fill="#6d8199" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 76 153 L 97 140 L 116 157 L 110 210 L 97 227 L 82 211 Z" fill="#af8ac6" stroke="#603d3c" stroke-width="4.5"/>
+<polygon points="97,140 97,227 110,210 116,157" fill="#b3c9d7"/>
+<path d="M 76 153 L 97 171 L 116 157" fill="none" stroke="#603d3c" stroke-width="3"/>
+<path d="M 138 85 L 177 76 L 179 117 L 159 149 L 137 122 Z" fill="#6d8199" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 138 153 L 159 140 L 178 157 L 172 210 L 159 227 L 144 211 Z" fill="#af8ac6" stroke="#603d3c" stroke-width="4.5"/>
+<polygon points="159,140 159,227 172,210 178,157" fill="#b3c9d7"/>
+<path d="M 138 153 L 159 171 L 178 157" fill="none" stroke="#603d3c" stroke-width="3"/>
+<g transform="translate(128 64) scale(0.55)">
+<path d="M 0 -24 L 18 -10 L 14 15 L 0 25 L -16 12 L -19 -10 Z" fill="#af8ac6" stroke="#603d3c" stroke-width="4.5"/>
+<polygon points="0,-24 0,25 14,15 18,-10" fill="#b3c9d7"/>
+<path d="M -19 -10 L 0 -3 L 18 -10 M 0 -24 L 0 25" fill="none" stroke="#603d3c" stroke-width="3"/>
+</g>
+</g>
+</svg>

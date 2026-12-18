@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Eel</title>
+<desc>Original creature illustration. normal beast; transparent background.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M81 119 L63 105 L77 84 L73 64 L96 67 L112 48 L130 62 L154 55 L163 75 L186 82 L179 103 L194 118 L180 136" fill="#bc8273"/>
+<path d="M72 122 Q49 85 83 69 Q119 47 154 77 Q188 111 165 141 Q151 159 113 157 Q83 156 86 178 Q90 197 132 184 L159 173 L177 187 L158 201 Q96 226 67 197 Q38 165 74 142 L123 130 Q142 119 129 102 Q112 85 95 101 L103 119Z" fill="#819f99"/>
+<path d="M77 174 Q79 203 125 193 L157 182 L162 188 Q106 216 78 192Z" fill="#b8c6af" stroke="none"/>
+<path d="M77 104 L101 100 L122 114 L122 132 L104 143 L70 138 L56 126 L63 114Z" fill="#819f99"/>
+<polygon points="64,125 86,121 116,126 106,140 76,137" fill="#597b79" stroke="none"/>
+<path d="M66 129 L102 132" fill="none" stroke="#603d3c"/>
+<polygon points="77,130 84,131 81,138" fill="#e1d3ab"/>
+<ellipse cx="91" cy="116" rx="3.5" ry="5" fill="#603d3c" stroke="none"/>
+<path d="M125 157 L144 166 L149 149" fill="#bc8273"/>
+</g></svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Golem</title>
+<desc>Original creature study. Flat muted material facets on a transparent canvas.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M94 160 L78 188 L83 210 L113 210 L121 174Z M139 174 L146 209 L180 209 L177 184 L162 160Z" fill="#8d8d7e"/>
+<path d="M81 99 L55 109 L43 149 L48 174 L72 182 L89 165 L86 143 L99 122Z M166 99 L197 114 L212 155 L200 181 L176 179 L166 156 L172 141 L154 120Z" fill="#9b9a87"/>
+<path d="M87 91 L113 76 L151 79 L173 103 L170 158 L147 181 L107 175 L83 151Z" fill="#ada88d"/>
+<polygon points="139,88 159,104 158,147 140,164 121,139" fill="#828777" stroke="none"/>
+<path d="M101 80 L99 57 L115 44 L146 49 L159 66 L152 92 L118 100Z" fill="#b3ad94"/>
+<path d="M106 69 L124 75 L121 83Z M146 69 L133 76 L137 83Z" fill="#d4b279"/>
+<path d="M115 115 L140 115 L147 136 L123 143 L110 130Z" fill="none"/>
+<path d="M47 150 L68 145 L86 157 L73 176 L52 171Z M174 155 L191 146 L211 157 L200 177 L181 175Z" fill="#a78b6c"/>
+<ellipse cx="96" cy="114" rx="3" ry="3" fill="#dbc39a" stroke="none"/><ellipse cx="155" cy="112" rx="3" ry="3" fill="#dbc39a" stroke="none"/><ellipse cx="96" cy="146" rx="3" ry="3" fill="#dbc39a" stroke="none"/><ellipse cx="151" cy="153" rx="3" ry="3" fill="#dbc39a" stroke="none"/>
+<path d="M90 197 L105 197 M154 197 L171 197" fill="none"/>
+</g></svg>

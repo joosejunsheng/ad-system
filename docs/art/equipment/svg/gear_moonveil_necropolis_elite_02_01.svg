@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 14 Bow Placeholder MN Elite 2-1</title>
+<desc>First Forge bow; lavender-grey funerary arches, ivory bone inlay and moon clasps. Articulated layered construction. Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M 77 29 L 154 128 L 77 227" fill="none" stroke="#ebe0c7" stroke-width="3.5"/>
+<path d="M 77 29 Q 166 44 182 112 L 171 128 L 182 144 Q 166 212 77 227 L 93 206 Q 147 184 157 139 L 151 128 L 157 117 Q 147 72 93 50 Z" fill="#9993ad" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 78 30 Q 146 59 157 117 L 169 111 Q 153 54 78 30 Z" fill="#ebe0c7" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 78 226 Q 146 197 157 139 L 169 145 Q 153 202 78 226 Z" fill="#ebe0c7" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 148 113 L 174 113 L 174 143 L 148 143 Z" fill="#6e667e" stroke="#603d3c" stroke-width="4.5"/>
+<g transform="translate(163 128) scale(0.45)">
+<path d="M 0 -18 C -23 -18 -24 17 -2 20 C 7 20 14 15 17 7 C -1 15 -13 -5 0 -18 Z" fill="#ebe0c7" stroke="#603d3c" stroke-width="4.5"/>
+</g>
+</g>
+</svg>

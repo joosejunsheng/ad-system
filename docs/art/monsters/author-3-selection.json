@@ -1,0 +1,292 @@
+{
+  "items": [
+    {
+      "id": "sunken_archive_normal_01_sentinel",
+      "name": "Sentinel",
+      "family": "construct",
+      "rank": "normal",
+      "zone_id": "sunken_archive",
+      "zone_index": 5
+    },
+    {
+      "id": "sunken_archive_normal_02_familiar",
+      "name": "Familiar",
+      "family": "construct",
+      "rank": "normal",
+      "zone_id": "sunken_archive",
+      "zone_index": 5
+    },
+    {
+      "id": "sunken_archive_normal_03_curator",
+      "name": "Curator",
+      "family": "undead",
+      "rank": "normal",
+      "zone_id": "sunken_archive",
+      "zone_index": 5
+    },
+    {
+      "id": "sunken_archive_normal_04_gnawer",
+      "name": "Gnawer",
+      "family": "beast",
+      "rank": "normal",
+      "zone_id": "sunken_archive",
+      "zone_index": 5
+    },
+    {
+      "id": "sunken_archive_normal_05_eel",
+      "name": "Eel",
+      "family": "elemental",
+      "rank": "normal",
+      "zone_id": "sunken_archive",
+      "zone_index": 5
+    },
+    {
+      "id": "sunken_archive_normal_06_golem",
+      "name": "Golem",
+      "family": "construct",
+      "rank": "normal",
+      "zone_id": "sunken_archive",
+      "zone_index": 5
+    },
+    {
+      "id": "sunken_archive_normal_07_mimic",
+      "name": "Mimic",
+      "family": "construct",
+      "rank": "normal",
+      "zone_id": "sunken_archive",
+      "zone_index": 5
+    },
+    {
+      "id": "sunken_archive_normal_08_archer",
+      "name": "Archer",
+      "family": "undead",
+      "rank": "normal",
+      "zone_id": "sunken_archive",
+      "zone_index": 5
+    },
+    {
+      "id": "sunken_archive_normal_09_scholar",
+      "name": "Scholar",
+      "family": "undead",
+      "rank": "normal",
+      "zone_id": "sunken_archive",
+      "zone_index": 5
+    },
+    {
+      "id": "sunken_archive_normal_10_wisp",
+      "name": "Wisp",
+      "family": "elemental",
+      "rank": "normal",
+      "zone_id": "sunken_archive",
+      "zone_index": 5
+    },
+    {
+      "id": "sunken_archive_normal_11_scarab",
+      "name": "Scarab",
+      "family": "insect",
+      "rank": "normal",
+      "zone_id": "sunken_archive",
+      "zone_index": 5
+    },
+    {
+      "id": "sunken_archive_normal_12_folio",
+      "name": "Folio",
+      "family": "construct",
+      "rank": "normal",
+      "zone_id": "sunken_archive",
+      "zone_index": 5
+    },
+    {
+      "id": "sunken_archive_elite_01_grand_indexer",
+      "name": "Grand Indexer",
+      "family": "construct",
+      "rank": "elite",
+      "zone_id": "sunken_archive",
+      "zone_index": 5
+    },
+    {
+      "id": "sunken_archive_elite_02_abyssal_lecturer",
+      "name": "Abyssal Lecturer",
+      "family": "undead",
+      "rank": "elite",
+      "zone_id": "sunken_archive",
+      "zone_index": 5
+    },
+    {
+      "id": "sunken_archive_elite_03_margin_stalker",
+      "name": "Margin Stalker",
+      "family": "construct",
+      "rank": "elite",
+      "zone_id": "sunken_archive",
+      "zone_index": 5
+    },
+    {
+      "id": "sunken_archive_elite_04_flooded_archivist",
+      "name": "Flooded Archivist",
+      "family": "undead",
+      "rank": "elite",
+      "zone_id": "sunken_archive",
+      "zone_index": 5
+    },
+    {
+      "id": "sunken_archive_boss_01_the_black_tome",
+      "name": "The Black Tome",
+      "family": "construct",
+      "rank": "boss",
+      "zone_id": "sunken_archive",
+      "zone_index": 5
+    },
+    {
+      "id": "sunken_archive_boss_02_the_drowned_librarian",
+      "name": "The Drowned Librarian",
+      "family": "undead",
+      "rank": "boss",
+      "zone_id": "sunken_archive",
+      "zone_index": 5
+    },
+    {
+      "id": "stormpeak_range_normal_01_ram",
+      "name": "Ram",
+      "family": "beast",
+      "rank": "normal",
+      "zone_id": "stormpeak_range",
+      "zone_index": 6
+    },
+    {
+      "id": "stormpeak_range_normal_02_roc",
+      "name": "Roc",
+      "family": "beast",
+      "rank": "normal",
+      "zone_id": "stormpeak_range",
+      "zone_index": 6
+    },
+    {
+      "id": "stormpeak_range_normal_03_wisp",
+      "name": "Wisp",
+      "family": "elemental",
+      "rank": "normal",
+      "zone_id": "stormpeak_range",
+      "zone_index": 6
+    },
+    {
+      "id": "stormpeak_range_normal_04_lynx",
+      "name": "Lynx",
+      "family": "beast",
+      "rank": "normal",
+      "zone_id": "stormpeak_range",
+      "zone_index": 6
+    },
+    {
+      "id": "stormpeak_range_normal_05_drake",
+      "name": "Drake",
+      "family": "dragonkin",
+      "rank": "normal",
+      "zone_id": "stormpeak_range",
+      "zone_index": 6
+    },
+    {
+      "id": "stormpeak_range_normal_06_yak",
+      "name": "Yak",
+      "family": "beast",
+      "rank": "normal",
+      "zone_id": "stormpeak_range",
+      "zone_index": 6
+    },
+    {
+      "id": "stormpeak_range_normal_07_golem",
+      "name": "Golem",
+      "family": "construct",
+      "rank": "normal",
+      "zone_id": "stormpeak_range",
+      "zone_index": 6
+    },
+    {
+      "id": "stormpeak_range_normal_08_stormhunter",
+      "name": "Stormhunter",
+      "family": "humanoid",
+      "rank": "normal",
+      "zone_id": "stormpeak_range",
+      "zone_index": 6
+    },
+    {
+      "id": "stormpeak_range_normal_09_husk",
+      "name": "Husk",
+      "family": "undead",
+      "rank": "normal",
+      "zone_id": "stormpeak_range",
+      "zone_index": 6
+    },
+    {
+      "id": "stormpeak_range_normal_10_sprite",
+      "name": "Sprite",
+      "family": "elemental",
+      "rank": "normal",
+      "zone_id": "stormpeak_range",
+      "zone_index": 6
+    },
+    {
+      "id": "stormpeak_range_normal_11_condor",
+      "name": "Condor",
+      "family": "beast",
+      "rank": "normal",
+      "zone_id": "stormpeak_range",
+      "zone_index": 6
+    },
+    {
+      "id": "stormpeak_range_normal_12_ibex",
+      "name": "Ibex",
+      "family": "beast",
+      "rank": "normal",
+      "zone_id": "stormpeak_range",
+      "zone_index": 6
+    },
+    {
+      "id": "stormpeak_range_elite_01_tempest_titan",
+      "name": "Tempest Titan",
+      "family": "construct",
+      "rank": "elite",
+      "zone_id": "stormpeak_range",
+      "zone_index": 6
+    },
+    {
+      "id": "stormpeak_range_elite_02_froststorm_oracle",
+      "name": "Froststorm Oracle",
+      "family": "humanoid",
+      "rank": "elite",
+      "zone_id": "stormpeak_range",
+      "zone_index": 6
+    },
+    {
+      "id": "stormpeak_range_elite_03_skyfang_alpha",
+      "name": "Skyfang Alpha",
+      "family": "beast",
+      "rank": "elite",
+      "zone_id": "stormpeak_range",
+      "zone_index": 6
+    },
+    {
+      "id": "stormpeak_range_elite_04_thunderclad_champion",
+      "name": "Thunderclad Champion",
+      "family": "humanoid",
+      "rank": "elite",
+      "zone_id": "stormpeak_range",
+      "zone_index": 6
+    },
+    {
+      "id": "stormpeak_range_boss_01_the_storm_crown",
+      "name": "The Storm Crown",
+      "family": "dragonkin",
+      "rank": "boss",
+      "zone_id": "stormpeak_range",
+      "zone_index": 6
+    },
+    {
+      "id": "stormpeak_range_boss_02_the_white_death",
+      "name": "The White Death",
+      "family": "elemental",
+      "rank": "boss",
+      "zone_id": "stormpeak_range",
+      "zone_index": 6
+    }
+  ]
+}

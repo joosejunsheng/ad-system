@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Void Obsidian Ring</title>
+<desc>First Forge equipment illustration; ring. Hand-authored flat facets, warm contours, transparent ground.</desc>
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M80 94 C46 120 48 186 82 212 C111 235 158 228 182 201 C209 171 203 116 176 94 L157 105 C180 130 181 168 161 188 C143 207 112 207 93 188 C74 170 76 131 98 111 Z" fill="#8d8291" stroke="#603d3c" stroke-width="4.5" /><path d="M76 110 C58 139 65 182 87 201 M178 114 C196 148 182 190 160 205" fill="none" stroke="none" stroke-width="4.5" /><path d="M72 132 C64 159 77 189 94 199" fill="none" stroke="#b2a4ac" stroke-width="5"/><path d="M81 96 L79 75 L99 76 L110 47 L128 61 L149 47 L157 75 L179 75 L174 97 L157 118 L98 118 Z" fill="#514654" stroke="#603d3c" stroke-width="4.5" /><g transform="translate(128 85) scale(1.25)"><polygon points="0,-25 21,-13 24,9 0,30 -24,9 -21,-13" fill="#b2a4ac" stroke="#603d3c" stroke-width="4.5"/><polygon points="0,-18 15,-9 16,7 0,22 -16,7 -15,-9" fill="#343039" stroke="#603d3c" stroke-width="4.5"/><polygon points="0,-18 0,22 -16,7 -15,-9" fill="#514654" stroke="none" stroke-width="4.5"/><polygon points="0,-18 15,-9 3,0" fill="#8d8291" stroke="none" stroke-width="4.5"/></g><polygon points="85,88 99,91 101,111 89,107" fill="#b2a4ac" stroke="#603d3c" stroke-width="4.5"/><polygon points="171,88 157,91 155,111 167,107" fill="#b2a4ac" stroke="#603d3c" stroke-width="4.5"/>
+</g>
+</svg>

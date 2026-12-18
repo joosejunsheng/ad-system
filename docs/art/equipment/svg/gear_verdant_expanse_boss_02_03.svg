@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 16 Ring Placeholder VE Boss 2-3</title>
+<desc>First Forge ring; forest-green living bark, folded vine leaves and old-gold bindings. Ceremonial sculpted construction with a distinct silhouette. Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M 128 87 C 44 87 44 225 128 225 C 212 225 212 87 128 87 Z M 128 118 C 169 118 169 195 128 195 C 87 195 87 118 128 118 Z" fill="#bda56a" stroke="#603d3c" stroke-width="4.5" fill-rule="evenodd"/>
+<path d="M 77 101 Q 72 58 110 51 L 128 31 L 146 51 Q 184 58 179 101 L 151 120 L 105 120 Z" fill="#795b43" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 89 99 Q 85 70 115 62 L 128 45 Q 142 75 122 106 Z" fill="#537756" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 128 109 Q 126 66 163 63 Q 180 94 148 111 Z" fill="#8ca673" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 99 93 L 121 64 M 136 101 L 157 76" fill="none" stroke="#bda56a" stroke-width="4.5"/>
+</g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Mirewatch Reaper</title>
+<desc>Original creature illustration. elite undead; transparent background.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M102 166 L83 221 L112 218 L128 186 M146 176 L159 220 L191 222 L183 199 L165 162" fill="#686448"/>
+<path d="M93 98 L68 118 L57 154 L72 167 L87 136 L113 123 M160 97 L183 114 L196 142 L184 156 L169 132 L148 124" fill="#c5b38b"/>
+<path d="M99 96 L130 90 L160 100 L173 152 L187 196 L165 187 L151 207 L130 189 L106 207 L83 191 L94 151Z" fill="#686448"/>
+<polygon points="108,112 132,103 155,115 153,152 132,173 111,154" fill="#c5b38b"/>
+<path d="M115 125 L147 127 M115 139 L146 143 M131 115 L130 160" fill="none" stroke="#603d3c"/>
+<path d="M96 69 L106 47 L132 38 L158 54 L169 81 L156 101 L110 103 L94 87Z" fill="#8d7558"/>
+<path d="M107 68 L125 55 L147 63 L155 86 L145 105 L139 118 L119 116 L115 105 L104 87Z" fill="#c5b38b"/>
+<polygon points="111,82 125,83 120,95 112,94" fill="#603d3c" stroke="none"/>
+<polygon points="138,83 150,78 148,94 134,98" fill="#603d3c" stroke="none"/>
+<path d="M123 108 L140 107 M131 99 L132 93" fill="none" stroke="#603d3c"/>
+<polygon points="75,94 96,86 115,106 105,130 78,137 60,116" fill="#8d7558"/>
+<polygon points="151,104 168,85 193,96 206,120 182,137 161,127" fill="#8d7558"/>
+<path d="M48 218 L56 79 L64 80 L58 219Z" fill="#8d7558"/>
+<path d="M53 83 L40 72 L30 42 L64 31 L105 44 L126 69 L94 55 L70 54 L64 83Z" fill="#9d9573"/>
+<polygon points="35,44 62,39 90,46 70,45 52,59 45,64" fill="#c5b38b" stroke="none"/>
+<path d="M183 152 L207 129 L218 136 L210 165 L193 178Z" fill="#9d9573"/>
+</g></svg>

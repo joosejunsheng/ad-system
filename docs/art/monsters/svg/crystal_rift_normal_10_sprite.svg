@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Sprite</title>
+<desc>Four-winged faceted elemental with split pointed lower body.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<polygon points="112,105 85,76 54,44 35,88 69,125 108,139" fill="#788fa7"/>
+<polygon points="144,105 171,76 202,44 221,88 187,125 148,139" fill="#788fa7"/>
+<polygon points="102,140 71,132 44,168 76,191 111,164" fill="#9789aa"/>
+<polygon points="154,140 185,132 212,168 180,191 145,164" fill="#9789aa"/>
+<polygon points="54,44 58,92 84,120 69,125 35,88" fill="#c0d0bd" stroke="none"/>
+<polygon points="202,44 198,92 172,120 187,125 221,88" fill="#c0d0bd" stroke="none"/>
+<polygon points="110,98 135,87 151,110 145,149 129,177 109,152" fill="#83a7a3"/>
+<polygon points="116,161 101,195 114,221 131,196 145,217 157,190 141,159" fill="#788fa7"/>
+<polygon points="106,85 105,63 119,38 136,55 150,44 158,80 140,107 119,102" fill="#9789aa"/>
+<polygon points="119,38 124,74 106,85 105,63" fill="#c0d0bd" stroke="none"/>
+<polygon points="110,80 122,83 119,90" fill="#d1b77d" stroke="none"/>
+<polygon points="152,80 140,83 143,90" fill="#d1b77d" stroke="none"/>
+<polygon points="109,115 91,141 88,164 101,169 121,137" fill="#83a7a3"/>
+<polygon points="147,115 165,141 168,164 155,169 135,137" fill="#83a7a3"/>
+<polygon points="130,111 141,124.65 137.48,144.6 130,153 122.52,144.6 119,124.65" fill="#c0d0bd"/>
+<polygon points="130,111 130,153 122.52,144.6 119,124.65" fill="#c0d0bd" stroke="none"/>
+<polyline points="130,111 130,153" fill="none"/>
+</g>
+</svg>

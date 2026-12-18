@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 16 Sword Placeholder VE Boss 1-1</title>
+<desc>First Forge sword; forest-green living bark, folded vine leaves and old-gold bindings. Ceremonial sculpted construction with a distinct silhouette. Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(32 128 128)">
+<path d="M 119 169 L 137 169 L 137 216 L 128 225 L 119 216 Z" fill="#795b43" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 120 185 L 136 181 M 120 200 L 136 196" fill="none" stroke="#bda56a" stroke-width="4"/>
+<path d="M 129 25 Q 170 70 150 105 L 162 111 L 143 138 L 145 156 L 127 174 L 109 153 L 103 125 L 115 119 Q 86 75 129 25 Z" fill="#537756" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 129 38 Q 113 92 127 164 Q 150 93 129 38 Z" fill="#bda56a" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 88 149 Q 107 147 127 165 Q 148 140 171 143 Q 166 168 141 178 L 127 176 Q 103 180 88 149 Z" fill="#537756" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 99 156 L 119 170 M 139 167 L 160 151" fill="none" stroke="#8ca673" stroke-width="4"/>
+</g>
+</g>
+</svg>

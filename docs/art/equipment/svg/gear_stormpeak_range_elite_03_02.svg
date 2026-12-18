@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 10 Gloves Placeholder SR Elite 3-2</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M45 47 109 47 102 91 113 111 121 137 109 146 98 131 98 191 80 216 56 205 45 178Z" fill="#577080" />
+<path d="M45 47 59 53 72 47 85 53 109 47 106 77 90 83 72 76 46 82Z" fill="#e0d8c7" />
+<path d="M55 91 91 91 101 121 89 143 58 137 49 118Z" fill="#8fabb7" />
+<path d="M59 137 89 143 95 167 76 184 53 168Z" fill="#d0dad7" />
+<path d="M57 178 77 189 94 178 95 192 80 212 58 202Z" fill="#b4b5a9" />
+<path d="M72 102 84 122 69 130M70 191 72 203" fill="none" stroke-width="3"/>
+<g transform="translate(256 0) scale(-1 1)"><path d="M45 47 109 47 102 91 113 111 121 137 109 146 98 131 98 191 80 216 56 205 45 178Z" fill="#577080" /><path d="M45 47 59 53 72 47 85 53 109 47 106 77 90 83 72 76 46 82Z" fill="#e0d8c7" /><path d="M55 91 91 91 101 121 89 143 58 137 49 118Z" fill="#8fabb7" /><path d="M59 137 89 143 95 167 76 184 53 168Z" fill="#d0dad7" /><path d="M57 178 77 189 94 178 95 192 80 212 58 202Z" fill="#b4b5a9" /><path d="M72 102 84 122 69 130M70 191 72 203" fill="none" stroke-width="3"/></g>
+</g>
+</svg>

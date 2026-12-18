@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Priest</title>
+<desc>Original creature illustration. Transparent flat-facet undead anatomy; normal silhouette.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<polygon points="99,123 91,179 71,218 106,209 126,225 149,209 178,219 160,179 154,120" fill="#44434e"/>
+<polygon points="102,108 124,99 149,109 156,163 138,207 126,216 111,203 99,159" fill="#777589"/>
+<polygon points="109,109 119,117 112,168 122,204 101,185 89,150" fill="#986f7d"/>
+<polygon points="140,110 131,119 140,169 131,203 153,186 166,148" fill="#986f7d"/>
+<polygon points="108,66 129,57 149,69 144,94 130,106 112,93" fill="#d5c7a1"/>
+<polygon points="114,77 125,76 123,87 115,86" fill="#44434e"/>
+<polygon points="134,77 144,76 141,86 133,88" fill="#44434e"/>
+<polygon points="100,68 108,43 129,27 151,47 155,71 132,59 121,60" fill="#7b788a"/>
+<polygon points="124,37 131,32 139,48 130,54 121,50" fill="#b6b6b0"/>
+<polygon points="102,121 81,133 66,126 59,136 79,149 104,139" fill="#d5c7a1"/>
+<polygon points="151,122 173,136 190,132 195,144 172,152 150,139" fill="#d5c7a1"/>
+<polygon points="192,85 200,85 200,218 192,218" fill="#996657"/>
+<path d="M207 36 Q184 33 178 53 Q173 74 193 85 Q213 93 224 73 Q202 80 194 63 Q188 48 207 36Z" fill="#b6b6b0"/>
+<polygon points="122,140 135,140 141,154 129,164 116,154" fill="#a9b9aa"/>
+<path d="M119 96 L119 102 M132 97 L132 105" fill="none"/>
+</g>
+</svg>

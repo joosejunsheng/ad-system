@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 13 Legs Placeholder MN Normal 1-1</title>
+<desc>First Forge legs; lavender-grey funerary arches, ivory bone inlay and moon clasps. Practical fitted construction. Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M 78 39 L 178 39 L 184 92 L 170 218 L 137 221 L 128 126 L 119 221 L 86 218 L 72 92 Z" fill="#9993ad" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 79 40 L 177 40 L 180 66 L 76 66 Z" fill="#ebe0c7" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 84 173 L 84 129 Q 96 106 108 129 L 108 173 Z" fill="#d6cfdf" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 96 128 L 96 166" fill="none" stroke="#603d3c" stroke-width="3"/>
+<path d="M 148 173 L 148 129 Q 160 106 172 129 L 172 173 Z" fill="#d6cfdf" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 160 128 L 160 166" fill="none" stroke="#603d3c" stroke-width="3"/>
+</g>
+</svg>

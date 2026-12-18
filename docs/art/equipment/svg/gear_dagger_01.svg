@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">Copper Dagger</title>
+  <desc id="desc">An original beginner dagger icon with a short leaf-shaped copper blade, simple quillons and oxblood leather grip. Transparent background.</desc>
+  <g transform="rotate(36 128 128)" stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M117 157 L139 157 L140 208 L128 218 L116 208Z" fill="#8c5350"/>
+    <path d="M129 163 L138 163 L139 207 L129 212Z" fill="#6f4343" stroke="none"/>
+    <path d="M119 174 L137 180 M119 186 L138 192 M119 198 L138 204" fill="none" stroke="#bf8872" stroke-width="3.5"/>
+    <path d="M128 43 Q150 79 152 106 Q154 130 137 150 L137 161 L119 161 L119 150 Q102 130 104 106 Q106 79 128 43Z" fill="#cf9069"/>
+    <path d="M128 51 L128 149 Q110 128 111 109 Q112 83 128 51Z" fill="#f1c596" stroke="none"/>
+    <path d="M128 51 Q143 83 145 107 Q147 128 128 149Z" fill="#b46e53" stroke="none"/>
+    <path d="M128 66 L128 140" fill="none" stroke="#e9b183" stroke-width="3"/>
+    <path d="M115 89 Q109 106 113 121" fill="none" stroke="#fff0c5" stroke-width="3.5"/>
+    <path d="M145 123 L139 127" fill="none" stroke="#8c5747" stroke-width="3"/>
+    <path d="M99 147 L112 153 L144 153 L157 147 L161 160 L146 168 L110 168 L95 160Z" fill="#c1845e"/>
+    <path d="M102 153 L113 158 L143 158 L154 153" fill="none" stroke="#f0c596" stroke-width="3.5"/>
+    <path d="M120 153 L136 153 L138 170 L118 170Z" fill="#dca578"/>
+    <path d="M116 207 L140 207 L144 218 L138 228 L118 228 L112 218Z" fill="#c1845e"/>
+    <path d="M119 212 L135 212 L137 218 L129 222 L119 219Z" fill="#efc394" stroke="none"/>
+  </g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 8 Chest Placeholder SA Elite 1-2</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M92 48 112 64H144L164 48 199 63 216 104 187 119 178 99 184 212H72L78 99 69 119 40 104 57 63Z" fill="#916b59" />
+<path d="M86 70 117 83V181L83 192Z" fill="#729494" />
+<path d="M139 83 170 70 173 192 139 181Z" fill="#729494" />
+<path d="M117 78H139V190H117Z" fill="#bc9465" />
+<path d="M77 185 128 197 179 185 184 212H72Z" fill="#46676c" />
+<path d="M52 70 82 59 89 87 66 100ZM174 59 204 70 190 100 167 87Z" fill="#bc9465" />
+<path d="M112 113H144V133H112Z" fill="#d8c6a0" />
+<path d="M94 93V159M160 93V159" fill="none" stroke-width="3"/>
+</g>
+</svg>

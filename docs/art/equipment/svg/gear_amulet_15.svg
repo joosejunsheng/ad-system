@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Void Obsidian Amulet</title>
+<desc>First Forge equipment illustration; amulet. Hand-authored flat facets, warm contours, transparent ground.</desc>
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M71 29 C57 77 77 107 112 118 M185 29 C199 77 179 107 144 118" fill="none" stroke="#603d3c" stroke-width="8"/><path d="M71 29 C57 77 77 107 112 118 M185 29 C199 77 179 107 144 118" fill="none" stroke="#8d8291" stroke-width="3.5"/><ellipse cx="128" cy="111" rx="12" ry="20" fill="#b2a4ac" stroke="#603d3c" stroke-width="4.5"/><path d="M101 128 L86 125 L88 146 L72 163 L86 197 L128 229 L170 197 L184 163 L168 146 L170 125 L155 128 L128 118 Z" fill="#514654" stroke="#603d3c" stroke-width="4.5" /><g transform="translate(128 168) scale(1.45)"><polygon points="0,-25 21,-13 24,9 0,30 -24,9 -21,-13" fill="#b2a4ac" stroke="#603d3c" stroke-width="4.5"/><polygon points="0,-18 15,-9 16,7 0,22 -16,7 -15,-9" fill="#343039" stroke="#603d3c" stroke-width="4.5"/><polygon points="0,-18 0,22 -16,7 -15,-9" fill="#514654" stroke="none" stroke-width="4.5"/><polygon points="0,-18 15,-9 3,0" fill="#8d8291" stroke="none" stroke-width="4.5"/></g><polygon points="78,161 92,160 91,182 83,178" fill="#b2a4ac" stroke="#603d3c" stroke-width="4.5"/><polygon points="178,161 164,160 165,182 173,178" fill="#b2a4ac" stroke="#603d3c" stroke-width="4.5"/><path d="M113 202 L128 216 L143 202" fill="none" stroke="#8d8291" stroke-width="3"/>
+</g>
+</svg>

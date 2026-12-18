@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Choir of Shards</title>
+<desc>Three distinct singing elemental faces joined by a crystalline crescent.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<polygon points="83,125 54,139 65,178 94,209 128,225 163,209 191,177 203,139 174,125 161,161 128,183 95,161" fill="#666a88"/>
+<polygon points="128,49 158,93.2 148.4,157.8 128,185 107.6,157.8 98,93.2" fill="#83a7a3"/>
+<polygon points="128,49 128,185 107.6,157.8 98,93.2" fill="#c0d0bd" stroke="none"/>
+<polyline points="128,49 128,185" fill="none"/>
+<polygon points="63,37 88,73.4 80,126.6 63,149 46,126.6 38,73.4" fill="#9789aa"/>
+<polygon points="63,37 63,149 46,126.6 38,73.4" fill="#c0d0bd" stroke="none"/>
+<polyline points="63,37 63,149" fill="none"/>
+<polygon points="193,37 218,73.4 210,126.6 193,149 176,126.6 168,73.4" fill="#9789aa"/>
+<polygon points="193,37 193,149 176,126.6 168,73.4" fill="#c0d0bd" stroke="none"/>
+<polyline points="193,37 193,149" fill="none"/>
+<polygon points="34,127 44,142.6 40.8,165.4 34,175 27.2,165.4 24,142.6" fill="#788fa7"/>
+<polygon points="34,127 34,175 27.2,165.4 24,142.6" fill="#c0d0bd" stroke="none"/>
+<polyline points="34,127 34,175" fill="none"/>
+<polygon points="222,127 232,142.6 228.8,165.4 222,175 215.2,165.4 212,142.6" fill="#788fa7"/>
+<polygon points="222,127 222,175 215.2,165.4 212,142.6" fill="#c0d0bd" stroke="none"/>
+<polyline points="222,127 222,175" fill="none"/>
+<polygon points="128,23 139,30.15 135.48,40.6 128,45 120.52,40.6 117,30.15" fill="#c0d0bd"/>
+<polygon points="128,23 128,45 120.52,40.6 117,30.15" fill="#c0d0bd" stroke="none"/>
+<polyline points="128,23 128,45" fill="none"/>
+<polygon points="106,108 118,111 115,118" fill="#d1b77d" stroke="none"/>
+<polygon points="150,108 138,111 141,118" fill="#d1b77d" stroke="none"/>
+<polygon points="44,84 56,87 53,94" fill="#d1b77d" stroke="none"/>
+<polygon points="82,84 70,87 73,94" fill="#d1b77d" stroke="none"/>
+<polygon points="174,84 186,87 183,94" fill="#d1b77d" stroke="none"/>
+<polygon points="212,84 200,87 203,94" fill="#d1b77d" stroke="none"/>
+<polygon points="120,134 128,141 136,134 133,153 125,153" fill="#603d3c" stroke="none"/>
+<polygon points="57,108 69,108 65,127 60,127" fill="#603d3c" stroke="none"/>
+<polygon points="187,108 199,108 195,127 190,127" fill="#603d3c" stroke="none"/>
+<polygon points="90,183 128,201 165,182 152,206 128,218 104,206" fill="#83a7a3" stroke="none"/>
+</g>
+</svg>

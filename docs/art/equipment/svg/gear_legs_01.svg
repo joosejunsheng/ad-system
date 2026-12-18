@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc"><title id="title">Copper Legs</title><desc id="desc">Original storybook medieval equipment illustration; transparent background. Catalogue ID gear_legs_01.</desc><g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M80 36 L177 36 L186 91 L171 141 L170 222 L139 225 L128 138 L117 225 L86 222 L85 141 L69 91Z" fill="#8c5350"/>
+<path d="M83 37 L174 37 L178 61 L79 61Z" fill="#6f4343"/>
+<rect x="116" y="39" width="24" height="19" rx="2" fill="#dca578"/>
+<path d="M81 68 L119 69 L120 118 L105 138 L81 127 L75 91Z M138 69 L175 68 L181 91 L175 127 L151 138 L136 118Z" fill="#cf9069"/>
+<path d="M85 75 L96 75 L96 121 L87 116Z M143 76 L153 76 L154 122 L144 114Z" fill="#edbc8c" stroke="none"/>
+<path d="M83 133 L105 127 L120 143 L113 165 L90 165 L79 150Z M151 127 L174 133 L177 150 L166 165 L143 165 L136 143Z" fill="#dca578"/>
+<path d="M90 173 L111 173 L113 214 L91 214Z M145 173 L167 173 L166 214 L143 214Z" fill="#b87959"/>
+<path d="M95 178 L96 205 M149 178 L149 205" fill="none" stroke="#efc394" stroke-width="3.5"/>
+</g></svg>

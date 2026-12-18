@@ -1,0 +1,224 @@
+# Monster and boss artwork tracker
+
+**220 / 220 illustrated and raster-verified; 0 remaining.** 144 normals, 48 elites, 24 zone bosses, four World Bosses; 880 PNGs. All 37 roster sheets and three equal-size rank ladders visually reviewed. Individual user approval pending; artwork is not wired into gameplay.
+
+- [x] `hearthmeadow_normal_01_mossrat` — Mossrat (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `hearthmeadow_normal_02_thistle_sprite` — Thistle Sprite (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `hearthmeadow_normal_03_pantry_imp` — Pantry Imp (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `hearthmeadow_normal_04_thornback_boar` — Thornback Boar (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `hearthmeadow_normal_05_copper_beetle` — Copper Beetle (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `hearthmeadow_normal_06_lantern_moth` — Lantern Moth (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `hearthmeadow_normal_07_willow_rootlurker` — Willow Rootlurker (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `hearthmeadow_normal_08_hollow_wisp` — Hollow Wisp (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `hearthmeadow_normal_09_meadow_hare` — Meadow Hare (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `hearthmeadow_normal_10_barrow_crow` — Barrow Crow (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `hearthmeadow_normal_11_young_drakelet` — Young Drakelet (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `hearthmeadow_normal_12_bramble_warden` — Bramble Warden (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `hearthmeadow_elite_01_thornroot_treant` — Thornroot Treant (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `hearthmeadow_elite_02_briarclaw_matriarch` — Briarclaw Matriarch (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `hearthmeadow_elite_03_copperhorn_charger` — Copperhorn Charger (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `hearthmeadow_elite_04_old_well_warden` — Old Well Warden (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `hearthmeadow_boss_01_mossback_the_pantry_thief` — Mossback the Pantry Thief (boss): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `hearthmeadow_boss_02_bramblehorn` — Bramblehorn (boss): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `ironroot_quarry_normal_01_mole` — Mole (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `ironroot_quarry_normal_02_harrier` — Harrier (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `ironroot_quarry_normal_03_driller` — Driller (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `ironroot_quarry_normal_04_gnawer` — Gnawer (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `ironroot_quarry_normal_05_lizard` — Lizard (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `ironroot_quarry_normal_06_wasp` — Wasp (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `ironroot_quarry_normal_07_golem` — Golem (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `ironroot_quarry_normal_08_spark` — Spark (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `ironroot_quarry_normal_09_rat` — Rat (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `ironroot_quarry_normal_10_mine` — Mine (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `ironroot_quarry_normal_11_bat` — Bat (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `ironroot_quarry_normal_12_gremlin` — Gremlin (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `ironroot_quarry_elite_01_forge_warden` — Forge Warden (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `ironroot_quarry_elite_02_quarry_siren` — Quarry Siren (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `ironroot_quarry_elite_03_razorwing_foreman` — Razorwing Foreman (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `ironroot_quarry_elite_04_molten_surveyor` — Molten Surveyor (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `ironroot_quarry_boss_01_the_quarry_king` — The Quarry King (boss): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `ironroot_quarry_boss_02_the_deep_maw` — The Deep Maw (boss): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `tideglass_coast_normal_01_crab` — Crab (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `tideglass_coast_normal_02_gull` — Gull (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `tideglass_coast_normal_03_nymph` — Nymph (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `tideglass_coast_normal_04_stalker` — Stalker (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `tideglass_coast_normal_05_eel` — Eel (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `tideglass_coast_normal_06_brute` — Brute (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `tideglass_coast_normal_07_drone` — Drone (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `tideglass_coast_normal_08_lurker` — Lurker (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `tideglass_coast_normal_09_wisp` — Wisp (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `tideglass_coast_normal_10_raider` — Raider (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `tideglass_coast_normal_11_ray` — Ray (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `tideglass_coast_normal_12_mimic` — Mimic (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `tideglass_coast_elite_01_coral_bastion` — Coral Bastion (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `tideglass_coast_elite_02_stormwake_siren` — Stormwake Siren (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `tideglass_coast_elite_03_riptide_stalker` — Riptide Stalker (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `tideglass_coast_elite_04_saltforged_captain` — Saltforged Captain (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `tideglass_coast_boss_01_the_salt_leviathan` — The Salt Leviathan (boss): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `tideglass_coast_boss_02_the_glass_reaper` — The Glass Reaper (boss): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `thornwatch_marsh_normal_01_tortoise` — Tortoise (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `thornwatch_marsh_normal_02_gnat` — Gnat (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `thornwatch_marsh_normal_03_hexer` — Hexer (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `thornwatch_marsh_normal_04_toad` — Toad (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `thornwatch_marsh_normal_05_stalker` — Stalker (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `thornwatch_marsh_normal_06_crocodile` — Crocodile (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `thornwatch_marsh_normal_07_husk` — Husk (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `thornwatch_marsh_normal_08_siltworm` — Siltworm (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `thornwatch_marsh_normal_09_kite` — Kite (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `thornwatch_marsh_normal_10_wisp` — Wisp (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `thornwatch_marsh_normal_11_ghoul` — Ghoul (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `thornwatch_marsh_normal_12_slime` — Slime (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `thornwatch_marsh_elite_01_rotfen_behemoth` — Rotfen Behemoth (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `thornwatch_marsh_elite_02_plagueglass_witch` — Plagueglass Witch (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `thornwatch_marsh_elite_03_needlewing_broodmother` — Needlewing Broodmother (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `thornwatch_marsh_elite_04_mirewatch_reaper` — Mirewatch Reaper (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `thornwatch_marsh_boss_01_the_bog_hydra` — The Bog Hydra (boss): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `thornwatch_marsh_boss_02_the_thorn_king` — The Thorn King (boss): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `sunken_archive_normal_01_sentinel` — Sentinel (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `sunken_archive_normal_02_familiar` — Familiar (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `sunken_archive_normal_03_curator` — Curator (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `sunken_archive_normal_04_gnawer` — Gnawer (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `sunken_archive_normal_05_eel` — Eel (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `sunken_archive_normal_06_golem` — Golem (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `sunken_archive_normal_07_mimic` — Mimic (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `sunken_archive_normal_08_archer` — Archer (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `sunken_archive_normal_09_scholar` — Scholar (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `sunken_archive_normal_10_wisp` — Wisp (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `sunken_archive_normal_11_scarab` — Scarab (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `sunken_archive_normal_12_folio` — Folio (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `sunken_archive_elite_01_grand_indexer` — Grand Indexer (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `sunken_archive_elite_02_abyssal_lecturer` — Abyssal Lecturer (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `sunken_archive_elite_03_margin_stalker` — Margin Stalker (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `sunken_archive_elite_04_flooded_archivist` — Flooded Archivist (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `sunken_archive_boss_01_the_black_tome` — The Black Tome (boss): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `sunken_archive_boss_02_the_drowned_librarian` — The Drowned Librarian (boss): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `stormpeak_range_normal_01_ram` — Ram (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `stormpeak_range_normal_02_roc` — Roc (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `stormpeak_range_normal_03_wisp` — Wisp (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `stormpeak_range_normal_04_lynx` — Lynx (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `stormpeak_range_normal_05_drake` — Drake (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `stormpeak_range_normal_06_yak` — Yak (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `stormpeak_range_normal_07_golem` — Golem (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `stormpeak_range_normal_08_stormhunter` — Stormhunter (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `stormpeak_range_normal_09_husk` — Husk (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `stormpeak_range_normal_10_sprite` — Sprite (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `stormpeak_range_normal_11_condor` — Condor (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `stormpeak_range_normal_12_ibex` — Ibex (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `stormpeak_range_elite_01_tempest_titan` — Tempest Titan (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `stormpeak_range_elite_02_froststorm_oracle` — Froststorm Oracle (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `stormpeak_range_elite_03_skyfang_alpha` — Skyfang Alpha (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `stormpeak_range_elite_04_thunderclad_champion` — Thunderclad Champion (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `stormpeak_range_boss_01_the_storm_crown` — The Storm Crown (boss): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `stormpeak_range_boss_02_the_white_death` — The White Death (boss): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `obsidian_foundry_normal_01_hound` — Hound (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `obsidian_foundry_normal_02_drone` — Drone (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `obsidian_foundry_normal_03_wisp` — Wisp (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `obsidian_foundry_normal_04_skitterer` — Skitterer (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `obsidian_foundry_normal_05_serpent` — Serpent (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `obsidian_foundry_normal_06_brute` — Brute (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `obsidian_foundry_normal_07_guardian` — Guardian (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `obsidian_foundry_normal_08_rifleman` — Rifleman (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `obsidian_foundry_normal_09_husk` — Husk (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `obsidian_foundry_normal_10_spark` — Spark (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `obsidian_foundry_normal_11_beetle` — Beetle (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `obsidian_foundry_normal_12_shade` — Shade (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `obsidian_foundry_elite_01_obsidian_juggernaut` — Obsidian Juggernaut (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `obsidian_foundry_elite_02_crucible_seer` — Crucible Seer (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `obsidian_foundry_elite_03_sootstep_executioner` — Sootstep Executioner (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `obsidian_foundry_elite_04_forgeheart_marshal` — Forgeheart Marshal (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `obsidian_foundry_boss_01_the_world_anvil` — The World Anvil (boss): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `obsidian_foundry_boss_02_the_cinder_emperor` — The Cinder Emperor (boss): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `moonveil_necropolis_normal_01_revenant` — Revenant (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `moonveil_necropolis_normal_02_moonbat` — Moonbat (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `moonveil_necropolis_normal_03_specter` — Specter (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `moonveil_necropolis_normal_04_skulker` — Skulker (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `moonveil_necropolis_normal_05_soulflame` — Soulflame (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `moonveil_necropolis_normal_06_tombbreaker` — Tombbreaker (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `moonveil_necropolis_normal_07_mimic` — Mimic (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `moonveil_necropolis_normal_08_archer` — Archer (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `moonveil_necropolis_normal_09_shade` — Shade (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `moonveil_necropolis_normal_10_wisp` — Wisp (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `moonveil_necropolis_normal_11_scarab` — Scarab (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `moonveil_necropolis_normal_12_priest` — Priest (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `moonveil_necropolis_elite_01_mausoleum_guardian` — Mausoleum Guardian (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `moonveil_necropolis_elite_02_moonveil_necromancer` — Moonveil Necromancer (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `moonveil_necropolis_elite_03_gravewind_assassin` — Gravewind Assassin (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `moonveil_necropolis_elite_04_crypt_lord` — Crypt Lord (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `moonveil_necropolis_boss_01_the_pale_regent` — The Pale Regent (boss): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `moonveil_necropolis_boss_02_the_moon_eater` — The Moon Eater (boss): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `verdant_expanse_normal_01_gorilla` — Gorilla (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `verdant_expanse_normal_02_mantis` — Mantis (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `verdant_expanse_normal_03_oracle` — Oracle (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `verdant_expanse_normal_04_thorncat` — Thorncat (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `verdant_expanse_normal_05_sunspore` — Sunspore (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `verdant_expanse_normal_06_brute` — Brute (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `verdant_expanse_normal_07_guardian` — Guardian (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `verdant_expanse_normal_08_stalker` — Stalker (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `verdant_expanse_normal_09_husk` — Husk (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `verdant_expanse_normal_10_sprite` — Sprite (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `verdant_expanse_normal_11_beetle` — Beetle (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `verdant_expanse_normal_12_slime` — Slime (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `verdant_expanse_elite_01_elder_ironbark` — Elder Ironbark (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `verdant_expanse_elite_02_venom_bloom_seer` — Venom Bloom Seer (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `verdant_expanse_elite_03_razorvine_panther` — Razorvine Panther (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `verdant_expanse_elite_04_primal_warchief` — Primal Warchief (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `verdant_expanse_boss_01_the_root_king` — The Root King (boss): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `verdant_expanse_boss_02_the_verdant_maw` — The Verdant Maw (boss): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `crystal_rift_normal_01_golem` — Golem (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `crystal_rift_normal_02_shardwing` — Shardwing (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `crystal_rift_normal_03_wisp` — Wisp (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `crystal_rift_normal_04_stalker` — Stalker (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `crystal_rift_normal_05_crystal` — Crystal (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `crystal_rift_normal_06_brute` — Brute (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `crystal_rift_normal_07_guardian` — Guardian (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `crystal_rift_normal_08_marksman` — Marksman (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `crystal_rift_normal_09_husk` — Husk (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `crystal_rift_normal_10_sprite` — Sprite (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `crystal_rift_normal_11_scarab` — Scarab (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `crystal_rift_normal_12_ooze` — Ooze (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `crystal_rift_elite_01_prismatic_bulwark` — Prismatic Bulwark (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `crystal_rift_elite_02_choir_of_shards` — Choir of Shards (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `crystal_rift_elite_03_riftclaw_prowler` — Riftclaw Prowler (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `crystal_rift_elite_04_crystal_warden` — Crystal Warden (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `crystal_rift_boss_01_the_crystal_king` — The Crystal King (boss): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `crystal_rift_boss_02_the_rift_sovereign` — The Rift Sovereign (boss): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `voidborne_citadel_normal_01_sentinel` — Sentinel (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `voidborne_citadel_normal_02_imp` — Imp (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `voidborne_citadel_normal_03_adept` — Adept (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `voidborne_citadel_normal_04_hound` — Hound (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `voidborne_citadel_normal_05_spark` — Spark (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `voidborne_citadel_normal_06_brute` — Brute (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `voidborne_citadel_normal_07_guardian` — Guardian (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `voidborne_citadel_normal_08_cultist` — Cultist (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `voidborne_citadel_normal_09_legionnaire` — Legionnaire (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `voidborne_citadel_normal_10_wisp` — Wisp (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `voidborne_citadel_normal_11_scarab` — Scarab (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `voidborne_citadel_normal_12_slime` — Slime (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `voidborne_citadel_elite_01_citadel_bulwark` — Citadel Bulwark (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `voidborne_citadel_elite_02_void_cantor` — Void Cantor (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `voidborne_citadel_elite_03_night_riftstalker` — Night Riftstalker (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `voidborne_citadel_elite_04_dread_marshal` — Dread Marshal (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `voidborne_citadel_boss_01_the_null_commander` — The Null Commander (boss): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `voidborne_citadel_boss_02_the_void_herald` — The Void Herald (boss): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `astral_wastes_normal_01_carapace` — Carapace (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `astral_wastes_normal_02_wisp` — Wisp (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `astral_wastes_normal_03_acolyte` — Acolyte (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `astral_wastes_normal_04_riftstalker` — Riftstalker (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `astral_wastes_normal_05_drake` — Drake (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `astral_wastes_normal_06_brute` — Brute (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `astral_wastes_normal_07_sentinel` — Sentinel (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `astral_wastes_normal_08_ranger` — Ranger (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `astral_wastes_normal_09_constellation` — Constellation (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `astral_wastes_normal_10_sprite` — Sprite (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `astral_wastes_normal_11_scarab` — Scarab (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `astral_wastes_normal_12_ooze` — Ooze (normal): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `astral_wastes_elite_01_eclipse_arbiter` — Eclipse Arbiter (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `astral_wastes_elite_02_astral_seer` — Astral Seer (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `astral_wastes_elite_03_phaseclaw_alpha` — Phaseclaw Alpha (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `astral_wastes_elite_04_starforged_executioner` — Starforged Executioner (elite): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `astral_wastes_boss_01_the_astral_devourer` — The Astral Devourer (boss): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `astral_wastes_boss_02_the_last_star` — The Last Star (boss): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `world_ashen_tyrant` — The Ashen Tyrant (world_boss): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `world_grave_sovereign` — The Grave Sovereign (world_boss): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `world_abyssal_maw` — The Abyssal Maw (world_boss): SVG, 40/64/128/256 PNGs, raster and visual checks.
+- [x] `world_worldbreaker` — The Worldbreaker (world_boss): SVG, 40/64/128/256 PNGs, raster and visual checks.

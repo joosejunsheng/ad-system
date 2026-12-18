@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 12 Chest Placeholder OF Boss 1-2</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M78 44 108 62H148L178 44 214 57 229 110 196 128 179 108 188 210 163 226H93L68 210 77 108 60 128 27 110 42 57Z" fill="#3e4146" />
+<path d="M81 77H175L182 162 164 187H92L74 162Z" fill="#626163" />
+<path d="M98 84H158L164 128 149 153H107L92 128Z" fill="#b87955" />
+<path d="M109 94H147V133H109Z" fill="#3e4146" />
+<path d="M43 61 77 50 91 83 79 105 43 111 34 95ZM179 50 213 61 222 95 213 111 177 105 165 83Z" fill="#b87955" />
+<path d="M72 175H184V197H72Z" fill="#b87955" />
+<path d="M75 200H112V222H93L72 209ZM144 200H181L184 209 163 222H144Z" fill="#626163" />
+<path d="M118 104H138M118 117H138M97 161H159" fill="none" stroke-width="3"/>
+<circle cx="128" cy="185" r="10" fill="#9b9690"/>
+</g>
+</svg>

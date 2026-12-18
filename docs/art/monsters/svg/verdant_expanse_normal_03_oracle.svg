@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Oracle</title>
+<desc>Root-footed botanical oracle with a single seed eye.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M118 142 Q89 171 80 204 L58 216 94 216 121 190 130 214 151 218 145 189 181 215 201 210 174 194 151 143 Z" fill="#94735b"/>
+<polygon points="91,120 70,159 82,179 104,151 117,143 144,142 164,167 190,154 177,143 163,111" fill="#80915f"/>
+<polygon points="128,70 163,104.45 152.5,146.85 128,176 103.5,146.85 93,104.45" fill="#596b50"/>
+<polygon points="128,70 128,176 103.5,146.85 93,104.45" fill="#b5be81" stroke="none"/>
+<polygon points="119,89 84,90 61,63 59,37 90,49 113,69" fill="#80915f"/>
+<polygon points="137,89 172,90 195,63 197,37 166,49 143,69" fill="#80915f"/>
+<polygon points="114,90 85,112 57,102 38,78 73,79 96,70" fill="#b5be81"/>
+<polygon points="142,90 171,112 199,102 218,78 183,79 160,70" fill="#b5be81"/>
+<polygon points="100,77 109,49 128,30 150,53 156,79 128,108" fill="#b5be81"/>
+<polygon points="104,80 128,68 152,80 128,92" fill="#e3cda0"/>
+<ellipse cx="128" cy="80" rx="5" ry="9" fill="#603d3c" stroke="none"/>
+<polyline points="117,120 128,137 140,120" fill="none"/>
+</g>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc"><title id="title">Birch Bow</title><desc id="desc">Original storybook medieval equipment illustration; transparent background. Catalogue ID gear_bow_02.</desc><g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(25 128 128)">
+<path d="M96 28 L96 230" fill="none" stroke="#603d3c" stroke-width="5"/>
+<path d="M96 28 L96 230" fill="none" stroke="#f5e9cf" stroke-width="2.5"/>
+<path d="M94 25 Q120 35 117 59 Q167 80 168 116 L168 143 Q163 178 117 200 Q121 222 94 233 L94 219 Q104 215 103 199 L102 191 Q147 169 149 139 L149 119 Q144 90 102 68 L103 59 Q105 43 94 39Z" fill="#caba99"/>
+<path d="M110 61 Q157 85 158 115 M158 144 Q150 175 110 196" fill="none" stroke="#f3e6c8" stroke-width="4"/>
+<path d="M147 113 L170 112 L170 146 L147 144Z" fill="#69756b"/>
+<path d="M151 120 L166 126 M151 132 L166 138" fill="none" stroke="#a9b39a" stroke-width="3"/>
+<path d="M119 79 L127 76 M134 92 L142 88 M121 180 L129 183 M136 165 L143 170" fill="none" stroke="#807463" stroke-width="3"/>
+<path d="M89 25 L101 28 L101 42 L91 39Z M91 219 L101 215 L102 230 L91 234Z" fill="#899a99"/>
+<path d="M119 129 L194 129" fill="none" stroke="#603d3c" stroke-width="5"/>
+<path d="M119 129 L194 129" fill="none" stroke="#e5d8b5" stroke-width="2.5"/>
+<path d="M191 119 L208 129 L191 139 L194 129Z" fill="#bcc2bf" stroke-width="3"/>
+<path d="M118 129 L106 119 L122 121 L133 129 L122 137 L106 139Z" fill="#69756b" stroke-width="3"/>
+</g></g></svg>

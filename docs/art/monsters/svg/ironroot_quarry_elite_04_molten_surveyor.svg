@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Molten Surveyor</title>
+<desc>Original creature study. Flat muted material facets on a transparent canvas.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M107 151 L77 187 L45 215 L49 228 L81 220 L117 177Z M149 153 L177 185 L213 215 L210 228 L180 220 L140 177Z M123 159 L111 203 L116 231 L143 231 L148 203 L136 159Z" fill="#929380"/>
+<polygon points="86,184 99,177 78,209 62,215" fill="#b6aa8d" stroke="none"/>
+<polygon points="169,185 157,179 184,211 199,218" fill="#b6aa8d" stroke="none"/>
+<path d="M92 86 L110 67 L153 67 L174 88 L166 144 L146 168 L109 167 L88 139Z" fill="#b09b76"/>
+<path d="M108 95 L152 95 L159 120 L147 148 L117 153 L101 125Z" fill="#8f7660"/>
+<path d="M116 106 L143 103 L148 123 L138 139 L122 137 L113 122Z" fill="#c49a64"/>
+<path d="M95 94 L66 92 L47 111 L42 141 L58 151 L72 139 L66 120 L97 118Z M169 91 L193 81 L207 95 L201 119 L181 131 L162 119Z" fill="#9e9c86"/>
+<path d="M32 141 L47 127 L64 141 L71 168 L52 199 L32 169Z" fill="#b2aa8f"/>
+<path d="M34 153 L67 153 M37 168 L66 168 M43 180 L59 180" fill="none"/>
+<path d="M186 116 L198 112 L225 171 L216 188 L202 178 L197 154Z" fill="#b39a74"/>
+<path d="M107 66 L104 43 L119 29 L149 36 L159 52 L152 72Z" fill="#9e9f89"/>
+<path d="M113 48 L147 45 L152 59 L115 65Z" fill="#6e756a"/>
+<ellipse cx="135" cy="54" rx="7" ry="7" fill="#d0ac72"/>
+<ellipse cx="98" cy="94" rx="3" ry="3" fill="#dbc39a" stroke="none"/><ellipse cx="159" cy="86" rx="3" ry="3" fill="#dbc39a" stroke="none"/><ellipse cx="97" cy="133" rx="3" ry="3" fill="#dbc39a" stroke="none"/><ellipse cx="154" cy="140" rx="3" ry="3" fill="#dbc39a" stroke="none"/>
+</g></svg>

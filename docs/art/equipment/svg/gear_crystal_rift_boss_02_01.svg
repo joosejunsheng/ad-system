@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 18 Axe Placeholder CR Boss 2-1</title>
+<desc>First Forge axe; slate-blue cut plates, amethyst facets and stone prongs. Ceremonial sculpted construction with a distinct silhouette. Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(-10 128 128)">
+<path d="M 120 64 L 136 64 L 136 217 L 128 228 L 120 217 Z" fill="#535f7a" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 121 174 L 135 169 M 121 190 L 135 185 M 121 206 L 135 201" fill="none" stroke="#af8ac6" stroke-width="4"/>
+<path d="M 117 53 L 87 37 L 54 46 L 40 83 L 53 129 L 83 117 L 108 96 L 149 96 L 177 119 L 203 93 L 198 53 L 172 37 L 142 56 Z" fill="#6d8199" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 54 46 L 40 83 L 53 129 L 70 114 L 59 82 L 73 41 Z" fill="#b3c9d7" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 172 37 L 198 53 L 203 93 L 177 119 L 186 85 L 180 56 Z" fill="#af8ac6" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 112 56 L 128 42 L 145 57 L 142 109 L 128 122 L 112 108 Z" fill="#535f7a" stroke="#603d3c" stroke-width="4.5"/>
+<g transform="translate(128 80) scale(0.58)">
+<path d="M 0 -24 L 18 -10 L 14 15 L 0 25 L -16 12 L -19 -10 Z" fill="#af8ac6" stroke="#603d3c" stroke-width="4.5"/>
+<polygon points="0,-24 0,25 14,15 18,-10" fill="#b3c9d7"/>
+<path d="M -19 -10 L 0 -3 L 18 -10 M 0 -24 L 0 25" fill="none" stroke="#603d3c" stroke-width="3"/>
+</g>
+</g>
+</g>
+</svg>

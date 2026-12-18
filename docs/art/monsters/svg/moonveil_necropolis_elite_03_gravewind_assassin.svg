@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Gravewind Assassin</title>
+<desc>Original creature illustration. Transparent flat-facet undead anatomy; elite silhouette.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M98 97 Q69 58 27 72 L42 92 25 109 67 104 94 129 106 164 138 152 161 125 195 123 221 104 198 95 215 76 179 84 150 100Z" fill="#777589"/>
+<polygon points="37,77 70,77 97,101 98,115 71,96 43,98 51,88" fill="#7b788a"/>
+<polygon points="112,150 91,184 62,194 56,214 89,214 127,183 142,166" fill="#44434e"/>
+<polygon points="140,151 163,166 173,192 205,200 204,217 166,215 150,184 126,175" fill="#d5c7a1"/>
+<polygon points="105,107 132,91 158,106 157,132 134,165 105,151 92,130" fill="#62616a"/>
+<polygon points="108,113 130,104 143,116 134,141 114,144 105,128" fill="#b6b6b0"/>
+<polygon points="119,63 141,50 165,59 176,79 161,102 139,108 121,91" fill="#44434e"/>
+<polygon points="132,74 155,67 167,79 156,98 141,101 129,88" fill="#d5c7a1"/>
+<polygon points="135,80 146,80 144,88 135,90" fill="#44434e"/>
+<polygon points="153,76 164,76 159,86 152,88" fill="#44434e"/>
+<polygon points="100,117 80,138 57,132 51,144 78,153 111,134" fill="#d5c7a1"/>
+<polygon points="158,111 181,132 201,119 207,129 185,148 168,142 147,128" fill="#d5c7a1"/>
+<path d="M41 115 Q28 156 70 179 L57 187 Q24 178 25 148 L29 123Z" fill="#b6b6b0"/>
+<path d="M202 108 Q226 74 210 39 L222 44 Q242 83 219 117 L208 124Z" fill="#b6b6b0"/>
+<polygon points="38,127 60,135 56,146 33,138" fill="#996657"/>
+<polygon points="198,111 217,123 211,132 191,122" fill="#996657"/>
+</g>
+</svg>

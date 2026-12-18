@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 18 Gloves Placeholder CR Elite 3-2</title>
+<desc>First Forge gloves; slate-blue cut plates, amethyst facets and stone prongs. Articulated layered construction. Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M 48 43 L 89 33 L 110 55 L 101 104 L 118 132 L 107 152 L 96 137 L 97 198 L 82 220 L 62 205 L 51 165 L 55 105 Z" fill="#535f7a" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 48 43 L 89 33 L 110 55 L 104 81 L 58 87 Z" fill="#6d8199" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 62 113 L 79 94 L 97 115 L 91 165 L 78 179 L 62 163 Z" fill="#af8ac6" stroke="#603d3c" stroke-width="4.5"/>
+<polygon points="79,94 78,179 91,165 97,115" fill="#b3c9d7"/>
+<path d="M 60 181 L 95 181 L 95 199 L 82 220 L 64 204 Z" fill="#6d8199" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 72 192 L 74 208 M 85 192 L 85 211" fill="none" stroke="#603d3c" stroke-width="3"/>
+<g transform="translate(256 0) scale(-1 1)">
+<path d="M 48 43 L 89 33 L 110 55 L 101 104 L 118 132 L 107 152 L 96 137 L 97 198 L 82 220 L 62 205 L 51 165 L 55 105 Z" fill="#535f7a" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 48 43 L 89 33 L 110 55 L 104 81 L 58 87 Z" fill="#6d8199" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 62 113 L 79 94 L 97 115 L 91 165 L 78 179 L 62 163 Z" fill="#af8ac6" stroke="#603d3c" stroke-width="4.5"/>
+<polygon points="79,94 78,179 91,165 97,115" fill="#b3c9d7"/>
+<path d="M 60 181 L 95 181 L 95 199 L 82 220 L 64 204 Z" fill="#6d8199" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 72 192 L 74 208 M 85 192 L 85 211" fill="none" stroke="#603d3c" stroke-width="3"/>
+</g>
+</g>
+</svg>

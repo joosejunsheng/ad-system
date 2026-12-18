@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Stolen Apron</title>
+<desc>A stolen linen apron with thick neck strap, sagging pouch, knotted waist ties and a crooked mended patch.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><path d="M86 75 L93 41 Q128 25 165 41 L171 75 L158 82 L151 52 Q128 43 107 52 L101 82 Z" fill="#825d4d"/><path d="M87 69 L169 69 L164 123 L190 213 Q129 232 66 212 L91 124 Z" fill="#e0c49a"/><path d="M143 73 L167 73 L162 125 L188 213 L160 219 L149 163 Z" fill="#c8b18d" stroke-width="0"/><path d="M88 122 L70 116 L48 127 L73 132 L68 150 L90 138 M166 123 L188 114 L211 127 L188 132 L193 149 L168 138" fill="#ad7958"/><path d="M97 142 L150 146 L148 179 Q123 192 98 177 Z" fill="#a9825e"/><polygon points="79,184 106,180 110,209 82,210" fill="#92966b"/><path d="M78 190 L87 189 M81 202 L90 201 M100 183 L101 192 M103 201 L104 210 M103 151 L104 174 M142 153 L140 176" fill="none" stroke-width="2.5"/><path d="M118 104 L129 107 M139 197 L147 200" fill="none" stroke-width="3"/></g>
+</svg>

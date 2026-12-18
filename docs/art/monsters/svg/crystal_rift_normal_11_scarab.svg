@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Scarab</title>
+<desc>Six-legged scarab with divided mineral wing cases and mandibles.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<polygon points="91,104 65,90 37,102 33,121 48,115 68,111 90,131" fill="#666a88"/>
+<polygon points="165,104 191,90 219,102 223,121 208,115 188,111 166,131" fill="#666a88"/>
+<polygon points="84,134 55,141 33,168 44,181 54,164 75,158 96,157" fill="#666a88"/>
+<polygon points="172,134 201,141 223,168 212,181 202,164 181,158 160,157" fill="#666a88"/>
+<polygon points="96,165 75,181 70,213 88,221 88,199 111,182" fill="#666a88"/>
+<polygon points="160,165 181,181 186,213 168,221 168,199 145,182" fill="#666a88"/>
+<polygon points="79,111 94,86 127,79 160,87 180,115 177,166 154,191 128,204 97,190 77,162" fill="#788fa7"/>
+<polygon points="127,85 100,94 82,120 84,158 106,181 127,196" fill="#83a7a3"/>
+<polygon points="130,85 156,94 174,120 171,160 149,182 130,196" fill="#9789aa"/>
+<polygon points="100,94 105,141 127,166 127,85" fill="#c0d0bd" stroke="none"/>
+<polygon points="107,90 102,68 114,54 141,54 156,70 148,92 129,105" fill="#666a88"/>
+<polygon points="113,59 101,39 110,28 123,47 132,46 146,29 157,40 141,61" fill="#83a7a3"/>
+<polygon points="107,73 119,76 116,83" fill="#d1b77d" stroke="none"/>
+<polygon points="149,73 137,76 140,83" fill="#d1b77d" stroke="none"/>
+</g>
+</svg>

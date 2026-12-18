@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Forgeheart Marshal</title>
+<desc>Original creature illustration. Transparent flat-facet construct anatomy; elite silhouette.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<polygon points="92,165 73,218 103,222 126,173" fill="#44434e"/>
+<polygon points="141,174 156,221 186,217 165,159" fill="#44434e"/>
+<polygon points="117,173 113,224 143,224 139,172" fill="#62616a"/>
+<polygon points="73,91 66,43 84,43 94,88" fill="#996657"/>
+<polygon points="61,40 86,39 89,52 63,54" fill="#8a8586"/>
+<polygon points="164,88 173,43 191,44 184,95" fill="#996657"/>
+<polygon points="171,39 196,41 193,54 169,52" fill="#8a8586"/>
+<polygon points="77,86 109,69 149,70 180,89 176,148 151,180 105,180 79,146" fill="#62616a"/>
+<polygon points="85,91 113,81 110,110 87,124" fill="#8a8586"/>
+<polygon points="148,81 172,96 166,127 146,111" fill="#44434e"/>
+<polygon points="111,108 145,108 160,137 143,165 112,165 96,137" fill="#996657"/>
+<polygon points="118,116 139,116 148,138 136,155 119,152 109,135" fill="#c78354"/>
+<polygon points="122,122 134,122 139,138 127,145 118,134" fill="#dbb477"/>
+<polygon points="109,41 145,41 153,57 144,84 111,84 102,59" fill="#62616a"/>
+<polygon points="112,58 143,58 140,68 115,68" fill="#dbb477"/>
+<polygon points="58,94 82,104 75,142 55,152 38,133 40,109" fill="#8a8586"/>
+<polygon points="43,142 63,147 64,187 39,189 30,169" fill="#62616a"/>
+<polygon points="180,101 204,94 218,109 218,135 198,152 180,141" fill="#8a8586"/>
+<polygon points="193,147 217,141 227,169 216,191 192,185" fill="#44434e"/>
+<path d="M119 185 L136 185 M117 199 L139 199" fill="none"/>
+</g>
+</svg>

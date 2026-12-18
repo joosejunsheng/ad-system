@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Voidiron Dagger</title>
+<desc>First Forge equipment illustration; dagger. Hand-authored flat facets, warm contours, transparent ground.</desc>
+<g stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(37 128 128)"><path d="M119 169 L137 169 L137 214 L128 221 L119 214 Z" fill="#343039" stroke="#603d3c" stroke-width="4.5" /><path d="M121 181 L135 186 M121 194 L135 199 M121 207 L135 212" fill="none" stroke="#8d8291" stroke-width="3"/><path d="M111 158 L99 133 L106 100 L127 48 L148 89 L145 120 L154 128 L137 157 Z" fill="#514654" stroke="#603d3c" stroke-width="4.5" /><polygon points="127,48 126,145 137,157 154,128 145,120 148,89" fill="#8d8291" stroke="none" stroke-width="4.5"/><polygon points="127,48 111,115 113,143 99,133 106,100" fill="#343039" stroke="none" stroke-width="4.5"/><path d="M106 155 L143 155 L158 169 L153 185 L139 189 L140 179 L148 175 L138 169 L105 170 L92 163 L87 151 Z" fill="#343039" stroke="#603d3c" stroke-width="4.5" /><polygon points="119,156 136,156 136,174 119,174" fill="#8d8291" stroke="#603d3c" stroke-width="4.5"/><polygon points="117,212 139,212 144,223 128,231 112,222" fill="#514654" stroke="#603d3c" stroke-width="4.5"/><path d="M119 105 L115 125" fill="none" stroke="#b2a4ac" stroke-width="3"/></g>
+</g>
+</svg>

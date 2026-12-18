@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Astralite Sword</title>
+<desc>First Forge equipment illustration; sword. Hand-authored flat facets, warm contours, transparent ground.</desc>
+<g stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(37 128 128)"><path d="M119 171 L137 171 L137 214 L128 221 L119 214 Z" fill="#414b63" stroke="#603d3c" stroke-width="4.5" /><path d="M121 183 L135 188 M121 196 L135 201 M121 209 L135 214" fill="none" stroke="#8d8291" stroke-width="3"/><polygon points="128,26 147,61 143,143 134,164 122,164 113,143 109,61" fill="#7594aa" stroke="#603d3c" stroke-width="4.5"/><polygon points="128,26 128,154 113,143 109,61" fill="#c4d7df" stroke="none" stroke-width="4.5"/><polygon points="128,26 136,65 134,145 128,154" fill="#435c76" stroke="none" stroke-width="4.5"/><polygon points="109,61 128,78 147,61 128,91" fill="#7594aa" stroke="none" stroke-width="4.5"/><path d="M119 159 L96 151 L79 158 L80 169 L98 165 L118 176 L138 176 L158 165 L176 169 L177 158 L160 151 L137 159 Z" fill="#d3bb86" stroke="#603d3c" stroke-width="4.5" /><g transform="translate(128 163) scale(0.75)"><polygon points="0,-19 6,-6 19,0 6,6 0,19 -6,6 -19,0 -6,-6" fill="#d3bb86" stroke="#603d3c" stroke-width="4.5"/><polygon points="0,-12 0,12 -5,0" fill="#c4d7df" stroke="none" stroke-width="4.5"/></g><polygon points="118,214 138,214 143,224 128,233 113,224" fill="#7594aa" stroke="#603d3c" stroke-width="4.5"/><path d="M121 102 L121 127" fill="none" stroke="#e1e7e4" stroke-width="3"/></g>
+</g>
+</svg>

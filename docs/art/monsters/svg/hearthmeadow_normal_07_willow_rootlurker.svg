@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Willow Rootlurker</title>
+<desc>Original creature study. Flat muted material facets on a transparent canvas.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M88 160 Q61 169 45 198 L63 193 L73 201 L86 180 L104 175Z M150 168 Q178 174 189 199 L201 194 L217 201 L198 176 L177 163Z" fill="#8e795d"/>
+<path d="M92 121 Q72 128 61 149 L42 153 L52 165 L78 157 L101 143Z M158 120 L183 133 L194 151 L214 157 L206 166 L182 159 L159 142Z" fill="#8e795d"/>
+<path d="M94 83 L106 63 L111 87 L137 78 L153 53 L154 90 L176 103 L164 154 L145 180 L106 174 L85 151Z" fill="#a5916d"/>
+<polygon points="141,94 159,109 148,152 133,165 124,115" fill="#7c7658" stroke="none"/>
+<path d="M89 97 Q60 87 49 118 Q75 118 89 104Z M111 84 Q94 57 74 61 Q74 88 111 95Z M145 90 Q169 62 192 77 Q183 99 150 105Z" fill="#8b9a70"/>
+<path d="M105 113 L118 119 L107 124Z M146 111 L132 119 L145 123Z" fill="#e2caa5"/>
+<path d="M111 145 L125 151 L142 140 M105 93 L100 105 M154 131 L149 143" fill="none"/>
+</g></svg>

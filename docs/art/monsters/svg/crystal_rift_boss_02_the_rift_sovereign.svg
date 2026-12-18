@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>The Rift Sovereign</title>
+<desc>Single-eyed aberration framed by four bent mineral tentacles and a toothed ventral maw.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<polygon points="118,105 87,86 64,60 48,24 28,42 32,86 67,123 99,143" fill="#666a88"/>
+<polygon points="138,105 169,86 192,60 208,24 228,42 224,86 189,123 157,143" fill="#666a88"/>
+<polygon points="48,24 49,73 83,109 67,123 32,86 28,42" fill="#9789aa" stroke="none"/>
+<polygon points="208,24 207,73 173,109 189,123 224,86 228,42" fill="#9789aa" stroke="none"/>
+<polygon points="102,143 67,137 35,152 24,185 40,201 55,175 83,172 116,163" fill="#83a7a3"/>
+<polygon points="154,143 189,137 221,152 232,185 216,201 201,175 173,172 140,163" fill="#83a7a3"/>
+<polygon points="113,163 84,185 75,216 95,232 103,206 128,184" fill="#666a88"/>
+<polygon points="143,163 172,185 181,216 161,232 153,206 128,184" fill="#666a88"/>
+<polygon points="128,27 158,62 179,112 168,160 128,192 89,158 76,111 99,62" fill="#9789aa"/>
+<polygon points="128,27 128,92 92,134 76,111 99,62" fill="#c0d0bd" stroke="none"/>
+<polygon points="128,68 158,91 163,129 142,158 114,158 91,127 98,92" fill="#666a88"/>
+<polygon points="97,106 112,90 143,90 160,108 145,128 111,128" fill="#e3cda0"/>
+<polygon points="128,93 137,108 128,126 119,108" fill="#603d3c" stroke="none"/>
+<polygon points="110,140 128,151 145,138 137,168 128,178 119,166" fill="#603d3c" stroke="none"/>
+<polygon points="112,141 120,145 121,158 128,151 135,157 138,143 144,139 137,168 128,178 119,166" fill="#b17c63" stroke="none"/>
+<polygon points="112,141 122,147 119,158" fill="#e3cda0" stroke="none"/>
+<polygon points="136,146 144,139 139,157" fill="#e3cda0" stroke="none"/>
+<polygon points="56,89 71,106.55 66.2,132.2 56,143 45.8,132.2 41,106.55" fill="#83a7a3"/>
+<polygon points="56,89 56,143 45.8,132.2 41,106.55" fill="#c0d0bd" stroke="none"/>
+<polyline points="56,89 56,143" fill="none"/>
+<polygon points="200,89 215,106.55 210.2,132.2 200,143 189.8,132.2 185,106.55" fill="#83a7a3"/>
+<polygon points="200,89 200,143 189.8,132.2 185,106.55" fill="#c0d0bd" stroke="none"/>
+<polyline points="200,89 200,143" fill="none"/>
+<polygon points="116,190 128,181 140,191 128,230" fill="#83a7a3"/>
+</g>
+</svg>

@@ -1,0 +1,76 @@
+{
+  "items": [
+    {
+      "id": "hearthmeadow_normal_01_mossrat",
+      "name": "Mossrat",
+      "rank": "normal",
+      "family": "beast",
+      "zone_id": "hearthmeadow",
+      "svg": "svg/hearthmeadow_normal_01_mossrat.svg",
+      "art_status": "drawn",
+      "review_status": "awaiting_user_review",
+      "integration_status": "not_wired",
+      "png_sizes": []
+    },
+    {
+      "id": "hearthmeadow_normal_02_thistle_sprite",
+      "name": "Thistle Sprite",
+      "rank": "normal",
+      "family": "elemental",
+      "zone_id": "hearthmeadow",
+      "svg": "svg/hearthmeadow_normal_02_thistle_sprite.svg",
+      "art_status": "drawn",
+      "review_status": "awaiting_user_review",
+      "integration_status": "not_wired",
+      "png_sizes": []
+    },
+    {
+      "id": "hearthmeadow_normal_03_pantry_imp",
+      "name": "Pantry Imp",
+      "rank": "normal",
+      "family": "demon",
+      "zone_id": "hearthmeadow",
+      "svg": "svg/hearthmeadow_normal_03_pantry_imp.svg",
+      "art_status": "drawn",
+      "review_status": "awaiting_user_review",
+      "integration_status": "not_wired",
+      "png_sizes": []
+    },
+    {
+      "id": "hearthmeadow_normal_04_thornback_boar",
+      "name": "Thornback Boar",
+      "rank": "normal",
+      "family": "beast",
+      "zone_id": "hearthmeadow",
+      "svg": "svg/hearthmeadow_normal_04_thornback_boar.svg",
+      "art_status": "drawn",
+      "review_status": "awaiting_user_review",
+      "integration_status": "not_wired",
+      "png_sizes": []
+    },
+    {
+      "id": "hearthmeadow_boss_01_mossback_the_pantry_thief",
+      "name": "Mossback the Pantry Thief",
+      "rank": "boss",
+      "family": "beast",
+      "zone_id": "hearthmeadow",
+      "svg": "svg/hearthmeadow_boss_01_mossback_the_pantry_thief.svg",
+      "art_status": "drawn",
+      "review_status": "awaiting_user_review",
+      "integration_status": "not_wired",
+      "png_sizes": []
+    },
+    {
+      "id": "hearthmeadow_boss_02_bramblehorn",
+      "name": "Bramblehorn",
+      "rank": "boss",
+      "family": "plant",
+      "zone_id": "hearthmeadow",
+      "svg": "svg/hearthmeadow_boss_02_bramblehorn.svg",
+      "art_status": "drawn",
+      "review_status": "awaiting_user_review",
+      "integration_status": "not_wired",
+      "png_sizes": []
+    }
+  ]
+}

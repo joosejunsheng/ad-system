@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc"><title id="title">Willow Bow</title><desc id="desc">Original storybook medieval equipment illustration; transparent background. Catalogue ID gear_bow_01.</desc><g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(27 128 128)">
+<path d="M92 28 L92 228" fill="none" stroke="#603d3c" stroke-width="5"/>
+<path d="M92 28 L92 228" fill="none" stroke="#f4d8aa" stroke-width="2.5"/>
+<path d="M91 26 Q158 51 169 110 Q173 128 167 148 Q150 207 91 230 L96 213 Q144 184 150 139 L150 117 Q142 70 96 43Z" fill="#a97652"/>
+<path d="M100 39 Q151 66 159 114 M158 143 Q145 193 100 218" fill="none" stroke="#e1b580" stroke-width="5"/>
+<path d="M150 113 L169 112 L169 144 L150 143Z" fill="#8c5350"/>
+<path d="M153 118 L166 124 M153 129 L166 135" fill="none" stroke="#bf8872" stroke-width="3"/>
+<path d="M88 27 L99 31 L98 44 L90 40Z M90 216 L99 212 L100 224 L90 230Z" fill="#cf9069"/>
+<path d="M120 128 L193 128" fill="none" stroke="#603d3c" stroke-width="5"/>
+<path d="M120 128 L193 128" fill="none" stroke="#dfb984" stroke-width="2.5"/>
+<path d="M191 119 L208 128 L191 137 L194 128Z" fill="#cf9069" stroke-width="3"/>
+<path d="M118 128 L108 118 L124 120 L133 128 L124 136 L108 138Z" fill="#8c5350" stroke-width="3"/>
+</g></g></svg>

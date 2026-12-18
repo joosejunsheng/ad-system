@@ -1,0 +1,51 @@
+[
+  {
+    "overflow": false,
+    "width": 390,
+    "bad": [],
+    "shortButtons": [],
+    "route": "Sanctuary"
+  },
+  {
+    "overflow": false,
+    "width": 390,
+    "bad": [],
+    "shortButtons": [],
+    "route": "Attributes"
+  },
+  {
+    "overflow": false,
+    "width": 390,
+    "bad": [],
+    "shortButtons": [],
+    "route": "Inventory"
+  },
+  {
+    "overflow": false,
+    "width": 390,
+    "bad": [],
+    "shortButtons": [],
+    "route": "Combat"
+  },
+  {
+    "overflow": false,
+    "width": 390,
+    "bad": [],
+    "shortButtons": [],
+    "route": "Skills"
+  },
+  {
+    "overflow": false,
+    "width": 390,
+    "bad": [],
+    "shortButtons": [],
+    "route": "Workshop"
+  },
+  {
+    "overflow": false,
+    "width": 390,
+    "bad": [],
+    "shortButtons": [],
+    "route": "Shop"
+  }
+]

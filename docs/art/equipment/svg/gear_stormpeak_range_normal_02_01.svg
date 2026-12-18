@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 9 Shield Placeholder SR Normal 2-1</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M128 33 192 73 183 166 128 221 73 166 64 73Z" fill="#8fabb7" />
+<path d="M128 33V221L73 166 64 73Z" fill="#d0dad7" />
+<path d="M128 59 166 83 160 156 128 190 96 156 90 83Z" fill="#577080" />
+<path d="M105 133 128 93 151 133 138 130 128 112 118 135Z" fill="#b4b5a9" />
+<path d="M78 83 85 120M177 83 170 120" fill="none" stroke-width="3"/>
+</g>
+</svg>

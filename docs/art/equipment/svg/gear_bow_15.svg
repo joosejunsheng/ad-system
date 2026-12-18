@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Voidroot Bow</title>
+<desc>First Forge equipment illustration; bow. Hand-authored flat facets, warm contours, transparent ground.</desc>
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M160 30 L185 128 L160 226" fill="none" stroke="#b2a4ac" stroke-width="3"/><path d="M160 30 C135 34 121 49 109 70 L100 67 L103 87 C91 106 94 117 103 128 C94 142 91 156 104 176 L100 189 L113 187 C123 210 140 222 160 226 L150 208 C127 192 118 176 117 159 L127 140 L121 122 L116 113 C113 86 133 63 151 50 L165 46 Z" fill="#766b80" stroke="#603d3c" stroke-width="4.5" /><path d="M152 41 C124 60 107 89 107 111 L116 128 L107 151 C104 176 132 206 152 216" fill="none" stroke="none" stroke-width="4.5" /><path d="M149 48 C122 69 113 86 111 108 M112 153 C112 181 136 203 150 211" fill="none" stroke="#a99baa" stroke-width="4"/><polygon points="104,113 122,113 128,128 120,146 102,142 108,127" fill="#343039" stroke="#603d3c" stroke-width="4.5"/><path d="M107 122 L123 126 M107 134 L121 138" fill="none" stroke="#8d8291" stroke-width="3"/><polygon points="111,67 122,65 116,80 104,86" fill="#514654" stroke="#603d3c" stroke-width="4.5"/><polygon points="107,174 117,169 123,185 114,190" fill="#514654" stroke="#603d3c" stroke-width="4.5"/>
+</g>
+</svg>

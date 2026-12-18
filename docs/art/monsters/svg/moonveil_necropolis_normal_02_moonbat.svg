@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Moonbat</title>
+<desc>Original creature illustration. Transparent flat-facet beast anatomy; normal silhouette.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<polygon points="103,106 77,76 42,58 25,78 34,126 62,117 76,149 96,141 111,165" fill="#7b788a"/>
+<polygon points="153,106 179,76 214,58 231,78 222,126 194,117 180,149 160,141 145,165" fill="#777589"/>
+<polygon points="44,72 71,88 91,117 77,132 63,108 39,116" fill="#986f7d"/>
+<polygon points="212,72 185,88 165,117 179,132 193,108 217,116" fill="#986f7d"/>
+<path d="M29 79 L44 67 L73 87 L104 125 M227 79 L212 67 L183 87 L152 125" fill="none" stroke="#d5c7a1"/>
+<polygon points="101,166 94,191 103,194 115,175" fill="#d5c7a1"/>
+<polygon points="141,175 153,194 162,191 155,166" fill="#d5c7a1"/>
+<path d="M103 117 Q101 95 126 91 Q153 92 156 119 L152 160 130 185 106 166Z" fill="#44434e"/>
+<polygon points="102,105 90,68 112,79 126,106 143,80 164,68 154,107 152,139 128,157 105,137" fill="#b6b6b0"/>
+<polygon points="100,81 109,87 112,100" fill="#986f7d"/>
+<polygon points="155,81 146,87 143,100" fill="#986f7d"/>
+<polygon points="108,118 121,120 119,129 109,128" fill="#44434e"/>
+<polygon points="147,118 134,120 136,129 146,128" fill="#44434e"/>
+<polygon points="119,136 123,147 127,137" fill="#d5c7a1"/>
+<polygon points="130,137 134,147 138,136" fill="#d5c7a1"/>
+<polygon points="117,161 128,170 139,160 130,179" fill="#7b788a"/>
+</g>
+</svg>

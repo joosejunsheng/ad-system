@@ -1,0 +1,322 @@
+[
+  {
+    "id": "gear_tideglass_coast_boss_01_01",
+    "size": 40,
+    "opaque": 320,
+    "edge": 0,
+    "svg_sha256": "cd0ad66614a9cc31f5b32cee0c24ab78636255c5dfef28a69e1fe6f98acf39dd",
+    "png_sha256": "414dc230c6736ca758844bc66e8e85fe7bf4eb2d4e9b7b7a1258841fce58746d"
+  },
+  {
+    "id": "gear_tideglass_coast_boss_01_01",
+    "size": 64,
+    "opaque": 738,
+    "edge": 0,
+    "svg_sha256": "cd0ad66614a9cc31f5b32cee0c24ab78636255c5dfef28a69e1fe6f98acf39dd",
+    "png_sha256": "ec24c269513e12271af785fc4431345fb70d409bb65ae732d31bf44962c57633"
+  },
+  {
+    "id": "gear_tideglass_coast_boss_01_01",
+    "size": 128,
+    "opaque": 2770,
+    "edge": 0,
+    "svg_sha256": "cd0ad66614a9cc31f5b32cee0c24ab78636255c5dfef28a69e1fe6f98acf39dd",
+    "png_sha256": "3e0a67bfcc69f8d37310d18dd94aa2570e60c6e3c33b6619085c44db43844ef4"
+  },
+  {
+    "id": "gear_tideglass_coast_boss_01_01",
+    "size": 256,
+    "opaque": 10732,
+    "edge": 0,
+    "svg_sha256": "cd0ad66614a9cc31f5b32cee0c24ab78636255c5dfef28a69e1fe6f98acf39dd",
+    "png_sha256": "b22144958f876b7a033cfe8333f0ab56f27f24420d2ff323ceaba01b91119cda"
+  },
+  {
+    "id": "gear_tideglass_coast_boss_01_02",
+    "size": 40,
+    "opaque": 662,
+    "edge": 0,
+    "svg_sha256": "19f3fc8bd2baddc0cc499f376c4ae6b6b77974dc96b2ce40721b70973af44de7",
+    "png_sha256": "a04e731b3fe74ddce3f702945e4bb06df5aa0d06a8619a4ce85d6dbd6ebf454a"
+  },
+  {
+    "id": "gear_tideglass_coast_boss_01_02",
+    "size": 64,
+    "opaque": 1608,
+    "edge": 0,
+    "svg_sha256": "19f3fc8bd2baddc0cc499f376c4ae6b6b77974dc96b2ce40721b70973af44de7",
+    "png_sha256": "b16abc41f92f0909e64ec6cd118cf6e468b12b4840eacc3923801f21b70cb7ae"
+  },
+  {
+    "id": "gear_tideglass_coast_boss_01_02",
+    "size": 128,
+    "opaque": 6198,
+    "edge": 0,
+    "svg_sha256": "19f3fc8bd2baddc0cc499f376c4ae6b6b77974dc96b2ce40721b70973af44de7",
+    "png_sha256": "e043ebb6727cd723de8c91c9abe785f4953869146c692584e590b500ba2de6a2"
+  },
+  {
+    "id": "gear_tideglass_coast_boss_01_02",
+    "size": 256,
+    "opaque": 24560,
+    "edge": 0,
+    "svg_sha256": "19f3fc8bd2baddc0cc499f376c4ae6b6b77974dc96b2ce40721b70973af44de7",
+    "png_sha256": "12f661da85f0630fbe2097549251b722a4569e6657005c01494ac25b359b5a12"
+  },
+  {
+    "id": "gear_tideglass_coast_boss_01_03",
+    "size": 40,
+    "opaque": 329,
+    "edge": 0,
+    "svg_sha256": "99895d7faf85da154a98b1037e881c974749ac05a59684d4469e40f37e8bfa72",
+    "png_sha256": "81619b37949dce0499d4fe778503e9e2f82b2b6a803d83967f9762a5c1c5911f"
+  },
+  {
+    "id": "gear_tideglass_coast_boss_01_03",
+    "size": 64,
+    "opaque": 729,
+    "edge": 0,
+    "svg_sha256": "99895d7faf85da154a98b1037e881c974749ac05a59684d4469e40f37e8bfa72",
+    "png_sha256": "48227ee44f4f8f2b1c02a4814bbd6adf0cec315a9a6157c9f9acb70017788844"
+  },
+  {
+    "id": "gear_tideglass_coast_boss_01_03",
+    "size": 128,
+    "opaque": 2646,
+    "edge": 0,
+    "svg_sha256": "99895d7faf85da154a98b1037e881c974749ac05a59684d4469e40f37e8bfa72",
+    "png_sha256": "dea7798682553617d5437a078e6a016844907e7e391decd560a4b46412e318c8"
+  },
+  {
+    "id": "gear_tideglass_coast_boss_01_03",
+    "size": 256,
+    "opaque": 10207,
+    "edge": 0,
+    "svg_sha256": "99895d7faf85da154a98b1037e881c974749ac05a59684d4469e40f37e8bfa72",
+    "png_sha256": "5ccd2739faa9abce142fba1d8eeecd75553bd99f91b88288c51378d29f1df40b"
+  },
+  {
+    "id": "gear_tideglass_coast_boss_01_04",
+    "size": 40,
+    "opaque": 362,
+    "edge": 0,
+    "svg_sha256": "a7dc838323f2b65d756336edaef0340271ac63289e1c5f0d708aaab6bdac3851",
+    "png_sha256": "2f47997b8963fca8d1d53919b49192c4c9ffcb0cdf4e4e64165dc248fdde9bb1"
+  },
+  {
+    "id": "gear_tideglass_coast_boss_01_04",
+    "size": 64,
+    "opaque": 814,
+    "edge": 0,
+    "svg_sha256": "a7dc838323f2b65d756336edaef0340271ac63289e1c5f0d708aaab6bdac3851",
+    "png_sha256": "cb9d6286f33fa57b3c097183691cd2e168ebbe55436e15776a1b411ae0cd5092"
+  },
+  {
+    "id": "gear_tideglass_coast_boss_01_04",
+    "size": 128,
+    "opaque": 2875,
+    "edge": 0,
+    "svg_sha256": "a7dc838323f2b65d756336edaef0340271ac63289e1c5f0d708aaab6bdac3851",
+    "png_sha256": "326fc17c32c8f3cffaf0c9a3f7b2b25ba221585d806d1055166c225daa109aae"
+  },
+  {
+    "id": "gear_tideglass_coast_boss_01_04",
+    "size": 256,
+    "opaque": 10683,
+    "edge": 0,
+    "svg_sha256": "a7dc838323f2b65d756336edaef0340271ac63289e1c5f0d708aaab6bdac3851",
+    "png_sha256": "ac8aa1c62155d796b2fa5dd5e86cf742f250bfce3644ecdf61e440e1ed29e591"
+  },
+  {
+    "id": "gear_tideglass_coast_boss_02_01",
+    "size": 40,
+    "opaque": 353,
+    "edge": 0,
+    "svg_sha256": "21e7d983668df5e5d6d99dc716ee8d6d783e3a33d8a55e5f5581e5eceb932c89",
+    "png_sha256": "55bcc7328be87928a72e592769132f34494dc7b52a28cb73858a318a1c182f0f"
+  },
+  {
+    "id": "gear_tideglass_coast_boss_02_01",
+    "size": 64,
+    "opaque": 798,
+    "edge": 0,
+    "svg_sha256": "21e7d983668df5e5d6d99dc716ee8d6d783e3a33d8a55e5f5581e5eceb932c89",
+    "png_sha256": "8e381a0f7d6ea64ad0212c52d683c524836aa5149de546d2f539c73513cce918"
+  },
+  {
+    "id": "gear_tideglass_coast_boss_02_01",
+    "size": 128,
+    "opaque": 2957,
+    "edge": 0,
+    "svg_sha256": "21e7d983668df5e5d6d99dc716ee8d6d783e3a33d8a55e5f5581e5eceb932c89",
+    "png_sha256": "69231f3597ddd9684a9723a237d8161635e0a017da735952708af0124c3f6886"
+  },
+  {
+    "id": "gear_tideglass_coast_boss_02_01",
+    "size": 256,
+    "opaque": 11485,
+    "edge": 0,
+    "svg_sha256": "21e7d983668df5e5d6d99dc716ee8d6d783e3a33d8a55e5f5581e5eceb932c89",
+    "png_sha256": "2fb0c37b4bbe15bcf9206cac7d1d2a749e6fba2d4b769b2c9158177fdf23896a"
+  },
+  {
+    "id": "gear_tideglass_coast_boss_02_02",
+    "size": 40,
+    "opaque": 531,
+    "edge": 0,
+    "svg_sha256": "1402519a1821d3f385ebd454a8b63614f7391b4d8c330f263954c5fc1dfaa894",
+    "png_sha256": "4dbb5258f5d742a4f09b0f1b3d10e5a31733ab8968f8a6eda79244f72f76db59"
+  },
+  {
+    "id": "gear_tideglass_coast_boss_02_02",
+    "size": 64,
+    "opaque": 1265,
+    "edge": 0,
+    "svg_sha256": "1402519a1821d3f385ebd454a8b63614f7391b4d8c330f263954c5fc1dfaa894",
+    "png_sha256": "239c1248c5d1de7b2bddd65cc275fbfe6be12fa091e3de6ed531e813eea61174"
+  },
+  {
+    "id": "gear_tideglass_coast_boss_02_02",
+    "size": 128,
+    "opaque": 4869,
+    "edge": 0,
+    "svg_sha256": "1402519a1821d3f385ebd454a8b63614f7391b4d8c330f263954c5fc1dfaa894",
+    "png_sha256": "0dab7ce81a36f221e6be5ebee8654b19392050bd88b7b35c579543492140c4d2"
+  },
+  {
+    "id": "gear_tideglass_coast_boss_02_02",
+    "size": 256,
+    "opaque": 19141,
+    "edge": 0,
+    "svg_sha256": "1402519a1821d3f385ebd454a8b63614f7391b4d8c330f263954c5fc1dfaa894",
+    "png_sha256": "742860689e5f347bcd64cde0978368f0490204d7de8dff5455b22266bdd6aea3"
+  },
+  {
+    "id": "gear_tideglass_coast_boss_02_03",
+    "size": 40,
+    "opaque": 382,
+    "edge": 0,
+    "svg_sha256": "810b077b99002d1ee5652467bf8e31bb43b9457e38483bc70fca50c5905fecc1",
+    "png_sha256": "095eb6e2121893bf4907c92f9b1cf0b9d6685f6bb808b2ea9efb121f4df9fe97"
+  },
+  {
+    "id": "gear_tideglass_coast_boss_02_03",
+    "size": 64,
+    "opaque": 872,
+    "edge": 0,
+    "svg_sha256": "810b077b99002d1ee5652467bf8e31bb43b9457e38483bc70fca50c5905fecc1",
+    "png_sha256": "32568eb136460955f3122a4e1d38b4b84438c206b87c8dd150b17f381799ab49"
+  },
+  {
+    "id": "gear_tideglass_coast_boss_02_03",
+    "size": 128,
+    "opaque": 3305,
+    "edge": 0,
+    "svg_sha256": "810b077b99002d1ee5652467bf8e31bb43b9457e38483bc70fca50c5905fecc1",
+    "png_sha256": "bef3ebb9a1c4709b74063b3bd2c54f370aebc8c0feaa07da11bdc53f2563d138"
+  },
+  {
+    "id": "gear_tideglass_coast_boss_02_03",
+    "size": 256,
+    "opaque": 12950,
+    "edge": 0,
+    "svg_sha256": "810b077b99002d1ee5652467bf8e31bb43b9457e38483bc70fca50c5905fecc1",
+    "png_sha256": "c91fb3bf909eb9ef854ffc072afd9cbfc5e841ca27e6a6c1d8bc0832ea16d739"
+  },
+  {
+    "id": "gear_thornwatch_marsh_normal_01_01",
+    "size": 40,
+    "opaque": 540,
+    "edge": 0,
+    "svg_sha256": "c4786a86cbc59d99f47a6e3f421919ee785dd3d7f83a011e8171fb6d1e2c45fd",
+    "png_sha256": "4e23b06f1015c13221d082769c68d99a489a1412cf3f33706a3cc9f5147ebdce"
+  },
+  {
+    "id": "gear_thornwatch_marsh_normal_01_01",
+    "size": 64,
+    "opaque": 1307,
+    "edge": 0,
+    "svg_sha256": "c4786a86cbc59d99f47a6e3f421919ee785dd3d7f83a011e8171fb6d1e2c45fd",
+    "png_sha256": "7a603c56a94632954cd8825aca5af86b188fb62a7f55f80879c6a2625e263021"
+  },
+  {
+    "id": "gear_thornwatch_marsh_normal_01_01",
+    "size": 128,
+    "opaque": 5123,
+    "edge": 0,
+    "svg_sha256": "c4786a86cbc59d99f47a6e3f421919ee785dd3d7f83a011e8171fb6d1e2c45fd",
+    "png_sha256": "20be8048566316d54340725c1596c5a7d167b640723c8359493e587cd93ff22e"
+  },
+  {
+    "id": "gear_thornwatch_marsh_normal_01_01",
+    "size": 256,
+    "opaque": 20291,
+    "edge": 0,
+    "svg_sha256": "c4786a86cbc59d99f47a6e3f421919ee785dd3d7f83a011e8171fb6d1e2c45fd",
+    "png_sha256": "d41cd026cad330468c8c615240d609e992ff2445f14dec4ac97545a7ef84d321"
+  },
+  {
+    "id": "gear_thornwatch_marsh_normal_02_01",
+    "size": 40,
+    "opaque": 560,
+    "edge": 0,
+    "svg_sha256": "914f03112c8c7d423e392ddf97b9fc35217aca462cb7dc03f35f2232ab08039f",
+    "png_sha256": "e2b6a96822f3d180054233333ed8406528e5c9de1a197240a89ceefab9c2f69f"
+  },
+  {
+    "id": "gear_thornwatch_marsh_normal_02_01",
+    "size": 64,
+    "opaque": 1353,
+    "edge": 0,
+    "svg_sha256": "914f03112c8c7d423e392ddf97b9fc35217aca462cb7dc03f35f2232ab08039f",
+    "png_sha256": "925a8eabc8dd48196df154a6047dab04470992bb67544f01d3ac15417dfc988f"
+  },
+  {
+    "id": "gear_thornwatch_marsh_normal_02_01",
+    "size": 128,
+    "opaque": 5345,
+    "edge": 0,
+    "svg_sha256": "914f03112c8c7d423e392ddf97b9fc35217aca462cb7dc03f35f2232ab08039f",
+    "png_sha256": "83348ca811c638d9eebdccd01ba10527a435791e4edace02e3941f566529ff78"
+  },
+  {
+    "id": "gear_thornwatch_marsh_normal_02_01",
+    "size": 256,
+    "opaque": 21267,
+    "edge": 0,
+    "svg_sha256": "914f03112c8c7d423e392ddf97b9fc35217aca462cb7dc03f35f2232ab08039f",
+    "png_sha256": "7273dd38fa105d3e02409d67896beed5e62c578829557a329da568e0eb51d43b"
+  },
+  {
+    "id": "gear_thornwatch_marsh_normal_03_01",
+    "size": 40,
+    "opaque": 559,
+    "edge": 0,
+    "svg_sha256": "7e3dea21f941510eaaa3518075e28435e8846d925caa8f0135eea3608a82ff11",
+    "png_sha256": "28cd8dc9127eaf626682865fb845e237225e2ac0282c5c20eca9216ee8965a00"
+  },
+  {
+    "id": "gear_thornwatch_marsh_normal_03_01",
+    "size": 64,
+    "opaque": 1302,
+    "edge": 0,
+    "svg_sha256": "7e3dea21f941510eaaa3518075e28435e8846d925caa8f0135eea3608a82ff11",
+    "png_sha256": "b8507477142f7e4680fac1df7f09ee5ddf52ef833fd58ab0f2a4c4fe7eda0bf3"
+  },
+  {
+    "id": "gear_thornwatch_marsh_normal_03_01",
+    "size": 128,
+    "opaque": 5088,
+    "edge": 0,
+    "svg_sha256": "7e3dea21f941510eaaa3518075e28435e8846d925caa8f0135eea3608a82ff11",
+    "png_sha256": "9fb620f68ec1586a4a55eb0699e41d30af1edeb7bda114297ff732fd644bb4f9"
+  },
+  {
+    "id": "gear_thornwatch_marsh_normal_03_01",
+    "size": 256,
+    "opaque": 19932,
+    "edge": 0,
+    "svg_sha256": "7e3dea21f941510eaaa3518075e28435e8846d925caa8f0135eea3608a82ff11",
+    "png_sha256": "4c19dd5be94bcb173a77e9f8e147f4fbafae77c1135a9b30a39edf66fc55032f"
+  }
+]

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Spark</title>
+<desc>Original creature illustration. Transparent flat-facet elemental anatomy; normal silhouette.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<polygon points="124,44 141,84 170,67 164,100 206,101 181,127 207,158 168,159 173,201 143,180 123,219 112,179 78,195 83,162 46,151 76,130 51,96 92,103 95,67 115,91" fill="#996657"/>
+<polygon points="117,85 138,106 158,98 153,120 179,134 154,150 151,177 128,164 106,177 107,151 82,135 105,121" fill="#c78354"/>
+<polygon points="124,106 145,125 145,146 127,156 111,144 111,124" fill="#dbb477"/>
+<polygon points="106,125 120,130 118,138 108,136" fill="#34323c"/>
+<polygon points="149,124 135,129 137,138 147,135" fill="#34323c"/>
+<path d="M121 148 L131 148" fill="none"/>
+<polygon points="58,65 73,60 79,77 65,84" fill="#44434e"/>
+<polygon points="189,186 203,177 215,190 202,205" fill="#44434e"/>
+</g>
+</svg>

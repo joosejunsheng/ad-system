@@ -1,0 +1,242 @@
+[
+  {
+    "id": "gear_sword_01",
+    "size": 40,
+    "opaque": 285,
+    "edge": 0
+  },
+  {
+    "id": "gear_sword_01",
+    "size": 64,
+    "opaque": 653,
+    "edge": 0
+  },
+  {
+    "id": "gear_sword_01",
+    "size": 128,
+    "opaque": 2442,
+    "edge": 0
+  },
+  {
+    "id": "gear_sword_01",
+    "size": 256,
+    "opaque": 9497,
+    "edge": 0
+  },
+  {
+    "id": "gear_axe_01",
+    "size": 40,
+    "opaque": 331,
+    "edge": 0
+  },
+  {
+    "id": "gear_axe_01",
+    "size": 64,
+    "opaque": 754,
+    "edge": 0
+  },
+  {
+    "id": "gear_axe_01",
+    "size": 128,
+    "opaque": 2879,
+    "edge": 0
+  },
+  {
+    "id": "gear_axe_01",
+    "size": 256,
+    "opaque": 11263,
+    "edge": 0
+  },
+  {
+    "id": "gear_dagger_01",
+    "size": 40,
+    "opaque": 221,
+    "edge": 0
+  },
+  {
+    "id": "gear_dagger_01",
+    "size": 64,
+    "opaque": 502,
+    "edge": 0
+  },
+  {
+    "id": "gear_dagger_01",
+    "size": 128,
+    "opaque": 1898,
+    "edge": 0
+  },
+  {
+    "id": "gear_dagger_01",
+    "size": 256,
+    "opaque": 7371,
+    "edge": 0
+  },
+  {
+    "id": "gear_bow_01",
+    "size": 40,
+    "opaque": 253,
+    "edge": 0
+  },
+  {
+    "id": "gear_bow_01",
+    "size": 64,
+    "opaque": 561,
+    "edge": 0
+  },
+  {
+    "id": "gear_bow_01",
+    "size": 128,
+    "opaque": 2017,
+    "edge": 0
+  },
+  {
+    "id": "gear_bow_01",
+    "size": 256,
+    "opaque": 7596,
+    "edge": 0
+  },
+  {
+    "id": "gear_staff_01",
+    "size": 40,
+    "opaque": 227,
+    "edge": 0
+  },
+  {
+    "id": "gear_staff_01",
+    "size": 64,
+    "opaque": 516,
+    "edge": 0
+  },
+  {
+    "id": "gear_staff_01",
+    "size": 128,
+    "opaque": 1919,
+    "edge": 0
+  },
+  {
+    "id": "gear_staff_01",
+    "size": 256,
+    "opaque": 7429,
+    "edge": 0
+  },
+  {
+    "id": "gear_shield_01",
+    "size": 40,
+    "opaque": 577,
+    "edge": 0
+  },
+  {
+    "id": "gear_shield_01",
+    "size": 64,
+    "opaque": 1436,
+    "edge": 0
+  },
+  {
+    "id": "gear_shield_01",
+    "size": 128,
+    "opaque": 5634,
+    "edge": 0
+  },
+  {
+    "id": "gear_shield_01",
+    "size": 256,
+    "opaque": 22377,
+    "edge": 0
+  },
+  {
+    "id": "gear_helm_01",
+    "size": 40,
+    "opaque": 610,
+    "edge": 0
+  },
+  {
+    "id": "gear_helm_01",
+    "size": 64,
+    "opaque": 1481,
+    "edge": 0
+  },
+  {
+    "id": "gear_helm_01",
+    "size": 128,
+    "opaque": 5825,
+    "edge": 0
+  },
+  {
+    "id": "gear_helm_01",
+    "size": 256,
+    "opaque": 23152,
+    "edge": 0
+  },
+  {
+    "id": "gear_chest_01",
+    "size": 40,
+    "opaque": 584,
+    "edge": 0
+  },
+  {
+    "id": "gear_chest_01",
+    "size": 64,
+    "opaque": 1423,
+    "edge": 0
+  },
+  {
+    "id": "gear_chest_01",
+    "size": 128,
+    "opaque": 5604,
+    "edge": 0
+  },
+  {
+    "id": "gear_chest_01",
+    "size": 256,
+    "opaque": 22224,
+    "edge": 0
+  },
+  {
+    "id": "gear_legs_01",
+    "size": 40,
+    "opaque": 508,
+    "edge": 0
+  },
+  {
+    "id": "gear_legs_01",
+    "size": 64,
+    "opaque": 1251,
+    "edge": 0
+  },
+  {
+    "id": "gear_legs_01",
+    "size": 128,
+    "opaque": 4880,
+    "edge": 0
+  },
+  {
+    "id": "gear_legs_01",
+    "size": 256,
+    "opaque": 19113,
+    "edge": 0
+  },
+  {
+    "id": "gear_gloves_01",
+    "size": 40,
+    "opaque": 533,
+    "edge": 0
+  },
+  {
+    "id": "gear_gloves_01",
+    "size": 64,
+    "opaque": 1272,
+    "edge": 0
+  },
+  {
+    "id": "gear_gloves_01",
+    "size": 128,
+    "opaque": 4872,
+    "edge": 0
+  },
+  {
+    "id": "gear_gloves_01",
+    "size": 256,
+    "opaque": 19270,
+    "edge": 0
+  }
+]

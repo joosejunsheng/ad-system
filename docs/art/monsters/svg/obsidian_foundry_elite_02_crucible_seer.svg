@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Crucible Seer</title>
+<desc>Original creature illustration. Transparent flat-facet elemental anatomy; elite silhouette.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M92 124 Q61 94 74 58 L92 81 101 51 116 88 129 24 144 68 165 46 162 90 184 65 Q200 112 164 135Z" fill="#996657"/>
+<path d="M111 103 L105 75 124 93 132 54 147 92 167 84 157 121 132 139Z" fill="#c78354"/>
+<polygon points="128,85 145,105 137,122 120,112" fill="#dbb477"/>
+<polygon points="108,103 126,108 121,117 110,115" fill="#34323c"/>
+<polygon points="148,108 166,100 161,115 148,118" fill="#34323c"/>
+<polygon points="65,120 192,120 179,169 149,185 108,183 79,166" fill="#62616a"/>
+<polygon points="67,116 190,116 199,132 60,132" fill="#8a8586"/>
+<polygon points="84,138 105,138 115,170 98,162" fill="#996657"/>
+<polygon points="150,138 177,138 166,165 146,175" fill="#44434e"/>
+<polygon points="120,143 139,143 148,165 129,177 114,164" fill="#c78354"/>
+<path d="M110 180 Q81 195 75 222 L113 211 127 230 144 207 183 222 Q176 191 149 180Z" fill="#44434e"/>
+<polygon points="47,106 63,98 73,110 64,121 47,122 39,145 24,139 29,116" fill="#996657"/>
+<polygon points="209,106 193,98 183,110 192,121 209,122 217,145 232,139 227,116" fill="#996657"/>
+</g>
+</svg>

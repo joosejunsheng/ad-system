@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 12 Gloves Placeholder OF Elite 3-2</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M41 43H109L105 90 116 111 121 139 110 149 99 133 100 192 86 216H57L45 189Z" fill="#3e4146" />
+<path d="M41 43H109V77H41Z" fill="#b87955" />
+<path d="M53 91H93L103 121 94 145H54L48 119Z" fill="#626163" />
+<path d="M55 145H95V166H55Z" fill="#b87955" />
+<path d="M55 170H95L96 190 84 208H60Z" fill="#9b9690" />
+<path d="M60 108H91M60 121H92M64 179V199M77 179V201M88 178V192" fill="none" stroke-width="3"/>
+<circle cx="55" cy="60" r="5" fill="#d0a27c"/>
+<circle cx="95" cy="60" r="5" fill="#d0a27c"/>
+<g transform="translate(256 0) scale(-1 1)"><path d="M41 43H109L105 90 116 111 121 139 110 149 99 133 100 192 86 216H57L45 189Z" fill="#3e4146" /><path d="M41 43H109V77H41Z" fill="#b87955" /><path d="M53 91H93L103 121 94 145H54L48 119Z" fill="#626163" /><path d="M55 145H95V166H55Z" fill="#b87955" /><path d="M55 170H95L96 190 84 208H60Z" fill="#9b9690" /><path d="M60 108H91M60 121H92M64 179V199M77 179V201M88 178V192" fill="none" stroke-width="3"/><circle cx="55" cy="60" r="5" fill="#d0a27c"/><circle cx="95" cy="60" r="5" fill="#d0a27c"/></g>
+</g>
+</svg>

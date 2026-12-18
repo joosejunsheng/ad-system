@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 14 Chest Placeholder MN Elite 1-2</title>
+<desc>First Forge chest; lavender-grey funerary arches, ivory bone inlay and moon clasps. Articulated layered construction. Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M 93 44 Q 128 61 163 44 L 194 62 L 213 104 L 181 120 L 172 97 L 177 204 L 148 219 L 128 207 L 108 219 L 79 204 L 84 97 L 75 120 L 43 104 L 62 62 Z" fill="#9993ad" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 94 62 L 105 89 L 105 184 L 88 196 L 89 95 L 74 76 Z" fill="#ebe0c7" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 162 62 L 151 89 L 151 184 L 168 196 L 167 95 L 182 76 Z" fill="#ebe0c7" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 109 103 Q 128 72 147 103 L 147 161 L 128 179 L 109 161 Z" fill="#d6cfdf" stroke="#603d3c" stroke-width="4.5"/>
+<g transform="translate(128 129) scale(0.65)">
+<path d="M 0 -18 C -23 -18 -24 17 -2 20 C 7 20 14 15 17 7 C -1 15 -13 -5 0 -18 Z" fill="#ebe0c7" stroke="#603d3c" stroke-width="4.5"/>
+</g>
+<path d="M 82 183 L 104 180 M 152 180 L 174 183" fill="none" stroke="#603d3c" stroke-width="3"/>
+</g>
+</svg>

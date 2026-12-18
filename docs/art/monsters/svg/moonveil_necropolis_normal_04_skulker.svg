@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Skulker</title>
+<desc>Original creature illustration. Transparent flat-facet undead anatomy; normal silhouette.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<polygon points="112,114 147,97 177,110 188,141 165,171 131,161 112,140" fill="#777589"/>
+<polygon points="148,156 175,159 194,186 210,188 212,201 188,201 164,180 142,175" fill="#d5c7a1"/>
+<polygon points="123,155 113,182 130,194 127,208 100,203 89,185 100,151" fill="#d5c7a1"/>
+<polygon points="100,107 75,117 65,149 48,180 33,183 28,196 52,199 74,174 91,137 115,128" fill="#d5c7a1"/>
+<polygon points="160,112 188,117 198,144 194,177 214,192 228,191 230,205 207,208 177,183 181,147 164,135" fill="#b6b6b0"/>
+<polygon points="88,104 113,76 148,78 171,103 165,125 141,112 114,115 102,131" fill="#b6b6b0"/>
+<polygon points="111,90 146,89 156,101 138,99 113,103" fill="#44434e"/>
+<polygon points="81,112 105,107 122,123 117,149 98,166 76,150 70,133" fill="#d5c7a1"/>
+<polygon points="77,128 90,126 92,138 79,141" fill="#44434e"/>
+<polygon points="99,126 112,127 109,140 99,138" fill="#44434e"/>
+<polygon points="95,139 100,149 90,149" fill="#44434e"/>
+<polygon points="79,151 87,151 89,160 84,163" fill="#e5d8b7"/>
+<polygon points="103,153 112,148 108,160 102,164" fill="#e5d8b7"/>
+<path d="M121 118 L128 142 M137 116 L145 141 M152 119 L160 137" fill="none"/>
+</g>
+</svg>

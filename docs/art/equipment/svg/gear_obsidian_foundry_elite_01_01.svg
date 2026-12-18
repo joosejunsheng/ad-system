@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 12 Staff Placeholder OF Elite 1-1</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(20 128 128)">
+<path d="M119 103H137V226H119Z" fill="#79584d" />
+<path d="M102 42H154L168 62V95L151 115H105L88 95V62Z" fill="#b87955" />
+<path d="M109 53H147L154 65V91L144 102H112L102 91V65Z" fill="#3e4146" />
+<path d="M115 62H141V91H115Z" fill="#626163" />
+<path d="M118 35H138V55H118ZM116 100H140V120H116Z" fill="#9b9690" />
+<path d="M115 149H141V169H115ZM116 208H140V222H116Z" fill="#b87955" />
+<path d="M121 69H135M121 81H135M125 178V198" fill="none" stroke-width="3"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+<title id="title">Cobalt Bar</title>
+<desc id="desc">A diagonally shouldered cobalt ingot with an angular central spine. First Forge original item illustration; flat facets and a transparent background.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<polygon points="47,170 123,98 163,92 207,131 164,179 93,218" fill="#414e83" stroke="#603d3c"/><polygon points="164,156 93,195 93,218 164,179" fill="#414e83" stroke="#603d3c"/><polygon points="93,195 47,147 47,170 93,218" fill="#414e83" stroke="#603d3c"/><polygon points="47,147 123,75 163,69 207,108 164,156 93,195" fill="#667cba" stroke="#603d3c"/><polygon points="47,147 123,75 125.36,89 67.6,140.84" fill="#b4c9e4" stroke="none"/><polygon points="67.6,140.84 125.36,89 155.76,84.68 189.2,112.76 156.52,147.32 102.56,175.4" fill="#b4c9e4" stroke="none"/><polygon points="164,156 93,195 102.56,175.4 156.52,147.32" fill="#667cba" stroke="none"/><polyline points="67.6,140.84 125.36,89" fill="none" stroke="#b4c9e4" stroke-width="3"/><polygon points="84,146 137,96 172,94 134,132 97,167" fill="#667cba" stroke="none"/><polyline points="137,96 134,132 97,167" fill="none" stroke="#414e83" stroke-width="3"/>
+</g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc"><title id="title">Copper Chest</title><desc id="desc">Original storybook medieval equipment illustration; transparent background. Catalogue ID gear_chest_01.</desc><g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M99 44 Q128 59 157 44 L192 59 L216 91 L195 120 L177 111 L183 207 L147 222 L109 222 L73 207 L79 111 L61 120 L40 91 L64 59Z" fill="#8c5350"/>
+<path d="M101 46 L109 69 L147 69 L155 46 L180 63 L177 155 L128 176 L79 155 L76 63Z" fill="#cf9069"/>
+<path d="M82 70 L104 75 L112 151 L85 143Z" fill="#edbc8c" stroke="none"/>
+<path d="M149 75 L174 69 L170 143 L130 163 L130 93Z" fill="#b46e53" stroke="none"/>
+<path d="M111 79 Q128 90 145 79" fill="none" stroke="#f5cda0" stroke-width="4"/>
+<path d="M76 54 L101 67 L90 103 L54 101 L44 86Z M180 54 L155 67 L166 103 L202 101 L212 86Z" fill="#dca578"/>
+<path d="M58 85 L84 91 M172 91 L198 85" fill="none" stroke="#f1c596" stroke-width="4"/>
+<path d="M79 151 L128 166 L177 151 L180 173 L128 190 L76 173Z" fill="#cf9069"/>
+<path d="M76 176 L128 189 L180 176 L181 200 L146 214 L110 214 L75 200Z" fill="#b87959"/>
+<path d="M85 179 L125 190 M84 156 L122 168" fill="none" stroke="#f1c596" stroke-width="3.5"/>
+<path d="M105 204 L151 204" fill="none" stroke="#603d3c" stroke-width="9"/>
+<rect x="119" y="198" width="18" height="13" rx="2" fill="#efc394" stroke-width="3"/>
+</g></svg>

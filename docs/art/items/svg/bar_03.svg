@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+<title id="title">Iron Bar</title>
+<desc id="desc">A heavy square-shouldered iron slab with a broad forged ridge. First Forge original item illustration; flat facets and a transparent background.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<polygon points="40,153 164,90 204,114 205,155 82,218 42,195" fill="#626e7c" stroke="#603d3c"/><polygon points="205,139 82,202 82,218 205,155" fill="#626e7c" stroke="#603d3c"/><polygon points="82,202 42,179 42,195 82,218" fill="#626e7c" stroke="#603d3c"/><polygon points="42,179 40,137 40,153 42,195" fill="#626e7c" stroke="#603d3c"/><polygon points="40,137 164,74 204,98 205,139 82,202 42,179" fill="#8a9299" stroke="#603d3c"/><polygon points="40,137 164,74 154.12,91.9667 59.88,137.327" fill="#ccd0c9" stroke="none"/><polygon points="59.88,137.327 154.12,91.9667 184.52,109.247 185.28,138.767 91.8,184.127 61.4,167.567" fill="#ccd0c9" stroke="none"/><polygon points="82,202 42,179 61.4,167.567 91.8,184.127" fill="#8a9299" stroke="none"/><polyline points="59.88,137.327 154.12,91.9667" fill="none" stroke="#ccd0c9" stroke-width="3"/><polygon points="77,150 167,99 180,108 90,160" fill="#8a9299" stroke="none"/><polyline points="94,170 106,163" fill="none" stroke="#626e7c" stroke-width="3"/>
+</g>
+</svg>

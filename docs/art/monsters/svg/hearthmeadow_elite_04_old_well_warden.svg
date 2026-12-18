@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Old Well Warden</title>
+<desc>Original creature study. Flat muted material facets on a transparent canvas.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M93 168 Q65 191 73 213 L107 205 L127 216 L153 203 L186 213 Q192 186 163 166Z" fill="#84978d"/>
+<path d="M81 105 Q48 99 37 127 L27 155 L44 181 L68 179 L78 157 L62 149 L67 132 L92 135Z M173 108 Q209 105 222 134 L228 160 L210 181 L185 173 L179 151 L195 142 L183 132 L163 136Z" fill="#8a9483"/>
+<path d="M81 89 L97 68 L161 68 L179 91 L173 154 L150 181 L107 181 L81 158Z" fill="#a1a58c"/>
+<polygon points="144,86 164,91 158,150 140,168 119,142" fill="#758d83" stroke="none"/>
+<path d="M83 64 L104 47 L153 47 L177 64 L171 94 L85 94Z" fill="#a89d80"/>
+<path d="M84 65 L106 73 L153 73 L176 65 M106 73 L105 93 M152 74 L153 93" fill="none"/>
+<path d="M98 114 L118 121 L102 128Z M155 113 L135 121 L152 128Z" fill="#e2c99e"/>
+<path d="M113 151 Q127 161 144 150" fill="none"/>
+<path d="M39 126 L60 121 L68 133 L61 151 L32 149Z M195 124 L219 133 L222 153 L199 150Z" fill="#b3a68b"/>
+<path d="M84 83 L76 98 L94 103 L103 91Z M155 52 L169 44 L176 58 L168 69Z" fill="#83966b"/>
+</g></svg>

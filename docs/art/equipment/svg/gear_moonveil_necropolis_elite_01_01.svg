@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 14 Staff Placeholder MN Elite 1-1</title>
+<desc>First Forge staff; lavender-grey funerary arches, ivory bone inlay and moon clasps. Articulated layered construction. Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(23 128 128)">
+<path d="M 121 99 L 135 99 L 135 219 L 128 229 L 121 219 Z" fill="#6e667e" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 122 159 L 134 154 M 122 174 L 134 169 M 122 189 L 134 184" fill="none" stroke="#ebe0c7" stroke-width="4"/>
+<path d="M 94 99 L 94 62 Q 96 39 128 25 Q 160 39 162 62 L 162 99 L 145 118 L 111 118 Z" fill="#9993ad" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 108 92 L 108 63 Q 128 38 148 63 L 148 92 L 135 103 L 121 103 Z" fill="#ebe0c7" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 119 81 L 119 65 Q 128 54 137 65 L 137 81 Z" fill="#6e667e" stroke="#603d3c" stroke-width="4.5"/>
+<g transform="translate(128 88) scale(0.55)">
+<path d="M 0 -18 C -23 -18 -24 17 -2 20 C 7 20 14 15 17 7 C -1 15 -13 -5 0 -18 Z" fill="#ebe0c7" stroke="#603d3c" stroke-width="4.5"/>
+</g>
+</g>
+</g>
+</svg>

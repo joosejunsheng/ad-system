@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 5 Shield Placeholder TM Normal 2-1</title>
+<desc>Plain marsh shield woven from broad reeds over a hide frame, with two cross lashings and an oval hide boss. Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><path d="M128 34 Q183 42 199 95 L193 161 Q173 199 128 222 Q83 199 63 161 L57 95 Q73 42 128 34 Z" fill="#80654e"/><path d="M128 47 Q172 54 186 99 L181 156 Q164 189 128 207 Q92 189 75 156 L70 99 Q84 54 128 47 Z" fill="#96966b"/><path d="M94 63 L86 165 M112 51 L106 193 M130 49 L128 205 M148 54 L150 192 M166 68 L171 165" fill="#c2b388" stroke-width="6"/><path d="M76 95 Q128 113 181 95 M76 146 Q128 166 181 146" fill="none" stroke-width="6"/><ellipse cx="128" cy="127" rx="25" ry="30" fill="#a08563"/><path d="M113 116 L143 138 M143 116 L113 138" fill="none" stroke-width="3"/></g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Meadow Hare</title>
+<desc>Original creature study. Flat muted material facets on a transparent canvas.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M142 158 Q169 128 191 148 Q214 168 191 180 L166 178Z" fill="#d5c3a0"/>
+<path d="M104 132 Q150 112 168 153 L169 178 L198 190 L189 201 L151 199 L130 179 L102 172Z" fill="#b5a285"/>
+<path d="M134 151 Q158 159 146 183 L168 195 L148 202 L124 190 L119 166Z" fill="#94876e"/>
+<path d="M88 139 L78 180 L57 192 L65 201 L93 195 L111 149Z" fill="#c9b795"/>
+<path d="M85 107 Q62 79 71 39 Q90 37 98 98Z M107 106 Q104 63 129 42 Q144 53 119 115Z" fill="#c9b795"/>
+<path d="M80 52 L88 82 L87 94 M127 55 L117 85" fill="none"/>
+<path d="M77 107 Q101 92 122 116 L127 140 L109 158 L78 151 L57 134Z" fill="#d7c6a3"/>
+<path d="M58 131 L69 127 L70 136 L62 141Z" fill="#9c7466"/>
+<ellipse cx="93" cy="122" rx="4" ry="6" fill="#433638" stroke="none"/><ellipse cx="92" cy="120" rx="1.4" ry="1.8" fill="#f3dfaf" stroke="none"/>
+<polygon points="95,150 109,146 107,160 99,162" fill="#f0ddb7"/>
+<path d="M173 180 L178 169 L188 175 L191 186Z" fill="#95a073"/>
+</g></svg>

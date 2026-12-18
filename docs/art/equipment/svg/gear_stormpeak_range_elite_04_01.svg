@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 10 Dagger Placeholder SR Elite 4-1</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M184 38 175 100 145 151 118 171 97 151 132 119Z" fill="#8fabb7" />
+<path d="M184 38 153 111 118 171 97 151 132 119Z" fill="#d0dad7" />
+<path d="M85 139 114 159 139 169 126 185 106 175 80 153Z" fill="#577080" />
+<path d="M98 170 116 183 87 218 68 204Z" fill="#79747a" />
+<path d="M66 197 93 216 82 229 56 210Z" fill="#b4b5a9" />
+<path d="M97 174 91 194 79 198 82 184Z" fill="#e0d8c7" />
+<path d="M136 131 153 106" fill="none" stroke-width="3"/>
+</g>
+</svg>

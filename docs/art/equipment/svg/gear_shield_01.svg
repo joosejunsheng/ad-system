@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc"><title id="title">Copper Shield</title><desc id="desc">Original storybook medieval equipment illustration; transparent background. Catalogue ID gear_shield_01.</desc><g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(-10 128 128)">
+<path d="M128 31 Q157 50 201 49 L195 139 Q185 191 128 226 Q71 191 61 139 L55 49 Q99 50 128 31Z" fill="#b46e53"/>
+<path d="M128 42 Q155 59 189 60 L183 136 Q175 181 128 211 Q81 181 73 136 L67 60 Q102 59 128 42Z" fill="#cf9069"/>
+<path d="M128 43 L128 211 Q82 180 74 136 L68 61 Q102 60 128 43Z" fill="#e4ae7e" stroke="none"/>
+<path d="M81 70 L86 132 Q94 167 115 186" fill="none" stroke="#f8d5a5" stroke-width="5"/>
+<path d="M128 86 L153 110 L153 140 L128 161 L103 140 L103 110Z" fill="#b46e53"/>
+<path d="M128 95 L145 113 L128 123 L111 113Z" fill="#f1c596" stroke="none"/>
+<path d="M128 123 L145 113 L145 137 L128 152Z" fill="#985b48" stroke="none"/>
+<circle cx="77" cy="64" r="4" fill="#f1c596" stroke-width="2.5"/><circle cx="179" cy="64" r="4" fill="#f1c596" stroke-width="2.5"/>
+<circle cx="128" cy="196" r="4" fill="#f1c596" stroke-width="2.5"/>
+</g></g></svg>

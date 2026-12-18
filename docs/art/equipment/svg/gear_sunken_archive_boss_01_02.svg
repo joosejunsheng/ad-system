@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 8 Chest Placeholder SA Boss 1-2</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M84 49 106 61H150L172 49 207 57 228 96 199 119 181 100 189 211 156 224H100L67 211 75 100 57 119 28 96 49 57Z" fill="#46676c" />
+<path d="M79 76 110 81 128 102 146 81 177 76 180 167 128 191 76 167Z" fill="#729494" />
+<path d="M96 91 128 111 160 91V145L128 166 96 145Z" fill="#adc1b4" />
+<path d="M113 84H143V176L128 188 113 176Z" fill="#bc9465" />
+<path d="M42 67 79 53 91 83 60 101ZM177 53 214 67 196 101 165 83Z" fill="#bc9465" />
+<path d="M74 178 116 190V216L72 205ZM140 190 182 178 184 205 140 216Z" fill="#916b59" />
+<path d="M116 116H140V140H116Z" fill="#d8c6a0" />
+<path d="M83 192 104 199M151 199 173 192" fill="none" stroke-width="3"/>
+</g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Bramblehorn</title>
+<desc>Original First Forge creature illustration; transparent background. Visual interpretation only, no gameplay changes.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M121 89 L97 67 L73 67 L60 45 L64 24 L76 48 L91 48 L87 26 L100 33 L108 60 L130 78 M146 81 L165 58 L167 29 L179 24 L179 47 L194 42 L203 24 L212 32 L206 55 L181 67 L159 96" fill="#9a7957"/>
+<path d="M99 66 L82 82 L68 77 M181 66 L198 80 L216 72" fill="none" stroke-width="7"/>
+<path d="M87 83 L62 69 L65 89 L86 103 M171 83 L196 70 L194 91 L174 105" fill="#718862"/>
+<path d="M106 147 L83 187 L67 217 L93 218 L111 190 L122 162 M150 151 L169 186 L179 217 L205 219 L193 191 L177 150" fill="#826b50"/>
+<path d="M83 187 L69 186 L75 197 M186 190 L205 188 L196 202" fill="#826b50"/>
+<path d="M88 119 L65 134 L55 164 L32 180 L40 190 L70 177 L82 151 L107 141 M168 119 L193 131 L205 161 L225 177 L216 190 L190 176 L178 151 L155 139" fill="#947654"/>
+<path d="M51 168 L31 160 L39 177 M205 164 L222 151 L219 175" fill="#947654"/>
+<path d="M95 117 L124 106 L159 115 L174 150 L151 183 L124 190 L97 174 L84 145Z" fill="#71865f"/>
+<path d="M110 128 L126 140 L146 123 L155 150 L137 174 L122 180 L103 158Z" fill="#9a805c"/>
+<path d="M123 144 L124 170 M143 140 L137 160" fill="none" stroke="#d3b67f" stroke-width="3"/>
+<path d="M90 87 L111 75 L137 78 L162 75 L177 98 L163 128 L141 145 L117 137 L97 119Z" fill="#9d8660"/>
+<path d="M96 91 L113 83 L124 97 L116 121 L104 115Z" fill="#c4ae7a" stroke="none"/>
+<path d="M145 84 L164 84 L170 98 L156 120 L138 136 L137 110Z" fill="#7a6a4e" stroke="none"/>
+<path d="M102 102 L118 106 L111 115Z M145 105 L162 98 L155 113Z" fill="#e3bb67" stroke-width="3"/>
+<path d="M120 123 L134 121 L139 130 L128 136Z" fill="#584d40"/>
+<path d="M88 113 L74 108 L78 126 L93 135 M171 111 L190 105 L185 125 L170 136 M99 162 L87 167 L96 181 M159 166 L170 173 L159 183" fill="#90a16d"/>
+</g></svg>

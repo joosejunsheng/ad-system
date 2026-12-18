@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Guardian</title>
+<desc>Root-legged plant sentinel behind enormous leaf shields.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<polygon points="109,155 91,186 76,209 49,215 93,218 122,185" fill="#94735b"/>
+<polygon points="147,155 165,186 180,209 207,215 163,218 134,185" fill="#94735b"/>
+<polygon points="89,91 67,107 54,151 38,167 50,183 73,175 86,138 106,125" fill="#94735b"/>
+<polygon points="167,91 189,107 202,151 218,167 206,183 183,175 170,138 150,125" fill="#94735b"/>
+<polygon points="128,75 176,115.3 161.6,164.9 128,199 94.4,164.9 80,115.3" fill="#80915f"/>
+<polygon points="128,75 128,199 94.4,164.9 80,115.3" fill="#b5be81" stroke="none"/>
+<polygon points="96,87 105,53 128,40 153,54 161,88 145,113 113,112" fill="#94735b"/>
+<polygon points="107,58 128,47 150,60 146,91 128,106 109,91" fill="#b49a72" stroke="none"/>
+<polygon points="105,71 117,74 114,81" fill="#d1b77d" stroke="none"/>
+<polygon points="151,71 139,74 142,81" fill="#d1b77d" stroke="none"/>
+<polyline points="119,94 136,94" fill="none"/>
+<polygon points="66,73 96,102.9 87,139.7 66,165 45,139.7 36,102.9" fill="#596b50"/>
+<polygon points="66,73 66,165 45,139.7 36,102.9" fill="#b5be81" stroke="none"/>
+<polygon points="185,74 214,103.9 205.3,140.7 185,166 164.7,140.7 156,103.9" fill="#596b50"/>
+<polygon points="185,74 185,166 164.7,140.7 156,103.9" fill="#b5be81" stroke="none"/>
+<polygon points="111,144 128,117 144,145 128,175" fill="#b5be81" stroke="none"/>
+</g>
+</svg>

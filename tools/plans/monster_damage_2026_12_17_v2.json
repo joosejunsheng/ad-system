@@ -1,0 +1,1112 @@
+{
+  "farm_damage_factors": {
+    "moonveil_necropolis": 0.9,
+    "verdant_expanse": 0.8,
+    "crystal_rift": 0.7,
+    "voidborne_citadel": 0.5,
+    "astral_wastes": 0.35
+  },
+  "boss_skill_coefficients": {
+    "boss_slam": 1.8,
+    "boss_nova": 2.0
+  },
+  "changed": 116,
+  "entries": [
+    {
+      "monster_id": "hearthmeadow_boss_01_mossback_the_pantry_thief",
+      "rank": "boss",
+      "skill": "boss_slam",
+      "coefficient": 1.8
+    },
+    {
+      "monster_id": "hearthmeadow_boss_01_mossback_the_pantry_thief",
+      "rank": "boss",
+      "skill": "boss_nova",
+      "coefficient": 2.0
+    },
+    {
+      "monster_id": "hearthmeadow_boss_02_bramblehorn",
+      "rank": "boss",
+      "skill": "boss_slam",
+      "coefficient": 1.8
+    },
+    {
+      "monster_id": "ironroot_quarry_boss_01_the_quarry_king",
+      "rank": "boss",
+      "skill": "boss_slam",
+      "coefficient": 1.8
+    },
+    {
+      "monster_id": "ironroot_quarry_boss_01_the_quarry_king",
+      "rank": "boss",
+      "skill": "boss_nova",
+      "coefficient": 2.0
+    },
+    {
+      "monster_id": "ironroot_quarry_boss_02_the_deep_maw",
+      "rank": "boss",
+      "skill": "boss_slam",
+      "coefficient": 1.8
+    },
+    {
+      "monster_id": "tideglass_coast_boss_01_the_salt_leviathan",
+      "rank": "boss",
+      "skill": "boss_slam",
+      "coefficient": 1.8
+    },
+    {
+      "monster_id": "tideglass_coast_boss_01_the_salt_leviathan",
+      "rank": "boss",
+      "skill": "boss_nova",
+      "coefficient": 2.0
+    },
+    {
+      "monster_id": "tideglass_coast_boss_02_the_glass_reaper",
+      "rank": "boss",
+      "skill": "boss_nova",
+      "coefficient": 2.0
+    },
+    {
+      "monster_id": "thornwatch_marsh_boss_01_the_bog_hydra",
+      "rank": "boss",
+      "skill": "boss_slam",
+      "coefficient": 1.8
+    },
+    {
+      "monster_id": "thornwatch_marsh_boss_01_the_bog_hydra",
+      "rank": "boss",
+      "skill": "boss_nova",
+      "coefficient": 2.0
+    },
+    {
+      "monster_id": "thornwatch_marsh_boss_02_the_thorn_king",
+      "rank": "boss",
+      "skill": "boss_slam",
+      "coefficient": 1.8
+    },
+    {
+      "monster_id": "sunken_archive_boss_01_the_black_tome",
+      "rank": "boss",
+      "skill": "boss_slam",
+      "coefficient": 1.8
+    },
+    {
+      "monster_id": "sunken_archive_boss_01_the_black_tome",
+      "rank": "boss",
+      "skill": "boss_nova",
+      "coefficient": 2.0
+    },
+    {
+      "monster_id": "sunken_archive_boss_02_the_drowned_librarian",
+      "rank": "boss",
+      "skill": "boss_nova",
+      "coefficient": 2.0
+    },
+    {
+      "monster_id": "stormpeak_range_boss_01_the_storm_crown",
+      "rank": "boss",
+      "skill": "boss_slam",
+      "coefficient": 1.8
+    },
+    {
+      "monster_id": "stormpeak_range_boss_01_the_storm_crown",
+      "rank": "boss",
+      "skill": "boss_nova",
+      "coefficient": 2.0
+    },
+    {
+      "monster_id": "stormpeak_range_boss_02_the_white_death",
+      "rank": "boss",
+      "skill": "boss_slam",
+      "coefficient": 1.8
+    },
+    {
+      "monster_id": "obsidian_foundry_boss_01_the_world_anvil",
+      "rank": "boss",
+      "skill": "boss_slam",
+      "coefficient": 1.8
+    },
+    {
+      "monster_id": "obsidian_foundry_boss_01_the_world_anvil",
+      "rank": "boss",
+      "skill": "boss_nova",
+      "coefficient": 2.0
+    },
+    {
+      "monster_id": "obsidian_foundry_boss_02_the_cinder_emperor",
+      "rank": "boss",
+      "skill": "boss_nova",
+      "coefficient": 2.0
+    },
+    {
+      "monster_id": "moonveil_necropolis_normal_01_revenant",
+      "rank": "normal",
+      "factor": 0.9,
+      "attack": [
+        1739,
+        165,
+        1565,
+        148
+      ]
+    },
+    {
+      "monster_id": "moonveil_necropolis_normal_02_moonbat",
+      "rank": "normal",
+      "factor": 0.9,
+      "attack": [
+        1783,
+        212,
+        1605,
+        191
+      ]
+    },
+    {
+      "monster_id": "moonveil_necropolis_normal_03_specter",
+      "rank": "normal",
+      "factor": 0.9,
+      "attack": [
+        357,
+        1976,
+        321,
+        1778
+      ]
+    },
+    {
+      "monster_id": "moonveil_necropolis_normal_04_skulker",
+      "rank": "normal",
+      "factor": 0.9,
+      "attack": [
+        1853,
+        372,
+        1668,
+        335
+      ]
+    },
+    {
+      "monster_id": "moonveil_necropolis_normal_05_soulflame",
+      "rank": "normal",
+      "factor": 0.9,
+      "attack": [
+        233,
+        2329,
+        210,
+        2096
+      ]
+    },
+    {
+      "monster_id": "moonveil_necropolis_normal_06_tombbreaker",
+      "rank": "normal",
+      "factor": 0.9,
+      "attack": [
+        2144,
+        202,
+        1930,
+        182
+      ]
+    },
+    {
+      "monster_id": "moonveil_necropolis_normal_07_mimic",
+      "rank": "normal",
+      "factor": 0.9,
+      "attack": [
+        1361,
+        868,
+        1225,
+        781
+      ]
+    },
+    {
+      "monster_id": "moonveil_necropolis_normal_08_archer",
+      "rank": "normal",
+      "factor": 0.9,
+      "attack": [
+        1938,
+        254,
+        1744,
+        229
+      ]
+    },
+    {
+      "monster_id": "moonveil_necropolis_normal_09_shade",
+      "rank": "normal",
+      "factor": 0.9,
+      "attack": [
+        1390,
+        1412,
+        1251,
+        1271
+      ]
+    },
+    {
+      "monster_id": "moonveil_necropolis_normal_10_wisp",
+      "rank": "normal",
+      "factor": 0.9,
+      "attack": [
+        1739,
+        207,
+        1565,
+        186
+      ]
+    },
+    {
+      "monster_id": "moonveil_necropolis_normal_11_scarab",
+      "rank": "normal",
+      "factor": 0.9,
+      "attack": [
+        1783,
+        169,
+        1605,
+        152
+      ]
+    },
+    {
+      "monster_id": "moonveil_necropolis_normal_12_priest",
+      "rank": "normal",
+      "factor": 0.9,
+      "attack": [
+        357,
+        1976,
+        321,
+        1778
+      ]
+    },
+    {
+      "monster_id": "moonveil_necropolis_elite_01_mausoleum_guardian",
+      "rank": "elite",
+      "factor": 0.9,
+      "attack": [
+        1891,
+        930,
+        1702,
+        837
+      ]
+    },
+    {
+      "monster_id": "moonveil_necropolis_elite_02_moonveil_necromancer",
+      "rank": "elite",
+      "factor": 0.9,
+      "attack": [
+        775,
+        2329,
+        698,
+        2096
+      ]
+    },
+    {
+      "monster_id": "moonveil_necropolis_elite_03_gravewind_assassin",
+      "rank": "elite",
+      "factor": 0.9,
+      "attack": [
+        2025,
+        908,
+        1822,
+        817
+      ]
+    },
+    {
+      "monster_id": "moonveil_necropolis_elite_04_crypt_lord",
+      "rank": "elite",
+      "factor": 0.9,
+      "attack": [
+        2193,
+        1344,
+        1974,
+        1210
+      ]
+    },
+    {
+      "monster_id": "moonveil_necropolis_boss_01_the_pale_regent",
+      "rank": "boss",
+      "skill": "boss_slam",
+      "coefficient": 1.8
+    },
+    {
+      "monster_id": "moonveil_necropolis_boss_01_the_pale_regent",
+      "rank": "boss",
+      "skill": "boss_nova",
+      "coefficient": 2.0
+    },
+    {
+      "monster_id": "moonveil_necropolis_boss_02_the_moon_eater",
+      "rank": "boss",
+      "skill": "boss_nova",
+      "coefficient": 2.0
+    },
+    {
+      "monster_id": "verdant_expanse_normal_01_gorilla",
+      "rank": "normal",
+      "factor": 0.8,
+      "attack": [
+        2534,
+        241,
+        2027,
+        193
+      ]
+    },
+    {
+      "monster_id": "verdant_expanse_normal_02_mantis",
+      "rank": "normal",
+      "factor": 0.8,
+      "attack": [
+        2597,
+        308,
+        2078,
+        246
+      ]
+    },
+    {
+      "monster_id": "verdant_expanse_normal_03_oracle",
+      "rank": "normal",
+      "factor": 0.8,
+      "attack": [
+        521,
+        2879,
+        417,
+        2303
+      ]
+    },
+    {
+      "monster_id": "verdant_expanse_normal_04_thorncat",
+      "rank": "normal",
+      "factor": 0.8,
+      "attack": [
+        2699,
+        542,
+        2159,
+        434
+      ]
+    },
+    {
+      "monster_id": "verdant_expanse_normal_05_sunspore",
+      "rank": "normal",
+      "factor": 0.8,
+      "attack": [
+        339,
+        3393,
+        271,
+        2714
+      ]
+    },
+    {
+      "monster_id": "verdant_expanse_normal_06_brute",
+      "rank": "normal",
+      "factor": 0.8,
+      "attack": [
+        3124,
+        294,
+        2499,
+        235
+      ]
+    },
+    {
+      "monster_id": "verdant_expanse_normal_07_guardian",
+      "rank": "normal",
+      "factor": 0.8,
+      "attack": [
+        1983,
+        1265,
+        1586,
+        1012
+      ]
+    },
+    {
+      "monster_id": "verdant_expanse_normal_08_stalker",
+      "rank": "normal",
+      "factor": 0.8,
+      "attack": [
+        2823,
+        370,
+        2258,
+        296
+      ]
+    },
+    {
+      "monster_id": "verdant_expanse_normal_09_husk",
+      "rank": "normal",
+      "factor": 0.8,
+      "attack": [
+        2025,
+        2057,
+        1620,
+        1646
+      ]
+    },
+    {
+      "monster_id": "verdant_expanse_normal_10_sprite",
+      "rank": "normal",
+      "factor": 0.8,
+      "attack": [
+        2534,
+        301,
+        2027,
+        241
+      ]
+    },
+    {
+      "monster_id": "verdant_expanse_normal_11_beetle",
+      "rank": "normal",
+      "factor": 0.8,
+      "attack": [
+        2597,
+        247,
+        2078,
+        198
+      ]
+    },
+    {
+      "monster_id": "verdant_expanse_normal_12_slime",
+      "rank": "normal",
+      "factor": 0.8,
+      "attack": [
+        521,
+        2879,
+        417,
+        2303
+      ]
+    },
+    {
+      "monster_id": "verdant_expanse_elite_01_elder_ironbark",
+      "rank": "elite",
+      "factor": 0.8,
+      "attack": [
+        2754,
+        1355,
+        2203,
+        1084
+      ]
+    },
+    {
+      "monster_id": "verdant_expanse_elite_02_venom_bloom_seer",
+      "rank": "elite",
+      "factor": 0.8,
+      "attack": [
+        1129,
+        3393,
+        903,
+        2714
+      ]
+    },
+    {
+      "monster_id": "verdant_expanse_elite_03_razorvine_panther",
+      "rank": "elite",
+      "factor": 0.8,
+      "attack": [
+        2950,
+        1322,
+        2360,
+        1058
+      ]
+    },
+    {
+      "monster_id": "verdant_expanse_elite_04_primal_warchief",
+      "rank": "elite",
+      "factor": 0.8,
+      "attack": [
+        3195,
+        1958,
+        2556,
+        1566
+      ]
+    },
+    {
+      "monster_id": "verdant_expanse_boss_01_the_root_king",
+      "rank": "boss",
+      "skill": "boss_slam",
+      "coefficient": 1.8
+    },
+    {
+      "monster_id": "verdant_expanse_boss_01_the_root_king",
+      "rank": "boss",
+      "skill": "boss_nova",
+      "coefficient": 2.0
+    },
+    {
+      "monster_id": "verdant_expanse_boss_02_the_verdant_maw",
+      "rank": "boss",
+      "skill": "boss_slam",
+      "coefficient": 1.8
+    },
+    {
+      "monster_id": "crystal_rift_normal_01_golem",
+      "rank": "normal",
+      "factor": 0.7,
+      "attack": [
+        2918,
+        278,
+        2043,
+        195
+      ]
+    },
+    {
+      "monster_id": "crystal_rift_normal_02_shardwing",
+      "rank": "normal",
+      "factor": 0.7,
+      "attack": [
+        2991,
+        355,
+        2094,
+        248
+      ]
+    },
+    {
+      "monster_id": "crystal_rift_normal_03_wisp",
+      "rank": "normal",
+      "factor": 0.7,
+      "attack": [
+        599,
+        3316,
+        419,
+        2321
+      ]
+    },
+    {
+      "monster_id": "crystal_rift_normal_04_stalker",
+      "rank": "normal",
+      "factor": 0.7,
+      "attack": [
+        3109,
+        624,
+        2176,
+        437
+      ]
+    },
+    {
+      "monster_id": "crystal_rift_normal_05_crystal",
+      "rank": "normal",
+      "factor": 0.7,
+      "attack": [
+        390,
+        3908,
+        273,
+        2736
+      ]
+    },
+    {
+      "monster_id": "crystal_rift_normal_06_brute",
+      "rank": "normal",
+      "factor": 0.7,
+      "attack": [
+        3598,
+        338,
+        2519,
+        237
+      ]
+    },
+    {
+      "monster_id": "crystal_rift_normal_07_guardian",
+      "rank": "normal",
+      "factor": 0.7,
+      "attack": [
+        2284,
+        1457,
+        1599,
+        1020
+      ]
+    },
+    {
+      "monster_id": "crystal_rift_normal_08_marksman",
+      "rank": "normal",
+      "factor": 0.7,
+      "attack": [
+        3252,
+        426,
+        2276,
+        298
+      ]
+    },
+    {
+      "monster_id": "crystal_rift_normal_09_husk",
+      "rank": "normal",
+      "factor": 0.7,
+      "attack": [
+        2332,
+        2369,
+        1632,
+        1658
+      ]
+    },
+    {
+      "monster_id": "crystal_rift_normal_10_sprite",
+      "rank": "normal",
+      "factor": 0.7,
+      "attack": [
+        2918,
+        347,
+        2043,
+        243
+      ]
+    },
+    {
+      "monster_id": "crystal_rift_normal_11_scarab",
+      "rank": "normal",
+      "factor": 0.7,
+      "attack": [
+        2991,
+        284,
+        2094,
+        199
+      ]
+    },
+    {
+      "monster_id": "crystal_rift_normal_12_ooze",
+      "rank": "normal",
+      "factor": 0.7,
+      "attack": [
+        599,
+        3316,
+        419,
+        2321
+      ]
+    },
+    {
+      "monster_id": "crystal_rift_elite_01_prismatic_bulwark",
+      "rank": "elite",
+      "factor": 0.7,
+      "attack": [
+        3172,
+        1561,
+        2220,
+        1093
+      ]
+    },
+    {
+      "monster_id": "crystal_rift_elite_02_choir_of_shards",
+      "rank": "elite",
+      "factor": 0.7,
+      "attack": [
+        1301,
+        3908,
+        911,
+        2736
+      ]
+    },
+    {
+      "monster_id": "crystal_rift_elite_03_riftclaw_prowler",
+      "rank": "elite",
+      "factor": 0.7,
+      "attack": [
+        3398,
+        1522,
+        2379,
+        1065
+      ]
+    },
+    {
+      "monster_id": "crystal_rift_elite_04_crystal_warden",
+      "rank": "elite",
+      "factor": 0.7,
+      "attack": [
+        3680,
+        2254,
+        2576,
+        1578
+      ]
+    },
+    {
+      "monster_id": "crystal_rift_boss_01_the_crystal_king",
+      "rank": "boss",
+      "skill": "boss_slam",
+      "coefficient": 1.8
+    },
+    {
+      "monster_id": "crystal_rift_boss_01_the_crystal_king",
+      "rank": "boss",
+      "skill": "boss_nova",
+      "coefficient": 2.0
+    },
+    {
+      "monster_id": "crystal_rift_boss_02_the_rift_sovereign",
+      "rank": "boss",
+      "skill": "boss_nova",
+      "coefficient": 2.0
+    },
+    {
+      "monster_id": "voidborne_citadel_normal_01_sentinel",
+      "rank": "normal",
+      "factor": 0.5,
+      "attack": [
+        3163,
+        301,
+        1582,
+        150
+      ]
+    },
+    {
+      "monster_id": "voidborne_citadel_normal_02_imp",
+      "rank": "normal",
+      "factor": 0.5,
+      "attack": [
+        3242,
+        385,
+        1621,
+        192
+      ]
+    },
+    {
+      "monster_id": "voidborne_citadel_normal_03_adept",
+      "rank": "normal",
+      "factor": 0.5,
+      "attack": [
+        650,
+        3593,
+        325,
+        1796
+      ]
+    },
+    {
+      "monster_id": "voidborne_citadel_normal_04_hound",
+      "rank": "normal",
+      "factor": 0.5,
+      "attack": [
+        3369,
+        677,
+        1684,
+        338
+      ]
+    },
+    {
+      "monster_id": "voidborne_citadel_normal_05_spark",
+      "rank": "normal",
+      "factor": 0.5,
+      "attack": [
+        423,
+        4235,
+        212,
+        2118
+      ]
+    },
+    {
+      "monster_id": "voidborne_citadel_normal_06_brute",
+      "rank": "normal",
+      "factor": 0.5,
+      "attack": [
+        3898,
+        367,
+        1949,
+        184
+      ]
+    },
+    {
+      "monster_id": "voidborne_citadel_normal_07_guardian",
+      "rank": "normal",
+      "factor": 0.5,
+      "attack": [
+        2475,
+        1579,
+        1238,
+        790
+      ]
+    },
+    {
+      "monster_id": "voidborne_citadel_normal_08_cultist",
+      "rank": "normal",
+      "factor": 0.5,
+      "attack": [
+        3524,
+        462,
+        1762,
+        231
+      ]
+    },
+    {
+      "monster_id": "voidborne_citadel_normal_09_legionnaire",
+      "rank": "normal",
+      "factor": 0.5,
+      "attack": [
+        2527,
+        2567,
+        1264,
+        1284
+      ]
+    },
+    {
+      "monster_id": "voidborne_citadel_normal_10_wisp",
+      "rank": "normal",
+      "factor": 0.5,
+      "attack": [
+        3163,
+        376,
+        1582,
+        188
+      ]
+    },
+    {
+      "monster_id": "voidborne_citadel_normal_11_scarab",
+      "rank": "normal",
+      "factor": 0.5,
+      "attack": [
+        3242,
+        308,
+        1621,
+        154
+      ]
+    },
+    {
+      "monster_id": "voidborne_citadel_normal_12_slime",
+      "rank": "normal",
+      "factor": 0.5,
+      "attack": [
+        650,
+        3593,
+        325,
+        1796
+      ]
+    },
+    {
+      "monster_id": "voidborne_citadel_elite_01_citadel_bulwark",
+      "rank": "elite",
+      "factor": 0.5,
+      "attack": [
+        3437,
+        1691,
+        1718,
+        846
+      ]
+    },
+    {
+      "monster_id": "voidborne_citadel_elite_02_void_cantor",
+      "rank": "elite",
+      "factor": 0.5,
+      "attack": [
+        1409,
+        4235,
+        704,
+        2118
+      ]
+    },
+    {
+      "monster_id": "voidborne_citadel_elite_03_night_riftstalker",
+      "rank": "elite",
+      "factor": 0.5,
+      "attack": [
+        3682,
+        1650,
+        1841,
+        825
+      ]
+    },
+    {
+      "monster_id": "voidborne_citadel_elite_04_dread_marshal",
+      "rank": "elite",
+      "factor": 0.5,
+      "attack": [
+        3988,
+        2443,
+        1994,
+        1222
+      ]
+    },
+    {
+      "monster_id": "voidborne_citadel_boss_01_the_null_commander",
+      "rank": "boss",
+      "skill": "boss_slam",
+      "coefficient": 1.8
+    },
+    {
+      "monster_id": "voidborne_citadel_boss_01_the_null_commander",
+      "rank": "boss",
+      "skill": "boss_nova",
+      "coefficient": 2.0
+    },
+    {
+      "monster_id": "voidborne_citadel_boss_02_the_void_herald",
+      "rank": "boss",
+      "skill": "boss_nova",
+      "coefficient": 2.0
+    },
+    {
+      "monster_id": "astral_wastes_normal_01_carapace",
+      "rank": "normal",
+      "factor": 0.35,
+      "attack": [
+        3061,
+        291,
+        1071,
+        102
+      ]
+    },
+    {
+      "monster_id": "astral_wastes_normal_02_wisp",
+      "rank": "normal",
+      "factor": 0.35,
+      "attack": [
+        3137,
+        373,
+        1098,
+        131
+      ]
+    },
+    {
+      "monster_id": "astral_wastes_normal_03_acolyte",
+      "rank": "normal",
+      "factor": 0.35,
+      "attack": [
+        629,
+        3478,
+        220,
+        1217
+      ]
+    },
+    {
+      "monster_id": "astral_wastes_normal_04_riftstalker",
+      "rank": "normal",
+      "factor": 0.35,
+      "attack": [
+        3260,
+        655,
+        1141,
+        229
+      ]
+    },
+    {
+      "monster_id": "astral_wastes_normal_05_drake",
+      "rank": "normal",
+      "factor": 0.35,
+      "attack": [
+        409,
+        4099,
+        143,
+        1435
+      ]
+    },
+    {
+      "monster_id": "astral_wastes_normal_06_brute",
+      "rank": "normal",
+      "factor": 0.35,
+      "attack": [
+        3773,
+        355,
+        1321,
+        124
+      ]
+    },
+    {
+      "monster_id": "astral_wastes_normal_07_sentinel",
+      "rank": "normal",
+      "factor": 0.35,
+      "attack": [
+        2395,
+        1528,
+        838,
+        535
+      ]
+    },
+    {
+      "monster_id": "astral_wastes_normal_08_ranger",
+      "rank": "normal",
+      "factor": 0.35,
+      "attack": [
+        3410,
+        447,
+        1194,
+        156
+      ]
+    },
+    {
+      "monster_id": "astral_wastes_normal_09_constellation",
+      "rank": "normal",
+      "factor": 0.35,
+      "attack": [
+        2445,
+        2484,
+        856,
+        869
+      ]
+    },
+    {
+      "monster_id": "astral_wastes_normal_10_sprite",
+      "rank": "normal",
+      "factor": 0.35,
+      "attack": [
+        3061,
+        364,
+        1071,
+        127
+      ]
+    },
+    {
+      "monster_id": "astral_wastes_normal_11_scarab",
+      "rank": "normal",
+      "factor": 0.35,
+      "attack": [
+        3137,
+        298,
+        1098,
+        104
+      ]
+    },
+    {
+      "monster_id": "astral_wastes_normal_12_ooze",
+      "rank": "normal",
+      "factor": 0.35,
+      "attack": [
+        629,
+        3478,
+        220,
+        1217
+      ]
+    },
+    {
+      "monster_id": "astral_wastes_elite_01_eclipse_arbiter",
+      "rank": "elite",
+      "factor": 0.35,
+      "attack": [
+        3327,
+        1637,
+        1164,
+        573
+      ]
+    },
+    {
+      "monster_id": "astral_wastes_elite_02_astral_seer",
+      "rank": "elite",
+      "factor": 0.35,
+      "attack": [
+        1364,
+        4099,
+        477,
+        1435
+      ]
+    },
+    {
+      "monster_id": "astral_wastes_elite_03_phaseclaw_alpha",
+      "rank": "elite",
+      "factor": 0.35,
+      "attack": [
+        3563,
+        1597,
+        1247,
+        559
+      ]
+    },
+    {
+      "monster_id": "astral_wastes_elite_04_starforged_executioner",
+      "rank": "elite",
+      "factor": 0.35,
+      "attack": [
+        3859,
+        2364,
+        1351,
+        827
+      ]
+    },
+    {
+      "monster_id": "astral_wastes_boss_01_the_astral_devourer",
+      "rank": "boss",
+      "skill": "boss_slam",
+      "coefficient": 1.8
+    },
+    {
+      "monster_id": "astral_wastes_boss_01_the_astral_devourer",
+      "rank": "boss",
+      "skill": "boss_nova",
+      "coefficient": 2.0
+    },
+    {
+      "monster_id": "astral_wastes_boss_02_the_last_star",
+      "rank": "boss",
+      "skill": "boss_nova",
+      "coefficient": 2.0
+    }
+  ]
+}

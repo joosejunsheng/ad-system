@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Voidiron Axe</title>
+<desc>First Forge equipment illustration; axe. Hand-authored flat facets, warm contours, transparent ground.</desc>
+<g stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(30 128 128)"><path d="M119 57 L137 55 L137 218 L130 228 L118 224 Z" fill="#766b80" stroke="#603d3c" stroke-width="4.5" /><polygon points="118,162 139,162 139,211 117,216" fill="#343039" stroke="#603d3c" stroke-width="4.5"/><path d="M120 174 L136 180 M120 187 L136 193 M120 201 L136 206" fill="none" stroke="#8d8291" stroke-width="3"/><path d="M135 63 L164 59 L185 38 L195 68 L192 104 L175 134 L149 146 L156 123 L173 108 L174 92 L139 98 Z" fill="#514654" stroke="#603d3c" stroke-width="4.5" /><polygon points="185,38 195,68 192,104 175,134 149,146 162,129 182,101 185,65" fill="#8d8291" stroke="none" stroke-width="4.5"/><path d="M118 66 L93 55 L75 62 L62 83 L78 76 L91 90 L118 96 Z" fill="#343039" stroke="#603d3c" stroke-width="4.5" /><polygon points="116,58 139,58 143,102 115,105" fill="#514654" stroke="#603d3c" stroke-width="4.5"/><polygon points="120,64 132,63 134,96 121,97" fill="#8d8291" stroke="none" stroke-width="4.5"/><path d="M173 74 L179 69" fill="none" stroke="#b2a4ac" stroke-width="3"/></g>
+</g>
+</svg>

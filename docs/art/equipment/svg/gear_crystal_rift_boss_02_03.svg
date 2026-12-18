@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 18 Ring Placeholder CR Boss 2-3</title>
+<desc>First Forge ring; slate-blue cut plates, amethyst facets and stone prongs. Ceremonial sculpted construction with a distinct silhouette. Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M 128 87 C 44 87 44 225 128 225 C 212 225 212 87 128 87 Z M 128 118 C 169 118 169 195 128 195 C 87 195 87 118 128 118 Z" fill="#af8ac6" stroke="#603d3c" stroke-width="4.5" fill-rule="evenodd"/>
+<path d="M 78 72 L 105 35 L 151 35 L 178 72 L 168 109 L 146 125 L 110 125 L 88 109 Z" fill="#535f7a" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 92 73 L 111 49 L 145 49 L 164 73 L 156 99 L 141 111 L 115 111 L 100 99 Z" fill="#af8ac6" stroke="#603d3c" stroke-width="4.5"/>
+<polygon points="111,49 128,73 128,111 141,111 156,99 164,73 145,49" fill="#b3c9d7"/>
+<path d="M 92 73 L 128 73 L 164 73 M 128 73 L 128 111" fill="none" stroke="#603d3c" stroke-width="3"/>
+<path d="M 71 129 L 89 125 L 94 148 L 78 159 Z" fill="#6d8199" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 185 129 L 167 125 L 162 148 L 178 159 Z" fill="#6d8199" stroke="#603d3c" stroke-width="4.5"/>
+</g>
+</svg>

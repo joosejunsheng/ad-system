@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Gnawer</title>
+<desc>Original creature study. Flat muted material facets on a transparent canvas.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M170 157 Q222 167 218 124 L207 111 L216 104 Q234 121 228 155 Q216 184 175 180Z" fill="#a29481"/>
+<path d="M103 161 L97 194 L123 200 L139 169Z M155 161 L159 192 L186 197 L181 168Z" fill="#8c8071"/>
+<path d="M83 125 Q112 91 158 111 Q192 123 188 157 L167 181 L115 179 L85 156Z" fill="#a4977c"/>
+<path d="M113 111 L125 91 L146 84 L163 102 L184 112 L182 135 L159 139 L144 124Z" fill="#989783"/>
+<polygon points="127,96 146,92 153,105 137,113" fill="#beb59a" stroke="none"/>
+<path d="M62 113 Q50 90 65 77 Q84 73 92 106Z M85 112 Q84 90 101 87 Q115 91 110 114Z" fill="#b8a58a"/>
+<path d="M69 109 L97 108 L114 129 L105 154 L77 165 L46 152 L42 134Z" fill="#c0ac8b"/>
+<path d="M45 136 L72 130 L83 139 L76 156 L49 153Z" fill="#d0b99a"/>
+<path d="M61 153 L61 181 L78 181 L81 153Z M82 151 L85 174 L97 170 L96 147Z" fill="#e1c89a"/>
+<polygon points="41,133 53,129 57,139 47,144" fill="#72564a"/>
+<ellipse cx="85" cy="125" rx="4" ry="6" fill="#433638" stroke="none"/><ellipse cx="84" cy="123" rx="1.4" ry="1.8" fill="#f3dfaf" stroke="none"/>
+<path d="M100 115 L87 117" fill="none"/>
+</g></svg>

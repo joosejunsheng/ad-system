@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Trailbread</title>
+<desc>Legacy prototype item; no canonical replacement or new gameplay effect is implied.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M39 144 Q43 103 93 80 Q148 56 189 83 Q218 104 218 144 L206 171 Q170 198 107 199 Q63 197 42 173 Z" fill="#ad744e"/>
+<path d="M39 144 Q43 103 93 80 Q148 56 189 83 Q209 98 212 119 Q187 150 124 166 Q70 177 39 153 Z" fill="#d3a264" stroke-width="3"/>
+<path d="M55 130 Q80 88 128 81 Q170 72 191 96 Q150 87 119 105 L82 144 Z" fill="#e3bb7d" stroke="none"/>
+<path d="M84 111 Q98 116 101 140 L113 136 Q113 113 97 103 Z M120 93 Q139 102 143 126 L156 121 Q152 98 134 87 Z M160 89 Q180 96 184 111 L193 105 Q184 89 173 87 Z" fill="#936344" stroke-width="3"/>
+<path d="M59 173 L73 179 M155 183 L171 178 M187 171 L196 167" fill="none" stroke-width="3"/>
+<path d="M76 192 L95 218 L146 218 L163 190 L146 160 L95 165 Z" fill="#a99d79"/>
+<path d="M95 165 L108 193 L95 218 M146 160 L131 190 L146 218" fill="none" stroke="#d5c69d" stroke-width="4"/>
+<path d="M88 194 L153 190" fill="none" stroke-width="3"/>
+</g>
+</svg>

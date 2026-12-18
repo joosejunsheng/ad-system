@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 10 Ring Placeholder SR Boss 2-3</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M128 78C49 78 43 213 128 222 213 213 207 78 128 78ZM128 110C180 110 178 188 128 195 78 188 76 110 128 110Z" fill="#b4b5a9" fill-rule="evenodd"/>
+<path d="M128 30 152 54 179 58 167 89 178 118 146 122 128 143 110 122 78 118 89 89 77 58 104 54Z" fill="#577080" />
+<path d="M128 46 156 85 128 124 100 85Z" fill="#d0dad7" />
+<path d="M128 46V124L156 85Z" fill="#8fabb7" />
+<path d="M72 156 88 166M184 156 168 166" fill="none" stroke-width="3"/>
+</g>
+</svg>

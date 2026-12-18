@@ -1,0 +1,54 @@
+# Batch 02 — catalogue entries 21–70
+
+All 50 SVGs, four PNG sizes per item, raster checks and five visual detail sheets verified. User review and integration remain separate.
+
+- [x] 021 `gear_shield_02` — Tin Shield: SVG, four PNG sizes, render and visual check.
+- [x] 022 `gear_helm_02` — Tin Helm: SVG, four PNG sizes, render and visual check.
+- [x] 023 `gear_chest_02` — Tin Chest: SVG, four PNG sizes, render and visual check.
+- [x] 024 `gear_legs_02` — Tin Legs: SVG, four PNG sizes, render and visual check.
+- [x] 025 `gear_gloves_02` — Tin Gloves: SVG, four PNG sizes, render and visual check.
+- [x] 026 `gear_boots_02` — Tin Boots: SVG, four PNG sizes, render and visual check.
+- [x] 027 `gear_amulet_02` — Agate Amulet: SVG, four PNG sizes, render and visual check.
+- [x] 028 `gear_ring_02` — Agate Ring: SVG, four PNG sizes, render and visual check.
+- [x] 029 `gear_earring_02` — Agate Earring: SVG, four PNG sizes, render and visual check.
+- [x] 030 `hidden_02` — Briar Oath: SVG, four PNG sizes, render and visual check.
+- [x] 031 `gear_sword_03` — Iron Sword: SVG, four PNG sizes, render and visual check.
+- [x] 032 `gear_axe_03` — Iron Axe: SVG, four PNG sizes, render and visual check.
+- [x] 033 `gear_dagger_03` — Iron Dagger: SVG, four PNG sizes, render and visual check.
+- [x] 034 `gear_bow_03` — Pine Bow: SVG, four PNG sizes, render and visual check.
+- [x] 035 `gear_staff_03` — Pine Staff: SVG, four PNG sizes, render and visual check.
+- [x] 036 `gear_shield_03` — Iron Shield: SVG, four PNG sizes, render and visual check.
+- [x] 037 `gear_helm_03` — Iron Helm: SVG, four PNG sizes, render and visual check.
+- [x] 038 `gear_chest_03` — Iron Chest: SVG, four PNG sizes, render and visual check.
+- [x] 039 `gear_legs_03` — Iron Legs: SVG, four PNG sizes, render and visual check.
+- [x] 040 `gear_gloves_03` — Iron Gloves: SVG, four PNG sizes, render and visual check.
+- [x] 041 `gear_boots_03` — Iron Boots: SVG, four PNG sizes, render and visual check.
+- [x] 042 `gear_amulet_03` — Jasper Amulet: SVG, four PNG sizes, render and visual check.
+- [x] 043 `gear_ring_03` — Jasper Ring: SVG, four PNG sizes, render and visual check.
+- [x] 044 `gear_earring_03` — Jasper Earring: SVG, four PNG sizes, render and visual check.
+- [x] 045 `hidden_03` — Howl Between Leaves: SVG, four PNG sizes, render and visual check.
+- [x] 046 `gear_sword_04` — Coalstone Sword: SVG, four PNG sizes, render and visual check.
+- [x] 047 `gear_axe_04` — Coalstone Axe: SVG, four PNG sizes, render and visual check.
+- [x] 048 `gear_dagger_04` — Coalstone Dagger: SVG, four PNG sizes, render and visual check.
+- [x] 049 `gear_bow_04` — Oak Bow: SVG, four PNG sizes, render and visual check.
+- [x] 050 `gear_staff_04` — Oak Staff: SVG, four PNG sizes, render and visual check.
+- [x] 051 `gear_shield_04` — Coalstone Shield: SVG, four PNG sizes, render and visual check.
+- [x] 052 `gear_helm_04` — Coalstone Helm: SVG, four PNG sizes, render and visual check.
+- [x] 053 `gear_chest_04` — Coalstone Chest: SVG, four PNG sizes, render and visual check.
+- [x] 054 `gear_legs_04` — Coalstone Legs: SVG, four PNG sizes, render and visual check.
+- [x] 055 `gear_gloves_04` — Coalstone Gloves: SVG, four PNG sizes, render and visual check.
+- [x] 056 `gear_boots_04` — Coalstone Boots: SVG, four PNG sizes, render and visual check.
+- [x] 057 `gear_amulet_04` — Carnelian Amulet: SVG, four PNG sizes, render and visual check.
+- [x] 058 `gear_ring_04` — Carnelian Ring: SVG, four PNG sizes, render and visual check.
+- [x] 059 `gear_earring_04` — Carnelian Earring: SVG, four PNG sizes, render and visual check.
+- [x] 060 `hidden_04` — Wellkeeper’s Promise: SVG, four PNG sizes, render and visual check.
+- [x] 061 `gear_sword_05` — Silver Sword: SVG, four PNG sizes, render and visual check.
+- [x] 062 `gear_axe_05` — Silver Axe: SVG, four PNG sizes, render and visual check.
+- [x] 063 `gear_dagger_05` — Silver Dagger: SVG, four PNG sizes, render and visual check.
+- [x] 064 `gear_bow_05` — Maple Bow: SVG, four PNG sizes, render and visual check.
+- [x] 065 `gear_staff_05` — Maple Staff: SVG, four PNG sizes, render and visual check.
+- [x] 066 `gear_shield_05` — Silver Shield: SVG, four PNG sizes, render and visual check.
+- [x] 067 `gear_helm_05` — Silver Helm: SVG, four PNG sizes, render and visual check.
+- [x] 068 `gear_chest_05` — Silver Chest: SVG, four PNG sizes, render and visual check.
+- [x] 069 `gear_legs_05` — Silver Legs: SVG, four PNG sizes, render and visual check.
+- [x] 070 `gear_gloves_05` — Silver Gloves: SVG, four PNG sizes, render and visual check.

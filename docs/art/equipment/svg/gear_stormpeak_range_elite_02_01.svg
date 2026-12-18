@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 10 Bow Placeholder SR Elite 2-1</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M81 29 126 48 154 78 166 113 159 128 166 143 154 178 126 208 81 227 94 205 132 173 143 141 139 128 143 115 132 83 94 51Z" fill="#577080" />
+<path d="M81 29 126 48 154 78 140 84 114 60 94 51Z" fill="#d0dad7" />
+<path d="M140 172 154 178 126 208 81 227 94 205 114 196Z" fill="#d0dad7" />
+<path d="M139 108H164V148H139Z" fill="#79747a" />
+<path d="M82 31 108 128 82 225" fill="none" stroke-width="3"/>
+<path d="M105 125H206V131H105Z" fill="#b4b5a9" />
+<path d="M200 116 221 128 200 140Z" fill="#d0dad7" />
+<path d="M161 82 178 67 174 91 164 107Z" fill="#e0d8c7" />
+<path d="M148 118H157M148 138H157" fill="none" stroke-width="3"/>
+</g>
+</svg>

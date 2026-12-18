@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 8 Boots Placeholder SA Elite 2-2</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M56 46 108 50 103 164 116 192V210H35V190L60 167Z" fill="#916b59" />
+<path d="M52 45 110 49 109 73 53 69Z" fill="#bc9465" />
+<path d="M64 82 97 85 92 154 70 166Z" fill="#729494" />
+<path d="M59 170 84 180 108 186 116 199H36L40 188Z" fill="#adc1b4" />
+<path d="M35 200H116V214H35Z" fill="#46676c" />
+<path d="M61 108H101V125H61Z" fill="#bc9465" />
+<path d="M75 91 72 103M77 132 75 146" fill="none" stroke-width="3"/>
+<g transform="translate(256 0) scale(-1 1)"><path d="M56 46 108 50 103 164 116 192V210H35V190L60 167Z" fill="#916b59" /><path d="M52 45 110 49 109 73 53 69Z" fill="#bc9465" /><path d="M64 82 97 85 92 154 70 166Z" fill="#729494" /><path d="M59 170 84 180 108 186 116 199H36L40 188Z" fill="#adc1b4" /><path d="M35 200H116V214H35Z" fill="#46676c" /><path d="M61 108H101V125H61Z" fill="#bc9465" /><path d="M75 91 72 103M77 132 75 146" fill="none" stroke-width="3"/></g>
+</g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 15 Legs Placeholder VE Normal 1-1</title>
+<desc>First Forge legs; forest-green living bark, folded vine leaves and old-gold bindings. Practical fitted construction. Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M 73 42 Q 128 52 183 42 L 181 112 L 169 219 L 138 213 L 128 123 L 117 213 L 86 219 L 75 112 Z" fill="#795b43" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 73 42 Q 128 53 183 42 L 182 65 Q 128 77 74 65 Z" fill="#bda56a" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 78 77 Q 114 78 115 108 L 108 194 L 87 206 L 79 161 Z" fill="#537756" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 92 92 Q 105 132 94 181" fill="none" stroke="#bda56a" stroke-width="4.5"/>
+<path d="M 140 77 Q 176 78 177 108 L 170 194 L 149 206 L 141 161 Z" fill="#537756" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 154 92 Q 167 132 156 181" fill="none" stroke="#bda56a" stroke-width="4.5"/>
+</g>
+</svg>

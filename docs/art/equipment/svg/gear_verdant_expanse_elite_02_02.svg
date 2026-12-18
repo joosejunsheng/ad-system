@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 16 Boots Placeholder VE Elite 2-2</title>
+<desc>First Forge boots; forest-green living bark, folded vine leaves and old-gold bindings. Articulated layered construction. Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M 62 43 L 110 48 L 104 120 L 105 171 L 111 206 L 90 220 L 35 217 L 33 196 L 62 174 L 58 116 Z" fill="#795b43" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 57 40 Q 86 54 113 44 L 108 83 Q 81 96 58 73 Z" fill="#537756" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 67 94 Q 92 85 102 106 L 98 151 L 71 169 L 63 142 Z" fill="#537756" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 72 103 L 92 143" fill="none" stroke="#8ca673" stroke-width="5"/>
+<path d="M 67 168 Q 94 169 106 201 L 91 211 L 42 206 Q 47 185 67 168 Z" fill="#537756" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 44 199 Q 68 196 78 179" fill="none" stroke="#bda56a" stroke-width="5"/>
+<g transform="translate(256 0) scale(-1 1)">
+<path d="M 62 43 L 110 48 L 104 120 L 105 171 L 111 206 L 90 220 L 35 217 L 33 196 L 62 174 L 58 116 Z" fill="#795b43" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 57 40 Q 86 54 113 44 L 108 83 Q 81 96 58 73 Z" fill="#537756" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 67 94 Q 92 85 102 106 L 98 151 L 71 169 L 63 142 Z" fill="#537756" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 72 103 L 92 143" fill="none" stroke="#8ca673" stroke-width="5"/>
+<path d="M 67 168 Q 94 169 106 201 L 91 211 L 42 206 Q 47 185 67 168 Z" fill="#537756" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 44 199 Q 68 196 78 179" fill="none" stroke="#bda56a" stroke-width="5"/>
+</g>
+</g>
+</svg>

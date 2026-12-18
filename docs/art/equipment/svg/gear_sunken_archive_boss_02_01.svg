@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 8 Axe Placeholder SA Boss 2-1</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(13 128 128)">
+<path d="M119 57H136V225H119Z" fill="#916b59" />
+<path d="M115 163H140V178H115ZM115 206H140V222H115Z" fill="#bc9465" />
+<path d="M113 60 78 43 51 52Q76 90 49 135L80 148 114 123 139 121 173 148 207 134Q181 90 205 52L174 43 140 60Z" fill="#bc9465" />
+<path d="M105 70 80 57 66 62Q82 95 66 125L80 132 106 112ZM148 70 172 57 189 62Q174 95 190 125L176 132 148 112Z" fill="#729494" />
+<path d="M116 52H138V130H116Z" fill="#46676c" />
+<path d="M116 79H138V100H116Z" fill="#d8c6a0" />
+</g>
+</g>
+</svg>

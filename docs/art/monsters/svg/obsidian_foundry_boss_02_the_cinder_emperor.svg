@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>The Cinder Emperor</title>
+<desc>Original creature illustration. Transparent flat-facet elemental anatomy; boss silhouette.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M104 81 L71 60 59 29 48 52 57 93 27 123 42 163 24 194 68 186 80 217 113 201 130 232 149 203 181 220 190 189 230 197 212 163 229 124 198 94 205 54 193 26 180 61 152 82Z" fill="#44434e"/>
+<polygon points="32,126 64,107 87,123 83,168 56,176 48,151" fill="#996657"/>
+<polygon points="224,126 192,107 169,123 173,168 200,176 208,151" fill="#996657"/>
+<polygon points="77,107 105,88 151,88 180,107 167,165 143,185 110,181 88,159" fill="#62616a"/>
+<polygon points="81,109 104,98 113,123 92,137" fill="#8a8586"/>
+<polygon points="152,98 175,109 164,137 144,123" fill="#8a8586"/>
+<polygon points="111,114 143,114 158,146 143,176 115,175 98,145" fill="#996657"/>
+<polygon points="121,118 136,120 145,143 136,164 120,162 110,143" fill="#c78354"/>
+<polygon points="128,131 137,145 128,155 119,145" fill="#dbb477"/>
+<polygon points="95,83 88,53 105,64 116,25 130,55 151,28 149,64 169,49 161,85 141,106 113,103" fill="#c78354"/>
+<polygon points="112,73 122,52 131,74 144,59 144,87 130,97 115,88" fill="#dbb477"/>
+<polygon points="109,80 124,84 121,92 111,90" fill="#34323c"/>
+<polygon points="133,84 150,77 146,90 135,93" fill="#34323c"/>
+<polygon points="107,180 126,191 145,181 164,207 144,201 131,225 119,202 94,212" fill="#c78354"/>
+<polygon points="45,127 61,119 67,140 61,158 51,147" fill="#c78354"/>
+<polygon points="211,127 195,119 189,140 195,158 205,147" fill="#c78354"/>
+</g>
+</svg>

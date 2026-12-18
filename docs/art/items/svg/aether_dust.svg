@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Aether Dust</title>
+<desc>Aether Dust, monster residue shown as a cloth pouch and a small loose pile. No spending use or new gameplay effect is implied.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M67 72 L56 44 L84 49 L102 40 L119 53 L144 47 L133 78 L158 118 L163 166 L147 196 L111 210 L66 199 L45 172 L48 120 Z" fill="#b49478"/>
+<path d="M67 80 L83 113 L76 176 L103 204 L66 195 L50 169 L54 122 Z" fill="#907268" stroke="none"/>
+<path d="M112 83 L138 121 L145 166 L129 189 L108 193 L115 154 Z" fill="#cfb297" stroke="none"/>
+<path d="M62 77 Q99 89 137 76 L137 88 Q100 99 62 89 Z" fill="#897773"/>
+<path d="M108 90 Q147 92 145 110 M108 90 L122 119" fill="none" stroke-width="3"/>
+<path d="M112 198 L137 177 L151 157 L169 166 L184 186 L206 190 L222 208 L184 218 L137 215 Z" fill="#a89db5"/>
+<path d="M137 177 L151 157 L169 166 L158 190 L181 206 L137 215 L112 198 Z" fill="#d2c5d7" stroke="none"/>
+<path d="M158 190 L184 186 L206 190 L222 208 L181 206 Z" fill="#83778f" stroke="none"/>
+<path d="M139 194 L145 187 M177 198 L181 201" fill="none" stroke-width="3"/>
+<polygon points="194,168 201,162 207,170 201,177" fill="#b9acc3" stroke-width="3"/>
+<circle cx="221" cy="184" r="4" fill="#a89db5" stroke="none"/>
+</g>
+</svg>

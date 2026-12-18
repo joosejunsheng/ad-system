@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 8 Sword Placeholder SA Elite 3-1</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(32 128 128)">
+<path d="M128 27 146 58 140 159H116L110 58Z" fill="#729494" />
+<path d="M128 27V159H116L110 58Z" fill="#adc1b4" />
+<path d="M88 154 107 146 128 157 149 146 168 154 160 170 128 171 96 170Z" fill="#bc9465" />
+<path d="M117 172H139V208H117Z" fill="#916b59" />
+<path d="M113 208H143V224H113Z" fill="#729494" />
+<path d="M119 181H137M119 195H137" fill="none" stroke-width="3"/>
+</g>
+</g>
+</svg>

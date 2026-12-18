@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Antlered Ring</title>
+<desc>A copper ring crowned by forked antlers surrounding a muted green stone; a clear open band.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><path d="M189 155 A61 65 0 1 0 67 155 A61 65 0 1 0 189 155 Z M171 155 A43 47 0 1 0 85 155 A43 47 0 1 0 171 155 Z" fill="#c58e66" fill-rule="evenodd"/><path d="M81 147 Q92 107 128 106 Q164 107 175 147 L168 124 Q159 91 128 91 Q97 91 87 122 Z" fill="#e0c49a"/><path d="M111 109 L94 82 L91 56 L75 39 M92 65 L106 48 M94 81 L76 74 L64 57 M145 109 L163 83 L165 57 L181 39 M165 66 L151 49 M162 81 L181 75 L192 57" fill="#e0c49a" stroke-width="8"/><polygon points="128,72 149,92 142,116 114,116 106,92" fill="#92966b"/><polygon points="128,77 127,109 112,92" fill="#bac09a" stroke-width="0"/><path d="M92 184 L99 192 M159 190 L164 181" fill="#e1d7b9" stroke-width="3"/></g>
+</svg>

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "crystal_rift_boss_01_the_crystal_king",
+    "svg_sha256": "542074dc5a599f8339254a65140668d46befd8784a309c3246a12eb7aba5477b",
+    "png_sha256": "4a96367d2ab0f4a7bd175644b89bf93dadfec4ddf63a567c40a0e41361ca6778",
+    "size": 40,
+    "opaque": 904,
+    "edge": 0
+  },
+  {
+    "id": "crystal_rift_boss_01_the_crystal_king",
+    "svg_sha256": "542074dc5a599f8339254a65140668d46befd8784a309c3246a12eb7aba5477b",
+    "png_sha256": "c04b728128cf024f93730f5d51bcf3f4fdc0e4d4754b6e0220af329c0654ccb1",
+    "size": 64,
+    "opaque": 2209,
+    "edge": 0
+  },
+  {
+    "id": "crystal_rift_boss_01_the_crystal_king",
+    "svg_sha256": "542074dc5a599f8339254a65140668d46befd8784a309c3246a12eb7aba5477b",
+    "png_sha256": "3cf85702c6eb00a9cd9de70c7d3c8eee8899d7aa3d81d878a00e4782b59ba00f",
+    "size": 128,
+    "opaque": 8345,
+    "edge": 0
+  },
+  {
+    "id": "crystal_rift_boss_01_the_crystal_king",
+    "svg_sha256": "542074dc5a599f8339254a65140668d46befd8784a309c3246a12eb7aba5477b",
+    "png_sha256": "0383a2ef46f95e6d8602495c2e5c47118460cb0edf954457944a1e267f5defb9",
+    "size": 256,
+    "opaque": 33026,
+    "edge": 0
+  },
+  {
+    "id": "crystal_rift_boss_02_the_rift_sovereign",
+    "svg_sha256": "b866804ad4c75c0e3defb2cffeea23a887cf1f8f932de018f9c18ad6b17b4938",
+    "png_sha256": "0e56d1a0b9c1869f7987528150a7eee586d21d92d0b18bc5e80d3863f94a1fa1",
+    "size": 40,
+    "opaque": 817,
+    "edge": 0
+  },
+  {
+    "id": "crystal_rift_boss_02_the_rift_sovereign",
+    "svg_sha256": "b866804ad4c75c0e3defb2cffeea23a887cf1f8f932de018f9c18ad6b17b4938",
+    "png_sha256": "55e53f83765f37372118cdbb39f95ec7d83ba9ed2025d444ad7a0711624d94c3",
+    "size": 64,
+    "opaque": 2004,
+    "edge": 0
+  },
+  {
+    "id": "crystal_rift_boss_02_the_rift_sovereign",
+    "svg_sha256": "b866804ad4c75c0e3defb2cffeea23a887cf1f8f932de018f9c18ad6b17b4938",
+    "png_sha256": "496fe1f87968533f545eb7d27077ae5a8c7b3ddcce5ace74d05fbc93e54fc544",
+    "size": 128,
+    "opaque": 7515,
+    "edge": 0
+  },
+  {
+    "id": "crystal_rift_boss_02_the_rift_sovereign",
+    "svg_sha256": "b866804ad4c75c0e3defb2cffeea23a887cf1f8f932de018f9c18ad6b17b4938",
+    "png_sha256": "ba4fa3cc3016a8f575dc6a83a93ee77eecd1db7dbd9344ed9c9f095cc0e8442a",
+    "size": 256,
+    "opaque": 29536,
+    "edge": 0
+  }
+]

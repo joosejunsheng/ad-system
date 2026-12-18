@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Quarry Siren</title>
+<desc>Original creature study. Flat muted material facets on a transparent canvas.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M101 158 L76 179 L57 216 L90 211 L111 225 L133 208 L155 225 L179 211 L201 216 L181 178 L153 155Z" fill="#969b86"/>
+<polygon points="91,184 113,176 126,196 111,214 97,202" fill="#b1ac8f" stroke="none"/>
+<path d="M93 114 L66 121 L47 151 L29 149 L41 173 L63 177 L85 148 L108 139Z M160 113 L188 121 L210 150 L228 147 L216 174 L193 178 L173 147 L150 137Z" fill="#a4a68b"/>
+<path d="M103 81 L83 58 L75 30 L96 42 L113 70Z M147 77 L163 45 L181 30 L181 65 L160 94Z" fill="#a4a68b"/>
+<path d="M97 91 L113 65 L144 65 L161 91 L157 121 L169 153 L151 181 L126 195 L101 174 L89 150 L101 120Z" fill="#b8b396"/>
+<polygon points="141,77 150,95 140,130 154,151 134,174 121,150 130,114" fill="#8d9783" stroke="none"/>
+<path d="M108 100 L121 107 L110 113Z M148 100 L135 107 L146 113Z" fill="#665e51"/>
+<path d="M119 126 L133 123 L139 137 L130 151 L119 141Z" fill="#6d705f"/>
+<path d="M91 101 L65 89 L52 57 L75 69 L93 90Z M165 99 L191 85 L206 57 L204 98 L180 119Z" fill="#a18c70"/>
+<path d="M64 132 L56 155 M190 133 L202 155 M109 162 L115 172" fill="none"/>
+</g></svg>

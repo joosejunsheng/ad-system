@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 14 Legs Placeholder MN Boss 2-2</title>
+<desc>First Forge legs; lavender-grey funerary arches, ivory bone inlay and moon clasps. Ceremonial sculpted construction with a distinct silhouette. Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M 73 48 L 183 48 L 192 102 L 174 224 L 138 224 L 128 130 L 118 224 L 82 224 L 64 102 Z" fill="#6e667e" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 73 48 L 183 48 L 190 82 L 168 118 L 128 99 L 88 118 L 66 82 Z" fill="#9993ad" stroke="#603d3c" stroke-width="4.5"/>
+<g transform="translate(128 73) scale(0.7)">
+<path d="M 0 -18 C -23 -18 -24 17 -2 20 C 7 20 14 15 17 7 C -1 15 -13 -5 0 -18 Z" fill="#ebe0c7" stroke="#603d3c" stroke-width="4.5"/>
+</g>
+<path d="M 76 120 Q 96 91 116 120 L 112 162 L 96 174 L 80 162 Z" fill="#ebe0c7" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 80 174 L 96 184 L 112 174 L 109 213 L 96 223 L 83 213 Z" fill="#9993ad" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 96 120 L 96 157" fill="none" stroke="#603d3c" stroke-width="3"/>
+<path d="M 140 120 Q 160 91 180 120 L 176 162 L 160 174 L 144 162 Z" fill="#ebe0c7" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 144 174 L 160 184 L 176 174 L 173 213 L 160 223 L 147 213 Z" fill="#9993ad" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 160 120 L 160 157" fill="none" stroke="#603d3c" stroke-width="3"/>
+</g>
+</svg>

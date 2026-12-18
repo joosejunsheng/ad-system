@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+<title id="title">Citrine</title>
+<desc id="desc">A wide golden citrine brilliant with a low crown and sharp keel. First Forge original item illustration; flat facets and a transparent background.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<polygon points="76,66 173,66 215,114 130,215 41,116" fill="#d9af52" stroke="#603d3c"/><polygon points="76,66 173,66 156,89 93,89" fill="#ffe5a0" stroke="none"/><polyline points="76,66 93,89" fill="none" stroke="#603d3c" stroke-width="2.5"/><polygon points="173,66 215,114 178,115 156,89" fill="#d9af52" stroke="none"/><polyline points="173,66 156,89" fill="none" stroke="#603d3c" stroke-width="2.5"/><polygon points="215,114 130,215 130,163 178,115" fill="#ac7c3f" stroke="none"/><polyline points="215,114 178,115" fill="none" stroke="#603d3c" stroke-width="2.5"/><polygon points="130,215 41,116 76,116 130,163" fill="#d9af52" stroke="none"/><polyline points="130,215 130,163" fill="none" stroke="#603d3c" stroke-width="2.5"/><polygon points="41,116 76,66 93,89 76,116" fill="#ffe5a0" stroke="none"/><polyline points="41,116 76,116" fill="none" stroke="#603d3c" stroke-width="2.5"/><polygon points="93,89 156,89 178,115 130,163 76,116" fill="#d9af52" stroke="#603d3c"/><polygon points="93,89 156,89 126.6,114.4 76,116" fill="#ffe5a0" stroke="none"/><polygon points="76,66 173,66 215,114 130,215 41,116" fill="none" stroke="#603d3c"/>
+</g>
+</svg>

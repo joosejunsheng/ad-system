@@ -1,0 +1,322 @@
+[
+  {
+    "id": "gear_verdant_expanse_elite_03_01",
+    "size": 40,
+    "opaque": 217,
+    "edge": 0,
+    "svg_sha256": "870d934f88fabf7aaa01002f60ee5a1d1b3b1b9c38fc0eb2c8ba7a02c90ee024",
+    "png_sha256": "54c8e2c48d2ad42df185f037583f28e04e85b633408f403d2428b82f3ff7c2aa"
+  },
+  {
+    "id": "gear_verdant_expanse_elite_03_01",
+    "size": 64,
+    "opaque": 502,
+    "edge": 0,
+    "svg_sha256": "870d934f88fabf7aaa01002f60ee5a1d1b3b1b9c38fc0eb2c8ba7a02c90ee024",
+    "png_sha256": "971c65eed22b7337377b5407e15865a0793284eefc5e6071fbbc11d1e50cc885"
+  },
+  {
+    "id": "gear_verdant_expanse_elite_03_01",
+    "size": 128,
+    "opaque": 1883,
+    "edge": 0,
+    "svg_sha256": "870d934f88fabf7aaa01002f60ee5a1d1b3b1b9c38fc0eb2c8ba7a02c90ee024",
+    "png_sha256": "3fdf61d62fd0c32265924974fe38a6339780150152f12d5965dedeec35d3f4e2"
+  },
+  {
+    "id": "gear_verdant_expanse_elite_03_01",
+    "size": 256,
+    "opaque": 7298,
+    "edge": 0,
+    "svg_sha256": "870d934f88fabf7aaa01002f60ee5a1d1b3b1b9c38fc0eb2c8ba7a02c90ee024",
+    "png_sha256": "5f4e231fc752c952bd6af7c3b301e086ee94a388dc874a980e93a745856c8277"
+  },
+  {
+    "id": "gear_verdant_expanse_elite_03_02",
+    "size": 40,
+    "opaque": 492,
+    "edge": 0,
+    "svg_sha256": "a87402932a6925d9456e7ba14d0dc22b9086be72a6f48caccfadde266db89f83",
+    "png_sha256": "100bdeef0e5a87a461ae3ccfb3d00c195e84c40e3ea3e97abf304a93b49141d1"
+  },
+  {
+    "id": "gear_verdant_expanse_elite_03_02",
+    "size": 64,
+    "opaque": 1158,
+    "edge": 0,
+    "svg_sha256": "a87402932a6925d9456e7ba14d0dc22b9086be72a6f48caccfadde266db89f83",
+    "png_sha256": "e7f52c6bf69606c55e0e9a7a47b8f6403453889213580bbf6b34938047ca102d"
+  },
+  {
+    "id": "gear_verdant_expanse_elite_03_02",
+    "size": 128,
+    "opaque": 4439,
+    "edge": 0,
+    "svg_sha256": "a87402932a6925d9456e7ba14d0dc22b9086be72a6f48caccfadde266db89f83",
+    "png_sha256": "afe35935238ab8954b029cda671d2d4ddda9296e39ecc5bdc86922a8dec8140e"
+  },
+  {
+    "id": "gear_verdant_expanse_elite_03_02",
+    "size": 256,
+    "opaque": 17307,
+    "edge": 0,
+    "svg_sha256": "a87402932a6925d9456e7ba14d0dc22b9086be72a6f48caccfadde266db89f83",
+    "png_sha256": "6d7df1e5d9aa6f66a5674d37a6b1d0efc41846629009524491cf4a72d61e1ab6"
+  },
+  {
+    "id": "gear_verdant_expanse_elite_04_01",
+    "size": 40,
+    "opaque": 173,
+    "edge": 0,
+    "svg_sha256": "fff8dd9bd590399d5dcc3ac1a4e2e494e6bb0453b1e472c852a6894005d8f9d4",
+    "png_sha256": "2e033410c6a8e7f4eb2ebca01b9f5fb94515f4f72eb201b87a1d91428f2dcd71"
+  },
+  {
+    "id": "gear_verdant_expanse_elite_04_01",
+    "size": 64,
+    "opaque": 391,
+    "edge": 0,
+    "svg_sha256": "fff8dd9bd590399d5dcc3ac1a4e2e494e6bb0453b1e472c852a6894005d8f9d4",
+    "png_sha256": "306828464bc148ce4b4ada8c3d63b40d2b2cc219445498207eb60278bae68786"
+  },
+  {
+    "id": "gear_verdant_expanse_elite_04_01",
+    "size": 128,
+    "opaque": 1414,
+    "edge": 0,
+    "svg_sha256": "fff8dd9bd590399d5dcc3ac1a4e2e494e6bb0453b1e472c852a6894005d8f9d4",
+    "png_sha256": "378e4536af8a71c6e544555349913af884cd5e00630f3603a64024c4170c859e"
+  },
+  {
+    "id": "gear_verdant_expanse_elite_04_01",
+    "size": 256,
+    "opaque": 5455,
+    "edge": 0,
+    "svg_sha256": "fff8dd9bd590399d5dcc3ac1a4e2e494e6bb0453b1e472c852a6894005d8f9d4",
+    "png_sha256": "c4fe1a990d971975d1520b1b64f03626f715ea2e86da7df6b0947c98ab70fed3"
+  },
+  {
+    "id": "gear_verdant_expanse_elite_04_02",
+    "size": 40,
+    "opaque": 490,
+    "edge": 0,
+    "svg_sha256": "c08cb798b3c9429cb952b27d84fd3789e68ef73fcb13f9b2b9578ce7f191deef",
+    "png_sha256": "e5c2da12ad20e0daee79e53306618fa750fd0c2f1d69a4a059c134e6b61592dd"
+  },
+  {
+    "id": "gear_verdant_expanse_elite_04_02",
+    "size": 64,
+    "opaque": 1219,
+    "edge": 0,
+    "svg_sha256": "c08cb798b3c9429cb952b27d84fd3789e68ef73fcb13f9b2b9578ce7f191deef",
+    "png_sha256": "3468c7953fe7acf291622557ab0e03dfc3509624952c1f01e4ff1890d149cebb"
+  },
+  {
+    "id": "gear_verdant_expanse_elite_04_02",
+    "size": 128,
+    "opaque": 4828,
+    "edge": 0,
+    "svg_sha256": "c08cb798b3c9429cb952b27d84fd3789e68ef73fcb13f9b2b9578ce7f191deef",
+    "png_sha256": "fbcea8e58b130f696cb118e9825002907d03c2e68ce57ad4b8e7a0d492ef00d1"
+  },
+  {
+    "id": "gear_verdant_expanse_elite_04_02",
+    "size": 256,
+    "opaque": 19144,
+    "edge": 0,
+    "svg_sha256": "c08cb798b3c9429cb952b27d84fd3789e68ef73fcb13f9b2b9578ce7f191deef",
+    "png_sha256": "736421f13a97c1161d6cd4c938c2f4bb8cbdcd70e85cc148346f4befd660d7c7"
+  },
+  {
+    "id": "gear_verdant_expanse_boss_01_01",
+    "size": 40,
+    "opaque": 264,
+    "edge": 0,
+    "svg_sha256": "bde9509b3476b187fd9f95401a10439355cd95287327a52bd05ce76b3c9c6267",
+    "png_sha256": "52cf9a50ec5568eef23191a255e9aae78de018fa74a2a6032cc50548fab14c5c"
+  },
+  {
+    "id": "gear_verdant_expanse_boss_01_01",
+    "size": 64,
+    "opaque": 608,
+    "edge": 0,
+    "svg_sha256": "bde9509b3476b187fd9f95401a10439355cd95287327a52bd05ce76b3c9c6267",
+    "png_sha256": "7217661a0ce313a74ca1814c5144f684c7ad7cd11d960b1cc05eb06dbb68ef9a"
+  },
+  {
+    "id": "gear_verdant_expanse_boss_01_01",
+    "size": 128,
+    "opaque": 2300,
+    "edge": 0,
+    "svg_sha256": "bde9509b3476b187fd9f95401a10439355cd95287327a52bd05ce76b3c9c6267",
+    "png_sha256": "aa3737120b8f05aa33fe51824739bd63f8dc7264c8dd52090675d4a3e41ee77a"
+  },
+  {
+    "id": "gear_verdant_expanse_boss_01_01",
+    "size": 256,
+    "opaque": 9015,
+    "edge": 0,
+    "svg_sha256": "bde9509b3476b187fd9f95401a10439355cd95287327a52bd05ce76b3c9c6267",
+    "png_sha256": "920b8b39f5950f3a73d8f40ed51075854141fd353c93f99fd1f0ea4a09913407"
+  },
+  {
+    "id": "gear_verdant_expanse_boss_01_02",
+    "size": 40,
+    "opaque": 626,
+    "edge": 0,
+    "svg_sha256": "b2720032bf993f36cefb23ce5eb448762206e63c7d21482f31bc522ee7f1a7ae",
+    "png_sha256": "771fdd12b0d177ed2045c397a9c3c3f90feded0d99484fa67f1e7563de65961b"
+  },
+  {
+    "id": "gear_verdant_expanse_boss_01_02",
+    "size": 64,
+    "opaque": 1509,
+    "edge": 0,
+    "svg_sha256": "b2720032bf993f36cefb23ce5eb448762206e63c7d21482f31bc522ee7f1a7ae",
+    "png_sha256": "3ff6a1da8d4497366b251e9d2083562513105ff05bbc76aafdc4c1ddb2f44620"
+  },
+  {
+    "id": "gear_verdant_expanse_boss_01_02",
+    "size": 128,
+    "opaque": 5852,
+    "edge": 0,
+    "svg_sha256": "b2720032bf993f36cefb23ce5eb448762206e63c7d21482f31bc522ee7f1a7ae",
+    "png_sha256": "8192dfc9dde04deace7f8939cb44203d071c540e0db3cce400f23da7a8b99642"
+  },
+  {
+    "id": "gear_verdant_expanse_boss_01_02",
+    "size": 256,
+    "opaque": 23152,
+    "edge": 0,
+    "svg_sha256": "b2720032bf993f36cefb23ce5eb448762206e63c7d21482f31bc522ee7f1a7ae",
+    "png_sha256": "a35e78a2b8d61a9580be4cd5cd5d781d6207709b28629299b23662ed8311199e"
+  },
+  {
+    "id": "gear_verdant_expanse_boss_01_03",
+    "size": 40,
+    "opaque": 347,
+    "edge": 0,
+    "svg_sha256": "f3df6390d56e5fe8c0eac51375be4ef256762d317d4be1ffe53e3ea5e874532c",
+    "png_sha256": "fbe4541eb8799684fc6c36383f2453ce6b7c435654c1d648d08496fdb5bee6ac"
+  },
+  {
+    "id": "gear_verdant_expanse_boss_01_03",
+    "size": 64,
+    "opaque": 747,
+    "edge": 0,
+    "svg_sha256": "f3df6390d56e5fe8c0eac51375be4ef256762d317d4be1ffe53e3ea5e874532c",
+    "png_sha256": "c904b121bcfb47d247bc5cb519bd45fb708ace51568984f343fd7d282769c44b"
+  },
+  {
+    "id": "gear_verdant_expanse_boss_01_03",
+    "size": 128,
+    "opaque": 2799,
+    "edge": 0,
+    "svg_sha256": "f3df6390d56e5fe8c0eac51375be4ef256762d317d4be1ffe53e3ea5e874532c",
+    "png_sha256": "e347d49c56310595f3ccbd3d39376902902b24566166bb4ac6b6e925b9825f50"
+  },
+  {
+    "id": "gear_verdant_expanse_boss_01_03",
+    "size": 256,
+    "opaque": 10808,
+    "edge": 0,
+    "svg_sha256": "f3df6390d56e5fe8c0eac51375be4ef256762d317d4be1ffe53e3ea5e874532c",
+    "png_sha256": "5a6fb52bf82364bf073b8c458101606c52cd250e35804fd50499714205c1ae22"
+  },
+  {
+    "id": "gear_verdant_expanse_boss_01_04",
+    "size": 40,
+    "opaque": 402,
+    "edge": 0,
+    "svg_sha256": "4b19aaa14c31f111d0277ad62ce7f9ca6b10723c6a63907eaace303932628f12",
+    "png_sha256": "e9feb5fcd2a3a3de9ccad20e011fd69873cf5b5e6fc6dccebb3b72a469dbe815"
+  },
+  {
+    "id": "gear_verdant_expanse_boss_01_04",
+    "size": 64,
+    "opaque": 962,
+    "edge": 0,
+    "svg_sha256": "4b19aaa14c31f111d0277ad62ce7f9ca6b10723c6a63907eaace303932628f12",
+    "png_sha256": "9c3f30266fb1e4f6420f60e74261dc6c741afb5cb4fbb930c6718781a535e1d6"
+  },
+  {
+    "id": "gear_verdant_expanse_boss_01_04",
+    "size": 128,
+    "opaque": 3472,
+    "edge": 0,
+    "svg_sha256": "4b19aaa14c31f111d0277ad62ce7f9ca6b10723c6a63907eaace303932628f12",
+    "png_sha256": "759657c7f8155631e868b5a880fa3de6823dcfea9bacb07d6f42f20f83681371"
+  },
+  {
+    "id": "gear_verdant_expanse_boss_01_04",
+    "size": 256,
+    "opaque": 13252,
+    "edge": 0,
+    "svg_sha256": "4b19aaa14c31f111d0277ad62ce7f9ca6b10723c6a63907eaace303932628f12",
+    "png_sha256": "8003de5b105c0996ba0a49ecf44d766e8d011bb5e151a681fe98fbc1f2b6eb5b"
+  },
+  {
+    "id": "gear_verdant_expanse_boss_02_01",
+    "size": 40,
+    "opaque": 341,
+    "edge": 0,
+    "svg_sha256": "6d761b9900c90ae07e5c92dc9bba248d2391bc441ff396f23d6464d4956ee596",
+    "png_sha256": "ca178d7838771844a4ab53d8e2b458874c045e0f6df3d3203597352d6c9701ed"
+  },
+  {
+    "id": "gear_verdant_expanse_boss_02_01",
+    "size": 64,
+    "opaque": 802,
+    "edge": 0,
+    "svg_sha256": "6d761b9900c90ae07e5c92dc9bba248d2391bc441ff396f23d6464d4956ee596",
+    "png_sha256": "2c81a80b8f08d757adc26416311f64771d606a9d6e23bcc24fca309b0a09dd7e"
+  },
+  {
+    "id": "gear_verdant_expanse_boss_02_01",
+    "size": 128,
+    "opaque": 3051,
+    "edge": 0,
+    "svg_sha256": "6d761b9900c90ae07e5c92dc9bba248d2391bc441ff396f23d6464d4956ee596",
+    "png_sha256": "deffd91f60c4cc231af34e55ddc9ddb0beb9050c553f046a60d1edf487389b23"
+  },
+  {
+    "id": "gear_verdant_expanse_boss_02_01",
+    "size": 256,
+    "opaque": 11939,
+    "edge": 0,
+    "svg_sha256": "6d761b9900c90ae07e5c92dc9bba248d2391bc441ff396f23d6464d4956ee596",
+    "png_sha256": "df2e9460486f22d44ae86e1b6bd1bc484847cce5b06cab4980b2dec3ed028897"
+  },
+  {
+    "id": "gear_verdant_expanse_boss_02_02",
+    "size": 40,
+    "opaque": 501,
+    "edge": 0,
+    "svg_sha256": "e52b468e2e582de88b5f35482ed87673da76e69c79952549ecdefcb4c9fed1ff",
+    "png_sha256": "c15dbf6daf4e190123887519dad83d8a2cbdddf3c3948652eb409cf7706dc334"
+  },
+  {
+    "id": "gear_verdant_expanse_boss_02_02",
+    "size": 64,
+    "opaque": 1218,
+    "edge": 0,
+    "svg_sha256": "e52b468e2e582de88b5f35482ed87673da76e69c79952549ecdefcb4c9fed1ff",
+    "png_sha256": "9808efcdaf6405603b5103b6cac298599903902f7d634503ac5ed2c0a68e1279"
+  },
+  {
+    "id": "gear_verdant_expanse_boss_02_02",
+    "size": 128,
+    "opaque": 4724,
+    "edge": 0,
+    "svg_sha256": "e52b468e2e582de88b5f35482ed87673da76e69c79952549ecdefcb4c9fed1ff",
+    "png_sha256": "c3c36b8a129fab3224258110d08c0299f8e3f1ee4731d3c9e082e2ebc8ee5e19"
+  },
+  {
+    "id": "gear_verdant_expanse_boss_02_02",
+    "size": 256,
+    "opaque": 18541,
+    "edge": 0,
+    "svg_sha256": "e52b468e2e582de88b5f35482ed87673da76e69c79952549ecdefcb4c9fed1ff",
+    "png_sha256": "1eb137a6f5206e14fb76073ec863e093da7ff14e39d33bd8a836199bed4d1a66"
+  }
+]

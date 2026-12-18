@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 10 Legs Placeholder SR Boss 2-2</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M73 43H183L190 95 177 219H139L128 136 117 219H79L66 95Z" fill="#577080" />
+<path d="M72 43H184V68H72Z" fill="#b4b5a9" />
+<path d="M74 73 116 84 112 126 94 140 69 121ZM140 84 182 73 187 121 162 140 144 126Z" fill="#8fabb7" />
+<path d="M75 140 96 130 116 146 104 174 82 177ZM140 146 160 130 181 140 174 177 152 174Z" fill="#d0dad7" />
+<path d="M80 182 94 188 108 180 116 194 117 218H79ZM148 180 162 188 176 182 177 218H139L140 194Z" fill="#e0d8c7" />
+<path d="M116 42 128 36 140 42V64L128 74 116 64Z" fill="#d0dad7" />
+<path d="M86 87 99 110M170 87 157 110" fill="none" stroke-width="3"/>
+</g>
+</svg>

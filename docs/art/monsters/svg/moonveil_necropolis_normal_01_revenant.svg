@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Revenant</title>
+<desc>Original creature illustration. Transparent flat-facet undead anatomy; normal silhouette.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<polygon points="87,95 142,86 173,122 166,188 148,181 135,201 112,181 88,192" fill="#777589"/>
+<polygon points="107,159 99,195 105,215 120,213 114,194 128,169" fill="#d5c7a1"/>
+<polygon points="141,166 148,194 143,215 161,215 167,194 158,162" fill="#d5c7a1"/>
+<polygon points="91,101 124,90 157,99 164,141 137,170 107,158" fill="#62616a"/>
+<polygon points="101,109 124,101 146,111 143,137 125,148 106,134" fill="#b6b6b0"/>
+<polygon points="116,114 137,114 137,130 126,138 117,129" fill="#44434e"/>
+<polygon points="93,110 76,129 77,155 62,163 67,174 89,159 91,136 107,123" fill="#d5c7a1"/>
+<polygon points="153,103 175,109 185,133 160,140 146,121" fill="#62616a"/>
+<polygon points="169,139 182,151 179,176 168,179 168,155 157,146" fill="#d5c7a1"/>
+<polygon points="114,55 140,50 155,67 149,91 134,103 117,94 108,76" fill="#d5c7a1"/>
+<polygon points="115,69 127,69 126,80 116,81" fill="#44434e"/>
+<polygon points="136,68 148,65 145,78 135,81" fill="#44434e"/>
+<polygon points="131,80 136,87 127,88" fill="#44434e"/>
+<polygon points="107,58 118,43 144,45 155,61 136,57 124,63" fill="#62616a"/>
+<polygon points="192,95 207,96 201,123 206,129 193,165 180,163" fill="#8a8586"/>
+<polygon points="177,162 196,169 192,180 173,172" fill="#996657"/>
+<path d="M125 93 L125 100 M136 93 L136 101" fill="none"/>
+</g>
+</svg>

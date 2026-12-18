@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Razorwing Foreman</title>
+<desc>Original creature study. Flat muted material facets on a transparent canvas.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M101 106 L69 61 L25 38 L31 86 L49 95 L38 117 L68 112 L68 140 L105 134Z" fill="#9d9e89"/>
+<path d="M155 106 L187 61 L231 38 L225 86 L207 95 L218 117 L188 112 L188 140 L151 134Z" fill="#9d9e89"/>
+<polygon points="35,53 66,76 87,111 67,99 50,80" fill="#c1b99a" stroke="none"/>
+<polygon points="221,53 190,76 169,111 189,99 206,80" fill="#c1b99a" stroke="none"/>
+<path d="M99 155 L79 183 L55 201 L62 215 L88 204 L111 182Z M157 155 L177 183 L201 201 L194 215 L168 204 L145 182Z" fill="#a98b68"/>
+<path d="M108 165 L109 207 L97 225 L115 222 L128 204 L141 222 L159 225 L147 207 L148 165Z" fill="#828675"/>
+<path d="M102 84 L128 69 L154 84 L166 125 L155 163 L128 184 L101 163 L90 125Z" fill="#b29b75"/>
+<polygon points="133,82 152,99 152,144 131,167 118,141" fill="#8c8169" stroke="none"/>
+<path d="M108 86 L105 62 L117 47 L141 47 L153 62 L148 87 L128 102Z" fill="#a6aa93"/>
+<path d="M112 69 L124 74 L116 80Z M145 69 L132 74 L140 80Z" fill="#d8b371"/>
+<polygon points="121,89 135,89 128,112" fill="#b58b62"/>
+<path d="M109 125 L128 117 L147 125 L145 148 L128 159 L111 148Z" fill="#858a7c"/>
+<ellipse cx="47" cy="76" rx="3" ry="3" fill="#dbc39a" stroke="none"/><ellipse cx="74" cy="105" rx="3" ry="3" fill="#dbc39a" stroke="none"/><ellipse cx="209" cy="76" rx="3" ry="3" fill="#dbc39a" stroke="none"/><ellipse cx="182" cy="105" rx="3" ry="3" fill="#dbc39a" stroke="none"/><ellipse cx="114" cy="133" rx="3" ry="3" fill="#dbc39a" stroke="none"/><ellipse cx="142" cy="133" rx="3" ry="3" fill="#dbc39a" stroke="none"/>
+<path d="M64 204 L76 198 M191 204 L180 198" fill="none"/>
+</g></svg>

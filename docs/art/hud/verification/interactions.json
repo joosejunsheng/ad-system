@@ -1,0 +1,34 @@
+[
+  {
+    "name": "stop Farm handler",
+    "passed": true
+  },
+  {
+    "name": "boss result handler",
+    "passed": true
+  },
+  {
+    "name": "boss mobile bounds",
+    "passed": true
+  },
+  {
+    "name": "gathering canonical action",
+    "passed": true
+  },
+  {
+    "name": "healing handler",
+    "passed": true
+  },
+  {
+    "name": "history handler",
+    "passed": true
+  },
+  {
+    "name": "shop handler",
+    "passed": true
+  },
+  {
+    "name": "no API escapes",
+    "passed": true
+  }
+]

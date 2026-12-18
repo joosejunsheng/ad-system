@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>The Pale Regent</title>
+<desc>Original creature illustration. Transparent flat-facet undead anatomy; boss silhouette.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<polygon points="84,79 128,60 171,80 197,142 229,223 187,217 165,232 128,218 92,232 71,215 26,225 59,145" fill="#44434e"/>
+<polygon points="76,92 105,109 99,173 75,204 42,218 69,151" fill="#777589"/>
+<polygon points="154,108 179,92 189,154 215,217 180,204 158,173" fill="#7b788a"/>
+<polygon points="72,86 45,61 26,56 39,95 58,117 82,130 103,119" fill="#d5c7a1"/>
+<polygon points="181,85 207,60 230,55 215,95 195,117 174,131 152,119" fill="#d5c7a1"/>
+<polygon points="47,76 64,87 79,113 62,104" fill="#b6b6b0"/>
+<polygon points="210,76 193,88 177,114 196,104" fill="#b6b6b0"/>
+<polygon points="105,96 126,83 150,98 163,137 146,178 108,177 92,137" fill="#e5d8b7"/>
+<polygon points="113,111 141,110 150,133 138,161 119,161 104,133" fill="#44434e"/>
+<path d="M111 120 L143 120 M109 133 L147 133 M118 146 L141 146 M128 106 L128 162" fill="none" stroke="#d5c7a1"/>
+<polygon points="87,124 69,145 85,171 109,174 113,162 94,157 87,145 103,133" fill="#d5c7a1"/>
+<polygon points="167,124 186,145 171,169 147,173 143,161 160,155 167,144 152,134" fill="#d5c7a1"/>
+<polygon points="108,47 128,35 148,47 154,68 143,95 130,105 115,94 101,68" fill="#e5d8b7"/>
+<polygon points="110,61 124,62 122,76 111,76" fill="#44434e"/>
+<polygon points="135,62 148,59 145,76 134,77" fill="#44434e"/>
+<polygon points="128,78 136,88 121,88" fill="#44434e"/>
+<polygon points="99,47 96,26 113,37 128,24 142,37 159,25 155,48 130,43 114,51" fill="#b6b6b0"/>
+<polygon points="121,164 135,164 142,204 128,232 114,204" fill="#8a8586"/>
+<polygon points="128,174 133,203 128,218 123,203" fill="#b6b6b0"/>
+<polygon points="103,163 151,163 150,174 130,169 105,175" fill="#dbb477"/>
+<path d="M120 92 L120 99 M132 94 L132 102 M142 89 L142 96" fill="none"/>
+</g>
+</svg>

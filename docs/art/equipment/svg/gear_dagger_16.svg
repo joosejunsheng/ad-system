@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Astralite Dagger</title>
+<desc>First Forge equipment illustration; dagger. Hand-authored flat facets, warm contours, transparent ground.</desc>
+<g stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(37 128 128)"><path d="M119 171 L137 171 L137 208 L128 215 L119 208 Z" fill="#414b63" stroke="#603d3c" stroke-width="4.5" /><path d="M121 183 L135 188 M121 196 L135 201 M121 209 L135 214" fill="none" stroke="#8d8291" stroke-width="3"/><polygon points="128,42 158,99 150,132 136,161 120,161 106,132 98,99" fill="#7594aa" stroke="#603d3c" stroke-width="4.5"/><polygon points="128,42 128,150 98,99" fill="#c4d7df" stroke="none" stroke-width="4.5"/><polygon points="128,42 139,104 128,150 150,132 158,99" fill="#435c76" stroke="none" stroke-width="4.5"/><polygon points="98,99 128,112 158,99 128,131" fill="#7594aa" stroke="none" stroke-width="4.5"/><polygon points="119,154 108,143 106,158 87,166 108,174 115,187 123,175 133,175 141,187 148,174 169,166 150,158 148,143 137,154" fill="#d3bb86" stroke="#603d3c" stroke-width="4.5"/><polygon points="128,153 140,166 128,179 116,166" fill="#7594aa" stroke="#603d3c" stroke-width="4.5"/><polygon points="116,207 140,207 146,219 128,232 110,219" fill="#d3bb86" stroke="#603d3c" stroke-width="4.5"/><polygon points="128,213 136,219 128,226 120,219" fill="#435c76" stroke="none" stroke-width="4.5"/><path d="M116 88 L111 101" fill="none" stroke="#e1e7e4" stroke-width="3"/></g>
+</g>
+</svg>

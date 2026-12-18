@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 18 Sword Placeholder CR Boss 1-1</title>
+<desc>First Forge sword; slate-blue cut plates, amethyst facets and stone prongs. Ceremonial sculpted construction with a distinct silhouette. Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(32 128 128)">
+<path d="M 119 169 L 137 169 L 137 216 L 128 225 L 119 216 Z" fill="#535f7a" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 120 185 L 136 181 M 120 200 L 136 196" fill="none" stroke="#af8ac6" stroke-width="4"/>
+<path d="M 127 25 L 152 56 L 146 88 L 158 100 L 145 151 L 127 174 L 108 151 L 100 90 L 112 80 L 108 53 Z" fill="#6d8199" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 127 25 L 134 96 L 127 174 L 117 112 L 108 53 Z" fill="#af8ac6" stroke="#603d3c" stroke-width="4.5"/>
+<polygon points="127,25 152,56 146,88 134,96" fill="#b3c9d7"/>
+<path d="M 86 146 L 112 156 L 127 167 L 144 156 L 170 146 L 161 176 L 141 184 L 127 174 L 111 184 L 94 176 Z" fill="#535f7a" stroke="#603d3c" stroke-width="4.5"/>
+<g transform="translate(128 171) scale(0.42)">
+<path d="M 0 -24 L 18 -10 L 14 15 L 0 25 L -16 12 L -19 -10 Z" fill="#af8ac6" stroke="#603d3c" stroke-width="4.5"/>
+<polygon points="0,-24 0,25 14,15 18,-10" fill="#b3c9d7"/>
+<path d="M -19 -10 L 0 -3 L 18 -10 M 0 -24 L 0 25" fill="none" stroke="#603d3c" stroke-width="3"/>
+</g>
+</g>
+</g>
+</svg>

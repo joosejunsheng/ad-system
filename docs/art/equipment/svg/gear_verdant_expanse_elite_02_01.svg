@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 16 Bow Placeholder VE Elite 2-1</title>
+<desc>First Forge bow; forest-green living bark, folded vine leaves and old-gold bindings. Articulated layered construction. Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M 77 29 L 149 127 L 82 226" fill="none" stroke="#bda56a" stroke-width="3.5"/>
+<path d="M 77 29 Q 151 37 178 89 L 168 117 L 167 141 L 179 167 Q 154 211 82 226 L 100 204 Q 143 184 151 151 L 145 128 L 153 105 Q 140 65 96 49 Z" fill="#795b43" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 92 41 Q 153 45 177 90 Q 146 96 128 68 Z" fill="#537756" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 101 48 Q 144 60 163 83" fill="none" stroke="#8ca673" stroke-width="5"/>
+<path d="M 94 216 Q 154 209 179 167 Q 149 158 128 188 Z" fill="#537756" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 105 207 Q 146 194 165 173" fill="none" stroke="#8ca673" stroke-width="5"/>
+<path d="M 143 113 L 168 113 L 168 144 L 145 144 Z" fill="#bda56a" stroke="#603d3c" stroke-width="4.5"/>
+</g>
+</svg>

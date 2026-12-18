@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 8 Ring Placeholder SA Boss 2-3</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M128 78C49 78 44 210 128 221 212 210 207 78 128 78ZM128 109C182 111 179 190 128 195 77 190 74 111 128 109Z" fill="#bc9465" fill-rule="evenodd"/>
+<path d="M76 62 128 36 180 62V116L128 140 76 116Z" fill="#46676c" />
+<path d="M90 70 128 51 166 70V104L128 124 90 104Z" fill="#729494" />
+<path d="M113 57H143V119H113Z" fill="#bc9465" />
+<path d="M103 80H153V99H103Z" fill="#d8c6a0" />
+<path d="M70 151 88 158M168 158 186 151" fill="none" stroke-width="3"/>
+</g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Voidroot Staff</title>
+<desc>First Forge equipment illustration; staff. Hand-authored flat facets, warm contours, transparent ground.</desc>
+<g stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(18 128 128)"><path d="M119 222 L126 173 L121 150 L134 118 L129 100 L143 93 L149 118 L136 151 L140 171 L133 226 L125 231 Z" fill="#766b80" stroke="#603d3c" stroke-width="4.5" /><path d="M128 215 L133 174 L129 150 L141 120" fill="none" stroke="#a99baa" stroke-width="3"/><g transform="translate(141 66) scale(0.95)"><polygon points="0,-25 21,-13 24,9 0,30 -24,9 -21,-13" fill="#b2a4ac" stroke="#603d3c" stroke-width="4.5"/><polygon points="0,-18 15,-9 16,7 0,22 -16,7 -15,-9" fill="#343039" stroke="#603d3c" stroke-width="4.5"/><polygon points="0,-18 0,22 -16,7 -15,-9" fill="#514654" stroke="none" stroke-width="4.5"/><polygon points="0,-18 15,-9 3,0" fill="#8d8291" stroke="none" stroke-width="4.5"/></g><path d="M133 119 C116 104 111 89 113 71 L103 56 L105 38 L118 53 L126 77 L125 95 L138 103 L151 92 L164 64 L161 42 L175 57 L174 81 L161 105 L148 119 Z" fill="#766b80" stroke="#603d3c" stroke-width="4.5" /><polygon points="132,108 151,111 149,125 133,129 125,121" fill="#343039" stroke="#603d3c" stroke-width="4.5"/><path d="M115 58 L121 80 L120 94 M161 87 L151 102" fill="none" stroke="#a99baa" stroke-width="3"/><polygon points="123,211 135,214 133,227 125,231 119,223" fill="#8d8291" stroke="#603d3c" stroke-width="4.5"/></g>
+</g>
+</svg>

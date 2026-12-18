@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 4 Shield Placeholder TC Elite 4-2</title>
+<desc>Elite coastal shield shaped as a broad five-lobed shell fan, with articulated radial ribs and a bronze rim. Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><path d="M128 224 C107 204 53 166 42 110 Q36 78 63 75 Q59 42 91 49 Q101 26 128 43 Q155 26 165 49 Q197 42 193 75 Q220 78 214 110 C203 166 149 204 128 224 Z" fill="#bb9364"/><path d="M128 211 Q79 175 58 112 Q50 89 75 88 Q70 58 97 66 Q112 45 128 60 Q144 45 159 66 Q186 58 181 88 Q206 89 198 112 Q177 175 128 211 Z" fill="#9bbeb0"/><path d="M128 60 L128 211 M97 66 Q103 135 128 211 M75 88 Q86 148 128 211 M159 66 Q153 135 128 211 M181 88 Q170 148 128 211" fill="none" stroke-width="3"/><path d="M105 181 Q128 165 151 181 L145 204 L128 215 L111 204 Z" fill="#dfd5b6"/><circle cx="128" cy="188" r="8" fill="#c58978"/></g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 7 Helm Placeholder SA Normal 4-1</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M60 164V113Q60 53 128 43 196 53 196 113V164L178 192 162 183V142H94V183L78 192Z" fill="#729494" />
+<path d="M128 43Q93 66 94 137H68V111Q72 65 128 43Z" fill="#adc1b4" />
+<path d="M116 50H140V145H116Z" fill="#bc9465" />
+<path d="M61 137Q128 123 195 137V157Q128 143 61 157Z" fill="#bc9465" />
+<path d="M79 163 94 160V180L79 188ZM162 160 177 163V188L162 180Z" fill="#46676c" />
+<path d="M76 112 91 108M165 95 177 100" fill="none" stroke-width="3"/>
+</g>
+</svg>

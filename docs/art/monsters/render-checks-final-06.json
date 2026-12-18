@@ -1,0 +1,322 @@
+[
+  {
+    "id": "verdant_expanse_elite_03_razorvine_panther",
+    "svg_sha256": "685f64565b4599aef3e9a411facf4f3e367da55950ed54a27f59f252d9ffb05b",
+    "png_sha256": "99b1c11f5d4099e654589557cc5eb16741d1d47959271db2d525a001a15cbc19",
+    "size": 40,
+    "opaque": 678,
+    "edge": 0
+  },
+  {
+    "id": "verdant_expanse_elite_03_razorvine_panther",
+    "svg_sha256": "685f64565b4599aef3e9a411facf4f3e367da55950ed54a27f59f252d9ffb05b",
+    "png_sha256": "b74435bdf58f4dc13b0b994a4a6517139bac1d87c94999448e9a2b93e271557a",
+    "size": 64,
+    "opaque": 1632,
+    "edge": 0
+  },
+  {
+    "id": "verdant_expanse_elite_03_razorvine_panther",
+    "svg_sha256": "685f64565b4599aef3e9a411facf4f3e367da55950ed54a27f59f252d9ffb05b",
+    "png_sha256": "721259432aa02a77deee12755eaf7f6e7a4ffa614f95b5996e1dfb07f771917a",
+    "size": 128,
+    "opaque": 6130,
+    "edge": 0
+  },
+  {
+    "id": "verdant_expanse_elite_03_razorvine_panther",
+    "svg_sha256": "685f64565b4599aef3e9a411facf4f3e367da55950ed54a27f59f252d9ffb05b",
+    "png_sha256": "f7a686302d27bc912ec78e52081fa2c06cb75287db76ffa473a2d6f19621255c",
+    "size": 256,
+    "opaque": 24068,
+    "edge": 0
+  },
+  {
+    "id": "verdant_expanse_elite_04_primal_warchief",
+    "svg_sha256": "0c607ca174ebe75ad962760c0a24c71ff276b10746e1d3cf7ea33fcd4e1691b4",
+    "png_sha256": "2ee03de5518107041e8750650b5269db81226aa75ff34ebcb1e48abbf7bd3329",
+    "size": 40,
+    "opaque": 733,
+    "edge": 0
+  },
+  {
+    "id": "verdant_expanse_elite_04_primal_warchief",
+    "svg_sha256": "0c607ca174ebe75ad962760c0a24c71ff276b10746e1d3cf7ea33fcd4e1691b4",
+    "png_sha256": "95dff5d4ae8fa4e0a36de1c42704ce45d4bd55a2c28a513f95a525a994c95754",
+    "size": 64,
+    "opaque": 1762,
+    "edge": 0
+  },
+  {
+    "id": "verdant_expanse_elite_04_primal_warchief",
+    "svg_sha256": "0c607ca174ebe75ad962760c0a24c71ff276b10746e1d3cf7ea33fcd4e1691b4",
+    "png_sha256": "ff7389469d64121d938878c901d3f4c3467d3cb19cdd47c8af5ff14dbe3565cc",
+    "size": 128,
+    "opaque": 6688,
+    "edge": 0
+  },
+  {
+    "id": "verdant_expanse_elite_04_primal_warchief",
+    "svg_sha256": "0c607ca174ebe75ad962760c0a24c71ff276b10746e1d3cf7ea33fcd4e1691b4",
+    "png_sha256": "b578c5a2228d2a8a17f35440208278d56404afff84d8a826629e03e9206d9761",
+    "size": 256,
+    "opaque": 26157,
+    "edge": 0
+  },
+  {
+    "id": "verdant_expanse_boss_01_the_root_king",
+    "svg_sha256": "d50c85fe028694ea17326d68ae419b8cf540946b289ad452b7dd33b7f7f04c66",
+    "png_sha256": "a60f1985c7014c5ed6d14a7bbfdf11f59cb9034dd60503713558c39217562e65",
+    "size": 40,
+    "opaque": 968,
+    "edge": 0
+  },
+  {
+    "id": "verdant_expanse_boss_01_the_root_king",
+    "svg_sha256": "d50c85fe028694ea17326d68ae419b8cf540946b289ad452b7dd33b7f7f04c66",
+    "png_sha256": "569f8f114f850a4213d2187182183bce40cb207c91acb6c329827284d01fd8a6",
+    "size": 64,
+    "opaque": 2374,
+    "edge": 0
+  },
+  {
+    "id": "verdant_expanse_boss_01_the_root_king",
+    "svg_sha256": "d50c85fe028694ea17326d68ae419b8cf540946b289ad452b7dd33b7f7f04c66",
+    "png_sha256": "608d18e5e85e1fd22fa3d7e45530ceb51767463cdd5e5f8c2e06848564ebbe8c",
+    "size": 128,
+    "opaque": 9015,
+    "edge": 0
+  },
+  {
+    "id": "verdant_expanse_boss_01_the_root_king",
+    "svg_sha256": "d50c85fe028694ea17326d68ae419b8cf540946b289ad452b7dd33b7f7f04c66",
+    "png_sha256": "068f857c561db010896c4fd9b3f4b50101e3d486b737249bd0a3327febae9a40",
+    "size": 256,
+    "opaque": 35461,
+    "edge": 0
+  },
+  {
+    "id": "verdant_expanse_boss_02_the_verdant_maw",
+    "svg_sha256": "e6437d7dee4a47e4f92588b5d78d78bb16cfaa29a66013ee0c3397fd1f34e3d5",
+    "png_sha256": "4d8bd30b945f3cfc94a96ddb1cfdb095fea27b9f9aac965313752ae5329c5a1c",
+    "size": 40,
+    "opaque": 844,
+    "edge": 0
+  },
+  {
+    "id": "verdant_expanse_boss_02_the_verdant_maw",
+    "svg_sha256": "e6437d7dee4a47e4f92588b5d78d78bb16cfaa29a66013ee0c3397fd1f34e3d5",
+    "png_sha256": "3504d3c958b81ffc45376bf25ea9d6d9517318a722a1bc3d4d8e19de7280dae1",
+    "size": 64,
+    "opaque": 2062,
+    "edge": 0
+  },
+  {
+    "id": "verdant_expanse_boss_02_the_verdant_maw",
+    "svg_sha256": "e6437d7dee4a47e4f92588b5d78d78bb16cfaa29a66013ee0c3397fd1f34e3d5",
+    "png_sha256": "de147aefbf3192d2423089103e66a1e6dd63d305fbdc53594a79ca1ef5ae2c6f",
+    "size": 128,
+    "opaque": 7946,
+    "edge": 0
+  },
+  {
+    "id": "verdant_expanse_boss_02_the_verdant_maw",
+    "svg_sha256": "e6437d7dee4a47e4f92588b5d78d78bb16cfaa29a66013ee0c3397fd1f34e3d5",
+    "png_sha256": "8687a366fcbe8381492667fe966ef6e7e244bf3d43fd7d4f43f1d0602b747ab8",
+    "size": 256,
+    "opaque": 31437,
+    "edge": 0
+  },
+  {
+    "id": "crystal_rift_normal_01_golem",
+    "svg_sha256": "b5161f67ee9ff80681b69f4d46b9f0c80cebe5783c5cdef95cb3e5e11b901465",
+    "png_sha256": "89efe9f9647fb13f52e1a5ceb69506c4cbae33ecc4cb64e66dc579d0214e7341",
+    "size": 40,
+    "opaque": 604,
+    "edge": 0
+  },
+  {
+    "id": "crystal_rift_normal_01_golem",
+    "svg_sha256": "b5161f67ee9ff80681b69f4d46b9f0c80cebe5783c5cdef95cb3e5e11b901465",
+    "png_sha256": "0575a109b93fe29833d607f3424add6a10b3eac124cdc5d900b9af062c54852c",
+    "size": 64,
+    "opaque": 1483,
+    "edge": 0
+  },
+  {
+    "id": "crystal_rift_normal_01_golem",
+    "svg_sha256": "b5161f67ee9ff80681b69f4d46b9f0c80cebe5783c5cdef95cb3e5e11b901465",
+    "png_sha256": "f3804dfe5bbeaafd75b4f591e3f671e61dd64d180eac0fc883a915bb6ce73099",
+    "size": 128,
+    "opaque": 5665,
+    "edge": 0
+  },
+  {
+    "id": "crystal_rift_normal_01_golem",
+    "svg_sha256": "b5161f67ee9ff80681b69f4d46b9f0c80cebe5783c5cdef95cb3e5e11b901465",
+    "png_sha256": "9b9b7163676e5cf77bba1b588de22552cf874f5652b2dcae8c926166f32b34a5",
+    "size": 256,
+    "opaque": 22379,
+    "edge": 0
+  },
+  {
+    "id": "crystal_rift_normal_02_shardwing",
+    "svg_sha256": "a6b7225e727aeed47619dcdf01ff45b2abb8d5171a5f78ef897c67b05da79ba0",
+    "png_sha256": "ff1ff0dcb26f0572ec9f0924fed38480b8c3e69ed2b15e94bacc9c514a46d047",
+    "size": 40,
+    "opaque": 478,
+    "edge": 0
+  },
+  {
+    "id": "crystal_rift_normal_02_shardwing",
+    "svg_sha256": "a6b7225e727aeed47619dcdf01ff45b2abb8d5171a5f78ef897c67b05da79ba0",
+    "png_sha256": "c41666c71769ec02f45f891f72a798bff1f62a78b2cbf95471d579b5d2ef13f9",
+    "size": 64,
+    "opaque": 1153,
+    "edge": 0
+  },
+  {
+    "id": "crystal_rift_normal_02_shardwing",
+    "svg_sha256": "a6b7225e727aeed47619dcdf01ff45b2abb8d5171a5f78ef897c67b05da79ba0",
+    "png_sha256": "a64d4dbd4056b95a27961f7e49a095735b9a6a59a1bfc19b909b78fbf52c0047",
+    "size": 128,
+    "opaque": 4289,
+    "edge": 0
+  },
+  {
+    "id": "crystal_rift_normal_02_shardwing",
+    "svg_sha256": "a6b7225e727aeed47619dcdf01ff45b2abb8d5171a5f78ef897c67b05da79ba0",
+    "png_sha256": "3fd4c08f6eb23901d4096c85d302731cfffceb62352750c37caaeaf0c65ac5d1",
+    "size": 256,
+    "opaque": 16689,
+    "edge": 0
+  },
+  {
+    "id": "crystal_rift_normal_03_wisp",
+    "svg_sha256": "c7bad4a8878a26967edac5fffbd3de5bb8711212c900e6d6bc7671d500b30ba1",
+    "png_sha256": "fb328f4b3846a6a2e42fa9a242d80836bca3658c21c9ca5ccb29ee1e3b9f4546",
+    "size": 40,
+    "opaque": 480,
+    "edge": 0
+  },
+  {
+    "id": "crystal_rift_normal_03_wisp",
+    "svg_sha256": "c7bad4a8878a26967edac5fffbd3de5bb8711212c900e6d6bc7671d500b30ba1",
+    "png_sha256": "2a69d35aec0de60d7deecece29317d4a956c8dd61d87ca4dd6d09fd279a8d541",
+    "size": 64,
+    "opaque": 1123,
+    "edge": 0
+  },
+  {
+    "id": "crystal_rift_normal_03_wisp",
+    "svg_sha256": "c7bad4a8878a26967edac5fffbd3de5bb8711212c900e6d6bc7671d500b30ba1",
+    "png_sha256": "a0c68f085fd9bcdf22bd64b733543ffda355389592a40881d566f95c1ecc59ca",
+    "size": 128,
+    "opaque": 4247,
+    "edge": 0
+  },
+  {
+    "id": "crystal_rift_normal_03_wisp",
+    "svg_sha256": "c7bad4a8878a26967edac5fffbd3de5bb8711212c900e6d6bc7671d500b30ba1",
+    "png_sha256": "6040cd2108ead6aab3aa13ad94dccbb9bdca088d74a256881a7a6ec99384b7ad",
+    "size": 256,
+    "opaque": 16544,
+    "edge": 0
+  },
+  {
+    "id": "crystal_rift_normal_04_stalker",
+    "svg_sha256": "e45518110bf2cd3be0cb22dc29995067114411963ea2bdc3bdbe81b75fcd8d2b",
+    "png_sha256": "3ebc3e77c4a098f17e94763cc57634b6a06525eaba717235aaa39986b0cd807e",
+    "size": 40,
+    "opaque": 552,
+    "edge": 0
+  },
+  {
+    "id": "crystal_rift_normal_04_stalker",
+    "svg_sha256": "e45518110bf2cd3be0cb22dc29995067114411963ea2bdc3bdbe81b75fcd8d2b",
+    "png_sha256": "aad590a78638d5c5ef1d5726faad36a531fa51ab2a4099d7891e9b44a0e1ff1b",
+    "size": 64,
+    "opaque": 1331,
+    "edge": 0
+  },
+  {
+    "id": "crystal_rift_normal_04_stalker",
+    "svg_sha256": "e45518110bf2cd3be0cb22dc29995067114411963ea2bdc3bdbe81b75fcd8d2b",
+    "png_sha256": "43a794c910fd814dba376dc5c37ded31191aec53d596e6694c8d040bb68fde0a",
+    "size": 128,
+    "opaque": 4948,
+    "edge": 0
+  },
+  {
+    "id": "crystal_rift_normal_04_stalker",
+    "svg_sha256": "e45518110bf2cd3be0cb22dc29995067114411963ea2bdc3bdbe81b75fcd8d2b",
+    "png_sha256": "3694c243030106ee03a43a552a1311512cdfd4b80f30d7c57503114808bf944e",
+    "size": 256,
+    "opaque": 19422,
+    "edge": 0
+  },
+  {
+    "id": "crystal_rift_normal_05_crystal",
+    "svg_sha256": "87cce033f7fc1c4a582e6657d39e7815341d166f733b55e69be5947b723c8ef7",
+    "png_sha256": "739e2cf4eab6b418257d4d1386246d0cdea82fbdedbcede20a0a440d4eda5ce6",
+    "size": 40,
+    "opaque": 520,
+    "edge": 0
+  },
+  {
+    "id": "crystal_rift_normal_05_crystal",
+    "svg_sha256": "87cce033f7fc1c4a582e6657d39e7815341d166f733b55e69be5947b723c8ef7",
+    "png_sha256": "8baba440eaef7d6dc6fb220d62fc26cc23ca6d4afc4cbaa3963ada5d82b9a43d",
+    "size": 64,
+    "opaque": 1277,
+    "edge": 0
+  },
+  {
+    "id": "crystal_rift_normal_05_crystal",
+    "svg_sha256": "87cce033f7fc1c4a582e6657d39e7815341d166f733b55e69be5947b723c8ef7",
+    "png_sha256": "4c40a76d5068c26c12e2ab633504f152d71d240b32ae17fc92c67f46df196347",
+    "size": 128,
+    "opaque": 4804,
+    "edge": 0
+  },
+  {
+    "id": "crystal_rift_normal_05_crystal",
+    "svg_sha256": "87cce033f7fc1c4a582e6657d39e7815341d166f733b55e69be5947b723c8ef7",
+    "png_sha256": "070b87bfe32a2c40d5b445665ff728cb7b64dac83079a9dae2a23530055c976e",
+    "size": 256,
+    "opaque": 18889,
+    "edge": 0
+  },
+  {
+    "id": "crystal_rift_normal_06_brute",
+    "svg_sha256": "9d177f83973cb6bf404c2a90a60602549902094ce2a5b487ef29824a44f48b55",
+    "png_sha256": "506f53abb1ff47be1c5cfab30088d4ba1088df34f622d7f055b990309ef8b778",
+    "size": 40,
+    "opaque": 649,
+    "edge": 0
+  },
+  {
+    "id": "crystal_rift_normal_06_brute",
+    "svg_sha256": "9d177f83973cb6bf404c2a90a60602549902094ce2a5b487ef29824a44f48b55",
+    "png_sha256": "c82044875def3ea5ad8e4fd60efcec2da8ad840a41b957fd37a99cd0d718ed6b",
+    "size": 64,
+    "opaque": 1633,
+    "edge": 0
+  },
+  {
+    "id": "crystal_rift_normal_06_brute",
+    "svg_sha256": "9d177f83973cb6bf404c2a90a60602549902094ce2a5b487ef29824a44f48b55",
+    "png_sha256": "f407418fb2d8efc253deab1fee186e632933d605dcaaad65ae47cea3dfb1f453",
+    "size": 128,
+    "opaque": 6247,
+    "edge": 0
+  },
+  {
+    "id": "crystal_rift_normal_06_brute",
+    "svg_sha256": "9d177f83973cb6bf404c2a90a60602549902094ce2a5b487ef29824a44f48b55",
+    "png_sha256": "183bea5978e3707d3c2e8ce243372b76467b2c1b9464337fa6c864002c86e024",
+    "size": 256,
+    "opaque": 24785,
+    "edge": 0
+  }
+]

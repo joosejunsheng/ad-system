@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>The Thorn King</title>
+<desc>Original creature illustration. boss plant; transparent background.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M95 159 L77 192 L54 211 L28 224 L65 231 L97 214 L115 184 M142 178 L159 208 L188 230 L228 223 L201 207 L180 174" fill="#8d7558"/>
+<path d="M90 99 L62 110 L44 145 L26 159 L33 180 L59 171 L75 143 L101 132 M164 99 L192 108 L209 136 L230 144 L231 171 L207 178 L184 145 L158 131" fill="#8d7558"/>
+<path d="M44 141 L25 128 L33 154 M65 112 L57 87 L78 103 M211 139 L226 117 L224 148 M191 111 L201 85 L184 101" fill="#686448"/>
+<path d="M92 83 L111 68 L144 69 L166 88 L177 129 L166 174 L142 204 L114 199 L88 171 L78 130Z" fill="#8d7558"/>
+<polygon points="100,101 120,89 131,108 120,139 130,177 119,189 100,166 91,128" fill="#686448" stroke="none"/>
+<polygon points="143,97 158,104 168,133 154,171 140,185 147,144 137,121" fill="#9d9573" stroke="none"/>
+<path d="M101 88 L76 66 L56 69 L40 51 L37 26 L50 37 L56 53 L71 51 L65 27 L79 34 L85 56 L106 68 L118 89 M144 84 L162 62 L167 32 L181 24 L180 51 L196 43 L204 26 L217 33 L208 59 L186 69 L163 96" fill="#8d7558"/>
+<path d="M90 88 L66 77 L57 91 L76 111 M162 87 L185 72 L203 82 L179 106" fill="#879568"/>
+<path d="M99 97 L118 86 L141 91 L161 104 L155 131 L134 151 L110 139 L95 119Z" fill="#9d9573"/>
+<polygon points="106,108 122,113 114,124" fill="#d7b46c"/>
+<polygon points="137,113 153,104 148,123" fill="#d7b46c"/>
+<path d="M119 135 L130 125 L143 133 L132 145Z" fill="#686448"/>
+<path d="M112 151 L126 161 L145 150 L151 171 L135 191 L118 184 L106 166Z" fill="#879568"/>
+<polygon points="120,158 128,170 141,158 141,175 133,182 122,176" fill="#c5b38b" stroke="none"/>
+<path d="M42 175 L25 186 L39 194 L58 179 M211 178 L229 185 L218 199 L202 184 M87 186 L71 177 L78 197 M177 183 L193 176 L185 198" fill="#686448"/>
+<path d="M97 199 L83 213 M164 200 L177 215" fill="none" stroke="#603d3c"/>
+</g></svg>

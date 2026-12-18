@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 9 Helm Placeholder SR Normal 4-1</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M55 169 66 102 90 64 128 37 165 64 190 102 201 169 176 196 160 172 160 136H96V172L80 196Z" fill="#8fabb7" />
+<path d="M128 37 109 113 68 133 66 102 90 64Z" fill="#d0dad7" />
+<path d="M128 37 146 112 188 133 190 102 165 64Z" fill="#577080" />
+<path d="M55 153 71 146 87 153 102 147 128 151 154 147 169 153 185 146 201 153 201 172 185 181 166 173 153 180H103L90 173 71 181 55 172Z" fill="#e0d8c7" />
+<path d="M119 80 128 57 137 80" fill="none" stroke-width="3"/>
+</g>
+</svg>

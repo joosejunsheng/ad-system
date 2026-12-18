@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 16 Chest Placeholder VE Elite 1-2</title>
+<desc>First Forge chest; forest-green living bark, folded vine leaves and old-gold bindings. Articulated layered construction. Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M 93 45 Q 128 67 163 45 L 196 66 L 213 111 L 180 125 L 170 103 L 179 207 L 151 222 L 128 212 L 105 222 L 77 207 L 86 103 L 76 125 L 43 111 L 60 66 Z" fill="#795b43" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 88 70 Q 111 78 124 93 L 119 197 L 91 208 L 86 153 Z" fill="#537756" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 168 70 Q 145 78 132 93 L 137 197 L 165 208 L 170 153 Z" fill="#537756" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 97 86 Q 117 138 101 189 M 159 86 Q 139 138 155 189" fill="none" stroke="#8ca673" stroke-width="5"/>
+<path d="M 81 170 Q 128 187 175 170 L 176 190 Q 128 207 80 190 Z" fill="#bda56a" stroke="#603d3c" stroke-width="4.5"/>
+<g transform="translate(128 120) scale(0.85)">
+<path d="M -15 16 Q -25 -9 17 -23 Q 24 10 -15 16 Z" fill="#8ca673" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M -15 16 L 13 -16 M -2 2 L -11 -5" fill="none" stroke="#603d3c" stroke-width="3"/>
+</g>
+</g>
+</svg>

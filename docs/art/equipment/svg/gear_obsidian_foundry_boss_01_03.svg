@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 12 Amulet Placeholder OF Boss 1-3</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M103 146C51 112 55 45 128 30 201 45 205 112 153 146" fill="none" stroke-width="7"/>
+<path d="M115 126H141V151H115Z" fill="#b87955" />
+<path d="M88 146H168L184 165V201L163 225H93L72 201V165Z" fill="#3e4146" />
+<path d="M97 155H159L169 169V196L154 211H102L87 196V169Z" fill="#b87955" />
+<path d="M107 168H149V196H107Z" fill="#626163" />
+<path d="M76 173H98V193H76ZM158 173H180V193H158Z" fill="#9b9690" />
+<path d="M117 176H139M117 187H139" fill="none" stroke-width="3"/>
+</g>
+</svg>

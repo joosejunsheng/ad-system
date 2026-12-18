@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Moonveil Necromancer</title>
+<desc>Original creature illustration. Transparent flat-facet undead anatomy; elite silhouette.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<polygon points="95,105 76,139 91,172 66,221 106,212 128,232 150,211 192,221 166,171 180,137 160,103" fill="#44434e"/>
+<polygon points="102,116 128,108 153,117 159,168 145,209 128,221 109,207 96,165" fill="#777589"/>
+<polygon points="103,126 117,137 111,176 98,198 105,164" fill="#986f7d"/>
+<polygon points="144,135 155,125 152,167 158,198 140,180" fill="#7b788a"/>
+<polygon points="95,117 72,92 61,61 80,76 97,81 97,53 113,89 127,111 140,89 157,54 158,81 177,77 195,61 184,94 160,117 143,132 112,132" fill="#d5c7a1"/>
+<polygon points="101,70 107,45 128,31 150,46 156,71 145,103 110,103" fill="#44434e"/>
+<polygon points="113,64 128,54 143,64 146,85 134,103 122,103 110,84" fill="#e5d8b7"/>
+<polygon points="115,74 126,75 124,87 115,85" fill="#44434e"/>
+<polygon points="133,75 142,73 141,86 132,87" fill="#44434e"/>
+<polygon points="127,89 133,96 123,97" fill="#44434e"/>
+<polygon points="80,124 63,143 45,134 39,144 58,159 77,154 94,138" fill="#d5c7a1"/>
+<polygon points="172,123 192,143 210,133 217,144 198,158 179,153 160,137" fill="#d5c7a1"/>
+<polygon points="39,110 45,87 61,73 59,96 70,108 60,126 44,126" fill="#a9b9aa"/>
+<polygon points="193,105 207,80 212,101 225,110 217,126 200,125" fill="#b6b6b0"/>
+<polygon points="119,149 136,149 142,167 128,179 114,167" fill="#d5c7a1"/>
+<path d="M119 188 L128 198 L139 185" fill="none"/>
+</g>
+</svg>

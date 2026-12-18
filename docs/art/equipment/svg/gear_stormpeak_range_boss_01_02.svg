@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 10 Chest Placeholder SR Boss 1-2</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M78 55 108 66H148L178 55 207 70 223 112 189 128 179 108 187 206 158 224H98L69 206 77 108 67 128 33 112 49 70Z" fill="#577080" />
+<path d="M83 84 128 102 173 84 181 169 128 204 75 169Z" fill="#8fabb7" />
+<path d="M89 105 128 125 167 105 155 149 128 170 101 149Z" fill="#d0dad7" />
+<path d="M51 57 69 69 79 43 96 60 108 53 112 78 83 98 61 100 35 111Z" fill="#e0d8c7" />
+<path d="M205 57 187 69 177 43 160 60 148 53 144 78 173 98 195 100 221 111Z" fill="#e0d8c7" />
+<path d="M77 176 128 207 179 176 182 198 158 221H98L74 198Z" fill="#b4b5a9" />
+<path d="M128 102 142 119 128 137 114 119Z" fill="#577080" />
+<path d="M95 187 103 207M161 187 153 207" fill="none" stroke-width="3"/>
+</g>
+</svg>

@@ -10,7 +10,7 @@ A playable local prototype exists: a browser client, Python server and SQLite sa
 
 The generated progression catalogue contains 200 resources/products in 10 families, **528 equipment templates** (280 craftable tier bases, 20 hidden boss weapons and 228 monster target-farming templates), 340 recipes, 40 training actions, 22 Starweaving constellations, rolled stat-line rules for weapons (`weapon_stats.json`) and armour/amulets/accessories (`armour_stats.json`), generated combat-balance anchors (`combat_balance.json`) and a legacy proposed 36-spawn rotation across 20 bosses. The final supplied encounter catalog adds 216 monsters across 12 combat zones and four public World Bosses across five tiers. The economy catalogue retains 10 resource regions, with Hearthmeadow as their shared starter identity; generated balance values remain proposed until simulation/playtest, and only explicitly activated zones enter a playtest.
 
-The current milestone is **P3: complete the internal playable loop**, alongside unfinished P1 specifications. The local P2 idle foundation is implemented and tested. New combat services follow [docs/gameplay/COMBAT_SYSTEM_DESIGN.md](docs/gameplay/COMBAT_SYSTEM_DESIGN.md); the Python idle combat slice remains legacy until save migration and balance simulations are complete. Healing sustain balance (an hour of Combat still uses far more food than an hour of gathering and cooking makes), equipment crafting and enhancement, the mastery buff, and the accepted quest DAG remain before the full internal loop is complete. No release date or budget has been committed.
+The current milestone is **P3: complete the internal playable loop**, alongside unfinished P1 specifications. The local P2 idle foundation is implemented and tested. New combat services follow [docs/gameplay/COMBAT_SYSTEM_DESIGN.md](docs/gameplay/COMBAT_SYSTEM_DESIGN.md); the Python idle combat slice remains legacy until save migration and balance simulations are complete. Expansion beyond the first material-consuming Crafting training action, enhancement, the mastery buff, and the accepted quest DAG remain before the full internal loop is complete. The bounded correction pass now implements the first Crafting training action and removes the instant-food bypass; automated tests and targeted live Workshop/training/equipment checks pass. The parchment/burgundy gameplay shell and three-pane Inventory are implemented, browser-checked and independently reviewed with no blockers. Next is visual feedback on this first slice; changes remain uncommitted pending exact release-scope verification. Fresh-character sustainability and acquisition-time tuning are explicitly deferred: prepared Farm fixtures and a single finite-stock browser run do not establish those guarantees. Decision 94 prioritizes code correctness and a minimal medieval gameplay-shell/Inventory remake before further tuning. No release date or budget has been committed.
 
 ## Repositories
 
@@ -88,6 +88,34 @@ Decision 92 replaces the median/timeout boss solver with authored fixed boss con
 The full 24-boss matrix and final Farm regression now pass; authored contracts are promoted. See [fixed boss contracts](docs/gameplay/BOSS_PRESSURE_CONTRACTS.md) and `tools/plans/boss_pressure_targets_2026_12_17.json` for the exact candidate and evidence. Near-automatic stronger builds remain explicit warnings, not proof of future-power headroom.
 
 Decision 93 narrows the calibration process: reuse frozen legal fixtures, preserve passing bosses, locally refine failures with staged seed budgets, and require credible positive paired gear improvement rather than a universal five-point gain. Do not restart global gear searches. Acquisition-time guarantees, near-optimal equipment coverage, and numeric Potential/pet budgets are deferred; the complete final boss/Farm matrix and commit gate remain mandatory.
+
+### Internal region progression
+
+The internal scope is Hearthmeadow → Ironroot Quarry after Bramblehorn → Tideglass Coast after The Deep Maw (decisions 109–110). The Tideglass challenge order is The Salt Leviathan, then The Glass Reaper; Region 4 remains inactive even after victory. The same victory prerequisites apply to Farm and manual combat. No admin unlock or grant is needed or authorized. Reuse the accepted encounter balance. See `docs/architecture/ironroot-activation-verification.json` for the earlier two-zone milestone and `PROGRESS.md` for current verification and rollout status.
+
+### Fixed-viewport gameplay layout
+
+Use the full available viewport without document/page or sidebar scrolling (decision 106). Simplify the sidebar Farm readout, remove the repeated global Activity Journal, tighten Inventory heading space, and preserve the prior Attributes split layout: compact primary-attribute list on the left, existing detailed statistics on the right (decision 107). Long lists use explicit paging/selection rather than clipped content. Preserve rich Sanctuary and existing real controls; test all seven routes at desktop, laptop and mobile sizes.
+
+### Unified gameplay HUD
+
+Revamp every implemented gameplay screen with one minimal medieval visual system (decision 104). Generate local SVG backgrounds and container details; retain readable typography, existing art and all real actions. Verify desktop/mobile navigation, controls, dialogs, cascade/contrast and production build. Keep landing/auth outside the gameplay scope. Evidence and asset sources: `docs/art/hud/`.
+
+### Monster and boss illustrations
+
+Complete all 216 monster identities (144 normals, 48 elites, 24 bosses) plus four distinct World Bosses. User requires obvious normal → elite → boss threat and increasing visual strength across zone progression. Preserve six initial samples; author remaining 214 with distinct silhouettes/anatomy/materials, not recolours. All 220 illustrations and 880 PNGs are complete. User subsequently authorized frontend combat integration (decision 103): show canonical-ID enemy portraits in existing live/Farm combat, boss cards/results and relevant history. Preserve gameplay and content activation. Integration verification/status is tracked separately from art completion in `PROGRESS.md`; sources and previews: `docs/art/monsters/`.
+
+### Runtime inventory identity reconciliation
+
+Decision 101 supersedes merging: retire the twelve exact obsolete name-based IDs through ledger debits only, without canonical credits; preserve canonical quantities and Aether Dust. Prevent retired rewards returning and preserve audit history. Removal-only implementation and targeted PostgreSQL/frontend/browser verification are complete; live rollout remains separate. Active item artwork totals 208; eight unused legacy drawings are archived.
+
+### Remaining item illustrations and display
+
+Implemented and locally verified: the 207 defined non-equipment item identities (200 resources/products, sigil, trophies, emblems and proposed Trade Writ) and wire canonical-ID images into existing item surfaces. Preserve two existing potion images, all equipment artwork and runtime semantics. Validate source/export coverage, safe fallback, frontend byte synchronization, tests/build and isolated mounted views. The Trade Writ image does not implement purchases or trading.
+
+### Equipment illustration and runtime display
+
+The user authorized completing all 528 equipment illustrations and wiring them into the frontend. Finish the remaining artwork, retain immutable template IDs and existing gameplay contracts, then synchronize a complete frontend asset map with safe fallbacks. Verify image coverage, inventory/equipped/detail views and existing recipe/shop equipment surfaces through tests, a production build and mounted browser checks. Art availability must not activate unreleased content. Placeholder-named catalogue entries retain explicit provisional identity status; renaming and individual approval are separate from image integration. All 528 illustrations and frontend mappings are now implemented and locally verified; final independent review is tracked separately. Current evidence/status lives in `PROGRESS.md` and `docs/art/equipment/manifest.json`.
 
 ### Implementation approach
 

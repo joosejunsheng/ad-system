@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+<title id="title">Mithril Bar</title>
+<desc id="desc">A tapered mithril billet with a swept central ridge. First Forge original item illustration; flat facets and a transparent background.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<polygon points="49,175 158,98 176,96 204,116 200,139 91,216 66,211" fill="#7fa6b2" stroke="#603d3c"/><polygon points="200,119 91,196 91,216 200,139" fill="#7fa6b2" stroke="#603d3c"/><polygon points="91,196 66,191 66,211 91,216" fill="#7fa6b2" stroke="#603d3c"/><polygon points="66,191 49,155 49,175 66,211" fill="#7fa6b2" stroke="#603d3c"/><polygon points="49,155 158,78 176,76 204,96 200,119 91,196 66,191" fill="#bddbe1" stroke="#603d3c"/><polygon points="49,155 158,78 152.446,92.6 69.6057,148.04" fill="#eef4ed" stroke="none"/><polygon points="69.6057,148.04 152.446,92.6 166.126,91.16 187.406,105.56 184.366,122.12 101.526,177.56 82.5257,173.96" fill="#eef4ed" stroke="none"/><polygon points="91,196 66,191 82.5257,173.96 101.526,177.56" fill="#bddbe1" stroke="none"/><polyline points="69.6057,148.04 152.446,92.6" fill="none" stroke="#eef4ed" stroke-width="3"/><path d="M83 164 Q122 137 174 103" fill="none" stroke="#7fa6b2" stroke-width="3"/><path d="M94 173 Q130 141 185 110" fill="none" stroke="#bddbe1" stroke-width="3"/>
+</g>
+</svg>

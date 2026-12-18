@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Archer</title>
+<desc>Original creature illustration. Transparent flat-facet undead anatomy; normal silhouette.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<polygon points="87,90 111,81 145,93 160,158 146,189 121,171 91,182" fill="#777589"/>
+<polygon points="106,158 97,188 84,212 100,218 116,192 123,171" fill="#d5c7a1"/>
+<polygon points="133,168 148,185 149,213 168,215 165,181 148,155" fill="#d5c7a1"/>
+<polygon points="102,99 137,97 146,132 125,155 100,135" fill="#62616a"/>
+<path d="M108 110 L136 112 M109 122 L139 124 M119 135 L135 136" fill="none" stroke="#d5c7a1"/>
+<polygon points="100,106 80,126 103,143 115,133 99,124 113,115" fill="#d5c7a1"/>
+<polygon points="140,106 163,121 185,119 188,130 159,136 137,124" fill="#d5c7a1"/>
+<polygon points="94,72 99,48 126,37 149,57 145,91 124,106 102,95" fill="#44434e"/>
+<polygon points="105,65 131,58 141,70 136,90 119,98 106,86" fill="#d5c7a1"/>
+<polygon points="109,74 120,72 120,82 110,84" fill="#44434e"/>
+<polygon points="127,70 137,70 134,80 127,82" fill="#44434e"/>
+<polygon points="181,48 197,58 211,97 215,143 205,180 183,207 191,176 200,140 198,103 188,73" fill="#d5c7a1"/>
+<path d="M181 49 L170 124 L183 207" fill="none"/>
+<path d="M111 133 L216 120" fill="none"/>
+<polygon points="216,113 229,119 216,127" fill="#b6b6b0"/>
+<polygon points="91,98 72,94 62,143 70,165 81,135" fill="#777589"/>
+</g>
+</svg>

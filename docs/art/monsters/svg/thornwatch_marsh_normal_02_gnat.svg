@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Gnat</title>
+<desc>Original creature illustration. normal insect; transparent background.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M105 141 L78 150 L57 179 M114 153 L100 178 L82 206 M138 151 L160 169 L181 199 M150 137 L182 141 L209 161" fill="#686448"/>
+<path d="M109 117 Q65 64 36 89 Q32 112 89 138Z" fill="#9d9573"/>
+<path d="M140 110 Q160 56 193 61 Q221 77 171 129Z" fill="#9d9573"/>
+<polygon points="44,94 70,98 98,122 83,126" fill="#acb581" stroke="none"/>
+<polygon points="160,109 183,74 197,73 183,100" fill="#acb581" stroke="none"/>
+<path d="M104 135 Q101 160 116 181 L137 193 L153 177 L153 148 L140 132Z" fill="#8d7558"/>
+<path d="M108 148 L148 154 M113 164 L150 168 M124 181 L143 183" fill="none"/>
+<ellipse cx="125" cy="126" rx="23" ry="24" fill="#686448"/>
+<path d="M106 106 L101 87 L88 75 M139 104 L152 82 L167 80" fill="none"/>
+<path d="M102 113 L111 94 L132 91 L151 108 L146 131 L126 144 L107 131Z" fill="#879568"/>
+<ellipse cx="111" cy="114" rx="9" ry="12" fill="#d7b46c"/>
+<ellipse cx="139" cy="111" rx="9" ry="12" fill="#d7b46c"/>
+<polygon points="120,132 131,132 127,168 119,152" fill="#c5b38b"/>
+<path d="M114 101 L109 96 M136 99 L141 94" fill="none" stroke="#603d3c"/>
+</g></svg>

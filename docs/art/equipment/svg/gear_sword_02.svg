@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc"><title id="title">Tin Sword</title><desc id="desc">Original storybook medieval equipment illustration; transparent background. Catalogue ID gear_sword_02.</desc><g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(36 128 128)">
+<path d="M117 170 L139 170 L139 221 L117 221Z" fill="#69756b"/>
+<path d="M119 182 L137 188 M119 194 L137 200 M119 206 L137 212" fill="none" stroke="#a9b39a" stroke-width="3.5"/>
+<path d="M128 18 L148 48 L145 137 L153 151 L137 171 L119 171 L103 151 L111 137 L108 48Z" fill="#bcc2bf"/>
+<path d="M128 25 L128 159 L111 148 L117 134 L115 50Z" fill="#edf0dc" stroke="none"/>
+<path d="M128 25 L141 50 L138 138 L145 150 L128 159Z" fill="#899a99" stroke="none"/>
+<path d="M128 50 L128 144" fill="none" stroke="#d5ddcf" stroke-width="3"/>
+<path d="M85 157 L107 164 L149 164 L171 157 L170 176 L145 183 L111 183 L86 176Z" fill="#899a99"/>
+<path d="M92 164 L111 170 L144 170 L164 164" fill="none" stroke="#edf0dc" stroke-width="4"/>
+<path d="M119 162 L137 162 L140 182 L116 182Z" fill="#c1845e"/>
+<path d="M117 218 L139 218 L145 231 L128 240 L111 231Z" fill="#bcc2bf"/>
+<path d="M119 224 L135 224 L128 231Z" fill="#edf0dc" stroke="none"/>
+</g></g></svg>

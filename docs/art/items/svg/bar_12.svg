@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+<title id="title">Adamant Bar</title>
+<desc id="desc">A massive adamant ingot with buttressed shoulders. First Forge original item illustration; flat facets and a transparent background.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<polygon points="43,160 141,98 187,107 209,134 205,169 107,224 66,209" fill="#526d64" stroke="#603d3c"/><polygon points="205,150 107,205 107,224 205,169" fill="#526d64" stroke="#603d3c"/><polygon points="107,205 66,190 66,209 107,224" fill="#526d64" stroke="#603d3c"/><polygon points="66,190 43,141 43,160 66,209" fill="#526d64" stroke="#603d3c"/><polygon points="43,141 141,79 187,88 209,115 205,150 107,205 66,190" fill="#81978a" stroke="#603d3c"/><polygon points="43,141 141,79 140.006,95.6 65.5257,140.24" fill="#bbc8ad" stroke="none"/><polygon points="65.5257,140.24 140.006,95.6 174.966,102.08 191.686,121.52 188.646,146.72 114.166,186.32 83.0057,175.52" fill="#bbc8ad" stroke="none"/><polygon points="107,205 66,190 83.0057,175.52 114.166,186.32" fill="#81978a" stroke="none"/><polyline points="65.5257,140.24 140.006,95.6" fill="none" stroke="#bbc8ad" stroke-width="3"/><polygon points="85,149 111,123 135,124 158,105 175,116 147,141 123,143 101,166" fill="#81978a" stroke="none"/><polyline points="102,153 123,132 140,132 158,116" fill="none" stroke="#526d64" stroke-width="3"/>
+</g>
+</svg>

@@ -1,0 +1,98 @@
+{
+  "fixtureUrl": "http://127.0.0.1:62727/test/monster-art.html",
+  "results": [
+    {
+      "name": "unknown and injection IDs cannot request arbitrary images",
+      "passed": true
+    },
+    {
+      "name": "failed images stay fallback, reset on A \u2192 B and A \u2192 unknown \u2192 A",
+      "passed": true
+    },
+    {
+      "name": "mounted live encounter changes exact portrait while preserving timeline and carried HP",
+      "passed": true
+    },
+    {
+      "name": "boss card and returned boss report render actual canonical identity",
+      "passed": true
+    },
+    {
+      "name": "history and settlement without IDs stay readable without guessing names",
+      "passed": true
+    },
+    {
+      "name": "all 220 production-synced SVGs decode",
+      "passed": true
+    },
+    {
+      "name": "enemy name and HP retain the existing flex layout",
+      "passed": true
+    },
+    {
+      "name": "no API fetches escaped real-component fixture",
+      "passed": true
+    },
+    {
+      "name": "desktop 1440px layout: no horizontal overflow, 180px portrait",
+      "passed": true,
+      "layout": {
+        "width": 1440,
+        "scroll": 1440,
+        "portrait": {
+          "x": 910,
+          "y": 423.71875,
+          "width": 180,
+          "height": 180,
+          "top": 423.71875,
+          "right": 1090,
+          "bottom": 603.71875,
+          "left": 910
+        }
+      }
+    },
+    {
+      "name": "mobile 390px layout and change-monster control",
+      "passed": true,
+      "layout": {
+        "width": 390,
+        "scroll": 390,
+        "portrait": {
+          "x": 105,
+          "y": 680.203125,
+          "width": 180,
+          "height": 180,
+          "top": 680.203125,
+          "right": 285,
+          "bottom": 860.203125,
+          "left": 105
+        },
+        "src": "/items/monsters/hearthmeadow_boss_01_mossback_the_pantry_thief.svg"
+      }
+    },
+    {
+      "name": "mobile returned boss fight opens with portrait and no API traffic",
+      "passed": true,
+      "layout": {
+        "open": true,
+        "src": "/items/monsters/hearthmeadow_boss_01_mossback_the_pantry_thief.svg",
+        "width": 390,
+        "scroll": 390,
+        "dialog": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844,
+          "top": 0,
+          "right": 390,
+          "bottom": 844,
+          "left": 0
+        },
+        "blocked": []
+      }
+    }
+  ],
+  "passed": 11,
+  "failed": 0,
+  "decodedMonsters": 220
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc"><title id="title">Copper Gloves</title><desc id="desc">Original storybook medieval equipment illustration; transparent background. Catalogue ID gear_gloves_01.</desc><g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(7 -3) rotate(-12 82 136)">
+<path d="M45 77 L96 77 L104 111 L119 124 Q129 142 116 153 L107 144 L106 185 Q106 203 89 207 L63 204 Q48 199 46 183 L39 123Z" fill="#8c5350"/>
+<path d="M42 73 L99 73 L105 111 L39 111Z" fill="#cf9069"/>
+<path d="M48 80 L91 80" fill="none" stroke="#f1c596" stroke-width="4"/>
+<path d="M48 121 L93 120 L100 148 L91 168 L53 164Z" fill="#cf9069"/>
+<path d="M53 126 L66 126 L68 156 L57 155Z" fill="#edbc8c" stroke="none"/>
+<path d="M55 176 L96 179 M68 175 L68 195 M81 177 L81 197" fill="none" stroke="#bf8872" stroke-width="3"/>
+</g>
+<g transform="translate(99 9) rotate(12 82 136) translate(164 0) scale(-1 1)">
+<path d="M45 77 L96 77 L104 111 L119 124 Q129 142 116 153 L107 144 L106 185 Q106 203 89 207 L63 204 Q48 199 46 183 L39 123Z" fill="#8c5350"/>
+<path d="M42 73 L99 73 L105 111 L39 111Z" fill="#cf9069"/>
+<path d="M48 80 L91 80" fill="none" stroke="#f1c596" stroke-width="4"/>
+<path d="M48 121 L93 120 L100 148 L91 168 L53 164Z" fill="#cf9069"/>
+<path d="M53 126 L66 126 L68 156 L57 155Z" fill="#edbc8c" stroke="none"/>
+<path d="M55 176 L96 179 M68 175 L68 195 M81 177 L81 197" fill="none" stroke="#bf8872" stroke-width="3"/>
+</g></g></svg>

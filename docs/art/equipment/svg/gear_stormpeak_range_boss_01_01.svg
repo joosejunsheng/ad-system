@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 10 Sword Placeholder SR Boss 1-1</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(29 128 128)">
+<path d="M128 25 153 57 146 96 156 110 148 143 137 159H119L108 143 100 110 110 96 103 57Z" fill="#8fabb7" />
+<path d="M128 25V159H119L108 143 100 110 110 96 103 57Z" fill="#d0dad7" />
+<path d="M81 140 105 149 116 159H140L151 149 175 140 164 175 142 170H114L92 175Z" fill="#577080" />
+<path d="M117 172H139V209H117Z" fill="#79747a" />
+<path d="M112 209 128 225 144 209 128 199Z" fill="#b4b5a9" />
+<path d="M116 74 128 54 140 74 128 95Z" fill="#b4b5a9" />
+<path d="M119 182H137M119 195H137" fill="none" stroke-width="3"/>
+</g>
+</g>
+</svg>

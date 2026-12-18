@@ -1,0 +1,322 @@
+[
+  {
+    "id": "gear_tideglass_coast_normal_03_01",
+    "size": 40,
+    "opaque": 535,
+    "edge": 0,
+    "svg_sha256": "0ec13338306ea54d736bb27587100af00a1a1ea494350975c789432224ed99b3",
+    "png_sha256": "3f2fb3c117dcf06c8a7243536066c608c4d50ee2bb3c76ba2540e65efdb318c0"
+  },
+  {
+    "id": "gear_tideglass_coast_normal_03_01",
+    "size": 64,
+    "opaque": 1264,
+    "edge": 0,
+    "svg_sha256": "0ec13338306ea54d736bb27587100af00a1a1ea494350975c789432224ed99b3",
+    "png_sha256": "ba7c0997916a4e639dd3486d262536f037cee49a1c7c6c14e70d22dc0c10d182"
+  },
+  {
+    "id": "gear_tideglass_coast_normal_03_01",
+    "size": 128,
+    "opaque": 4947,
+    "edge": 0,
+    "svg_sha256": "0ec13338306ea54d736bb27587100af00a1a1ea494350975c789432224ed99b3",
+    "png_sha256": "7d3550eb21faab01b8dc9239a0857c1ec1c4209110cd56214e7ca78869a761f9"
+  },
+  {
+    "id": "gear_tideglass_coast_normal_03_01",
+    "size": 256,
+    "opaque": 19326,
+    "edge": 0,
+    "svg_sha256": "0ec13338306ea54d736bb27587100af00a1a1ea494350975c789432224ed99b3",
+    "png_sha256": "ee0669c9b0ac10330db1787e1a3a76961ced48ce99b8e6456d819e46dbb08a55"
+  },
+  {
+    "id": "gear_tideglass_coast_normal_04_01",
+    "size": 40,
+    "opaque": 425,
+    "edge": 0,
+    "svg_sha256": "7b13138c600cff40b11b03cf0c7b918272fb936d8998f4eddfb88cb2d695632c",
+    "png_sha256": "bdfbf56c059107078032d45d9b27497189f78fa750af7a5cca72923dae3d6672"
+  },
+  {
+    "id": "gear_tideglass_coast_normal_04_01",
+    "size": 64,
+    "opaque": 967,
+    "edge": 0,
+    "svg_sha256": "7b13138c600cff40b11b03cf0c7b918272fb936d8998f4eddfb88cb2d695632c",
+    "png_sha256": "2f3dd0efacb00c17c52ac3202a7fab60395e0858db4de052323c11f7f2358a71"
+  },
+  {
+    "id": "gear_tideglass_coast_normal_04_01",
+    "size": 128,
+    "opaque": 3808,
+    "edge": 0,
+    "svg_sha256": "7b13138c600cff40b11b03cf0c7b918272fb936d8998f4eddfb88cb2d695632c",
+    "png_sha256": "ad772650f3dca39f77d7bc8d421426cdffc2971af736effe6523cb8974aa44a4"
+  },
+  {
+    "id": "gear_tideglass_coast_normal_04_01",
+    "size": 256,
+    "opaque": 15073,
+    "edge": 0,
+    "svg_sha256": "7b13138c600cff40b11b03cf0c7b918272fb936d8998f4eddfb88cb2d695632c",
+    "png_sha256": "3ba6dd226c42cb3318a1be96206184d7f19991f26a868f05bcde03028b0384bd"
+  },
+  {
+    "id": "gear_tideglass_coast_elite_01_01",
+    "size": 40,
+    "opaque": 260,
+    "edge": 0,
+    "svg_sha256": "9cb0b3149817a7074d3841a27959b0a0bc82f06fa69ad11ab8ccdaca56e4b118",
+    "png_sha256": "5c2563a93684b39ac4aac6ddbf2791b255b1d517ca91bb9a17645605f0f6a5c4"
+  },
+  {
+    "id": "gear_tideglass_coast_elite_01_01",
+    "size": 64,
+    "opaque": 583,
+    "edge": 0,
+    "svg_sha256": "9cb0b3149817a7074d3841a27959b0a0bc82f06fa69ad11ab8ccdaca56e4b118",
+    "png_sha256": "530b0b00880120285e9c0e10b39729df44d32355a99134add7f65f3137975577"
+  },
+  {
+    "id": "gear_tideglass_coast_elite_01_01",
+    "size": 128,
+    "opaque": 2189,
+    "edge": 0,
+    "svg_sha256": "9cb0b3149817a7074d3841a27959b0a0bc82f06fa69ad11ab8ccdaca56e4b118",
+    "png_sha256": "df3102997050b937ca64bdee89eb06ed2a62dd9656d56c7439ea39ce68ef1497"
+  },
+  {
+    "id": "gear_tideglass_coast_elite_01_01",
+    "size": 256,
+    "opaque": 8563,
+    "edge": 0,
+    "svg_sha256": "9cb0b3149817a7074d3841a27959b0a0bc82f06fa69ad11ab8ccdaca56e4b118",
+    "png_sha256": "4a23b42b3393cda3880dcc718e788b6c80490b723bb5b4282d899f76cbd2a7e5"
+  },
+  {
+    "id": "gear_tideglass_coast_elite_01_02",
+    "size": 40,
+    "opaque": 574,
+    "edge": 0,
+    "svg_sha256": "0fc087a0a2e1caa398de55f5c350e36ae2fed4a77dbdc28b00d505b77d8a124f",
+    "png_sha256": "9ca93c623dbbdc1566007a928ba11130f47f99c17c0c24b03bb9d000e3959ad0"
+  },
+  {
+    "id": "gear_tideglass_coast_elite_01_02",
+    "size": 64,
+    "opaque": 1390,
+    "edge": 0,
+    "svg_sha256": "0fc087a0a2e1caa398de55f5c350e36ae2fed4a77dbdc28b00d505b77d8a124f",
+    "png_sha256": "bfdaa2234b155e986e000286d456906e50ad47ed763aad2490b9d48ce41e9790"
+  },
+  {
+    "id": "gear_tideglass_coast_elite_01_02",
+    "size": 128,
+    "opaque": 5401,
+    "edge": 0,
+    "svg_sha256": "0fc087a0a2e1caa398de55f5c350e36ae2fed4a77dbdc28b00d505b77d8a124f",
+    "png_sha256": "287fbadf81dc7f9961985d6c7b5b0342a64da6e9c6100e0e238af51fc449a58a"
+  },
+  {
+    "id": "gear_tideglass_coast_elite_01_02",
+    "size": 256,
+    "opaque": 21358,
+    "edge": 0,
+    "svg_sha256": "0fc087a0a2e1caa398de55f5c350e36ae2fed4a77dbdc28b00d505b77d8a124f",
+    "png_sha256": "4ebb4383c9cdde636edfbfcbb50f29c8d3796913c7f76c872c7afa235ade3bdc"
+  },
+  {
+    "id": "gear_tideglass_coast_elite_02_01",
+    "size": 40,
+    "opaque": 267,
+    "edge": 0,
+    "svg_sha256": "211bdc716ef644ad72ccfc7941ff8a1dccf39ec2321d36985bd637e1a09444eb",
+    "png_sha256": "6548bbf049d0c4679e256ccca2345ffdd812d6bbefc38d9dcea0196c61f4c5c8"
+  },
+  {
+    "id": "gear_tideglass_coast_elite_02_01",
+    "size": 64,
+    "opaque": 590,
+    "edge": 0,
+    "svg_sha256": "211bdc716ef644ad72ccfc7941ff8a1dccf39ec2321d36985bd637e1a09444eb",
+    "png_sha256": "27f6bc0650f2ced7af27571dde64709ffa41001c778994a875687ea388aa9ad9"
+  },
+  {
+    "id": "gear_tideglass_coast_elite_02_01",
+    "size": 128,
+    "opaque": 2228,
+    "edge": 0,
+    "svg_sha256": "211bdc716ef644ad72ccfc7941ff8a1dccf39ec2321d36985bd637e1a09444eb",
+    "png_sha256": "dbe58f4d372bc59b0fed7cd87992d989c70294ae085bf69c0b80ab2d8350e33c"
+  },
+  {
+    "id": "gear_tideglass_coast_elite_02_01",
+    "size": 256,
+    "opaque": 8572,
+    "edge": 0,
+    "svg_sha256": "211bdc716ef644ad72ccfc7941ff8a1dccf39ec2321d36985bd637e1a09444eb",
+    "png_sha256": "f6e5966c2788ff8fd456cfb6bad51378830ed38da21bff30b9c6d3802fa2ff3e"
+  },
+  {
+    "id": "gear_tideglass_coast_elite_02_02",
+    "size": 40,
+    "opaque": 584,
+    "edge": 0,
+    "svg_sha256": "051dd5cc5c2238048676d01c65c4c5d0610a89cf0a1c8e3b78df5bd9c7f96d19",
+    "png_sha256": "ab032f8eb72f0a5f57d826c2bf37f0d148a277691abc89f640333f3ddfba05b7"
+  },
+  {
+    "id": "gear_tideglass_coast_elite_02_02",
+    "size": 64,
+    "opaque": 1371,
+    "edge": 0,
+    "svg_sha256": "051dd5cc5c2238048676d01c65c4c5d0610a89cf0a1c8e3b78df5bd9c7f96d19",
+    "png_sha256": "440ed54138a5f0718eeb4465d4451e3586bbc329162bf42844f0a93d334d923a"
+  },
+  {
+    "id": "gear_tideglass_coast_elite_02_02",
+    "size": 128,
+    "opaque": 5285,
+    "edge": 0,
+    "svg_sha256": "051dd5cc5c2238048676d01c65c4c5d0610a89cf0a1c8e3b78df5bd9c7f96d19",
+    "png_sha256": "725c3a92d272b01e025c1b15d81a9a61adc9e10cd430e9386d4e98012ecdbab9"
+  },
+  {
+    "id": "gear_tideglass_coast_elite_02_02",
+    "size": 256,
+    "opaque": 20638,
+    "edge": 0,
+    "svg_sha256": "051dd5cc5c2238048676d01c65c4c5d0610a89cf0a1c8e3b78df5bd9c7f96d19",
+    "png_sha256": "3008720e532ec71e15d81bdf1bbc5f2dffb120e1e4c5106fdd5811c5495d40a5"
+  },
+  {
+    "id": "gear_tideglass_coast_elite_03_01",
+    "size": 40,
+    "opaque": 286,
+    "edge": 0,
+    "svg_sha256": "65682df48c371c2bcf3b1c1fd3d061014bf08c00926f11591333827839e5ee3c",
+    "png_sha256": "6cba44c5fbc07a02efcdb0be71fa6d0c031a5c19bba858f830249656722ae883"
+  },
+  {
+    "id": "gear_tideglass_coast_elite_03_01",
+    "size": 64,
+    "opaque": 660,
+    "edge": 0,
+    "svg_sha256": "65682df48c371c2bcf3b1c1fd3d061014bf08c00926f11591333827839e5ee3c",
+    "png_sha256": "3261cb56918674ade88b93ff8468c16f2363ab509f7c0d91412f710ee6133746"
+  },
+  {
+    "id": "gear_tideglass_coast_elite_03_01",
+    "size": 128,
+    "opaque": 2496,
+    "edge": 0,
+    "svg_sha256": "65682df48c371c2bcf3b1c1fd3d061014bf08c00926f11591333827839e5ee3c",
+    "png_sha256": "d2992a1641fbb4a8ba376b19599fefd94922867e709079b88b8a2f18ee852781"
+  },
+  {
+    "id": "gear_tideglass_coast_elite_03_01",
+    "size": 256,
+    "opaque": 9712,
+    "edge": 0,
+    "svg_sha256": "65682df48c371c2bcf3b1c1fd3d061014bf08c00926f11591333827839e5ee3c",
+    "png_sha256": "e9c1b7629ced78b67fe08c11cdc7791db5a0609c7adbfb8baa22df07e4b7c054"
+  },
+  {
+    "id": "gear_tideglass_coast_elite_03_02",
+    "size": 40,
+    "opaque": 568,
+    "edge": 0,
+    "svg_sha256": "dd67d3cb5d1b155512c5e3b535a2f3fdfd443c26da2219e84f225b81cbca2753",
+    "png_sha256": "99ffbd47fc0f397a056c0e0f34fba7858db8e494ac3c4ff75144b66793540d1f"
+  },
+  {
+    "id": "gear_tideglass_coast_elite_03_02",
+    "size": 64,
+    "opaque": 1351,
+    "edge": 0,
+    "svg_sha256": "dd67d3cb5d1b155512c5e3b535a2f3fdfd443c26da2219e84f225b81cbca2753",
+    "png_sha256": "520ebdef073f819e181348acbf6a42a5d586206d16bd5c715b9731a1c379e2c8"
+  },
+  {
+    "id": "gear_tideglass_coast_elite_03_02",
+    "size": 128,
+    "opaque": 5216,
+    "edge": 0,
+    "svg_sha256": "dd67d3cb5d1b155512c5e3b535a2f3fdfd443c26da2219e84f225b81cbca2753",
+    "png_sha256": "a45effd15a6acd6d53b290f2fb6fa8115e02d926e83f659dec5fedc702cb7da3"
+  },
+  {
+    "id": "gear_tideglass_coast_elite_03_02",
+    "size": 256,
+    "opaque": 20537,
+    "edge": 0,
+    "svg_sha256": "dd67d3cb5d1b155512c5e3b535a2f3fdfd443c26da2219e84f225b81cbca2753",
+    "png_sha256": "afe3a47a5ac492836c953b8093f2da7dbb7900368e70c1685c328e9077288e0e"
+  },
+  {
+    "id": "gear_tideglass_coast_elite_04_01",
+    "size": 40,
+    "opaque": 297,
+    "edge": 0,
+    "svg_sha256": "c94900781f1107318b334de1fd3579531789eaadce80ade2ddc43b4f0f4ee782",
+    "png_sha256": "1fd303ca1947505a0b20a411a266713c4f6ecc6991f6088f122c09ca6929eb24"
+  },
+  {
+    "id": "gear_tideglass_coast_elite_04_01",
+    "size": 64,
+    "opaque": 686,
+    "edge": 0,
+    "svg_sha256": "c94900781f1107318b334de1fd3579531789eaadce80ade2ddc43b4f0f4ee782",
+    "png_sha256": "fda5bed5d5c8708da238113437a5f024be4f5746c0ad6aef66539733ed2f4545"
+  },
+  {
+    "id": "gear_tideglass_coast_elite_04_01",
+    "size": 128,
+    "opaque": 2608,
+    "edge": 0,
+    "svg_sha256": "c94900781f1107318b334de1fd3579531789eaadce80ade2ddc43b4f0f4ee782",
+    "png_sha256": "bbc7a9d10453de493a3a4baaae58243a9e1356c62cb1ff55e78a7329e9562197"
+  },
+  {
+    "id": "gear_tideglass_coast_elite_04_01",
+    "size": 256,
+    "opaque": 10121,
+    "edge": 0,
+    "svg_sha256": "c94900781f1107318b334de1fd3579531789eaadce80ade2ddc43b4f0f4ee782",
+    "png_sha256": "6fa1a330c2ffc8e2659dda4f5fdbcd7446c2eef41541a75b086575ac01475d98"
+  },
+  {
+    "id": "gear_tideglass_coast_elite_04_02",
+    "size": 40,
+    "opaque": 612,
+    "edge": 0,
+    "svg_sha256": "609375db39631a8ec5329f00b2b1edee4f60eab57fff772d87e6c01b112c37bf",
+    "png_sha256": "c6b9fd0e66983ede62f151c1d5e1ad227773b7a03e4de0de95884f3379c6727d"
+  },
+  {
+    "id": "gear_tideglass_coast_elite_04_02",
+    "size": 64,
+    "opaque": 1504,
+    "edge": 0,
+    "svg_sha256": "609375db39631a8ec5329f00b2b1edee4f60eab57fff772d87e6c01b112c37bf",
+    "png_sha256": "45237a8f16a5f907681172ea586fb17e77478664ff7641c08dd2de333853cca6"
+  },
+  {
+    "id": "gear_tideglass_coast_elite_04_02",
+    "size": 128,
+    "opaque": 5899,
+    "edge": 0,
+    "svg_sha256": "609375db39631a8ec5329f00b2b1edee4f60eab57fff772d87e6c01b112c37bf",
+    "png_sha256": "601367dba48e9ed31bfb9817512b921d1fcb1b496ba977e8fd8c5c02a366e14e"
+  },
+  {
+    "id": "gear_tideglass_coast_elite_04_02",
+    "size": 256,
+    "opaque": 23476,
+    "edge": 0,
+    "svg_sha256": "609375db39631a8ec5329f00b2b1edee4f60eab57fff772d87e6c01b112c37bf",
+    "png_sha256": "634a59e55e63ce242dbff1a2af06640e92f623dfaa1a982f7230b66cf28dabd1"
+  }
+]

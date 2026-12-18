@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 8 Gloves Placeholder SA Elite 3-2</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M43 44 109 48 103 90 112 109 121 138 110 146 99 128 99 194 85 214 57 207 46 180Z" fill="#916b59" />
+<path d="M43 44 109 48 106 77 45 72Z" fill="#bc9465" />
+<path d="M54 91 92 95 98 119 92 164 59 172 51 128Z" fill="#729494" />
+<path d="M60 102 84 106 86 151 64 157Z" fill="#adc1b4" />
+<path d="M51 171 96 166 96 185 55 191Z" fill="#bc9465" />
+<path d="M62 189 63 202M76 186 77 205M88 185 87 200" fill="none" stroke-width="3"/>
+<g transform="translate(256 0) scale(-1 1)"><path d="M43 44 109 48 103 90 112 109 121 138 110 146 99 128 99 194 85 214 57 207 46 180Z" fill="#916b59" /><path d="M43 44 109 48 106 77 45 72Z" fill="#bc9465" /><path d="M54 91 92 95 98 119 92 164 59 172 51 128Z" fill="#729494" /><path d="M60 102 84 106 86 151 64 157Z" fill="#adc1b4" /><path d="M51 171 96 166 96 185 55 191Z" fill="#bc9465" /><path d="M62 189 63 202M76 186 77 205M88 185 87 200" fill="none" stroke-width="3"/></g>
+</g>
+</svg>

@@ -23,6 +23,24 @@ class RegionProgressionTest(unittest.TestCase):
             for row in rows:
                 self.assertIn("Hearthmeadow", row["regions"], row["id"])
 
+    def test_tideglass_challenge_chain_and_rewards(self):
+        content = load("boss_challenges.json")
+        zones = {z["zone_id"]: z for z in content["zones"]}
+        self.assertEqual(set(zones), {"hearthmeadow", "ironroot_quarry", "tideglass_coast"})
+        self.assertEqual(zones["ironroot_quarry"]["unlocks_zone_id"], "tideglass_coast")
+        zone = zones["tideglass_coast"]
+        salt = "tideglass_coast_boss_01_the_salt_leviathan"
+        glass = "tideglass_coast_boss_02_the_glass_reaper"
+        self.assertEqual((zone["first_boss_id"], zone["final_boss_id"], zone["unlocks_zone_id"]),
+                         (salt, glass, "thornwatch_marsh"))
+        self.assertEqual((zone["sigil_item_id"], zone["sigil_name"], zone["sigil_chance"]),
+                         ("sigil_tideglass_coast", "Tideglass Coast Boss Sigil", 0.05))
+        self.assertNotIn(zone["sigil_item_id"], content["sell_prices"])
+        self.assertEqual([(b["monster_id"], b["trophy_item_id"], b["trophy_name"],
+                           content["sell_prices"].get(b["trophy_item_id"])) for b in zone["bosses"]],
+                         [(salt, "trophy_salt_leviathan_scale", "Salt Leviathan Scale", 30),
+                          (glass, "trophy_glass_reaper_shard", "Glass Reaper Shard", 30)])
+
     def test_ironroot_exposes_all_tier_two_to_five_raw_families(self):
         resources = load("resources.json")
         raw_families = {"ore", "wood", "herb", "fish", "gem", "hide", "fibre"}

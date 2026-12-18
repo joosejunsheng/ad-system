@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Voidiron Helm</title>
+<desc>First Forge equipment illustration; helm. Hand-authored flat facets, warm contours, transparent ground.</desc>
+<g stroke-linecap="round" stroke-linejoin="round">
+<path d="M62 113 L67 80 L88 57 L114 49 L128 29 L143 49 L170 59 L191 82 L196 113 L170 107 L145 111 L128 121 L110 111 L85 107 Z" fill="#514654" stroke="#603d3c" stroke-width="4.5" /><polygon points="128,29 143,49 147,102 128,121 119,105 117,52" fill="#343039" stroke="#603d3c" stroke-width="4.5"/><polygon points="128,38 132,53 135,99 128,107 125,98" fill="#8d8291" stroke="none" stroke-width="4.5"/><path d="M60 126 L85 119 L109 128 L115 159 L103 179 L91 170 L76 192 L55 176 Z" fill="#514654" stroke="#603d3c" stroke-width="4.5" /><path d="M196 126 L171 119 L147 128 L141 159 L153 179 L165 170 L180 192 L201 176 Z" fill="#514654" stroke="#603d3c" stroke-width="4.5" /><polygon points="121,126 135,126 142,162 128,180 114,162" fill="#8d8291" stroke="#603d3c" stroke-width="4.5"/><path d="M121 143 L121 157 M134 143 L134 157" fill="none" stroke="#603d3c" stroke-width="3"/><polygon points="68,134 83,128 100,135 103,155 78,177 64,166" fill="#8d8291" stroke="none" stroke-width="4.5"/><polygon points="188,134 174,129 154,136 152,156 178,178 191,167" fill="#343039" stroke="none" stroke-width="4.5"/><path d="M80 82 L94 68 M168 74 L179 87" fill="none" stroke="#8d8291" stroke-width="4"/>
+</g>
+</svg>

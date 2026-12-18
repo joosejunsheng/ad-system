@@ -1,0 +1,244 @@
+{
+  "items": [
+    {
+      "id": "hearthmeadow_normal_05_copper_beetle",
+      "name": "Copper Beetle",
+      "family": "insect",
+      "rank": "normal",
+      "zone_id": "hearthmeadow",
+      "zone_index": 1
+    },
+    {
+      "id": "hearthmeadow_normal_06_lantern_moth",
+      "name": "Lantern Moth",
+      "family": "insect",
+      "rank": "normal",
+      "zone_id": "hearthmeadow",
+      "zone_index": 1
+    },
+    {
+      "id": "hearthmeadow_normal_07_willow_rootlurker",
+      "name": "Willow Rootlurker",
+      "family": "plant",
+      "rank": "normal",
+      "zone_id": "hearthmeadow",
+      "zone_index": 1
+    },
+    {
+      "id": "hearthmeadow_normal_08_hollow_wisp",
+      "name": "Hollow Wisp",
+      "family": "beast",
+      "rank": "normal",
+      "zone_id": "hearthmeadow",
+      "zone_index": 1
+    },
+    {
+      "id": "hearthmeadow_normal_09_meadow_hare",
+      "name": "Meadow Hare",
+      "family": "beast",
+      "rank": "normal",
+      "zone_id": "hearthmeadow",
+      "zone_index": 1
+    },
+    {
+      "id": "hearthmeadow_normal_10_barrow_crow",
+      "name": "Barrow Crow",
+      "family": "beast",
+      "rank": "normal",
+      "zone_id": "hearthmeadow",
+      "zone_index": 1
+    },
+    {
+      "id": "hearthmeadow_normal_11_young_drakelet",
+      "name": "Young Drakelet",
+      "family": "dragonkin",
+      "rank": "normal",
+      "zone_id": "hearthmeadow",
+      "zone_index": 1
+    },
+    {
+      "id": "hearthmeadow_normal_12_bramble_warden",
+      "name": "Bramble Warden",
+      "family": "beast",
+      "rank": "normal",
+      "zone_id": "hearthmeadow",
+      "zone_index": 1
+    },
+    {
+      "id": "hearthmeadow_elite_01_thornroot_treant",
+      "name": "Thornroot Treant",
+      "family": "plant",
+      "rank": "elite",
+      "zone_id": "hearthmeadow",
+      "zone_index": 1
+    },
+    {
+      "id": "hearthmeadow_elite_02_briarclaw_matriarch",
+      "name": "Briarclaw Matriarch",
+      "family": "beast",
+      "rank": "elite",
+      "zone_id": "hearthmeadow",
+      "zone_index": 1
+    },
+    {
+      "id": "hearthmeadow_elite_03_copperhorn_charger",
+      "name": "Copperhorn Charger",
+      "family": "beast",
+      "rank": "elite",
+      "zone_id": "hearthmeadow",
+      "zone_index": 1
+    },
+    {
+      "id": "hearthmeadow_elite_04_old_well_warden",
+      "name": "Old Well Warden",
+      "family": "elemental",
+      "rank": "elite",
+      "zone_id": "hearthmeadow",
+      "zone_index": 1
+    },
+    {
+      "id": "ironroot_quarry_normal_01_mole",
+      "name": "Mole",
+      "family": "beast",
+      "rank": "normal",
+      "zone_id": "ironroot_quarry",
+      "zone_index": 2
+    },
+    {
+      "id": "ironroot_quarry_normal_02_harrier",
+      "name": "Harrier",
+      "family": "construct",
+      "rank": "normal",
+      "zone_id": "ironroot_quarry",
+      "zone_index": 2
+    },
+    {
+      "id": "ironroot_quarry_normal_03_driller",
+      "name": "Driller",
+      "family": "construct",
+      "rank": "normal",
+      "zone_id": "ironroot_quarry",
+      "zone_index": 2
+    },
+    {
+      "id": "ironroot_quarry_normal_04_gnawer",
+      "name": "Gnawer",
+      "family": "beast",
+      "rank": "normal",
+      "zone_id": "ironroot_quarry",
+      "zone_index": 2
+    },
+    {
+      "id": "ironroot_quarry_normal_05_lizard",
+      "name": "Lizard",
+      "family": "beast",
+      "rank": "normal",
+      "zone_id": "ironroot_quarry",
+      "zone_index": 2
+    },
+    {
+      "id": "ironroot_quarry_normal_06_wasp",
+      "name": "Wasp",
+      "family": "construct",
+      "rank": "normal",
+      "zone_id": "ironroot_quarry",
+      "zone_index": 2
+    },
+    {
+      "id": "ironroot_quarry_normal_07_golem",
+      "name": "Golem",
+      "family": "construct",
+      "rank": "normal",
+      "zone_id": "ironroot_quarry",
+      "zone_index": 2
+    },
+    {
+      "id": "ironroot_quarry_normal_08_spark",
+      "name": "Spark",
+      "family": "elemental",
+      "rank": "normal",
+      "zone_id": "ironroot_quarry",
+      "zone_index": 2
+    },
+    {
+      "id": "ironroot_quarry_normal_09_rat",
+      "name": "Rat",
+      "family": "beast",
+      "rank": "normal",
+      "zone_id": "ironroot_quarry",
+      "zone_index": 2
+    },
+    {
+      "id": "ironroot_quarry_normal_10_mine",
+      "name": "Mine",
+      "family": "construct",
+      "rank": "normal",
+      "zone_id": "ironroot_quarry",
+      "zone_index": 2
+    },
+    {
+      "id": "ironroot_quarry_normal_11_bat",
+      "name": "Bat",
+      "family": "beast",
+      "rank": "normal",
+      "zone_id": "ironroot_quarry",
+      "zone_index": 2
+    },
+    {
+      "id": "ironroot_quarry_normal_12_gremlin",
+      "name": "Gremlin",
+      "family": "humanoid",
+      "rank": "normal",
+      "zone_id": "ironroot_quarry",
+      "zone_index": 2
+    },
+    {
+      "id": "ironroot_quarry_elite_01_forge_warden",
+      "name": "Forge Warden",
+      "family": "construct",
+      "rank": "elite",
+      "zone_id": "ironroot_quarry",
+      "zone_index": 2
+    },
+    {
+      "id": "ironroot_quarry_elite_02_quarry_siren",
+      "name": "Quarry Siren",
+      "family": "elemental",
+      "rank": "elite",
+      "zone_id": "ironroot_quarry",
+      "zone_index": 2
+    },
+    {
+      "id": "ironroot_quarry_elite_03_razorwing_foreman",
+      "name": "Razorwing Foreman",
+      "family": "construct",
+      "rank": "elite",
+      "zone_id": "ironroot_quarry",
+      "zone_index": 2
+    },
+    {
+      "id": "ironroot_quarry_elite_04_molten_surveyor",
+      "name": "Molten Surveyor",
+      "family": "construct",
+      "rank": "elite",
+      "zone_id": "ironroot_quarry",
+      "zone_index": 2
+    },
+    {
+      "id": "ironroot_quarry_boss_01_the_quarry_king",
+      "name": "The Quarry King",
+      "family": "construct",
+      "rank": "boss",
+      "zone_id": "ironroot_quarry",
+      "zone_index": 2
+    },
+    {
+      "id": "ironroot_quarry_boss_02_the_deep_maw",
+      "name": "The Deep Maw",
+      "family": "beast",
+      "rank": "boss",
+      "zone_id": "ironroot_quarry",
+      "zone_index": 2
+    }
+  ]
+}

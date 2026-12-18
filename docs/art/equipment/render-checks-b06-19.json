@@ -1,0 +1,322 @@
+[
+  {
+    "id": "gear_astral_wastes_normal_02_01",
+    "size": 40,
+    "opaque": 569,
+    "edge": 0,
+    "svg_sha256": "6b3218c21cf4f10ec809ba56285c1045e44edf65cc463e88e1f4013f81eaad3a",
+    "png_sha256": "248beea530fd8bc422d6ca887425db4ab253f1ae0957413534c42da2d249f317"
+  },
+  {
+    "id": "gear_astral_wastes_normal_02_01",
+    "size": 64,
+    "opaque": 1371,
+    "edge": 0,
+    "svg_sha256": "6b3218c21cf4f10ec809ba56285c1045e44edf65cc463e88e1f4013f81eaad3a",
+    "png_sha256": "672d0d4a9fb471ddc1a4ba390b44a959555087cdeeb47e0ab28d158dbaa469c6"
+  },
+  {
+    "id": "gear_astral_wastes_normal_02_01",
+    "size": 128,
+    "opaque": 5377,
+    "edge": 0,
+    "svg_sha256": "6b3218c21cf4f10ec809ba56285c1045e44edf65cc463e88e1f4013f81eaad3a",
+    "png_sha256": "3b62f8871a141bb0fd007685916cd69493184232762de2797cef82fbd497eaa2"
+  },
+  {
+    "id": "gear_astral_wastes_normal_02_01",
+    "size": 256,
+    "opaque": 21330,
+    "edge": 0,
+    "svg_sha256": "6b3218c21cf4f10ec809ba56285c1045e44edf65cc463e88e1f4013f81eaad3a",
+    "png_sha256": "6d2f866ead9afcdd1ccc9a8c113db15b97d6ff4875437b77f5baba9be5cf6bba"
+  },
+  {
+    "id": "gear_astral_wastes_normal_03_01",
+    "size": 40,
+    "opaque": 506,
+    "edge": 0,
+    "svg_sha256": "0042a8d71a8be0bcb6ab3e229fac8983052dfd128ceeaebc3b40851d83fa3f59",
+    "png_sha256": "7dea7ae5d1ca737bb84ff215ac587976b6eaa4f75fbb2483d73e7b6a9868167c"
+  },
+  {
+    "id": "gear_astral_wastes_normal_03_01",
+    "size": 64,
+    "opaque": 1189,
+    "edge": 0,
+    "svg_sha256": "0042a8d71a8be0bcb6ab3e229fac8983052dfd128ceeaebc3b40851d83fa3f59",
+    "png_sha256": "e52bd0754b785fd3239eebbff0373c2240a7da64a7b3ddd22f18f006d383d7ab"
+  },
+  {
+    "id": "gear_astral_wastes_normal_03_01",
+    "size": 128,
+    "opaque": 4619,
+    "edge": 0,
+    "svg_sha256": "0042a8d71a8be0bcb6ab3e229fac8983052dfd128ceeaebc3b40851d83fa3f59",
+    "png_sha256": "4e1122ecf167bc56b32e1588374ae1333d5ffa58e5e2f429ebb27c1d0138c8e7"
+  },
+  {
+    "id": "gear_astral_wastes_normal_03_01",
+    "size": 256,
+    "opaque": 18121,
+    "edge": 0,
+    "svg_sha256": "0042a8d71a8be0bcb6ab3e229fac8983052dfd128ceeaebc3b40851d83fa3f59",
+    "png_sha256": "162ef6eddb4b681723049c0dcbfe8aeeb517f2c62a3f6ae186ff488f4b281d20"
+  },
+  {
+    "id": "gear_astral_wastes_normal_04_01",
+    "size": 40,
+    "opaque": 499,
+    "edge": 0,
+    "svg_sha256": "2ee7ed2f3b578395e2d1a6e8d9da195a29caf224b6cdd1f1f6e7d2ccf2e93b84",
+    "png_sha256": "300428c40be3a9175e960cc1762f0451b81171a702c12dfafc1b2954aefc8080"
+  },
+  {
+    "id": "gear_astral_wastes_normal_04_01",
+    "size": 64,
+    "opaque": 1202,
+    "edge": 0,
+    "svg_sha256": "2ee7ed2f3b578395e2d1a6e8d9da195a29caf224b6cdd1f1f6e7d2ccf2e93b84",
+    "png_sha256": "d4242139f7f4892b48ba20b06eec3207cc148e726dcf0e1c0f66b8890d930b08"
+  },
+  {
+    "id": "gear_astral_wastes_normal_04_01",
+    "size": 128,
+    "opaque": 4691,
+    "edge": 0,
+    "svg_sha256": "2ee7ed2f3b578395e2d1a6e8d9da195a29caf224b6cdd1f1f6e7d2ccf2e93b84",
+    "png_sha256": "5fd7cffce48215980b0c021f7fa6ccd51e8c64daa815e938082d1a54e52237e4"
+  },
+  {
+    "id": "gear_astral_wastes_normal_04_01",
+    "size": 256,
+    "opaque": 18542,
+    "edge": 0,
+    "svg_sha256": "2ee7ed2f3b578395e2d1a6e8d9da195a29caf224b6cdd1f1f6e7d2ccf2e93b84",
+    "png_sha256": "e2a0908e42b57f043b26c634eada4d87fdcaf2956954b0dea1b57a1dd9dc938e"
+  },
+  {
+    "id": "gear_astral_wastes_elite_01_01",
+    "size": 40,
+    "opaque": 298,
+    "edge": 0,
+    "svg_sha256": "80a36ec57db6d40e4288ce63cbe9ceccd2ba616b8fa454232cd333aabe54a4a7",
+    "png_sha256": "eda22b4795c43548863047b9064c997fd7d94fd609149133d238aba17dbc84fc"
+  },
+  {
+    "id": "gear_astral_wastes_elite_01_01",
+    "size": 64,
+    "opaque": 696,
+    "edge": 0,
+    "svg_sha256": "80a36ec57db6d40e4288ce63cbe9ceccd2ba616b8fa454232cd333aabe54a4a7",
+    "png_sha256": "6141bdb043b2c32a1a42b32e74d32f195dfdc27e89fb809e074e5a35e756e40a"
+  },
+  {
+    "id": "gear_astral_wastes_elite_01_01",
+    "size": 128,
+    "opaque": 2547,
+    "edge": 0,
+    "svg_sha256": "80a36ec57db6d40e4288ce63cbe9ceccd2ba616b8fa454232cd333aabe54a4a7",
+    "png_sha256": "ef0390211da687809705e69a7987d38a615a24272bafc3b510e0444e564864e8"
+  },
+  {
+    "id": "gear_astral_wastes_elite_01_01",
+    "size": 256,
+    "opaque": 9828,
+    "edge": 0,
+    "svg_sha256": "80a36ec57db6d40e4288ce63cbe9ceccd2ba616b8fa454232cd333aabe54a4a7",
+    "png_sha256": "ed7528c20b5c72c12dc5f194e59fc9c52f0b66f36a8c405c16736bc94f6481e7"
+  },
+  {
+    "id": "gear_astral_wastes_elite_01_02",
+    "size": 40,
+    "opaque": 554,
+    "edge": 0,
+    "svg_sha256": "a6b034818624a43d97a5d40c61a3b421414ce03e0e554056b4c8743d24b84abd",
+    "png_sha256": "9785041abac0a2c82fb2ec234e18ea3743efa2b6c260fef98c9a4ac8e1356220"
+  },
+  {
+    "id": "gear_astral_wastes_elite_01_02",
+    "size": 64,
+    "opaque": 1339,
+    "edge": 0,
+    "svg_sha256": "a6b034818624a43d97a5d40c61a3b421414ce03e0e554056b4c8743d24b84abd",
+    "png_sha256": "d561e37689a47a3454f0b070c5dcf33b821aa4f653be0a8cc6e00def156386f2"
+  },
+  {
+    "id": "gear_astral_wastes_elite_01_02",
+    "size": 128,
+    "opaque": 5169,
+    "edge": 0,
+    "svg_sha256": "a6b034818624a43d97a5d40c61a3b421414ce03e0e554056b4c8743d24b84abd",
+    "png_sha256": "72126642a7d9fc87ed384367eda515197378274e0f61b3f56ac1e05b912c6a21"
+  },
+  {
+    "id": "gear_astral_wastes_elite_01_02",
+    "size": 256,
+    "opaque": 20421,
+    "edge": 0,
+    "svg_sha256": "a6b034818624a43d97a5d40c61a3b421414ce03e0e554056b4c8743d24b84abd",
+    "png_sha256": "79ec907a27cf41ab6ec81a402c1104388e8fc0bbd380c90913ffaa890e671796"
+  },
+  {
+    "id": "gear_astral_wastes_elite_02_01",
+    "size": 40,
+    "opaque": 272,
+    "edge": 0,
+    "svg_sha256": "357015989b58c0230b942bffcce520a84003f5ec1a5d19510d59ac6386967bfb",
+    "png_sha256": "a85c87493bfc899d9815db5d2da72ec92270c276c75f419a284df4694092ca23"
+  },
+  {
+    "id": "gear_astral_wastes_elite_02_01",
+    "size": 64,
+    "opaque": 632,
+    "edge": 0,
+    "svg_sha256": "357015989b58c0230b942bffcce520a84003f5ec1a5d19510d59ac6386967bfb",
+    "png_sha256": "7b72ab42042befed6663f5d6b7f222af7fb0e58f150e6c42758a5a82f02dac4d"
+  },
+  {
+    "id": "gear_astral_wastes_elite_02_01",
+    "size": 128,
+    "opaque": 2299,
+    "edge": 0,
+    "svg_sha256": "357015989b58c0230b942bffcce520a84003f5ec1a5d19510d59ac6386967bfb",
+    "png_sha256": "0e72453a5af20ae491a9cd00a6a6c5c416a0c5e91ba8af1114bd6b76983cd255"
+  },
+  {
+    "id": "gear_astral_wastes_elite_02_01",
+    "size": 256,
+    "opaque": 8728,
+    "edge": 0,
+    "svg_sha256": "357015989b58c0230b942bffcce520a84003f5ec1a5d19510d59ac6386967bfb",
+    "png_sha256": "3ba3e905116c801db0f81b3a96fdd45f9556ffd51ad13483246b86f5fe3fe418"
+  },
+  {
+    "id": "gear_astral_wastes_elite_02_02",
+    "size": 40,
+    "opaque": 544,
+    "edge": 0,
+    "svg_sha256": "54636e674c4631ca4514c0adeb46f0bbe51c7e1810f1da2ede68f8c2bf1378e2",
+    "png_sha256": "14cce9da6d20c6f10532ca8b4ed1921eb70819821e78c1bcfd65ad0a95b897b5"
+  },
+  {
+    "id": "gear_astral_wastes_elite_02_02",
+    "size": 64,
+    "opaque": 1304,
+    "edge": 0,
+    "svg_sha256": "54636e674c4631ca4514c0adeb46f0bbe51c7e1810f1da2ede68f8c2bf1378e2",
+    "png_sha256": "ca17898c1ea5b9669c46c4cc02d6b1d8db7fa46dfab29299307a81245420c04e"
+  },
+  {
+    "id": "gear_astral_wastes_elite_02_02",
+    "size": 128,
+    "opaque": 5041,
+    "edge": 0,
+    "svg_sha256": "54636e674c4631ca4514c0adeb46f0bbe51c7e1810f1da2ede68f8c2bf1378e2",
+    "png_sha256": "e55cfc78e5a6fa6bd562a29f4b8a7f235dd837a26b5db70a13c5207413dd1c2d"
+  },
+  {
+    "id": "gear_astral_wastes_elite_02_02",
+    "size": 256,
+    "opaque": 19793,
+    "edge": 0,
+    "svg_sha256": "54636e674c4631ca4514c0adeb46f0bbe51c7e1810f1da2ede68f8c2bf1378e2",
+    "png_sha256": "7d6793ed6096b2cddc54d52b3beca74db9f9907cb81152bcd203861de4c30eff"
+  },
+  {
+    "id": "gear_astral_wastes_elite_03_01",
+    "size": 40,
+    "opaque": 293,
+    "edge": 0,
+    "svg_sha256": "d04168c19cc2b68441fd9562f415bc7361a8d4bf3b7375327deb12366f79731d",
+    "png_sha256": "c7874fae112da53a782418b24fd68b9986d94bd851f2bffbf79e41dc2feea06a"
+  },
+  {
+    "id": "gear_astral_wastes_elite_03_01",
+    "size": 64,
+    "opaque": 679,
+    "edge": 0,
+    "svg_sha256": "d04168c19cc2b68441fd9562f415bc7361a8d4bf3b7375327deb12366f79731d",
+    "png_sha256": "8424b58e200f11de546a9e23fc9b515ee31b7ae275fefbbfd3ce228d637f96be"
+  },
+  {
+    "id": "gear_astral_wastes_elite_03_01",
+    "size": 128,
+    "opaque": 2524,
+    "edge": 0,
+    "svg_sha256": "d04168c19cc2b68441fd9562f415bc7361a8d4bf3b7375327deb12366f79731d",
+    "png_sha256": "e9e5605e1a633efac83967437c57104ff522cfeac943ccd7c14007e3625688c9"
+  },
+  {
+    "id": "gear_astral_wastes_elite_03_01",
+    "size": 256,
+    "opaque": 9798,
+    "edge": 0,
+    "svg_sha256": "d04168c19cc2b68441fd9562f415bc7361a8d4bf3b7375327deb12366f79731d",
+    "png_sha256": "d77fc98032bfd7dba6443eecd7979ebb279947f2e85406c94a5b663ef59fd1fd"
+  },
+  {
+    "id": "gear_astral_wastes_elite_03_02",
+    "size": 40,
+    "opaque": 636,
+    "edge": 0,
+    "svg_sha256": "976dcfbce6a123e879fb1b790ca531deef9e69f96c844909f0890edc5c9a4d12",
+    "png_sha256": "6bc4e1af7047746aafaddffd0ec220da84a59bcca948e2b482719f98fe49d487"
+  },
+  {
+    "id": "gear_astral_wastes_elite_03_02",
+    "size": 64,
+    "opaque": 1488,
+    "edge": 0,
+    "svg_sha256": "976dcfbce6a123e879fb1b790ca531deef9e69f96c844909f0890edc5c9a4d12",
+    "png_sha256": "9786ff6b2a96502d8c6042791bd37255616b6494cee89281fbed36a1c44cc876"
+  },
+  {
+    "id": "gear_astral_wastes_elite_03_02",
+    "size": 128,
+    "opaque": 5746,
+    "edge": 0,
+    "svg_sha256": "976dcfbce6a123e879fb1b790ca531deef9e69f96c844909f0890edc5c9a4d12",
+    "png_sha256": "96768838b1b8ebae3f52ec66ff19d2a3e4854916bee4a0bf8a00a7f52489ced0"
+  },
+  {
+    "id": "gear_astral_wastes_elite_03_02",
+    "size": 256,
+    "opaque": 22638,
+    "edge": 0,
+    "svg_sha256": "976dcfbce6a123e879fb1b790ca531deef9e69f96c844909f0890edc5c9a4d12",
+    "png_sha256": "7c6c6cb4b2632f4d345fa271e874187f2cfbd586bed595f8a3c94c0309b17e97"
+  },
+  {
+    "id": "gear_astral_wastes_elite_04_01",
+    "size": 40,
+    "opaque": 301,
+    "edge": 0,
+    "svg_sha256": "f3b8031791e4fb895e86ec9f27456a4c3ff3f05c2d9636dfe0333946a7f47ba3",
+    "png_sha256": "ccdbb95c8914916a9a37e3a6f460ef8ceb82f9b6f87a04fd18cf8340d00804f9"
+  },
+  {
+    "id": "gear_astral_wastes_elite_04_01",
+    "size": 64,
+    "opaque": 696,
+    "edge": 0,
+    "svg_sha256": "f3b8031791e4fb895e86ec9f27456a4c3ff3f05c2d9636dfe0333946a7f47ba3",
+    "png_sha256": "7342b06a07cee62ed3e774078b22ac60cb9bfda027a436fc54ce367ba0649afe"
+  },
+  {
+    "id": "gear_astral_wastes_elite_04_01",
+    "size": 128,
+    "opaque": 2614,
+    "edge": 0,
+    "svg_sha256": "f3b8031791e4fb895e86ec9f27456a4c3ff3f05c2d9636dfe0333946a7f47ba3",
+    "png_sha256": "00fd26b519b1d51792174ff9f3951930e38e3a5270ab9022689f1378c728d2c6"
+  },
+  {
+    "id": "gear_astral_wastes_elite_04_01",
+    "size": 256,
+    "opaque": 10138,
+    "edge": 0,
+    "svg_sha256": "f3b8031791e4fb895e86ec9f27456a4c3ff3f05c2d9636dfe0333946a7f47ba3",
+    "png_sha256": "31db3fd8b97da80411d209224dcd43d97a6b2130fa6c476771083d8670a694eb"
+  }
+]

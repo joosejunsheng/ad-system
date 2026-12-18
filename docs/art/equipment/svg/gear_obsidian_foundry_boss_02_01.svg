@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 12 Axe Placeholder OF Boss 2-1</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(10 128 128)">
+<path d="M117 49H139V225H117Z" fill="#79584d" />
+<path d="M113 164H143V183H113ZM113 208H143V224H113Z" fill="#b87955" />
+<path d="M112 61 80 42H45V70L62 81V108L43 119V145H79L112 124H144L177 145H213V119L194 108V81L211 70V42H176L144 61Z" fill="#3e4146" />
+<path d="M48 46H78L99 62V120L76 135H48V122L69 111V77L48 66Z" fill="#9b9690" />
+<path d="M178 46H207V66L187 77V111L208 122V135H180L157 120V62Z" fill="#626163" />
+<path d="M110 57H146V129H110Z" fill="#b87955" />
+<path d="M118 73H138V111H118Z" fill="#3e4146" />
+<path d="M124 81H132M124 96H132" fill="none" stroke-width="3"/>
+</g>
+</g>
+</svg>

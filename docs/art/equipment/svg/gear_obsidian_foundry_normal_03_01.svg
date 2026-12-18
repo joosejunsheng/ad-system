@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 11 Gloves Placeholder OF Normal 3-1</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M43 52H105V90L111 113 120 133 109 145 98 129V188L85 210H58L47 188Z" fill="#79584d" />
+<path d="M43 52H105V84H43Z" fill="#b87955" />
+<path d="M55 103H91L95 160 85 178H62L54 162Z" fill="#626163" />
+<path d="M55 150H94V169H55Z" fill="#3e4146" />
+<path d="M65 113V139M79 113V139M62 184V199M76 184V199M87 182V195" fill="none" stroke-width="3"/>
+<g transform="translate(256 0) scale(-1 1)"><path d="M43 52H105V90L111 113 120 133 109 145 98 129V188L85 210H58L47 188Z" fill="#79584d" /><path d="M43 52H105V84H43Z" fill="#b87955" /><path d="M55 103H91L95 160 85 178H62L54 162Z" fill="#626163" /><path d="M55 150H94V169H55Z" fill="#3e4146" /><path d="M65 113V139M79 113V139M62 184V199M76 184V199M87 182V195" fill="none" stroke-width="3"/></g>
+</g>
+</svg>

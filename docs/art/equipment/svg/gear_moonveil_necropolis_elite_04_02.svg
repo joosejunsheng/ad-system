@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 14 Shield Placeholder MN Elite 4-2</title>
+<desc>First Forge shield; lavender-grey funerary arches, ivory bone inlay and moon clasps. Articulated layered construction. Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M 128 27 Q 159 34 194 73 L 184 163 Q 167 199 128 229 Q 89 199 72 163 L 62 73 Q 97 34 128 27 Z" fill="#ebe0c7" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 128 49 Q 158 59 174 82 L 166 154 Q 150 181 128 205 Q 106 181 90 154 L 82 82 Q 98 59 128 49 Z" fill="#9993ad" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 110 167 L 110 103 Q 128 69 146 103 L 146 167 L 128 189 Z" fill="#d6cfdf" stroke="#603d3c" stroke-width="4.5"/>
+<g transform="translate(128 122) scale(0.75)">
+<path d="M 0 -18 C -23 -18 -24 17 -2 20 C 7 20 14 15 17 7 C -1 15 -13 -5 0 -18 Z" fill="#ebe0c7" stroke="#603d3c" stroke-width="4.5"/>
+</g>
+</g>
+</svg>

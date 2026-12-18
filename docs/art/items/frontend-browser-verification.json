@@ -1,0 +1,72 @@
+[
+  {
+    "name": "broken image switches to a non-image slot fallback without retry loops",
+    "passed": true
+  },
+  {
+    "name": "new template ID resets failed image state, including returning to a former ID",
+    "passed": true
+  },
+  {
+    "name": "mounted shop catalogue, confirmation and receipt use API template IDs",
+    "passed": true
+  },
+  {
+    "name": "mounted crafting recipe and result use output and returned template IDs",
+    "passed": true
+  },
+  {
+    "name": "mounted inventory selection changes inspector without using instance IDs",
+    "passed": true
+  },
+  {
+    "name": "item failure has no retry loop and resets A \u2192 unknown \u2192 A",
+    "passed": true
+  },
+  {
+    "name": "actual material inventory grid and inspector preserve runtime potion name",
+    "passed": true
+  },
+  {
+    "name": "mounted smelting input, output and returned result use IDs",
+    "passed": true
+  },
+  {
+    "name": "mounted alchemy input, output and returned result use IDs",
+    "passed": true
+  },
+  {
+    "name": "stack shop catalogue, confirmation and receipt keep canonical identity",
+    "passed": true
+  },
+  {
+    "name": "food picker renders actual equipped and selectable item art",
+    "passed": true
+  },
+  {
+    "name": "skilling recipes, materials and active action output use real IDs",
+    "passed": true
+  },
+  {
+    "name": "boss sigil, trophy reward and returned loot use actual IDs",
+    "passed": true
+  },
+  {
+    "name": "activity loot uses IDs without inventing gameplay",
+    "passed": true
+  },
+  {
+    "name": "all 528 synced SVGs decode from the built frontend",
+    "passed": true,
+    "total": 528,
+    "loaded": 528,
+    "failed": []
+  },
+  {
+    "name": "all 207 canonical item SVGs decode from built frontend",
+    "passed": true,
+    "total": 207,
+    "loaded": 207,
+    "failed": []
+  }
+]

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 8 Dagger Placeholder SA Elite 4-1</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(12 128 128)">
+<path d="M144 36 153 100 135 161 112 151 115 83Z" fill="#729494" />
+<path d="M144 36 130 136 112 151 115 83Z" fill="#adc1b4" />
+<path d="M95 146 116 150 139 159 156 151 151 172 129 180 98 164Z" fill="#bc9465" />
+<path d="M110 172 130 180 112 217 92 208Z" fill="#916b59" />
+<path d="M90 204 115 215 109 225 83 214Z" fill="#bc9465" />
+<path d="M107 183 122 190M102 195 117 202" fill="none" stroke-width="3"/>
+</g>
+</g>
+</svg>

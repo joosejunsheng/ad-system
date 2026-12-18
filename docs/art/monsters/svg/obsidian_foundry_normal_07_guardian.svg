@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Guardian</title>
+<desc>Original creature illustration. Transparent flat-facet construct anatomy; normal silhouette.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<polygon points="99,165 95,216 118,216 128,171" fill="#44434e"/>
+<polygon points="142,165 151,216 174,216 166,164" fill="#44434e"/>
+<polygon points="91,94 130,83 167,96 172,157 140,181 103,164" fill="#62616a"/>
+<polygon points="112,52 145,52 157,69 149,95 111,95 103,74" fill="#8a8586"/>
+<polygon points="112,67 146,67 145,83 113,83" fill="#44434e"/>
+<polygon points="116,72 142,72 139,79 119,79" fill="#dbb477"/>
+<polygon points="86,97 67,112 69,139 93,143 109,121" fill="#8a8586"/>
+<polygon points="166,100 184,110 188,143 172,153 154,128" fill="#62616a"/>
+<polygon points="190,58 199,58 199,210 190,210" fill="#996657"/>
+<polygon points="179,66 194,30 210,66 197,80" fill="#8a8586"/>
+<polygon points="45,116 78,105 113,117 115,171 80,198 46,172" fill="#62616a"/>
+<polygon points="52,123 78,115 104,125 100,167 80,183 58,166" fill="#8a8586"/>
+<polygon points="72,132 86,132 90,158 79,169 68,158" fill="#c78354"/>
+<polygon points="76,137 82,137 84,153 78,157" fill="#dbb477"/>
+<path d="M125 112 L147 112 L154 140 L134 155" fill="none"/>
+</g>
+</svg>

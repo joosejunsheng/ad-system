@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 7 Shield Placeholder SA Normal 2-1</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M64 66Q128 28 192 66V137Q186 188 128 220 70 188 64 137Z" fill="#916b59" />
+<path d="M77 74Q128 45 179 74V133Q176 172 128 202 80 172 77 133Z" fill="#729494" />
+<path d="M116 57H140V204L128 213 116 204Z" fill="#bc9465" />
+<path d="M65 111H99V138H65ZM157 111H191V138H157Z" fill="#bc9465" />
+<path d="M99 116H157V133H99Z" fill="#46676c" />
+<circle cx="128" cy="125" r="12" fill="#d8c6a0"/>
+<path d="M87 89 101 85M155 164 148 175" fill="none" stroke-width="3"/>
+</g>
+</svg>

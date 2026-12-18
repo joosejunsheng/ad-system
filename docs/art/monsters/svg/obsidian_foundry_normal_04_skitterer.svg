@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Skitterer</title>
+<desc>Original creature illustration. Transparent flat-facet beast anatomy; normal silhouette.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<polygon points="84,126 54,103 30,121 28,146 45,125 65,138" fill="#996657"/>
+<polygon points="84,150 48,153 29,185 54,171 88,172" fill="#996657"/>
+<polygon points="95,169 75,196 79,217 95,198 117,177" fill="#44434e"/>
+<polygon points="172,126 202,103 226,121 228,146 211,125 191,138" fill="#996657"/>
+<polygon points="172,150 208,153 227,185 202,171 168,172" fill="#996657"/>
+<polygon points="161,169 181,196 177,217 161,198 139,177" fill="#44434e"/>
+<polygon points="79,98 105,72 151,72 177,98 170,143 144,164 109,164 85,144" fill="#62616a"/>
+<polygon points="86,100 110,82 146,82 169,100 149,118 106,118" fill="#8a8586"/>
+<polygon points="106,118 149,118 163,145 141,169 115,169 93,145" fill="#44434e"/>
+<polygon points="110,145 128,134 146,145 151,174 128,188 105,174" fill="#996657"/>
+<polygon points="108,170 101,192 116,187 124,173" fill="#d5c7a1"/>
+<polygon points="148,170 155,192 140,187 132,173" fill="#d5c7a1"/>
+<ellipse cx="117" cy="151" rx="5" ry="5" fill="#dbb477" stroke="none"/>
+<ellipse cx="139" cy="151" rx="5" ry="5" fill="#dbb477" stroke="none"/>
+<path d="M128 79 L128 114" fill="none"/>
+</g>
+</svg>

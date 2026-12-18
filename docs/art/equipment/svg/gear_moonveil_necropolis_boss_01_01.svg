@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 14 Sword Placeholder MN Boss 1-1</title>
+<desc>First Forge sword; lavender-grey funerary arches, ivory bone inlay and moon clasps. Ceremonial sculpted construction with a distinct silhouette. Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(32 128 128)">
+<path d="M 119 169 L 137 169 L 137 216 L 128 225 L 119 216 Z" fill="#6e667e" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 120 185 L 136 181 M 120 200 L 136 196" fill="none" stroke="#ebe0c7" stroke-width="4"/>
+<path d="M 128 25 L 148 59 L 143 78 L 154 96 L 144 148 L 128 171 L 112 148 L 102 96 L 113 78 L 108 59 Z" fill="#d6cfdf" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 128 48 L 137 70 L 133 133 L 128 150 L 123 133 L 119 70 Z" fill="#ebe0c7" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 85 151 Q 91 182 117 179 L 128 168 L 139 179 Q 165 182 171 151 L 155 161 L 141 158 L 128 151 L 115 158 L 101 161 Z" fill="#9993ad" stroke="#603d3c" stroke-width="4.5"/>
+<g transform="translate(128 171) scale(0.48)">
+<path d="M 0 -18 C -23 -18 -24 17 -2 20 C 7 20 14 15 17 7 C -1 15 -13 -5 0 -18 Z" fill="#ebe0c7" stroke="#603d3c" stroke-width="4.5"/>
+</g>
+</g>
+</g>
+</svg>

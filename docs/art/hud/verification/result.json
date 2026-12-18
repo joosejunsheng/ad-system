@@ -1,0 +1,57 @@
+{
+  "preview": "http://127.0.0.1:63526/test/hud.html",
+  "unitTests": {
+    "passed": 117,
+    "failed": 0,
+    "skipped": 0
+  },
+  "browserChecks": {
+    "passed": 34,
+    "failed": 0,
+    "viewports": [
+      {
+        "width": 1440,
+        "height": 1000
+      },
+      {
+        "width": 390,
+        "height": 844
+      }
+    ]
+  },
+  "routes": [
+    "Sanctuary",
+    "Attributes",
+    "Inventory",
+    "Combat",
+    "Skills",
+    "Workshop",
+    "Shop"
+  ],
+  "artByteChecks": {
+    "equipment": 528,
+    "items": 208,
+    "monsters": 220
+  },
+  "decorativeSVGsDecoded": 6,
+  "realAPICalls": 0,
+  "screenshots": [
+    "attributes-desktop.png",
+    "boss-modal-mobile.png",
+    "combat-desktop.png",
+    "combat-mobile.png",
+    "inventory-desktop.png",
+    "sanctuary-desktop.png",
+    "shop-desktop.png",
+    "shop-modal-mobile.png",
+    "skills-desktop.png",
+    "workshop-desktop.png"
+  ],
+  "caveats": [
+    "No live account QA or real mutations.",
+    "Healing is the existing inline picker, not a new dialog.",
+    "Workshop rendering covered; its existing mutation contract tests remain green; browser did not execute Workshop craft/smelt mutations.",
+    "Initial full-test rerun hit existing Vite shared-cache ENOTEMPTY race; unchanged rerun passed all 117. Vite HMR port-collision warnings remain.",
+    "Mobile evidence screenshot is 390x1800 for portrait visibility; layout and dialog tests ran at 390x844."
+  ]
+}

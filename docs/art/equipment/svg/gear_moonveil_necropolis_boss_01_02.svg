@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 14 Chest Placeholder MN Boss 1-2</title>
+<desc>First Forge chest; lavender-grey funerary arches, ivory bone inlay and moon clasps. Ceremonial sculpted construction with a distinct silhouette. Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M 99 49 Q 128 69 157 49 L 176 30 L 207 65 L 221 114 L 186 129 L 177 105 L 182 196 L 155 225 L 128 209 L 101 225 L 74 196 L 79 105 L 70 129 L 35 114 L 49 65 L 80 30 Z" fill="#9993ad" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 80 48 L 101 67 L 87 102 L 46 111 L 58 72 Z" fill="#ebe0c7" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 176 48 L 155 67 L 169 102 L 210 111 L 198 72 Z" fill="#ebe0c7" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 96 175 L 96 110 Q 128 63 160 110 L 160 175 L 128 193 Z" fill="#ebe0c7" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 111 159 L 111 116 Q 128 89 145 116 L 145 159 L 128 174 Z" fill="#6e667e" stroke="#603d3c" stroke-width="4.5"/>
+<g transform="translate(128 134) scale(0.68)">
+<path d="M 0 -18 C -23 -18 -24 17 -2 20 C 7 20 14 15 17 7 C -1 15 -13 -5 0 -18 Z" fill="#ebe0c7" stroke="#603d3c" stroke-width="4.5"/>
+</g>
+<path d="M 79 187 L 102 200 L 128 191 L 154 200 L 177 187" fill="none" stroke="#603d3c" stroke-width="3"/>
+</g>
+</svg>

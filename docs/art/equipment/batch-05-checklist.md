@@ -1,0 +1,104 @@
+# Batch 05 — catalogue entries 231–330
+
+All100 SVGs/four PNG sizes verified and visually inspected. The last11 remain provisional catalogue identities; this checklist only certifies illustration/render checks, not names, review or integration.
+
+- [x] 231 `gear_shield_16` — Astralite Shield: SVG, four PNGs, raster and visual checks.
+- [x] 232 `gear_helm_16` — Astralite Helm: SVG, four PNGs, raster and visual checks.
+- [x] 233 `gear_chest_16` — Astralite Chest: SVG, four PNGs, raster and visual checks.
+- [x] 234 `gear_legs_16` — Astralite Legs: SVG, four PNGs, raster and visual checks.
+- [x] 235 `gear_gloves_16` — Astralite Gloves: SVG, four PNGs, raster and visual checks.
+- [x] 236 `gear_boots_16` — Astralite Boots: SVG, four PNGs, raster and visual checks.
+- [x] 237 `gear_amulet_16` — Astral Beryl Amulet: SVG, four PNGs, raster and visual checks.
+- [x] 238 `gear_ring_16` — Astral Beryl Ring: SVG, four PNGs, raster and visual checks.
+- [x] 239 `gear_earring_16` — Astral Beryl Earring: SVG, four PNGs, raster and visual checks.
+- [x] 240 `hidden_16` — Constellation’s Fall: SVG, four PNGs, raster and visual checks.
+- [x] 241 `gear_sword_17` — Dragonite Sword: SVG, four PNGs, raster and visual checks.
+- [x] 242 `gear_axe_17` — Dragonite Axe: SVG, four PNGs, raster and visual checks.
+- [x] 243 `gear_dagger_17` — Dragonite Dagger: SVG, four PNGs, raster and visual checks.
+- [x] 244 `gear_bow_17` — Dragonwood Bow: SVG, four PNGs, raster and visual checks.
+- [x] 245 `gear_staff_17` — Dragonwood Staff: SVG, four PNGs, raster and visual checks.
+- [x] 246 `gear_shield_17` — Dragonite Shield: SVG, four PNGs, raster and visual checks.
+- [x] 247 `gear_helm_17` — Dragonite Helm: SVG, four PNGs, raster and visual checks.
+- [x] 248 `gear_chest_17` — Dragonite Chest: SVG, four PNGs, raster and visual checks.
+- [x] 249 `gear_legs_17` — Dragonite Legs: SVG, four PNGs, raster and visual checks.
+- [x] 250 `gear_gloves_17` — Dragonite Gloves: SVG, four PNGs, raster and visual checks.
+- [x] 251 `gear_boots_17` — Dragonite Boots: SVG, four PNGs, raster and visual checks.
+- [x] 252 `gear_amulet_17` — Dragon Garnet Amulet: SVG, four PNGs, raster and visual checks.
+- [x] 253 `gear_ring_17` — Dragon Garnet Ring: SVG, four PNGs, raster and visual checks.
+- [x] 254 `gear_earring_17` — Dragon Garnet Earring: SVG, four PNGs, raster and visual checks.
+- [x] 255 `hidden_17` — Varkhoss’s Regret: SVG, four PNGs, raster and visual checks.
+- [x] 256 `gear_sword_18` — Godglass Sword: SVG, four PNGs, raster and visual checks.
+- [x] 257 `gear_axe_18` — Godglass Axe: SVG, four PNGs, raster and visual checks.
+- [x] 258 `gear_dagger_18` — Godglass Dagger: SVG, four PNGs, raster and visual checks.
+- [x] 259 `gear_bow_18` — Godroot Bow: SVG, four PNGs, raster and visual checks.
+- [x] 260 `gear_staff_18` — Godroot Staff: SVG, four PNGs, raster and visual checks.
+- [x] 261 `gear_shield_18` — Godglass Shield: SVG, four PNGs, raster and visual checks.
+- [x] 262 `gear_helm_18` — Godglass Helm: SVG, four PNGs, raster and visual checks.
+- [x] 263 `gear_chest_18` — Godglass Chest: SVG, four PNGs, raster and visual checks.
+- [x] 264 `gear_legs_18` — Godglass Legs: SVG, four PNGs, raster and visual checks.
+- [x] 265 `gear_gloves_18` — Godglass Gloves: SVG, four PNGs, raster and visual checks.
+- [x] 266 `gear_boots_18` — Godglass Boots: SVG, four PNGs, raster and visual checks.
+- [x] 267 `gear_amulet_18` — Divine Prism Amulet: SVG, four PNGs, raster and visual checks.
+- [x] 268 `gear_ring_18` — Divine Prism Ring: SVG, four PNGs, raster and visual checks.
+- [x] 269 `gear_earring_18` — Divine Prism Earring: SVG, four PNGs, raster and visual checks.
+- [x] 270 `hidden_18` — Prayer Without a God: SVG, four PNGs, raster and visual checks.
+- [x] 271 `gear_sword_19` — Aetherium Sword: SVG, four PNGs, raster and visual checks.
+- [x] 272 `gear_axe_19` — Aetherium Axe: SVG, four PNGs, raster and visual checks.
+- [x] 273 `gear_dagger_19` — Aetherium Dagger: SVG, four PNGs, raster and visual checks.
+- [x] 274 `gear_bow_19` — Aetherbloom Bow: SVG, four PNGs, raster and visual checks.
+- [x] 275 `gear_staff_19` — Aetherbloom Staff: SVG, four PNGs, raster and visual checks.
+- [x] 276 `gear_shield_19` — Aetherium Shield: SVG, four PNGs, raster and visual checks.
+- [x] 277 `gear_helm_19` — Aetherium Helm: SVG, four PNGs, raster and visual checks.
+- [x] 278 `gear_chest_19` — Aetherium Chest: SVG, four PNGs, raster and visual checks.
+- [x] 279 `gear_legs_19` — Aetherium Legs: SVG, four PNGs, raster and visual checks.
+- [x] 280 `gear_gloves_19` — Aetherium Gloves: SVG, four PNGs, raster and visual checks.
+- [x] 281 `gear_boots_19` — Aetherium Boots: SVG, four PNGs, raster and visual checks.
+- [x] 282 `gear_amulet_19` — Aether Crystal Amulet: SVG, four PNGs, raster and visual checks.
+- [x] 283 `gear_ring_19` — Aether Crystal Ring: SVG, four PNGs, raster and visual checks.
+- [x] 284 `gear_earring_19` — Aether Crystal Earring: SVG, four PNGs, raster and visual checks.
+- [x] 285 `hidden_19` — Coil of Becoming: SVG, four PNGs, raster and visual checks.
+- [x] 286 `gear_sword_20` — Worldheart Sword: SVG, four PNGs, raster and visual checks.
+- [x] 287 `gear_axe_20` — Worldheart Axe: SVG, four PNGs, raster and visual checks.
+- [x] 288 `gear_dagger_20` — Worldheart Dagger: SVG, four PNGs, raster and visual checks.
+- [x] 289 `gear_bow_20` — Worldtree Bow: SVG, four PNGs, raster and visual checks.
+- [x] 290 `gear_staff_20` — Worldtree Staff: SVG, four PNGs, raster and visual checks.
+- [x] 291 `gear_shield_20` — Worldheart Shield: SVG, four PNGs, raster and visual checks.
+- [x] 292 `gear_helm_20` — Worldheart Helm: SVG, four PNGs, raster and visual checks.
+- [x] 293 `gear_chest_20` — Worldheart Chest: SVG, four PNGs, raster and visual checks.
+- [x] 294 `gear_legs_20` — Worldheart Legs: SVG, four PNGs, raster and visual checks.
+- [x] 295 `gear_gloves_20` — Worldheart Gloves: SVG, four PNGs, raster and visual checks.
+- [x] 296 `gear_boots_20` — Worldheart Boots: SVG, four PNGs, raster and visual checks.
+- [x] 297 `gear_amulet_20` — Worldheart Diamond Amulet: SVG, four PNGs, raster and visual checks.
+- [x] 298 `gear_ring_20` — Worldheart Diamond Ring: SVG, four PNGs, raster and visual checks.
+- [x] 299 `gear_earring_20` — Worldheart Diamond Earring: SVG, four PNGs, raster and visual checks.
+- [x] 300 `hidden_20` — Root of All Roads: SVG, four PNGs, raster and visual checks.
+- [x] 301 `gear_hearthmeadow_thornback_boar_01` — Boarhide Leggings: SVG, four PNGs, raster and visual checks.
+- [x] 302 `gear_hearthmeadow_copper_beetle_01` — Carapace Buckler: SVG, four PNGs, raster and visual checks.
+- [x] 303 `gear_hearthmeadow_willow_rootlurker_01` — Rootlurker Grips: SVG, four PNGs, raster and visual checks.
+- [x] 304 `gear_hearthmeadow_young_drakelet_01` — Drakelet Scale Cap: SVG, four PNGs, raster and visual checks.
+- [x] 305 `gear_hearthmeadow_thornroot_treant_01` — Thornroot Staff: SVG, four PNGs, raster and visual checks.
+- [x] 306 `gear_hearthmeadow_thornroot_treant_02` — Treantbark Coat: SVG, four PNGs, raster and visual checks.
+- [x] 307 `gear_hearthmeadow_briarclaw_matriarch_01` — Matriarch's Bow: SVG, four PNGs, raster and visual checks.
+- [x] 308 `gear_hearthmeadow_briarclaw_matriarch_02` — Briarstep Shoes: SVG, four PNGs, raster and visual checks.
+- [x] 309 `gear_hearthmeadow_copperhorn_charger_01` — Copperhorn Blade: SVG, four PNGs, raster and visual checks.
+- [x] 310 `gear_hearthmeadow_copperhorn_charger_02` — Chargerhide Gauntlets: SVG, four PNGs, raster and visual checks.
+- [x] 311 `gear_hearthmeadow_old_well_warden_01` — Wellwarden Bulwark: SVG, four PNGs, raster and visual checks.
+- [x] 312 `gear_hearthmeadow_old_well_warden_02` — Deepwell Boots: SVG, four PNGs, raster and visual checks.
+- [x] 313 `gear_hearthmeadow_mossback_the_pantry_thief_01` — Mossback Hood: SVG, four PNGs, raster and visual checks.
+- [x] 314 `gear_hearthmeadow_mossback_the_pantry_thief_02` — Stolen Apron: SVG, four PNGs, raster and visual checks.
+- [x] 315 `gear_hearthmeadow_mossback_the_pantry_thief_03` — Pantry Thief's Locket: SVG, four PNGs, raster and visual checks.
+- [x] 316 `gear_hearthmeadow_mossback_the_pantry_thief_04` — Mossback's Gilded Earrings: SVG, four PNGs, raster and visual checks.
+- [x] 317 `gear_hearthmeadow_bramblehorn_01` — Bramblehorn Greaves: SVG, four PNGs, raster and visual checks.
+- [x] 318 `gear_hearthmeadow_bramblehorn_02` — Antlered Ring: SVG, four PNGs, raster and visual checks.
+- [x] 319 `gear_hearthmeadow_bramblehorn_03` — Heartbriar Charm: SVG, four PNGs, raster and visual checks.
+- [x] 320 `gear_ironroot_quarry_normal_01_01` — Tier 2 Legs Placeholder IQ Normal 1-1: SVG, four PNGs, raster and visual checks. **Provisional identity.**
+- [x] 321 `gear_ironroot_quarry_normal_02_01` — Tier 2 Shield Placeholder IQ Normal 2-1: SVG, four PNGs, raster and visual checks. **Provisional identity.**
+- [x] 322 `gear_ironroot_quarry_normal_03_01` — Tier 2 Gloves Placeholder IQ Normal 3-1: SVG, four PNGs, raster and visual checks. **Provisional identity.**
+- [x] 323 `gear_ironroot_quarry_normal_04_01` — Tier 2 Helm Placeholder IQ Normal 4-1: SVG, four PNGs, raster and visual checks. **Provisional identity.**
+- [x] 324 `gear_ironroot_quarry_elite_01_01` — Tier 2 Staff Placeholder IQ Elite 1-1: SVG, four PNGs, raster and visual checks. **Provisional identity.**
+- [x] 325 `gear_ironroot_quarry_elite_01_02` — Tier 2 Chest Placeholder IQ Elite 1-2: SVG, four PNGs, raster and visual checks. **Provisional identity.**
+- [x] 326 `gear_ironroot_quarry_elite_02_01` — Tier 2 Bow Placeholder IQ Elite 2-1: SVG, four PNGs, raster and visual checks. **Provisional identity.**
+- [x] 327 `gear_ironroot_quarry_elite_02_02` — Tier 2 Boots Placeholder IQ Elite 2-2: SVG, four PNGs, raster and visual checks. **Provisional identity.**
+- [x] 328 `gear_ironroot_quarry_elite_03_01` — Tier 2 Sword Placeholder IQ Elite 3-1: SVG, four PNGs, raster and visual checks. **Provisional identity.**
+- [x] 329 `gear_ironroot_quarry_elite_03_02` — Tier 2 Gloves Placeholder IQ Elite 3-2: SVG, four PNGs, raster and visual checks. **Provisional identity.**
+- [x] 330 `gear_ironroot_quarry_elite_04_01` — Tier 2 Dagger Placeholder IQ Elite 4-1: SVG, four PNGs, raster and visual checks. **Provisional identity.**

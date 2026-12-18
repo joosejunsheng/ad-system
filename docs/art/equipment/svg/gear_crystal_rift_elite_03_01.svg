@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 18 Sword Placeholder CR Elite 3-1</title>
+<desc>First Forge sword; slate-blue cut plates, amethyst facets and stone prongs. Articulated layered construction. Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(32 128 128)">
+<path d="M 119 169 L 137 169 L 137 216 L 128 225 L 119 216 Z" fill="#535f7a" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 120 185 L 136 181 M 120 200 L 136 196" fill="none" stroke="#af8ac6" stroke-width="4"/>
+<path d="M 128 25 L 148 56 L 143 140 L 128 171 L 113 140 L 108 56 Z" fill="#6d8199" stroke="#603d3c" stroke-width="4.5"/>
+<polygon points="128,25 128,171 143,140 148,56" fill="#b3c9d7"/>
+<path d="M 108 56 L 128 69 L 148 56" fill="none" stroke="#603d3c" stroke-width="3"/>
+<path d="M 94 153 L 116 158 L 128 167 L 140 158 L 162 153 L 156 177 L 128 177 L 100 177 Z" fill="#af8ac6" stroke="#603d3c" stroke-width="4.5"/>
+</g>
+</g>
+</svg>

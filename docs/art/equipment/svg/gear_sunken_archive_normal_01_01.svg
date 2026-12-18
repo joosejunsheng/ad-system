@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 7 Legs Placeholder SA Normal 1-1</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M77 43H179L185 109 169 216H137L128 124 119 216H87L71 109Z" fill="#916b59" />
+<path d="M77 43H179V65H77Z" fill="#bc9465" />
+<path d="M83 78 111 83 105 198H88Z" fill="#729494" />
+<path d="M145 83 174 78 168 198H151Z" fill="#729494" />
+<path d="M88 198H119V216H87ZM137 198H169V216H137Z" fill="#46676c" />
+<path d="M116 46H139V62H116Z" fill="#d8c6a0" />
+<path d="M128 66V99M89 111 102 114M154 113 168 110" fill="none" stroke-width="3"/>
+</g>
+</svg>

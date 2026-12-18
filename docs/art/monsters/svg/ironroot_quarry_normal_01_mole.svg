@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Mole</title>
+<desc>Original creature study. Flat muted material facets on a transparent canvas.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M91 170 L82 191 L106 199 L120 176Z M159 168 L166 191 L190 191 L180 164Z" fill="#8b7c72"/>
+<path d="M62 130 Q76 89 126 93 Q184 87 199 135 L191 168 L157 185 L104 181 L73 161Z" fill="#91867a"/>
+<polygon points="138,103 178,117 186,147 160,171 130,157" fill="#716e67" stroke="none"/>
+<path d="M102 100 L111 78 L138 74 L159 86 L181 90 L186 114 L163 127 L140 117 L119 126Z" fill="#a2a08c"/>
+<polygon points="116,85 138,83 147,95 126,102" fill="#c0b799" stroke="none"/>
+<path d="M62 127 L58 106 L77 97 L94 114 L103 142 L89 162 L58 161 L39 146Z" fill="#b0a08b"/>
+<path d="M38 139 L58 134 L62 150 L43 155 L31 149Z" fill="#bb8c7e"/>
+<ellipse cx="77" cy="125" rx="4" ry="6" fill="#433638" stroke="none"/><ellipse cx="76" cy="123" rx="1.4" ry="1.8" fill="#f3dfaf" stroke="none"/>
+<path d="M100 147 Q124 137 139 159 L134 176 L105 183 L80 177 L82 159Z" fill="#bda88e"/>
+<path d="M83 170 L69 188 L89 180Z M100 176 L91 195 L110 182Z M117 176 L113 195 L131 178Z" fill="#e3ceaa"/>
+<path d="M54 127 L39 125 M56 133 L36 133" fill="none"/>
+</g></svg>

@@ -1,0 +1,322 @@
+[
+  {
+    "id": "moonveil_necropolis_elite_01_mausoleum_guardian",
+    "svg_sha256": "b0bbf649c5cbfb2a4289d0b6cbbc8d7f3521a5ddc640f7b5406fbe2b77203eff",
+    "png_sha256": "a54230875acf421010b9409b459c4b7eb60b2fe5e605acda61aaa3b4c81afbdc",
+    "size": 40,
+    "opaque": 784,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_elite_01_mausoleum_guardian",
+    "svg_sha256": "b0bbf649c5cbfb2a4289d0b6cbbc8d7f3521a5ddc640f7b5406fbe2b77203eff",
+    "png_sha256": "69d57791b19dec72c2bd10063f5f838e42508cc70749d00c0564bdf7bb487d21",
+    "size": 64,
+    "opaque": 1916,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_elite_01_mausoleum_guardian",
+    "svg_sha256": "b0bbf649c5cbfb2a4289d0b6cbbc8d7f3521a5ddc640f7b5406fbe2b77203eff",
+    "png_sha256": "7c69b6f66c5635ded5be881c5580507e415949e8d242dcc866d396d92963eaaf",
+    "size": 128,
+    "opaque": 7313,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_elite_01_mausoleum_guardian",
+    "svg_sha256": "b0bbf649c5cbfb2a4289d0b6cbbc8d7f3521a5ddc640f7b5406fbe2b77203eff",
+    "png_sha256": "82440bd7f519b1ec2c4ce650fd1a4226c936bbeb7d958f51125692dc2f59354c",
+    "size": 256,
+    "opaque": 28889,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_elite_02_moonveil_necromancer",
+    "svg_sha256": "48bb887cc1674bd70329c22ece4de1c57715844861f413d2ef574854a5b7e6db",
+    "png_sha256": "4d5da3bb730e8486d071f9c1e973a43ffc38f26eb1ae2ff3ecd3661b61969533",
+    "size": 40,
+    "opaque": 618,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_elite_02_moonveil_necromancer",
+    "svg_sha256": "48bb887cc1674bd70329c22ece4de1c57715844861f413d2ef574854a5b7e6db",
+    "png_sha256": "96e43bf7e3ff3a7c3e1e4c6d23175c33adf726f2485476873cf7d0f88be72b59",
+    "size": 64,
+    "opaque": 1482,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_elite_02_moonveil_necromancer",
+    "svg_sha256": "48bb887cc1674bd70329c22ece4de1c57715844861f413d2ef574854a5b7e6db",
+    "png_sha256": "217d0a179196f8d0699dcd7d8d04c11e461ba2f13e3bcac6265454906b92d8ab",
+    "size": 128,
+    "opaque": 5629,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_elite_02_moonveil_necromancer",
+    "svg_sha256": "48bb887cc1674bd70329c22ece4de1c57715844861f413d2ef574854a5b7e6db",
+    "png_sha256": "0f1a302e38384d563e85f506fcedecf99773b4b900ef9e737b0c0b5cd6416d1f",
+    "size": 256,
+    "opaque": 21916,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_elite_03_gravewind_assassin",
+    "svg_sha256": "df6c8a1c9f6982eb7aaa31a2363b04e226e9a592720e2e42d67e8e5adad4bbef",
+    "png_sha256": "70c36e741bb1fdb775041172721c80e466adc29ebcbd80a900bde00607789784",
+    "size": 40,
+    "opaque": 621,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_elite_03_gravewind_assassin",
+    "svg_sha256": "df6c8a1c9f6982eb7aaa31a2363b04e226e9a592720e2e42d67e8e5adad4bbef",
+    "png_sha256": "2fc00bc0612019e2efbae92079e8cf195146b651c0ae3fed4ea247003f5bd454",
+    "size": 64,
+    "opaque": 1460,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_elite_03_gravewind_assassin",
+    "svg_sha256": "df6c8a1c9f6982eb7aaa31a2363b04e226e9a592720e2e42d67e8e5adad4bbef",
+    "png_sha256": "15a0a027bd54639b219fccf411f0e3f7ab669470686c131b2d764828d5ea7e19",
+    "size": 128,
+    "opaque": 5441,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_elite_03_gravewind_assassin",
+    "svg_sha256": "df6c8a1c9f6982eb7aaa31a2363b04e226e9a592720e2e42d67e8e5adad4bbef",
+    "png_sha256": "a094256b858c43bc7163af6d9a70341e3a8ad5e8441fb6815e398248e490615d",
+    "size": 256,
+    "opaque": 21240,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_elite_04_crypt_lord",
+    "svg_sha256": "bb876a823172d6cba82e92d2ae4d952b5fd140f856bff3893ff57a6b43964105",
+    "png_sha256": "2a62d0bde5c3e0a47ef67d3d38d70e69a15467f2cd47ab159ced8a78efec5f21",
+    "size": 40,
+    "opaque": 690,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_elite_04_crypt_lord",
+    "svg_sha256": "bb876a823172d6cba82e92d2ae4d952b5fd140f856bff3893ff57a6b43964105",
+    "png_sha256": "9086ba7f6322569652e68cd788b30915fbc57d1a658497a667897b9aed0b7fb2",
+    "size": 64,
+    "opaque": 1634,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_elite_04_crypt_lord",
+    "svg_sha256": "bb876a823172d6cba82e92d2ae4d952b5fd140f856bff3893ff57a6b43964105",
+    "png_sha256": "c73e8cf50657140e281b59ab9869bef3827723ec18dfe44005bfad807a98e729",
+    "size": 128,
+    "opaque": 6269,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_elite_04_crypt_lord",
+    "svg_sha256": "bb876a823172d6cba82e92d2ae4d952b5fd140f856bff3893ff57a6b43964105",
+    "png_sha256": "9223527f3f806dad2ac2c9c18b0f1aa26f313c78a0ff8ee90295d8870c91cb26",
+    "size": 256,
+    "opaque": 24614,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_boss_01_the_pale_regent",
+    "svg_sha256": "09bc8e95b95d589dc8cc9f7c6f8e638e8c960e4d70c13dec79dd82cf6c8112b9",
+    "png_sha256": "59ee6ab6c04d52b115419d2259b318506a10c552d759d233b663476f5c1a993a",
+    "size": 40,
+    "opaque": 780,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_boss_01_the_pale_regent",
+    "svg_sha256": "09bc8e95b95d589dc8cc9f7c6f8e638e8c960e4d70c13dec79dd82cf6c8112b9",
+    "png_sha256": "608010d56e3befaaa7b4214dc38413ba8a5b17d985c9ed3e0dc7ff858c7cadbb",
+    "size": 64,
+    "opaque": 1939,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_boss_01_the_pale_regent",
+    "svg_sha256": "09bc8e95b95d589dc8cc9f7c6f8e638e8c960e4d70c13dec79dd82cf6c8112b9",
+    "png_sha256": "1a6ca2cbbb3b08a8065685a50394ebddd68e12a391d0866975b98eee050613d5",
+    "size": 128,
+    "opaque": 7419,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_boss_01_the_pale_regent",
+    "svg_sha256": "09bc8e95b95d589dc8cc9f7c6f8e638e8c960e4d70c13dec79dd82cf6c8112b9",
+    "png_sha256": "5397709b3f0991416e5cf3fddec3f3345d1edebc194b11ea2415b3f0b595a65d",
+    "size": 256,
+    "opaque": 29356,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_boss_02_the_moon_eater",
+    "svg_sha256": "837baefcf0598bfbaf7b6dac0f448b3bdaa138690786738115e7b5d79ef29520",
+    "png_sha256": "61d9c9ae37f57deb488454078f6195de9041e7666e656a59e5a10d8d0e5636ed",
+    "size": 40,
+    "opaque": 828,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_boss_02_the_moon_eater",
+    "svg_sha256": "837baefcf0598bfbaf7b6dac0f448b3bdaa138690786738115e7b5d79ef29520",
+    "png_sha256": "847012bc84cfbc56362b0b9c76832468cfe6c73618081d7f3098ed1cdbb90498",
+    "size": 64,
+    "opaque": 2070,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_boss_02_the_moon_eater",
+    "svg_sha256": "837baefcf0598bfbaf7b6dac0f448b3bdaa138690786738115e7b5d79ef29520",
+    "png_sha256": "d09464ab70f6ddc26e42dbd3828a5274047be5742b196745995c140738a2513b",
+    "size": 128,
+    "opaque": 8151,
+    "edge": 0
+  },
+  {
+    "id": "moonveil_necropolis_boss_02_the_moon_eater",
+    "svg_sha256": "837baefcf0598bfbaf7b6dac0f448b3bdaa138690786738115e7b5d79ef29520",
+    "png_sha256": "2428a95add7217a0640c9fa0d7e5e46cc208c7a6cdac4eda458fce924bd475c3",
+    "size": 256,
+    "opaque": 32326,
+    "edge": 0
+  },
+  {
+    "id": "verdant_expanse_normal_01_gorilla",
+    "svg_sha256": "71f4f4bfc1232a4204b347ab3ceaebc31f19e31a07f75cc79caa264a292f98c6",
+    "png_sha256": "6fd8ddfe9b02dc890be0e44092e75493f9374b0b0ab1e5d46a49c8fa06346238",
+    "size": 40,
+    "opaque": 658,
+    "edge": 0
+  },
+  {
+    "id": "verdant_expanse_normal_01_gorilla",
+    "svg_sha256": "71f4f4bfc1232a4204b347ab3ceaebc31f19e31a07f75cc79caa264a292f98c6",
+    "png_sha256": "349e1a2ca1aed018195e55992cc0b2cbe22f1342be7784fe4a868ce7e8ee94ab",
+    "size": 64,
+    "opaque": 1601,
+    "edge": 0
+  },
+  {
+    "id": "verdant_expanse_normal_01_gorilla",
+    "svg_sha256": "71f4f4bfc1232a4204b347ab3ceaebc31f19e31a07f75cc79caa264a292f98c6",
+    "png_sha256": "f5f198e4d6a1f63e79dd04e635d90e6dcff39c2f15f67e5525c06cd9641c4085",
+    "size": 128,
+    "opaque": 6225,
+    "edge": 0
+  },
+  {
+    "id": "verdant_expanse_normal_01_gorilla",
+    "svg_sha256": "71f4f4bfc1232a4204b347ab3ceaebc31f19e31a07f75cc79caa264a292f98c6",
+    "png_sha256": "8b28be4527d73870a2882580e92f3e27ee797f9a60f5312471a7e4b336ba4a6a",
+    "size": 256,
+    "opaque": 24553,
+    "edge": 0
+  },
+  {
+    "id": "verdant_expanse_normal_02_mantis",
+    "svg_sha256": "96dc14d128185bcceae3fc4d241a7d549b961098d22fe1ba7cf48ee06b2c0f17",
+    "png_sha256": "1466c1cae4b15b5c4465e847732b47a26d8608e2208bdedef06c37cd2563f246",
+    "size": 40,
+    "opaque": 590,
+    "edge": 0
+  },
+  {
+    "id": "verdant_expanse_normal_02_mantis",
+    "svg_sha256": "96dc14d128185bcceae3fc4d241a7d549b961098d22fe1ba7cf48ee06b2c0f17",
+    "png_sha256": "d293d0e5df34126685ec33baf2d2dc789b9312a11b7a9bfd0391165e0c4db88b",
+    "size": 64,
+    "opaque": 1388,
+    "edge": 0
+  },
+  {
+    "id": "verdant_expanse_normal_02_mantis",
+    "svg_sha256": "96dc14d128185bcceae3fc4d241a7d549b961098d22fe1ba7cf48ee06b2c0f17",
+    "png_sha256": "db640090d2541c1558b816d26125077050280aad36288c138b2a14805fda72fd",
+    "size": 128,
+    "opaque": 4907,
+    "edge": 0
+  },
+  {
+    "id": "verdant_expanse_normal_02_mantis",
+    "svg_sha256": "96dc14d128185bcceae3fc4d241a7d549b961098d22fe1ba7cf48ee06b2c0f17",
+    "png_sha256": "93b7bbc7a8dbac5c08eb2bc1512e9e354007d79574114770f4f52761bb9c1b1a",
+    "size": 256,
+    "opaque": 19098,
+    "edge": 0
+  },
+  {
+    "id": "verdant_expanse_normal_03_oracle",
+    "svg_sha256": "5616fd3aa5b4595f3acdbe21fef1c94d94435aa240b62d2aa3c007319deef472",
+    "png_sha256": "fc41b4823d31f54fc1f964531902d2c2e2b6d90264035b798a303856432773f7",
+    "size": 40,
+    "opaque": 581,
+    "edge": 0
+  },
+  {
+    "id": "verdant_expanse_normal_03_oracle",
+    "svg_sha256": "5616fd3aa5b4595f3acdbe21fef1c94d94435aa240b62d2aa3c007319deef472",
+    "png_sha256": "7bf81bc7011d5ea5aac85067ba72134a9a492a257992d07db1952411db77fd2f",
+    "size": 64,
+    "opaque": 1385,
+    "edge": 0
+  },
+  {
+    "id": "verdant_expanse_normal_03_oracle",
+    "svg_sha256": "5616fd3aa5b4595f3acdbe21fef1c94d94435aa240b62d2aa3c007319deef472",
+    "png_sha256": "c92b51c3dcb5c23336a180139750af73293b105549a338992634aa0dbea48fd3",
+    "size": 128,
+    "opaque": 5237,
+    "edge": 0
+  },
+  {
+    "id": "verdant_expanse_normal_03_oracle",
+    "svg_sha256": "5616fd3aa5b4595f3acdbe21fef1c94d94435aa240b62d2aa3c007319deef472",
+    "png_sha256": "22e14677239743692b6d5fcbf5ca8a99f19583bf51867a42531ec6e0f6efd2e2",
+    "size": 256,
+    "opaque": 20667,
+    "edge": 0
+  },
+  {
+    "id": "verdant_expanse_normal_04_thorncat",
+    "svg_sha256": "c3362c440d7148472a3c9e213509debdd4546beabb62566e9e7a5f6c44ac64f9",
+    "png_sha256": "ae5444d8afe229e45b320a64547f0d810bbfdfa7e4a51e824a16438a3526fa26",
+    "size": 40,
+    "opaque": 514,
+    "edge": 0
+  },
+  {
+    "id": "verdant_expanse_normal_04_thorncat",
+    "svg_sha256": "c3362c440d7148472a3c9e213509debdd4546beabb62566e9e7a5f6c44ac64f9",
+    "png_sha256": "b3d9d6834ab3b3d75dc7484cedabda54139464ea6110dcb107708e238fcb9ded",
+    "size": 64,
+    "opaque": 1237,
+    "edge": 0
+  },
+  {
+    "id": "verdant_expanse_normal_04_thorncat",
+    "svg_sha256": "c3362c440d7148472a3c9e213509debdd4546beabb62566e9e7a5f6c44ac64f9",
+    "png_sha256": "072ed907c8210d046468a5d1bce6eddac579523da8fd0f9d8cb1cf1c1ab21a6f",
+    "size": 128,
+    "opaque": 4637,
+    "edge": 0
+  },
+  {
+    "id": "verdant_expanse_normal_04_thorncat",
+    "svg_sha256": "c3362c440d7148472a3c9e213509debdd4546beabb62566e9e7a5f6c44ac64f9",
+    "png_sha256": "b50d4d1659b83e39a0c7c4b96af4dffef54efc169d3805661311a2926ceb2d90",
+    "size": 256,
+    "opaque": 18192,
+    "edge": 0
+  }
+]

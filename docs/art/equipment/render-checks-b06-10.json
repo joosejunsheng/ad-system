@@ -1,0 +1,322 @@
+[
+  {
+    "id": "gear_obsidian_foundry_elite_02_01",
+    "size": 40,
+    "opaque": 319,
+    "edge": 0,
+    "svg_sha256": "faa430c8bf4785986746bb6fe84e2c55ce24c948118367587f236f412df65892",
+    "png_sha256": "1ec8e76b580b21a4f707f3c2cc950778e220099bb33f872a66fc8db97c6bda8a"
+  },
+  {
+    "id": "gear_obsidian_foundry_elite_02_01",
+    "size": 64,
+    "opaque": 693,
+    "edge": 0,
+    "svg_sha256": "faa430c8bf4785986746bb6fe84e2c55ce24c948118367587f236f412df65892",
+    "png_sha256": "ce779a6282d39278c1e93bd0ec88f396724368df8b8124f7b83af251d786cead"
+  },
+  {
+    "id": "gear_obsidian_foundry_elite_02_01",
+    "size": 128,
+    "opaque": 2481,
+    "edge": 0,
+    "svg_sha256": "faa430c8bf4785986746bb6fe84e2c55ce24c948118367587f236f412df65892",
+    "png_sha256": "16ff51398234c1c31a7cd6590140e9aaffbdfae2be7d64fe416a5627132203a1"
+  },
+  {
+    "id": "gear_obsidian_foundry_elite_02_01",
+    "size": 256,
+    "opaque": 9570,
+    "edge": 0,
+    "svg_sha256": "faa430c8bf4785986746bb6fe84e2c55ce24c948118367587f236f412df65892",
+    "png_sha256": "5138aabc0258fa5e35b5b6d7130e47311dca4ad5a132ba3d7786295f333d6958"
+  },
+  {
+    "id": "gear_obsidian_foundry_elite_02_02",
+    "size": 40,
+    "opaque": 669,
+    "edge": 0,
+    "svg_sha256": "98c5565fdc2472a69212cb7d75a81fe9d81f2a59819651d7797684ec3b350133",
+    "png_sha256": "2497321fd7284b85f8ddcf76c2c60411ec53a701924c832fff6e696d09b2ccc1"
+  },
+  {
+    "id": "gear_obsidian_foundry_elite_02_02",
+    "size": 64,
+    "opaque": 1615,
+    "edge": 0,
+    "svg_sha256": "98c5565fdc2472a69212cb7d75a81fe9d81f2a59819651d7797684ec3b350133",
+    "png_sha256": "6f9475680f1bcb4b90c4a10e9d9c687d9ea2ab8d36b8a10b2671ff5596674ba5"
+  },
+  {
+    "id": "gear_obsidian_foundry_elite_02_02",
+    "size": 128,
+    "opaque": 6181,
+    "edge": 0,
+    "svg_sha256": "98c5565fdc2472a69212cb7d75a81fe9d81f2a59819651d7797684ec3b350133",
+    "png_sha256": "521035eca5369d0c2e8e32937b1773d377191ca7926fe211a1206f657a7bd9d7"
+  },
+  {
+    "id": "gear_obsidian_foundry_elite_02_02",
+    "size": 256,
+    "opaque": 24365,
+    "edge": 0,
+    "svg_sha256": "98c5565fdc2472a69212cb7d75a81fe9d81f2a59819651d7797684ec3b350133",
+    "png_sha256": "19fd00a52c3876d56d6da0daca5e3fd35e551c8eeea9f1904e150812584ddb87"
+  },
+  {
+    "id": "gear_obsidian_foundry_elite_03_01",
+    "size": 40,
+    "opaque": 287,
+    "edge": 0,
+    "svg_sha256": "db7e62ccec08e1869da207a2f106371d58185fa94a8ca73c076dc2e772bd4438",
+    "png_sha256": "119702edd6a9f577d39aca21d5feede89a2b2a95ed14cf064dd767abdf39ebd8"
+  },
+  {
+    "id": "gear_obsidian_foundry_elite_03_01",
+    "size": 64,
+    "opaque": 672,
+    "edge": 0,
+    "svg_sha256": "db7e62ccec08e1869da207a2f106371d58185fa94a8ca73c076dc2e772bd4438",
+    "png_sha256": "d2ea1181b0524260fb87fc223730227e7bdc6393475de1c1c4864a34821120b3"
+  },
+  {
+    "id": "gear_obsidian_foundry_elite_03_01",
+    "size": 128,
+    "opaque": 2469,
+    "edge": 0,
+    "svg_sha256": "db7e62ccec08e1869da207a2f106371d58185fa94a8ca73c076dc2e772bd4438",
+    "png_sha256": "dd17227a046e18c188ba169973ab9f7dd8b17a91edcaca45622ad53b971216bb"
+  },
+  {
+    "id": "gear_obsidian_foundry_elite_03_01",
+    "size": 256,
+    "opaque": 9682,
+    "edge": 0,
+    "svg_sha256": "db7e62ccec08e1869da207a2f106371d58185fa94a8ca73c076dc2e772bd4438",
+    "png_sha256": "0368e0048a881f4e7399f73d84ecf09feac551832a1bf489ecb9e839f57d6fda"
+  },
+  {
+    "id": "gear_obsidian_foundry_elite_03_02",
+    "size": 40,
+    "opaque": 650,
+    "edge": 0,
+    "svg_sha256": "7f94befd1263f0bbec49a1b8e1f890e767836313cfbbbfaa8c3a86dd49a054bb",
+    "png_sha256": "eca474a2fdb70ca8f1764ea46338ccfe44b52a849c53901149e400ea4394e99e"
+  },
+  {
+    "id": "gear_obsidian_foundry_elite_03_02",
+    "size": 64,
+    "opaque": 1560,
+    "edge": 0,
+    "svg_sha256": "7f94befd1263f0bbec49a1b8e1f890e767836313cfbbbfaa8c3a86dd49a054bb",
+    "png_sha256": "b461ef729cdecd9954b7a74df65607fcdaabf7e3e6c683537ab90eb2261f8ec8"
+  },
+  {
+    "id": "gear_obsidian_foundry_elite_03_02",
+    "size": 128,
+    "opaque": 6036,
+    "edge": 0,
+    "svg_sha256": "7f94befd1263f0bbec49a1b8e1f890e767836313cfbbbfaa8c3a86dd49a054bb",
+    "png_sha256": "2a9af814cf9f643c32d7ea2442d49e4ab380058e3602533b23cf3149fa721de7"
+  },
+  {
+    "id": "gear_obsidian_foundry_elite_03_02",
+    "size": 256,
+    "opaque": 24058,
+    "edge": 0,
+    "svg_sha256": "7f94befd1263f0bbec49a1b8e1f890e767836313cfbbbfaa8c3a86dd49a054bb",
+    "png_sha256": "216a7913c9c0e8c2f14c539e6984997d112afeca55ade3a1c158845169161abf"
+  },
+  {
+    "id": "gear_obsidian_foundry_elite_04_01",
+    "size": 40,
+    "opaque": 274,
+    "edge": 0,
+    "svg_sha256": "6ea7ee59abd4d7e51e96d0efb36f15be04a95d5358edaaa5d94868a2d468e9df",
+    "png_sha256": "96bd7663606614554a8f77b5af38ad63aff0bfd5d736bb8f43d5b2d75ebbf8cb"
+  },
+  {
+    "id": "gear_obsidian_foundry_elite_04_01",
+    "size": 64,
+    "opaque": 634,
+    "edge": 0,
+    "svg_sha256": "6ea7ee59abd4d7e51e96d0efb36f15be04a95d5358edaaa5d94868a2d468e9df",
+    "png_sha256": "93d8cc09e475c7b381d25bc5df5a7b54b8cb33d1b9010945419cb402b73fc53a"
+  },
+  {
+    "id": "gear_obsidian_foundry_elite_04_01",
+    "size": 128,
+    "opaque": 2379,
+    "edge": 0,
+    "svg_sha256": "6ea7ee59abd4d7e51e96d0efb36f15be04a95d5358edaaa5d94868a2d468e9df",
+    "png_sha256": "c574a3bdf1837d0df926e4be2492b56095a0419bd38893a1f1d38cf503de1b09"
+  },
+  {
+    "id": "gear_obsidian_foundry_elite_04_01",
+    "size": 256,
+    "opaque": 9215,
+    "edge": 0,
+    "svg_sha256": "6ea7ee59abd4d7e51e96d0efb36f15be04a95d5358edaaa5d94868a2d468e9df",
+    "png_sha256": "41c8886af6fe5bd2dd6ae56c886ff81219d0bff7dee6e02dd9d472179d2feac5"
+  },
+  {
+    "id": "gear_obsidian_foundry_elite_04_02",
+    "size": 40,
+    "opaque": 750,
+    "edge": 0,
+    "svg_sha256": "6b44ea87e6de9166569872b501bee9021cf68086730bb45dff5da64bb9164737",
+    "png_sha256": "781f7160ec801bfb5fe2918c3fdae99f710bf781f2bc2af00ae9ce4b4ec267d6"
+  },
+  {
+    "id": "gear_obsidian_foundry_elite_04_02",
+    "size": 64,
+    "opaque": 1838,
+    "edge": 0,
+    "svg_sha256": "6b44ea87e6de9166569872b501bee9021cf68086730bb45dff5da64bb9164737",
+    "png_sha256": "7c6d2257a5073c0708aff7fc3fb51b1e786e73a873705dca33b110efcf0d1a11"
+  },
+  {
+    "id": "gear_obsidian_foundry_elite_04_02",
+    "size": 128,
+    "opaque": 7246,
+    "edge": 0,
+    "svg_sha256": "6b44ea87e6de9166569872b501bee9021cf68086730bb45dff5da64bb9164737",
+    "png_sha256": "e12f33d775b7e56a0e750acbf676879d032e4995d36324bca8667f99cb4090cd"
+  },
+  {
+    "id": "gear_obsidian_foundry_elite_04_02",
+    "size": 256,
+    "opaque": 28743,
+    "edge": 0,
+    "svg_sha256": "6b44ea87e6de9166569872b501bee9021cf68086730bb45dff5da64bb9164737",
+    "png_sha256": "c56ed21b6ab21f34d177b6dadf14a856bb3196345d11c042f630b5046cc5a5c0"
+  },
+  {
+    "id": "gear_obsidian_foundry_boss_01_01",
+    "size": 40,
+    "opaque": 381,
+    "edge": 0,
+    "svg_sha256": "a4ed71681ec0c503c0948a8cb21fb5bd33eee3075b97ae924de4fb5be4c81e96",
+    "png_sha256": "c3cdf8e370c034d529b1a3bc579b89d89a4055f585abccbe4bc395f37a870ad3"
+  },
+  {
+    "id": "gear_obsidian_foundry_boss_01_01",
+    "size": 64,
+    "opaque": 889,
+    "edge": 0,
+    "svg_sha256": "a4ed71681ec0c503c0948a8cb21fb5bd33eee3075b97ae924de4fb5be4c81e96",
+    "png_sha256": "8b15cf2012b6f249e48e5d50b9a207ecf4bb818a461b0238c615d5923c196462"
+  },
+  {
+    "id": "gear_obsidian_foundry_boss_01_01",
+    "size": 128,
+    "opaque": 3365,
+    "edge": 0,
+    "svg_sha256": "a4ed71681ec0c503c0948a8cb21fb5bd33eee3075b97ae924de4fb5be4c81e96",
+    "png_sha256": "ebcb5ab6645ff411efd5038ee60da44f977b2a703493cb25b07a70cd4ecd89bf"
+  },
+  {
+    "id": "gear_obsidian_foundry_boss_01_01",
+    "size": 256,
+    "opaque": 13195,
+    "edge": 0,
+    "svg_sha256": "a4ed71681ec0c503c0948a8cb21fb5bd33eee3075b97ae924de4fb5be4c81e96",
+    "png_sha256": "54f5015a4152ddf492dea032906f3ec6e6fc90249ca6b54ea8900371a685650f"
+  },
+  {
+    "id": "gear_obsidian_foundry_boss_01_02",
+    "size": 40,
+    "opaque": 668,
+    "edge": 0,
+    "svg_sha256": "1d193f41923c38e87d92c7730825317af670712b815be95c15cc1064b1615660",
+    "png_sha256": "db950eae2619c4ead6bd7d03c6a5b2dd7c125e1280ae9039be0a9c08a3a4b908"
+  },
+  {
+    "id": "gear_obsidian_foundry_boss_01_02",
+    "size": 64,
+    "opaque": 1659,
+    "edge": 0,
+    "svg_sha256": "1d193f41923c38e87d92c7730825317af670712b815be95c15cc1064b1615660",
+    "png_sha256": "e00b7780eea67e54d7775f8937477f1b7dac10c2975ab06581990890e972f749"
+  },
+  {
+    "id": "gear_obsidian_foundry_boss_01_02",
+    "size": 128,
+    "opaque": 6533,
+    "edge": 0,
+    "svg_sha256": "1d193f41923c38e87d92c7730825317af670712b815be95c15cc1064b1615660",
+    "png_sha256": "5ddf2dbe760e296b4c0a5d522df8f5766dbce3723f09713c512c59e815cd61b4"
+  },
+  {
+    "id": "gear_obsidian_foundry_boss_01_02",
+    "size": 256,
+    "opaque": 25931,
+    "edge": 0,
+    "svg_sha256": "1d193f41923c38e87d92c7730825317af670712b815be95c15cc1064b1615660",
+    "png_sha256": "b9125d91495e4f5fac62da7aba923a38e4ad1cc1e2646c13aae442ac741c8325"
+  },
+  {
+    "id": "gear_obsidian_foundry_boss_01_03",
+    "size": 40,
+    "opaque": 372,
+    "edge": 0,
+    "svg_sha256": "8dd5eae6660d425655e0374c877b53ef30d250c349206f7a57280f6f74605183",
+    "png_sha256": "fa195730442a40343843906f1a76f8c664160a8a80531b198d784cfe82e702bd"
+  },
+  {
+    "id": "gear_obsidian_foundry_boss_01_03",
+    "size": 64,
+    "opaque": 812,
+    "edge": 0,
+    "svg_sha256": "8dd5eae6660d425655e0374c877b53ef30d250c349206f7a57280f6f74605183",
+    "png_sha256": "f48719fc5833651d6511a5c87ffea973e2f070f986379dcc91684b766b1ae717"
+  },
+  {
+    "id": "gear_obsidian_foundry_boss_01_03",
+    "size": 128,
+    "opaque": 3088,
+    "edge": 0,
+    "svg_sha256": "8dd5eae6660d425655e0374c877b53ef30d250c349206f7a57280f6f74605183",
+    "png_sha256": "96bdcb3add7c307d477e1715f6ee5fa8be3d38383747a7ee61580bbfff873cca"
+  },
+  {
+    "id": "gear_obsidian_foundry_boss_01_03",
+    "size": 256,
+    "opaque": 12057,
+    "edge": 0,
+    "svg_sha256": "8dd5eae6660d425655e0374c877b53ef30d250c349206f7a57280f6f74605183",
+    "png_sha256": "2da6b209011b0b85febb00f4a3bc8a7134ff86149359ca719b87fa1614852f5d"
+  },
+  {
+    "id": "gear_obsidian_foundry_boss_01_04",
+    "size": 40,
+    "opaque": 536,
+    "edge": 0,
+    "svg_sha256": "9c25ae0811ec3b1180ea3a3f80e4468455215d88c63093701210be9df8899cf6",
+    "png_sha256": "c6991f7dab903b210f7253a4f882490b4d7c1442253ebcc4b9fb803167ee528f"
+  },
+  {
+    "id": "gear_obsidian_foundry_boss_01_04",
+    "size": 64,
+    "opaque": 1231,
+    "edge": 0,
+    "svg_sha256": "9c25ae0811ec3b1180ea3a3f80e4468455215d88c63093701210be9df8899cf6",
+    "png_sha256": "6fd16e403e8f7ff0dbbea0775dd85c84213675b1ea4a064473873a0bad2441bf"
+  },
+  {
+    "id": "gear_obsidian_foundry_boss_01_04",
+    "size": 128,
+    "opaque": 4560,
+    "edge": 0,
+    "svg_sha256": "9c25ae0811ec3b1180ea3a3f80e4468455215d88c63093701210be9df8899cf6",
+    "png_sha256": "10ff1d90e47647658b33399767ec91e80676691d42c0c359798442c161552086"
+  },
+  {
+    "id": "gear_obsidian_foundry_boss_01_04",
+    "size": 256,
+    "opaque": 17955,
+    "edge": 0,
+    "svg_sha256": "9c25ae0811ec3b1180ea3a3f80e4468455215d88c63093701210be9df8899cf6",
+    "png_sha256": "f832abf148241b269a683e43c74821d33fcc13c94b6f57d29e4ef957fab7318b"
+  }
+]

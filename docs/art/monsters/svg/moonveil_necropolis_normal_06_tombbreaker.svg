@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tombbreaker</title>
+<desc>Original creature illustration. Transparent flat-facet undead anatomy; normal silhouette.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<polygon points="96,163 83,188 91,216 112,215 108,188 127,173" fill="#d5c7a1"/>
+<polygon points="145,170 150,192 143,216 169,216 176,189 164,160" fill="#d5c7a1"/>
+<polygon points="91,143 162,140 172,177 147,170 132,187 110,172 91,182" fill="#777589"/>
+<polygon points="91,94 119,81 151,87 177,109 163,151 130,166 99,148" fill="#d5c7a1"/>
+<polygon points="113,101 143,99 156,124 142,147 119,145 105,123" fill="#44434e"/>
+<path d="M111 110 L147 112 M109 123 L151 125 M118 138 L143 139 M130 99 L130 146" fill="none" stroke="#d5c7a1"/>
+<polygon points="82,99 66,113 60,149 44,165 52,183 72,170 83,133 103,117" fill="#b6b6b0"/>
+<polygon points="169,103 190,114 191,143 172,157 157,141" fill="#d5c7a1"/>
+<polygon points="183,83 214,71 225,103 219,148 228,170 204,190 177,175 180,142 169,124" fill="#8a8586"/>
+<polygon points="186,93 205,84 214,106 206,145 215,167 202,176 189,167 192,137 181,119" fill="#b6b6b0"/>
+<polygon points="111,51 141,48 158,66 153,87 139,98 117,94 103,74" fill="#d5c7a1"/>
+<polygon points="110,65 124,66 122,79 111,78" fill="#44434e"/>
+<polygon points="137,65 151,65 147,78 135,80" fill="#44434e"/>
+<polygon points="128,78 135,87 123,87" fill="#44434e"/>
+<polygon points="106,50 121,39 147,44 158,60 135,54 119,57" fill="#777589"/>
+</g>
+</svg>

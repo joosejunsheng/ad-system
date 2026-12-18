@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 12 Bow Placeholder OF Elite 2-1</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M76 29 111 35 143 64 166 100 170 128 166 156 143 192 111 221 76 227 92 207 124 179 143 146 147 128 143 110 124 77 92 49Z" fill="#79584d" />
+<path d="M76 29 111 35 143 64 133 81 105 55 92 49Z" fill="#626163" />
+<path d="M133 175 143 192 111 221 76 227 92 207 105 201Z" fill="#626163" />
+<path d="M137 102H173V154H137Z" fill="#b87955" />
+<path d="M144 112H166V144H144Z" fill="#3e4146" />
+<path d="M77 31 108 128 77 225" fill="none" stroke-width="3"/>
+<path d="M105 125H207V131H105Z" fill="#79584d" />
+<path d="M204 116 226 128 204 140Z" fill="#9b9690" />
+<path d="M119 65 133 53 149 73 138 87ZM119 191 138 169 149 183 133 203Z" fill="#b87955" />
+</g>
+</svg>

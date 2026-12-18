@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc"><title id="title">Tin Axe</title><desc id="desc">Original storybook medieval equipment illustration; transparent background. Catalogue ID gear_axe_02.</desc><g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(31 128 128)">
+<path d="M115 43 L133 45 L130 133 L138 224 Q129 235 116 229 L112 137Z" fill="#b6a080"/>
+<path d="M120 52 L120 134 L125 221" fill="none" stroke="#e5d8b5" stroke-width="4"/>
+<path d="M115 170 L133 168 L137 216 L117 221Z" fill="#69756b"/>
+<path d="M119 178 L133 185 M120 192 L134 199 M121 205 L135 212" fill="none" stroke="#a9b39a" stroke-width="3"/>
+<path d="M91 66 L132 55 L153 57 L189 38 L204 52 L211 84 L203 120 L187 137 L156 113 L132 106 L91 108Z" fill="#bcc2bf"/>
+<path d="M143 66 L188 47 L197 57 L201 81 L179 89 L144 88Z" fill="#dce3d3" stroke="none"/>
+<path d="M179 89 L202 82 L196 115 L186 127 L161 108 L143 102 L144 88Z" fill="#899a99" stroke="none"/>
+<path d="M193 53 L202 83 L194 114" fill="none" stroke="#f4f1de" stroke-width="5"/>
+<path d="M110 57 L132 56 L137 113 L110 114Z" fill="#899a99"/>
+<path d="M117 64 L123 105" fill="none" stroke="#edf0dc" stroke-width="4"/>
+<circle cx="126" cy="85" r="4" fill="#c1845e" stroke-width="2.5"/>
+<path d="M115 219 L138 217 L141 230 L127 237 L115 232Z" fill="#899a99"/>
+</g></g></svg>

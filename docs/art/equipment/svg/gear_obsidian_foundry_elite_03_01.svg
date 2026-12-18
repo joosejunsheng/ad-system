@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 12 Sword Placeholder OF Elite 3-1</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(30 128 128)">
+<path d="M115 29H139L149 44 145 153H111L107 44Z" fill="#626163" />
+<path d="M115 29 128 29V153H111L107 44Z" fill="#9b9690" />
+<path d="M92 148H164V171H92Z" fill="#b87955" />
+<path d="M86 143H102V177H86ZM154 143H170V177H154Z" fill="#3e4146" />
+<path d="M117 171H139V208H117Z" fill="#79584d" />
+<path d="M113 208H143V225H113Z" fill="#b87955" />
+<path d="M120 181H136M120 194H136M119 54V128" fill="none" stroke-width="3"/>
+</g>
+</g>
+</svg>

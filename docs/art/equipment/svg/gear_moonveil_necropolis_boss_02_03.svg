@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 14 Ring Placeholder MN Boss 2-3</title>
+<desc>First Forge ring; lavender-grey funerary arches, ivory bone inlay and moon clasps. Ceremonial sculpted construction with a distinct silhouette. Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M 128 87 C 44 87 44 225 128 225 C 212 225 212 87 128 87 Z M 128 118 C 169 118 169 195 128 195 C 87 195 87 118 128 118 Z" fill="#ebe0c7" stroke="#603d3c" stroke-width="4.5" fill-rule="evenodd"/>
+<path d="M 80 97 L 80 71 Q 128 18 176 71 L 176 97 L 152 123 L 104 123 Z" fill="#9993ad" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 96 89 L 96 74 Q 128 39 160 74 L 160 89 L 145 108 L 111 108 Z" fill="#ebe0c7" stroke="#603d3c" stroke-width="4.5"/>
+<g transform="translate(128 80) scale(0.9)">
+<path d="M 0 -18 C -23 -18 -24 17 -2 20 C 7 20 14 15 17 7 C -1 15 -13 -5 0 -18 Z" fill="#ebe0c7" stroke="#603d3c" stroke-width="4.5"/>
+</g>
+<path d="M 75 143 L 87 150 M 181 143 L 169 150" fill="none" stroke="#603d3c" stroke-width="3"/>
+</g>
+</svg>

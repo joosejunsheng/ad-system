@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 12 Shield Placeholder OF Elite 4-2</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M81 32H175V50H198L212 77V163L185 199 128 227 71 199 44 163V77L58 50H81Z" fill="#b87955" />
+<path d="M78 65H178L192 84V155L173 183 128 208 83 183 64 155V84Z" fill="#3e4146" />
+<path d="M91 73H165V166L128 192 91 166Z" fill="#626163" />
+<path d="M111 73H145V184L128 196 111 184Z" fill="#b87955" />
+<path d="M104 107H152V148H104Z" fill="#9b9690" />
+<path d="M48 105H79V127H48ZM177 105H208V127H177Z" fill="#b87955" />
+<path d="M116 118H140M116 132H140M74 143H86M170 143H182" fill="none" stroke-width="3"/>
+</g>
+</svg>

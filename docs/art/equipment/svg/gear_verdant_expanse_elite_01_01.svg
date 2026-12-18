@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 16 Staff Placeholder VE Elite 1-1</title>
+<desc>First Forge staff; forest-green living bark, folded vine leaves and old-gold bindings. Articulated layered construction. Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(23 128 128)">
+<path d="M 121 99 L 135 99 L 135 219 L 128 229 L 121 219 Z" fill="#795b43" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 122 159 L 134 154 M 122 174 L 134 169 M 122 189 L 134 184" fill="none" stroke="#bda56a" stroke-width="4"/>
+<path d="M 121 121 C 82 109 76 77 94 47 Q 111 22 144 33 Q 177 44 171 76 Q 167 102 139 117 L 135 137 Z" fill="#795b43" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 108 99 C 87 80 102 47 125 46 Q 157 45 158 70 Q 158 92 139 99 L 137 83 Q 146 73 138 65 Q 123 57 115 72 Q 109 83 119 92 Z" fill="#537756" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 130 107 Q 127 74 159 61 Q 170 94 130 107 Z" fill="#8ca673" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 132 103 L 151 76" fill="none" stroke="#bda56a" stroke-width="4"/>
+<path d="M 115 115 L 142 115 L 139 137 L 118 137 Z" fill="#bda56a" stroke="#603d3c" stroke-width="4.5"/>
+</g>
+</g>
+</svg>

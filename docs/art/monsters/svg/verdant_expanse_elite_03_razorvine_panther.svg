@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Razorvine Panther</title>
+<desc>Apex sabretooth panther with razor-leaf dorsal plates.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M168 109 Q204 103 207 77 L195 58 205 31 223 36 220 59 Q243 107 193 139" fill="#596b50"/>
+<polygon points="150,150 187,141 192,187 222,201 218,217 178,211 160,185" fill="#596b50"/>
+<polygon points="84,151 108,157 90,194 65,212 39,213 48,199 63,182" fill="#596b50"/>
+<path d="M53 114 Q78 80 126 91 L178 102 201 130 182 167 143 182 98 167 68 154 Z" fill="#596b50"/>
+<polygon points="101,95 105,65 125,85 145,63 164,92 182,78 195,113 170,137 135,127" fill="#80915f"/>
+<polygon points="107,97 125,85 145,106 170,107 158,122 131,111" fill="#b5be81" stroke="none"/>
+<polygon points="48,88 51,58 75,78 98,96 88,136 62,157 34,143 26,118" fill="#596b50"/>
+<polygon points="32,115 58,102 79,116 66,138 40,136" fill="#8e8769"/>
+<polygon points="29,112 48,115 40,123" fill="#d1b77d" stroke="none"/>
+<polygon points="39,139 47,171 57,139" fill="#e3cda0"/>
+<polygon points="66,137 74,163 81,127" fill="#e3cda0"/>
+<polygon points="108,153 137,164 130,196 157,211 152,223 111,219 103,190" fill="#596b50"/>
+<polygon points="111,210 117,222 125,212 132,224 139,214" fill="#e3cda0"/>
+</g>
+</svg>

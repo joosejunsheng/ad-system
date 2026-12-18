@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 9 Gloves Placeholder SR Normal 3-1</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M47 81 99 81 98 112Q115 102 119 124L111 150 99 144 96 190Q81 218 60 201L48 180Z" fill="#8fabb7" />
+<path d="M43 52 57 57 68 50 80 57 95 50 106 56 102 91 45 89Z" fill="#e0d8c7" />
+<path d="M59 108Q77 96 90 112L88 175 65 183Z" fill="#577080" />
+<path d="M70 116V166M53 186 91 190" fill="none" stroke-width="3"/>
+<g transform="translate(256 0) scale(-1 1)"><path d="M47 81 99 81 98 112Q115 102 119 124L111 150 99 144 96 190Q81 218 60 201L48 180Z" fill="#8fabb7" /><path d="M43 52 57 57 68 50 80 57 95 50 106 56 102 91 45 89Z" fill="#e0d8c7" /><path d="M59 108Q77 96 90 112L88 175 65 183Z" fill="#577080" /><path d="M70 116V166M53 186 91 190" fill="none" stroke-width="3"/></g>
+</g>
+</svg>

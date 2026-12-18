@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Gorilla</title>
+<desc>Leaf-armoured knuckle-walking great ape.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<polygon points="88,158 119,166 111,211 73,211 76,197" fill="#8e8769"/>
+<polygon points="142,166 172,156 183,210 143,210" fill="#8e8769"/>
+<path d="M74 94 Q57 91 46 122 L34 183 45 205 76 202 87 156 168 158 181 201 213 204 222 184 207 119 Q200 93 178 92 Z" fill="#8e8769"/>
+<polygon points="82,87 113,68 153,75 181,100 170,160 146,183 105,182 81,155" fill="#8e8769"/>
+<polygon points="96,116 128,104 160,119 151,158 128,172 104,156" fill="#b49a72" stroke="none"/>
+<polygon points="39,122 51,89 83,78 98,98 77,133" fill="#80915f"/>
+<polygon points="217,122 205,89 173,78 158,98 179,133" fill="#80915f"/>
+<polygon points="49,98 83,78 72,117" fill="#b5be81" stroke="none"/>
+<polygon points="207,98 173,78 184,117" fill="#b5be81" stroke="none"/>
+<polygon points="95,73 105,49 149,49 164,77 150,112 108,112 91,93" fill="#8e8769"/>
+<polygon points="104,74 128,66 151,75 148,97 128,113 106,97" fill="#b49a72"/>
+<polygon points="106,77 118,80 115,87" fill="#d1b77d" stroke="none"/>
+<polygon points="150,77 138,80 141,87" fill="#d1b77d" stroke="none"/>
+<polygon points="119,92 137,92 132,100 124,100" fill="#603d3c" stroke="none"/>
+<polyline points="44,184 68,186" fill="none"/>
+<polyline points="188,187 211,185" fill="none"/>
+</g>
+</svg>

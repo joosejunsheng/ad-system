@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Rat</title>
+<desc>Original creature study. Flat muted material facets on a transparent canvas.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M166 164 Q208 185 221 168 Q237 145 214 133 L207 140 Q225 152 212 162 Q203 170 178 153Z" fill="#b58f7c"/>
+<path d="M80 161 L69 191 L94 199 L111 172Z M146 170 L155 199 L182 198 L173 165Z" fill="#9a8471"/>
+<path d="M76 123 Q95 88 143 99 Q187 101 191 148 L172 174 L126 183 L90 164Z" fill="#a4967d"/>
+<polygon points="140,108 175,125 179,149 158,169 126,169" fill="#807d6a" stroke="none"/>
+<path d="M110 102 L120 86 L144 79 L163 94 L178 96 L183 115 L162 128 L144 117 L125 124Z" fill="#999b8b"/>
+<path d="M63 113 Q41 104 45 81 Q49 67 64 76 Q83 88 79 110Z M85 111 Q79 89 96 83 Q113 82 115 102 L106 120Z" fill="#aa9880"/>
+<path d="M56 87 L65 91 L67 105Z M94 94 L99 96 L98 108Z" fill="#c6957e" stroke="none"/>
+<path d="M70 108 L96 112 L112 137 L94 160 L59 160 L33 145 L41 132Z" fill="#bba98a"/>
+<polygon points="32,141 46,137 49,147 38,152" fill="#70524a"/>
+<ellipse cx="77" cy="127" rx="4" ry="6" fill="#433638" stroke="none"/><ellipse cx="76" cy="125" rx="1.4" ry="1.8" fill="#f3dfaf" stroke="none"/>
+<path d="M64 158 L69 174 L79 171 L78 156Z" fill="#e4cda4"/>
+<path d="M52 141 L28 132 M52 150 L27 157" fill="none"/>
+</g></svg>

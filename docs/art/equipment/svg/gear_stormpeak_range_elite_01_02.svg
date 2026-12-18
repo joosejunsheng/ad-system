@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 10 Chest Placeholder SR Elite 1-2</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M84 52 108 65H148L172 52 202 70 217 111 187 124 177 105 184 213 128 223 72 213 79 105 69 124 39 111 54 70Z" fill="#577080" />
+<path d="M83 79 128 93 173 79 176 165 128 190 80 165Z" fill="#8fabb7" />
+<path d="M86 87 128 107 166 89 154 120 128 136 100 120Z" fill="#d0dad7" />
+<path d="M81 150 128 172 175 150V175L128 200 81 175Z" fill="#b4b5a9" />
+<path d="M57 65 76 54 89 61 104 57 112 74 89 92 63 94 45 104Z" fill="#e0d8c7" />
+<path d="M152 57 167 61 180 54 199 65 211 104 193 94 167 92 144 74Z" fill="#e0d8c7" />
+<path d="M94 190 94 208M162 190 162 208" fill="none" stroke-width="3"/>
+</g>
+</svg>

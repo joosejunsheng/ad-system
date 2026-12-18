@@ -1,0 +1,66 @@
+[
+  {
+    "id": "world_abyssal_maw",
+    "svg_sha256": "c51546d3e79ddd4d7196ae22e4a5f39765c31aca37baa57b6f68f6ecd77a0193",
+    "png_sha256": "cdc000613c260ed6da6b1e5ec2bb33f979c4927340180312935c8776d55145e6",
+    "size": 40,
+    "opaque": 822,
+    "edge": 0
+  },
+  {
+    "id": "world_abyssal_maw",
+    "svg_sha256": "c51546d3e79ddd4d7196ae22e4a5f39765c31aca37baa57b6f68f6ecd77a0193",
+    "png_sha256": "d646a1120d276d0b2294c304bd246b34eed33def1d8851f25829d42960a11188",
+    "size": 64,
+    "opaque": 2076,
+    "edge": 0
+  },
+  {
+    "id": "world_abyssal_maw",
+    "svg_sha256": "c51546d3e79ddd4d7196ae22e4a5f39765c31aca37baa57b6f68f6ecd77a0193",
+    "png_sha256": "7a10bd7d5721caa94a03c7496f3d5f282b096fc03cfaf441617b940d0074a7ff",
+    "size": 128,
+    "opaque": 8189,
+    "edge": 0
+  },
+  {
+    "id": "world_abyssal_maw",
+    "svg_sha256": "c51546d3e79ddd4d7196ae22e4a5f39765c31aca37baa57b6f68f6ecd77a0193",
+    "png_sha256": "b6e5fc2be566ee4d6e60baf5977f016f8b23da3f7bf57dd7446771e1026ca4e0",
+    "size": 256,
+    "opaque": 32495,
+    "edge": 0
+  },
+  {
+    "id": "world_worldbreaker",
+    "svg_sha256": "67719efafadfbc8440faeeeb83f6af20496a1f1b817e5c884080b445b983bd81",
+    "png_sha256": "7f9dbfa299f9832d8752f6b38415139b4c69fc34476fe6da26af767bfcac24f5",
+    "size": 40,
+    "opaque": 955,
+    "edge": 0
+  },
+  {
+    "id": "world_worldbreaker",
+    "svg_sha256": "67719efafadfbc8440faeeeb83f6af20496a1f1b817e5c884080b445b983bd81",
+    "png_sha256": "d4e7f1cbe58c0f71dab72750d396d04334f0915eb4edbfef865d4743a7af276c",
+    "size": 64,
+    "opaque": 2332,
+    "edge": 0
+  },
+  {
+    "id": "world_worldbreaker",
+    "svg_sha256": "67719efafadfbc8440faeeeb83f6af20496a1f1b817e5c884080b445b983bd81",
+    "png_sha256": "2588be39dcbf9ad68f6ac5fb0a53aae60767936249a4bba7a66e223e5bbfa8c4",
+    "size": 128,
+    "opaque": 9053,
+    "edge": 0
+  },
+  {
+    "id": "world_worldbreaker",
+    "svg_sha256": "67719efafadfbc8440faeeeb83f6af20496a1f1b817e5c884080b445b983bd81",
+    "png_sha256": "028d7a1e443881365df7359bd6f937ede4e9ae6c04125ece3c5866e6918d5716",
+    "size": 256,
+    "opaque": 35912,
+    "edge": 0
+  }
+]

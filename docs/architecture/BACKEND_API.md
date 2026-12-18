@@ -2,6 +2,12 @@
 
 Status: local playable idle slice plus email/password accounts, characters with combat attributes, server-selected PvE fights and timestamp-settled combat Farms, 2026-12-09 (Asia/Singapore). Since 2026-12-09 the idle game routes require an account session and keep their state in PostgreSQL; the SQLite store is gone. Multiplayer, payments, marketplace transactions, equipment persistence and deployment are not implemented.
 
+## Internal Mossback party pilot
+
+`Battle.PartyPilot` enables the two-player Mossback lobby. It defaults off; the internal `etc/backend.yaml` opts in. Apply the current framework migration to the intended test database **before** starting the updated API. Existing player services are not automatically migrated or restarted.
+
+Authenticated `GET /v1/api/battle/party` returns the requesting hunter's lobby (or null) and open public parties. `POST` supports create, join, ready, unready, kick and leave; lobby actions carry the party ID, current version and request ID. A private invite is not included in public listings. A complete roster's fresh Ready triggers the server encounter. Sigils, health, rewards, member progress and the shared report are settled in the same transaction. Ready expires after 15 minutes; passive HP recovery alone does not revoke consent. After returning from the report, a rematch needs two fresh Ready actions and two new personal Sigils. Other bosses remain solo.
+
 ## Runtime shape
 
 ```text

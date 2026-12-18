@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Crocodile</title>
+<desc>Original creature illustration. normal beast; transparent background.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M141 127 Q179 121 215 89 L225 96 Q222 136 184 156 L156 161Z" fill="#686448"/>
+<path d="M89 154 L69 179 L49 183 L56 198 L89 192 L110 171 M144 153 L164 181 L185 190 L202 180 L180 170 L167 145" fill="#8d7558"/>
+<path d="M64 138 Q91 106 126 108 L159 124 L175 154 L147 179 L102 178 L70 163Z" fill="#879568"/>
+<path d="M85 126 L91 104 L109 114 L121 90 L138 111 L158 100 L164 124 L181 122 L171 146 L148 150 L119 135Z" fill="#686448"/>
+<polygon points="101,127 111,123 122,133 115,145 101,140" fill="#9d9573" stroke="none"/>
+<polygon points="139,128 150,124 160,135 151,145 140,140" fill="#9d9573" stroke="none"/>
+<path d="M83 123 L67 113 L50 124 L28 151 L30 172 L58 184 L87 174 L106 148Z" fill="#879568"/>
+<path d="M30 156 L49 155 L86 146 L93 157 L80 175 L56 180 L30 170Z" fill="#9d9573"/>
+<path d="M34 165 L61 170 L84 156" fill="none" stroke="#603d3c"/>
+<polygon points="43,167 51,170 47,177" fill="#c5b38b"/>
+<polygon points="68,166 77,161 74,172" fill="#c5b38b"/>
+<ellipse cx="66" cy="132" rx="9" ry="8" fill="#d7b46c"/>
+<ellipse cx="66" cy="132" rx="3.5" ry="5" fill="#603d3c" stroke="none"/>
+<path d="M55 123 L71 120" fill="none" stroke="#603d3c"/>
+<path d="M190 132 L188 111 L203 116" fill="#686448"/>
+</g></svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Mantis</title>
+<desc>Upright prehistoric mantis with paired scythe forelegs.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<polygon points="112,144 91,165 77,211 60,218 91,216 107,177 127,164" fill="#596b50"/>
+<polygon points="144,144 165,165 179,211 196,218 165,216 149,177 129,164" fill="#596b50"/>
+<polygon points="115,128 73,149 44,179 55,187 81,160 124,150" fill="#80915f"/>
+<polygon points="141,128 183,149 212,179 201,187 175,160 132,150" fill="#80915f"/>
+<polygon points="105,103 127,82 150,105 155,155 128,184 102,154" fill="#80915f"/>
+<polygon points="128,99 149,111 145,158 128,182" fill="#596b50" stroke="none"/>
+<polygon points="108,111 78,95 56,118 37,152 59,143 68,126 88,144 102,131" fill="#b5be81"/>
+<polygon points="148,111 178,95 200,118 219,152 197,143 188,126 168,144 154,131" fill="#b5be81"/>
+<polygon points="80,95 60,66 43,54 53,99 57,119" fill="#80915f"/>
+<polygon points="176,95 196,66 213,54 203,99 199,119" fill="#80915f"/>
+<polygon points="92,69 128,48 164,69 128,100" fill="#b5be81"/>
+<polygon points="94,70 118,73 109,83" fill="#603d3c" stroke="none"/>
+<polygon points="162,70 138,73 147,83" fill="#603d3c" stroke="none"/>
+<polyline points="112,55 96,34 80,31" fill="none"/>
+<polyline points="142,55 161,33 179,31" fill="none"/>
+</g>
+</svg>

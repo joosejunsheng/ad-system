@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Smelting Insight</title>
+<desc>Legacy prototype item; no canonical replacement or new gameplay effect is implied.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M60 37 H161 L195 71 V205 L181 217 H61 L48 204 V51 Z" fill="#d7bd91"/>
+<path d="M161 37 V71 H195 Z" fill="#b19877" stroke-width="3"/>
+<path d="M61 48 H150 M61 48 V193" fill="none" stroke="#ecd5a8" stroke-width="4"/>
+<polygon points="75,83 90,72 111,83 104,103 81,105 71,94" fill="#9a9690" stroke-width="3"/>
+<path d="M123 90 H152 L145 83 M152 90 L145 97" fill="none" stroke-width="3"/>
+<path d="M154 109 L176 109 L182 129 H148 Z" fill="#af815a" stroke-width="3"/>
+<path d="M160 107 Q150 95 163 83 Q160 94 171 96 Q180 102 170 108" fill="#ca9467" stroke-width="2.5"/>
+<path d="M79 125 H113 M79 136 H126 M79 147 H103" fill="none" stroke="#ad906b" stroke-width="3"/>
+<polygon points="85,178 173,151 215,174 207,207 116,227 75,204" fill="#a77e63"/>
+<polygon points="85,178 173,151 215,174 122,197" fill="#c6a181" stroke-width="3"/>
+<path d="M122 197 L116 227 M85 178 L75 204" fill="none" stroke-width="3"/>
+<path d="M137 181 L173 170 L186 176" fill="none" stroke="#e0be94" stroke-width="3"/>
+</g>
+</svg>

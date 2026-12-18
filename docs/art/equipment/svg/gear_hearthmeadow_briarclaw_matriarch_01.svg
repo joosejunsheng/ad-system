@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Matriarch&#x27;s Bow</title>
+<desc>Bramble matriarch bow with a thorned recurved limb, paired leaf clusters and a red hide grip.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><path d="M94 30 L149 127 L94 225" fill="none" stroke-width="3"/><path d="M94 30 Q163 38 183 92 L172 112 L161 128 L172 147 L183 164 Q161 214 94 225 L105 208 Q152 192 162 163 L143 129 L163 92 Q149 62 104 48 Z" fill="#a9825e"/><path d="M110 43 Q155 56 171 91 M170 164 Q153 199 111 214" fill="#e0c49a" stroke-width="3"/><polygon points="173,65 194,62 182,81" fill="#825d4d"/><polygon points="181,178 196,191 173,195" fill="#825d4d"/><polygon points="149,44 154,25 163,53" fill="#825d4d"/><polygon points="149,211 157,230 165,202" fill="#825d4d"/><path d="M147 111 L166 111 L166 144 L147 144 Z" fill="#af776b"/><path d="M148 118 L165 123 M148 130 L165 136" fill="none" stroke-width="3"/><path d="M174 89 Q207 85 201 110 Q184 117 174 101 M172 168 Q201 165 199 144 Q184 139 172 157" fill="#92966b"/></g>
+</svg>

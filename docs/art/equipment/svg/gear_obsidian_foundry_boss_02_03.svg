@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 12 Ring Placeholder OF Boss 2-3</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M128 77C46 77 42 212 128 225 214 212 210 77 128 77ZM128 110C179 110 177 189 128 196 79 189 77 110 128 110Z" fill="#b87955" fill-rule="evenodd"/>
+<path d="M89 36H167L189 58V112L167 134H89L67 112V58Z" fill="#3e4146" />
+<path d="M99 49H157L174 66V104L157 121H99L82 104V66Z" fill="#b87955" />
+<path d="M105 65H151V105H105Z" fill="#626163" />
+<path d="M65 73H94V96H65ZM162 73H191V96H162Z" fill="#9b9690" />
+<path d="M116 77H140M116 91H140M70 157 86 167M186 157 170 167" fill="none" stroke-width="3"/>
+</g>
+</svg>

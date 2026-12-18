@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 11 Legs Placeholder OF Normal 1-1</title>
+<desc>Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M77 44H179L186 103 172 215H139L128 125 117 215H84L70 103Z" fill="#79584d" />
+<path d="M76 44H180V67H76Z" fill="#3e4146" />
+<path d="M79 79 112 82 108 142 78 141Z" fill="#626163" />
+<path d="M144 82 177 79 178 141 148 142Z" fill="#626163" />
+<path d="M81 151H110L114 201H85ZM146 151H175L171 201H142Z" fill="#3e4146" />
+<path d="M80 157H111V171H80ZM145 157H176V171H145Z" fill="#b87955" />
+<path d="M117 47H139V63H117Z" fill="#d0a27c" />
+<path d="M89 92 103 95M153 95 167 92" fill="none" stroke-width="3"/>
+</g>
+</svg>

@@ -1,0 +1,194 @@
+[
+  {
+    "id": "hearthmeadow_normal_01_mossrat",
+    "svg_sha256": "9750df13858aa47a17ddf4e4e7d2e39b4ec9ce099088046558eb9ee6b845dee4",
+    "png_sha256": "05e0b2d5a0d134c7bb43ca725bceb171c11a3acdaa015ec053b9341b4b31723f",
+    "size": 40,
+    "opaque": 513,
+    "edge": 0
+  },
+  {
+    "id": "hearthmeadow_normal_01_mossrat",
+    "svg_sha256": "9750df13858aa47a17ddf4e4e7d2e39b4ec9ce099088046558eb9ee6b845dee4",
+    "png_sha256": "9d41a5f9dd56d5dbc519bdc0870a5a078fdeb8acd194cf15bc81a6192a6265a9",
+    "size": 64,
+    "opaque": 1254,
+    "edge": 0
+  },
+  {
+    "id": "hearthmeadow_normal_01_mossrat",
+    "svg_sha256": "9750df13858aa47a17ddf4e4e7d2e39b4ec9ce099088046558eb9ee6b845dee4",
+    "png_sha256": "b940087126767d20bb900a8a1cd4630937e079a2e713b7d7682c892a0c66d84f",
+    "size": 128,
+    "opaque": 4725,
+    "edge": 0
+  },
+  {
+    "id": "hearthmeadow_normal_01_mossrat",
+    "svg_sha256": "9750df13858aa47a17ddf4e4e7d2e39b4ec9ce099088046558eb9ee6b845dee4",
+    "png_sha256": "01a18b7f2d099a1444b7ce24d381c5971059905b8928f6d080917db3e8ca6542",
+    "size": 256,
+    "opaque": 18559,
+    "edge": 0
+  },
+  {
+    "id": "hearthmeadow_normal_02_thistle_sprite",
+    "svg_sha256": "0a8efd96c3d34548bc86d11219ed58967a7cf281eeb5d692644cb96a2dbd04e6",
+    "png_sha256": "3929de70c2262291c6c73a716e9327be06feed32a37da34ccc8e91dc5bac6ad9",
+    "size": 40,
+    "opaque": 489,
+    "edge": 0
+  },
+  {
+    "id": "hearthmeadow_normal_02_thistle_sprite",
+    "svg_sha256": "0a8efd96c3d34548bc86d11219ed58967a7cf281eeb5d692644cb96a2dbd04e6",
+    "png_sha256": "0949295601fc1c7702d963c03e7578ba68ffcd0d22ef991beec8db88b050e5d0",
+    "size": 64,
+    "opaque": 1156,
+    "edge": 0
+  },
+  {
+    "id": "hearthmeadow_normal_02_thistle_sprite",
+    "svg_sha256": "0a8efd96c3d34548bc86d11219ed58967a7cf281eeb5d692644cb96a2dbd04e6",
+    "png_sha256": "dafae0335540c7072b735bd4328304b49dfe5867c620a9012d620a89aee8e45f",
+    "size": 128,
+    "opaque": 4390,
+    "edge": 0
+  },
+  {
+    "id": "hearthmeadow_normal_02_thistle_sprite",
+    "svg_sha256": "0a8efd96c3d34548bc86d11219ed58967a7cf281eeb5d692644cb96a2dbd04e6",
+    "png_sha256": "c08a2c1475d5a7aa8dfcd5e41f97d57be3f2f697afc8c08aa4a09f4aed616dd3",
+    "size": 256,
+    "opaque": 17355,
+    "edge": 0
+  },
+  {
+    "id": "hearthmeadow_normal_03_pantry_imp",
+    "svg_sha256": "7ec04e1b353ad1b64cbc92cd2c860c450f95a2722be9cc8af553eed1c776e4cc",
+    "png_sha256": "e8ff679c6d0adf112d02cfa28e9ac8702785a7ba172b93d6451d48420d2ada80",
+    "size": 40,
+    "opaque": 502,
+    "edge": 0
+  },
+  {
+    "id": "hearthmeadow_normal_03_pantry_imp",
+    "svg_sha256": "7ec04e1b353ad1b64cbc92cd2c860c450f95a2722be9cc8af553eed1c776e4cc",
+    "png_sha256": "ebdd860df84d50199e4157bb922afd46cc4c5b2e08699791e3ded0c58f5e7a55",
+    "size": 64,
+    "opaque": 1184,
+    "edge": 0
+  },
+  {
+    "id": "hearthmeadow_normal_03_pantry_imp",
+    "svg_sha256": "7ec04e1b353ad1b64cbc92cd2c860c450f95a2722be9cc8af553eed1c776e4cc",
+    "png_sha256": "77b537be80b58a4945c270b8bceb7c3ccda4d8a8d8fe1e17bda72fe9139286c5",
+    "size": 128,
+    "opaque": 4442,
+    "edge": 0
+  },
+  {
+    "id": "hearthmeadow_normal_03_pantry_imp",
+    "svg_sha256": "7ec04e1b353ad1b64cbc92cd2c860c450f95a2722be9cc8af553eed1c776e4cc",
+    "png_sha256": "f9f42bb270fa569d6e08e61d6b9472e0efceda206b5ff07669b4aefd94104378",
+    "size": 256,
+    "opaque": 17491,
+    "edge": 0
+  },
+  {
+    "id": "hearthmeadow_normal_04_thornback_boar",
+    "svg_sha256": "01fb418b14d22c7909c9ef3dd91f612c91e0556a277e8c178c899a9fcb01d084",
+    "png_sha256": "3d0a4eadfde6f754e213b678feac4640d27cbdac72e1bd899f00479b4501de79",
+    "size": 40,
+    "opaque": 520,
+    "edge": 0
+  },
+  {
+    "id": "hearthmeadow_normal_04_thornback_boar",
+    "svg_sha256": "01fb418b14d22c7909c9ef3dd91f612c91e0556a277e8c178c899a9fcb01d084",
+    "png_sha256": "c232131fff037748144398a231af8a9d7102b294ada59b87723f97fa84dbd1e9",
+    "size": 64,
+    "opaque": 1270,
+    "edge": 0
+  },
+  {
+    "id": "hearthmeadow_normal_04_thornback_boar",
+    "svg_sha256": "01fb418b14d22c7909c9ef3dd91f612c91e0556a277e8c178c899a9fcb01d084",
+    "png_sha256": "27ee5f99f5108d67f8adb74ff3133062cf474d262729f5740c558c489fdfda44",
+    "size": 128,
+    "opaque": 4839,
+    "edge": 0
+  },
+  {
+    "id": "hearthmeadow_normal_04_thornback_boar",
+    "svg_sha256": "01fb418b14d22c7909c9ef3dd91f612c91e0556a277e8c178c899a9fcb01d084",
+    "png_sha256": "1b28483ba1bf9dda4c17d1970f21b48000cdd381cb43c1747c01f84062655947",
+    "size": 256,
+    "opaque": 18983,
+    "edge": 0
+  },
+  {
+    "id": "hearthmeadow_boss_01_mossback_the_pantry_thief",
+    "svg_sha256": "1930c3fa465001a97f870a748d8d0404a6152c8f3300b001e04863f944d9e921",
+    "png_sha256": "269a52a770ad6274477a153d49d1e8883982aff8c606b7548fa5bd210e442c2d",
+    "size": 40,
+    "opaque": 729,
+    "edge": 0
+  },
+  {
+    "id": "hearthmeadow_boss_01_mossback_the_pantry_thief",
+    "svg_sha256": "1930c3fa465001a97f870a748d8d0404a6152c8f3300b001e04863f944d9e921",
+    "png_sha256": "b064d96ec807325c04586e5479e5cff0942d4bbdf74ea69d966d72418615c486",
+    "size": 64,
+    "opaque": 1783,
+    "edge": 0
+  },
+  {
+    "id": "hearthmeadow_boss_01_mossback_the_pantry_thief",
+    "svg_sha256": "1930c3fa465001a97f870a748d8d0404a6152c8f3300b001e04863f944d9e921",
+    "png_sha256": "826ad28a36cb3ecddd93b107cfa1edb039c213f7a2fa4d48daa9502a3f527723",
+    "size": 128,
+    "opaque": 6798,
+    "edge": 0
+  },
+  {
+    "id": "hearthmeadow_boss_01_mossback_the_pantry_thief",
+    "svg_sha256": "1930c3fa465001a97f870a748d8d0404a6152c8f3300b001e04863f944d9e921",
+    "png_sha256": "d611bc926cf1945d0777f5c0c11c1ed88de88ff8dc37e8c69b416bb7d5d8a3b7",
+    "size": 256,
+    "opaque": 26959,
+    "edge": 0
+  },
+  {
+    "id": "hearthmeadow_boss_02_bramblehorn",
+    "svg_sha256": "ae4c8f348c15fd2d90b60b3c92975af49e0482b50cf6410b9e735751c96ffae1",
+    "png_sha256": "96acbaf735d25b8e52cf5f927c5eba7656a62928597e10fdfb3d8758362f04fe",
+    "size": 40,
+    "opaque": 653,
+    "edge": 0
+  },
+  {
+    "id": "hearthmeadow_boss_02_bramblehorn",
+    "svg_sha256": "ae4c8f348c15fd2d90b60b3c92975af49e0482b50cf6410b9e735751c96ffae1",
+    "png_sha256": "873251d70e4bf6cc497c23355502bf902c5cccc3737a1fb3636725b88f35e4cb",
+    "size": 64,
+    "opaque": 1509,
+    "edge": 0
+  },
+  {
+    "id": "hearthmeadow_boss_02_bramblehorn",
+    "svg_sha256": "ae4c8f348c15fd2d90b60b3c92975af49e0482b50cf6410b9e735751c96ffae1",
+    "png_sha256": "67df153e81f89617fc36b925572199a40406133d8b094765378a8da2d49b5169",
+    "size": 128,
+    "opaque": 5749,
+    "edge": 0
+  },
+  {
+    "id": "hearthmeadow_boss_02_bramblehorn",
+    "svg_sha256": "ae4c8f348c15fd2d90b60b3c92975af49e0482b50cf6410b9e735751c96ffae1",
+    "png_sha256": "ff5c1d4c38f2e6b205ad5bb4b972f3450ac09ab2507414922bc238d0f5cdfb66",
+    "size": 256,
+    "opaque": 22544,
+    "edge": 0
+  }
+]

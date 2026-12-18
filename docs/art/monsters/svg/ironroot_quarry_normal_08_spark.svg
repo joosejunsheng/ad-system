@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Spark</title>
+<desc>Original creature study. Flat muted material facets on a transparent canvas.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M112 174 L94 194 L111 207 L135 197 L159 205 L175 188 L151 171Z" fill="#9c9178"/>
+<path d="M99 152 L70 161 L56 141 L36 147 L50 119 L75 123 L91 112Z M163 122 L184 106 L210 113 L222 140 L201 133 L192 154 L164 155Z" fill="#b6a47b"/>
+<path d="M94 170 L79 138 L100 111 L93 86 L114 94 L130 51 L143 89 L163 78 L155 113 L176 135 L162 171 L136 188Z" fill="#c8aa70"/>
+<polygon points="128,80 121,118 105,143 115,167 137,174 153,151 140,130 144,107" fill="#e1c18a" stroke="none"/>
+<path d="M103 134 L117 141 L105 146Z M151 134 L136 141 L149 146Z" fill="#6e6150"/>
+<path d="M115 164 L129 157 L142 166 L130 173Z" fill="#947b59"/>
+<polygon points="61,89 70,69 81,86 74,105" fill="#a5a18a"/>
+<polygon points="179,71 190,54 201,76 192,92" fill="#a5a18a"/>
+<path d="M71 135 L61 143 M192 123 L202 126" fill="none"/>
+</g></svg>

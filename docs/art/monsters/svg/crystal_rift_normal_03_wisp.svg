@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Wisp</title>
+<desc>Hook-shaped mineral elemental with detached angular fragments.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M133 62 Q74 85 84 136 Q87 171 117 174 L112 199 142 218 175 204 152 187 Q187 157 165 112 L149 93 Z" fill="#666a88"/>
+<polygon points="103,109 117,78 144,91 159,124 149,158 129,177 106,149" fill="#83a7a3"/>
+<polygon points="114,91 129,69 145,90 136,126 117,137 104,118" fill="#c0d0bd" stroke="none"/>
+<polygon points="67,70 85,94.7 79.24,130.8 67,146 54.76,130.8 49,94.7" fill="#788fa7"/>
+<polygon points="67,70 67,146 54.76,130.8 49,94.7" fill="#c0d0bd" stroke="none"/>
+<polyline points="67,70 67,146" fill="none"/>
+<polygon points="186,108 204,131.4 198.24,165.6 186,180 173.76,165.6 168,131.4" fill="#9789aa"/>
+<polygon points="186,108 186,180 173.76,165.6 168,131.4" fill="#c0d0bd" stroke="none"/>
+<polyline points="186,108 186,180" fill="none"/>
+<polygon points="160,26 175,41.6 170.2,64.4 160,74 149.8,64.4 145,41.6" fill="#83a7a3"/>
+<polygon points="160,26 160,74 149.8,64.4 145,41.6" fill="#c0d0bd" stroke="none"/>
+<polyline points="160,26 160,74" fill="none"/>
+<polygon points="81,160 93,175.6 89.16,198.4 81,208 72.84,198.4 69,175.6" fill="#788fa7"/>
+<polygon points="81,160 81,208 72.84,198.4 69,175.6" fill="#c0d0bd" stroke="none"/>
+<polyline points="81,160 81,208" fill="none"/>
+<polygon points="109,114 121,117 118,124" fill="#d1b77d" stroke="none"/>
+<polygon points="151,114 139,117 142,124" fill="#d1b77d" stroke="none"/>
+<polygon points="122,151 142,143 146,166 130,183" fill="#9789aa" stroke="none"/>
+</g>
+</svg>

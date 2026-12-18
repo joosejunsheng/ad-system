@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Slime</title>
+<desc>Lobed forest ooze with embedded leathery leaf plates.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M42 180 Q33 155 63 139 Q59 107 81 91 Q77 65 105 61 Q140 43 162 70 Q190 77 184 111 Q210 122 207 151 Q232 169 216 195 Q199 213 174 205 Q153 222 125 209 Q88 222 69 206 Q36 211 34 190 Z" fill="#80915f"/>
+<path d="M70 151 Q80 119 107 110 Q133 82 155 94 Q182 114 173 141 Q201 158 191 181 L157 195 119 189 91 201 62 187 Z" fill="#596b50" stroke="none"/>
+<polygon points="81,95 73,69 88,47 108,68 107,92" fill="#b5be81"/>
+<polygon points="126,73 143,34 163,47 163,72 146,91" fill="#b5be81"/>
+<polygon points="170,117 189,87 207,105 201,127 183,139" fill="#b5be81"/>
+<ellipse cx="105" cy="142" rx="6" ry="8" fill="#603d3c" stroke="none"/>
+<ellipse cx="152" cy="139" rx="6" ry="8" fill="#603d3c" stroke="none"/>
+<path d="M115 161 Q132 172 146 158" fill="none"/>
+<polygon points="86,184 100,170 114,188" fill="#b49a72" stroke="none"/>
+</g>
+</svg>

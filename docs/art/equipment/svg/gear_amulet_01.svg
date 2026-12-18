@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc"><title id="title">Quartz Amulet</title><desc id="desc">Original storybook medieval equipment illustration; transparent background. Catalogue ID gear_amulet_01.</desc><g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M112 150 Q61 115 63 66 Q66 32 99 30 Q133 23 162 35 Q191 50 190 76 Q186 120 143 153" fill="none" stroke="#603d3c" stroke-width="11"/>
+<path d="M112 150 Q61 115 63 66 Q66 32 99 30 Q133 23 162 35 Q191 50 190 76 Q186 120 143 153" fill="none" stroke="#bf8872" stroke-width="5"/>
+<ellipse cx="128" cy="150" rx="14" ry="18" fill="#dca578"/>
+<path d="M128 158 L161 180 L155 211 L128 232 L101 211 L95 180Z" fill="#c1845e"/>
+<path d="M128 168 L151 184 L147 207 L128 222 L109 207 L105 184Z" fill="#d3cdd8"/>
+<path d="M128 169 L128 193 L106 184Z" fill="#fff3d6" stroke="none"/>
+<path d="M128 193 L150 184 L147 207 L128 222Z" fill="#a89eaf" stroke="none"/>
+<path d="M128 193 L109 207 L128 222Z" fill="#c3b5cc" stroke="none"/>
+<path d="M111 186 L115 201" fill="none" stroke="#fff8e2" stroke-width="3.5"/>
+</g></svg>

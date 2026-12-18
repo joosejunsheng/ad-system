@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-labelledby="title desc"><title id="title">Pantry Keyblade</title><desc id="desc">Original storybook medieval equipment illustration; transparent background. Catalogue ID hidden_01.</desc><g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<g transform="rotate(36 128 128)">
+<path d="M116 29 L140 29 L140 50 L171 50 L171 69 L158 69 L158 84 L172 84 L172 104 L140 104 L140 172 L116 172Z" fill="#c1845e"/>
+<path d="M121 35 L128 35 L128 166 L121 166Z" fill="#f1c596" stroke="none"/>
+<path d="M141 55 L165 55 M141 89 L166 89" fill="none" stroke="#edbc8c" stroke-width="4"/>
+<path d="M105 145 L151 145 L154 160 L102 160Z" fill="#8c5350"/>
+<path d="M115 165 L141 165 L141 188 L115 188Z" fill="#b46e53"/>
+<path d="M128 178 C150 178 162 187 161 206 C160 226 143 238 128 238 C110 238 96 226 95 206 C94 187 107 178 128 178Z M128 193 C117 193 110 198 111 207 C112 217 120 223 128 223 C137 223 145 216 146 207 C147 198 139 193 128 193Z" fill="#dca578" fill-rule="evenodd"/>
+<path d="M103 204 Q101 222 121 230" fill="none" stroke="#ffe0aa" stroke-width="4"/>
+</g></g></svg>

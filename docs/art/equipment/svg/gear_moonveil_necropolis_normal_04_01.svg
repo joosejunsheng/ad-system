@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 13 Helm Placeholder MN Normal 4-1</title>
+<desc>First Forge helm; lavender-grey funerary arches, ivory bone inlay and moon clasps. Practical fitted construction. Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M 58 161 L 67 104 Q 81 55 128 44 Q 175 55 189 104 L 198 161 L 178 187 L 160 180 L 153 207 L 128 196 L 103 207 L 96 180 L 78 187 Z" fill="#9993ad" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 91 148 L 91 106 Q 128 58 165 106 L 165 148 L 145 137 L 128 147 L 111 137 Z" fill="#ebe0c7" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 104 155 L 122 159 L 119 174 L 101 168 Z" fill="#6e667e" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 152 155 L 134 159 L 137 174 L 155 168 Z" fill="#6e667e" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 128 147 L 128 185" fill="none" stroke="#603d3c" stroke-width="3"/>
+</g>
+</svg>

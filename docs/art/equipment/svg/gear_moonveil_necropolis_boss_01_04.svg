@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<title>Tier 14 Earring Placeholder MN Boss 1-4</title>
+<desc>First Forge earring; lavender-grey funerary arches, ivory bone inlay and moon clasps. Ceremonial sculpted construction with a distinct silhouette. Provisional illustration; canonical collectible identity is not finalized.</desc>
+<g stroke="#603d3c" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="78" cy="60" rx="20" ry="27" fill="none" stroke="#603d3c" stroke-width="9"/>
+<ellipse cx="78" cy="60" rx="20" ry="27" fill="none" stroke="#ebe0c7" stroke-width="4.5"/>
+<ellipse cx="78" cy="91" rx="7" ry="10" fill="#9993ad" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 52 166 L 52 124 Q 78 91 104 124 L 104 166 L 78 209 Z" fill="#9993ad" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 64 154 L 64 128 Q 78 109 92 128 L 92 154 L 78 177 Z" fill="#ebe0c7" stroke="#603d3c" stroke-width="4.5"/>
+<g transform="translate(78 145) scale(0.6)">
+<path d="M 0 -18 C -23 -18 -24 17 -2 20 C 7 20 14 15 17 7 C -1 15 -13 -5 0 -18 Z" fill="#ebe0c7" stroke="#603d3c" stroke-width="4.5"/>
+</g>
+<ellipse cx="78" cy="200" rx="6" ry="10" fill="#ebe0c7" stroke="#603d3c" stroke-width="4.5"/>
+<ellipse cx="178" cy="60" rx="20" ry="27" fill="none" stroke="#603d3c" stroke-width="9"/>
+<ellipse cx="178" cy="60" rx="20" ry="27" fill="none" stroke="#ebe0c7" stroke-width="4.5"/>
+<ellipse cx="178" cy="91" rx="7" ry="10" fill="#9993ad" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 152 166 L 152 124 Q 178 91 204 124 L 204 166 L 178 209 Z" fill="#9993ad" stroke="#603d3c" stroke-width="4.5"/>
+<path d="M 164 154 L 164 128 Q 178 109 192 128 L 192 154 L 178 177 Z" fill="#ebe0c7" stroke="#603d3c" stroke-width="4.5"/>
+<g transform="translate(178 145) scale(0.6)">
+<path d="M 0 -18 C -23 -18 -24 17 -2 20 C 7 20 14 15 17 7 C -1 15 -13 -5 0 -18 Z" fill="#ebe0c7" stroke="#603d3c" stroke-width="4.5"/>
+</g>
+<ellipse cx="178" cy="200" rx="6" ry="10" fill="#ebe0c7" stroke="#603d3c" stroke-width="4.5"/>
+</g>
+</svg>

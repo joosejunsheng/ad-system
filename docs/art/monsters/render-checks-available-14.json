@@ -1,0 +1,322 @@
+[
+  {
+    "id": "astral_wastes_normal_11_scarab",
+    "svg_sha256": "ac6b865453caaed5c269eed0476ee3eeebf2ced7d3f49645947a01fcec711cf6",
+    "png_sha256": "d429f1fbe8d44a9d45850f3c9347a42e103de1904f70784b8ce3f20578b8aeb8",
+    "size": 40,
+    "opaque": 550,
+    "edge": 0
+  },
+  {
+    "id": "astral_wastes_normal_11_scarab",
+    "svg_sha256": "ac6b865453caaed5c269eed0476ee3eeebf2ced7d3f49645947a01fcec711cf6",
+    "png_sha256": "88dae3171bce2e527d7ded60e2323494c4e56adf032354bc38c0306383bab232",
+    "size": 64,
+    "opaque": 1310,
+    "edge": 0
+  },
+  {
+    "id": "astral_wastes_normal_11_scarab",
+    "svg_sha256": "ac6b865453caaed5c269eed0476ee3eeebf2ced7d3f49645947a01fcec711cf6",
+    "png_sha256": "9880fa56d47948c8f7d309c55e0449cbbb2c05deecbf66481d607b80cfbb0604",
+    "size": 128,
+    "opaque": 4859,
+    "edge": 0
+  },
+  {
+    "id": "astral_wastes_normal_11_scarab",
+    "svg_sha256": "ac6b865453caaed5c269eed0476ee3eeebf2ced7d3f49645947a01fcec711cf6",
+    "png_sha256": "0c70aaa293a715889a3bb34d58ce2f152bf068e6e68905712dbf371e55b69241",
+    "size": 256,
+    "opaque": 18794,
+    "edge": 0
+  },
+  {
+    "id": "astral_wastes_normal_12_ooze",
+    "svg_sha256": "f546f536ff7a2710b3b42bc5113935c29d3e485d7d4377f8731dba2b515d8b0c",
+    "png_sha256": "3f7e8ba714ed6b6b1eff946cd473708d7f9d0cd9a66f984f9be236f5bd62866d",
+    "size": 40,
+    "opaque": 555,
+    "edge": 0
+  },
+  {
+    "id": "astral_wastes_normal_12_ooze",
+    "svg_sha256": "f546f536ff7a2710b3b42bc5113935c29d3e485d7d4377f8731dba2b515d8b0c",
+    "png_sha256": "ef624d16f7e0fb3058ec3f1a4892df09e72ef13650198742e3af50aa67a03197",
+    "size": 64,
+    "opaque": 1387,
+    "edge": 0
+  },
+  {
+    "id": "astral_wastes_normal_12_ooze",
+    "svg_sha256": "f546f536ff7a2710b3b42bc5113935c29d3e485d7d4377f8731dba2b515d8b0c",
+    "png_sha256": "a20462d78ee13ff78e357b5a4400ae2b6c289598937ae0999e49ddfe124dd414",
+    "size": 128,
+    "opaque": 5428,
+    "edge": 0
+  },
+  {
+    "id": "astral_wastes_normal_12_ooze",
+    "svg_sha256": "f546f536ff7a2710b3b42bc5113935c29d3e485d7d4377f8731dba2b515d8b0c",
+    "png_sha256": "360e631cc4978e3a4c03acf40d802e307fd2a5542e32bcc6e2b81f86b7d75f94",
+    "size": 256,
+    "opaque": 21504,
+    "edge": 0
+  },
+  {
+    "id": "astral_wastes_elite_01_eclipse_arbiter",
+    "svg_sha256": "d7e1050e8d721ccc145c32699570d5345797fe9d9b63f70feee414c4ef0b272c",
+    "png_sha256": "99d26c356225a46b0d4751d97944c7a8e136760529818ffa1e854d3f9654cd72",
+    "size": 40,
+    "opaque": 745,
+    "edge": 0
+  },
+  {
+    "id": "astral_wastes_elite_01_eclipse_arbiter",
+    "svg_sha256": "d7e1050e8d721ccc145c32699570d5345797fe9d9b63f70feee414c4ef0b272c",
+    "png_sha256": "5cb5a1077e0341388895e2a65b0f46c12c0599356167c3d5b26fe7567c56327b",
+    "size": 64,
+    "opaque": 1810,
+    "edge": 0
+  },
+  {
+    "id": "astral_wastes_elite_01_eclipse_arbiter",
+    "svg_sha256": "d7e1050e8d721ccc145c32699570d5345797fe9d9b63f70feee414c4ef0b272c",
+    "png_sha256": "fcb554ded8f048274ebac766a3dad3911ce5a8c2eed160999655e95cba902639",
+    "size": 128,
+    "opaque": 6796,
+    "edge": 0
+  },
+  {
+    "id": "astral_wastes_elite_01_eclipse_arbiter",
+    "svg_sha256": "d7e1050e8d721ccc145c32699570d5345797fe9d9b63f70feee414c4ef0b272c",
+    "png_sha256": "7d42ccabf1e494868da2a0c000044c586a9a399b1d6faa509447108e358d93b8",
+    "size": 256,
+    "opaque": 26792,
+    "edge": 0
+  },
+  {
+    "id": "astral_wastes_elite_02_astral_seer",
+    "svg_sha256": "25b72f866e4c738361eab3242be68af5183b23dbe8e6d04030b88b04a28bf805",
+    "png_sha256": "e718de7c5ddae0154e5da653a95f3a7a9f72fc8f6ee6d2d8588b18dbf87bb304",
+    "size": 40,
+    "opaque": 736,
+    "edge": 0
+  },
+  {
+    "id": "astral_wastes_elite_02_astral_seer",
+    "svg_sha256": "25b72f866e4c738361eab3242be68af5183b23dbe8e6d04030b88b04a28bf805",
+    "png_sha256": "ce451c10569e55dbdbec947155a05357739d63f2bf6f00644ecd0b65d44cbdd9",
+    "size": 64,
+    "opaque": 1762,
+    "edge": 0
+  },
+  {
+    "id": "astral_wastes_elite_02_astral_seer",
+    "svg_sha256": "25b72f866e4c738361eab3242be68af5183b23dbe8e6d04030b88b04a28bf805",
+    "png_sha256": "4c2fd2e5db559d21a548d5a46c43d1cb26dabb66a1cc56ae399d103ee4e224f7",
+    "size": 128,
+    "opaque": 6652,
+    "edge": 0
+  },
+  {
+    "id": "astral_wastes_elite_02_astral_seer",
+    "svg_sha256": "25b72f866e4c738361eab3242be68af5183b23dbe8e6d04030b88b04a28bf805",
+    "png_sha256": "f009f63d02884af729aa5ecfbfab946b7bc2d2a09ba87a8c72656670006355c9",
+    "size": 256,
+    "opaque": 26082,
+    "edge": 0
+  },
+  {
+    "id": "astral_wastes_elite_03_phaseclaw_alpha",
+    "svg_sha256": "abc68bb380302adea20272870b3989c18c5c01a58ff0705728fe28b3f6eb4cf8",
+    "png_sha256": "494f2f49ebe8bd02e2ebbc6cee7f2ab3b522bebd639031b4db34dd4c522097ce",
+    "size": 40,
+    "opaque": 773,
+    "edge": 0
+  },
+  {
+    "id": "astral_wastes_elite_03_phaseclaw_alpha",
+    "svg_sha256": "abc68bb380302adea20272870b3989c18c5c01a58ff0705728fe28b3f6eb4cf8",
+    "png_sha256": "02e8220632e609a1af3c243d08e9e25845d82fafa778b9de88f87add42f6cd99",
+    "size": 64,
+    "opaque": 1886,
+    "edge": 0
+  },
+  {
+    "id": "astral_wastes_elite_03_phaseclaw_alpha",
+    "svg_sha256": "abc68bb380302adea20272870b3989c18c5c01a58ff0705728fe28b3f6eb4cf8",
+    "png_sha256": "5e9cc3fe5dc04ca965c62f9f6742899aa6b0d9b6eede93dbc5d029c3567c7576",
+    "size": 128,
+    "opaque": 7071,
+    "edge": 0
+  },
+  {
+    "id": "astral_wastes_elite_03_phaseclaw_alpha",
+    "svg_sha256": "abc68bb380302adea20272870b3989c18c5c01a58ff0705728fe28b3f6eb4cf8",
+    "png_sha256": "33a8e2082e79fa45fe42ad6d24a9bb64d7f3d70b49fb02174f213e377feac0c7",
+    "size": 256,
+    "opaque": 27897,
+    "edge": 0
+  },
+  {
+    "id": "astral_wastes_elite_04_starforged_executioner",
+    "svg_sha256": "1035613e744027089540ac7802c900b013c6dadbd8dbf7040ccbcaefbbcadbb1",
+    "png_sha256": "efa42b224cde01c96755b9f9af383bccaa2acc09e0436f5d8e544fac556a95c8",
+    "size": 40,
+    "opaque": 741,
+    "edge": 0
+  },
+  {
+    "id": "astral_wastes_elite_04_starforged_executioner",
+    "svg_sha256": "1035613e744027089540ac7802c900b013c6dadbd8dbf7040ccbcaefbbcadbb1",
+    "png_sha256": "cb39e03091512c7aacb90db1ee5921dc75ed390dbbb70d03a49be10c874e3c7e",
+    "size": 64,
+    "opaque": 1810,
+    "edge": 0
+  },
+  {
+    "id": "astral_wastes_elite_04_starforged_executioner",
+    "svg_sha256": "1035613e744027089540ac7802c900b013c6dadbd8dbf7040ccbcaefbbcadbb1",
+    "png_sha256": "9216a15952d585f39b0206a19622fcb57dfb86c40fd80d7dc4185a354acbf28e",
+    "size": 128,
+    "opaque": 6812,
+    "edge": 0
+  },
+  {
+    "id": "astral_wastes_elite_04_starforged_executioner",
+    "svg_sha256": "1035613e744027089540ac7802c900b013c6dadbd8dbf7040ccbcaefbbcadbb1",
+    "png_sha256": "e2874d8ad00856a84626a00aaa1a9d8390c285ca9980f65bcbfdc3a20bd99c14",
+    "size": 256,
+    "opaque": 26839,
+    "edge": 0
+  },
+  {
+    "id": "astral_wastes_boss_01_the_astral_devourer",
+    "svg_sha256": "4b5b2e48343505c87a1d166571934140859e3f3daff2f937dec970b23fc5923d",
+    "png_sha256": "c2a0394bbc1390caa6862fd71dc909501024d5be2a595aff9df5ff2083436a85",
+    "size": 40,
+    "opaque": 885,
+    "edge": 0
+  },
+  {
+    "id": "astral_wastes_boss_01_the_astral_devourer",
+    "svg_sha256": "4b5b2e48343505c87a1d166571934140859e3f3daff2f937dec970b23fc5923d",
+    "png_sha256": "6affb980e569c92affad945dac248c0f6927a4f7d3b3a7c400ce1bd9ce6d5c30",
+    "size": 64,
+    "opaque": 2148,
+    "edge": 0
+  },
+  {
+    "id": "astral_wastes_boss_01_the_astral_devourer",
+    "svg_sha256": "4b5b2e48343505c87a1d166571934140859e3f3daff2f937dec970b23fc5923d",
+    "png_sha256": "ada23484e6ebc169f4b93a2577a3229b4f658541ccdb1bf8b661e42b4de57d6b",
+    "size": 128,
+    "opaque": 8254,
+    "edge": 0
+  },
+  {
+    "id": "astral_wastes_boss_01_the_astral_devourer",
+    "svg_sha256": "4b5b2e48343505c87a1d166571934140859e3f3daff2f937dec970b23fc5923d",
+    "png_sha256": "68a377d743e71e6ffed4f584e78fe2b985885ac1acc9b1150b114b7f6a4104b6",
+    "size": 256,
+    "opaque": 32441,
+    "edge": 0
+  },
+  {
+    "id": "astral_wastes_boss_02_the_last_star",
+    "svg_sha256": "2d2fe71ec8b4eec04ebbb231faf3adbb6f0fec0ec650b71412f79907deda0a09",
+    "png_sha256": "2a11fe8278d2ede9f46e31d5f7a1bf91c7e2471e8e00e23c132ef1ff35db3935",
+    "size": 40,
+    "opaque": 883,
+    "edge": 0
+  },
+  {
+    "id": "astral_wastes_boss_02_the_last_star",
+    "svg_sha256": "2d2fe71ec8b4eec04ebbb231faf3adbb6f0fec0ec650b71412f79907deda0a09",
+    "png_sha256": "75529c076ad2a1735090640510a663404c2de1a7f49ced4d1e1640156f04aeff",
+    "size": 64,
+    "opaque": 2116,
+    "edge": 0
+  },
+  {
+    "id": "astral_wastes_boss_02_the_last_star",
+    "svg_sha256": "2d2fe71ec8b4eec04ebbb231faf3adbb6f0fec0ec650b71412f79907deda0a09",
+    "png_sha256": "2dcada486c4c6d99402f6beab311ca8c02decb046e4abbd298cced0880dd4fa0",
+    "size": 128,
+    "opaque": 7890,
+    "edge": 0
+  },
+  {
+    "id": "astral_wastes_boss_02_the_last_star",
+    "svg_sha256": "2d2fe71ec8b4eec04ebbb231faf3adbb6f0fec0ec650b71412f79907deda0a09",
+    "png_sha256": "b60df13af5c003d276617474eefb822aec95f770409a79d7a35acd50541d6936",
+    "size": 256,
+    "opaque": 30863,
+    "edge": 0
+  },
+  {
+    "id": "world_ashen_tyrant",
+    "svg_sha256": "37c730131aede3f01aa730d9e8b42974d98843f6b41b90066277bd04eb19db8c",
+    "png_sha256": "bc429df5a4add462568a4da6fd09c65509694fe904ee5307d900a2af706ae84b",
+    "size": 40,
+    "opaque": 952,
+    "edge": 0
+  },
+  {
+    "id": "world_ashen_tyrant",
+    "svg_sha256": "37c730131aede3f01aa730d9e8b42974d98843f6b41b90066277bd04eb19db8c",
+    "png_sha256": "eb9a1e135d0f8d61f267d048628ecbdaf8b53271f26832b9182a5ec64cf4382a",
+    "size": 64,
+    "opaque": 2356,
+    "edge": 0
+  },
+  {
+    "id": "world_ashen_tyrant",
+    "svg_sha256": "37c730131aede3f01aa730d9e8b42974d98843f6b41b90066277bd04eb19db8c",
+    "png_sha256": "3872c071a29fea0152bea79065619a4d66774fa280da34a01d08901c76a17519",
+    "size": 128,
+    "opaque": 9060,
+    "edge": 0
+  },
+  {
+    "id": "world_ashen_tyrant",
+    "svg_sha256": "37c730131aede3f01aa730d9e8b42974d98843f6b41b90066277bd04eb19db8c",
+    "png_sha256": "5a1be7bfe62a4210d2f13126241afe9bed8a9b287a27e3940419c94f2fe4ca48",
+    "size": 256,
+    "opaque": 35697,
+    "edge": 0
+  },
+  {
+    "id": "world_grave_sovereign",
+    "svg_sha256": "0cc4775314379fc1dbf5413d666ebe05e26513ee577b14ab6a3667db24369e71",
+    "png_sha256": "ba75342bceb90f03874cb1e60704333c1ad6d020b2fe1734f92e95be8c64135b",
+    "size": 40,
+    "opaque": 856,
+    "edge": 0
+  },
+  {
+    "id": "world_grave_sovereign",
+    "svg_sha256": "0cc4775314379fc1dbf5413d666ebe05e26513ee577b14ab6a3667db24369e71",
+    "png_sha256": "e2e4e4635b51e99870df44d7d3db40626005982426f8082adae0beb41df165b5",
+    "size": 64,
+    "opaque": 2089,
+    "edge": 0
+  },
+  {
+    "id": "world_grave_sovereign",
+    "svg_sha256": "0cc4775314379fc1dbf5413d666ebe05e26513ee577b14ab6a3667db24369e71",
+    "png_sha256": "d39ac0375136f73996a9bac47c57fc8a6609d7c00f3bde599768531ed27d3440",
+    "size": 128,
+    "opaque": 8115,
+    "edge": 0
+  },
+  {
+    "id": "world_grave_sovereign",
+    "svg_sha256": "0cc4775314379fc1dbf5413d666ebe05e26513ee577b14ab6a3667db24369e71",
+    "png_sha256": "45ab41d94fa75adebb2a61d4e76d0c93ee789d1c1420a1b6dcfaaa51a883d86b",
+    "size": 256,
+    "opaque": 31790,
+    "edge": 0
+  }
+]
