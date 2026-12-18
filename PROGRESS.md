@@ -14,7 +14,7 @@ Last updated: 2026-12-18.
 - **Latest art:** all 220 creature identities illustrated (144 normals/48 elites/24 bosses/4 World Bosses), 880 PNGs, zero remaining; full raster and 37-sheet visual review complete. Creature art is now wired into active combat/Sanctuary duels/boss cards and results; 115 tests/build and all asset checks pass, independent integration review passed with no security or logic blockers. Existing 528 equipment + 208 item identities remain wired locally; cleanup live rollout remains pending. Sources/gallery/tracker: `docs/art/monsters/`. No gameplay changes, activation, commits or deployment.
 - **Completed bounded pass:** the minimal medieval gameplay shell and three-pane Inventory are implemented and browser-checked. Cooking/Crafting corrections and the separate UI remake both passed independent review with no blocking findings. The parent also verified the scoped footer-style correction in-browser. All current correction/remake changes remain uncommitted.
 - **Release boundary:** exact task-owned staging/release verification remains before any commit. Targeted live Workshop/training/equipment persistence checks passed; a complete accelerated replay on the refreshed account was not performed. Natural-play progression, food sustainability and further tuning are deferred by the user—not current blockers. This is not a complete P3 or production-release claim. Accepted boss/Farm contracts and pre-existing unrelated work are preserved.
-- **Latest verification:** 2026-12-17: independent closed-loop review reran 378 backend tests/subtests against disposable PostgreSQL with zero failures/skips. Parent reran the final frontend after the footer correction: 58 tests passed, zero failed/skipped; production build and diff check passed. The parallel test harness emits an existing HMR-port warning; it did not fail tests. Desktop navigation across six operational pages and Inventory at 390px had no horizontal overflow. Accepted boss/Farm evidence remains in its work-log entries.
+- **Latest verification:** 2026-12-18: ad-backend builds and passes 404 tests (zero failures/skips, disposable PostgreSQL) with `GOWORK=off` against ad-framework `v0.5.9`; frontend 131 tests, build, and fixture browser actions 6/6 at 1440×900, 1280×720 and 390×844 (the long-standing mobile Workshop failure is fixed).
 
 ## Task status
 
@@ -40,6 +40,12 @@ Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use 
 | P8 | Operate ongoing story releases and expansions | planned | Cadence must be validated before commitment |
 
 ## Work log
+
+### 2026-12-18 — Framework tag gap and mobile Workshop fit (locally verified; committed ad-backend `c5e3a91`, ad-frontend `719cf56`)
+
+- Framework: tagged ad-framework `e835b54` (boss party tables, previously untagged after `v0.5.8`) as `v0.5.9` and pushed the tag. ad-backend `go.mod`/`go.sum` now require `v0.5.9`; before this, `GOWORK=off go build` failed on `maindb.BossParty`/`BossPartyMember`. With `GOWORK=off`: `go vet`, build and 404 backend tests passed (zero failures/skips) against a disposable PostgreSQL cluster, stopped afterwards.
+- Workshop: at 390×844 a Field Gear craft added a full-width "crafted · details" row above the recipes and pushed the recipe pager 23px below the screen (the "last recipe pages … Result and controls fit" check). Smelting, Field Gear and Alchemy now place that result button beside Refresh in the toolbar (`dash-crafting-actions`), so a result adds no height. Files: `src/features/crafting/{Smelting,ConsumableCrafting,EquipmentCrafting}.tsx`, `src/features/dashboard/viewport.css`, `test/viewport.test.mjs` (new source test).
+- Verification: 131 frontend tests, `tsc -b`, production build and `git diff --check` passed. Fixture browser actions (`test/hud.html?large`, zero real fetches): 6/6 at 390×844, 1280×720 and 1440×900; after the fix the Field Gear pager ends at 782px of 844 and the result dialog still opens.
 
 ### 2026-12-18 — 20% Sigils everywhere; Hearthmeadow on the zone gear curve (decision 117; locally verified, committed with ad-backend `9f0f127`)
 
