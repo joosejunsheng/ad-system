@@ -1,5 +1,9 @@
 # Equipment artwork — First Forge
 
+## Current PNG replacements
+
+The first six zones' loot now uses generated PNGs ([record](../items/SIX_ZONE_LOOT_PNG.md)). Starter gear, the three emblems and the first three recipe tiers follow [STARTER_CRAFTED_PNG.md](STARTER_CRAFTED_PNG.md). For crafted equipment, the user's current direction is one shared silhouette per slot with material colors and small details distinguishing tiers; this supersedes the earlier distinct-geometry rules below. Active masters may be SVG or PNG, and runtime components try SVG then the same-basename PNG. Archived SVGs and older raster exports preserve the previous artwork.
+
 The user approved the storybook medieval direction of the original Copper Sword/Axe/Dagger samples. This is the tracked production art collection for the canonical equipment catalogue, not a separate set of gameplay items.
 
 ## Current batch and cumulative coverage

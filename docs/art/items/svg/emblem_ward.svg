@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
-<title>Ward Emblem</title>
-<desc>Wisdom emblem: a diamond ward clasp holding an open book beneath a watchful eye. No glow or spell effect.</desc>
-<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="128,28 170,67 201,128 170,189 128,226 86,189 55,128 86,67" fill="#b8996c" stroke-width="4.5"/><polygon points="128,43 158,77 185,128 158,179 128,210 98,179 71,128 98,77" fill="#829b9b" stroke-width="3"/><polygon points="128,43 158,77 185,128 158,179 128,210 128,128" fill="#647e85" stroke-width="0"/><path d="M90 96 Q128 63 166 96 Q128 123 90 96 Z" fill="#e1d7b8" stroke-width="3"/><circle cx="128" cy="95" r="10" fill="#8c806e" stroke-width="3"/><path d="M80 132 Q101 121 128 139 Q155 121 176 132 V177 Q152 168 128 186 Q104 168 80 177 Z" fill="#ead9ad" stroke-width="4.5"/><path d="M128 139 V186 M89 143 Q107 139 118 148 M89 155 Q105 150 118 160 M138 148 Q152 139 167 143 M138 160 Q154 150 167 155" fill="none" stroke-width="3"/><path d="M124 58 L128 52 L132 58" fill="none" stroke-width="2.5"/></g>
-</svg>

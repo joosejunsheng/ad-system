@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
-<title>Bulwark Emblem</title>
-<desc>Vitality emblem: forged shield with castellated shoulders, a strong central heart and broad structural ribs.</desc>
-<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="58,52 88,52 88,36 112,36 112,52 144,52 144,36 168,36 168,52 198,52 190,151 168,188 128,221 88,188 66,151" fill="#9a8f80" stroke-width="4.5"/><polygon points="74,69 182,69 175,146 156,177 128,201 100,177 81,146" fill="#bb9364" stroke-width="3"/><polygon points="128,70 182,69 175,146 156,177 128,201" fill="#a47a57" stroke-width="0"/><path d="M128 173 L94 142 Q77 121 94 107 Q110 94 128 113 Q146 94 162 107 Q179 121 162 142 Z" fill="#b97465" stroke-width="4.5"/><path d="M100 116 Q109 107 119 120" fill="none" stroke="#e3b399" stroke-width="4"/><path d="M88 155 L100 177 M168 155 L156 177" fill="none" stroke-width="3"/><circle cx="80" cy="86" r="4" fill="#ead3a0" stroke-width="0"/><circle cx="176" cy="86" r="4" fill="#ead3a0" stroke-width="0"/></g>
-</svg>

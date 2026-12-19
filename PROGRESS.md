@@ -1,5 +1,11 @@
 # Project progress
 
+### 2026-12-19 — Starter and copper/tin/iron crafted PNG artwork
+
+- Installed PNGs for all 42 recipe equipment identities in tiers 1–3 and the three starter emblems, including the default Copper Sword. Crafted tiers share slot designs with material colors and small details changed. All 90 replaced source/runtime SVGs are archived; no gameplay changes.
+- Built-in image generation supplied 44 icons. After two Pine Bow service rejections, the user authorized a local recolor of the base bow; its silhouette, dimensions and alpha are preserved exactly.
+- Verification passed: 45 PNG/archive checks, all item source/runtime and equipment runtime checks, 16 focused tests, and browser 45/45 PNG loads plus complete tier comparison review. The production build failed on unrelated in-progress AwaySummary filename/import errors; the legacy equipment-name validator limitation remains. Complete locally; no deployment. Details: [STARTER_CRAFTED_PNG.md](docs/art/equipment/STARTER_CRAFTED_PNG.md).
+
 ### 2026-12-19 — First-six-zone loot PNG artwork
 
 - Installed PNGs for all 203 distinct loot identities from Hearthmeadow through Stormpeak Range: 89 stack items and 114 equipment templates. Reused 18 log/fish PNGs. Recovered 163 completed images after interruption and generated only the remaining 22, for 185 new icons total. Archived all 370 replaced source/runtime SVGs.

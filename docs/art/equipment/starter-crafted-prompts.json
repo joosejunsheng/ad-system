@@ -1,0 +1,407 @@
+[
+  {
+    "id": "gear_sword_01",
+    "name": "Copper Sword",
+    "slot": "sword",
+    "tier": 1,
+    "kind": "equipment",
+    "prompt": "Use case: stylized-concept. Create one transparent fantasy RPG inventory icon matching Aetherdungeon's approved painted loot art: rounded dimensional shapes, rich hand-painted shading, warm dark outlines, glossy upper-left highlights and readable silhouette at 40–64px. Simple practical beginner-crafted gear, restrained ornament, not boss loot. Full object centered in a square canvas with at least 10% clear padding around every edge, three-quarter view. Actual clean transparent background, no checkerboard pixels, no shadow plane, no scene, no glow, no border, no letters, no text, no UI. Canonical identity: Copper Sword. One modest straight double-edged sword, broad pointed blade, simple curved crossguard, short leather-wrapped grip and round pommel. Materials: warm reddish polished copper fittings or armor, brown leather, warm honey willow wood where wood is required; jewelry and staff use pale milky quartz. Keep the construction reusable for direct tin and iron recolor variants.",
+    "reference_id": null
+  },
+  {
+    "id": "gear_axe_01",
+    "name": "Copper Axe",
+    "slot": "axe",
+    "tier": 1,
+    "kind": "equipment",
+    "prompt": "Use case: stylized-concept. Create one transparent fantasy RPG inventory icon matching Aetherdungeon's approved painted loot art: rounded dimensional shapes, rich hand-painted shading, warm dark outlines, glossy upper-left highlights and readable silhouette at 40–64px. Simple practical beginner-crafted gear, restrained ornament, not boss loot. Full object centered in a square canvas with at least 10% clear padding around every edge, three-quarter view. Actual clean transparent background, no checkerboard pixels, no shadow plane, no scene, no glow, no border, no letters, no text, no UI. Canonical identity: Copper Axe. One practical single-bladed hand axe, simple broad curved cutting head and short straight wooden handle with a leather grip. Materials: warm reddish polished copper fittings or armor, brown leather, warm honey willow wood where wood is required; jewelry and staff use pale milky quartz. Keep the construction reusable for direct tin and iron recolor variants.",
+    "reference_id": null
+  },
+  {
+    "id": "gear_dagger_01",
+    "name": "Copper Dagger",
+    "slot": "dagger",
+    "tier": 1,
+    "kind": "equipment",
+    "prompt": "Use case: stylized-concept. Create one transparent fantasy RPG inventory icon matching Aetherdungeon's approved painted loot art: rounded dimensional shapes, rich hand-painted shading, warm dark outlines, glossy upper-left highlights and readable silhouette at 40–64px. Simple practical beginner-crafted gear, restrained ornament, not boss loot. Full object centered in a square canvas with at least 10% clear padding around every edge, three-quarter view. Actual clean transparent background, no checkerboard pixels, no shadow plane, no scene, no glow, no border, no letters, no text, no UI. Canonical identity: Copper Dagger. One compact straight dagger, leaf-point blade, short crossguard and leather-wrapped handle. Materials: warm reddish polished copper fittings or armor, brown leather, warm honey willow wood where wood is required; jewelry and staff use pale milky quartz. Keep the construction reusable for direct tin and iron recolor variants.",
+    "reference_id": null
+  },
+  {
+    "id": "gear_bow_01",
+    "name": "Willow Bow",
+    "slot": "bow",
+    "tier": 1,
+    "kind": "equipment",
+    "prompt": "Use case: stylized-concept. Create one transparent fantasy RPG inventory icon matching Aetherdungeon's approved painted loot art: rounded dimensional shapes, rich hand-painted shading, warm dark outlines, glossy upper-left highlights and readable silhouette at 40–64px. Simple practical beginner-crafted gear, restrained ornament, not boss loot. Full object centered in a square canvas with at least 10% clear padding around every edge, three-quarter view. Actual clean transparent background, no checkerboard pixels, no shadow plane, no scene, no glow, no border, no letters, no text, no UI. Canonical identity: Willow Bow. One simple elegant curved wooden longbow, taut visible bowstring and small metal tips; no arrows. Materials: warm reddish polished copper fittings or armor, brown leather, warm honey willow wood where wood is required; jewelry and staff use pale milky quartz. Keep the construction reusable for direct tin and iron recolor variants.",
+    "reference_id": null
+  },
+  {
+    "id": "gear_staff_01",
+    "name": "Willow Staff",
+    "slot": "staff",
+    "tier": 1,
+    "kind": "equipment",
+    "prompt": "Use case: stylized-concept. Create one transparent fantasy RPG inventory icon matching Aetherdungeon's approved painted loot art: rounded dimensional shapes, rich hand-painted shading, warm dark outlines, glossy upper-left highlights and readable silhouette at 40–64px. Simple practical beginner-crafted gear, restrained ornament, not boss loot. Full object centered in a square canvas with at least 10% clear padding around every edge, three-quarter view. Actual clean transparent background, no checkerboard pixels, no shadow plane, no scene, no glow, no border, no letters, no text, no UI. Canonical identity: Willow Staff. One sturdy wooden mage staff, a modest pale quartz stone held in a small metal cap, restrained leather wrap; no magical effects. Materials: warm reddish polished copper fittings or armor, brown leather, warm honey willow wood where wood is required; jewelry and staff use pale milky quartz. Keep the construction reusable for direct tin and iron recolor variants.",
+    "reference_id": null
+  },
+  {
+    "id": "gear_shield_01",
+    "name": "Copper Shield",
+    "slot": "shield",
+    "tier": 1,
+    "kind": "equipment",
+    "prompt": "Use case: stylized-concept. Create one transparent fantasy RPG inventory icon matching Aetherdungeon's approved painted loot art: rounded dimensional shapes, rich hand-painted shading, warm dark outlines, glossy upper-left highlights and readable silhouette at 40–64px. Simple practical beginner-crafted gear, restrained ornament, not boss loot. Full object centered in a square canvas with at least 10% clear padding around every edge, three-quarter view. Actual clean transparent background, no checkerboard pixels, no shadow plane, no scene, no glow, no border, no letters, no text, no UI. Canonical identity: Copper Shield. One modest rounded kite shield, metal rim and central raised boss, restrained rivets and plain central surface. Materials: warm reddish polished copper fittings or armor, brown leather, warm honey willow wood where wood is required; jewelry and staff use pale milky quartz. Keep the construction reusable for direct tin and iron recolor variants.",
+    "reference_id": null
+  },
+  {
+    "id": "gear_helm_01",
+    "name": "Copper Helm",
+    "slot": "helm",
+    "tier": 1,
+    "kind": "equipment",
+    "prompt": "Use case: stylized-concept. Create one transparent fantasy RPG inventory icon matching Aetherdungeon's approved painted loot art: rounded dimensional shapes, rich hand-painted shading, warm dark outlines, glossy upper-left highlights and readable silhouette at 40–64px. Simple practical beginner-crafted gear, restrained ornament, not boss loot. Full object centered in a square canvas with at least 10% clear padding around every edge, three-quarter view. Actual clean transparent background, no checkerboard pixels, no shadow plane, no scene, no glow, no border, no letters, no text, no UI. Canonical identity: Copper Helm. One practical open-face metal helmet with short cheek guards and a small central ridge; no horns, crown or wearer. Materials: warm reddish polished copper fittings or armor, brown leather, warm honey willow wood where wood is required; jewelry and staff use pale milky quartz. Keep the construction reusable for direct tin and iron recolor variants.",
+    "reference_id": null
+  },
+  {
+    "id": "gear_chest_01",
+    "name": "Copper Chest",
+    "slot": "chest",
+    "tier": 1,
+    "kind": "equipment",
+    "prompt": "Use case: stylized-concept. Create one transparent fantasy RPG inventory icon matching Aetherdungeon's approved painted loot art: rounded dimensional shapes, rich hand-painted shading, warm dark outlines, glossy upper-left highlights and readable silhouette at 40–64px. Simple practical beginner-crafted gear, restrained ornament, not boss loot. Full object centered in a square canvas with at least 10% clear padding around every edge, three-quarter view. Actual clean transparent background, no checkerboard pixels, no shadow plane, no scene, no glow, no border, no letters, no text, no UI. Canonical identity: Copper Chest. One plain breastplate with two compact shoulder plates and brown leather straps; no wearer, body or mannequin. Materials: warm reddish polished copper fittings or armor, brown leather, warm honey willow wood where wood is required; jewelry and staff use pale milky quartz. Keep the construction reusable for direct tin and iron recolor variants.",
+    "reference_id": null
+  },
+  {
+    "id": "gear_legs_01",
+    "name": "Copper Legs",
+    "slot": "legs",
+    "tier": 1,
+    "kind": "equipment",
+    "prompt": "Use case: stylized-concept. Create one transparent fantasy RPG inventory icon matching Aetherdungeon's approved painted loot art: rounded dimensional shapes, rich hand-painted shading, warm dark outlines, glossy upper-left highlights and readable silhouette at 40–64px. Simple practical beginner-crafted gear, restrained ornament, not boss loot. Full object centered in a square canvas with at least 10% clear padding around every edge, three-quarter view. Actual clean transparent background, no checkerboard pixels, no shadow plane, no scene, no glow, no border, no letters, no text, no UI. Canonical identity: Copper Legs. One pair of practical armored leggings with two knee plates and simple segmented thigh plates, brown leather between sections; no wearer. Materials: warm reddish polished copper fittings or armor, brown leather, warm honey willow wood where wood is required; jewelry and staff use pale milky quartz. Keep the construction reusable for direct tin and iron recolor variants.",
+    "reference_id": null
+  },
+  {
+    "id": "gear_gloves_01",
+    "name": "Copper Gloves",
+    "slot": "gloves",
+    "tier": 1,
+    "kind": "equipment",
+    "prompt": "Use case: stylized-concept. Create one transparent fantasy RPG inventory icon matching Aetherdungeon's approved painted loot art: rounded dimensional shapes, rich hand-painted shading, warm dark outlines, glossy upper-left highlights and readable silhouette at 40–64px. Simple practical beginner-crafted gear, restrained ornament, not boss loot. Full object centered in a square canvas with at least 10% clear padding around every edge, three-quarter view. Actual clean transparent background, no checkerboard pixels, no shadow plane, no scene, no glow, no border, no letters, no text, no UI. Canonical identity: Copper Gloves. One matching left-and-right pair of simple articulated metal gauntlets with brown leather cuffs; five fingers on each hand, empty, no wearer. Materials: warm reddish polished copper fittings or armor, brown leather, warm honey willow wood where wood is required; jewelry and staff use pale milky quartz. Keep the construction reusable for direct tin and iron recolor variants.",
+    "reference_id": null
+  },
+  {
+    "id": "gear_boots_01",
+    "name": "Copper Boots",
+    "slot": "boots",
+    "tier": 1,
+    "kind": "equipment",
+    "prompt": "Use case: stylized-concept. Create one transparent fantasy RPG inventory icon matching Aetherdungeon's approved painted loot art: rounded dimensional shapes, rich hand-painted shading, warm dark outlines, glossy upper-left highlights and readable silhouette at 40–64px. Simple practical beginner-crafted gear, restrained ornament, not boss loot. Full object centered in a square canvas with at least 10% clear padding around every edge, three-quarter view. Actual clean transparent background, no checkerboard pixels, no shadow plane, no scene, no glow, no border, no letters, no text, no UI. Canonical identity: Copper Boots. One matching left-and-right pair of simple armored boots with leather soles and compact shin plates; empty, no wearer. Materials: warm reddish polished copper fittings or armor, brown leather, warm honey willow wood where wood is required; jewelry and staff use pale milky quartz. Keep the construction reusable for direct tin and iron recolor variants.",
+    "reference_id": null
+  },
+  {
+    "id": "gear_amulet_01",
+    "name": "Quartz Amulet",
+    "slot": "amulet",
+    "tier": 1,
+    "kind": "equipment",
+    "prompt": "Use case: stylized-concept. Create one transparent fantasy RPG inventory icon matching Aetherdungeon's approved painted loot art: rounded dimensional shapes, rich hand-painted shading, warm dark outlines, glossy upper-left highlights and readable silhouette at 40–64px. Simple practical beginner-crafted gear, restrained ornament, not boss loot. Full object centered in a square canvas with at least 10% clear padding around every edge, three-quarter view. Actual clean transparent background, no checkerboard pixels, no shadow plane, no scene, no glow, no border, no letters, no text, no UI. Canonical identity: Quartz Amulet. One modest round quartz pendant in a plain metal bezel, on a short curved chain; faceted pale milky quartz centerpiece. Materials: warm reddish polished copper fittings or armor, brown leather, warm honey willow wood where wood is required; jewelry and staff use pale milky quartz. Keep the construction reusable for direct tin and iron recolor variants.",
+    "reference_id": null
+  },
+  {
+    "id": "gear_ring_01",
+    "name": "Quartz Ring",
+    "slot": "ring",
+    "tier": 1,
+    "kind": "equipment",
+    "prompt": "Use case: stylized-concept. Create one transparent fantasy RPG inventory icon matching Aetherdungeon's approved painted loot art: rounded dimensional shapes, rich hand-painted shading, warm dark outlines, glossy upper-left highlights and readable silhouette at 40–64px. Simple practical beginner-crafted gear, restrained ornament, not boss loot. Full object centered in a square canvas with at least 10% clear padding around every edge, three-quarter view. Actual clean transparent background, no checkerboard pixels, no shadow plane, no scene, no glow, no border, no letters, no text, no UI. Canonical identity: Quartz Ring. One simple thick band ring with a small faceted milky quartz gem in a practical bezel. Materials: warm reddish polished copper fittings or armor, brown leather, warm honey willow wood where wood is required; jewelry and staff use pale milky quartz. Keep the construction reusable for direct tin and iron recolor variants.",
+    "reference_id": null
+  },
+  {
+    "id": "gear_earring_01",
+    "name": "Quartz Earring",
+    "slot": "earring",
+    "tier": 1,
+    "kind": "equipment",
+    "prompt": "Use case: stylized-concept. Create one transparent fantasy RPG inventory icon matching Aetherdungeon's approved painted loot art: rounded dimensional shapes, rich hand-painted shading, warm dark outlines, glossy upper-left highlights and readable silhouette at 40–64px. Simple practical beginner-crafted gear, restrained ornament, not boss loot. Full object centered in a square canvas with at least 10% clear padding around every edge, three-quarter view. Actual clean transparent background, no checkerboard pixels, no shadow plane, no scene, no glow, no border, no letters, no text, no UI. Canonical identity: Quartz Earring. One matching pair of modest hook earrings, each with a small round faceted milky quartz gem in a metal bezel. Materials: warm reddish polished copper fittings or armor, brown leather, warm honey willow wood where wood is required; jewelry and staff use pale milky quartz. Keep the construction reusable for direct tin and iron recolor variants.",
+    "reference_id": null
+  },
+  {
+    "id": "gear_sword_02",
+    "name": "Tin Sword",
+    "slot": "sword",
+    "tier": 2,
+    "kind": "equipment",
+    "prompt": "Use case: precise-object-edit. Create the Tin Sword variant of the supplied tier-one sword icon. Preserve the reference's EXACT silhouette, pose, framing, dimensions, proportions, construction, number of pieces, outline weight and painted shading. Change only the material colors and a few small rivet/engraving details: pale silver tin with a faint sage cast, sage-brown leather; wooden pieces become pale cream birch with a few tiny dark bark marks; gemstone becomes banded orange agate. Apply wood changes only if the reference contains wood, and gem changes only to gems. Keep the entire design otherwise identical, do not add horns, spikes, large ornaments or alter anatomy. Preserve actual clean transparency and the clear padding. No text, labels, border, scene, checkerboard or background shadow.",
+    "reference_id": "gear_sword_01"
+  },
+  {
+    "id": "gear_axe_02",
+    "name": "Tin Axe",
+    "slot": "axe",
+    "tier": 2,
+    "kind": "equipment",
+    "prompt": "Use case: precise-object-edit. Create the Tin Axe variant of the supplied tier-one axe icon. Preserve the reference's EXACT silhouette, pose, framing, dimensions, proportions, construction, number of pieces, outline weight and painted shading. Change only the material colors and a few small rivet/engraving details: pale silver tin with a faint sage cast, sage-brown leather; wooden pieces become pale cream birch with a few tiny dark bark marks; gemstone becomes banded orange agate. Apply wood changes only if the reference contains wood, and gem changes only to gems. Keep the entire design otherwise identical, do not add horns, spikes, large ornaments or alter anatomy. Preserve actual clean transparency and the clear padding. No text, labels, border, scene, checkerboard or background shadow.",
+    "reference_id": "gear_axe_01"
+  },
+  {
+    "id": "gear_dagger_02",
+    "name": "Tin Dagger",
+    "slot": "dagger",
+    "tier": 2,
+    "kind": "equipment",
+    "prompt": "Use case: precise-object-edit. Create the Tin Dagger variant of the supplied tier-one dagger icon. Preserve the reference's EXACT silhouette, pose, framing, dimensions, proportions, construction, number of pieces, outline weight and painted shading. Change only the material colors and a few small rivet/engraving details: pale silver tin with a faint sage cast, sage-brown leather; wooden pieces become pale cream birch with a few tiny dark bark marks; gemstone becomes banded orange agate. Apply wood changes only if the reference contains wood, and gem changes only to gems. Keep the entire design otherwise identical, do not add horns, spikes, large ornaments or alter anatomy. Preserve actual clean transparency and the clear padding. No text, labels, border, scene, checkerboard or background shadow.",
+    "reference_id": "gear_dagger_01"
+  },
+  {
+    "id": "gear_bow_02",
+    "name": "Birch Bow",
+    "slot": "bow",
+    "tier": 2,
+    "kind": "equipment",
+    "prompt": "Use case: precise-object-edit. Create the Birch Bow variant of the supplied tier-one bow icon. Preserve the reference's EXACT silhouette, pose, framing, dimensions, proportions, construction, number of pieces, outline weight and painted shading. Change only the material colors and a few small rivet/engraving details: pale silver tin with a faint sage cast, sage-brown leather; wooden pieces become pale cream birch with a few tiny dark bark marks; gemstone becomes banded orange agate. Apply wood changes only if the reference contains wood, and gem changes only to gems. Keep the entire design otherwise identical, do not add horns, spikes, large ornaments or alter anatomy. Preserve actual clean transparency and the clear padding. No text, labels, border, scene, checkerboard or background shadow.",
+    "reference_id": "gear_bow_01"
+  },
+  {
+    "id": "gear_staff_02",
+    "name": "Birch Staff",
+    "slot": "staff",
+    "tier": 2,
+    "kind": "equipment",
+    "prompt": "Use case: precise-object-edit. Create the Birch Staff variant of the supplied tier-one staff icon. Preserve the reference's EXACT silhouette, pose, framing, dimensions, proportions, construction, number of pieces, outline weight and painted shading. Change only the material colors and a few small rivet/engraving details: pale silver tin with a faint sage cast, sage-brown leather; wooden pieces become pale cream birch with a few tiny dark bark marks; gemstone becomes banded orange agate. Apply wood changes only if the reference contains wood, and gem changes only to gems. Keep the entire design otherwise identical, do not add horns, spikes, large ornaments or alter anatomy. Preserve actual clean transparency and the clear padding. No text, labels, border, scene, checkerboard or background shadow.",
+    "reference_id": "gear_staff_01"
+  },
+  {
+    "id": "gear_shield_02",
+    "name": "Tin Shield",
+    "slot": "shield",
+    "tier": 2,
+    "kind": "equipment",
+    "prompt": "Use case: precise-object-edit. Create the Tin Shield variant of the supplied tier-one shield icon. Preserve the reference's EXACT silhouette, pose, framing, dimensions, proportions, construction, number of pieces, outline weight and painted shading. Change only the material colors and a few small rivet/engraving details: pale silver tin with a faint sage cast, sage-brown leather; wooden pieces become pale cream birch with a few tiny dark bark marks; gemstone becomes banded orange agate. Apply wood changes only if the reference contains wood, and gem changes only to gems. Keep the entire design otherwise identical, do not add horns, spikes, large ornaments or alter anatomy. Preserve actual clean transparency and the clear padding. No text, labels, border, scene, checkerboard or background shadow.",
+    "reference_id": "gear_shield_01"
+  },
+  {
+    "id": "gear_helm_02",
+    "name": "Tin Helm",
+    "slot": "helm",
+    "tier": 2,
+    "kind": "equipment",
+    "prompt": "Use case: precise-object-edit. Create the Tin Helm variant of the supplied tier-one helm icon. Preserve the reference's EXACT silhouette, pose, framing, dimensions, proportions, construction, number of pieces, outline weight and painted shading. Change only the material colors and a few small rivet/engraving details: pale silver tin with a faint sage cast, sage-brown leather; wooden pieces become pale cream birch with a few tiny dark bark marks; gemstone becomes banded orange agate. Apply wood changes only if the reference contains wood, and gem changes only to gems. Keep the entire design otherwise identical, do not add horns, spikes, large ornaments or alter anatomy. Preserve actual clean transparency and the clear padding. No text, labels, border, scene, checkerboard or background shadow.",
+    "reference_id": "gear_helm_01"
+  },
+  {
+    "id": "gear_chest_02",
+    "name": "Tin Chest",
+    "slot": "chest",
+    "tier": 2,
+    "kind": "equipment",
+    "prompt": "Use case: precise-object-edit. Create the Tin Chest variant of the supplied tier-one chest icon. Preserve the reference's EXACT silhouette, pose, framing, dimensions, proportions, construction, number of pieces, outline weight and painted shading. Change only the material colors and a few small rivet/engraving details: pale silver tin with a faint sage cast, sage-brown leather; wooden pieces become pale cream birch with a few tiny dark bark marks; gemstone becomes banded orange agate. Apply wood changes only if the reference contains wood, and gem changes only to gems. Keep the entire design otherwise identical, do not add horns, spikes, large ornaments or alter anatomy. Preserve actual clean transparency and the clear padding. No text, labels, border, scene, checkerboard or background shadow.",
+    "reference_id": "gear_chest_01"
+  },
+  {
+    "id": "gear_legs_02",
+    "name": "Tin Legs",
+    "slot": "legs",
+    "tier": 2,
+    "kind": "equipment",
+    "prompt": "Use case: precise-object-edit. Create the Tin Legs variant of the supplied tier-one legs icon. Preserve the reference's EXACT silhouette, pose, framing, dimensions, proportions, construction, number of pieces, outline weight and painted shading. Change only the material colors and a few small rivet/engraving details: pale silver tin with a faint sage cast, sage-brown leather; wooden pieces become pale cream birch with a few tiny dark bark marks; gemstone becomes banded orange agate. Apply wood changes only if the reference contains wood, and gem changes only to gems. Keep the entire design otherwise identical, do not add horns, spikes, large ornaments or alter anatomy. Preserve actual clean transparency and the clear padding. No text, labels, border, scene, checkerboard or background shadow.",
+    "reference_id": "gear_legs_01"
+  },
+  {
+    "id": "gear_gloves_02",
+    "name": "Tin Gloves",
+    "slot": "gloves",
+    "tier": 2,
+    "kind": "equipment",
+    "prompt": "Use case: precise-object-edit. Create the Tin Gloves variant of the supplied tier-one gloves icon. Preserve the reference's EXACT silhouette, pose, framing, dimensions, proportions, construction, number of pieces, outline weight and painted shading. Change only the material colors and a few small rivet/engraving details: pale silver tin with a faint sage cast, sage-brown leather; wooden pieces become pale cream birch with a few tiny dark bark marks; gemstone becomes banded orange agate. Apply wood changes only if the reference contains wood, and gem changes only to gems. Keep the entire design otherwise identical, do not add horns, spikes, large ornaments or alter anatomy. Preserve actual clean transparency and the clear padding. No text, labels, border, scene, checkerboard or background shadow.",
+    "reference_id": "gear_gloves_01"
+  },
+  {
+    "id": "gear_boots_02",
+    "name": "Tin Boots",
+    "slot": "boots",
+    "tier": 2,
+    "kind": "equipment",
+    "prompt": "Use case: precise-object-edit. Create the Tin Boots variant of the supplied tier-one boots icon. Preserve the reference's EXACT silhouette, pose, framing, dimensions, proportions, construction, number of pieces, outline weight and painted shading. Change only the material colors and a few small rivet/engraving details: pale silver tin with a faint sage cast, sage-brown leather; wooden pieces become pale cream birch with a few tiny dark bark marks; gemstone becomes banded orange agate. Apply wood changes only if the reference contains wood, and gem changes only to gems. Keep the entire design otherwise identical, do not add horns, spikes, large ornaments or alter anatomy. Preserve actual clean transparency and the clear padding. No text, labels, border, scene, checkerboard or background shadow.",
+    "reference_id": "gear_boots_01"
+  },
+  {
+    "id": "gear_amulet_02",
+    "name": "Agate Amulet",
+    "slot": "amulet",
+    "tier": 2,
+    "kind": "equipment",
+    "prompt": "Use case: precise-object-edit. Create the Agate Amulet variant of the supplied tier-one amulet icon. Preserve the reference's EXACT silhouette, pose, framing, dimensions, proportions, construction, number of pieces, outline weight and painted shading. Change only the material colors and a few small rivet/engraving details: pale silver tin with a faint sage cast, sage-brown leather; wooden pieces become pale cream birch with a few tiny dark bark marks; gemstone becomes banded orange agate. Apply wood changes only if the reference contains wood, and gem changes only to gems. Keep the entire design otherwise identical, do not add horns, spikes, large ornaments or alter anatomy. Preserve actual clean transparency and the clear padding. No text, labels, border, scene, checkerboard or background shadow.",
+    "reference_id": "gear_amulet_01"
+  },
+  {
+    "id": "gear_ring_02",
+    "name": "Agate Ring",
+    "slot": "ring",
+    "tier": 2,
+    "kind": "equipment",
+    "prompt": "Use case: precise-object-edit. Create the Agate Ring variant of the supplied tier-one ring icon. Preserve the reference's EXACT silhouette, pose, framing, dimensions, proportions, construction, number of pieces, outline weight and painted shading. Change only the material colors and a few small rivet/engraving details: pale silver tin with a faint sage cast, sage-brown leather; wooden pieces become pale cream birch with a few tiny dark bark marks; gemstone becomes banded orange agate. Apply wood changes only if the reference contains wood, and gem changes only to gems. Keep the entire design otherwise identical, do not add horns, spikes, large ornaments or alter anatomy. Preserve actual clean transparency and the clear padding. No text, labels, border, scene, checkerboard or background shadow.",
+    "reference_id": "gear_ring_01"
+  },
+  {
+    "id": "gear_earring_02",
+    "name": "Agate Earring",
+    "slot": "earring",
+    "tier": 2,
+    "kind": "equipment",
+    "prompt": "Use case: precise-object-edit. Create the Agate Earring variant of the supplied tier-one earring icon. Preserve the reference's EXACT silhouette, pose, framing, dimensions, proportions, construction, number of pieces, outline weight and painted shading. Change only the material colors and a few small rivet/engraving details: pale silver tin with a faint sage cast, sage-brown leather; wooden pieces become pale cream birch with a few tiny dark bark marks; gemstone becomes banded orange agate. Apply wood changes only if the reference contains wood, and gem changes only to gems. Keep the entire design otherwise identical, do not add horns, spikes, large ornaments or alter anatomy. Preserve actual clean transparency and the clear padding. No text, labels, border, scene, checkerboard or background shadow.",
+    "reference_id": "gear_earring_01"
+  },
+  {
+    "id": "gear_sword_03",
+    "name": "Iron Sword",
+    "slot": "sword",
+    "tier": 3,
+    "kind": "equipment",
+    "prompt": "Use case: precise-object-edit. Create the Iron Sword variant of the supplied tier-one sword icon. Preserve the reference's EXACT silhouette, pose, framing, dimensions, proportions, construction, number of pieces, outline weight and painted shading. Change only the material colors and a few small rivet/engraving details: dark neutral iron with cool steel edge highlights, dark brown leather; wooden pieces become reddish honey pine with a few small grain marks; gemstone becomes deep red jasper. Apply wood changes only if the reference contains wood, and gem changes only to gems. Keep the entire design otherwise identical, do not add horns, spikes, large ornaments or alter anatomy. Preserve actual clean transparency and the clear padding. No text, labels, border, scene, checkerboard or background shadow.",
+    "reference_id": "gear_sword_01"
+  },
+  {
+    "id": "gear_axe_03",
+    "name": "Iron Axe",
+    "slot": "axe",
+    "tier": 3,
+    "kind": "equipment",
+    "prompt": "Use case: precise-object-edit. Create the Iron Axe variant of the supplied tier-one axe icon. Preserve the reference's EXACT silhouette, pose, framing, dimensions, proportions, construction, number of pieces, outline weight and painted shading. Change only the material colors and a few small rivet/engraving details: dark neutral iron with cool steel edge highlights, dark brown leather; wooden pieces become reddish honey pine with a few small grain marks; gemstone becomes deep red jasper. Apply wood changes only if the reference contains wood, and gem changes only to gems. Keep the entire design otherwise identical, do not add horns, spikes, large ornaments or alter anatomy. Preserve actual clean transparency and the clear padding. No text, labels, border, scene, checkerboard or background shadow.",
+    "reference_id": "gear_axe_01"
+  },
+  {
+    "id": "gear_dagger_03",
+    "name": "Iron Dagger",
+    "slot": "dagger",
+    "tier": 3,
+    "kind": "equipment",
+    "prompt": "Use case: precise-object-edit. Create the Iron Dagger variant of the supplied tier-one dagger icon. Preserve the reference's EXACT silhouette, pose, framing, dimensions, proportions, construction, number of pieces, outline weight and painted shading. Change only the material colors and a few small rivet/engraving details: dark neutral iron with cool steel edge highlights, dark brown leather; wooden pieces become reddish honey pine with a few small grain marks; gemstone becomes deep red jasper. Apply wood changes only if the reference contains wood, and gem changes only to gems. Keep the entire design otherwise identical, do not add horns, spikes, large ornaments or alter anatomy. Preserve actual clean transparency and the clear padding. No text, labels, border, scene, checkerboard or background shadow.",
+    "reference_id": "gear_dagger_01"
+  },
+  {
+    "id": "gear_bow_03",
+    "name": "Pine Bow",
+    "slot": "bow",
+    "tier": 3,
+    "kind": "equipment",
+    "prompt": "Use case: precise-object-edit. Create the Pine Bow variant of the supplied tier-one bow icon. Preserve the reference's EXACT silhouette, pose, framing, dimensions, proportions, construction, number of pieces, outline weight and painted shading. Change only the material colors and a few small rivet/engraving details: dark neutral iron with cool steel edge highlights, dark brown leather; wooden pieces become reddish honey pine with a few small grain marks; gemstone becomes deep red jasper. Apply wood changes only if the reference contains wood, and gem changes only to gems. Keep the entire design otherwise identical, do not add horns, spikes, large ornaments or alter anatomy. Preserve actual clean transparency and the clear padding. No text, labels, border, scene, checkerboard or background shadow.",
+    "reference_id": "gear_bow_01"
+  },
+  {
+    "id": "gear_staff_03",
+    "name": "Pine Staff",
+    "slot": "staff",
+    "tier": 3,
+    "kind": "equipment",
+    "prompt": "Use case: precise-object-edit. Create the Pine Staff variant of the supplied tier-one staff icon. Preserve the reference's EXACT silhouette, pose, framing, dimensions, proportions, construction, number of pieces, outline weight and painted shading. Change only the material colors and a few small rivet/engraving details: dark neutral iron with cool steel edge highlights, dark brown leather; wooden pieces become reddish honey pine with a few small grain marks; gemstone becomes deep red jasper. Apply wood changes only if the reference contains wood, and gem changes only to gems. Keep the entire design otherwise identical, do not add horns, spikes, large ornaments or alter anatomy. Preserve actual clean transparency and the clear padding. No text, labels, border, scene, checkerboard or background shadow.",
+    "reference_id": "gear_staff_01"
+  },
+  {
+    "id": "gear_shield_03",
+    "name": "Iron Shield",
+    "slot": "shield",
+    "tier": 3,
+    "kind": "equipment",
+    "prompt": "Use case: precise-object-edit. Create the Iron Shield variant of the supplied tier-one shield icon. Preserve the reference's EXACT silhouette, pose, framing, dimensions, proportions, construction, number of pieces, outline weight and painted shading. Change only the material colors and a few small rivet/engraving details: dark neutral iron with cool steel edge highlights, dark brown leather; wooden pieces become reddish honey pine with a few small grain marks; gemstone becomes deep red jasper. Apply wood changes only if the reference contains wood, and gem changes only to gems. Keep the entire design otherwise identical, do not add horns, spikes, large ornaments or alter anatomy. Preserve actual clean transparency and the clear padding. No text, labels, border, scene, checkerboard or background shadow.",
+    "reference_id": "gear_shield_01"
+  },
+  {
+    "id": "gear_helm_03",
+    "name": "Iron Helm",
+    "slot": "helm",
+    "tier": 3,
+    "kind": "equipment",
+    "prompt": "Use case: precise-object-edit. Create the Iron Helm variant of the supplied tier-one helm icon. Preserve the reference's EXACT silhouette, pose, framing, dimensions, proportions, construction, number of pieces, outline weight and painted shading. Change only the material colors and a few small rivet/engraving details: dark neutral iron with cool steel edge highlights, dark brown leather; wooden pieces become reddish honey pine with a few small grain marks; gemstone becomes deep red jasper. Apply wood changes only if the reference contains wood, and gem changes only to gems. Keep the entire design otherwise identical, do not add horns, spikes, large ornaments or alter anatomy. Preserve actual clean transparency and the clear padding. No text, labels, border, scene, checkerboard or background shadow.",
+    "reference_id": "gear_helm_01"
+  },
+  {
+    "id": "gear_chest_03",
+    "name": "Iron Chest",
+    "slot": "chest",
+    "tier": 3,
+    "kind": "equipment",
+    "prompt": "Use case: precise-object-edit. Create the Iron Chest variant of the supplied tier-one chest icon. Preserve the reference's EXACT silhouette, pose, framing, dimensions, proportions, construction, number of pieces, outline weight and painted shading. Change only the material colors and a few small rivet/engraving details: dark neutral iron with cool steel edge highlights, dark brown leather; wooden pieces become reddish honey pine with a few small grain marks; gemstone becomes deep red jasper. Apply wood changes only if the reference contains wood, and gem changes only to gems. Keep the entire design otherwise identical, do not add horns, spikes, large ornaments or alter anatomy. Preserve actual clean transparency and the clear padding. No text, labels, border, scene, checkerboard or background shadow.",
+    "reference_id": "gear_chest_01"
+  },
+  {
+    "id": "gear_legs_03",
+    "name": "Iron Legs",
+    "slot": "legs",
+    "tier": 3,
+    "kind": "equipment",
+    "prompt": "Use case: precise-object-edit. Create the Iron Legs variant of the supplied tier-one legs icon. Preserve the reference's EXACT silhouette, pose, framing, dimensions, proportions, construction, number of pieces, outline weight and painted shading. Change only the material colors and a few small rivet/engraving details: dark neutral iron with cool steel edge highlights, dark brown leather; wooden pieces become reddish honey pine with a few small grain marks; gemstone becomes deep red jasper. Apply wood changes only if the reference contains wood, and gem changes only to gems. Keep the entire design otherwise identical, do not add horns, spikes, large ornaments or alter anatomy. Preserve actual clean transparency and the clear padding. No text, labels, border, scene, checkerboard or background shadow.",
+    "reference_id": "gear_legs_01"
+  },
+  {
+    "id": "gear_gloves_03",
+    "name": "Iron Gloves",
+    "slot": "gloves",
+    "tier": 3,
+    "kind": "equipment",
+    "prompt": "Use case: precise-object-edit. Create the Iron Gloves variant of the supplied tier-one gloves icon. Preserve the reference's EXACT silhouette, pose, framing, dimensions, proportions, construction, number of pieces, outline weight and painted shading. Change only the material colors and a few small rivet/engraving details: dark neutral iron with cool steel edge highlights, dark brown leather; wooden pieces become reddish honey pine with a few small grain marks; gemstone becomes deep red jasper. Apply wood changes only if the reference contains wood, and gem changes only to gems. Keep the entire design otherwise identical, do not add horns, spikes, large ornaments or alter anatomy. Preserve actual clean transparency and the clear padding. No text, labels, border, scene, checkerboard or background shadow.",
+    "reference_id": "gear_gloves_01"
+  },
+  {
+    "id": "gear_boots_03",
+    "name": "Iron Boots",
+    "slot": "boots",
+    "tier": 3,
+    "kind": "equipment",
+    "prompt": "Use case: precise-object-edit. Create the Iron Boots variant of the supplied tier-one boots icon. Preserve the reference's EXACT silhouette, pose, framing, dimensions, proportions, construction, number of pieces, outline weight and painted shading. Change only the material colors and a few small rivet/engraving details: dark neutral iron with cool steel edge highlights, dark brown leather; wooden pieces become reddish honey pine with a few small grain marks; gemstone becomes deep red jasper. Apply wood changes only if the reference contains wood, and gem changes only to gems. Keep the entire design otherwise identical, do not add horns, spikes, large ornaments or alter anatomy. Preserve actual clean transparency and the clear padding. No text, labels, border, scene, checkerboard or background shadow.",
+    "reference_id": "gear_boots_01"
+  },
+  {
+    "id": "gear_amulet_03",
+    "name": "Jasper Amulet",
+    "slot": "amulet",
+    "tier": 3,
+    "kind": "equipment",
+    "prompt": "Use case: precise-object-edit. Create the Jasper Amulet variant of the supplied tier-one amulet icon. Preserve the reference's EXACT silhouette, pose, framing, dimensions, proportions, construction, number of pieces, outline weight and painted shading. Change only the material colors and a few small rivet/engraving details: dark neutral iron with cool steel edge highlights, dark brown leather; wooden pieces become reddish honey pine with a few small grain marks; gemstone becomes deep red jasper. Apply wood changes only if the reference contains wood, and gem changes only to gems. Keep the entire design otherwise identical, do not add horns, spikes, large ornaments or alter anatomy. Preserve actual clean transparency and the clear padding. No text, labels, border, scene, checkerboard or background shadow.",
+    "reference_id": "gear_amulet_01"
+  },
+  {
+    "id": "gear_ring_03",
+    "name": "Jasper Ring",
+    "slot": "ring",
+    "tier": 3,
+    "kind": "equipment",
+    "prompt": "Use case: precise-object-edit. Create the Jasper Ring variant of the supplied tier-one ring icon. Preserve the reference's EXACT silhouette, pose, framing, dimensions, proportions, construction, number of pieces, outline weight and painted shading. Change only the material colors and a few small rivet/engraving details: dark neutral iron with cool steel edge highlights, dark brown leather; wooden pieces become reddish honey pine with a few small grain marks; gemstone becomes deep red jasper. Apply wood changes only if the reference contains wood, and gem changes only to gems. Keep the entire design otherwise identical, do not add horns, spikes, large ornaments or alter anatomy. Preserve actual clean transparency and the clear padding. No text, labels, border, scene, checkerboard or background shadow.",
+    "reference_id": "gear_ring_01"
+  },
+  {
+    "id": "gear_earring_03",
+    "name": "Jasper Earring",
+    "slot": "earring",
+    "tier": 3,
+    "kind": "equipment",
+    "prompt": "Use case: precise-object-edit. Create the Jasper Earring variant of the supplied tier-one earring icon. Preserve the reference's EXACT silhouette, pose, framing, dimensions, proportions, construction, number of pieces, outline weight and painted shading. Change only the material colors and a few small rivet/engraving details: dark neutral iron with cool steel edge highlights, dark brown leather; wooden pieces become reddish honey pine with a few small grain marks; gemstone becomes deep red jasper. Apply wood changes only if the reference contains wood, and gem changes only to gems. Keep the entire design otherwise identical, do not add horns, spikes, large ornaments or alter anatomy. Preserve actual clean transparency and the clear padding. No text, labels, border, scene, checkerboard or background shadow.",
+    "reference_id": "gear_earring_01"
+  },
+  {
+    "id": "emblem_bulwark",
+    "name": "Bulwark Emblem",
+    "slot": "emblem",
+    "tier": 1,
+    "kind": "item",
+    "prompt": "Use case: stylized-concept. Create one transparent fantasy RPG inventory icon matching Aetherdungeon's approved painted loot art: rounded dimensional shapes, rich hand-painted shading, warm dark outlines, glossy upper-left highlights and readable silhouette at 40–64px. Simple practical beginner-crafted gear, restrained ornament, not boss loot. Full object centered in a square canvas with at least 10% clear padding around every edge, three-quarter view. Actual clean transparent background, no checkerboard pixels, no shadow plane, no scene, no glow, no border, no letters, no text, no UI. Canonical identity: Bulwark Emblem. One compact circular cast-metal medallion with a small loop, clear raised central symbol, simple rim and no chain. Use bronze and warm red accents, raised small shield with a simple heart emblem for Vitality. Match the silhouette and proportions of the other two training emblems. Friendly, modest and polished, never a giant ornate boss trophy.",
+    "reference_id": null
+  },
+  {
+    "id": "emblem_ward",
+    "name": "Ward Emblem",
+    "slot": "emblem",
+    "tier": 1,
+    "kind": "item",
+    "prompt": "Use case: stylized-concept. Create one transparent fantasy RPG inventory icon matching Aetherdungeon's approved painted loot art: rounded dimensional shapes, rich hand-painted shading, warm dark outlines, glossy upper-left highlights and readable silhouette at 40–64px. Simple practical beginner-crafted gear, restrained ornament, not boss loot. Full object centered in a square canvas with at least 10% clear padding around every edge, three-quarter view. Actual clean transparent background, no checkerboard pixels, no shadow plane, no scene, no glow, no border, no letters, no text, no UI. Canonical identity: Ward Emblem. One compact circular cast-metal medallion with a small loop, clear raised central symbol, simple rim and no chain. Use silver and sapphire-blue accents, raised open book and a small protective arc for Wisdom. Match the silhouette and proportions of the other two training emblems. Friendly, modest and polished, never a giant ornate boss trophy.",
+    "reference_id": null
+  },
+  {
+    "id": "emblem_fortune",
+    "name": "Fortune Emblem",
+    "slot": "emblem",
+    "tier": 1,
+    "kind": "item",
+    "prompt": "Use case: stylized-concept. Create one transparent fantasy RPG inventory icon matching Aetherdungeon's approved painted loot art: rounded dimensional shapes, rich hand-painted shading, warm dark outlines, glossy upper-left highlights and readable silhouette at 40–64px. Simple practical beginner-crafted gear, restrained ornament, not boss loot. Full object centered in a square canvas with at least 10% clear padding around every edge, three-quarter view. Actual clean transparent background, no checkerboard pixels, no shadow plane, no scene, no glow, no border, no letters, no text, no UI. Canonical identity: Fortune Emblem. One compact circular cast-metal medallion with a small loop, clear raised central symbol, simple rim and no chain. Use gold and emerald-green accents, raised four-leaf clover for Luck. Match the silhouette and proportions of the other two training emblems. Friendly, modest and polished, never a giant ornate boss trophy.",
+    "reference_id": null
+  }
+]
