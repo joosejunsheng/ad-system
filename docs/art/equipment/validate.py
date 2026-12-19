@@ -24,7 +24,9 @@ for path in sorted(root.glob('render-checks-*.json')):
         checks[(row['id'], row['size'])] = row
 complete = []
 hashes = {}
-allowed = {'svg', 'title', 'desc', 'g', 'path', 'circle', 'ellipse', 'rect', 'line', 'polygon', 'polyline'}
+# Kept in step with ad-frontend/scripts/svg-validation.mjs, which gates what ships.
+allowed = {'svg', 'title', 'desc', 'g', 'path', 'circle', 'ellipse', 'rect', 'line', 'polygon', 'polyline',
+           'defs', 'linearGradient', 'stop', 'clipPath'}
 for index, (row, item) in enumerate(zip(rows, catalogue), 1):
     assert row['index'] == index
     for field in ['id', 'name', 'tier', 'slot']:
