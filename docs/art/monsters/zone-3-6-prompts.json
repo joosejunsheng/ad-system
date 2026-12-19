@@ -1,0 +1,578 @@
+[
+  {
+    "monster_id": "tideglass_coast_normal_01_crab",
+    "name": "Glassback Crab",
+    "zone_id": "tideglass_coast",
+    "rank": "normal",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Glassback Crab, normal beast monster from tideglass coast. An eight-legged coastal crab with a thick translucent sea-glass turquoise shell, two asymmetric coral-orange pincers and alert eye stalks. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "tideglass_coast_normal_02_gull",
+    "name": "Brine Gull",
+    "zone_id": "tideglass_coast",
+    "rank": "normal",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Brine Gull, normal beast monster from tideglass coast. A stocky white-and-slate seabird with salt-streaked feathers, yellow hooked beak, webbed feet, windswept wings partly open and a feisty stance. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "tideglass_coast_normal_03_nymph",
+    "name": "Tide Nymph",
+    "zone_id": "tideglass_coast",
+    "rank": "normal",
+    "family": "elemental",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Tide Nymph, normal elemental monster from tideglass coast. A small floating feminine water elemental, body formed from curling turquoise seawater, pearl highlights and a crest of sea foam; no human clothing. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "tideglass_coast_normal_04_stalker",
+    "name": "Kelp Stalker",
+    "zone_id": "tideglass_coast",
+    "rank": "normal",
+    "family": "plant",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Kelp Stalker, normal plant monster from tideglass coast. A creeping plant creature made of long olive kelp fronds, two broad leafy arms, rootlike feet and a face hidden among seaweed. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "tideglass_coast_normal_05_eel",
+    "name": "Lantern Eel",
+    "zone_id": "tideglass_coast",
+    "rank": "normal",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Lantern Eel, normal beast monster from tideglass coast. A deep teal eel curled into an S shape, broad fins, ivory teeth and a small glowing amber lure over its eyes. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "tideglass_coast_normal_06_brute",
+    "name": "Barnacle Brute",
+    "zone_id": "tideglass_coast",
+    "rank": "normal",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Barnacle Brute, normal beast monster from tideglass coast. A heavy seal-like coastal beast with broad flippers, blunt tusks and thick barnacle-covered shoulders, sea-blue skin and cream chest. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "tideglass_coast_normal_07_drone",
+    "name": "Glasswork Drone",
+    "zone_id": "tideglass_coast",
+    "rank": "normal",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Glasswork Drone, normal construct monster from tideglass coast. A small hovering drone made of blue sea-glass plates and weathered bronze rings, central lens eye, three articulated claw arms. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "tideglass_coast_normal_08_lurker",
+    "name": "Tidepool Lurker",
+    "zone_id": "tideglass_coast",
+    "rank": "normal",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Tidepool Lurker, normal beast monster from tideglass coast. A squat octopus-like tidepool predator with eight short curling arms, reddish-purple mottled skin, shell fragments on its mantle and watchful eyes. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "tideglass_coast_normal_09_wisp",
+    "name": "Foam Wisp",
+    "zone_id": "tideglass_coast",
+    "rank": "normal",
+    "family": "elemental",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Foam Wisp, normal elemental monster from tideglass coast. A compact floating foam elemental with a bright aqua face, curled white sea-foam crest and two wave-shaped arms, no ground or water scene. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "tideglass_coast_normal_10_raider",
+    "name": "Drowned Raider",
+    "zone_id": "tideglass_coast",
+    "rank": "normal",
+    "family": "undead",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Drowned Raider, normal undead monster from tideglass coast. A skeletal drowned raider in ragged salt-worn leather armour, tarnished cutlass and seaweed wrapping the boots; fantasy undead, no gore. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "tideglass_coast_normal_11_ray",
+    "name": "Glass Ray",
+    "zone_id": "tideglass_coast",
+    "rank": "normal",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Glass Ray, normal beast monster from tideglass coast. A graceful broad-winged ray with translucent teal glasslike fins, pale belly, long curling tail and small silver ridges along its back. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "tideglass_coast_normal_12_mimic",
+    "name": "Shell Mimic",
+    "zone_id": "tideglass_coast",
+    "rank": "normal",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Shell Mimic, normal construct monster from tideglass coast. A living ornate clam-shell construct, hinged pearlescent shell, carved bronze joints, little crablike mechanical legs and an expressive toothy opening. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "tideglass_coast_elite_01_coral_bastion",
+    "name": "Coral Bastion",
+    "zone_id": "tideglass_coast",
+    "rank": "elite",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Coral Bastion, elite construct monster from tideglass coast. A massive coral-armoured guardian construct with huge stone fists, branching coral shoulders, turquoise core and heavy shell-plated legs. Elite rank: mature powerful anatomy, layered protection and an assertive stance. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "tideglass_coast_elite_02_stormwake_siren",
+    "name": "Stormwake Siren",
+    "zone_id": "tideglass_coast",
+    "rank": "elite",
+    "family": "elemental",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Stormwake Siren, elite elemental monster from tideglass coast. A powerful feminine storm-and-sea elemental, sweeping wave arms, coral crest, layered foam and blue water body, commanding expression. Elite rank: mature powerful anatomy, layered protection and an assertive stance. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "tideglass_coast_elite_03_riptide_stalker",
+    "name": "Riptide Stalker",
+    "zone_id": "tideglass_coast",
+    "rank": "elite",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Riptide Stalker, elite beast monster from tideglass coast. A muscular amphibious sea predator with four clawed limbs, sharklike head, tall serrated dorsal fin, teal scales and coral shoulder ridges. Elite rank: mature powerful anatomy, layered protection and an assertive stance. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "tideglass_coast_elite_04_saltforged_captain",
+    "name": "Saltforged Captain",
+    "zone_id": "tideglass_coast",
+    "rank": "elite",
+    "family": "undead",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Saltforged Captain, elite undead monster from tideglass coast. An imposing undead naval captain in layered salt-encrusted plate and a weathered captain hat, hooked blade, barnacles and blue ghostlight eyes, no gore. Elite rank: mature powerful anatomy, layered protection and an assertive stance. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "tideglass_coast_boss_01_the_salt_leviathan",
+    "name": "The Salt Leviathan",
+    "zone_id": "tideglass_coast",
+    "rank": "boss",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: The Salt Leviathan, boss beast monster from tideglass coast. An enormous coiled sea leviathan with massive jaws, layered turquoise scales, coral ridges, broad fins and ivory tusks; full curled body fits canvas. Boss rank: monumental bespoke silhouette and strong mass, dramatic imposing posture. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "tideglass_coast_boss_02_the_glass_reaper",
+    "name": "The Glass Reaper",
+    "zone_id": "tideglass_coast",
+    "rank": "boss",
+    "family": "elemental",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: The Glass Reaper, boss elemental monster from tideglass coast. A towering elemental formed from curved sea-glass blades and swirling seawater, long scythelike forearms, faceted masklike head and broad angular shoulders. Boss rank: monumental bespoke silhouette and strong mass, dramatic imposing posture. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "thornwatch_marsh_normal_01_tortoise",
+    "name": "Bogshell Tortoise",
+    "zone_id": "thornwatch_marsh",
+    "rank": "normal",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Bogshell Tortoise, normal beast monster from thornwatch marsh. A mature swamp tortoise with thick mossy shell, knotted roots and reeds on the carapace, stout legs, amber eyes and a stern beak. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "thornwatch_marsh_normal_02_gnat",
+    "name": "Mire Gnat",
+    "zone_id": "thornwatch_marsh",
+    "rank": "normal",
+    "family": "insect",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Mire Gnat, normal insect monster from thornwatch marsh. A large swamp gnat with six spindly segmented legs, smoky translucent wings, bronze-green abdomen and big eyes, menacing proboscis. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "thornwatch_marsh_normal_03_hexer",
+    "name": "Fen Hexer",
+    "zone_id": "thornwatch_marsh",
+    "rank": "normal",
+    "family": "humanoid",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Fen Hexer, normal humanoid monster from thornwatch marsh. A small marsh hexer humanoid in layered reed robes and a ragged hood, carved wooden mask, crooked staff with a green glass charm; no lettering. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "thornwatch_marsh_normal_04_toad",
+    "name": "Bile Toad",
+    "zone_id": "thornwatch_marsh",
+    "rank": "normal",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Bile Toad, normal beast monster from thornwatch marsh. A squat olive toad with thick warty hide, golden eyes, inflated amber throat sac and four splayed webbed feet. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "thornwatch_marsh_normal_05_stalker",
+    "name": "Reed Stalker",
+    "zone_id": "thornwatch_marsh",
+    "rank": "normal",
+    "family": "plant",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Reed Stalker, normal plant monster from thornwatch marsh. A tall walking bundle of reeds and twisted marsh roots, long leaf arms, root claws and two glowing eyes inside a cattail crest. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "thornwatch_marsh_normal_06_crocodile",
+    "name": "Marsh Crocodile",
+    "zone_id": "thornwatch_marsh",
+    "rank": "normal",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Marsh Crocodile, normal beast monster from thornwatch marsh. A low powerful swamp crocodile with dark olive armoured ridges, long toothy snout, thick curled tail and four muscular feet. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "thornwatch_marsh_normal_07_husk",
+    "name": "Bog Husk",
+    "zone_id": "thornwatch_marsh",
+    "rank": "normal",
+    "family": "undead",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Bog Husk, normal undead monster from thornwatch marsh. A shambling peat-dark undead husk with rootbound limbs, ragged cloth, hollow pale eyes and patches of moss; no gore. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "thornwatch_marsh_normal_08_siltworm",
+    "name": "Giant Siltworm",
+    "zone_id": "thornwatch_marsh",
+    "rank": "normal",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Giant Siltworm, normal beast monster from thornwatch marsh. A huge curled segmented siltworm, brown ringed body with small bristles, blunt burrowing head and a tooth-ring mouth. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "thornwatch_marsh_normal_09_kite",
+    "name": "Fen Kite",
+    "zone_id": "thornwatch_marsh",
+    "rank": "normal",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Fen Kite, normal beast monster from thornwatch marsh. A lean marsh kite bird with tawny feathers, broad hooked wings, long tail, strong talons and pale watchful eyes. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "thornwatch_marsh_normal_10_wisp",
+    "name": "Fenlight Wisp",
+    "zone_id": "thornwatch_marsh",
+    "rank": "normal",
+    "family": "elemental",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Fenlight Wisp, normal elemental monster from thornwatch marsh. A floating green-gold marsh wisp with expressive face, curling flame-shaped limbs and a small reedlike core; no backdrop. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "thornwatch_marsh_normal_11_ghoul",
+    "name": "Mire Ghoul",
+    "zone_id": "thornwatch_marsh",
+    "rank": "normal",
+    "family": "undead",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Mire Ghoul, normal undead monster from thornwatch marsh. A crouching gaunt swamp ghoul with long clawed arms, moss-gray skin, ragged cloth and eerie bright eyes; stylized undead without gore. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "thornwatch_marsh_normal_12_slime",
+    "name": "Peat Slime",
+    "zone_id": "thornwatch_marsh",
+    "rank": "normal",
+    "family": "ooze",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Peat Slime, normal ooze monster from thornwatch marsh. A glossy dark brown peat slime with green translucent edges, little bubbles, embedded leaves and two amber eyes. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "thornwatch_marsh_elite_01_rotfen_behemoth",
+    "name": "Rotfen Behemoth",
+    "zone_id": "thornwatch_marsh",
+    "rank": "elite",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Rotfen Behemoth, elite beast monster from thornwatch marsh. A gigantic swamp beast resembling a heavily armoured hippo, broad tusked jaw, thick ridged hide, mossy back and powerful four-legged stance. Elite rank: mature powerful anatomy, layered protection and an assertive stance. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "thornwatch_marsh_elite_02_plagueglass_witch",
+    "name": "Plagueglass Witch",
+    "zone_id": "thornwatch_marsh",
+    "rank": "elite",
+    "family": "humanoid",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Plagueglass Witch, elite humanoid monster from thornwatch marsh. A mature swamp witch in layered mossy robes, angular green glass ornaments, gnarled staff and a hanging potion flask, stern expression. Elite rank: mature powerful anatomy, layered protection and an assertive stance. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "thornwatch_marsh_elite_03_needlewing_broodmother",
+    "name": "Needlewing Broodmother",
+    "zone_id": "thornwatch_marsh",
+    "rank": "elite",
+    "family": "insect",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Needlewing Broodmother, elite insect monster from thornwatch marsh. An imposing six-legged swamp insect broodmother with thick segmented abdomen, tall needlelike wings, hooked forelegs and a reinforced green carapace. Elite rank: mature powerful anatomy, layered protection and an assertive stance. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "thornwatch_marsh_elite_04_mirewatch_reaper",
+    "name": "Mirewatch Reaper",
+    "zone_id": "thornwatch_marsh",
+    "rank": "elite",
+    "family": "undead",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Mirewatch Reaper, elite undead monster from thornwatch marsh. A tall undead marsh sentinel with layered rusted armour, reed cloak, skeletal mask and a long curved poleblade; no gore. Elite rank: mature powerful anatomy, layered protection and an assertive stance. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "thornwatch_marsh_boss_01_the_bog_hydra",
+    "name": "The Bog Hydra",
+    "zone_id": "thornwatch_marsh",
+    "rank": "boss",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: The Bog Hydra, boss beast monster from thornwatch marsh. A colossal three-headed swamp hydra with three clearly separate reptilian necks, powerful shared four-legged body, thorned scales and thick tail. Boss rank: monumental bespoke silhouette and strong mass, dramatic imposing posture. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "thornwatch_marsh_boss_02_the_thorn_king",
+    "name": "The Thorn King",
+    "zone_id": "thornwatch_marsh",
+    "rank": "boss",
+    "family": "plant",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: The Thorn King, boss plant monster from thornwatch marsh. A towering botanical monarch with a massive trunk torso, knotted root limbs, broad thorn branch crown and layered leaves; regal plant anatomy. Boss rank: monumental bespoke silhouette and strong mass, dramatic imposing posture. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "sunken_archive_normal_01_sentinel",
+    "name": "Stacks Sentinel",
+    "zone_id": "sunken_archive",
+    "rank": "normal",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Stacks Sentinel, normal construct monster from sunken archive. A broad ancient archive sentinel construct built from bronze fittings, carved dark wood and stone plates, two jointed arms, square feet and an inset lens. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "sunken_archive_normal_02_familiar",
+    "name": "Paper Familiar",
+    "zone_id": "sunken_archive",
+    "rank": "normal",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Paper Familiar, normal construct monster from sunken archive. A small winged familiar made from folded parchment, owl-like silhouette, layered blank paper feathers and brass eyes; no writing or glyph text. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "sunken_archive_normal_03_curator",
+    "name": "Drowned Curator",
+    "zone_id": "sunken_archive",
+    "rank": "normal",
+    "family": "undead",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Drowned Curator, normal undead monster from sunken archive. An undead curator in waterlogged burgundy scholar robes, pale skeletal face, chained book held close, tarnished spectacles; no readable text or gore. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "sunken_archive_normal_04_gnawer",
+    "name": "Vellum Gnawer",
+    "zone_id": "sunken_archive",
+    "rank": "normal",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Vellum Gnawer, normal beast monster from sunken archive. A stout cream-and-brown rodent with sharp front teeth, oversized ears, rolled blank vellum tucked in its paws and a wary stance. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "sunken_archive_normal_05_eel",
+    "name": "Ink Eel",
+    "zone_id": "sunken_archive",
+    "rank": "normal",
+    "family": "elemental",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Ink Eel, normal elemental monster from sunken archive. An elemental eel formed from glossy violet-black ink, flowing brushstroke fins, bright blue eyes and curling tail; no text. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "sunken_archive_normal_06_golem",
+    "name": "Shelf Golem",
+    "zone_id": "sunken_archive",
+    "rank": "normal",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Shelf Golem, normal construct monster from sunken archive. A lumbering golem built from heavy wooden shelving, blank-spined books and bronze corner plates, thick stacklike fists and short stout legs. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "sunken_archive_normal_07_mimic",
+    "name": "Tome Mimic",
+    "zone_id": "sunken_archive",
+    "rank": "normal",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Tome Mimic, normal construct monster from sunken archive. A large enchanted leather-bound book mimic with brass corner guards, a toothy page opening, curling ribbon tongue and little claw feet; blank cover. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "sunken_archive_normal_08_archer",
+    "name": "Sunken Archer",
+    "zone_id": "sunken_archive",
+    "rank": "normal",
+    "family": "undead",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Sunken Archer, normal undead monster from sunken archive. A skeletal archer in soaked green-gray leather armour, seaweed wraps, ancient curved bow and a short quiver; no gore. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "sunken_archive_normal_09_scholar",
+    "name": "Hollow Scholar",
+    "zone_id": "sunken_archive",
+    "rank": "normal",
+    "family": "undead",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Hollow Scholar, normal undead monster from sunken archive. A hollow-eyed undead scholar in layered midnight robes, ragged hood, floating blank parchment sheets around its hands; no text or gore. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "sunken_archive_normal_10_wisp",
+    "name": "Candle Wisp",
+    "zone_id": "sunken_archive",
+    "rank": "normal",
+    "family": "elemental",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Candle Wisp, normal elemental monster from sunken archive. A small hovering candle-flame elemental with a cream wax body, curled blue-gold flame head, bright eyes and wax-drip arms. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "sunken_archive_normal_11_scarab",
+    "name": "Gilt Scarab",
+    "zone_id": "sunken_archive",
+    "rank": "normal",
+    "family": "insect",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Gilt Scarab, normal insect monster from sunken archive. A six-legged jeweled scarab with golden wing cases, deep blue enamel seams, small hooked mandibles and polished bronze legs. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "sunken_archive_normal_12_folio",
+    "name": "Living Folio",
+    "zone_id": "sunken_archive",
+    "rank": "normal",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Living Folio, normal construct monster from sunken archive. A living folded folio construct with layered blank parchment pages like wings, two brass clasps like eyes and ribbonlike limbs; no lettering. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "sunken_archive_elite_01_grand_indexer",
+    "name": "Grand Indexer",
+    "zone_id": "sunken_archive",
+    "rank": "elite",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Grand Indexer, elite construct monster from sunken archive. A massive floating indexing automaton with ornate bronze rings, cabinetlike wooden torso, many articulated sorting arms and suspended blank book blocks. Elite rank: mature powerful anatomy, layered protection and an assertive stance. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "sunken_archive_elite_02_abyssal_lecturer",
+    "name": "Abyssal Lecturer",
+    "zone_id": "sunken_archive",
+    "rank": "elite",
+    "family": "undead",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Abyssal Lecturer, elite undead monster from sunken archive. A towering undead lecturer with a high scholar collar, layered navy-and-gold robes, skeletal hands and a large closed blank tome; no gore or writing. Elite rank: mature powerful anatomy, layered protection and an assertive stance. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "sunken_archive_elite_03_margin_stalker",
+    "name": "Margin Stalker",
+    "zone_id": "sunken_archive",
+    "rank": "elite",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Margin Stalker, elite construct monster from sunken archive. A sleek stalking construct made of folded parchment plates and dark metal joints, long clawed limbs, angular feline pose and blank paper surfaces. Elite rank: mature powerful anatomy, layered protection and an assertive stance. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "sunken_archive_elite_04_flooded_archivist",
+    "name": "Flooded Archivist",
+    "zone_id": "sunken_archive",
+    "rank": "elite",
+    "family": "undead",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Flooded Archivist, elite undead monster from sunken archive. A commanding undead archivist with waterlogged layered robes, ornate chained book harness and a tall staff topped with an old lantern; no text or gore. Elite rank: mature powerful anatomy, layered protection and an assertive stance. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "sunken_archive_boss_01_the_black_tome",
+    "name": "The Black Tome",
+    "zone_id": "sunken_archive",
+    "rank": "boss",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: The Black Tome, boss construct monster from sunken archive. An enormous levitating black leather tome monster with thick brass bindings, layered page-jaws, huge curling ribbon limbs and an ominous central clasp-eye; no text. Boss rank: monumental bespoke silhouette and strong mass, dramatic imposing posture. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "sunken_archive_boss_02_the_drowned_librarian",
+    "name": "The Drowned Librarian",
+    "zone_id": "sunken_archive",
+    "rank": "boss",
+    "family": "undead",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: The Drowned Librarian, boss undead monster from sunken archive. A colossal undead librarian in ancient layered teal-and-gold scholarly robes, towering collar, skeletal face and sweeping arms with massive chained blank books. Boss rank: monumental bespoke silhouette and strong mass, dramatic imposing posture. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "stormpeak_range_normal_01_ram",
+    "name": "Thunder Ram",
+    "zone_id": "stormpeak_range",
+    "rank": "normal",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Thunder Ram, normal beast monster from stormpeak range. A sturdy mountain ram with thick cream wool, massive curled dark horns, slate hooves and small blue lightning accents along the horns. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "stormpeak_range_normal_02_roc",
+    "name": "Storm Roc",
+    "zone_id": "stormpeak_range",
+    "rank": "normal",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Storm Roc, normal beast monster from stormpeak range. A powerful storm roc with layered slate-blue feathers, broad swept wings, huge hooked beak, pale crest and heavy talons. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "stormpeak_range_normal_03_wisp",
+    "name": "Static Wisp",
+    "zone_id": "stormpeak_range",
+    "rank": "normal",
+    "family": "elemental",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Static Wisp, normal elemental monster from stormpeak range. A floating blue-white static elemental with a compact angular core, expressive eyes, curling lightning arms and small bright sparks. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "stormpeak_range_normal_04_lynx",
+    "name": "Snow Lynx",
+    "zone_id": "stormpeak_range",
+    "rank": "normal",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Snow Lynx, normal beast monster from stormpeak range. A muscular snow lynx with thick pale spotted fur, tufted ears, large snowshoe paws and amber eyes in a low stalking pose. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "stormpeak_range_normal_05_drake",
+    "name": "Squall Drake",
+    "zone_id": "stormpeak_range",
+    "rank": "normal",
+    "family": "dragonkin",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Squall Drake, normal dragonkin monster from stormpeak range. A compact mature mountain drake with icy blue scales, four legs, broad storm-gray wings, swept ivory horns and a curled tail. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "stormpeak_range_normal_06_yak",
+    "name": "Highland Yak",
+    "zone_id": "stormpeak_range",
+    "rank": "normal",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Highland Yak, normal beast monster from stormpeak range. A shaggy dark-brown highland yak with thick layered wool, broad curved horns, heavy hooves and snow caught on shoulder fur. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "stormpeak_range_normal_07_golem",
+    "name": "Granite Golem",
+    "zone_id": "stormpeak_range",
+    "rank": "normal",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Granite Golem, normal construct monster from stormpeak range. A broad granite golem with layered angular stone shoulders, huge rock fists, short stout legs and thin blue mineral seams. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "stormpeak_range_normal_08_stormhunter",
+    "name": "Ridge Stormhunter",
+    "zone_id": "stormpeak_range",
+    "rank": "normal",
+    "family": "humanoid",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Ridge Stormhunter, normal humanoid monster from stormpeak range. A rugged mountain hunter humanoid in fur-lined slate leather armour, hood, sturdy boots, short spear and round shield, determined expression. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "stormpeak_range_normal_09_husk",
+    "name": "Frozen Husk",
+    "zone_id": "stormpeak_range",
+    "rank": "normal",
+    "family": "undead",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Frozen Husk, normal undead monster from stormpeak range. A frost-encrusted undead husk in torn mountain clothing, icy shoulders, pale blue eyes and stiff clawed hands; no gore. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "stormpeak_range_normal_10_sprite",
+    "name": "Sleet Sprite",
+    "zone_id": "stormpeak_range",
+    "rank": "normal",
+    "family": "elemental",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Sleet Sprite, normal elemental monster from stormpeak range. A small floating sleet sprite with a crystal icicle crest, pale blue body, sharp little ice wings and playful narrowed eyes. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "stormpeak_range_normal_11_condor",
+    "name": "Crag Condor",
+    "zone_id": "stormpeak_range",
+    "rank": "normal",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Crag Condor, normal beast monster from stormpeak range. A large crag condor with dark brown broad wings, ivory neck ruff, hooked beak, bald gray head and massive talons. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "stormpeak_range_normal_12_ibex",
+    "name": "Cliff Ibex",
+    "zone_id": "stormpeak_range",
+    "rank": "normal",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Cliff Ibex, normal beast monster from stormpeak range. A sure-footed mountain ibex with long ridged backward-curving horns, tawny thick fur, sturdy hooves and a powerful poised stance. Normal rank: distinct compact silhouette, clear anatomy and restrained details. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "stormpeak_range_elite_01_tempest_titan",
+    "name": "Tempest Titan",
+    "zone_id": "stormpeak_range",
+    "rank": "elite",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Tempest Titan, elite construct monster from stormpeak range. A gigantic ancient stone titan construct with immense granite shoulders, thunder-blue seams, heavy pillar arms and broad stone feet. Elite rank: mature powerful anatomy, layered protection and an assertive stance. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "stormpeak_range_elite_02_froststorm_oracle",
+    "name": "Froststorm Oracle",
+    "zone_id": "stormpeak_range",
+    "rank": "elite",
+    "family": "humanoid",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Froststorm Oracle, elite humanoid monster from stormpeak range. A commanding mountain oracle in layered white fur and blue robes, tall crystal staff, weathered face and elaborate frostlike headdress. Elite rank: mature powerful anatomy, layered protection and an assertive stance. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "stormpeak_range_elite_03_skyfang_alpha",
+    "name": "Skyfang Alpha",
+    "zone_id": "stormpeak_range",
+    "rank": "elite",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Skyfang Alpha, elite beast monster from stormpeak range. A massive white-and-slate wolf alpha with powerful forequarters, layered thick fur, long fangs, wind-swept mane and blue-gray eyes. Elite rank: mature powerful anatomy, layered protection and an assertive stance. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "stormpeak_range_elite_04_thunderclad_champion",
+    "name": "Thunderclad Champion",
+    "zone_id": "stormpeak_range",
+    "rank": "elite",
+    "family": "humanoid",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Thunderclad Champion, elite humanoid monster from stormpeak range. A broad armoured mountain champion in thick silver plate and dark fur, enormous round shield and a heavy thunder-themed hammer. Elite rank: mature powerful anatomy, layered protection and an assertive stance. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "stormpeak_range_boss_01_the_storm_crown",
+    "name": "The Storm Crown",
+    "zone_id": "stormpeak_range",
+    "rank": "boss",
+    "family": "dragonkin",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: The Storm Crown, boss dragonkin monster from stormpeak range. A colossal storm dragon with a sweeping crown of ivory horns, vast folded blue-gray wings, four muscular legs, heavy scales and crackling blue accents. Boss rank: monumental bespoke silhouette and strong mass, dramatic imposing posture. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  },
+  {
+    "monster_id": "stormpeak_range_boss_02_the_white_death",
+    "name": "The White Death",
+    "zone_id": "stormpeak_range",
+    "rank": "boss",
+    "family": "elemental",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: The White Death, boss elemental monster from stormpeak range. A monumental blizzard elemental with jagged ice shoulders, sweeping white storm mantle, long hooked ice arms and a sharp frozen mask, body tapering into swirling snow. Boss rank: monumental bespoke silhouette and strong mass, dramatic imposing posture. Match the painted visual finish of the preceding Hearthmeadow and Ironroot portraits. Keep all appendages completely inside the canvas with transparent padding."
+  }
+]

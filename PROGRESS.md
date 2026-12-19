@@ -1,5 +1,10 @@
 # Project progress
 
+### 2026-12-19 — Zones 3–6 monster PNG replacement
+
+- Generated and installed all 72 monster portraits for Tideglass Coast, Thornwatch Marsh, Sunken Archive and Stormpeak Range, matching the first two zones. All 144 source/runtime SVGs are archived and removed from active paths.
+- Existing SVG → PNG fallback is retained. Promotion and validation tools now support this batch while preserving the first batch workflow.
+- Verification: all 72 replacement/archive checks, all 220 source masters and runtime sync, nine monster-art tests and production build passed. Two slightly wider PNGs required a near-square aspect check instead of square-only validation. Complete browser review remains unperformed after a connection failure and user interruption; sample portraits were reviewed. No deployment. Details: [ZONE_3_6_PNG.md](docs/art/monsters/ZONE_3_6_PNG.md).
 ### 2026-12-19 — Zone 1 and zone 2 monster PNG replacement
 
 - Generated and installed all 36 monster portraits for Hearthmeadow and Ironroot Quarry: 24 normals, eight elites and four bosses. Transparent painted artwork follows the approved inventory theme; canonical identity and gameplay are unchanged.

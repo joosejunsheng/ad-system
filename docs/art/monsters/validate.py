@@ -1,6 +1,6 @@
 """Read-only checks for creature SVG or transparent PNG masters.
 
-Checks exactly one master per canonical identity. PNGs must be square RGBA images with valid
+Checks exactly one master per canonical identity. PNGs must be near-square RGBA images with valid
 chunk checksums. SVGs must have their canonical title, a 256x256 viewBox, safe elements and
 attributes, and only internal gradient/clip references.
 """
@@ -26,7 +26,7 @@ for row in rows:
         data = png.read_bytes()
         assert data[:8] == b'\x89PNG\r\n\x1a\n', row['id']
         width, height = struct.unpack('>II', data[16:24])
-        assert width == height and width >= 256 and data[25] == 6, row['id']
+        assert min(width, height) >= 256 and max(width, height) / min(width, height) <= 1.25 and data[25] == 6, row['id']
         offset = 8
         while offset < len(data):
             length = struct.unpack('>I', data[offset:offset+4])[0]

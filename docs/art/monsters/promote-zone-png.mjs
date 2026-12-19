@@ -4,10 +4,12 @@ import { fileURLToPath } from 'node:url';
 import { resolve, join } from 'node:path';
 const root = fileURLToPath(new URL('.', import.meta.url));
 const frontend = resolve(root, '../../../../ad-frontend/public/items/monsters');
-const jobs = JSON.parse(await readFile(join(root, 'zone-1-2-prompts.json'), 'utf8'));
+const batch = process.argv[3] ?? '1-2';
+if (!['1-2', '3-6'].includes(batch)) throw new Error('Expected batch 1-2 or 3-6.');
+const jobs = JSON.parse(await readFile(join(root, `zone-${batch}-prompts.json`), 'utf8'));
 const mapping = JSON.parse(await readFile(process.argv[2], 'utf8'));
 const expected = jobs.map(row => row.monster_id).sort();
-if (JSON.stringify(Object.keys(mapping).sort()) !== JSON.stringify(expected)) throw new Error('Expected all 36 zone 1/2 portraits.');
+if (expected.length !== (batch === '1-2' ? 36 : 72) || JSON.stringify(Object.keys(mapping).sort()) !== JSON.stringify(expected)) throw new Error(`Expected all zone ${batch} portraits.`);
 const exists = async path => { try { await access(path); return true; } catch (error) { if (error.code === 'ENOENT') return false; throw error; } };
 // Preflight the whole batch before modifying active art.
 for (const id of expected) {
@@ -16,7 +18,7 @@ for (const id of expected) {
   for (const [label, directory] of [['source', join(root, 'svg')], ['frontend', frontend]]) {
     const png = join(directory, `${id}.png`);
     if (await exists(png) && !(await readFile(png)).equals(bytes)) throw new Error(`Different PNG exists: ${png}`);
-    const backup = join(root, 'archive/zone-1-2-svg-2026-12-19', label, `${id}.svg`);
+    const backup = join(root, `archive/zone-${batch}-svg-2026-12-19`, label, `${id}.svg`);
     if (await exists(join(directory, `${id}.svg`)) && await exists(backup)) throw new Error(`Archive already exists: ${backup}`);
   }
 }
@@ -25,10 +27,10 @@ for (const id of expected) {
     await copyFile(mapping[id], join(directory, `${id}.png`));
     const svg = join(directory, `${id}.svg`);
     if (await exists(svg)) {
-      const archive = join(root, 'archive/zone-1-2-svg-2026-12-19', label);
+      const archive = join(root, `archive/zone-${batch}-svg-2026-12-19`, label);
       await mkdir(archive, { recursive: true });
       await rename(svg, join(archive, `${id}.svg`));
     }
   }
 }
-console.log('Promoted 36 monster PNGs; original SVGs archived.');
+console.log(`Promoted ${expected.length} monster PNGs; original SVGs archived.`);
