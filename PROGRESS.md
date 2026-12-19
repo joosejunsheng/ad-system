@@ -1,5 +1,12 @@
 # Project progress
 
+### 2026-12-19 — All log and fish PNG replacements
+
+- Installed transparent PNGs for all 20 logs and 20 fish, matching the approved previews; reused four preview images and generated the remaining 36 individually. Canonical IDs, names and gameplay are unchanged.
+- Removed all 40 active SVGs from each source/runtime folder, preserving their existing edits as 80 archived files. The existing SVG → PNG fallback resolves the new artwork without per-item extension overrides.
+- Verification: all 241 source assets validated and synchronized; production build and six focused art tests passed (sandbox emitted a non-fatal Vite websocket permission warning). Browser fixture rendered 40/40 PNGs through production `ItemIcon`. Authenticated gameplay was not exercised. Details: [LOG_FISH_PNG.md](docs/art/items/LOG_FISH_PNG.md).
+- Complete locally; deployment is outside this task. Existing unrelated workspace changes remain preserved.
+
 This file is the authoritative record of task status and completed work. Read it with [README.md](README.md) at the start of each work session. Update it after meaningful work, including unfinished work and failed verification. Use Asia/Singapore dates.
 
 Last updated: 2026-12-19.
