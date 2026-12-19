@@ -3757,11 +3757,11 @@
       "tier": null,
       "zone_id": "ironroot_quarry",
       "source": "data/content/boss_challenges.json",
-      "art_status": "placeholder",
+      "art_status": "svg_final",
       "svg": "svg/sigil_ironroot_quarry.svg",
       "png_sizes": [],
-      "integration_status": "frontend_mapped_placeholder",
-      "review_status": "needs_final_art"
+      "integration_status": "frontend_mapped_verified",
+      "review_status": "awaiting_user_review"
     },
     {
       "index": 210,
@@ -3771,11 +3771,11 @@
       "tier": null,
       "zone_id": "ironroot_quarry",
       "source": "data/content/boss_challenges.json",
-      "art_status": "placeholder",
+      "art_status": "svg_final",
       "svg": "svg/trophy_quarry_king_core.svg",
       "png_sizes": [],
-      "integration_status": "frontend_mapped_placeholder",
-      "review_status": "needs_final_art"
+      "integration_status": "frontend_mapped_verified",
+      "review_status": "awaiting_user_review"
     },
     {
       "index": 211,
@@ -3785,11 +3785,11 @@
       "tier": null,
       "zone_id": "ironroot_quarry",
       "source": "data/content/boss_challenges.json",
-      "art_status": "placeholder",
+      "art_status": "svg_final",
       "svg": "svg/trophy_deep_maw_fang.svg",
       "png_sizes": [],
-      "integration_status": "frontend_mapped_placeholder",
-      "review_status": "needs_final_art"
+      "integration_status": "frontend_mapped_verified",
+      "review_status": "awaiting_user_review"
     },
     {
       "index": 212,
@@ -3799,11 +3799,11 @@
       "tier": null,
       "zone_id": "tideglass_coast",
       "source": "data/content/boss_challenges.json",
-      "art_status": "placeholder",
+      "art_status": "svg_final",
       "svg": "svg/sigil_tideglass_coast.svg",
       "png_sizes": [],
-      "integration_status": "frontend_mapped_placeholder",
-      "review_status": "needs_final_art"
+      "integration_status": "frontend_mapped_verified",
+      "review_status": "awaiting_user_review"
     },
     {
       "index": 213,
@@ -3813,11 +3813,11 @@
       "tier": null,
       "zone_id": "tideglass_coast",
       "source": "data/content/boss_challenges.json",
-      "art_status": "placeholder",
+      "art_status": "svg_final",
       "svg": "svg/trophy_salt_leviathan_scale.svg",
       "png_sizes": [],
-      "integration_status": "frontend_mapped_placeholder",
-      "review_status": "needs_final_art"
+      "integration_status": "frontend_mapped_verified",
+      "review_status": "awaiting_user_review"
     },
     {
       "index": 214,
@@ -3827,11 +3827,11 @@
       "tier": null,
       "zone_id": "tideglass_coast",
       "source": "data/content/boss_challenges.json",
-      "art_status": "placeholder",
+      "art_status": "svg_final",
       "svg": "svg/trophy_glass_reaper_shard.svg",
       "png_sizes": [],
-      "integration_status": "frontend_mapped_placeholder",
-      "review_status": "needs_final_art"
+      "integration_status": "frontend_mapped_verified",
+      "review_status": "awaiting_user_review"
     },
     {
       "index": 215,
@@ -3841,11 +3841,11 @@
       "tier": null,
       "zone_id": "thornwatch_marsh",
       "source": "data/content/boss_challenges.json",
-      "art_status": "placeholder",
+      "art_status": "svg_final",
       "svg": "svg/sigil_thornwatch_marsh.svg",
       "png_sizes": [],
-      "integration_status": "frontend_mapped_placeholder",
-      "review_status": "needs_final_art"
+      "integration_status": "frontend_mapped_verified",
+      "review_status": "awaiting_user_review"
     },
     {
       "index": 216,
@@ -3855,11 +3855,11 @@
       "tier": null,
       "zone_id": "thornwatch_marsh",
       "source": "data/content/boss_challenges.json",
-      "art_status": "placeholder",
+      "art_status": "svg_final",
       "svg": "svg/trophy_bog_hydra_fang.svg",
       "png_sizes": [],
-      "integration_status": "frontend_mapped_placeholder",
-      "review_status": "needs_final_art"
+      "integration_status": "frontend_mapped_verified",
+      "review_status": "awaiting_user_review"
     },
     {
       "index": 217,
@@ -3869,11 +3869,11 @@
       "tier": null,
       "zone_id": "thornwatch_marsh",
       "source": "data/content/boss_challenges.json",
-      "art_status": "placeholder",
+      "art_status": "svg_final",
       "svg": "svg/trophy_thorn_king_crown.svg",
       "png_sizes": [],
-      "integration_status": "frontend_mapped_placeholder",
-      "review_status": "needs_final_art"
+      "integration_status": "frontend_mapped_verified",
+      "review_status": "awaiting_user_review"
     },
     {
       "index": 218,
@@ -3883,11 +3883,11 @@
       "tier": null,
       "zone_id": "sunken_archive",
       "source": "data/content/boss_challenges.json",
-      "art_status": "placeholder",
+      "art_status": "svg_final",
       "svg": "svg/sigil_sunken_archive.svg",
       "png_sizes": [],
-      "integration_status": "frontend_mapped_placeholder",
-      "review_status": "needs_final_art"
+      "integration_status": "frontend_mapped_verified",
+      "review_status": "awaiting_user_review"
     },
     {
       "index": 219,
@@ -3897,11 +3897,11 @@
       "tier": null,
       "zone_id": "sunken_archive",
       "source": "data/content/boss_challenges.json",
-      "art_status": "placeholder",
+      "art_status": "svg_final",
       "svg": "svg/trophy_black_tome_page.svg",
       "png_sizes": [],
-      "integration_status": "frontend_mapped_placeholder",
-      "review_status": "needs_final_art"
+      "integration_status": "frontend_mapped_verified",
+      "review_status": "awaiting_user_review"
     },
     {
       "index": 220,
@@ -3911,11 +3911,11 @@
       "tier": null,
       "zone_id": "sunken_archive",
       "source": "data/content/boss_challenges.json",
-      "art_status": "placeholder",
+      "art_status": "svg_final",
       "svg": "svg/trophy_drowned_librarian_key.svg",
       "png_sizes": [],
-      "integration_status": "frontend_mapped_placeholder",
-      "review_status": "needs_final_art"
+      "integration_status": "frontend_mapped_verified",
+      "review_status": "awaiting_user_review"
     },
     {
       "index": 221,
@@ -3925,11 +3925,11 @@
       "tier": null,
       "zone_id": "stormpeak_range",
       "source": "data/content/boss_challenges.json",
-      "art_status": "placeholder",
+      "art_status": "svg_final",
       "svg": "svg/sigil_stormpeak_range.svg",
       "png_sizes": [],
-      "integration_status": "frontend_mapped_placeholder",
-      "review_status": "needs_final_art"
+      "integration_status": "frontend_mapped_verified",
+      "review_status": "awaiting_user_review"
     },
     {
       "index": 222,
@@ -3939,11 +3939,11 @@
       "tier": null,
       "zone_id": "stormpeak_range",
       "source": "data/content/boss_challenges.json",
-      "art_status": "placeholder",
+      "art_status": "svg_final",
       "svg": "svg/trophy_storm_crown_shard.svg",
       "png_sizes": [],
-      "integration_status": "frontend_mapped_placeholder",
-      "review_status": "needs_final_art"
+      "integration_status": "frontend_mapped_verified",
+      "review_status": "awaiting_user_review"
     },
     {
       "index": 223,
@@ -3953,11 +3953,11 @@
       "tier": null,
       "zone_id": "stormpeak_range",
       "source": "data/content/boss_challenges.json",
-      "art_status": "placeholder",
+      "art_status": "svg_final",
       "svg": "svg/trophy_white_death_frost_core.svg",
       "png_sizes": [],
-      "integration_status": "frontend_mapped_placeholder",
-      "review_status": "needs_final_art"
+      "integration_status": "frontend_mapped_verified",
+      "review_status": "awaiting_user_review"
     },
     {
       "index": 224,
@@ -3967,11 +3967,11 @@
       "tier": null,
       "zone_id": "obsidian_foundry",
       "source": "data/content/boss_challenges.json",
-      "art_status": "placeholder",
+      "art_status": "svg_final",
       "svg": "svg/sigil_obsidian_foundry.svg",
       "png_sizes": [],
-      "integration_status": "frontend_mapped_placeholder",
-      "review_status": "needs_final_art"
+      "integration_status": "frontend_mapped_verified",
+      "review_status": "awaiting_user_review"
     },
     {
       "index": 225,
@@ -3981,11 +3981,11 @@
       "tier": null,
       "zone_id": "obsidian_foundry",
       "source": "data/content/boss_challenges.json",
-      "art_status": "placeholder",
+      "art_status": "svg_final",
       "svg": "svg/trophy_world_anvil_fragment.svg",
       "png_sizes": [],
-      "integration_status": "frontend_mapped_placeholder",
-      "review_status": "needs_final_art"
+      "integration_status": "frontend_mapped_verified",
+      "review_status": "awaiting_user_review"
     },
     {
       "index": 226,
@@ -3995,11 +3995,11 @@
       "tier": null,
       "zone_id": "obsidian_foundry",
       "source": "data/content/boss_challenges.json",
-      "art_status": "placeholder",
+      "art_status": "svg_final",
       "svg": "svg/trophy_cinder_emperor_ember.svg",
       "png_sizes": [],
-      "integration_status": "frontend_mapped_placeholder",
-      "review_status": "needs_final_art"
+      "integration_status": "frontend_mapped_verified",
+      "review_status": "awaiting_user_review"
     },
     {
       "index": 227,
@@ -4009,11 +4009,11 @@
       "tier": null,
       "zone_id": "moonveil_necropolis",
       "source": "data/content/boss_challenges.json",
-      "art_status": "placeholder",
+      "art_status": "svg_final",
       "svg": "svg/sigil_moonveil_necropolis.svg",
       "png_sizes": [],
-      "integration_status": "frontend_mapped_placeholder",
-      "review_status": "needs_final_art"
+      "integration_status": "frontend_mapped_verified",
+      "review_status": "awaiting_user_review"
     },
     {
       "index": 228,
@@ -4023,11 +4023,11 @@
       "tier": null,
       "zone_id": "moonveil_necropolis",
       "source": "data/content/boss_challenges.json",
-      "art_status": "placeholder",
+      "art_status": "svg_final",
       "svg": "svg/trophy_pale_regent_sceptre.svg",
       "png_sizes": [],
-      "integration_status": "frontend_mapped_placeholder",
-      "review_status": "needs_final_art"
+      "integration_status": "frontend_mapped_verified",
+      "review_status": "awaiting_user_review"
     },
     {
       "index": 229,
@@ -4037,11 +4037,11 @@
       "tier": null,
       "zone_id": "moonveil_necropolis",
       "source": "data/content/boss_challenges.json",
-      "art_status": "placeholder",
+      "art_status": "svg_final",
       "svg": "svg/trophy_moon_eater_eye.svg",
       "png_sizes": [],
-      "integration_status": "frontend_mapped_placeholder",
-      "review_status": "needs_final_art"
+      "integration_status": "frontend_mapped_verified",
+      "review_status": "awaiting_user_review"
     },
     {
       "index": 230,
@@ -4051,11 +4051,11 @@
       "tier": null,
       "zone_id": "verdant_expanse",
       "source": "data/content/boss_challenges.json",
-      "art_status": "placeholder",
+      "art_status": "svg_final",
       "svg": "svg/sigil_verdant_expanse.svg",
       "png_sizes": [],
-      "integration_status": "frontend_mapped_placeholder",
-      "review_status": "needs_final_art"
+      "integration_status": "frontend_mapped_verified",
+      "review_status": "awaiting_user_review"
     },
     {
       "index": 231,
@@ -4065,11 +4065,11 @@
       "tier": null,
       "zone_id": "verdant_expanse",
       "source": "data/content/boss_challenges.json",
-      "art_status": "placeholder",
+      "art_status": "svg_final",
       "svg": "svg/trophy_root_king_heartwood.svg",
       "png_sizes": [],
-      "integration_status": "frontend_mapped_placeholder",
-      "review_status": "needs_final_art"
+      "integration_status": "frontend_mapped_verified",
+      "review_status": "awaiting_user_review"
     },
     {
       "index": 232,
@@ -4079,11 +4079,11 @@
       "tier": null,
       "zone_id": "verdant_expanse",
       "source": "data/content/boss_challenges.json",
-      "art_status": "placeholder",
+      "art_status": "svg_final",
       "svg": "svg/trophy_verdant_maw_tusk.svg",
       "png_sizes": [],
-      "integration_status": "frontend_mapped_placeholder",
-      "review_status": "needs_final_art"
+      "integration_status": "frontend_mapped_verified",
+      "review_status": "awaiting_user_review"
     },
     {
       "index": 233,
@@ -4093,11 +4093,11 @@
       "tier": null,
       "zone_id": "crystal_rift",
       "source": "data/content/boss_challenges.json",
-      "art_status": "placeholder",
+      "art_status": "svg_final",
       "svg": "svg/sigil_crystal_rift.svg",
       "png_sizes": [],
-      "integration_status": "frontend_mapped_placeholder",
-      "review_status": "needs_final_art"
+      "integration_status": "frontend_mapped_verified",
+      "review_status": "awaiting_user_review"
     },
     {
       "index": 234,
@@ -4107,11 +4107,11 @@
       "tier": null,
       "zone_id": "crystal_rift",
       "source": "data/content/boss_challenges.json",
-      "art_status": "placeholder",
+      "art_status": "svg_final",
       "svg": "svg/trophy_crystal_king_prism.svg",
       "png_sizes": [],
-      "integration_status": "frontend_mapped_placeholder",
-      "review_status": "needs_final_art"
+      "integration_status": "frontend_mapped_verified",
+      "review_status": "awaiting_user_review"
     },
     {
       "index": 235,
@@ -4121,11 +4121,11 @@
       "tier": null,
       "zone_id": "crystal_rift",
       "source": "data/content/boss_challenges.json",
-      "art_status": "placeholder",
+      "art_status": "svg_final",
       "svg": "svg/trophy_rift_sovereign_core.svg",
       "png_sizes": [],
-      "integration_status": "frontend_mapped_placeholder",
-      "review_status": "needs_final_art"
+      "integration_status": "frontend_mapped_verified",
+      "review_status": "awaiting_user_review"
     },
     {
       "index": 236,
@@ -4135,11 +4135,11 @@
       "tier": null,
       "zone_id": "voidborne_citadel",
       "source": "data/content/boss_challenges.json",
-      "art_status": "placeholder",
+      "art_status": "svg_final",
       "svg": "svg/sigil_voidborne_citadel.svg",
       "png_sizes": [],
-      "integration_status": "frontend_mapped_placeholder",
-      "review_status": "needs_final_art"
+      "integration_status": "frontend_mapped_verified",
+      "review_status": "awaiting_user_review"
     },
     {
       "index": 237,
@@ -4149,11 +4149,11 @@
       "tier": null,
       "zone_id": "voidborne_citadel",
       "source": "data/content/boss_challenges.json",
-      "art_status": "placeholder",
+      "art_status": "svg_final",
       "svg": "svg/trophy_null_commander_banner.svg",
       "png_sizes": [],
-      "integration_status": "frontend_mapped_placeholder",
-      "review_status": "needs_final_art"
+      "integration_status": "frontend_mapped_verified",
+      "review_status": "awaiting_user_review"
     },
     {
       "index": 238,
@@ -4163,11 +4163,11 @@
       "tier": null,
       "zone_id": "voidborne_citadel",
       "source": "data/content/boss_challenges.json",
-      "art_status": "placeholder",
+      "art_status": "svg_final",
       "svg": "svg/trophy_void_herald_horn.svg",
       "png_sizes": [],
-      "integration_status": "frontend_mapped_placeholder",
-      "review_status": "needs_final_art"
+      "integration_status": "frontend_mapped_verified",
+      "review_status": "awaiting_user_review"
     },
     {
       "index": 239,
@@ -4177,11 +4177,11 @@
       "tier": null,
       "zone_id": "astral_wastes",
       "source": "data/content/boss_challenges.json",
-      "art_status": "placeholder",
+      "art_status": "svg_final",
       "svg": "svg/sigil_astral_wastes.svg",
       "png_sizes": [],
-      "integration_status": "frontend_mapped_placeholder",
-      "review_status": "needs_final_art"
+      "integration_status": "frontend_mapped_verified",
+      "review_status": "awaiting_user_review"
     },
     {
       "index": 240,
@@ -4191,11 +4191,11 @@
       "tier": null,
       "zone_id": "astral_wastes",
       "source": "data/content/boss_challenges.json",
-      "art_status": "placeholder",
+      "art_status": "svg_final",
       "svg": "svg/trophy_astral_devourer_maw.svg",
       "png_sizes": [],
-      "integration_status": "frontend_mapped_placeholder",
-      "review_status": "needs_final_art"
+      "integration_status": "frontend_mapped_verified",
+      "review_status": "awaiting_user_review"
     },
     {
       "index": 241,
@@ -4205,11 +4205,11 @@
       "tier": null,
       "zone_id": "astral_wastes",
       "source": "data/content/boss_challenges.json",
-      "art_status": "placeholder",
+      "art_status": "svg_final",
       "svg": "svg/trophy_last_star_ember.svg",
       "png_sizes": [],
-      "integration_status": "frontend_mapped_placeholder",
-      "review_status": "needs_final_art"
+      "integration_status": "frontend_mapped_verified",
+      "review_status": "awaiting_user_review"
     }
   ],
   "integration_note": "207 canonical catalogue items plus Aether Dust. Twelve obsolete name-based inventory IDs are retired, not merged. Legacy drawings archived outside the active collection."

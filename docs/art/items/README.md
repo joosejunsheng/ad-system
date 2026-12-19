@@ -1,5 +1,18 @@
 # Item artwork — First Forge
 
+## Soft storybook redraw — 2026-12-19 (decision 130)
+
+All **241 item SVGs** are redrawn in the equipment style (decision 128) by `tools/item_art.py`, with the same IDs and filenames. That includes final art for the 33 Sigils and trophies that were placeholders. Materials share the equipment palettes of their tier: ores and bars match the metal, logs the wood, gems the jewellery stones.
+
+**PNG exports are retired.** `png/`, `verification.json`, `render-checks-*.json`, `TRACKER.md` and the HTML sheets below describe the old art and are stale. `python3 validate.py` now checks the SVG masters only.
+
+To change an icon, edit `tools/item_art.py`, then:
+1. Run `python3 tools/item_art.py`. Add `--preview-dir DIR` to write per-family review sheets.
+2. Run `python3 docs/art/items/validate.py`.
+3. In ad-frontend, run `npm run items:sync` and `npm run items:check`.
+
+Sections below are history.
+
 ## Boss Sigil and trophy placeholders — 2026-12-18 (decision 120)
 
 The manifest now lists **241 items: 208 with final art and 33 placeholders** for the Sigils and trophies of Ironroot Quarry through Astral Wastes. Placeholders come from `tools/art_placeholders.py`, carry `art_status: "placeholder"`, have no PNGs, and are synced to the frontend like final art. The full list and replacement steps are in [`../MISSING_ART.md`](../MISSING_ART.md).

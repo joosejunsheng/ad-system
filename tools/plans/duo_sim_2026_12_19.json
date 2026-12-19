@@ -1,0 +1,1448 @@
+{
+  "schemaVersion": "duo-sim-v1",
+  "bossId": "hearthmeadow_boss_01_mossback_the_pantry_thief",
+  "bossMaxHp": 6909,
+  "kind": "elite",
+  "healCap": 30,
+  "oldRules": {
+    "minMembers": 2,
+    "maxMembers": 6,
+    "monsterHpPerExtraMember": 0.6,
+    "monsterAttackPerExtraMember": 0.06,
+    "xpPerExtraMember": 0,
+    "eligibleSharePercent": 60,
+    "equalSplitWeight": 0.5,
+    "duoBossHpMultiplier": 1.6
+  },
+  "newRules": {
+    "minMembers": 2,
+    "maxMembers": 6,
+    "monsterHpPerExtraMember": 1,
+    "monsterAttackPerExtraMember": 0.1,
+    "xpPerExtraMember": 0.1,
+    "eligibleSharePercent": 40,
+    "equalSplitWeight": 0.5,
+    "duoBossHpMultiplier": 2.25
+  },
+  "rows": [
+    {
+      "level": 6,
+      "secondHunterLevelsBehind": 0,
+      "soloWin": 0.00625,
+      "soloDied": 0.9937499999999816,
+      "soloTimedOut": 0,
+      "soloAverageSeconds": 77.40085604019828,
+      "soloWinSecondHunter": 0.00625,
+      "oldRules": {
+        "win": 0.9999999999999999,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.4995187036366925,
+          0.5004812963633074
+        ],
+        "healsPerFight": [
+          24.985499999999995,
+          23.798000000000002
+        ],
+        "averageSeconds": 75.59987903468163
+      },
+      "newRules": {
+        "win": 0.143,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.48893836785100464,
+          0.5110616321489954
+        ],
+        "healsPerFight": [
+          29.86475,
+          29.920749999999998
+        ],
+        "averageSeconds": 102.66953423804898
+      },
+      "pairs": 10,
+      "seedsPerPair": 400
+    },
+    {
+      "level": 6,
+      "secondHunterLevelsBehind": 3,
+      "soloWin": 0.00625,
+      "soloDied": 0.9937499999999816,
+      "soloTimedOut": 0,
+      "soloAverageSeconds": 77.40085604019828,
+      "soloWinSecondHunter": 0,
+      "oldRules": {
+        "win": 0.9985937500000002,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.5110660738201195,
+          0.48893392617988035
+        ],
+        "healsPerFight": [
+          25.4328125,
+          24.37390625
+        ],
+        "averageSeconds": 77.2237585459396
+      },
+      "newRules": {
+        "win": 0.060000000000000005,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.5069035955394757,
+          0.49309640446052416
+        ],
+        "healsPerFight": [
+          29.874375,
+          29.75515625000001
+        ],
+        "averageSeconds": 101.62247798344053
+      },
+      "pairs": 16,
+      "seedsPerPair": 400
+    },
+    {
+      "level": 6,
+      "secondHunterLevelsBehind": 6,
+      "soloWin": 0.00625,
+      "soloDied": 0.9937499999999816,
+      "soloTimedOut": 0,
+      "soloAverageSeconds": 77.40085604019828,
+      "soloWinSecondHunter": 0,
+      "oldRules": {
+        "win": 0.97,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.5404105887672984,
+          0.45958941123270125
+        ],
+        "healsPerFight": [
+          27.032656250000002,
+          25.704687499999995
+        ],
+        "averageSeconds": 81.71092253153094
+      },
+      "newRules": {
+        "win": 0.00453125,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.5403329587334602,
+          0.45966704126653984
+        ],
+        "healsPerFight": [
+          29.87375,
+          29.462656249999995
+        ],
+        "averageSeconds": 100.89328718266997
+      },
+      "pairs": 16,
+      "seedsPerPair": 400
+    },
+    {
+      "level": 7,
+      "secondHunterLevelsBehind": 0,
+      "soloWin": 0.013125,
+      "soloDied": 0.9868749999999817,
+      "soloTimedOut": 0,
+      "soloAverageSeconds": 78.08674368006557,
+      "soloWinSecondHunter": 0.013125,
+      "oldRules": {
+        "win": 0.9999999999999999,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.5001790980640491,
+          0.49982090193595086
+        ],
+        "healsPerFight": [
+          24.5715,
+          23.472249999999995
+        ],
+        "averageSeconds": 74.56012450974532
+      },
+      "newRules": {
+        "win": 0.2375,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.48985197981787865,
+          0.5101480201821214
+        ],
+        "healsPerFight": [
+          29.856500000000004,
+          29.912
+        ],
+        "averageSeconds": 102.80520180218363
+      },
+      "pairs": 10,
+      "seedsPerPair": 400
+    },
+    {
+      "level": 7,
+      "secondHunterLevelsBehind": 3,
+      "soloWin": 0.013125,
+      "soloDied": 0.9868749999999817,
+      "soloTimedOut": 0,
+      "soloAverageSeconds": 78.08674368006557,
+      "soloWinSecondHunter": 0.00125,
+      "oldRules": {
+        "win": 0.9995312500000001,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.5107971259614942,
+          0.4892028740385058
+        ],
+        "healsPerFight": [
+          25.06390625,
+          23.97515625
+        ],
+        "averageSeconds": 76.05081970030174
+      },
+      "newRules": {
+        "win": 0.11375,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.506439926538582,
+          0.49356007346141795
+        ],
+        "healsPerFight": [
+          29.90125000000001,
+          29.824531250000003
+        ],
+        "averageSeconds": 102.27381524263966
+      },
+      "pairs": 16,
+      "seedsPerPair": 400
+    },
+    {
+      "level": 7,
+      "secondHunterLevelsBehind": 6,
+      "soloWin": 0.013125,
+      "soloDied": 0.9868749999999817,
+      "soloTimedOut": 0,
+      "soloAverageSeconds": 78.08674368006557,
+      "soloWinSecondHunter": 0,
+      "oldRules": {
+        "win": 0.97953125,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.5439458511254154,
+          0.45605414887458456
+        ],
+        "healsPerFight": [
+          26.801875,
+          25.50453125
+        ],
+        "averageSeconds": 81.08791120100541
+      },
+      "newRules": {
+        "win": 0.010625000000000002,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.5461258197392914,
+          0.45387418026070864
+        ],
+        "healsPerFight": [
+          29.934375,
+          29.4784375
+        ],
+        "averageSeconds": 101.36172092939213
+      },
+      "pairs": 16,
+      "seedsPerPair": 400
+    },
+    {
+      "level": 8,
+      "secondHunterLevelsBehind": 0,
+      "soloWin": 0.020625000000000004,
+      "soloDied": 0.9793749999999819,
+      "soloTimedOut": 0,
+      "soloAverageSeconds": 78.32635688827166,
+      "soloWinSecondHunter": 0.020625000000000004,
+      "oldRules": {
+        "win": 0.9999999999999999,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.5004188755201737,
+          0.4995811244798262
+        ],
+        "healsPerFight": [
+          24.223,
+          23.03375
+        ],
+        "averageSeconds": 73.58066019446451
+      },
+      "newRules": {
+        "win": 0.35624999999999996,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.4908964130968065,
+          0.5091035869031935
+        ],
+        "healsPerFight": [
+          29.872999999999998,
+          29.893
+        ],
+        "averageSeconds": 102.51516493676924
+      },
+      "pairs": 10,
+      "seedsPerPair": 400
+    },
+    {
+      "level": 8,
+      "secondHunterLevelsBehind": 3,
+      "soloWin": 0.020625000000000004,
+      "soloDied": 0.9793749999999819,
+      "soloTimedOut": 0,
+      "soloAverageSeconds": 78.32635688827166,
+      "soloWinSecondHunter": 0.003125,
+      "oldRules": {
+        "win": 1,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.5106686352225431,
+          0.4893313647774568
+        ],
+        "healsPerFight": [
+          24.7365625,
+          23.5575
+        ],
+        "averageSeconds": 74.91085676299126
+      },
+      "newRules": {
+        "win": 0.18546875000000004,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.5063463242344503,
+          0.49365367576554975
+        ],
+        "healsPerFight": [
+          29.925312500000008,
+          29.827968750000004
+        ],
+        "averageSeconds": 102.36039149321121
+      },
+      "pairs": 16,
+      "seedsPerPair": 400
+    },
+    {
+      "level": 8,
+      "secondHunterLevelsBehind": 6,
+      "soloWin": 0.020625000000000004,
+      "soloDied": 0.9793749999999819,
+      "soloTimedOut": 0,
+      "soloAverageSeconds": 78.32635688827166,
+      "soloWinSecondHunter": 0,
+      "oldRules": {
+        "win": 0.9915624999999999,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.5434480813179247,
+          0.45655191868207523
+        ],
+        "healsPerFight": [
+          26.347500000000004,
+          25.198125000000005
+        ],
+        "averageSeconds": 79.8202381227481
+      },
+      "newRules": {
+        "win": 0.02203125000000001,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.5467016829747047,
+          0.4532983170252953
+        ],
+        "healsPerFight": [
+          29.941093749999997,
+          29.544531250000002
+        ],
+        "averageSeconds": 101.85426091736018
+      },
+      "pairs": 16,
+      "seedsPerPair": 400
+    },
+    {
+      "level": 9,
+      "secondHunterLevelsBehind": 0,
+      "soloWin": 0.04375,
+      "soloDied": 0.9562499999999824,
+      "soloTimedOut": 0,
+      "soloAverageSeconds": 78.99133599253962,
+      "soloWinSecondHunter": 0.04375,
+      "oldRules": {
+        "win": 0.9999999999999999,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.49899776099149634,
+          0.5010022390085037
+        ],
+        "healsPerFight": [
+          23.6835,
+          22.4815
+        ],
+        "averageSeconds": 72.26125668548518
+      },
+      "newRules": {
+        "win": 0.52725,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.49043609965678064,
+          0.5095639003432193
+        ],
+        "healsPerFight": [
+          29.872000000000007,
+          29.845000000000002
+        ],
+        "averageSeconds": 101.78705679339123
+      },
+      "pairs": 10,
+      "seedsPerPair": 400
+    },
+    {
+      "level": 9,
+      "secondHunterLevelsBehind": 3,
+      "soloWin": 0.04375,
+      "soloDied": 0.9562499999999824,
+      "soloTimedOut": 0,
+      "soloAverageSeconds": 78.99133599253962,
+      "soloWinSecondHunter": 0.00625,
+      "oldRules": {
+        "win": 1,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.5121244854803695,
+          0.4878755145196305
+        ],
+        "healsPerFight": [
+          24.399843749999995,
+          23.250312499999996
+        ],
+        "averageSeconds": 74.00303489799118
+      },
+      "newRules": {
+        "win": 0.31328124999999996,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.5079002443144824,
+          0.49209975568551756
+        ],
+        "healsPerFight": [
+          29.92921875,
+          29.847656249999996
+        ],
+        "averageSeconds": 102.49260050053319
+      },
+      "pairs": 16,
+      "seedsPerPair": 400
+    },
+    {
+      "level": 9,
+      "secondHunterLevelsBehind": 6,
+      "soloWin": 0.04375,
+      "soloDied": 0.9562499999999824,
+      "soloTimedOut": 0,
+      "soloAverageSeconds": 78.99133599253962,
+      "soloWinSecondHunter": 0,
+      "oldRules": {
+        "win": 1,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.5222184277184727,
+          0.4777815722815274
+        ],
+        "healsPerFight": [
+          24.85125,
+          23.775468749999995
+        ],
+        "averageSeconds": 75.37402189422866
+      },
+      "newRules": {
+        "win": 0.16203125,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.524337479817395,
+          0.47566252018260513
+        ],
+        "healsPerFight": [
+          29.949218749999996,
+          29.693281250000002
+        ],
+        "averageSeconds": 102.28889489563166
+      },
+      "pairs": 16,
+      "seedsPerPair": 400
+    },
+    {
+      "level": 10,
+      "secondHunterLevelsBehind": 0,
+      "soloWin": 0.06937499999999999,
+      "soloDied": 0.9306249999999829,
+      "soloTimedOut": 0,
+      "soloAverageSeconds": 79.89690515659139,
+      "soloWinSecondHunter": 0.06937499999999999,
+      "oldRules": {
+        "win": 0.9999999999999999,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.4985744979193053,
+          0.5014255020806947
+        ],
+        "healsPerFight": [
+          23.40675,
+          22.194499999999998
+        ],
+        "averageSeconds": 71.60700409981645
+      },
+      "newRules": {
+        "win": 0.6779999999999999,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.492064182692679,
+          0.5079358173073211
+        ],
+        "healsPerFight": [
+          29.881750000000004,
+          29.79525
+        ],
+        "averageSeconds": 101.19444822686658
+      },
+      "pairs": 10,
+      "seedsPerPair": 400
+    },
+    {
+      "level": 10,
+      "secondHunterLevelsBehind": 3,
+      "soloWin": 0.06937499999999999,
+      "soloDied": 0.9306249999999829,
+      "soloTimedOut": 0,
+      "soloAverageSeconds": 79.89690515659139,
+      "soloWinSecondHunter": 0.013125,
+      "oldRules": {
+        "win": 1,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.510994945268681,
+          0.489005054731319
+        ],
+        "healsPerFight": [
+          23.990000000000002,
+          22.859843750000003
+        ],
+        "averageSeconds": 73.08479717945377
+      },
+      "newRules": {
+        "win": 0.4554687499999999,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.5083199410623385,
+          0.49168005893766165
+        ],
+        "healsPerFight": [
+          29.9271875,
+          29.83046875
+        ],
+        "averageSeconds": 102.20353839131373
+      },
+      "pairs": 16,
+      "seedsPerPair": 400
+    },
+    {
+      "level": 10,
+      "secondHunterLevelsBehind": 6,
+      "soloWin": 0.06937499999999999,
+      "soloDied": 0.9306249999999829,
+      "soloTimedOut": 0,
+      "soloAverageSeconds": 79.89690515659139,
+      "soloWinSecondHunter": 0.00125,
+      "oldRules": {
+        "win": 1,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.521083233444906,
+          0.4789167665550938
+        ],
+        "healsPerFight": [
+          24.49765625,
+          23.432968749999993
+        ],
+        "averageSeconds": 74.46531347023407
+      },
+      "newRules": {
+        "win": 0.27781249999999996,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.523867714609139,
+          0.47613228539086105
+        ],
+        "healsPerFight": [
+          29.958281250000006,
+          29.7453125
+        ],
+        "averageSeconds": 102.517078598625
+      },
+      "pairs": 16,
+      "seedsPerPair": 400
+    },
+    {
+      "level": 11,
+      "secondHunterLevelsBehind": 0,
+      "soloWin": 0.09375,
+      "soloDied": 0.9062499999999835,
+      "soloTimedOut": 0,
+      "soloAverageSeconds": 80.66846928543951,
+      "soloWinSecondHunter": 0.09375,
+      "oldRules": {
+        "win": 0.9999999999999999,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.49854340057897617,
+          0.5014565994210239
+        ],
+        "healsPerFight": [
+          23.056,
+          21.862249999999996
+        ],
+        "averageSeconds": 70.67943429472993
+      },
+      "newRules": {
+        "win": 0.8009999999999999,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.4938603039694144,
+          0.5061396960305856
+        ],
+        "healsPerFight": [
+          29.86125,
+          29.719250000000002
+        ],
+        "averageSeconds": 100.0434215667788
+      },
+      "pairs": 10,
+      "seedsPerPair": 400
+    },
+    {
+      "level": 11,
+      "secondHunterLevelsBehind": 3,
+      "soloWin": 0.09375,
+      "soloDied": 0.9062499999999835,
+      "soloTimedOut": 0,
+      "soloAverageSeconds": 80.66846928543951,
+      "soloWinSecondHunter": 0.020625000000000004,
+      "oldRules": {
+        "win": 1,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.5106510934955676,
+          0.4893489065044323
+        ],
+        "healsPerFight": [
+          23.552187500000002,
+          22.395156250000003
+        ],
+        "averageSeconds": 72.00736557353378
+      },
+      "newRules": {
+        "win": 0.6207812499999998,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.5092439790968033,
+          0.4907560209031968
+        ],
+        "healsPerFight": [
+          29.925781249999996,
+          29.772343749999997
+        ],
+        "averageSeconds": 101.35606534695572
+      },
+      "pairs": 16,
+      "seedsPerPair": 400
+    },
+    {
+      "level": 11,
+      "secondHunterLevelsBehind": 6,
+      "soloWin": 0.09375,
+      "soloDied": 0.9062499999999835,
+      "soloTimedOut": 0,
+      "soloAverageSeconds": 80.66846928543951,
+      "soloWinSecondHunter": 0.003125,
+      "oldRules": {
+        "win": 1,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.520267380586213,
+          0.47973261941378703
+        ],
+        "healsPerFight": [
+          24.17453125000001,
+          23.052656250000005
+        ],
+        "averageSeconds": 73.51428116201534
+      },
+      "newRules": {
+        "win": 0.4,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.5238713687140826,
+          0.4761286312859175
+        ],
+        "healsPerFight": [
+          29.961875000000003,
+          29.73875
+        ],
+        "averageSeconds": 102.20316660021783
+      },
+      "pairs": 16,
+      "seedsPerPair": 400
+    },
+    {
+      "level": 12,
+      "secondHunterLevelsBehind": 0,
+      "soloWin": 0.448125,
+      "soloDied": 0.551874999999991,
+      "soloTimedOut": 0,
+      "soloAverageSeconds": 79.14720781324418,
+      "soloWinSecondHunter": 0.448125,
+      "oldRules": {
+        "win": 0.9999999999999999,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.4955420662203723,
+          0.504457933779628
+        ],
+        "healsPerFight": [
+          21.528500000000005,
+          20.45375
+        ],
+        "averageSeconds": 66.60834484075697
+      },
+      "newRules": {
+        "win": 0.93475,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.49385556062937214,
+          0.5061444393706278
+        ],
+        "healsPerFight": [
+          29.412249999999997,
+          28.970000000000002
+        ],
+        "averageSeconds": 93.68573167111009
+      },
+      "pairs": 10,
+      "seedsPerPair": 400
+    },
+    {
+      "level": 12,
+      "secondHunterLevelsBehind": 3,
+      "soloWin": 0.448125,
+      "soloDied": 0.551874999999991,
+      "soloTimedOut": 0,
+      "soloAverageSeconds": 79.14720781324418,
+      "soloWinSecondHunter": 0.04375,
+      "oldRules": {
+        "win": 1,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.5213292134069119,
+          0.4786707865930885
+        ],
+        "healsPerFight": [
+          22.424843750000008,
+          21.49265625
+        ],
+        "averageSeconds": 69.31059400791217
+      },
+      "newRules": {
+        "win": 0.8218749999999999,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.5202126920571117,
+          0.4797873079428882
+        ],
+        "healsPerFight": [
+          29.75453125,
+          29.5315625
+        ],
+        "averageSeconds": 97.72187275300539
+      },
+      "pairs": 16,
+      "seedsPerPair": 400
+    },
+    {
+      "level": 12,
+      "secondHunterLevelsBehind": 6,
+      "soloWin": 0.448125,
+      "soloDied": 0.551874999999991,
+      "soloTimedOut": 0,
+      "soloAverageSeconds": 79.14720781324418,
+      "soloWinSecondHunter": 0.00625,
+      "oldRules": {
+        "win": 1,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.5327451177175686,
+          0.4672548822824314
+        ],
+        "healsPerFight": [
+          23.03765625,
+          21.960312499999997
+        ],
+        "averageSeconds": 70.77844137716708
+      },
+      "newRules": {
+        "win": 0.6548437500000001,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.5341928520457623,
+          0.4658071479542378
+        ],
+        "healsPerFight": [
+          29.876093750000006,
+          29.591406249999995
+        ],
+        "averageSeconds": 99.56031545355145
+      },
+      "pairs": 16,
+      "seedsPerPair": 400
+    },
+    {
+      "level": 13,
+      "secondHunterLevelsBehind": 0,
+      "soloWin": 0.545625,
+      "soloDied": 0.4543749999999931,
+      "soloTimedOut": 0,
+      "soloAverageSeconds": 78.90248245832296,
+      "soloWinSecondHunter": 0.545625,
+      "oldRules": {
+        "win": 0.9999999999999999,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.49480900578975906,
+          0.505190994210241
+        ],
+        "healsPerFight": [
+          21.329250000000002,
+          20.15575
+        ],
+        "averageSeconds": 65.74009893744692
+      },
+      "newRules": {
+        "win": 0.961,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.49311476747085226,
+          0.5068852325291477
+        ],
+        "healsPerFight": [
+          29.23125,
+          28.692
+        ],
+        "averageSeconds": 92.47397493171302
+      },
+      "pairs": 10,
+      "seedsPerPair": 400
+    },
+    {
+      "level": 13,
+      "secondHunterLevelsBehind": 3,
+      "soloWin": 0.545625,
+      "soloDied": 0.4543749999999931,
+      "soloTimedOut": 0,
+      "soloAverageSeconds": 78.90248245832296,
+      "soloWinSecondHunter": 0.06937499999999999,
+      "oldRules": {
+        "win": 1,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.5220825323412351,
+          0.47791746765876525
+        ],
+        "healsPerFight": [
+          22.192031249999996,
+          21.229218749999998
+        ],
+        "averageSeconds": 68.53915765795189
+      },
+      "newRules": {
+        "win": 0.8960937499999999,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.5214269132294322,
+          0.4785730867705676
+        ],
+        "healsPerFight": [
+          29.69859375,
+          29.345468749999995
+        ],
+        "averageSeconds": 96.46993555411673
+      },
+      "pairs": 16,
+      "seedsPerPair": 400
+    },
+    {
+      "level": 13,
+      "secondHunterLevelsBehind": 6,
+      "soloWin": 0.545625,
+      "soloDied": 0.4543749999999931,
+      "soloTimedOut": 0,
+      "soloAverageSeconds": 78.90248245832296,
+      "soloWinSecondHunter": 0.013125,
+      "oldRules": {
+        "win": 1,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.5324357839922207,
+          0.4675642160077795
+        ],
+        "healsPerFight": [
+          22.629375,
+          21.696093750000003
+        ],
+        "averageSeconds": 69.85908175264562
+      },
+      "newRules": {
+        "win": 0.7720312500000001,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.5338389124130255,
+          0.4661610875869745
+        ],
+        "healsPerFight": [
+          29.801093749999996,
+          29.54078125
+        ],
+        "averageSeconds": 98.30131020862736
+      },
+      "pairs": 16,
+      "seedsPerPair": 400
+    },
+    {
+      "level": 14,
+      "secondHunterLevelsBehind": 0,
+      "soloWin": 0.635,
+      "soloDied": 0.364999999999995,
+      "soloTimedOut": 0,
+      "soloAverageSeconds": 78.68982896463609,
+      "soloWinSecondHunter": 0.635,
+      "oldRules": {
+        "win": 0.9999999999999999,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.49584951148905365,
+          0.5041504885109467
+        ],
+        "healsPerFight": [
+          20.910749999999997,
+          19.791000000000004
+        ],
+        "averageSeconds": 64.67860163312906
+      },
+      "newRules": {
+        "win": 0.98325,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.4946488513815404,
+          0.5053511486184595
+        ],
+        "healsPerFight": [
+          29.096249999999998,
+          28.42625
+        ],
+        "averageSeconds": 91.11258595416817
+      },
+      "pairs": 10,
+      "seedsPerPair": 400
+    },
+    {
+      "level": 14,
+      "secondHunterLevelsBehind": 3,
+      "soloWin": 0.635,
+      "soloDied": 0.364999999999995,
+      "soloTimedOut": 0,
+      "soloAverageSeconds": 78.68982896463609,
+      "soloWinSecondHunter": 0.09375,
+      "oldRules": {
+        "win": 1,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.5226804211145295,
+          0.47731957888547066
+        ],
+        "healsPerFight": [
+          21.87265625,
+          20.822187500000005
+        ],
+        "averageSeconds": 67.52012564623548
+      },
+      "newRules": {
+        "win": 0.9471875,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.5222554713025005,
+          0.47774452869749945
+        ],
+        "healsPerFight": [
+          29.576249999999998,
+          29.17703124999999
+        ],
+        "averageSeconds": 95.00055300309053
+      },
+      "pairs": 16,
+      "seedsPerPair": 400
+    },
+    {
+      "level": 14,
+      "secondHunterLevelsBehind": 6,
+      "soloWin": 0.635,
+      "soloDied": 0.364999999999995,
+      "soloTimedOut": 0,
+      "soloAverageSeconds": 78.68982896463609,
+      "soloWinSecondHunter": 0.020625000000000004,
+      "oldRules": {
+        "win": 1,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.5328776347928359,
+          0.4671223652071643
+        ],
+        "healsPerFight": [
+          22.260781249999997,
+          21.304218749999997
+        ],
+        "averageSeconds": 68.79319378993345
+      },
+      "newRules": {
+        "win": 0.86859375,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.5342434407406389,
+          0.4657565592593612
+        ],
+        "healsPerFight": [
+          29.727656249999995,
+          29.382031249999997
+        ],
+        "averageSeconds": 96.90524468273054
+      },
+      "pairs": 16,
+      "seedsPerPair": 400
+    },
+    {
+      "level": 15,
+      "secondHunterLevelsBehind": 0,
+      "soloWin": 0.73375,
+      "soloDied": 0.2662499999999971,
+      "soloTimedOut": 0,
+      "soloAverageSeconds": 78.44938447454783,
+      "soloWinSecondHunter": 0.73375,
+      "oldRules": {
+        "win": 0.9999999999999999,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.495637936493577,
+          0.5043620635064231
+        ],
+        "healsPerFight": [
+          20.6055,
+          19.520500000000002
+        ],
+        "averageSeconds": 64.07271751605298
+      },
+      "newRules": {
+        "win": 0.9914999999999999,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.49486684554147925,
+          0.5051331544585209
+        ],
+        "healsPerFight": [
+          28.934,
+          28.217999999999996
+        ],
+        "averageSeconds": 90.1399611555948
+      },
+      "pairs": 10,
+      "seedsPerPair": 400
+    },
+    {
+      "level": 15,
+      "secondHunterLevelsBehind": 3,
+      "soloWin": 0.73375,
+      "soloDied": 0.2662499999999971,
+      "soloTimedOut": 0,
+      "soloAverageSeconds": 78.44938447454783,
+      "soloWinSecondHunter": 0.448125,
+      "oldRules": {
+        "win": 1,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.5106116988194322,
+          0.4893883011805679
+        ],
+        "healsPerFight": [
+          21.1803125,
+          20.024375000000003
+        ],
+        "averageSeconds": 65.35825443391768
+      },
+      "newRules": {
+        "win": 0.98171875,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.5099319183260048,
+          0.49006808167399524
+        ],
+        "healsPerFight": [
+          29.202968750000004,
+          28.603749999999994
+        ],
+        "averageSeconds": 91.7690600227031
+      },
+      "pairs": 16,
+      "seedsPerPair": 400
+    },
+    {
+      "level": 15,
+      "secondHunterLevelsBehind": 6,
+      "soloWin": 0.73375,
+      "soloDied": 0.2662499999999971,
+      "soloTimedOut": 0,
+      "soloAverageSeconds": 78.44938447454783,
+      "soloWinSecondHunter": 0.04375,
+      "oldRules": {
+        "win": 1,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.5309800185453235,
+          0.4690199814546766
+        ],
+        "healsPerFight": [
+          21.93640625,
+          21.043437499999996
+        ],
+        "averageSeconds": 67.94528093479343
+      },
+      "newRules": {
+        "win": 0.9270312500000002,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.531658641670376,
+          0.468341358329624
+        ],
+        "healsPerFight": [
+          29.59812500000001,
+          29.231250000000003
+        ],
+        "averageSeconds": 95.57935176880584
+      },
+      "pairs": 16,
+      "seedsPerPair": 400
+    },
+    {
+      "level": 16,
+      "secondHunterLevelsBehind": 0,
+      "soloWin": 0.7725,
+      "soloDied": 0.2274999999999979,
+      "soloTimedOut": 0,
+      "soloAverageSeconds": 77.84728463027947,
+      "soloWinSecondHunter": 0.7725,
+      "oldRules": {
+        "win": 0.9999999999999999,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.49480090917315017,
+          0.5051990908268499
+        ],
+        "healsPerFight": [
+          20.244749999999996,
+          19.30325
+        ],
+        "averageSeconds": 63.51608375337191
+      },
+      "newRules": {
+        "win": 0.9937499999999999,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.4941393667736852,
+          0.5058606332263149
+        ],
+        "healsPerFight": [
+          28.643000000000004,
+          28.021500000000003
+        ],
+        "averageSeconds": 89.13639434834307
+      },
+      "pairs": 10,
+      "seedsPerPair": 400
+    },
+    {
+      "level": 16,
+      "secondHunterLevelsBehind": 3,
+      "soloWin": 0.7725,
+      "soloDied": 0.2274999999999979,
+      "soloTimedOut": 0,
+      "soloAverageSeconds": 77.84728463027947,
+      "soloWinSecondHunter": 0.545625,
+      "oldRules": {
+        "win": 1,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.5095453286140773,
+          0.49045467138592275
+        ],
+        "healsPerFight": [
+          20.687500000000004,
+          19.7640625
+        ],
+        "averageSeconds": 64.44794979341229
+      },
+      "newRules": {
+        "win": 0.98921875,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.5091673383226967,
+          0.49083266167730344
+        ],
+        "healsPerFight": [
+          28.991718750000008,
+          28.454531250000002
+        ],
+        "averageSeconds": 90.70993411033044
+      },
+      "pairs": 16,
+      "seedsPerPair": 400
+    },
+    {
+      "level": 16,
+      "secondHunterLevelsBehind": 6,
+      "soloWin": 0.7725,
+      "soloDied": 0.2274999999999979,
+      "soloTimedOut": 0,
+      "soloAverageSeconds": 77.84728463027947,
+      "soloWinSecondHunter": 0.06937499999999999,
+      "oldRules": {
+        "win": 1,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.5314016984801894,
+          0.4685983015198111
+        ],
+        "healsPerFight": [
+          21.7109375,
+          20.799062499999994
+        ],
+        "averageSeconds": 67.28223710921806
+      },
+      "newRules": {
+        "win": 0.9551562499999999,
+        "qualifiedOnWins": [
+          1,
+          1
+        ],
+        "damageShare": [
+          0.5316538385370326,
+          0.4683461614629675
+        ],
+        "healsPerFight": [
+          29.483437499999994,
+          29.102812499999995
+        ],
+        "averageSeconds": 94.58789566359829
+      },
+      "pairs": 16,
+      "seedsPerPair": 400
+    }
+  ]
+}
