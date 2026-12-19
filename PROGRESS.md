@@ -1,5 +1,11 @@
 # Project progress
 
+### 2026-12-20 — Regional combat landscapes and Sanctuary art
+
+Added twelve 2172 × 724 regional landscapes plus a Sanctuary courtyard and five destination icons. PNG masters and prompts live under docs/art/{regions,sanctuary}. The frontend uses WebP in public/ui, with regionArt, CombatConsole and Dashboard selecting the images. The mustering hall has its own banners. Preview via /test/region-landscapes.html and /test/sanctuary-art.html in Vite.
+
+Both the staged and workspace builds passed. Browser checks covered all twelve sample boss encounters and the Sanctuary preview. All six workspace shell tests passed. After fixing the isolated checkout paths and four-button assertion, the staged suite passed 145 of 147. Two unrelated artSvgSecurity checks still expect 241 active item SVGs (124 present) and potion_01.svg in its former location. Next step is to reconcile those tests with the existing SVG archives. No deployment.
+
 ### 2026-12-19 — Starter and copper/tin/iron crafted PNG artwork
 
 - Installed PNGs for all 42 recipe equipment identities in tiers 1–3 and the three starter emblems, including the default Copper Sword. Crafted tiers share slot designs with material colors and small details changed. All 90 replaced source/runtime SVGs are archived; no gameplay changes.
