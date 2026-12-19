@@ -1,5 +1,12 @@
 # Project progress
 
+### 2026-12-19 — Zone 1 and zone 2 monster PNG replacement
+
+- Generated and installed all 36 monster portraits for Hearthmeadow and Ironroot Quarry: 24 normals, eight elites and four bosses. Transparent painted artwork follows the approved inventory theme; canonical identity and gameplay are unchanged.
+- `MonsterPortrait`/`MonsterIcon` now fall back from SVG to same-basename PNG, then the generic skull. Removed 36 SVGs from each active source/runtime directory and preserved all 72 originals, including pre-existing edits, in the archive. Source validator supports mixed SVG/PNG masters.
+- Verification: browser visual review of both complete galleries and 36/36 PNG decodes through the production component; all 220 source masters and runtime sync passed; build and nine monster-art tests passed. Non-fatal sandbox websocket and build chunk-size warnings remain. Authenticated gameplay and deployment were not performed.
+- Complete locally. Prompts, provenance, paths and review fixture: [ZONE_1_2_PNG.md](docs/art/monsters/ZONE_1_2_PNG.md). Unrelated workspace changes are preserved.
+
 ### 2026-12-19 — All log and fish PNG replacements
 
 - Installed transparent PNGs for all 20 logs and 20 fish, matching the approved previews; reused four preview images and generated the remaining 36 individually. Canonical IDs, names and gameplay are unchanged.

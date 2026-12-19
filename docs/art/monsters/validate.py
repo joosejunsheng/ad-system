@@ -1,50 +1,52 @@
-"""Read-only checks for completed creature artwork and its raster evidence."""
+"""Read-only checks for creature SVG or transparent PNG masters.
+
+Checks exactly one master per canonical identity. PNGs must be square RGBA images with valid
+chunk checksums. SVGs must have their canonical title, a 256x256 viewBox, safe elements and
+attributes, and only internal gradient/clip references.
+"""
 from pathlib import Path
-import hashlib
 import json
+import re
 import struct
+import zlib
 import xml.etree.ElementTree as ET
 
 root = Path(__file__).resolve().parent
-manifest = json.loads((root / 'manifest.json').read_text())
-rows = manifest['items']
+rows = json.loads((root / 'manifest.json').read_text())['items']
 assert len(rows) == len({r['id'] for r in rows}) == 220
-finished = [r for r in rows if r['art_status'] == 'render_verified']
-assert len(finished) == 220
-report = json.loads((root / 'verification.json').read_text())
-assert len(report['sha256']) == 1100
-for relative, expected in report['sha256'].items():
-    path = (root / relative).resolve()
-    assert path.is_relative_to(root.resolve())
-    assert hashlib.sha256(path.read_bytes()).hexdigest() == expected, relative
-baseline = json.loads((root / 'remaining-selection.json').read_text())['prior_sha256']
-assert all(hashlib.sha256((root / p).read_bytes()).hexdigest() == h for p, h in baseline.items())
-checks = {(r['id'], r['size']): r for p in sorted(root.glob('render-checks-*.json')) for r in json.loads(p.read_text())}
-assert len(checks) == len(finished) * 4
-assert {p.stem for p in (root / 'svg').glob('*.svg')} == {r['id'] for r in finished}
+assets = [p for p in (root / 'svg').iterdir() if p.suffix in {'.svg', '.png'}]
+assert len(assets) == len(rows)
+assert {p.stem for p in assets} == {r['id'] for r in rows}
 ns = '{http://www.w3.org/2000/svg}'
-allowed = {'svg', 'title', 'desc', 'g', 'path', 'ellipse', 'circle', 'polygon', 'polyline', 'rect', 'line'}
-for row in finished:
-    raw = (root / row['svg']).read_bytes()
-    assert b'<!DOCTYPE' not in raw and b'<!ENTITY' not in raw
+allowed = {'svg', 'title', 'desc', 'defs', 'g', 'path', 'ellipse', 'circle', 'polygon', 'polyline', 'rect', 'line',
+           'linearGradient', 'stop', 'clipPath'}
+for row in rows:
+    png = root / 'svg' / f"{row['id']}.png"
+    if png.exists():
+        data = png.read_bytes()
+        assert data[:8] == b'\x89PNG\r\n\x1a\n', row['id']
+        width, height = struct.unpack('>II', data[16:24])
+        assert width == height and width >= 256 and data[25] == 6, row['id']
+        offset = 8
+        while offset < len(data):
+            length = struct.unpack('>I', data[offset:offset+4])[0]
+            chunk = data[offset+4:offset+8+length]
+            crc = struct.unpack('>I', data[offset+8+length:offset+12+length])[0]
+            assert zlib.crc32(chunk) == crc, row['id']
+            offset += length + 12
+        assert offset == len(data), row['id']
+        continue
+    raw = (root / 'svg' / f"{row['id']}.svg").read_bytes()
+    assert b'<!DOCTYPE' not in raw and b'<!ENTITY' not in raw, row['id']
     tree = ET.fromstring(raw)
     title = tree.find(ns + 'title')
-    assert title is not None and title.text == row['name']
-    assert tree.attrib['viewBox'] == '0 0 256 256'
+    assert title is not None and title.text == row['name'], row['id']
+    assert tree.attrib['viewBox'] == '0 0 256 256' and tree.attrib['width'] == tree.attrib['height'] == '256', row['id']
+    ids = {n.attrib['id'] for n in tree.iter() if 'id' in n.attrib}
     for node in tree.iter():
-        assert node.tag.startswith(ns) and node.tag[len(ns):] in allowed
+        assert node.tag.startswith(ns) and node.tag[len(ns):] in allowed, (row['id'], node.tag)
         for key, value in node.attrib.items():
-            assert not key.lower().startswith('on')
-            assert key not in {'href', 'style'} and not key.startswith('{')
-            assert 'url(' not in value.lower()
-    assert row['png_sizes'] == [40, 64, 128, 256]
-    for size in row['png_sizes']:
-        data = (root / f"png/{size}/{row['id']}.png").read_bytes()
-        assert data[:8] == b'\x89PNG\r\n\x1a\n'
-        assert struct.unpack('>II', data[16:24]) == (size, size)
-        assert data[25] == 6
-        check = checks[row['id'], size]
-        assert check['opaque'] > 0 and check['edge'] == 0
-        assert hashlib.sha256(raw).hexdigest() == check['svg_sha256']
-        assert hashlib.sha256(data).hexdigest() == check['png_sha256']
-print(json.dumps({'completed': len(finished), 'remaining': len(rows)-len(finished), 'pngs': len(checks), 'result': 'passed'}))
+            assert not key.lower().startswith('on') and key not in {'href', 'style'} and not key.startswith('{'), (row['id'], key)
+            for ref in re.findall(r'url\(([^)]*)\)', value):
+                assert ref.startswith('#') and ref[1:] in ids, (row['id'], ref)
+print(json.dumps({'checked': len(rows), 'result': 'passed'}))

@@ -1,0 +1,290 @@
+[
+  {
+    "monster_id": "hearthmeadow_normal_01_mossrat",
+    "name": "Mossrat",
+    "zone_id": "hearthmeadow",
+    "rank": "normal",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Mossrat, normal monster from Hearthmeadow, a warm green pastoral woodland. A plump brown woodland rat with moss on its back, round ears, pale muzzle, curved pink tail, tiny leaf tufts, alert mischievous face; four visible animal paws. Normal rank: simple compact silhouette and restrained details."
+  },
+  {
+    "monster_id": "hearthmeadow_normal_02_thistle_sprite",
+    "name": "Thistle Sprite",
+    "zone_id": "hearthmeadow",
+    "rank": "normal",
+    "family": "elemental",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Thistle Sprite, normal monster from Hearthmeadow, a warm green pastoral woodland. A tiny floating thistle elemental with a purple flower head, pale green leaf body, thorny little arms and leaf wings, expressive narrow eyes. Normal rank: simple compact silhouette and restrained details."
+  },
+  {
+    "monster_id": "hearthmeadow_normal_03_pantry_imp",
+    "name": "Pantry Imp",
+    "zone_id": "hearthmeadow",
+    "rank": "normal",
+    "family": "demon",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Pantry Imp, normal monster from Hearthmeadow, a warm green pastoral woodland. A small mischievous burgundy imp with short horns, curled tail, pointed ears and a stolen wooden spoon; patched pantry apron, no lettering. Normal rank: simple compact silhouette and restrained details."
+  },
+  {
+    "monster_id": "hearthmeadow_normal_04_thornback_boar",
+    "name": "Thornback Boar",
+    "zone_id": "hearthmeadow",
+    "rank": "normal",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Thornback Boar, normal monster from Hearthmeadow, a warm green pastoral woodland. A stocky brown wild boar with pale tusks and thorny bramble ridges along its back, four sturdy hooves and determined eyes. Normal rank: simple compact silhouette and restrained details."
+  },
+  {
+    "monster_id": "hearthmeadow_normal_05_copper_beetle",
+    "name": "Copper Beetle",
+    "zone_id": "hearthmeadow",
+    "rank": "normal",
+    "family": "insect",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Copper Beetle, normal monster from Hearthmeadow, a warm green pastoral woodland. A stout six-legged beetle with copper metallic wing cases, small curved mandibles and teal patina seams. Normal rank: simple compact silhouette and restrained details."
+  },
+  {
+    "monster_id": "hearthmeadow_normal_06_lantern_moth",
+    "name": "Lantern Moth",
+    "zone_id": "hearthmeadow",
+    "rank": "normal",
+    "family": "insect",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Lantern Moth, normal monster from Hearthmeadow, a warm green pastoral woodland. A soft golden lantern moth, fluffy cream body, large symmetrical amber wings with simple luminous markings and feathery antennae. Normal rank: simple compact silhouette and restrained details."
+  },
+  {
+    "monster_id": "hearthmeadow_normal_07_willow_rootlurker",
+    "name": "Willow Rootlurker",
+    "zone_id": "hearthmeadow",
+    "rank": "normal",
+    "family": "plant",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Willow Rootlurker, normal monster from Hearthmeadow, a warm green pastoral woodland. A hunched animated willow root monster, tangled wooden arms and legs, drooping willow leaf crest and eyes in knotted bark. Normal rank: simple compact silhouette and restrained details."
+  },
+  {
+    "monster_id": "hearthmeadow_normal_08_hollow_wisp",
+    "name": "Hollow Wisp",
+    "zone_id": "hearthmeadow",
+    "rank": "normal",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Hollow Wisp, normal monster from Hearthmeadow, a warm green pastoral woodland. A small elusive ghostly woodland beast, foxlike body of pale blue mist, four paws, wispy tail and oversized luminous eyes; animal anatomy. Normal rank: simple compact silhouette and restrained details."
+  },
+  {
+    "monster_id": "hearthmeadow_normal_09_meadow_hare",
+    "name": "Meadow Hare",
+    "zone_id": "hearthmeadow",
+    "rank": "normal",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Meadow Hare, normal monster from Hearthmeadow, a warm green pastoral woodland. A lively cream-and-tan hare with tall ears, powerful hind legs, small leaf snagged in fur, crouched ready to spring. Normal rank: simple compact silhouette and restrained details."
+  },
+  {
+    "monster_id": "hearthmeadow_normal_10_barrow_crow",
+    "name": "Barrow Crow",
+    "zone_id": "hearthmeadow",
+    "rank": "normal",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Barrow Crow, normal monster from Hearthmeadow, a warm green pastoral woodland. A charcoal crow with glossy blue-black feathers, pale beak and wary eyes, hunched wings and grasping talons. Normal rank: simple compact silhouette and restrained details."
+  },
+  {
+    "monster_id": "hearthmeadow_normal_11_young_drakelet",
+    "name": "Young Drakelet",
+    "zone_id": "hearthmeadow",
+    "rank": "normal",
+    "family": "dragonkin",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Young Drakelet, normal monster from Hearthmeadow, a warm green pastoral woodland. A small green juvenile dragon with rust-orange wing membranes, short ivory horns, four feet, folded wings and curved tail. Normal rank: simple compact silhouette and restrained details."
+  },
+  {
+    "monster_id": "hearthmeadow_normal_12_bramble_warden",
+    "name": "Bramble Warden",
+    "zone_id": "hearthmeadow",
+    "rank": "normal",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Bramble Warden, normal monster from Hearthmeadow, a warm green pastoral woodland. A sturdy badgerlike woodland beast with coarse brown fur, leafy bramble shoulder growths, thick claws and vigilant face; distinctly animal. Normal rank: simple compact silhouette and restrained details."
+  },
+  {
+    "monster_id": "hearthmeadow_elite_01_thornroot_treant",
+    "name": "Thornroot Treant",
+    "zone_id": "hearthmeadow",
+    "rank": "elite",
+    "family": "plant",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Thornroot Treant, elite monster from Hearthmeadow, a warm green pastoral woodland. A mature broad-shouldered living tree with massive root fists, thorn branches, mossy bark armour, a stern face in the trunk. Elite rank: strong mature anatomy, layered protection and assertive posture."
+  },
+  {
+    "monster_id": "hearthmeadow_elite_02_briarclaw_matriarch",
+    "name": "Briarclaw Matriarch",
+    "zone_id": "hearthmeadow",
+    "rank": "elite",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Briarclaw Matriarch, elite monster from Hearthmeadow, a warm green pastoral woodland. A fierce large female wildcat with russet fur, powerful foreclaws, leafy briar mantle and a veteran stance; four paws, feline head. Elite rank: strong mature anatomy, layered protection and assertive posture."
+  },
+  {
+    "monster_id": "hearthmeadow_elite_03_copperhorn_charger",
+    "name": "Copperhorn Charger",
+    "zone_id": "hearthmeadow",
+    "rank": "elite",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Copperhorn Charger, elite monster from Hearthmeadow, a warm green pastoral woodland. A powerful mature bull-like woodland beast with huge polished copper-coloured horns, thick brown fur and mossy shoulder armour. Elite rank: strong mature anatomy, layered protection and assertive posture."
+  },
+  {
+    "monster_id": "hearthmeadow_elite_04_old_well_warden",
+    "name": "Old Well Warden",
+    "zone_id": "hearthmeadow",
+    "rank": "elite",
+    "family": "elemental",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Old Well Warden, elite monster from Hearthmeadow, a warm green pastoral woodland. A floating water-and-stone elemental shaped around an old well rim, mossy stone shoulders and thick water arms, aqua eyes and a dangling rope. Elite rank: strong mature anatomy, layered protection and assertive posture."
+  },
+  {
+    "monster_id": "hearthmeadow_boss_01_mossback_the_pantry_thief",
+    "name": "Mossback the Pantry Thief",
+    "zone_id": "hearthmeadow",
+    "rank": "boss",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Mossback the Pantry Thief, boss monster from Hearthmeadow, a warm green pastoral woodland. A massive moss-backed rat hoarder, huge brown body, pink ears and tail, burlap sack of pilfered vegetables tied at its side, imposing but charming. Boss rank: imposing bespoke silhouette, strong mass and dramatic posture."
+  },
+  {
+    "monster_id": "hearthmeadow_boss_02_bramblehorn",
+    "name": "Bramblehorn",
+    "zone_id": "hearthmeadow",
+    "rank": "boss",
+    "family": "plant",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Bramblehorn, boss monster from Hearthmeadow, a warm green pastoral woodland. A towering botanical stag guardian with a body of thick intertwined roots, enormous branched thorn antlers, moss and bright leaf clusters, four root legs. Boss rank: imposing bespoke silhouette, strong mass and dramatic posture."
+  },
+  {
+    "monster_id": "ironroot_quarry_normal_01_mole",
+    "name": "Quarry Mole",
+    "zone_id": "ironroot_quarry",
+    "rank": "normal",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Quarry Mole, normal monster from Ironroot Quarry, an iron and copper mining zone. A stout charcoal mole with giant digging foreclaws, tiny eyes, pink nose and ore fragments encrusting its rounded back. Normal rank: simple compact silhouette and restrained details."
+  },
+  {
+    "monster_id": "ironroot_quarry_normal_02_harrier",
+    "name": "Clockwork Harrier",
+    "zone_id": "ironroot_quarry",
+    "rank": "normal",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Clockwork Harrier, normal monster from Ironroot Quarry, an iron and copper mining zone. A mechanical raptor bird with riveted iron and brass plates, hooked metal beak, articulated talons, broad layered metal wings. Normal rank: simple compact silhouette and restrained details."
+  },
+  {
+    "monster_id": "ironroot_quarry_normal_03_driller",
+    "name": "Drill Automaton",
+    "zone_id": "ironroot_quarry",
+    "rank": "normal",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Drill Automaton, normal monster from Ironroot Quarry, an iron and copper mining zone. A squat mining automaton with a conical drill arm, heavy iron body, riveted brass joints, two broad feet and simple luminous eye slit. Normal rank: simple compact silhouette and restrained details."
+  },
+  {
+    "monster_id": "ironroot_quarry_normal_04_gnawer",
+    "name": "Ore Gnawer",
+    "zone_id": "ironroot_quarry",
+    "rank": "normal",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Ore Gnawer, normal monster from Ironroot Quarry, an iron and copper mining zone. A chunky rock-eating rodent with oversized square teeth, slate-gray fur, copper ore nodules and powerful jaw; distinct from a mole. Normal rank: simple compact silhouette and restrained details."
+  },
+  {
+    "monster_id": "ironroot_quarry_normal_05_lizard",
+    "name": "Slag Lizard",
+    "zone_id": "ironroot_quarry",
+    "rank": "normal",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Slag Lizard, normal monster from Ironroot Quarry, an iron and copper mining zone. A low slung slate lizard with slag-black scales, copper-orange cracks between dorsal plates, four legs and a curled thick tail. Normal rank: simple compact silhouette and restrained details."
+  },
+  {
+    "monster_id": "ironroot_quarry_normal_06_wasp",
+    "name": "Brass Wasp",
+    "zone_id": "ironroot_quarry",
+    "rank": "normal",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Brass Wasp, normal monster from Ironroot Quarry, an iron and copper mining zone. A brass mechanical wasp, six articulated legs, narrow segmented waist, layered metal wings, faceted green eyes and a short stinger. Normal rank: simple compact silhouette and restrained details."
+  },
+  {
+    "monster_id": "ironroot_quarry_normal_07_golem",
+    "name": "Rubble Golem",
+    "zone_id": "ironroot_quarry",
+    "rank": "normal",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Rubble Golem, normal monster from Ironroot Quarry, an iron and copper mining zone. A broad compact golem built of irregular gray quarry boulders with ore seams, two massive fists, short stone legs and recessed eyes. Normal rank: simple compact silhouette and restrained details."
+  },
+  {
+    "monster_id": "ironroot_quarry_normal_08_spark",
+    "name": "Fuse Spark",
+    "zone_id": "ironroot_quarry",
+    "rank": "normal",
+    "family": "elemental",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Fuse Spark, normal monster from Ironroot Quarry, an iron and copper mining zone. A lively floating orange-and-gold spark elemental with two expressive glowing eyes and curling flame limbs, tiny charcoal core; no scene. Normal rank: simple compact silhouette and restrained details."
+  },
+  {
+    "monster_id": "ironroot_quarry_normal_09_rat",
+    "name": "Tunnel Rat",
+    "zone_id": "ironroot_quarry",
+    "rank": "normal",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Tunnel Rat, normal monster from Ironroot Quarry, an iron and copper mining zone. A wiry gray tunnel rat with long naked tail, dusty fur, chipped copper ore tucked against its flank and large alert ears. Normal rank: simple compact silhouette and restrained details."
+  },
+  {
+    "monster_id": "ironroot_quarry_normal_10_mine",
+    "name": "Wandering Mine",
+    "zone_id": "ironroot_quarry",
+    "rank": "normal",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Wandering Mine, normal monster from Ironroot Quarry, an iron and copper mining zone. A round riveted iron walking mine creature on four little mechanical legs, brass plates, short smoldering fuse and two eye apertures; fantasy character. Normal rank: simple compact silhouette and restrained details."
+  },
+  {
+    "monster_id": "ironroot_quarry_normal_11_bat",
+    "name": "Shaft Bat",
+    "zone_id": "ironroot_quarry",
+    "rank": "normal",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Shaft Bat, normal monster from Ironroot Quarry, an iron and copper mining zone. A squat brown cave bat with wide leathery ears, broad dusky wings, tiny clawed feet and a small mineral ridge on its back. Normal rank: simple compact silhouette and restrained details."
+  },
+  {
+    "monster_id": "ironroot_quarry_normal_12_gremlin",
+    "name": "Cart Gremlin",
+    "zone_id": "ironroot_quarry",
+    "rank": "normal",
+    "family": "humanoid",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Cart Gremlin, normal monster from Ironroot Quarry, an iron and copper mining zone. A wiry green gremlin quarry worker with oversized ears, patched leather vest, mining goggles, little pickaxe and sturdy boots. Normal rank: simple compact silhouette and restrained details."
+  },
+  {
+    "monster_id": "ironroot_quarry_elite_01_forge_warden",
+    "name": "Forge Warden",
+    "zone_id": "ironroot_quarry",
+    "rank": "elite",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Forge Warden, elite monster from Ironroot Quarry, an iron and copper mining zone. A massive elite furnace automaton with broad riveted shoulders, thick iron arms, copper reinforcement bands and a contained orange furnace core. Elite rank: strong mature anatomy, layered protection and assertive posture."
+  },
+  {
+    "monster_id": "ironroot_quarry_elite_02_quarry_siren",
+    "name": "Quarry Siren",
+    "zone_id": "ironroot_quarry",
+    "rank": "elite",
+    "family": "elemental",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Quarry Siren, elite monster from Ironroot Quarry, an iron and copper mining zone. A floating feminine stone-and-crystal elemental with layered slate body, faceted turquoise crystal crest, two sweeping stone arms and stern face; no human clothing. Elite rank: strong mature anatomy, layered protection and assertive posture."
+  },
+  {
+    "monster_id": "ironroot_quarry_elite_03_razorwing_foreman",
+    "name": "Razorwing Foreman",
+    "zone_id": "ironroot_quarry",
+    "rank": "elite",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Razorwing Foreman, elite monster from Ironroot Quarry, an iron and copper mining zone. A large mechanical raptor overseer with immense serrated steel wings, brass armoured breast, heavy talons and a commanding stance. Elite rank: strong mature anatomy, layered protection and assertive posture."
+  },
+  {
+    "monster_id": "ironroot_quarry_elite_04_molten_surveyor",
+    "name": "Molten Surveyor",
+    "zone_id": "ironroot_quarry",
+    "rank": "elite",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Molten Surveyor, elite monster from Ironroot Quarry, an iron and copper mining zone. A tall quadrupedal surveying automaton with brass instrument head, molten orange core, stout iron legs and a large survey-lens eye. Elite rank: strong mature anatomy, layered protection and assertive posture."
+  },
+  {
+    "monster_id": "ironroot_quarry_boss_01_the_quarry_king",
+    "name": "The Quarry King",
+    "zone_id": "ironroot_quarry",
+    "rank": "boss",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: The Quarry King, boss monster from Ironroot Quarry, an iron and copper mining zone. A colossal excavation king construct, huge layered iron-and-rock shoulders, massive drill arm and stone-crushing claw, brass crownlike machinery integrated into head. Boss rank: imposing bespoke silhouette, strong mass and dramatic posture."
+  },
+  {
+    "monster_id": "ironroot_quarry_boss_02_the_deep_maw",
+    "name": "The Deep Maw",
+    "zone_id": "ironroot_quarry",
+    "rank": "boss",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: The Deep Maw, boss monster from Ironroot Quarry, an iron and copper mining zone. A gigantic burrowing quarry beast with a broad armoured segmented body, four powerful digging claws, huge tooth-lined open maw and ore-encrusted dorsal plates. Boss rank: imposing bespoke silhouette, strong mass and dramatic posture."
+  }
+]
