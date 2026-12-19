@@ -41,6 +41,13 @@ Status vocabulary: `done`, `in_progress`, `planned`, `blocked`, `deferred`. Use 
 
 ## Work log
 
+### 2026-12-19 — Fix: Farm runs longer than 8 hours in History (ad-backend 9dbf1b9)
+
+- **Problem:** a Farm is settled lazily, on the player's next status request. A run that lost a fight or reached its 8 hours while the player was away was closed with the settling request's time as its stop time. One local run started 17:22 UTC, was scheduled to end 01:22 and was settled at 04:24, so History showed an 11-hour run.
+- **Fix (ad-backend):** `farmEndedAt` in `internal/logic/game/farm.go` stamps a lost or timed-out run at the end of its last fight and a full run at its scheduled end; a stop or replacement ends at the request time; nothing ends after the scheduled end or before the start. The run's stop time, its final settlement batch and the saved combat health use that time. `farmRunSummary` caps an existing run's stop time at its scheduled end, so runs settled late before this fix show at most 8 hours.
+- **Verification:** new `farm_ended_at_test.go` (7 cases); backend `go test ./...` 418 pass, 0 skipped (disposable PostgreSQL, stopped and removed). The local database had exactly one over-long run (combat, defeated, 11.04 h); skill runs had none.
+- **Not done:** the existing 11-hour run shows as 8 hours after a backend restart, not its real loss time, which was not stored. Skill runs that finish while the player is away still close at the settling time; none in the local data exceed their limit.
+
 ### 2026-12-19 — Fix: Combat stuck after the shared status poll (ad-frontend 8c69de7)
 
 - **Problem:** after decision 126, Combat stopped showing a Farm. A run's first status replies carry `feed.events: null` (no kills yet); the new `mergeFarmStatus` spread that `null`, threw, and no screen received the Farm.
