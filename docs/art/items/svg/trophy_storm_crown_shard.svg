@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
-<title>Storm Crown Shard</title>
-<desc>PLACEHOLDER pending final art: zone-tinted mounted plaque with a centre gem; first boss (one bar).</desc>
-<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><path d="M64 40 H192 V150 Q192 206 128 226 Q64 206 64 150 Z" fill="#4a5868"/><path d="M78 54 H178 V148 Q178 194 128 210 Q78 194 78 148 Z" fill="#8fa3b8" stroke-width="3"/><circle cx="128" cy="116" r="38" fill="#c8d6e3" stroke-width="3"/><path d="M128 88 L150 116 L128 144 L106 116 Z" fill="#4a5868" stroke-width="3"/><rect x="100" y="178" width="56" height="9" rx="3" fill="#c8d6e3" stroke-width="2.5"/><circle cx="64" cy="40" r="7" fill="#c8d6e3" stroke-width="2.5"/><circle cx="192" cy="40" r="7" fill="#c8d6e3" stroke-width="2.5"/></g>
-</svg>

@@ -1,10 +1,16 @@
 # Project progress
 
+### 2026-12-19 — First-six-zone loot PNG artwork
+
+- Installed PNGs for all 203 distinct loot identities from Hearthmeadow through Stormpeak Range: 89 stack items and 114 equipment templates. Reused 18 log/fish PNGs. Recovered 163 completed images after interruption and generated only the remaining 22, for 185 new icons total. Archived all 370 replaced source/runtime SVGs.
+- Prepared canonical prompts, a complete roster, guarded SVG archival/PNG promotion, and a zone-filtered gallery. Equipment now has the same SVG → PNG → slot-icon fallback as items and monsters. No gameplay or drop-table changes.
+- Verification: all 203 PNG/archive checks; 241-item source validation; full 241-item and 528-equipment runtime sync; 16 focused tests; production build; browser 203/203 PNG loads and six-zone visual review passed. The pre-existing equipment catalogue validator still fails on stale manifest names; some images retain faint edge halos. Complete locally, no deployment. Details: [SIX_ZONE_LOOT_PNG.md](docs/art/items/SIX_ZONE_LOOT_PNG.md).
+
 ### 2026-12-19 — Zones 3–6 monster PNG replacement
 
 - Generated and installed all 72 monster portraits for Tideglass Coast, Thornwatch Marsh, Sunken Archive and Stormpeak Range, matching the first two zones. All 144 source/runtime SVGs are archived and removed from active paths.
 - Existing SVG → PNG fallback is retained. Promotion and validation tools now support this batch while preserving the first batch workflow.
-- Verification: all 72 replacement/archive checks, all 220 source masters and runtime sync, nine monster-art tests and production build passed. Two slightly wider PNGs required a near-square aspect check instead of square-only validation. Complete browser review remains unperformed after a connection failure and user interruption; sample portraits were reviewed. No deployment. Details: [ZONE_3_6_PNG.md](docs/art/monsters/ZONE_3_6_PNG.md).
+- Verification: all 72 replacement/archive checks, all 220 source masters and runtime sync, nine monster-art tests and production build passed. Two slightly wider PNGs required a near-square aspect check instead of square-only validation. Browser access subsequently recovered: all 72 PNGs decoded through the production component and all four zone galleries passed visual review. No deployment. Details: [ZONE_3_6_PNG.md](docs/art/monsters/ZONE_3_6_PNG.md).
 ### 2026-12-19 — Zone 1 and zone 2 monster PNG replacement
 
 - Generated and installed all 36 monster portraits for Hearthmeadow and Ironroot Quarry: 24 normals, eight elites and four bosses. Transparent painted artwork follows the approved inventory theme; canonical identity and gameplay are unchanged.

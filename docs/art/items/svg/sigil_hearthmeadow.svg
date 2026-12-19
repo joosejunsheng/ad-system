@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
-<title>Hearthmeadow Boss Sigil</title>
-<desc>Hammered bronze boss token stamped with a hearth and meadow sprigs; no activation or interface frame.</desc>
-<g stroke="#603d3c" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="128,31 186,54 218,110 204,174 157,218 93,216 45,173 36,110 68,57" fill="#b88c5f" stroke-width="4.5"/><polygon points="128,42 181,64 205,111 193,168 152,205 98,205 57,166 48,112 77,67" fill="#d2af75" stroke-width="0"/><circle cx="128" cy="128" r="70" fill="#b88c5f" stroke-width="3"/><path d="M83 145 V111 L128 77 L173 111 V145 H151 V118 H105 V145 Z" fill="#ead19c" stroke-width="4.5"/><path d="M117 169 Q101 151 119 132 L125 150 L137 128 Q153 154 137 169 Z" fill="#7f6552" stroke-width="3"/><path d="M72 137 Q73 175 105 186 M184 137 Q183 175 151 186 M79 161 L69 159 M87 175 L89 163 M177 161 L187 159 M169 175 L167 163" fill="none" stroke-width="3"/><path d="M81 61 L88 58 M184 183 L190 176" fill="none" stroke-width="2.5"/></g>
-</svg>

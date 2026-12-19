@@ -6,6 +6,7 @@ import collections
 import hashlib
 import json
 import struct
+import zlib
 import xml.etree.ElementTree as ET
 
 parser = argparse.ArgumentParser()
@@ -32,6 +33,24 @@ for index, (row, item) in enumerate(zip(rows, catalogue), 1):
     for field in ['id', 'name', 'tier', 'slot']:
         assert row[field] == item[field], (row['id'], field)
     assert row['art_status'] in {'pending', 'drawn_pending_render', 'render_verified'}
+    generated_png = root / 'svg' / (row['id'] + '.png')
+    if generated_png.exists():
+        assert not (root / 'svg' / (row['id'] + '.svg')).exists(), row['id']
+        data = generated_png.read_bytes()
+        assert data[:8] == b'\x89PNG\r\n\x1a\n' and data[25] == 6, row['id']
+        width, height = struct.unpack('>II', data[16:24])
+        assert min(width, height) >= 256 and max(width, height) / min(width, height) <= 1.25, row['id']
+        offset = 8
+        while offset < len(data):
+            length = struct.unpack('>I', data[offset:offset+4])[0]
+            chunk = data[offset+4:offset+8+length]
+            crc = struct.unpack('>I', data[offset+8+length:offset+12+length])[0]
+            assert zlib.crc32(chunk) == crc, row['id']
+            offset += length + 12
+        assert offset == len(data), row['id']
+        hashes[str(generated_png.relative_to(root))] = hashlib.sha256(data).hexdigest()
+        complete.append(row['id'])
+        continue
     if row['art_status'] == 'pending':
         assert row['svg'] is None and row['png_sizes'] == []
         continue
@@ -60,6 +79,8 @@ for index, (row, item) in enumerate(zip(rows, catalogue), 1):
     complete.append(row['id'])
 if args.expected_complete is not None:
     assert len(complete) == args.expected_complete
-assert {p.stem for p in (root / 'svg').glob('*.svg')} == {r['id'] for r in rows if r['svg']}
+masters = [p for p in (root / 'svg').iterdir() if p.suffix in {'.svg', '.png'}]
+assert len(masters) == len({p.stem for p in masters})
+assert {p.stem for p in masters} == {r['id'] for r in rows if r['svg']}
 summary = {'catalogue_total': len(rows), 'render_verified': len(complete), 'remaining': len(rows)-len(complete), 'percent': round(100*len(complete)/len(rows), 2), 'png_exports': sum(len(r['png_sizes']) for r in rows), 'review_status': dict(collections.Counter(r['review_status'] for r in rows)), 'integration_status': dict(collections.Counter(r['integration_status'] for r in rows)), 'complete_ids': complete, 'next_pending': next((r['id'] for r in rows if r['art_status'] == 'pending'), None), 'sha256': hashes}
 print(json.dumps(summary, indent=2))

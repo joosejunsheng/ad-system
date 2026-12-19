@@ -1,0 +1,2175 @@
+[
+  {
+    "id": "fish_01",
+    "kind": "item",
+    "name": "Pond Minnow",
+    "family": "fish",
+    "zones": [
+      "hearthmeadow"
+    ],
+    "existing_png": true
+  },
+  {
+    "id": "hide_01",
+    "kind": "item",
+    "name": "Mossrat Hide",
+    "family": "hide",
+    "zones": [
+      "hearthmeadow"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "herb_01",
+    "kind": "item",
+    "name": "Dewmint",
+    "family": "herb",
+    "zones": [
+      "hearthmeadow"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "herb_02",
+    "kind": "item",
+    "name": "Meadowleaf",
+    "family": "herb",
+    "zones": [
+      "hearthmeadow",
+      "ironroot_quarry"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "fibre_01",
+    "kind": "item",
+    "name": "Flax",
+    "family": "fibre",
+    "zones": [
+      "hearthmeadow"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "ore_01",
+    "kind": "item",
+    "name": "Copper Ore",
+    "family": "ore",
+    "zones": [
+      "hearthmeadow"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_hearthmeadow_thornback_boar_01",
+    "kind": "equipment",
+    "name": "Boarhide Leggings",
+    "family": "legs",
+    "tier": 1,
+    "zones": [
+      "hearthmeadow"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "ore_02",
+    "kind": "item",
+    "name": "Tin Ore",
+    "family": "ore",
+    "zones": [
+      "hearthmeadow",
+      "ironroot_quarry"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gem_01",
+    "kind": "item",
+    "name": "Quartz",
+    "family": "gem",
+    "zones": [
+      "hearthmeadow"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_hearthmeadow_copper_beetle_01",
+    "kind": "equipment",
+    "name": "Carapace Buckler",
+    "family": "shield",
+    "tier": 1,
+    "zones": [
+      "hearthmeadow"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "wood_01",
+    "kind": "item",
+    "name": "Willow Log",
+    "family": "wood",
+    "zones": [
+      "hearthmeadow"
+    ],
+    "existing_png": true
+  },
+  {
+    "id": "wood_02",
+    "kind": "item",
+    "name": "Birch Log",
+    "family": "wood",
+    "zones": [
+      "hearthmeadow",
+      "ironroot_quarry"
+    ],
+    "existing_png": true
+  },
+  {
+    "id": "gear_hearthmeadow_willow_rootlurker_01",
+    "kind": "equipment",
+    "name": "Rootlurker Grips",
+    "family": "gloves",
+    "tier": 1,
+    "zones": [
+      "hearthmeadow"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gem_02",
+    "kind": "item",
+    "name": "Agate",
+    "family": "gem",
+    "zones": [
+      "hearthmeadow",
+      "ironroot_quarry"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_hearthmeadow_young_drakelet_01",
+    "kind": "equipment",
+    "name": "Drakelet Scale Cap",
+    "family": "helm",
+    "tier": 1,
+    "zones": [
+      "hearthmeadow"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "fibre_02",
+    "kind": "item",
+    "name": "Nettle",
+    "family": "fibre",
+    "zones": [
+      "hearthmeadow",
+      "ironroot_quarry"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "hide_02",
+    "kind": "item",
+    "name": "Bramble Hare Hide",
+    "family": "hide",
+    "zones": [
+      "hearthmeadow",
+      "ironroot_quarry"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "sigil_hearthmeadow",
+    "kind": "item",
+    "name": "Hearthmeadow Boss Sigil",
+    "family": "sigil",
+    "zones": [
+      "hearthmeadow"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_hearthmeadow_thornroot_treant_01",
+    "kind": "equipment",
+    "name": "Thornroot Staff",
+    "family": "staff",
+    "tier": 2,
+    "zones": [
+      "hearthmeadow"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_hearthmeadow_thornroot_treant_02",
+    "kind": "equipment",
+    "name": "Treantbark Coat",
+    "family": "chest",
+    "tier": 2,
+    "zones": [
+      "hearthmeadow"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_hearthmeadow_briarclaw_matriarch_01",
+    "kind": "equipment",
+    "name": "Matriarch's Bow",
+    "family": "bow",
+    "tier": 2,
+    "zones": [
+      "hearthmeadow"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_hearthmeadow_briarclaw_matriarch_02",
+    "kind": "equipment",
+    "name": "Briarstep Shoes",
+    "family": "boots",
+    "tier": 2,
+    "zones": [
+      "hearthmeadow"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_hearthmeadow_copperhorn_charger_01",
+    "kind": "equipment",
+    "name": "Copperhorn Blade",
+    "family": "sword",
+    "tier": 2,
+    "zones": [
+      "hearthmeadow"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_hearthmeadow_copperhorn_charger_02",
+    "kind": "equipment",
+    "name": "Chargerhide Gauntlets",
+    "family": "gloves",
+    "tier": 2,
+    "zones": [
+      "hearthmeadow"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_hearthmeadow_old_well_warden_01",
+    "kind": "equipment",
+    "name": "Wellwarden Bulwark",
+    "family": "shield",
+    "tier": 2,
+    "zones": [
+      "hearthmeadow"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_hearthmeadow_old_well_warden_02",
+    "kind": "equipment",
+    "name": "Deepwell Boots",
+    "family": "boots",
+    "tier": 2,
+    "zones": [
+      "hearthmeadow"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "hide_03",
+    "kind": "item",
+    "name": "Grove Boar Hide",
+    "family": "hide",
+    "zones": [
+      "hearthmeadow",
+      "ironroot_quarry",
+      "tideglass_coast"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gem_03",
+    "kind": "item",
+    "name": "Jasper",
+    "family": "gem",
+    "zones": [
+      "hearthmeadow",
+      "ironroot_quarry",
+      "tideglass_coast"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "trophy_pilfered_pantry_hoard",
+    "kind": "item",
+    "name": "Pilfered Pantry Hoard",
+    "family": "trophy",
+    "zones": [
+      "hearthmeadow"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_hearthmeadow_mossback_the_pantry_thief_01",
+    "kind": "equipment",
+    "name": "Mossback Hood",
+    "family": "helm",
+    "tier": 3,
+    "zones": [
+      "hearthmeadow"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_hearthmeadow_mossback_the_pantry_thief_02",
+    "kind": "equipment",
+    "name": "Stolen Apron",
+    "family": "chest",
+    "tier": 3,
+    "zones": [
+      "hearthmeadow"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_hearthmeadow_mossback_the_pantry_thief_03",
+    "kind": "equipment",
+    "name": "Pantry Thief's Locket",
+    "family": "amulet",
+    "tier": 3,
+    "zones": [
+      "hearthmeadow"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_hearthmeadow_mossback_the_pantry_thief_04",
+    "kind": "equipment",
+    "name": "Mossback's Gilded Earrings",
+    "family": "earring",
+    "tier": 3,
+    "zones": [
+      "hearthmeadow"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "trophy_bramblehorn_antler_shard",
+    "kind": "item",
+    "name": "Bramblehorn Antler Shard",
+    "family": "trophy",
+    "zones": [
+      "hearthmeadow"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_hearthmeadow_bramblehorn_01",
+    "kind": "equipment",
+    "name": "Bramblehorn Greaves",
+    "family": "legs",
+    "tier": 3,
+    "zones": [
+      "hearthmeadow"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_hearthmeadow_bramblehorn_02",
+    "kind": "equipment",
+    "name": "Antlered Ring",
+    "family": "ring",
+    "tier": 3,
+    "zones": [
+      "hearthmeadow"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_hearthmeadow_bramblehorn_03",
+    "kind": "equipment",
+    "name": "Heartbriar Charm",
+    "family": "amulet",
+    "tier": 3,
+    "zones": [
+      "hearthmeadow"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_ironroot_quarry_normal_01_01",
+    "kind": "equipment",
+    "name": "Molehide Breeches",
+    "family": "legs",
+    "tier": 2,
+    "zones": [
+      "ironroot_quarry"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_ironroot_quarry_normal_02_01",
+    "kind": "equipment",
+    "name": "Harrier Wing Buckler",
+    "family": "shield",
+    "tier": 2,
+    "zones": [
+      "ironroot_quarry"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "ore_03",
+    "kind": "item",
+    "name": "Iron Ore",
+    "family": "ore",
+    "zones": [
+      "ironroot_quarry",
+      "tideglass_coast"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_ironroot_quarry_normal_03_01",
+    "kind": "equipment",
+    "name": "Drillbit Gauntlets",
+    "family": "gloves",
+    "tier": 2,
+    "zones": [
+      "ironroot_quarry"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_ironroot_quarry_normal_04_01",
+    "kind": "equipment",
+    "name": "Gnawer Tooth Helm",
+    "family": "helm",
+    "tier": 2,
+    "zones": [
+      "ironroot_quarry"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "fish_02",
+    "kind": "item",
+    "name": "Brook Perch",
+    "family": "fish",
+    "zones": [
+      "ironroot_quarry"
+    ],
+    "existing_png": true
+  },
+  {
+    "id": "gear_ironroot_quarry_elite_01_01",
+    "kind": "equipment",
+    "name": "Wardenflame Staff",
+    "family": "staff",
+    "tier": 2,
+    "zones": [
+      "ironroot_quarry"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_ironroot_quarry_elite_01_02",
+    "kind": "equipment",
+    "name": "Forgewarden Cuirass",
+    "family": "chest",
+    "tier": 2,
+    "zones": [
+      "ironroot_quarry"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "herb_03",
+    "kind": "item",
+    "name": "Bitterroot",
+    "family": "herb",
+    "zones": [
+      "ironroot_quarry",
+      "tideglass_coast"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_ironroot_quarry_elite_02_01",
+    "kind": "equipment",
+    "name": "Siren's Echo Bow",
+    "family": "bow",
+    "tier": 2,
+    "zones": [
+      "ironroot_quarry"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_ironroot_quarry_elite_02_02",
+    "kind": "equipment",
+    "name": "Quarrysong Boots",
+    "family": "boots",
+    "tier": 2,
+    "zones": [
+      "ironroot_quarry"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "fibre_03",
+    "kind": "item",
+    "name": "Hemp",
+    "family": "fibre",
+    "zones": [
+      "ironroot_quarry",
+      "tideglass_coast"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_ironroot_quarry_elite_03_01",
+    "kind": "equipment",
+    "name": "Foreman's Razor",
+    "family": "sword",
+    "tier": 2,
+    "zones": [
+      "ironroot_quarry"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_ironroot_quarry_elite_03_02",
+    "kind": "equipment",
+    "name": "Razorwing Grips",
+    "family": "gloves",
+    "tier": 2,
+    "zones": [
+      "ironroot_quarry"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "wood_03",
+    "kind": "item",
+    "name": "Pine Log",
+    "family": "wood",
+    "zones": [
+      "ironroot_quarry",
+      "tideglass_coast"
+    ],
+    "existing_png": true
+  },
+  {
+    "id": "gear_ironroot_quarry_elite_04_01",
+    "kind": "equipment",
+    "name": "Surveyor's Spike",
+    "family": "dagger",
+    "tier": 2,
+    "zones": [
+      "ironroot_quarry"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_ironroot_quarry_elite_04_02",
+    "kind": "equipment",
+    "name": "Slagplate Shield",
+    "family": "shield",
+    "tier": 2,
+    "zones": [
+      "ironroot_quarry"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gem_04",
+    "kind": "item",
+    "name": "Carnelian",
+    "family": "gem",
+    "zones": [
+      "ironroot_quarry",
+      "tideglass_coast"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "ore_04",
+    "kind": "item",
+    "name": "Coalstone Ore",
+    "family": "ore",
+    "zones": [
+      "ironroot_quarry",
+      "tideglass_coast"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_ironroot_quarry_boss_01_01",
+    "kind": "equipment",
+    "name": "Kingsvein Blade",
+    "family": "sword",
+    "tier": 2,
+    "zones": [
+      "ironroot_quarry"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_ironroot_quarry_boss_01_02",
+    "kind": "equipment",
+    "name": "Bedrock Hauberk",
+    "family": "chest",
+    "tier": 2,
+    "zones": [
+      "ironroot_quarry"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_ironroot_quarry_boss_01_03",
+    "kind": "equipment",
+    "name": "Crown Core Amulet",
+    "family": "amulet",
+    "tier": 2,
+    "zones": [
+      "ironroot_quarry"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_ironroot_quarry_boss_01_04",
+    "kind": "equipment",
+    "name": "Kingsvein Earrings",
+    "family": "earring",
+    "tier": 2,
+    "zones": [
+      "ironroot_quarry"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "fish_03",
+    "kind": "item",
+    "name": "River Trout",
+    "family": "fish",
+    "zones": [
+      "ironroot_quarry",
+      "tideglass_coast"
+    ],
+    "existing_png": true
+  },
+  {
+    "id": "hide_04",
+    "kind": "item",
+    "name": "Hill Wolf Hide",
+    "family": "hide",
+    "zones": [
+      "ironroot_quarry",
+      "tideglass_coast"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_ironroot_quarry_boss_02_01",
+    "kind": "equipment",
+    "name": "Mawsplitter Axe",
+    "family": "axe",
+    "tier": 2,
+    "zones": [
+      "ironroot_quarry"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_ironroot_quarry_boss_02_02",
+    "kind": "equipment",
+    "name": "Deep Maw Greaves",
+    "family": "legs",
+    "tier": 2,
+    "zones": [
+      "ironroot_quarry"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_ironroot_quarry_boss_02_03",
+    "kind": "equipment",
+    "name": "Deepfang Ring",
+    "family": "ring",
+    "tier": 2,
+    "zones": [
+      "ironroot_quarry"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_tideglass_coast_normal_01_01",
+    "kind": "equipment",
+    "name": "Crabshell Legguards",
+    "family": "legs",
+    "tier": 3,
+    "zones": [
+      "tideglass_coast"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_tideglass_coast_normal_02_01",
+    "kind": "equipment",
+    "name": "Gullwing Targe",
+    "family": "shield",
+    "tier": 3,
+    "zones": [
+      "tideglass_coast"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_tideglass_coast_normal_03_01",
+    "kind": "equipment",
+    "name": "Nymphweave Gloves",
+    "family": "gloves",
+    "tier": 3,
+    "zones": [
+      "tideglass_coast"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_tideglass_coast_normal_04_01",
+    "kind": "equipment",
+    "name": "Kelpcrown Helm",
+    "family": "helm",
+    "tier": 3,
+    "zones": [
+      "tideglass_coast"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "fibre_04",
+    "kind": "item",
+    "name": "Cotton",
+    "family": "fibre",
+    "zones": [
+      "tideglass_coast"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_tideglass_coast_elite_01_01",
+    "kind": "equipment",
+    "name": "Coralspire Staff",
+    "family": "staff",
+    "tier": 4,
+    "zones": [
+      "tideglass_coast"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_tideglass_coast_elite_01_02",
+    "kind": "equipment",
+    "name": "Bastion Coralplate",
+    "family": "chest",
+    "tier": 4,
+    "zones": [
+      "tideglass_coast"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "herb_04",
+    "kind": "item",
+    "name": "Honeybell",
+    "family": "herb",
+    "zones": [
+      "tideglass_coast"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "fish_04",
+    "kind": "item",
+    "name": "Silver Carp",
+    "family": "fish",
+    "zones": [
+      "tideglass_coast"
+    ],
+    "existing_png": true
+  },
+  {
+    "id": "gear_tideglass_coast_elite_02_01",
+    "kind": "equipment",
+    "name": "Stormwake Longbow",
+    "family": "bow",
+    "tier": 4,
+    "zones": [
+      "tideglass_coast"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_tideglass_coast_elite_02_02",
+    "kind": "equipment",
+    "name": "Wavestride Boots",
+    "family": "boots",
+    "tier": 4,
+    "zones": [
+      "tideglass_coast"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_tideglass_coast_elite_03_01",
+    "kind": "equipment",
+    "name": "Riptide Saber",
+    "family": "sword",
+    "tier": 4,
+    "zones": [
+      "tideglass_coast"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_tideglass_coast_elite_03_02",
+    "kind": "equipment",
+    "name": "Undertow Grips",
+    "family": "gloves",
+    "tier": 4,
+    "zones": [
+      "tideglass_coast"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "wood_04",
+    "kind": "item",
+    "name": "Oak Log",
+    "family": "wood",
+    "zones": [
+      "tideglass_coast"
+    ],
+    "existing_png": true
+  },
+  {
+    "id": "gear_tideglass_coast_elite_04_01",
+    "kind": "equipment",
+    "name": "Captain's Saltknife",
+    "family": "dagger",
+    "tier": 4,
+    "zones": [
+      "tideglass_coast"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_tideglass_coast_elite_04_02",
+    "kind": "equipment",
+    "name": "Saltforged Bulwark",
+    "family": "shield",
+    "tier": 4,
+    "zones": [
+      "tideglass_coast"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "hide_05",
+    "kind": "item",
+    "name": "Reed Stag Hide",
+    "family": "hide",
+    "zones": [
+      "thornwatch_marsh",
+      "tideglass_coast"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gem_05",
+    "kind": "item",
+    "name": "Citrine",
+    "family": "gem",
+    "zones": [
+      "thornwatch_marsh",
+      "tideglass_coast"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_tideglass_coast_boss_01_01",
+    "kind": "equipment",
+    "name": "Leviathan Fang Blade",
+    "family": "sword",
+    "tier": 4,
+    "zones": [
+      "tideglass_coast"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_tideglass_coast_boss_01_02",
+    "kind": "equipment",
+    "name": "Saltscale Mail",
+    "family": "chest",
+    "tier": 4,
+    "zones": [
+      "tideglass_coast"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_tideglass_coast_boss_01_03",
+    "kind": "equipment",
+    "name": "Abyssal Pearl Amulet",
+    "family": "amulet",
+    "tier": 4,
+    "zones": [
+      "tideglass_coast"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_tideglass_coast_boss_01_04",
+    "kind": "equipment",
+    "name": "Tidecaller Earrings",
+    "family": "earring",
+    "tier": 4,
+    "zones": [
+      "tideglass_coast"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "ore_05",
+    "kind": "item",
+    "name": "Silver Ore",
+    "family": "ore",
+    "zones": [
+      "thornwatch_marsh",
+      "tideglass_coast"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_tideglass_coast_boss_02_01",
+    "kind": "equipment",
+    "name": "Glassreap Axe",
+    "family": "axe",
+    "tier": 4,
+    "zones": [
+      "tideglass_coast"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_tideglass_coast_boss_02_02",
+    "kind": "equipment",
+    "name": "Shardwoven Greaves",
+    "family": "legs",
+    "tier": 4,
+    "zones": [
+      "tideglass_coast"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_tideglass_coast_boss_02_03",
+    "kind": "equipment",
+    "name": "Reaper's Lens Ring",
+    "family": "ring",
+    "tier": 4,
+    "zones": [
+      "tideglass_coast"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "fish_05",
+    "kind": "item",
+    "name": "Redfin Bass",
+    "family": "fish",
+    "zones": [
+      "thornwatch_marsh"
+    ],
+    "existing_png": true
+  },
+  {
+    "id": "gem_06",
+    "kind": "item",
+    "name": "Garnet",
+    "family": "gem",
+    "zones": [
+      "thornwatch_marsh"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_thornwatch_marsh_normal_01_01",
+    "kind": "equipment",
+    "name": "Tortoiseshell Legguards",
+    "family": "legs",
+    "tier": 5,
+    "zones": [
+      "thornwatch_marsh"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "fibre_05",
+    "kind": "item",
+    "name": "River Reed",
+    "family": "fibre",
+    "zones": [
+      "thornwatch_marsh"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "herb_05",
+    "kind": "item",
+    "name": "Foxsage",
+    "family": "herb",
+    "zones": [
+      "thornwatch_marsh"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_thornwatch_marsh_normal_02_01",
+    "kind": "equipment",
+    "name": "Gnatwing Buckler",
+    "family": "shield",
+    "tier": 5,
+    "zones": [
+      "thornwatch_marsh"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "fibre_06",
+    "kind": "item",
+    "name": "Marsh Silk",
+    "family": "fibre",
+    "zones": [
+      "thornwatch_marsh"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_thornwatch_marsh_normal_03_01",
+    "kind": "equipment",
+    "name": "Hexwoven Gloves",
+    "family": "gloves",
+    "tier": 5,
+    "zones": [
+      "thornwatch_marsh"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_thornwatch_marsh_normal_04_01",
+    "kind": "equipment",
+    "name": "Bile Toad Hood",
+    "family": "helm",
+    "tier": 5,
+    "zones": [
+      "thornwatch_marsh"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "wood_05",
+    "kind": "item",
+    "name": "Maple Log",
+    "family": "wood",
+    "zones": [
+      "thornwatch_marsh"
+    ],
+    "existing_png": true
+  },
+  {
+    "id": "herb_06",
+    "kind": "item",
+    "name": "Riverbalm",
+    "family": "herb",
+    "zones": [
+      "thornwatch_marsh"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "hide_06",
+    "kind": "item",
+    "name": "Marsh Crocodile Hide",
+    "family": "hide",
+    "zones": [
+      "thornwatch_marsh"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "ore_06",
+    "kind": "item",
+    "name": "Gold Ore",
+    "family": "ore",
+    "zones": [
+      "thornwatch_marsh"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "wood_06",
+    "kind": "item",
+    "name": "Ash Log",
+    "family": "wood",
+    "zones": [
+      "thornwatch_marsh"
+    ],
+    "existing_png": true
+  },
+  {
+    "id": "gear_thornwatch_marsh_elite_01_01",
+    "kind": "equipment",
+    "name": "Rotfen Staff",
+    "family": "staff",
+    "tier": 6,
+    "zones": [
+      "thornwatch_marsh"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_thornwatch_marsh_elite_01_02",
+    "kind": "equipment",
+    "name": "Behemoth Hide Coat",
+    "family": "chest",
+    "tier": 6,
+    "zones": [
+      "thornwatch_marsh"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_thornwatch_marsh_elite_02_01",
+    "kind": "equipment",
+    "name": "Plagueglass Bow",
+    "family": "bow",
+    "tier": 6,
+    "zones": [
+      "thornwatch_marsh"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_thornwatch_marsh_elite_02_02",
+    "kind": "equipment",
+    "name": "Witchwalk Boots",
+    "family": "boots",
+    "tier": 6,
+    "zones": [
+      "thornwatch_marsh"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_thornwatch_marsh_elite_03_01",
+    "kind": "equipment",
+    "name": "Needlewing Blade",
+    "family": "sword",
+    "tier": 6,
+    "zones": [
+      "thornwatch_marsh"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_thornwatch_marsh_elite_03_02",
+    "kind": "equipment",
+    "name": "Broodsilk Gloves",
+    "family": "gloves",
+    "tier": 6,
+    "zones": [
+      "thornwatch_marsh"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_thornwatch_marsh_elite_04_01",
+    "kind": "equipment",
+    "name": "Mirewatch Sickle",
+    "family": "dagger",
+    "tier": 6,
+    "zones": [
+      "thornwatch_marsh"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_thornwatch_marsh_elite_04_02",
+    "kind": "equipment",
+    "name": "Reaper's Mire Shield",
+    "family": "shield",
+    "tier": 6,
+    "zones": [
+      "thornwatch_marsh"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "fish_06",
+    "kind": "item",
+    "name": "Marsh Eel",
+    "family": "fish",
+    "zones": [
+      "thornwatch_marsh"
+    ],
+    "existing_png": true
+  },
+  {
+    "id": "hide_07",
+    "kind": "item",
+    "name": "Cave Bear Hide",
+    "family": "hide",
+    "zones": [
+      "sunken_archive",
+      "thornwatch_marsh"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "fish_07",
+    "kind": "item",
+    "name": "Lake Salmon",
+    "family": "fish",
+    "zones": [
+      "sunken_archive",
+      "thornwatch_marsh"
+    ],
+    "existing_png": true
+  },
+  {
+    "id": "gear_thornwatch_marsh_boss_01_01",
+    "kind": "equipment",
+    "name": "Hydrafang Sword",
+    "family": "sword",
+    "tier": 6,
+    "zones": [
+      "thornwatch_marsh"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_thornwatch_marsh_boss_01_02",
+    "kind": "equipment",
+    "name": "Hydrascale Hauberk",
+    "family": "chest",
+    "tier": 6,
+    "zones": [
+      "thornwatch_marsh"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_thornwatch_marsh_boss_01_03",
+    "kind": "equipment",
+    "name": "Hydra Eye Amulet",
+    "family": "amulet",
+    "tier": 6,
+    "zones": [
+      "thornwatch_marsh"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_thornwatch_marsh_boss_01_04",
+    "kind": "equipment",
+    "name": "Hydra Tooth Earrings",
+    "family": "earring",
+    "tier": 6,
+    "zones": [
+      "thornwatch_marsh"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "wood_07",
+    "kind": "item",
+    "name": "Cedar Log",
+    "family": "wood",
+    "zones": [
+      "sunken_archive",
+      "thornwatch_marsh"
+    ],
+    "existing_png": true
+  },
+  {
+    "id": "fibre_07",
+    "kind": "item",
+    "name": "Cave Floss",
+    "family": "fibre",
+    "zones": [
+      "sunken_archive",
+      "thornwatch_marsh"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_thornwatch_marsh_boss_02_01",
+    "kind": "equipment",
+    "name": "Thorn King's Axe",
+    "family": "axe",
+    "tier": 6,
+    "zones": [
+      "thornwatch_marsh"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_thornwatch_marsh_boss_02_02",
+    "kind": "equipment",
+    "name": "Briarcrown Greaves",
+    "family": "legs",
+    "tier": 6,
+    "zones": [
+      "thornwatch_marsh"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_thornwatch_marsh_boss_02_03",
+    "kind": "equipment",
+    "name": "Thorn Signet Ring",
+    "family": "ring",
+    "tier": 6,
+    "zones": [
+      "thornwatch_marsh"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "ore_07",
+    "kind": "item",
+    "name": "Cobalt Ore",
+    "family": "ore",
+    "zones": [
+      "sunken_archive"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gem_07",
+    "kind": "item",
+    "name": "Amethyst",
+    "family": "gem",
+    "zones": [
+      "sunken_archive"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "ore_08",
+    "kind": "item",
+    "name": "Nickel Ore",
+    "family": "ore",
+    "zones": [
+      "sunken_archive"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_sunken_archive_normal_01_01",
+    "kind": "equipment",
+    "name": "Stacksteel Greaves",
+    "family": "legs",
+    "tier": 7,
+    "zones": [
+      "sunken_archive"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "herb_08",
+    "kind": "item",
+    "name": "Cinderfern",
+    "family": "herb",
+    "zones": [
+      "sunken_archive"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_sunken_archive_normal_02_01",
+    "kind": "equipment",
+    "name": "Origami Buckler",
+    "family": "shield",
+    "tier": 7,
+    "zones": [
+      "sunken_archive"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_sunken_archive_normal_03_01",
+    "kind": "equipment",
+    "name": "Curator's Gloves",
+    "family": "gloves",
+    "tier": 7,
+    "zones": [
+      "sunken_archive"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "hide_08",
+    "kind": "item",
+    "name": "Ash Jackal Hide",
+    "family": "hide",
+    "zones": [
+      "sunken_archive"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_sunken_archive_normal_04_01",
+    "kind": "equipment",
+    "name": "Vellum Helm",
+    "family": "helm",
+    "tier": 7,
+    "zones": [
+      "sunken_archive"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "fish_08",
+    "kind": "item",
+    "name": "Stone Catfish",
+    "family": "fish",
+    "zones": [
+      "sunken_archive"
+    ],
+    "existing_png": true
+  },
+  {
+    "id": "gem_08",
+    "kind": "item",
+    "name": "Aquamarine",
+    "family": "gem",
+    "zones": [
+      "sunken_archive"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "herb_07",
+    "kind": "item",
+    "name": "Thornmoss",
+    "family": "herb",
+    "zones": [
+      "sunken_archive"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_sunken_archive_elite_01_01",
+    "kind": "equipment",
+    "name": "Indexer's Rod",
+    "family": "staff",
+    "tier": 8,
+    "zones": [
+      "sunken_archive"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_sunken_archive_elite_01_02",
+    "kind": "equipment",
+    "name": "Catalogue Cuirass",
+    "family": "chest",
+    "tier": 8,
+    "zones": [
+      "sunken_archive"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_sunken_archive_elite_02_01",
+    "kind": "equipment",
+    "name": "Lecturer's Longbow",
+    "family": "bow",
+    "tier": 8,
+    "zones": [
+      "sunken_archive"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_sunken_archive_elite_02_02",
+    "kind": "equipment",
+    "name": "Abyssal Slippers",
+    "family": "boots",
+    "tier": 8,
+    "zones": [
+      "sunken_archive"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "fibre_08",
+    "kind": "item",
+    "name": "Ashgrass",
+    "family": "fibre",
+    "zones": [
+      "sunken_archive"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_sunken_archive_elite_03_01",
+    "kind": "equipment",
+    "name": "Marginalia Blade",
+    "family": "sword",
+    "tier": 8,
+    "zones": [
+      "sunken_archive"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_sunken_archive_elite_03_02",
+    "kind": "equipment",
+    "name": "Inkstained Grips",
+    "family": "gloves",
+    "tier": 8,
+    "zones": [
+      "sunken_archive"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_sunken_archive_elite_04_01",
+    "kind": "equipment",
+    "name": "Archivist's Letter Knife",
+    "family": "dagger",
+    "tier": 8,
+    "zones": [
+      "sunken_archive"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_sunken_archive_elite_04_02",
+    "kind": "equipment",
+    "name": "Waterlogged Tome Shield",
+    "family": "shield",
+    "tier": 8,
+    "zones": [
+      "sunken_archive"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "wood_08",
+    "kind": "item",
+    "name": "Walnut Log",
+    "family": "wood",
+    "zones": [
+      "sunken_archive"
+    ],
+    "existing_png": true
+  },
+  {
+    "id": "fibre_09",
+    "kind": "item",
+    "name": "Blue Linen",
+    "family": "fibre",
+    "zones": [
+      "stormpeak_range",
+      "sunken_archive"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gem_09",
+    "kind": "item",
+    "name": "Sapphire",
+    "family": "gem",
+    "zones": [
+      "stormpeak_range",
+      "sunken_archive"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_sunken_archive_boss_01_01",
+    "kind": "equipment",
+    "name": "Black Tome Blade",
+    "family": "sword",
+    "tier": 8,
+    "zones": [
+      "sunken_archive"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_sunken_archive_boss_01_02",
+    "kind": "equipment",
+    "name": "Blackbinding Mail",
+    "family": "chest",
+    "tier": 8,
+    "zones": [
+      "sunken_archive"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_sunken_archive_boss_01_03",
+    "kind": "equipment",
+    "name": "Ink-Heart Amulet",
+    "family": "amulet",
+    "tier": 8,
+    "zones": [
+      "sunken_archive"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_sunken_archive_boss_01_04",
+    "kind": "equipment",
+    "name": "Quill Earrings",
+    "family": "earring",
+    "tier": 8,
+    "zones": [
+      "sunken_archive"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "fish_09",
+    "kind": "item",
+    "name": "Bluegill Bream",
+    "family": "fish",
+    "zones": [
+      "stormpeak_range",
+      "sunken_archive"
+    ],
+    "existing_png": true
+  },
+  {
+    "id": "herb_09",
+    "kind": "item",
+    "name": "Bluecap",
+    "family": "herb",
+    "zones": [
+      "stormpeak_range",
+      "sunken_archive"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_sunken_archive_boss_02_01",
+    "kind": "equipment",
+    "name": "Librarian's Axe",
+    "family": "axe",
+    "tier": 8,
+    "zones": [
+      "sunken_archive"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_sunken_archive_boss_02_02",
+    "kind": "equipment",
+    "name": "Drowned Greaves",
+    "family": "legs",
+    "tier": 8,
+    "zones": [
+      "sunken_archive"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_sunken_archive_boss_02_03",
+    "kind": "equipment",
+    "name": "Seal of the Stacks",
+    "family": "ring",
+    "tier": 8,
+    "zones": [
+      "sunken_archive"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "hide_09",
+    "kind": "item",
+    "name": "Lake Drake Hide",
+    "family": "hide",
+    "zones": [
+      "stormpeak_range"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "ore_09",
+    "kind": "item",
+    "name": "Chromite Ore",
+    "family": "ore",
+    "zones": [
+      "stormpeak_range"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "hide_10",
+    "kind": "item",
+    "name": "Ironhide Bison Hide",
+    "family": "hide",
+    "zones": [
+      "stormpeak_range"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_stormpeak_range_normal_01_01",
+    "kind": "equipment",
+    "name": "Ramhorn Legguards",
+    "family": "legs",
+    "tier": 9,
+    "zones": [
+      "stormpeak_range"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gem_10",
+    "kind": "item",
+    "name": "Ruby",
+    "family": "gem",
+    "zones": [
+      "stormpeak_range"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_stormpeak_range_normal_02_01",
+    "kind": "equipment",
+    "name": "Rocfeather Shield",
+    "family": "shield",
+    "tier": 9,
+    "zones": [
+      "stormpeak_range"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_stormpeak_range_normal_03_01",
+    "kind": "equipment",
+    "name": "Static Gloves",
+    "family": "gloves",
+    "tier": 9,
+    "zones": [
+      "stormpeak_range"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_stormpeak_range_normal_04_01",
+    "kind": "equipment",
+    "name": "Lynxfur Hood",
+    "family": "helm",
+    "tier": 9,
+    "zones": [
+      "stormpeak_range"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "herb_10",
+    "kind": "item",
+    "name": "Silvernettle",
+    "family": "herb",
+    "zones": [
+      "stormpeak_range"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "ore_10",
+    "kind": "item",
+    "name": "Titanium Ore",
+    "family": "ore",
+    "zones": [
+      "stormpeak_range"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "wood_09",
+    "kind": "item",
+    "name": "Yew Log",
+    "family": "wood",
+    "zones": [
+      "stormpeak_range"
+    ],
+    "existing_png": true
+  },
+  {
+    "id": "fibre_10",
+    "kind": "item",
+    "name": "Ironvine",
+    "family": "fibre",
+    "zones": [
+      "stormpeak_range"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_stormpeak_range_elite_01_01",
+    "kind": "equipment",
+    "name": "Tempest Staff",
+    "family": "staff",
+    "tier": 10,
+    "zones": [
+      "stormpeak_range"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_stormpeak_range_elite_01_02",
+    "kind": "equipment",
+    "name": "Titanplate Cuirass",
+    "family": "chest",
+    "tier": 10,
+    "zones": [
+      "stormpeak_range"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_stormpeak_range_elite_02_01",
+    "kind": "equipment",
+    "name": "Froststorm Bow",
+    "family": "bow",
+    "tier": 10,
+    "zones": [
+      "stormpeak_range"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_stormpeak_range_elite_02_02",
+    "kind": "equipment",
+    "name": "Oracle's Snowtreads",
+    "family": "boots",
+    "tier": 10,
+    "zones": [
+      "stormpeak_range"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_stormpeak_range_elite_03_01",
+    "kind": "equipment",
+    "name": "Skyfang Sabre",
+    "family": "sword",
+    "tier": 10,
+    "zones": [
+      "stormpeak_range"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_stormpeak_range_elite_03_02",
+    "kind": "equipment",
+    "name": "Alpha Pelt Grips",
+    "family": "gloves",
+    "tier": 10,
+    "zones": [
+      "stormpeak_range"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_stormpeak_range_elite_04_01",
+    "kind": "equipment",
+    "name": "Thunderclad Dirk",
+    "family": "dagger",
+    "tier": 10,
+    "zones": [
+      "stormpeak_range"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_stormpeak_range_elite_04_02",
+    "kind": "equipment",
+    "name": "Champion's Stormshield",
+    "family": "shield",
+    "tier": 10,
+    "zones": [
+      "stormpeak_range"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "hide_11",
+    "kind": "item",
+    "name": "Amber Manticore Hide",
+    "family": "hide",
+    "zones": [
+      "stormpeak_range"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gem_11",
+    "kind": "item",
+    "name": "Amber",
+    "family": "gem",
+    "zones": [
+      "stormpeak_range"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_stormpeak_range_boss_01_01",
+    "kind": "equipment",
+    "name": "Stormcrown Blade",
+    "family": "sword",
+    "tier": 10,
+    "zones": [
+      "stormpeak_range"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_stormpeak_range_boss_01_02",
+    "kind": "equipment",
+    "name": "Squallscale Mail",
+    "family": "chest",
+    "tier": 10,
+    "zones": [
+      "stormpeak_range"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_stormpeak_range_boss_01_03",
+    "kind": "equipment",
+    "name": "Eye of the Storm Amulet",
+    "family": "amulet",
+    "tier": 10,
+    "zones": [
+      "stormpeak_range"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_stormpeak_range_boss_01_04",
+    "kind": "equipment",
+    "name": "Thunderclap Earrings",
+    "family": "earring",
+    "tier": 10,
+    "zones": [
+      "stormpeak_range"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "fibre_11",
+    "kind": "item",
+    "name": "Amber Silk",
+    "family": "fibre",
+    "zones": [
+      "stormpeak_range"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_stormpeak_range_boss_02_01",
+    "kind": "equipment",
+    "name": "Whiteout Axe",
+    "family": "axe",
+    "tier": 10,
+    "zones": [
+      "stormpeak_range"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_stormpeak_range_boss_02_02",
+    "kind": "equipment",
+    "name": "Avalanche Greaves",
+    "family": "legs",
+    "tier": 10,
+    "zones": [
+      "stormpeak_range"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "gear_stormpeak_range_boss_02_03",
+    "kind": "equipment",
+    "name": "Frostbite Ring",
+    "family": "ring",
+    "tier": 10,
+    "zones": [
+      "stormpeak_range"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "sigil_ironroot_quarry",
+    "kind": "item",
+    "name": "Ironroot Quarry Boss Sigil",
+    "family": "sigil",
+    "zones": [
+      "ironroot_quarry"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "trophy_quarry_king_core",
+    "kind": "item",
+    "name": "Quarry King Core",
+    "family": "trophy",
+    "zones": [
+      "ironroot_quarry"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "trophy_deep_maw_fang",
+    "kind": "item",
+    "name": "Deep Maw Fang",
+    "family": "trophy",
+    "zones": [
+      "ironroot_quarry"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "sigil_tideglass_coast",
+    "kind": "item",
+    "name": "Tideglass Coast Boss Sigil",
+    "family": "sigil",
+    "zones": [
+      "tideglass_coast"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "trophy_salt_leviathan_scale",
+    "kind": "item",
+    "name": "Salt Leviathan Scale",
+    "family": "trophy",
+    "zones": [
+      "tideglass_coast"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "trophy_glass_reaper_shard",
+    "kind": "item",
+    "name": "Glass Reaper Shard",
+    "family": "trophy",
+    "zones": [
+      "tideglass_coast"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "sigil_thornwatch_marsh",
+    "kind": "item",
+    "name": "Thornwatch Marsh Boss Sigil",
+    "family": "sigil",
+    "zones": [
+      "thornwatch_marsh"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "trophy_bog_hydra_fang",
+    "kind": "item",
+    "name": "Bog Hydra Fang",
+    "family": "trophy",
+    "zones": [
+      "thornwatch_marsh"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "trophy_thorn_king_crown",
+    "kind": "item",
+    "name": "Thorn King Crown",
+    "family": "trophy",
+    "zones": [
+      "thornwatch_marsh"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "sigil_sunken_archive",
+    "kind": "item",
+    "name": "Sunken Archive Boss Sigil",
+    "family": "sigil",
+    "zones": [
+      "sunken_archive"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "trophy_black_tome_page",
+    "kind": "item",
+    "name": "Black Tome Page",
+    "family": "trophy",
+    "zones": [
+      "sunken_archive"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "trophy_drowned_librarian_key",
+    "kind": "item",
+    "name": "Drowned Librarian's Key",
+    "family": "trophy",
+    "zones": [
+      "sunken_archive"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "sigil_stormpeak_range",
+    "kind": "item",
+    "name": "Stormpeak Range Boss Sigil",
+    "family": "sigil",
+    "zones": [
+      "stormpeak_range"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "trophy_storm_crown_shard",
+    "kind": "item",
+    "name": "Storm Crown Shard",
+    "family": "trophy",
+    "zones": [
+      "stormpeak_range"
+    ],
+    "existing_png": false
+  },
+  {
+    "id": "trophy_white_death_frost_core",
+    "kind": "item",
+    "name": "White Death Frost Core",
+    "family": "trophy",
+    "zones": [
+      "stormpeak_range"
+    ],
+    "existing_png": false
+  }
+]
