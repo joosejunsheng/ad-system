@@ -1,5 +1,11 @@
 # Current project handoff
 
+## Inventory portrait proportions and equipment spacing (2026-12-20)
+
+Fixed competing shell and lazy Inventory styles: a fixed portrait height combined with the later wide image rule flattened the arch. Scoped the responsive portrait rules more specifically, kept a square frame with automatic height, and prevented flex shrinking. Removed the late auto-margin above Equipped and the health block margin so the right column stays grouped. Changes are limited to frontend viewport.css.
+
+Verification: production build passed with the existing BossPanel chunk warning. A temporary fixture deliberately appended Inventory CSS last: desktop 1908×916 portrait measured 146.55×146.55px, and the health-to-equipment gap is 8px instead of roughly 177px. Checked the Equipped tab at 390×844; portrait remains square. Removed the temporary fixture. Completed locally; no gameplay changes or deployment.
+
 ## Workspace commit and push (2026-12-20)
 
 User requested all remaining workspace changes be committed and pushed across all four repositories. Included account recovery/email verification and notification schemas/services/UI, session lifetime handling, combat supplies/playback and skilling/inventory updates, combat XP/content/balance changes, catalogue projections, and current artwork tooling. Previous committed cleanup, themes, backgrounds and favicon are included in the branch push.
