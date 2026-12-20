@@ -148,199 +148,199 @@ Proposed ingredients and unlocks. Smelting instantly makes each bar from three o
 | recipe_gear_amulet_06 | Garnet Amulet | crafting 16 | 1 × Garnet, 1 × Gold Bar | instant | automatic at skill level |
 | recipe_gear_ring_06 | Garnet Ring | crafting 16 | 1 × Garnet, 1 × Gold Bar | instant | automatic at skill level |
 | recipe_gear_earring_06 | Garnet Earring | crafting 16 | 1 × Garnet, 1 × Gold Bar | instant | automatic at skill level |
-| recipe_gear_sword_07 | Cobalt Sword | crafting 20 | 3 × Cobalt Bar, 1 × Cedar Log | instant | automatic at skill level |
-| recipe_gear_axe_07 | Cobalt Axe | crafting 20 | 3 × Cobalt Bar, 1 × Cedar Log | instant | automatic at skill level |
-| recipe_gear_dagger_07 | Cobalt Dagger | crafting 20 | 3 × Cobalt Bar, 1 × Cedar Log | instant | automatic at skill level |
-| recipe_gear_bow_07 | Cedar Bow | crafting 20 | 3 × Cedar Log, 1 × Cave Floss | instant | automatic at skill level |
-| recipe_gear_staff_07 | Cedar Staff | crafting 20 | 3 × Cedar Log, 1 × Cave Floss | instant | boss_06 |
-| recipe_gear_shield_07 | Cobalt Shield | crafting 20 | 3 × Cobalt Bar, 1 × Cedar Log | instant | automatic at skill level |
-| recipe_gear_helm_07 | Cobalt Helm | crafting 20 | 3 × Cobalt Bar, 1 × Cave Bear Hide | instant | automatic at skill level |
-| recipe_gear_chest_07 | Cobalt Chest | crafting 20 | 3 × Cobalt Bar, 1 × Cave Bear Hide | instant | automatic at skill level |
-| recipe_gear_legs_07 | Cobalt Legs | crafting 20 | 3 × Cobalt Bar, 1 × Cave Bear Hide | instant | automatic at skill level |
-| recipe_gear_gloves_07 | Cobalt Gloves | crafting 20 | 3 × Cobalt Bar, 1 × Cave Bear Hide | instant | automatic at skill level |
-| recipe_gear_boots_07 | Cobalt Boots | crafting 20 | 3 × Cobalt Bar, 1 × Cave Bear Hide | instant | automatic at skill level |
-| recipe_gear_amulet_07 | Amethyst Amulet | crafting 20 | 1 × Amethyst, 1 × Cobalt Bar | instant | boss_06 |
-| recipe_gear_ring_07 | Amethyst Ring | crafting 20 | 1 × Amethyst, 1 × Cobalt Bar | instant | boss_06 |
-| recipe_gear_earring_07 | Amethyst Earring | crafting 20 | 1 × Amethyst, 1 × Cobalt Bar | instant | boss_06 |
-| recipe_gear_sword_08 | Nickel Sword | crafting 24 | 3 × Nickel Bar, 1 × Walnut Log | instant | automatic at skill level |
-| recipe_gear_axe_08 | Nickel Axe | crafting 24 | 3 × Nickel Bar, 1 × Walnut Log | instant | automatic at skill level |
-| recipe_gear_dagger_08 | Nickel Dagger | crafting 24 | 3 × Nickel Bar, 1 × Walnut Log | instant | automatic at skill level |
-| recipe_gear_bow_08 | Walnut Bow | crafting 24 | 3 × Walnut Log, 1 × Ashgrass | instant | automatic at skill level |
-| recipe_gear_staff_08 | Walnut Staff | crafting 24 | 3 × Walnut Log, 1 × Ashgrass | instant | boss_07 |
-| recipe_gear_shield_08 | Nickel Shield | crafting 24 | 3 × Nickel Bar, 1 × Walnut Log | instant | automatic at skill level |
-| recipe_gear_helm_08 | Nickel Helm | crafting 24 | 3 × Nickel Bar, 1 × Ash Jackal Hide | instant | automatic at skill level |
-| recipe_gear_chest_08 | Nickel Chest | crafting 24 | 3 × Nickel Bar, 1 × Ash Jackal Hide | instant | automatic at skill level |
-| recipe_gear_legs_08 | Nickel Legs | crafting 24 | 3 × Nickel Bar, 1 × Ash Jackal Hide | instant | automatic at skill level |
-| recipe_gear_gloves_08 | Nickel Gloves | crafting 24 | 3 × Nickel Bar, 1 × Ash Jackal Hide | instant | automatic at skill level |
-| recipe_gear_boots_08 | Nickel Boots | crafting 24 | 3 × Nickel Bar, 1 × Ash Jackal Hide | instant | automatic at skill level |
-| recipe_gear_amulet_08 | Aquamarine Amulet | crafting 24 | 1 × Aquamarine, 1 × Nickel Bar | instant | boss_07 |
-| recipe_gear_ring_08 | Aquamarine Ring | crafting 24 | 1 × Aquamarine, 1 × Nickel Bar | instant | boss_07 |
-| recipe_gear_earring_08 | Aquamarine Earring | crafting 24 | 1 × Aquamarine, 1 × Nickel Bar | instant | boss_07 |
-| recipe_gear_sword_09 | Chromite Sword | crafting 28 | 3 × Chromite Bar, 1 × Yew Log | instant | boss_08 |
-| recipe_gear_axe_09 | Chromite Axe | crafting 28 | 3 × Chromite Bar, 1 × Yew Log | instant | boss_08 |
-| recipe_gear_dagger_09 | Chromite Dagger | crafting 28 | 3 × Chromite Bar, 1 × Yew Log | instant | boss_08 |
-| recipe_gear_bow_09 | Yew Bow | crafting 28 | 3 × Yew Log, 1 × Blue Linen | instant | boss_08 |
-| recipe_gear_staff_09 | Yew Staff | crafting 28 | 3 × Yew Log, 1 × Blue Linen | instant | boss_08 |
-| recipe_gear_shield_09 | Chromite Shield | crafting 28 | 3 × Chromite Bar, 1 × Yew Log | instant | boss_08 |
-| recipe_gear_helm_09 | Chromite Helm | crafting 28 | 3 × Chromite Bar, 1 × Lake Drake Hide | instant | boss_08 |
-| recipe_gear_chest_09 | Chromite Chest | crafting 28 | 3 × Chromite Bar, 1 × Lake Drake Hide | instant | boss_08 |
-| recipe_gear_legs_09 | Chromite Legs | crafting 28 | 3 × Chromite Bar, 1 × Lake Drake Hide | instant | boss_08 |
-| recipe_gear_gloves_09 | Chromite Gloves | crafting 28 | 3 × Chromite Bar, 1 × Lake Drake Hide | instant | boss_08 |
-| recipe_gear_boots_09 | Chromite Boots | crafting 28 | 3 × Chromite Bar, 1 × Lake Drake Hide | instant | boss_08 |
-| recipe_gear_amulet_09 | Sapphire Amulet | crafting 28 | 1 × Sapphire, 1 × Chromite Bar | instant | boss_08 |
-| recipe_gear_ring_09 | Sapphire Ring | crafting 28 | 1 × Sapphire, 1 × Chromite Bar | instant | boss_08 |
-| recipe_gear_earring_09 | Sapphire Earring | crafting 28 | 1 × Sapphire, 1 × Chromite Bar | instant | boss_08 |
-| recipe_gear_sword_10 | Titanium Sword | crafting 32 | 3 × Titanium Bar, 1 × Ironwood Log | instant | automatic at skill level |
-| recipe_gear_axe_10 | Titanium Axe | crafting 32 | 3 × Titanium Bar, 1 × Ironwood Log | instant | automatic at skill level |
-| recipe_gear_dagger_10 | Titanium Dagger | crafting 32 | 3 × Titanium Bar, 1 × Ironwood Log | instant | automatic at skill level |
-| recipe_gear_bow_10 | Ironwood Bow | crafting 32 | 3 × Ironwood Log, 1 × Ironvine | instant | automatic at skill level |
-| recipe_gear_staff_10 | Ironwood Staff | crafting 32 | 3 × Ironwood Log, 1 × Ironvine | instant | boss_09 |
-| recipe_gear_shield_10 | Titanium Shield | crafting 32 | 3 × Titanium Bar, 1 × Ironwood Log | instant | automatic at skill level |
-| recipe_gear_helm_10 | Titanium Helm | crafting 32 | 3 × Titanium Bar, 1 × Ironhide Bison Hide | instant | automatic at skill level |
-| recipe_gear_chest_10 | Titanium Chest | crafting 32 | 3 × Titanium Bar, 1 × Ironhide Bison Hide | instant | automatic at skill level |
-| recipe_gear_legs_10 | Titanium Legs | crafting 32 | 3 × Titanium Bar, 1 × Ironhide Bison Hide | instant | automatic at skill level |
-| recipe_gear_gloves_10 | Titanium Gloves | crafting 32 | 3 × Titanium Bar, 1 × Ironhide Bison Hide | instant | automatic at skill level |
-| recipe_gear_boots_10 | Titanium Boots | crafting 32 | 3 × Titanium Bar, 1 × Ironhide Bison Hide | instant | automatic at skill level |
-| recipe_gear_amulet_10 | Ruby Amulet | crafting 32 | 1 × Ruby, 1 × Titanium Bar | instant | boss_09 |
-| recipe_gear_ring_10 | Ruby Ring | crafting 32 | 1 × Ruby, 1 × Titanium Bar | instant | boss_09 |
-| recipe_gear_earring_10 | Ruby Earring | crafting 32 | 1 × Ruby, 1 × Titanium Bar | instant | boss_09 |
-| recipe_gear_sword_11 | Mithril Sword | crafting 37 | 3 × Mithril Bar, 1 × Amberwood Log | instant | automatic at skill level |
-| recipe_gear_axe_11 | Mithril Axe | crafting 37 | 3 × Mithril Bar, 1 × Amberwood Log | instant | automatic at skill level |
-| recipe_gear_dagger_11 | Mithril Dagger | crafting 37 | 3 × Mithril Bar, 1 × Amberwood Log | instant | automatic at skill level |
-| recipe_gear_bow_11 | Amberwood Bow | crafting 37 | 3 × Amberwood Log, 1 × Amber Silk | instant | automatic at skill level |
-| recipe_gear_staff_11 | Amberwood Staff | crafting 37 | 3 × Amberwood Log, 1 × Amber Silk | instant | boss_10 |
-| recipe_gear_shield_11 | Mithril Shield | crafting 37 | 3 × Mithril Bar, 1 × Amberwood Log | instant | automatic at skill level |
-| recipe_gear_helm_11 | Mithril Helm | crafting 37 | 3 × Mithril Bar, 1 × Amber Manticore Hide | instant | automatic at skill level |
-| recipe_gear_chest_11 | Mithril Chest | crafting 37 | 3 × Mithril Bar, 1 × Amber Manticore Hide | instant | automatic at skill level |
-| recipe_gear_legs_11 | Mithril Legs | crafting 37 | 3 × Mithril Bar, 1 × Amber Manticore Hide | instant | automatic at skill level |
-| recipe_gear_gloves_11 | Mithril Gloves | crafting 37 | 3 × Mithril Bar, 1 × Amber Manticore Hide | instant | automatic at skill level |
-| recipe_gear_boots_11 | Mithril Boots | crafting 37 | 3 × Mithril Bar, 1 × Amber Manticore Hide | instant | automatic at skill level |
-| recipe_gear_amulet_11 | Amber Amulet | crafting 37 | 1 × Amber, 1 × Mithril Bar | instant | boss_10 |
-| recipe_gear_ring_11 | Amber Ring | crafting 37 | 1 × Amber, 1 × Mithril Bar | instant | boss_10 |
-| recipe_gear_earring_11 | Amber Earring | crafting 37 | 1 × Amber, 1 × Mithril Bar | instant | boss_10 |
-| recipe_gear_sword_12 | Adamant Sword | crafting 42 | 3 × Adamant Bar, 1 × Witchhazel Log | instant | boss_11 |
-| recipe_gear_axe_12 | Adamant Axe | crafting 42 | 3 × Adamant Bar, 1 × Witchhazel Log | instant | boss_11 |
-| recipe_gear_dagger_12 | Adamant Dagger | crafting 42 | 3 × Adamant Bar, 1 × Witchhazel Log | instant | boss_11 |
-| recipe_gear_bow_12 | Witchhazel Bow | crafting 42 | 3 × Witchhazel Log, 1 × Witch Thread | instant | boss_11 |
-| recipe_gear_staff_12 | Witchhazel Staff | crafting 42 | 3 × Witchhazel Log, 1 × Witch Thread | instant | boss_11 |
-| recipe_gear_shield_12 | Adamant Shield | crafting 42 | 3 × Adamant Bar, 1 × Witchhazel Log | instant | boss_11 |
-| recipe_gear_helm_12 | Adamant Helm | crafting 42 | 3 × Adamant Bar, 1 × Hex Panther Hide | instant | boss_11 |
-| recipe_gear_chest_12 | Adamant Chest | crafting 42 | 3 × Adamant Bar, 1 × Hex Panther Hide | instant | boss_11 |
-| recipe_gear_legs_12 | Adamant Legs | crafting 42 | 3 × Adamant Bar, 1 × Hex Panther Hide | instant | boss_11 |
-| recipe_gear_gloves_12 | Adamant Gloves | crafting 42 | 3 × Adamant Bar, 1 × Hex Panther Hide | instant | boss_11 |
-| recipe_gear_boots_12 | Adamant Boots | crafting 42 | 3 × Adamant Bar, 1 × Hex Panther Hide | instant | boss_11 |
-| recipe_gear_amulet_12 | Opal Amulet | crafting 42 | 1 × Opal, 1 × Adamant Bar | instant | boss_11 |
-| recipe_gear_ring_12 | Opal Ring | crafting 42 | 1 × Opal, 1 × Adamant Bar | instant | boss_11 |
-| recipe_gear_earring_12 | Opal Earring | crafting 42 | 1 × Opal, 1 × Adamant Bar | instant | boss_11 |
-| recipe_gear_sword_13 | Mooniron Sword | crafting 47 | 3 × Mooniron Bar, 1 × Moonwillow Log | instant | automatic at skill level |
-| recipe_gear_axe_13 | Mooniron Axe | crafting 47 | 3 × Mooniron Bar, 1 × Moonwillow Log | instant | automatic at skill level |
-| recipe_gear_dagger_13 | Mooniron Dagger | crafting 47 | 3 × Mooniron Bar, 1 × Moonwillow Log | instant | automatic at skill level |
-| recipe_gear_bow_13 | Moonwillow Bow | crafting 47 | 3 × Moonwillow Log, 1 × Moon Linen | instant | automatic at skill level |
-| recipe_gear_staff_13 | Moonwillow Staff | crafting 47 | 3 × Moonwillow Log, 1 × Moon Linen | instant | boss_12 |
-| recipe_gear_shield_13 | Mooniron Shield | crafting 47 | 3 × Mooniron Bar, 1 × Moonwillow Log | instant | automatic at skill level |
-| recipe_gear_helm_13 | Mooniron Helm | crafting 47 | 3 × Mooniron Bar, 1 × Moon Lynx Hide | instant | automatic at skill level |
-| recipe_gear_chest_13 | Mooniron Chest | crafting 47 | 3 × Mooniron Bar, 1 × Moon Lynx Hide | instant | automatic at skill level |
-| recipe_gear_legs_13 | Mooniron Legs | crafting 47 | 3 × Mooniron Bar, 1 × Moon Lynx Hide | instant | automatic at skill level |
-| recipe_gear_gloves_13 | Mooniron Gloves | crafting 47 | 3 × Mooniron Bar, 1 × Moon Lynx Hide | instant | automatic at skill level |
-| recipe_gear_boots_13 | Mooniron Boots | crafting 47 | 3 × Mooniron Bar, 1 × Moon Lynx Hide | instant | automatic at skill level |
-| recipe_gear_amulet_13 | Moonstone Amulet | crafting 47 | 1 × Moonstone, 1 × Mooniron Bar | instant | boss_12 |
-| recipe_gear_ring_13 | Moonstone Ring | crafting 47 | 1 × Moonstone, 1 × Mooniron Bar | instant | boss_12 |
-| recipe_gear_earring_13 | Moonstone Earring | crafting 47 | 1 × Moonstone, 1 × Mooniron Bar | instant | boss_12 |
-| recipe_gear_sword_14 | Sunsteel Sword | crafting 52 | 3 × Sunsteel Bar, 1 × Sunwood Log | instant | automatic at skill level |
-| recipe_gear_axe_14 | Sunsteel Axe | crafting 52 | 3 × Sunsteel Bar, 1 × Sunwood Log | instant | automatic at skill level |
-| recipe_gear_dagger_14 | Sunsteel Dagger | crafting 52 | 3 × Sunsteel Bar, 1 × Sunwood Log | instant | automatic at skill level |
-| recipe_gear_bow_14 | Sunwood Bow | crafting 52 | 3 × Sunwood Log, 1 × Sun Cotton | instant | automatic at skill level |
-| recipe_gear_staff_14 | Sunwood Staff | crafting 52 | 3 × Sunwood Log, 1 × Sun Cotton | instant | boss_13 |
-| recipe_gear_shield_14 | Sunsteel Shield | crafting 52 | 3 × Sunsteel Bar, 1 × Sunwood Log | instant | automatic at skill level |
-| recipe_gear_helm_14 | Sunsteel Helm | crafting 52 | 3 × Sunsteel Bar, 1 × Sun Lion Hide | instant | automatic at skill level |
-| recipe_gear_chest_14 | Sunsteel Chest | crafting 52 | 3 × Sunsteel Bar, 1 × Sun Lion Hide | instant | automatic at skill level |
-| recipe_gear_legs_14 | Sunsteel Legs | crafting 52 | 3 × Sunsteel Bar, 1 × Sun Lion Hide | instant | automatic at skill level |
-| recipe_gear_gloves_14 | Sunsteel Gloves | crafting 52 | 3 × Sunsteel Bar, 1 × Sun Lion Hide | instant | automatic at skill level |
-| recipe_gear_boots_14 | Sunsteel Boots | crafting 52 | 3 × Sunsteel Bar, 1 × Sun Lion Hide | instant | automatic at skill level |
-| recipe_gear_amulet_14 | Sunstone Amulet | crafting 52 | 1 × Sunstone, 1 × Sunsteel Bar | instant | boss_13 |
-| recipe_gear_ring_14 | Sunstone Ring | crafting 52 | 1 × Sunstone, 1 × Sunsteel Bar | instant | boss_13 |
-| recipe_gear_earring_14 | Sunstone Earring | crafting 52 | 1 × Sunstone, 1 × Sunsteel Bar | instant | boss_13 |
-| recipe_gear_sword_15 | Voidiron Sword | crafting 58 | 3 × Voidiron Bar, 1 × Voidroot Log | instant | boss_14 |
-| recipe_gear_axe_15 | Voidiron Axe | crafting 58 | 3 × Voidiron Bar, 1 × Voidroot Log | instant | boss_14 |
-| recipe_gear_dagger_15 | Voidiron Dagger | crafting 58 | 3 × Voidiron Bar, 1 × Voidroot Log | instant | boss_14 |
-| recipe_gear_bow_15 | Voidroot Bow | crafting 58 | 3 × Voidroot Log, 1 × Void Fibre | instant | boss_14 |
-| recipe_gear_staff_15 | Voidroot Staff | crafting 58 | 3 × Voidroot Log, 1 × Void Fibre | instant | boss_14 |
-| recipe_gear_shield_15 | Voidiron Shield | crafting 58 | 3 × Voidiron Bar, 1 × Voidroot Log | instant | boss_14 |
-| recipe_gear_helm_15 | Voidiron Helm | crafting 58 | 3 × Voidiron Bar, 1 × Void Stalker Hide | instant | boss_14 |
-| recipe_gear_chest_15 | Voidiron Chest | crafting 58 | 3 × Voidiron Bar, 1 × Void Stalker Hide | instant | boss_14 |
-| recipe_gear_legs_15 | Voidiron Legs | crafting 58 | 3 × Voidiron Bar, 1 × Void Stalker Hide | instant | boss_14 |
-| recipe_gear_gloves_15 | Voidiron Gloves | crafting 58 | 3 × Voidiron Bar, 1 × Void Stalker Hide | instant | boss_14 |
-| recipe_gear_boots_15 | Voidiron Boots | crafting 58 | 3 × Voidiron Bar, 1 × Void Stalker Hide | instant | boss_14 |
-| recipe_gear_amulet_15 | Void Obsidian Amulet | crafting 58 | 1 × Void Obsidian, 1 × Voidiron Bar | instant | boss_14 |
-| recipe_gear_ring_15 | Void Obsidian Ring | crafting 58 | 1 × Void Obsidian, 1 × Voidiron Bar | instant | boss_14 |
-| recipe_gear_earring_15 | Void Obsidian Earring | crafting 58 | 1 × Void Obsidian, 1 × Voidiron Bar | instant | boss_14 |
-| recipe_gear_sword_16 | Astralite Sword | crafting 64 | 3 × Astralite Bar, 1 × Starbough Log | instant | automatic at skill level |
-| recipe_gear_axe_16 | Astralite Axe | crafting 64 | 3 × Astralite Bar, 1 × Starbough Log | instant | automatic at skill level |
-| recipe_gear_dagger_16 | Astralite Dagger | crafting 64 | 3 × Astralite Bar, 1 × Starbough Log | instant | automatic at skill level |
-| recipe_gear_bow_16 | Starbough Bow | crafting 64 | 3 × Starbough Log, 1 × Star Silk | instant | automatic at skill level |
-| recipe_gear_staff_16 | Starbough Staff | crafting 64 | 3 × Starbough Log, 1 × Star Silk | instant | boss_15 |
-| recipe_gear_shield_16 | Astralite Shield | crafting 64 | 3 × Astralite Bar, 1 × Starbough Log | instant | automatic at skill level |
-| recipe_gear_helm_16 | Astralite Helm | crafting 64 | 3 × Astralite Bar, 1 × Star Wyrm Hide | instant | automatic at skill level |
-| recipe_gear_chest_16 | Astralite Chest | crafting 64 | 3 × Astralite Bar, 1 × Star Wyrm Hide | instant | automatic at skill level |
-| recipe_gear_legs_16 | Astralite Legs | crafting 64 | 3 × Astralite Bar, 1 × Star Wyrm Hide | instant | automatic at skill level |
-| recipe_gear_gloves_16 | Astralite Gloves | crafting 64 | 3 × Astralite Bar, 1 × Star Wyrm Hide | instant | automatic at skill level |
-| recipe_gear_boots_16 | Astralite Boots | crafting 64 | 3 × Astralite Bar, 1 × Star Wyrm Hide | instant | automatic at skill level |
-| recipe_gear_amulet_16 | Astral Beryl Amulet | crafting 64 | 1 × Astral Beryl, 1 × Astralite Bar | instant | boss_15 |
-| recipe_gear_ring_16 | Astral Beryl Ring | crafting 64 | 1 × Astral Beryl, 1 × Astralite Bar | instant | boss_15 |
-| recipe_gear_earring_16 | Astral Beryl Earring | crafting 64 | 1 × Astral Beryl, 1 × Astralite Bar | instant | boss_15 |
-| recipe_gear_sword_17 | Dragonite Sword | crafting 71 | 3 × Dragonite Bar, 1 × Dragonwood Log | instant | automatic at skill level |
-| recipe_gear_axe_17 | Dragonite Axe | crafting 71 | 3 × Dragonite Bar, 1 × Dragonwood Log | instant | automatic at skill level |
-| recipe_gear_dagger_17 | Dragonite Dagger | crafting 71 | 3 × Dragonite Bar, 1 × Dragonwood Log | instant | automatic at skill level |
-| recipe_gear_bow_17 | Dragonwood Bow | crafting 71 | 3 × Dragonwood Log, 1 × Dragon Floss | instant | automatic at skill level |
-| recipe_gear_staff_17 | Dragonwood Staff | crafting 71 | 3 × Dragonwood Log, 1 × Dragon Floss | instant | boss_16 |
-| recipe_gear_shield_17 | Dragonite Shield | crafting 71 | 3 × Dragonite Bar, 1 × Dragonwood Log | instant | automatic at skill level |
-| recipe_gear_helm_17 | Dragonite Helm | crafting 71 | 3 × Dragonite Bar, 1 × Ancient Dragon Hide | instant | automatic at skill level |
-| recipe_gear_chest_17 | Dragonite Chest | crafting 71 | 3 × Dragonite Bar, 1 × Ancient Dragon Hide | instant | automatic at skill level |
-| recipe_gear_legs_17 | Dragonite Legs | crafting 71 | 3 × Dragonite Bar, 1 × Ancient Dragon Hide | instant | automatic at skill level |
-| recipe_gear_gloves_17 | Dragonite Gloves | crafting 71 | 3 × Dragonite Bar, 1 × Ancient Dragon Hide | instant | automatic at skill level |
-| recipe_gear_boots_17 | Dragonite Boots | crafting 71 | 3 × Dragonite Bar, 1 × Ancient Dragon Hide | instant | automatic at skill level |
-| recipe_gear_amulet_17 | Dragon Garnet Amulet | crafting 71 | 1 × Dragon Garnet, 1 × Dragonite Bar | instant | boss_16 |
-| recipe_gear_ring_17 | Dragon Garnet Ring | crafting 71 | 1 × Dragon Garnet, 1 × Dragonite Bar | instant | boss_16 |
-| recipe_gear_earring_17 | Dragon Garnet Earring | crafting 71 | 1 × Dragon Garnet, 1 × Dragonite Bar | instant | boss_16 |
-| recipe_gear_sword_18 | Godglass Sword | crafting 78 | 3 × Godglass Bar, 1 × Godroot Log | instant | boss_17 |
-| recipe_gear_axe_18 | Godglass Axe | crafting 78 | 3 × Godglass Bar, 1 × Godroot Log | instant | boss_17 |
-| recipe_gear_dagger_18 | Godglass Dagger | crafting 78 | 3 × Godglass Bar, 1 × Godroot Log | instant | boss_17 |
-| recipe_gear_bow_18 | Godroot Bow | crafting 78 | 3 × Godroot Log, 1 × Sacred Linen | instant | boss_17 |
-| recipe_gear_staff_18 | Godroot Staff | crafting 78 | 3 × Godroot Log, 1 × Sacred Linen | instant | boss_17 |
-| recipe_gear_shield_18 | Godglass Shield | crafting 78 | 3 × Godglass Bar, 1 × Godroot Log | instant | boss_17 |
-| recipe_gear_helm_18 | Godglass Helm | crafting 78 | 3 × Godglass Bar, 1 × Temple Chimera Hide | instant | boss_17 |
-| recipe_gear_chest_18 | Godglass Chest | crafting 78 | 3 × Godglass Bar, 1 × Temple Chimera Hide | instant | boss_17 |
-| recipe_gear_legs_18 | Godglass Legs | crafting 78 | 3 × Godglass Bar, 1 × Temple Chimera Hide | instant | boss_17 |
-| recipe_gear_gloves_18 | Godglass Gloves | crafting 78 | 3 × Godglass Bar, 1 × Temple Chimera Hide | instant | boss_17 |
-| recipe_gear_boots_18 | Godglass Boots | crafting 78 | 3 × Godglass Bar, 1 × Temple Chimera Hide | instant | boss_17 |
-| recipe_gear_amulet_18 | Divine Prism Amulet | crafting 78 | 1 × Divine Prism, 1 × Godglass Bar | instant | boss_17 |
-| recipe_gear_ring_18 | Divine Prism Ring | crafting 78 | 1 × Divine Prism, 1 × Godglass Bar | instant | boss_17 |
-| recipe_gear_earring_18 | Divine Prism Earring | crafting 78 | 1 × Divine Prism, 1 × Godglass Bar | instant | boss_17 |
-| recipe_gear_sword_19 | Aetherium Sword | crafting 86 | 3 × Aetherium Bar, 1 × Aetherbloom Log | instant | automatic at skill level |
-| recipe_gear_axe_19 | Aetherium Axe | crafting 86 | 3 × Aetherium Bar, 1 × Aetherbloom Log | instant | automatic at skill level |
-| recipe_gear_dagger_19 | Aetherium Dagger | crafting 86 | 3 × Aetherium Bar, 1 × Aetherbloom Log | instant | automatic at skill level |
-| recipe_gear_bow_19 | Aetherbloom Bow | crafting 86 | 3 × Aetherbloom Log, 1 × Aether Thread | instant | automatic at skill level |
-| recipe_gear_staff_19 | Aetherbloom Staff | crafting 86 | 3 × Aetherbloom Log, 1 × Aether Thread | instant | boss_18 |
-| recipe_gear_shield_19 | Aetherium Shield | crafting 86 | 3 × Aetherium Bar, 1 × Aetherbloom Log | instant | automatic at skill level |
-| recipe_gear_helm_19 | Aetherium Helm | crafting 86 | 3 × Aetherium Bar, 1 × Aether Serpent Hide | instant | automatic at skill level |
-| recipe_gear_chest_19 | Aetherium Chest | crafting 86 | 3 × Aetherium Bar, 1 × Aether Serpent Hide | instant | automatic at skill level |
-| recipe_gear_legs_19 | Aetherium Legs | crafting 86 | 3 × Aetherium Bar, 1 × Aether Serpent Hide | instant | automatic at skill level |
-| recipe_gear_gloves_19 | Aetherium Gloves | crafting 86 | 3 × Aetherium Bar, 1 × Aether Serpent Hide | instant | automatic at skill level |
-| recipe_gear_boots_19 | Aetherium Boots | crafting 86 | 3 × Aetherium Bar, 1 × Aether Serpent Hide | instant | automatic at skill level |
-| recipe_gear_amulet_19 | Aether Crystal Amulet | crafting 86 | 1 × Aether Crystal, 1 × Aetherium Bar | instant | boss_18 |
-| recipe_gear_ring_19 | Aether Crystal Ring | crafting 86 | 1 × Aether Crystal, 1 × Aetherium Bar | instant | boss_18 |
-| recipe_gear_earring_19 | Aether Crystal Earring | crafting 86 | 1 × Aether Crystal, 1 × Aetherium Bar | instant | boss_18 |
-| recipe_gear_sword_20 | Worldheart Sword | crafting 95 | 3 × Worldheart Bar, 1 × Worldtree Log | instant | automatic at skill level |
-| recipe_gear_axe_20 | Worldheart Axe | crafting 95 | 3 × Worldheart Bar, 1 × Worldtree Log | instant | automatic at skill level |
-| recipe_gear_dagger_20 | Worldheart Dagger | crafting 95 | 3 × Worldheart Bar, 1 × Worldtree Log | instant | automatic at skill level |
-| recipe_gear_bow_20 | Worldtree Bow | crafting 95 | 3 × Worldtree Log, 1 × Worldweave | instant | automatic at skill level |
-| recipe_gear_staff_20 | Worldtree Staff | crafting 95 | 3 × Worldtree Log, 1 × Worldweave | instant | boss_19 |
-| recipe_gear_shield_20 | Worldheart Shield | crafting 95 | 3 × Worldheart Bar, 1 × Worldtree Log | instant | automatic at skill level |
-| recipe_gear_helm_20 | Worldheart Helm | crafting 95 | 3 × Worldheart Bar, 1 × Worldroot Behemoth Hide | instant | automatic at skill level |
-| recipe_gear_chest_20 | Worldheart Chest | crafting 95 | 3 × Worldheart Bar, 1 × Worldroot Behemoth Hide | instant | automatic at skill level |
-| recipe_gear_legs_20 | Worldheart Legs | crafting 95 | 3 × Worldheart Bar, 1 × Worldroot Behemoth Hide | instant | automatic at skill level |
-| recipe_gear_gloves_20 | Worldheart Gloves | crafting 95 | 3 × Worldheart Bar, 1 × Worldroot Behemoth Hide | instant | automatic at skill level |
-| recipe_gear_boots_20 | Worldheart Boots | crafting 95 | 3 × Worldheart Bar, 1 × Worldroot Behemoth Hide | instant | automatic at skill level |
-| recipe_gear_amulet_20 | Worldheart Diamond Amulet | crafting 95 | 1 × Worldheart Diamond, 1 × Worldheart Bar | instant | boss_19 |
-| recipe_gear_ring_20 | Worldheart Diamond Ring | crafting 95 | 1 × Worldheart Diamond, 1 × Worldheart Bar | instant | boss_19 |
-| recipe_gear_earring_20 | Worldheart Diamond Earring | crafting 95 | 1 × Worldheart Diamond, 1 × Worldheart Bar | instant | boss_19 |
+| recipe_gear_sword_07 | Cobalt Sword | crafting 20 | 3 × Cobalt Bar, 1 × Cedar Log, 10 × Tier 7 Crafting Essence, 2 × Tier 7 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_axe_07 | Cobalt Axe | crafting 20 | 3 × Cobalt Bar, 1 × Cedar Log, 10 × Tier 7 Crafting Essence, 2 × Tier 7 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_dagger_07 | Cobalt Dagger | crafting 20 | 3 × Cobalt Bar, 1 × Cedar Log, 10 × Tier 7 Crafting Essence, 2 × Tier 7 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_bow_07 | Cedar Bow | crafting 20 | 3 × Cedar Log, 1 × Cave Floss, 10 × Tier 7 Crafting Essence, 2 × Tier 7 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_staff_07 | Cedar Staff | crafting 20 | 3 × Cedar Log, 1 × Cave Floss, 10 × Tier 7 Crafting Essence, 2 × Tier 7 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_shield_07 | Cobalt Shield | crafting 20 | 3 × Cobalt Bar, 1 × Cedar Log, 10 × Tier 7 Crafting Essence, 2 × Tier 7 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_helm_07 | Cobalt Helm | crafting 20 | 3 × Cobalt Bar, 1 × Cave Bear Hide, 10 × Tier 7 Crafting Essence, 2 × Tier 7 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_chest_07 | Cobalt Chest | crafting 20 | 3 × Cobalt Bar, 1 × Cave Bear Hide, 10 × Tier 7 Crafting Essence, 2 × Tier 7 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_legs_07 | Cobalt Legs | crafting 20 | 3 × Cobalt Bar, 1 × Cave Bear Hide, 10 × Tier 7 Crafting Essence, 2 × Tier 7 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_gloves_07 | Cobalt Gloves | crafting 20 | 3 × Cobalt Bar, 1 × Cave Bear Hide, 10 × Tier 7 Crafting Essence, 2 × Tier 7 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_boots_07 | Cobalt Boots | crafting 20 | 3 × Cobalt Bar, 1 × Cave Bear Hide, 10 × Tier 7 Crafting Essence, 2 × Tier 7 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_amulet_07 | Amethyst Amulet | crafting 20 | 1 × Amethyst, 1 × Cobalt Bar, 10 × Tier 7 Crafting Essence, 2 × Tier 7 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_ring_07 | Amethyst Ring | crafting 20 | 1 × Amethyst, 1 × Cobalt Bar, 10 × Tier 7 Crafting Essence, 2 × Tier 7 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_earring_07 | Amethyst Earring | crafting 20 | 1 × Amethyst, 1 × Cobalt Bar, 10 × Tier 7 Crafting Essence, 2 × Tier 7 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_sword_08 | Nickel Sword | crafting 24 | 3 × Nickel Bar, 1 × Walnut Log, 10 × Tier 8 Crafting Essence, 2 × Tier 8 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_axe_08 | Nickel Axe | crafting 24 | 3 × Nickel Bar, 1 × Walnut Log, 10 × Tier 8 Crafting Essence, 2 × Tier 8 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_dagger_08 | Nickel Dagger | crafting 24 | 3 × Nickel Bar, 1 × Walnut Log, 10 × Tier 8 Crafting Essence, 2 × Tier 8 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_bow_08 | Walnut Bow | crafting 24 | 3 × Walnut Log, 1 × Ashgrass, 10 × Tier 8 Crafting Essence, 2 × Tier 8 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_staff_08 | Walnut Staff | crafting 24 | 3 × Walnut Log, 1 × Ashgrass, 10 × Tier 8 Crafting Essence, 2 × Tier 8 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_shield_08 | Nickel Shield | crafting 24 | 3 × Nickel Bar, 1 × Walnut Log, 10 × Tier 8 Crafting Essence, 2 × Tier 8 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_helm_08 | Nickel Helm | crafting 24 | 3 × Nickel Bar, 1 × Ash Jackal Hide, 10 × Tier 8 Crafting Essence, 2 × Tier 8 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_chest_08 | Nickel Chest | crafting 24 | 3 × Nickel Bar, 1 × Ash Jackal Hide, 10 × Tier 8 Crafting Essence, 2 × Tier 8 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_legs_08 | Nickel Legs | crafting 24 | 3 × Nickel Bar, 1 × Ash Jackal Hide, 10 × Tier 8 Crafting Essence, 2 × Tier 8 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_gloves_08 | Nickel Gloves | crafting 24 | 3 × Nickel Bar, 1 × Ash Jackal Hide, 10 × Tier 8 Crafting Essence, 2 × Tier 8 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_boots_08 | Nickel Boots | crafting 24 | 3 × Nickel Bar, 1 × Ash Jackal Hide, 10 × Tier 8 Crafting Essence, 2 × Tier 8 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_amulet_08 | Aquamarine Amulet | crafting 24 | 1 × Aquamarine, 1 × Nickel Bar, 10 × Tier 8 Crafting Essence, 2 × Tier 8 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_ring_08 | Aquamarine Ring | crafting 24 | 1 × Aquamarine, 1 × Nickel Bar, 10 × Tier 8 Crafting Essence, 2 × Tier 8 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_earring_08 | Aquamarine Earring | crafting 24 | 1 × Aquamarine, 1 × Nickel Bar, 10 × Tier 8 Crafting Essence, 2 × Tier 8 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_sword_09 | Chromite Sword | crafting 28 | 3 × Chromite Bar, 1 × Yew Log, 10 × Tier 9 Crafting Essence, 2 × Tier 9 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_axe_09 | Chromite Axe | crafting 28 | 3 × Chromite Bar, 1 × Yew Log, 10 × Tier 9 Crafting Essence, 2 × Tier 9 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_dagger_09 | Chromite Dagger | crafting 28 | 3 × Chromite Bar, 1 × Yew Log, 10 × Tier 9 Crafting Essence, 2 × Tier 9 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_bow_09 | Yew Bow | crafting 28 | 3 × Yew Log, 1 × Blue Linen, 10 × Tier 9 Crafting Essence, 2 × Tier 9 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_staff_09 | Yew Staff | crafting 28 | 3 × Yew Log, 1 × Blue Linen, 10 × Tier 9 Crafting Essence, 2 × Tier 9 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_shield_09 | Chromite Shield | crafting 28 | 3 × Chromite Bar, 1 × Yew Log, 10 × Tier 9 Crafting Essence, 2 × Tier 9 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_helm_09 | Chromite Helm | crafting 28 | 3 × Chromite Bar, 1 × Lake Drake Hide, 10 × Tier 9 Crafting Essence, 2 × Tier 9 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_chest_09 | Chromite Chest | crafting 28 | 3 × Chromite Bar, 1 × Lake Drake Hide, 10 × Tier 9 Crafting Essence, 2 × Tier 9 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_legs_09 | Chromite Legs | crafting 28 | 3 × Chromite Bar, 1 × Lake Drake Hide, 10 × Tier 9 Crafting Essence, 2 × Tier 9 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_gloves_09 | Chromite Gloves | crafting 28 | 3 × Chromite Bar, 1 × Lake Drake Hide, 10 × Tier 9 Crafting Essence, 2 × Tier 9 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_boots_09 | Chromite Boots | crafting 28 | 3 × Chromite Bar, 1 × Lake Drake Hide, 10 × Tier 9 Crafting Essence, 2 × Tier 9 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_amulet_09 | Sapphire Amulet | crafting 28 | 1 × Sapphire, 1 × Chromite Bar, 10 × Tier 9 Crafting Essence, 2 × Tier 9 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_ring_09 | Sapphire Ring | crafting 28 | 1 × Sapphire, 1 × Chromite Bar, 10 × Tier 9 Crafting Essence, 2 × Tier 9 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_earring_09 | Sapphire Earring | crafting 28 | 1 × Sapphire, 1 × Chromite Bar, 10 × Tier 9 Crafting Essence, 2 × Tier 9 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_sword_10 | Titanium Sword | crafting 32 | 3 × Titanium Bar, 1 × Ironwood Log, 10 × Tier 10 Crafting Essence, 2 × Tier 10 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_axe_10 | Titanium Axe | crafting 32 | 3 × Titanium Bar, 1 × Ironwood Log, 10 × Tier 10 Crafting Essence, 2 × Tier 10 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_dagger_10 | Titanium Dagger | crafting 32 | 3 × Titanium Bar, 1 × Ironwood Log, 10 × Tier 10 Crafting Essence, 2 × Tier 10 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_bow_10 | Ironwood Bow | crafting 32 | 3 × Ironwood Log, 1 × Ironvine, 10 × Tier 10 Crafting Essence, 2 × Tier 10 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_staff_10 | Ironwood Staff | crafting 32 | 3 × Ironwood Log, 1 × Ironvine, 10 × Tier 10 Crafting Essence, 2 × Tier 10 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_shield_10 | Titanium Shield | crafting 32 | 3 × Titanium Bar, 1 × Ironwood Log, 10 × Tier 10 Crafting Essence, 2 × Tier 10 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_helm_10 | Titanium Helm | crafting 32 | 3 × Titanium Bar, 1 × Ironhide Bison Hide, 10 × Tier 10 Crafting Essence, 2 × Tier 10 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_chest_10 | Titanium Chest | crafting 32 | 3 × Titanium Bar, 1 × Ironhide Bison Hide, 10 × Tier 10 Crafting Essence, 2 × Tier 10 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_legs_10 | Titanium Legs | crafting 32 | 3 × Titanium Bar, 1 × Ironhide Bison Hide, 10 × Tier 10 Crafting Essence, 2 × Tier 10 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_gloves_10 | Titanium Gloves | crafting 32 | 3 × Titanium Bar, 1 × Ironhide Bison Hide, 10 × Tier 10 Crafting Essence, 2 × Tier 10 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_boots_10 | Titanium Boots | crafting 32 | 3 × Titanium Bar, 1 × Ironhide Bison Hide, 10 × Tier 10 Crafting Essence, 2 × Tier 10 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_amulet_10 | Ruby Amulet | crafting 32 | 1 × Ruby, 1 × Titanium Bar, 10 × Tier 10 Crafting Essence, 2 × Tier 10 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_ring_10 | Ruby Ring | crafting 32 | 1 × Ruby, 1 × Titanium Bar, 10 × Tier 10 Crafting Essence, 2 × Tier 10 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_earring_10 | Ruby Earring | crafting 32 | 1 × Ruby, 1 × Titanium Bar, 10 × Tier 10 Crafting Essence, 2 × Tier 10 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_sword_11 | Mithril Sword | crafting 37 | 3 × Mithril Bar, 1 × Amberwood Log, 10 × Tier 11 Crafting Essence, 2 × Tier 11 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_axe_11 | Mithril Axe | crafting 37 | 3 × Mithril Bar, 1 × Amberwood Log, 10 × Tier 11 Crafting Essence, 2 × Tier 11 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_dagger_11 | Mithril Dagger | crafting 37 | 3 × Mithril Bar, 1 × Amberwood Log, 10 × Tier 11 Crafting Essence, 2 × Tier 11 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_bow_11 | Amberwood Bow | crafting 37 | 3 × Amberwood Log, 1 × Amber Silk, 10 × Tier 11 Crafting Essence, 2 × Tier 11 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_staff_11 | Amberwood Staff | crafting 37 | 3 × Amberwood Log, 1 × Amber Silk, 10 × Tier 11 Crafting Essence, 2 × Tier 11 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_shield_11 | Mithril Shield | crafting 37 | 3 × Mithril Bar, 1 × Amberwood Log, 10 × Tier 11 Crafting Essence, 2 × Tier 11 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_helm_11 | Mithril Helm | crafting 37 | 3 × Mithril Bar, 1 × Amber Manticore Hide, 10 × Tier 11 Crafting Essence, 2 × Tier 11 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_chest_11 | Mithril Chest | crafting 37 | 3 × Mithril Bar, 1 × Amber Manticore Hide, 10 × Tier 11 Crafting Essence, 2 × Tier 11 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_legs_11 | Mithril Legs | crafting 37 | 3 × Mithril Bar, 1 × Amber Manticore Hide, 10 × Tier 11 Crafting Essence, 2 × Tier 11 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_gloves_11 | Mithril Gloves | crafting 37 | 3 × Mithril Bar, 1 × Amber Manticore Hide, 10 × Tier 11 Crafting Essence, 2 × Tier 11 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_boots_11 | Mithril Boots | crafting 37 | 3 × Mithril Bar, 1 × Amber Manticore Hide, 10 × Tier 11 Crafting Essence, 2 × Tier 11 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_amulet_11 | Amber Amulet | crafting 37 | 1 × Amber, 1 × Mithril Bar, 10 × Tier 11 Crafting Essence, 2 × Tier 11 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_ring_11 | Amber Ring | crafting 37 | 1 × Amber, 1 × Mithril Bar, 10 × Tier 11 Crafting Essence, 2 × Tier 11 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_earring_11 | Amber Earring | crafting 37 | 1 × Amber, 1 × Mithril Bar, 10 × Tier 11 Crafting Essence, 2 × Tier 11 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_sword_12 | Adamant Sword | crafting 42 | 3 × Adamant Bar, 1 × Witchhazel Log, 10 × Tier 12 Crafting Essence, 2 × Tier 12 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_axe_12 | Adamant Axe | crafting 42 | 3 × Adamant Bar, 1 × Witchhazel Log, 10 × Tier 12 Crafting Essence, 2 × Tier 12 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_dagger_12 | Adamant Dagger | crafting 42 | 3 × Adamant Bar, 1 × Witchhazel Log, 10 × Tier 12 Crafting Essence, 2 × Tier 12 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_bow_12 | Witchhazel Bow | crafting 42 | 3 × Witchhazel Log, 1 × Witch Thread, 10 × Tier 12 Crafting Essence, 2 × Tier 12 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_staff_12 | Witchhazel Staff | crafting 42 | 3 × Witchhazel Log, 1 × Witch Thread, 10 × Tier 12 Crafting Essence, 2 × Tier 12 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_shield_12 | Adamant Shield | crafting 42 | 3 × Adamant Bar, 1 × Witchhazel Log, 10 × Tier 12 Crafting Essence, 2 × Tier 12 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_helm_12 | Adamant Helm | crafting 42 | 3 × Adamant Bar, 1 × Hex Panther Hide, 10 × Tier 12 Crafting Essence, 2 × Tier 12 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_chest_12 | Adamant Chest | crafting 42 | 3 × Adamant Bar, 1 × Hex Panther Hide, 10 × Tier 12 Crafting Essence, 2 × Tier 12 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_legs_12 | Adamant Legs | crafting 42 | 3 × Adamant Bar, 1 × Hex Panther Hide, 10 × Tier 12 Crafting Essence, 2 × Tier 12 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_gloves_12 | Adamant Gloves | crafting 42 | 3 × Adamant Bar, 1 × Hex Panther Hide, 10 × Tier 12 Crafting Essence, 2 × Tier 12 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_boots_12 | Adamant Boots | crafting 42 | 3 × Adamant Bar, 1 × Hex Panther Hide, 10 × Tier 12 Crafting Essence, 2 × Tier 12 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_amulet_12 | Opal Amulet | crafting 42 | 1 × Opal, 1 × Adamant Bar, 10 × Tier 12 Crafting Essence, 2 × Tier 12 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_ring_12 | Opal Ring | crafting 42 | 1 × Opal, 1 × Adamant Bar, 10 × Tier 12 Crafting Essence, 2 × Tier 12 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_earring_12 | Opal Earring | crafting 42 | 1 × Opal, 1 × Adamant Bar, 10 × Tier 12 Crafting Essence, 2 × Tier 12 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_sword_13 | Mooniron Sword | crafting 47 | 3 × Mooniron Bar, 1 × Moonwillow Log, 10 × Tier 13 Crafting Essence, 2 × Tier 13 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_axe_13 | Mooniron Axe | crafting 47 | 3 × Mooniron Bar, 1 × Moonwillow Log, 10 × Tier 13 Crafting Essence, 2 × Tier 13 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_dagger_13 | Mooniron Dagger | crafting 47 | 3 × Mooniron Bar, 1 × Moonwillow Log, 10 × Tier 13 Crafting Essence, 2 × Tier 13 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_bow_13 | Moonwillow Bow | crafting 47 | 3 × Moonwillow Log, 1 × Moon Linen, 10 × Tier 13 Crafting Essence, 2 × Tier 13 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_staff_13 | Moonwillow Staff | crafting 47 | 3 × Moonwillow Log, 1 × Moon Linen, 10 × Tier 13 Crafting Essence, 2 × Tier 13 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_shield_13 | Mooniron Shield | crafting 47 | 3 × Mooniron Bar, 1 × Moonwillow Log, 10 × Tier 13 Crafting Essence, 2 × Tier 13 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_helm_13 | Mooniron Helm | crafting 47 | 3 × Mooniron Bar, 1 × Moon Lynx Hide, 10 × Tier 13 Crafting Essence, 2 × Tier 13 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_chest_13 | Mooniron Chest | crafting 47 | 3 × Mooniron Bar, 1 × Moon Lynx Hide, 10 × Tier 13 Crafting Essence, 2 × Tier 13 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_legs_13 | Mooniron Legs | crafting 47 | 3 × Mooniron Bar, 1 × Moon Lynx Hide, 10 × Tier 13 Crafting Essence, 2 × Tier 13 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_gloves_13 | Mooniron Gloves | crafting 47 | 3 × Mooniron Bar, 1 × Moon Lynx Hide, 10 × Tier 13 Crafting Essence, 2 × Tier 13 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_boots_13 | Mooniron Boots | crafting 47 | 3 × Mooniron Bar, 1 × Moon Lynx Hide, 10 × Tier 13 Crafting Essence, 2 × Tier 13 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_amulet_13 | Moonstone Amulet | crafting 47 | 1 × Moonstone, 1 × Mooniron Bar, 10 × Tier 13 Crafting Essence, 2 × Tier 13 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_ring_13 | Moonstone Ring | crafting 47 | 1 × Moonstone, 1 × Mooniron Bar, 10 × Tier 13 Crafting Essence, 2 × Tier 13 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_earring_13 | Moonstone Earring | crafting 47 | 1 × Moonstone, 1 × Mooniron Bar, 10 × Tier 13 Crafting Essence, 2 × Tier 13 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_sword_14 | Sunsteel Sword | crafting 52 | 3 × Sunsteel Bar, 1 × Sunwood Log, 10 × Tier 14 Crafting Essence, 2 × Tier 14 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_axe_14 | Sunsteel Axe | crafting 52 | 3 × Sunsteel Bar, 1 × Sunwood Log, 10 × Tier 14 Crafting Essence, 2 × Tier 14 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_dagger_14 | Sunsteel Dagger | crafting 52 | 3 × Sunsteel Bar, 1 × Sunwood Log, 10 × Tier 14 Crafting Essence, 2 × Tier 14 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_bow_14 | Sunwood Bow | crafting 52 | 3 × Sunwood Log, 1 × Sun Cotton, 10 × Tier 14 Crafting Essence, 2 × Tier 14 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_staff_14 | Sunwood Staff | crafting 52 | 3 × Sunwood Log, 1 × Sun Cotton, 10 × Tier 14 Crafting Essence, 2 × Tier 14 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_shield_14 | Sunsteel Shield | crafting 52 | 3 × Sunsteel Bar, 1 × Sunwood Log, 10 × Tier 14 Crafting Essence, 2 × Tier 14 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_helm_14 | Sunsteel Helm | crafting 52 | 3 × Sunsteel Bar, 1 × Sun Lion Hide, 10 × Tier 14 Crafting Essence, 2 × Tier 14 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_chest_14 | Sunsteel Chest | crafting 52 | 3 × Sunsteel Bar, 1 × Sun Lion Hide, 10 × Tier 14 Crafting Essence, 2 × Tier 14 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_legs_14 | Sunsteel Legs | crafting 52 | 3 × Sunsteel Bar, 1 × Sun Lion Hide, 10 × Tier 14 Crafting Essence, 2 × Tier 14 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_gloves_14 | Sunsteel Gloves | crafting 52 | 3 × Sunsteel Bar, 1 × Sun Lion Hide, 10 × Tier 14 Crafting Essence, 2 × Tier 14 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_boots_14 | Sunsteel Boots | crafting 52 | 3 × Sunsteel Bar, 1 × Sun Lion Hide, 10 × Tier 14 Crafting Essence, 2 × Tier 14 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_amulet_14 | Sunstone Amulet | crafting 52 | 1 × Sunstone, 1 × Sunsteel Bar, 10 × Tier 14 Crafting Essence, 2 × Tier 14 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_ring_14 | Sunstone Ring | crafting 52 | 1 × Sunstone, 1 × Sunsteel Bar, 10 × Tier 14 Crafting Essence, 2 × Tier 14 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_earring_14 | Sunstone Earring | crafting 52 | 1 × Sunstone, 1 × Sunsteel Bar, 10 × Tier 14 Crafting Essence, 2 × Tier 14 Specialist Pattern Fragment | instant | automatic at skill level |
+| recipe_gear_sword_15 | Voidiron Sword | crafting 58 | 3 × Voidiron Bar, 1 × Voidroot Log, 20 × Tier 15 Crafting Essence, 2 × Tier 15 Masterwork Core | instant | Tier 15 Masterwork Blueprint (kept) |
+| recipe_gear_axe_15 | Voidiron Axe | crafting 58 | 3 × Voidiron Bar, 1 × Voidroot Log, 20 × Tier 15 Crafting Essence, 2 × Tier 15 Masterwork Core | instant | Tier 15 Masterwork Blueprint (kept) |
+| recipe_gear_dagger_15 | Voidiron Dagger | crafting 58 | 3 × Voidiron Bar, 1 × Voidroot Log, 20 × Tier 15 Crafting Essence, 2 × Tier 15 Masterwork Core | instant | Tier 15 Masterwork Blueprint (kept) |
+| recipe_gear_bow_15 | Voidroot Bow | crafting 58 | 3 × Voidroot Log, 1 × Void Fibre, 20 × Tier 15 Crafting Essence, 2 × Tier 15 Masterwork Core | instant | Tier 15 Masterwork Blueprint (kept) |
+| recipe_gear_staff_15 | Voidroot Staff | crafting 58 | 3 × Voidroot Log, 1 × Void Fibre, 20 × Tier 15 Crafting Essence, 2 × Tier 15 Masterwork Core | instant | Tier 15 Masterwork Blueprint (kept) |
+| recipe_gear_shield_15 | Voidiron Shield | crafting 58 | 3 × Voidiron Bar, 1 × Voidroot Log, 20 × Tier 15 Crafting Essence, 2 × Tier 15 Masterwork Core | instant | Tier 15 Masterwork Blueprint (kept) |
+| recipe_gear_helm_15 | Voidiron Helm | crafting 58 | 3 × Voidiron Bar, 1 × Void Stalker Hide, 20 × Tier 15 Crafting Essence, 2 × Tier 15 Masterwork Core | instant | Tier 15 Masterwork Blueprint (kept) |
+| recipe_gear_chest_15 | Voidiron Chest | crafting 58 | 3 × Voidiron Bar, 1 × Void Stalker Hide, 20 × Tier 15 Crafting Essence, 2 × Tier 15 Masterwork Core | instant | Tier 15 Masterwork Blueprint (kept) |
+| recipe_gear_legs_15 | Voidiron Legs | crafting 58 | 3 × Voidiron Bar, 1 × Void Stalker Hide, 20 × Tier 15 Crafting Essence, 2 × Tier 15 Masterwork Core | instant | Tier 15 Masterwork Blueprint (kept) |
+| recipe_gear_gloves_15 | Voidiron Gloves | crafting 58 | 3 × Voidiron Bar, 1 × Void Stalker Hide, 20 × Tier 15 Crafting Essence, 2 × Tier 15 Masterwork Core | instant | Tier 15 Masterwork Blueprint (kept) |
+| recipe_gear_boots_15 | Voidiron Boots | crafting 58 | 3 × Voidiron Bar, 1 × Void Stalker Hide, 20 × Tier 15 Crafting Essence, 2 × Tier 15 Masterwork Core | instant | Tier 15 Masterwork Blueprint (kept) |
+| recipe_gear_amulet_15 | Void Obsidian Amulet | crafting 58 | 1 × Void Obsidian, 1 × Voidiron Bar, 20 × Tier 15 Crafting Essence, 2 × Tier 15 Masterwork Core | instant | Tier 15 Masterwork Blueprint (kept) |
+| recipe_gear_ring_15 | Void Obsidian Ring | crafting 58 | 1 × Void Obsidian, 1 × Voidiron Bar, 20 × Tier 15 Crafting Essence, 2 × Tier 15 Masterwork Core | instant | Tier 15 Masterwork Blueprint (kept) |
+| recipe_gear_earring_15 | Void Obsidian Earring | crafting 58 | 1 × Void Obsidian, 1 × Voidiron Bar, 20 × Tier 15 Crafting Essence, 2 × Tier 15 Masterwork Core | instant | Tier 15 Masterwork Blueprint (kept) |
+| recipe_gear_sword_16 | Astralite Sword | crafting 64 | 3 × Astralite Bar, 1 × Starbough Log, 20 × Tier 16 Crafting Essence, 2 × Tier 16 Masterwork Core | instant | Tier 16 Masterwork Blueprint (kept) |
+| recipe_gear_axe_16 | Astralite Axe | crafting 64 | 3 × Astralite Bar, 1 × Starbough Log, 20 × Tier 16 Crafting Essence, 2 × Tier 16 Masterwork Core | instant | Tier 16 Masterwork Blueprint (kept) |
+| recipe_gear_dagger_16 | Astralite Dagger | crafting 64 | 3 × Astralite Bar, 1 × Starbough Log, 20 × Tier 16 Crafting Essence, 2 × Tier 16 Masterwork Core | instant | Tier 16 Masterwork Blueprint (kept) |
+| recipe_gear_bow_16 | Starbough Bow | crafting 64 | 3 × Starbough Log, 1 × Star Silk, 20 × Tier 16 Crafting Essence, 2 × Tier 16 Masterwork Core | instant | Tier 16 Masterwork Blueprint (kept) |
+| recipe_gear_staff_16 | Starbough Staff | crafting 64 | 3 × Starbough Log, 1 × Star Silk, 20 × Tier 16 Crafting Essence, 2 × Tier 16 Masterwork Core | instant | Tier 16 Masterwork Blueprint (kept) |
+| recipe_gear_shield_16 | Astralite Shield | crafting 64 | 3 × Astralite Bar, 1 × Starbough Log, 20 × Tier 16 Crafting Essence, 2 × Tier 16 Masterwork Core | instant | Tier 16 Masterwork Blueprint (kept) |
+| recipe_gear_helm_16 | Astralite Helm | crafting 64 | 3 × Astralite Bar, 1 × Star Wyrm Hide, 20 × Tier 16 Crafting Essence, 2 × Tier 16 Masterwork Core | instant | Tier 16 Masterwork Blueprint (kept) |
+| recipe_gear_chest_16 | Astralite Chest | crafting 64 | 3 × Astralite Bar, 1 × Star Wyrm Hide, 20 × Tier 16 Crafting Essence, 2 × Tier 16 Masterwork Core | instant | Tier 16 Masterwork Blueprint (kept) |
+| recipe_gear_legs_16 | Astralite Legs | crafting 64 | 3 × Astralite Bar, 1 × Star Wyrm Hide, 20 × Tier 16 Crafting Essence, 2 × Tier 16 Masterwork Core | instant | Tier 16 Masterwork Blueprint (kept) |
+| recipe_gear_gloves_16 | Astralite Gloves | crafting 64 | 3 × Astralite Bar, 1 × Star Wyrm Hide, 20 × Tier 16 Crafting Essence, 2 × Tier 16 Masterwork Core | instant | Tier 16 Masterwork Blueprint (kept) |
+| recipe_gear_boots_16 | Astralite Boots | crafting 64 | 3 × Astralite Bar, 1 × Star Wyrm Hide, 20 × Tier 16 Crafting Essence, 2 × Tier 16 Masterwork Core | instant | Tier 16 Masterwork Blueprint (kept) |
+| recipe_gear_amulet_16 | Astral Beryl Amulet | crafting 64 | 1 × Astral Beryl, 1 × Astralite Bar, 20 × Tier 16 Crafting Essence, 2 × Tier 16 Masterwork Core | instant | Tier 16 Masterwork Blueprint (kept) |
+| recipe_gear_ring_16 | Astral Beryl Ring | crafting 64 | 1 × Astral Beryl, 1 × Astralite Bar, 20 × Tier 16 Crafting Essence, 2 × Tier 16 Masterwork Core | instant | Tier 16 Masterwork Blueprint (kept) |
+| recipe_gear_earring_16 | Astral Beryl Earring | crafting 64 | 1 × Astral Beryl, 1 × Astralite Bar, 20 × Tier 16 Crafting Essence, 2 × Tier 16 Masterwork Core | instant | Tier 16 Masterwork Blueprint (kept) |
+| recipe_gear_sword_17 | Dragonite Sword | crafting 71 | 3 × Dragonite Bar, 1 × Dragonwood Log, 20 × Tier 17 Crafting Essence, 2 × Tier 17 Masterwork Core | instant | Tier 17 Masterwork Blueprint (kept) |
+| recipe_gear_axe_17 | Dragonite Axe | crafting 71 | 3 × Dragonite Bar, 1 × Dragonwood Log, 20 × Tier 17 Crafting Essence, 2 × Tier 17 Masterwork Core | instant | Tier 17 Masterwork Blueprint (kept) |
+| recipe_gear_dagger_17 | Dragonite Dagger | crafting 71 | 3 × Dragonite Bar, 1 × Dragonwood Log, 20 × Tier 17 Crafting Essence, 2 × Tier 17 Masterwork Core | instant | Tier 17 Masterwork Blueprint (kept) |
+| recipe_gear_bow_17 | Dragonwood Bow | crafting 71 | 3 × Dragonwood Log, 1 × Dragon Floss, 20 × Tier 17 Crafting Essence, 2 × Tier 17 Masterwork Core | instant | Tier 17 Masterwork Blueprint (kept) |
+| recipe_gear_staff_17 | Dragonwood Staff | crafting 71 | 3 × Dragonwood Log, 1 × Dragon Floss, 20 × Tier 17 Crafting Essence, 2 × Tier 17 Masterwork Core | instant | Tier 17 Masterwork Blueprint (kept) |
+| recipe_gear_shield_17 | Dragonite Shield | crafting 71 | 3 × Dragonite Bar, 1 × Dragonwood Log, 20 × Tier 17 Crafting Essence, 2 × Tier 17 Masterwork Core | instant | Tier 17 Masterwork Blueprint (kept) |
+| recipe_gear_helm_17 | Dragonite Helm | crafting 71 | 3 × Dragonite Bar, 1 × Ancient Dragon Hide, 20 × Tier 17 Crafting Essence, 2 × Tier 17 Masterwork Core | instant | Tier 17 Masterwork Blueprint (kept) |
+| recipe_gear_chest_17 | Dragonite Chest | crafting 71 | 3 × Dragonite Bar, 1 × Ancient Dragon Hide, 20 × Tier 17 Crafting Essence, 2 × Tier 17 Masterwork Core | instant | Tier 17 Masterwork Blueprint (kept) |
+| recipe_gear_legs_17 | Dragonite Legs | crafting 71 | 3 × Dragonite Bar, 1 × Ancient Dragon Hide, 20 × Tier 17 Crafting Essence, 2 × Tier 17 Masterwork Core | instant | Tier 17 Masterwork Blueprint (kept) |
+| recipe_gear_gloves_17 | Dragonite Gloves | crafting 71 | 3 × Dragonite Bar, 1 × Ancient Dragon Hide, 20 × Tier 17 Crafting Essence, 2 × Tier 17 Masterwork Core | instant | Tier 17 Masterwork Blueprint (kept) |
+| recipe_gear_boots_17 | Dragonite Boots | crafting 71 | 3 × Dragonite Bar, 1 × Ancient Dragon Hide, 20 × Tier 17 Crafting Essence, 2 × Tier 17 Masterwork Core | instant | Tier 17 Masterwork Blueprint (kept) |
+| recipe_gear_amulet_17 | Dragon Garnet Amulet | crafting 71 | 1 × Dragon Garnet, 1 × Dragonite Bar, 20 × Tier 17 Crafting Essence, 2 × Tier 17 Masterwork Core | instant | Tier 17 Masterwork Blueprint (kept) |
+| recipe_gear_ring_17 | Dragon Garnet Ring | crafting 71 | 1 × Dragon Garnet, 1 × Dragonite Bar, 20 × Tier 17 Crafting Essence, 2 × Tier 17 Masterwork Core | instant | Tier 17 Masterwork Blueprint (kept) |
+| recipe_gear_earring_17 | Dragon Garnet Earring | crafting 71 | 1 × Dragon Garnet, 1 × Dragonite Bar, 20 × Tier 17 Crafting Essence, 2 × Tier 17 Masterwork Core | instant | Tier 17 Masterwork Blueprint (kept) |
+| recipe_gear_sword_18 | Godglass Sword | crafting 78 | 3 × Godglass Bar, 1 × Godroot Log, 20 × Tier 18 Crafting Essence, 2 × Tier 18 Masterwork Core | instant | Tier 18 Masterwork Blueprint (kept) |
+| recipe_gear_axe_18 | Godglass Axe | crafting 78 | 3 × Godglass Bar, 1 × Godroot Log, 20 × Tier 18 Crafting Essence, 2 × Tier 18 Masterwork Core | instant | Tier 18 Masterwork Blueprint (kept) |
+| recipe_gear_dagger_18 | Godglass Dagger | crafting 78 | 3 × Godglass Bar, 1 × Godroot Log, 20 × Tier 18 Crafting Essence, 2 × Tier 18 Masterwork Core | instant | Tier 18 Masterwork Blueprint (kept) |
+| recipe_gear_bow_18 | Godroot Bow | crafting 78 | 3 × Godroot Log, 1 × Sacred Linen, 20 × Tier 18 Crafting Essence, 2 × Tier 18 Masterwork Core | instant | Tier 18 Masterwork Blueprint (kept) |
+| recipe_gear_staff_18 | Godroot Staff | crafting 78 | 3 × Godroot Log, 1 × Sacred Linen, 20 × Tier 18 Crafting Essence, 2 × Tier 18 Masterwork Core | instant | Tier 18 Masterwork Blueprint (kept) |
+| recipe_gear_shield_18 | Godglass Shield | crafting 78 | 3 × Godglass Bar, 1 × Godroot Log, 20 × Tier 18 Crafting Essence, 2 × Tier 18 Masterwork Core | instant | Tier 18 Masterwork Blueprint (kept) |
+| recipe_gear_helm_18 | Godglass Helm | crafting 78 | 3 × Godglass Bar, 1 × Temple Chimera Hide, 20 × Tier 18 Crafting Essence, 2 × Tier 18 Masterwork Core | instant | Tier 18 Masterwork Blueprint (kept) |
+| recipe_gear_chest_18 | Godglass Chest | crafting 78 | 3 × Godglass Bar, 1 × Temple Chimera Hide, 20 × Tier 18 Crafting Essence, 2 × Tier 18 Masterwork Core | instant | Tier 18 Masterwork Blueprint (kept) |
+| recipe_gear_legs_18 | Godglass Legs | crafting 78 | 3 × Godglass Bar, 1 × Temple Chimera Hide, 20 × Tier 18 Crafting Essence, 2 × Tier 18 Masterwork Core | instant | Tier 18 Masterwork Blueprint (kept) |
+| recipe_gear_gloves_18 | Godglass Gloves | crafting 78 | 3 × Godglass Bar, 1 × Temple Chimera Hide, 20 × Tier 18 Crafting Essence, 2 × Tier 18 Masterwork Core | instant | Tier 18 Masterwork Blueprint (kept) |
+| recipe_gear_boots_18 | Godglass Boots | crafting 78 | 3 × Godglass Bar, 1 × Temple Chimera Hide, 20 × Tier 18 Crafting Essence, 2 × Tier 18 Masterwork Core | instant | Tier 18 Masterwork Blueprint (kept) |
+| recipe_gear_amulet_18 | Divine Prism Amulet | crafting 78 | 1 × Divine Prism, 1 × Godglass Bar, 20 × Tier 18 Crafting Essence, 2 × Tier 18 Masterwork Core | instant | Tier 18 Masterwork Blueprint (kept) |
+| recipe_gear_ring_18 | Divine Prism Ring | crafting 78 | 1 × Divine Prism, 1 × Godglass Bar, 20 × Tier 18 Crafting Essence, 2 × Tier 18 Masterwork Core | instant | Tier 18 Masterwork Blueprint (kept) |
+| recipe_gear_earring_18 | Divine Prism Earring | crafting 78 | 1 × Divine Prism, 1 × Godglass Bar, 20 × Tier 18 Crafting Essence, 2 × Tier 18 Masterwork Core | instant | Tier 18 Masterwork Blueprint (kept) |
+| recipe_gear_sword_19 | Aetherium Sword | crafting 86 | 3 × Aetherium Bar, 1 × Aetherbloom Log, 20 × Tier 19 Crafting Essence, 2 × Tier 19 Masterwork Core | instant | Tier 19 Masterwork Blueprint (kept) |
+| recipe_gear_axe_19 | Aetherium Axe | crafting 86 | 3 × Aetherium Bar, 1 × Aetherbloom Log, 20 × Tier 19 Crafting Essence, 2 × Tier 19 Masterwork Core | instant | Tier 19 Masterwork Blueprint (kept) |
+| recipe_gear_dagger_19 | Aetherium Dagger | crafting 86 | 3 × Aetherium Bar, 1 × Aetherbloom Log, 20 × Tier 19 Crafting Essence, 2 × Tier 19 Masterwork Core | instant | Tier 19 Masterwork Blueprint (kept) |
+| recipe_gear_bow_19 | Aetherbloom Bow | crafting 86 | 3 × Aetherbloom Log, 1 × Aether Thread, 20 × Tier 19 Crafting Essence, 2 × Tier 19 Masterwork Core | instant | Tier 19 Masterwork Blueprint (kept) |
+| recipe_gear_staff_19 | Aetherbloom Staff | crafting 86 | 3 × Aetherbloom Log, 1 × Aether Thread, 20 × Tier 19 Crafting Essence, 2 × Tier 19 Masterwork Core | instant | Tier 19 Masterwork Blueprint (kept) |
+| recipe_gear_shield_19 | Aetherium Shield | crafting 86 | 3 × Aetherium Bar, 1 × Aetherbloom Log, 20 × Tier 19 Crafting Essence, 2 × Tier 19 Masterwork Core | instant | Tier 19 Masterwork Blueprint (kept) |
+| recipe_gear_helm_19 | Aetherium Helm | crafting 86 | 3 × Aetherium Bar, 1 × Aether Serpent Hide, 20 × Tier 19 Crafting Essence, 2 × Tier 19 Masterwork Core | instant | Tier 19 Masterwork Blueprint (kept) |
+| recipe_gear_chest_19 | Aetherium Chest | crafting 86 | 3 × Aetherium Bar, 1 × Aether Serpent Hide, 20 × Tier 19 Crafting Essence, 2 × Tier 19 Masterwork Core | instant | Tier 19 Masterwork Blueprint (kept) |
+| recipe_gear_legs_19 | Aetherium Legs | crafting 86 | 3 × Aetherium Bar, 1 × Aether Serpent Hide, 20 × Tier 19 Crafting Essence, 2 × Tier 19 Masterwork Core | instant | Tier 19 Masterwork Blueprint (kept) |
+| recipe_gear_gloves_19 | Aetherium Gloves | crafting 86 | 3 × Aetherium Bar, 1 × Aether Serpent Hide, 20 × Tier 19 Crafting Essence, 2 × Tier 19 Masterwork Core | instant | Tier 19 Masterwork Blueprint (kept) |
+| recipe_gear_boots_19 | Aetherium Boots | crafting 86 | 3 × Aetherium Bar, 1 × Aether Serpent Hide, 20 × Tier 19 Crafting Essence, 2 × Tier 19 Masterwork Core | instant | Tier 19 Masterwork Blueprint (kept) |
+| recipe_gear_amulet_19 | Aether Crystal Amulet | crafting 86 | 1 × Aether Crystal, 1 × Aetherium Bar, 20 × Tier 19 Crafting Essence, 2 × Tier 19 Masterwork Core | instant | Tier 19 Masterwork Blueprint (kept) |
+| recipe_gear_ring_19 | Aether Crystal Ring | crafting 86 | 1 × Aether Crystal, 1 × Aetherium Bar, 20 × Tier 19 Crafting Essence, 2 × Tier 19 Masterwork Core | instant | Tier 19 Masterwork Blueprint (kept) |
+| recipe_gear_earring_19 | Aether Crystal Earring | crafting 86 | 1 × Aether Crystal, 1 × Aetherium Bar, 20 × Tier 19 Crafting Essence, 2 × Tier 19 Masterwork Core | instant | Tier 19 Masterwork Blueprint (kept) |
+| recipe_gear_sword_20 | Worldheart Sword | crafting 95 | 3 × Worldheart Bar, 1 × Worldtree Log, 20 × Tier 20 Crafting Essence, 2 × Tier 20 Masterwork Core | instant | Tier 20 Masterwork Blueprint (kept) |
+| recipe_gear_axe_20 | Worldheart Axe | crafting 95 | 3 × Worldheart Bar, 1 × Worldtree Log, 20 × Tier 20 Crafting Essence, 2 × Tier 20 Masterwork Core | instant | Tier 20 Masterwork Blueprint (kept) |
+| recipe_gear_dagger_20 | Worldheart Dagger | crafting 95 | 3 × Worldheart Bar, 1 × Worldtree Log, 20 × Tier 20 Crafting Essence, 2 × Tier 20 Masterwork Core | instant | Tier 20 Masterwork Blueprint (kept) |
+| recipe_gear_bow_20 | Worldtree Bow | crafting 95 | 3 × Worldtree Log, 1 × Worldweave, 20 × Tier 20 Crafting Essence, 2 × Tier 20 Masterwork Core | instant | Tier 20 Masterwork Blueprint (kept) |
+| recipe_gear_staff_20 | Worldtree Staff | crafting 95 | 3 × Worldtree Log, 1 × Worldweave, 20 × Tier 20 Crafting Essence, 2 × Tier 20 Masterwork Core | instant | Tier 20 Masterwork Blueprint (kept) |
+| recipe_gear_shield_20 | Worldheart Shield | crafting 95 | 3 × Worldheart Bar, 1 × Worldtree Log, 20 × Tier 20 Crafting Essence, 2 × Tier 20 Masterwork Core | instant | Tier 20 Masterwork Blueprint (kept) |
+| recipe_gear_helm_20 | Worldheart Helm | crafting 95 | 3 × Worldheart Bar, 1 × Worldroot Behemoth Hide, 20 × Tier 20 Crafting Essence, 2 × Tier 20 Masterwork Core | instant | Tier 20 Masterwork Blueprint (kept) |
+| recipe_gear_chest_20 | Worldheart Chest | crafting 95 | 3 × Worldheart Bar, 1 × Worldroot Behemoth Hide, 20 × Tier 20 Crafting Essence, 2 × Tier 20 Masterwork Core | instant | Tier 20 Masterwork Blueprint (kept) |
+| recipe_gear_legs_20 | Worldheart Legs | crafting 95 | 3 × Worldheart Bar, 1 × Worldroot Behemoth Hide, 20 × Tier 20 Crafting Essence, 2 × Tier 20 Masterwork Core | instant | Tier 20 Masterwork Blueprint (kept) |
+| recipe_gear_gloves_20 | Worldheart Gloves | crafting 95 | 3 × Worldheart Bar, 1 × Worldroot Behemoth Hide, 20 × Tier 20 Crafting Essence, 2 × Tier 20 Masterwork Core | instant | Tier 20 Masterwork Blueprint (kept) |
+| recipe_gear_boots_20 | Worldheart Boots | crafting 95 | 3 × Worldheart Bar, 1 × Worldroot Behemoth Hide, 20 × Tier 20 Crafting Essence, 2 × Tier 20 Masterwork Core | instant | Tier 20 Masterwork Blueprint (kept) |
+| recipe_gear_amulet_20 | Worldheart Diamond Amulet | crafting 95 | 1 × Worldheart Diamond, 1 × Worldheart Bar, 20 × Tier 20 Crafting Essence, 2 × Tier 20 Masterwork Core | instant | Tier 20 Masterwork Blueprint (kept) |
+| recipe_gear_ring_20 | Worldheart Diamond Ring | crafting 95 | 1 × Worldheart Diamond, 1 × Worldheart Bar, 20 × Tier 20 Crafting Essence, 2 × Tier 20 Masterwork Core | instant | Tier 20 Masterwork Blueprint (kept) |
+| recipe_gear_earring_20 | Worldheart Diamond Earring | crafting 95 | 1 × Worldheart Diamond, 1 × Worldheart Bar, 20 × Tier 20 Crafting Essence, 2 × Tier 20 Masterwork Core | instant | Tier 20 Masterwork Blueprint (kept) |

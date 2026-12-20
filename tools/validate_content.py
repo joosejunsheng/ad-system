@@ -21,8 +21,11 @@ items=resources+gear
 by_id={x['id']:x for x in items}; by_recipe={x['id']:x for x in recipes}; by_boss={x['id']:x for x in bosses}
 assert len(by_id)==len(items) and len(by_recipe)==len(recipes) and len(by_boss)==len(bosses)
 families=Counter(x['family'] for x in resources)
-assert set(families) == {'ore', 'wood', 'herb', 'fish', 'gem', 'hide', 'fibre', 'bar', 'food', 'potion'} and all(n==T for n in families.values())
-for family in families:
+core_families = {'ore', 'wood', 'herb', 'fish', 'gem', 'hide', 'fibre', 'bar', 'food', 'potion'}
+assert set(families) == core_families | {'crafting_essence','crafting_pattern','crafting_blueprint','crafting_component'}
+assert all(families[f]==T for f in core_families)
+assert {f:families[f] for f in families if f.startswith('crafting_')} == {'crafting_essence':20,'crafting_pattern':8,'crafting_blueprint':6,'crafting_component':6}
+for family in core_families:
     levels=[x['required_level'] for x in resources if x['family']==family]
     assert levels==MILESTONES
 # Resource regions intentionally overlap. Every material declares all regions
@@ -48,6 +51,8 @@ for r in recipes:
         assert ingredient['item_id'] in by_id and ingredient['quantity']>0
         assert by_id[ingredient['item_id']]['required_level']<=r['required_level']
     if r['method']=='instant' and r['skill'] in ['crafting','enhancing']: assert r['skill_xp']==0
+    if r['unlock']['type']=='item':
+        assert by_id[r['unlock']['item_id']]['family']=='crafting_blueprint'
     if r['unlock']['type']=='boss_blueprint':
         boss=by_boss[r['unlock']['boss_id']]
         assert boss['combat_level']<r['required_level'] and r['id'] in boss['blueprint_pool']
@@ -85,6 +90,8 @@ for e in (e for e in gear if e['source']['type'] == 'recipe'):
     assert all(item['tier'] == e['tier'] for item in direct), e['id']
     assert all(item['tier'] == e['tier'] for item in recipe_resource_chain(e['id'])), e['id']
 for e in gear:
+    if e['source']['type']=='recipe':
+        assert e.get('craft_profile') == ('field' if e['tier']<=6 else 'specialist' if e['tier']<=14 else 'masterwork')
     assert e['equip_skill']=='combat' and 1<=e['equip_level']<=MAX
     assert 1<=e['initial_min']<=e['initial_max']<=e['absolute_cap']
     assert e.get('equipment_code') and e['equipment_code'].startswith('EQ-T') and 0.75<=e.get('roll_floor', 0)<1
@@ -175,7 +182,8 @@ for e in gear:
     assert (e['initial_min'],e['initial_max'])==(low_rules['base'][e['slot']]['min'],high_rules['base'][e['slot']]['max']), e['id']
     assert b['hidden_drop']['item_id'] in by_id and 0<b['hidden_drop']['probability_per_eligible_clear']<1
     for item in b['material_cache']: assert item['item_id'] in by_id
-    for rid in b['blueprint_pool']: assert by_recipe[rid]['unlock']['boss_id']==b['id']
+    # Legacy boss pools remain historical; the live recipe unlock owns acquisition.
+    for rid in b['blueprint_pool']: assert rid in by_recipe
 for t in training:
     assert t['skill'] in ['crafting','enhancing'] and t['uses_primary_action_slot']
     assert t['input_item'] in by_id and t['required_level']==by_id[t['input_item']]['required_level']

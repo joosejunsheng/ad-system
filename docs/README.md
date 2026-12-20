@@ -9,7 +9,7 @@ This folder contains the product requirements and proposed level 1–99 content 
 - [Product requirements](PRD.md): confirmed experience, scope, and acceptance criteria.
 - [Decision record](DECISIONS.md): confirmed choices, revisions, and unresolved questions.
 - [Progression and economy](gameplay/PROGRESSION.md): independent skill levels, item caps, enhancement rules, and paid trade permissions.
-- [Equipment crafting](gameplay/EQUIPMENT_CRAFTING.md): Field Gear's direct-material rules, standalone Smelting, and the later crafting hierarchy.
+- [Equipment crafting](gameplay/EQUIPMENT_CRAFTING.md): implemented tier 1–20 profiles, advanced acquisition, salvage and standalone Smelting.
 - [Idle timing architecture](architecture/IDLE_TIMING.md): proposed timestamp-based settlement, concurrency rules, and shared-event scheduling.
 - [Starweaving](gameplay/STARWEAVING.md): the constellation skill, its permanent bonuses, and proposed numbers.
 - [Armour and amulet stat lines](gameplay/ARMOUR_STATS.md): defense lines for the five armour slots, the amulet's mixed lines, odds and ranges per tier.

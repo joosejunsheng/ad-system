@@ -1,6 +1,6 @@
 # Equipment Crafting
 
-**Status:** implementation contract — early Field Gear is the first release slice; specialist, masterwork and recrafting remain staged follow-up work.
+**Status:** tiers 1–20 existing crafted equipment, specialist/masterwork acquisition and salvage are implemented locally. Recrafting remains future work. The first-playtest region scope is unchanged.
 
 ## Decision
 
@@ -150,3 +150,44 @@ These separate requirements are intentional. The old proposed equip levels (6/9/
 Selection is limited to tiers 3–6: extending it to tiers 1–2 also changed early boss pressure materially. Omitted selection retains the existing deterministic default for compatibility. Invalid attributes are rejected before material debit. The normal instant-craft transaction, no-XP rule, combat lock and replay behavior remain in force; no schema migration or existing-item reroll is introduced.
 
 Verification and limitations: [crafting balance report](CRAFTING_BALANCE_2026_12_20.md). These crafts fill equipment gaps after starter progression; they are not intended to replace elite/boss sets. Specialist/masterwork and salvage remain future work.
+
+
+## Existing tiers 7–20 completed — 2026-12-21
+
+All 196 remaining recipes produce their original equipment IDs, names and artwork. The original raw-material ingredients remain; advanced materials are added. No owned gear is rerolled. These are initial implementation values, subject to acquisition-time playtesting.
+
+| Profile | Tiers | Added cost per item | Knowledge |
+|---|---|---|---|
+| Specialist | 7–14 | 10 same-tier essence + 2 pattern fragments | Crafting level |
+| Masterwork | 15–20 | 20 same-tier essence + 2 boss cores | Crafting level + one retained same-tier blueprint |
+
+Fragments drop independently at 25% per elite win in the paired source zone. The first named boss in each masterwork source zone drops one blueprint and one core per win. Source mapping: 7–8 Sunken Archive, 9–10 Stormpeak, 11–12 Obsidian, 13–14 Moonveil, 15–16 Verdant, 17–18 Crystal, 19 Voidborne, 20 Astral. See [material catalogue](../catalogue/tables/crafting_materials.md). Registering these drops does not activate a zone.
+
+The player selects one compatible primary attribute. Other lines are distinct weighted rolls from existing slot pools. Specialists use the elite modifier budget (tier 7: one attribute + one bonus; 8–14: one + two). Masterworks use two fewer modifiers than boss drops (tier 15: one + two; 16–20: one + three).
+
+Advanced line caps are 80% of the existing same-tier drop caps, including the base. Stored enhancement caps use this same ceiling. The minimum is the greater of 80% of the original minimum and the profile floor times the new cap. Specialist floor starts at 75%; masterwork at 85%. Skill progress from recipe unlock to Crafting 99 adds up to five percentage points. The API and UI disclose actual ranges before spending. These conservative ceilings retain boss-drop value; crafting fills specific missing slots rather than replacing a farmed boss set.
+
+| Tier | Crafting | Equip level |
+|---:|---:|---:|
+| 7 | 20 | 38 |
+| 8 | 24 | 42 |
+| 9 | 28 | 46 |
+| 10 | 32 | 50 |
+| 11 | 37 | 54 |
+| 12 | 42 | 58 |
+| 13 | 47 | 62 |
+| 14 | 52 | 66 |
+| 15 | 58 | 74 |
+| 16 | 64 | 78 |
+| 17 | 71 | 82 |
+| 18 | 78 | 86 |
+| 19 | 86 | 90 |
+| 20 | 95 | 99 |
+
+Crafting remains instant, atomic, owner-scoped and replayable, with no XP and no mutation during Farm/manual combat. A blueprint is checked but never consumed. Quantities are bounded to 100 per request. Advanced results use the template's enhancement-attempt progression.
+
+### Salvage
+
+`GET /v1/api/character/recipes/equipment/salvage` lists owned unequipped valid gear and its exact yield. `POST` accepts `equipmentInstanceId` and `requestId`, permanently consumes the item and credits same-tier bound essence atomically. The UI requires an explicit destruction checkbox. Crafted/other gear yields 1, normal drops 2, elites 4 and bosses 6. Persisted rolled tier determines the essence tier. Equipped items, other players' items, emblems and combat-time changes are rejected. Request replay cannot duplicate essence; a credit failure restores the item. No XP or enhancement refund is granted. Crafting consumes more essence than salvaging its output returns.
+
+Recrafting and acquisition-time/economy tuning remain separate future work. No schema migration is required. [Balance evidence](ADVANCED_CRAFTING_BALANCE_2026_12_21.md) records the tested scope and limitations.

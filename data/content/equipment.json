@@ -22,7 +22,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_sword_01"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_axe_01",
@@ -47,7 +48,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_axe_01"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_dagger_01",
@@ -72,7 +74,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_dagger_01"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_bow_01",
@@ -97,7 +100,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_bow_01"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_staff_01",
@@ -122,7 +126,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_staff_01"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_shield_01",
@@ -147,7 +152,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_shield_01"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_helm_01",
@@ -172,7 +178,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_helm_01"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_chest_01",
@@ -197,7 +204,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_chest_01"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_legs_01",
@@ -222,7 +230,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_legs_01"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_gloves_01",
@@ -247,7 +256,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_gloves_01"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_boots_01",
@@ -272,7 +282,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_boots_01"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_amulet_01",
@@ -297,7 +308,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_amulet_01"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_ring_01",
@@ -322,7 +334,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_ring_01"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_earring_01",
@@ -347,7 +360,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_earring_01"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "hidden_01",
@@ -397,7 +411,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_sword_02"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_axe_02",
@@ -422,7 +437,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_axe_02"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_dagger_02",
@@ -447,7 +463,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_dagger_02"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_bow_02",
@@ -472,7 +489,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_bow_02"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_staff_02",
@@ -497,7 +515,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_staff_02"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_shield_02",
@@ -522,7 +541,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_shield_02"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_helm_02",
@@ -547,7 +567,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_helm_02"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_chest_02",
@@ -572,7 +593,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_chest_02"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_legs_02",
@@ -597,7 +619,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_legs_02"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_gloves_02",
@@ -622,7 +645,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_gloves_02"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_boots_02",
@@ -647,7 +671,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_boots_02"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_amulet_02",
@@ -672,7 +697,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_amulet_02"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_ring_02",
@@ -697,7 +723,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_ring_02"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_earring_02",
@@ -722,7 +749,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_earring_02"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "hidden_02",
@@ -772,7 +800,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_sword_03"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_axe_03",
@@ -797,7 +826,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_axe_03"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_dagger_03",
@@ -822,7 +852,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_dagger_03"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_bow_03",
@@ -847,7 +878,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_bow_03"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_staff_03",
@@ -872,7 +904,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_staff_03"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_shield_03",
@@ -897,7 +930,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_shield_03"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_helm_03",
@@ -922,7 +956,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_helm_03"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_chest_03",
@@ -947,7 +982,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_chest_03"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_legs_03",
@@ -972,7 +1008,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_legs_03"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_gloves_03",
@@ -997,7 +1034,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_gloves_03"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_boots_03",
@@ -1022,7 +1060,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_boots_03"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_amulet_03",
@@ -1047,7 +1086,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_amulet_03"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_ring_03",
@@ -1072,7 +1112,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_ring_03"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_earring_03",
@@ -1097,7 +1138,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_earring_03"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "hidden_03",
@@ -1147,7 +1189,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_sword_04"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_axe_04",
@@ -1172,7 +1215,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_axe_04"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_dagger_04",
@@ -1197,7 +1241,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_dagger_04"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_bow_04",
@@ -1222,7 +1267,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_bow_04"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_staff_04",
@@ -1247,7 +1293,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_staff_04"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_shield_04",
@@ -1272,7 +1319,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_shield_04"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_helm_04",
@@ -1297,7 +1345,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_helm_04"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_chest_04",
@@ -1322,7 +1371,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_chest_04"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_legs_04",
@@ -1347,7 +1397,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_legs_04"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_gloves_04",
@@ -1372,7 +1423,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_gloves_04"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_boots_04",
@@ -1397,7 +1449,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_boots_04"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_amulet_04",
@@ -1422,7 +1475,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_amulet_04"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_ring_04",
@@ -1447,7 +1501,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_ring_04"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_earring_04",
@@ -1472,12 +1527,13 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_earring_04"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "hidden_04",
     "equipment_code": "EQ-T04-HIDDEN-BOW",
-    "name": "Wellkeeper\u2019s Promise",
+    "name": "Wellkeeper’s Promise",
     "tier": 4,
     "slot": "bow",
     "equip_skill": "combat",
@@ -1522,7 +1578,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_sword_05"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_axe_05",
@@ -1547,7 +1604,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_axe_05"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_dagger_05",
@@ -1572,7 +1630,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_dagger_05"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_bow_05",
@@ -1597,7 +1656,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_bow_05"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_staff_05",
@@ -1622,7 +1682,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_staff_05"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_shield_05",
@@ -1647,7 +1708,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_shield_05"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_helm_05",
@@ -1672,7 +1734,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_helm_05"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_chest_05",
@@ -1697,7 +1760,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_chest_05"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_legs_05",
@@ -1722,7 +1786,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_legs_05"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_gloves_05",
@@ -1747,7 +1812,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_gloves_05"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_boots_05",
@@ -1772,7 +1838,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_boots_05"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_amulet_05",
@@ -1797,7 +1864,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_amulet_05"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_ring_05",
@@ -1822,7 +1890,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_ring_05"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_earring_05",
@@ -1847,7 +1916,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_earring_05"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "hidden_05",
@@ -1897,7 +1967,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_sword_06"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_axe_06",
@@ -1922,7 +1993,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_axe_06"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_dagger_06",
@@ -1947,7 +2019,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_dagger_06"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_bow_06",
@@ -1972,7 +2045,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_bow_06"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_staff_06",
@@ -1997,7 +2071,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_staff_06"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_shield_06",
@@ -2022,7 +2097,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_shield_06"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_helm_06",
@@ -2047,7 +2123,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_helm_06"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_chest_06",
@@ -2072,7 +2149,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_chest_06"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_legs_06",
@@ -2097,7 +2175,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_legs_06"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_gloves_06",
@@ -2122,7 +2201,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_gloves_06"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_boots_06",
@@ -2147,7 +2227,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_boots_06"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_amulet_06",
@@ -2172,7 +2253,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_amulet_06"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_ring_06",
@@ -2197,7 +2279,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_ring_06"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "gear_earring_06",
@@ -2222,12 +2305,13 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_earring_06"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "field"
   },
   {
     "id": "hidden_06",
     "equipment_code": "EQ-T06-HIDDEN-SWORD",
-    "name": "Miremother\u2019s Mercy",
+    "name": "Miremother’s Mercy",
     "tier": 6,
     "slot": "sword",
     "equip_skill": "combat",
@@ -2256,7 +2340,7 @@
     "tier": 7,
     "slot": "sword",
     "equip_skill": "combat",
-    "equip_level": 20,
+    "equip_level": 38,
     "primary_stat": "attack",
     "initial_min": 40,
     "initial_max": 53,
@@ -2272,7 +2356,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_sword_07"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_axe_07",
@@ -2281,7 +2366,7 @@
     "tier": 7,
     "slot": "axe",
     "equip_skill": "combat",
-    "equip_level": 20,
+    "equip_level": 38,
     "primary_stat": "attack",
     "initial_min": 46,
     "initial_max": 61,
@@ -2297,7 +2382,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_axe_07"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_dagger_07",
@@ -2306,7 +2392,7 @@
     "tier": 7,
     "slot": "dagger",
     "equip_skill": "combat",
-    "equip_level": 20,
+    "equip_level": 38,
     "primary_stat": "attack",
     "initial_min": 36,
     "initial_max": 48,
@@ -2322,7 +2408,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_dagger_07"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_bow_07",
@@ -2331,7 +2418,7 @@
     "tier": 7,
     "slot": "bow",
     "equip_skill": "combat",
-    "equip_level": 20,
+    "equip_level": 38,
     "primary_stat": "attack",
     "initial_min": 40,
     "initial_max": 53,
@@ -2347,7 +2434,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_bow_07"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_staff_07",
@@ -2356,7 +2444,7 @@
     "tier": 7,
     "slot": "staff",
     "equip_skill": "combat",
-    "equip_level": 20,
+    "equip_level": 38,
     "primary_stat": "magic",
     "initial_min": 40,
     "initial_max": 53,
@@ -2372,7 +2460,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_staff_07"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_shield_07",
@@ -2381,7 +2470,7 @@
     "tier": 7,
     "slot": "shield",
     "equip_skill": "combat",
-    "equip_level": 20,
+    "equip_level": 38,
     "primary_stat": "defence",
     "initial_min": 28,
     "initial_max": 38,
@@ -2397,7 +2486,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_shield_07"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_helm_07",
@@ -2406,7 +2496,7 @@
     "tier": 7,
     "slot": "helm",
     "equip_skill": "combat",
-    "equip_level": 20,
+    "equip_level": 38,
     "primary_stat": "defence",
     "initial_min": 14,
     "initial_max": 19,
@@ -2422,7 +2512,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_helm_07"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_chest_07",
@@ -2431,7 +2522,7 @@
     "tier": 7,
     "slot": "chest",
     "equip_skill": "combat",
-    "equip_level": 20,
+    "equip_level": 38,
     "primary_stat": "defence",
     "initial_min": 32,
     "initial_max": 42,
@@ -2447,7 +2538,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_chest_07"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_legs_07",
@@ -2456,7 +2548,7 @@
     "tier": 7,
     "slot": "legs",
     "equip_skill": "combat",
-    "equip_level": 20,
+    "equip_level": 38,
     "primary_stat": "defence",
     "initial_min": 21,
     "initial_max": 28,
@@ -2472,7 +2564,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_legs_07"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_gloves_07",
@@ -2481,7 +2574,7 @@
     "tier": 7,
     "slot": "gloves",
     "equip_skill": "combat",
-    "equip_level": 20,
+    "equip_level": 38,
     "primary_stat": "defence",
     "initial_min": 10,
     "initial_max": 14,
@@ -2497,7 +2590,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_gloves_07"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_boots_07",
@@ -2506,7 +2600,7 @@
     "tier": 7,
     "slot": "boots",
     "equip_skill": "combat",
-    "equip_level": 20,
+    "equip_level": 38,
     "primary_stat": "defence",
     "initial_min": 14,
     "initial_max": 19,
@@ -2522,7 +2616,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_boots_07"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_amulet_07",
@@ -2531,7 +2626,7 @@
     "tier": 7,
     "slot": "amulet",
     "equip_skill": "combat",
-    "equip_level": 20,
+    "equip_level": 38,
     "primary_stat": "max_hp",
     "initial_min": 122,
     "initial_max": 162,
@@ -2547,7 +2642,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_amulet_07"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_ring_07",
@@ -2556,7 +2652,7 @@
     "tier": 7,
     "slot": "ring",
     "equip_skill": "combat",
-    "equip_level": 20,
+    "equip_level": 38,
     "primary_stat": "max_hp",
     "initial_min": 49,
     "initial_max": 65,
@@ -2572,7 +2668,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_ring_07"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_earring_07",
@@ -2581,7 +2678,7 @@
     "tier": 7,
     "slot": "earring",
     "equip_skill": "combat",
-    "equip_level": 20,
+    "equip_level": 38,
     "primary_stat": "max_hp",
     "initial_min": 61,
     "initial_max": 81,
@@ -2597,7 +2694,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_earring_07"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "hidden_07",
@@ -2631,7 +2729,7 @@
     "tier": 8,
     "slot": "sword",
     "equip_skill": "combat",
-    "equip_level": 24,
+    "equip_level": 42,
     "primary_stat": "attack",
     "initial_min": 46,
     "initial_max": 61,
@@ -2647,7 +2745,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_sword_08"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_axe_08",
@@ -2656,7 +2755,7 @@
     "tier": 8,
     "slot": "axe",
     "equip_skill": "combat",
-    "equip_level": 24,
+    "equip_level": 42,
     "primary_stat": "attack",
     "initial_min": 53,
     "initial_max": 71,
@@ -2672,7 +2771,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_axe_08"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_dagger_08",
@@ -2681,7 +2781,7 @@
     "tier": 8,
     "slot": "dagger",
     "equip_skill": "combat",
-    "equip_level": 24,
+    "equip_level": 42,
     "primary_stat": "attack",
     "initial_min": 41,
     "initial_max": 55,
@@ -2697,7 +2797,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_dagger_08"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_bow_08",
@@ -2706,7 +2807,7 @@
     "tier": 8,
     "slot": "bow",
     "equip_skill": "combat",
-    "equip_level": 24,
+    "equip_level": 42,
     "primary_stat": "attack",
     "initial_min": 46,
     "initial_max": 61,
@@ -2722,7 +2823,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_bow_08"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_staff_08",
@@ -2731,7 +2833,7 @@
     "tier": 8,
     "slot": "staff",
     "equip_skill": "combat",
-    "equip_level": 24,
+    "equip_level": 42,
     "primary_stat": "magic",
     "initial_min": 46,
     "initial_max": 61,
@@ -2747,7 +2849,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_staff_08"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_shield_08",
@@ -2756,7 +2859,7 @@
     "tier": 8,
     "slot": "shield",
     "equip_skill": "combat",
-    "equip_level": 24,
+    "equip_level": 42,
     "primary_stat": "defence",
     "initial_min": 35,
     "initial_max": 47,
@@ -2772,7 +2875,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_shield_08"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_helm_08",
@@ -2781,7 +2885,7 @@
     "tier": 8,
     "slot": "helm",
     "equip_skill": "combat",
-    "equip_level": 24,
+    "equip_level": 42,
     "primary_stat": "defence",
     "initial_min": 17,
     "initial_max": 23,
@@ -2797,7 +2901,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_helm_08"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_chest_08",
@@ -2806,7 +2911,7 @@
     "tier": 8,
     "slot": "chest",
     "equip_skill": "combat",
-    "equip_level": 24,
+    "equip_level": 42,
     "primary_stat": "defence",
     "initial_min": 40,
     "initial_max": 53,
@@ -2822,7 +2927,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_chest_08"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_legs_08",
@@ -2831,7 +2937,7 @@
     "tier": 8,
     "slot": "legs",
     "equip_skill": "combat",
-    "equip_level": 24,
+    "equip_level": 42,
     "primary_stat": "defence",
     "initial_min": 26,
     "initial_max": 35,
@@ -2847,7 +2953,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_legs_08"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_gloves_08",
@@ -2856,7 +2963,7 @@
     "tier": 8,
     "slot": "gloves",
     "equip_skill": "combat",
-    "equip_level": 24,
+    "equip_level": 42,
     "primary_stat": "defence",
     "initial_min": 14,
     "initial_max": 18,
@@ -2872,7 +2979,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_gloves_08"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_boots_08",
@@ -2881,7 +2989,7 @@
     "tier": 8,
     "slot": "boots",
     "equip_skill": "combat",
-    "equip_level": 24,
+    "equip_level": 42,
     "primary_stat": "defence",
     "initial_min": 17,
     "initial_max": 23,
@@ -2897,7 +3005,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_boots_08"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_amulet_08",
@@ -2906,7 +3015,7 @@
     "tier": 8,
     "slot": "amulet",
     "equip_skill": "combat",
-    "equip_level": 24,
+    "equip_level": 42,
     "primary_stat": "max_hp",
     "initial_min": 139,
     "initial_max": 185,
@@ -2922,7 +3031,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_amulet_08"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_ring_08",
@@ -2931,7 +3041,7 @@
     "tier": 8,
     "slot": "ring",
     "equip_skill": "combat",
-    "equip_level": 24,
+    "equip_level": 42,
     "primary_stat": "max_hp",
     "initial_min": 56,
     "initial_max": 74,
@@ -2947,7 +3057,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_ring_08"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_earring_08",
@@ -2956,7 +3067,7 @@
     "tier": 8,
     "slot": "earring",
     "equip_skill": "combat",
-    "equip_level": 24,
+    "equip_level": 42,
     "primary_stat": "max_hp",
     "initial_min": 69,
     "initial_max": 92,
@@ -2972,7 +3083,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_earring_08"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "hidden_08",
@@ -3006,7 +3118,7 @@
     "tier": 9,
     "slot": "sword",
     "equip_skill": "combat",
-    "equip_level": 28,
+    "equip_level": 46,
     "primary_stat": "attack",
     "initial_min": 53,
     "initial_max": 71,
@@ -3022,7 +3134,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_sword_09"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_axe_09",
@@ -3031,7 +3144,7 @@
     "tier": 9,
     "slot": "axe",
     "equip_skill": "combat",
-    "equip_level": 28,
+    "equip_level": 46,
     "primary_stat": "attack",
     "initial_min": 61,
     "initial_max": 81,
@@ -3047,7 +3160,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_axe_09"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_dagger_09",
@@ -3056,7 +3170,7 @@
     "tier": 9,
     "slot": "dagger",
     "equip_skill": "combat",
-    "equip_level": 28,
+    "equip_level": 46,
     "primary_stat": "attack",
     "initial_min": 48,
     "initial_max": 64,
@@ -3072,7 +3186,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_dagger_09"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_bow_09",
@@ -3081,7 +3196,7 @@
     "tier": 9,
     "slot": "bow",
     "equip_skill": "combat",
-    "equip_level": 28,
+    "equip_level": 46,
     "primary_stat": "attack",
     "initial_min": 53,
     "initial_max": 71,
@@ -3097,7 +3212,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_bow_09"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_staff_09",
@@ -3106,7 +3222,7 @@
     "tier": 9,
     "slot": "staff",
     "equip_skill": "combat",
-    "equip_level": 28,
+    "equip_level": 46,
     "primary_stat": "magic",
     "initial_min": 53,
     "initial_max": 71,
@@ -3122,7 +3238,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_staff_09"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_shield_09",
@@ -3131,7 +3248,7 @@
     "tier": 9,
     "slot": "shield",
     "equip_skill": "combat",
-    "equip_level": 28,
+    "equip_level": 46,
     "primary_stat": "defence",
     "initial_min": 42,
     "initial_max": 56,
@@ -3147,7 +3264,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_shield_09"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_helm_09",
@@ -3156,7 +3274,7 @@
     "tier": 9,
     "slot": "helm",
     "equip_skill": "combat",
-    "equip_level": 28,
+    "equip_level": 46,
     "primary_stat": "defence",
     "initial_min": 21,
     "initial_max": 28,
@@ -3172,7 +3290,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_helm_09"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_chest_09",
@@ -3181,7 +3300,7 @@
     "tier": 9,
     "slot": "chest",
     "equip_skill": "combat",
-    "equip_level": 28,
+    "equip_level": 46,
     "primary_stat": "defence",
     "initial_min": 47,
     "initial_max": 63,
@@ -3197,7 +3316,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_chest_09"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_legs_09",
@@ -3206,7 +3326,7 @@
     "tier": 9,
     "slot": "legs",
     "equip_skill": "combat",
-    "equip_level": 28,
+    "equip_level": 46,
     "primary_stat": "defence",
     "initial_min": 32,
     "initial_max": 42,
@@ -3222,7 +3342,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_legs_09"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_gloves_09",
@@ -3231,7 +3352,7 @@
     "tier": 9,
     "slot": "gloves",
     "equip_skill": "combat",
-    "equip_level": 28,
+    "equip_level": 46,
     "primary_stat": "defence",
     "initial_min": 16,
     "initial_max": 21,
@@ -3247,7 +3368,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_gloves_09"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_boots_09",
@@ -3256,7 +3378,7 @@
     "tier": 9,
     "slot": "boots",
     "equip_skill": "combat",
-    "equip_level": 28,
+    "equip_level": 46,
     "primary_stat": "defence",
     "initial_min": 21,
     "initial_max": 28,
@@ -3272,7 +3394,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_boots_09"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_amulet_09",
@@ -3281,7 +3404,7 @@
     "tier": 9,
     "slot": "amulet",
     "equip_skill": "combat",
-    "equip_level": 28,
+    "equip_level": 46,
     "primary_stat": "max_hp",
     "initial_min": 158,
     "initial_max": 210,
@@ -3297,7 +3420,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_amulet_09"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_ring_09",
@@ -3306,7 +3430,7 @@
     "tier": 9,
     "slot": "ring",
     "equip_skill": "combat",
-    "equip_level": 28,
+    "equip_level": 46,
     "primary_stat": "max_hp",
     "initial_min": 63,
     "initial_max": 84,
@@ -3322,7 +3446,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_ring_09"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_earring_09",
@@ -3331,7 +3456,7 @@
     "tier": 9,
     "slot": "earring",
     "equip_skill": "combat",
-    "equip_level": 28,
+    "equip_level": 46,
     "primary_stat": "max_hp",
     "initial_min": 79,
     "initial_max": 105,
@@ -3347,7 +3472,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_earring_09"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "hidden_09",
@@ -3381,7 +3507,7 @@
     "tier": 10,
     "slot": "sword",
     "equip_skill": "combat",
-    "equip_level": 32,
+    "equip_level": 50,
     "primary_stat": "attack",
     "initial_min": 61,
     "initial_max": 81,
@@ -3397,7 +3523,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_sword_10"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_axe_10",
@@ -3406,7 +3533,7 @@
     "tier": 10,
     "slot": "axe",
     "equip_skill": "combat",
-    "equip_level": 32,
+    "equip_level": 50,
     "primary_stat": "attack",
     "initial_min": 70,
     "initial_max": 93,
@@ -3422,7 +3549,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_axe_10"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_dagger_10",
@@ -3431,7 +3559,7 @@
     "tier": 10,
     "slot": "dagger",
     "equip_skill": "combat",
-    "equip_level": 32,
+    "equip_level": 50,
     "primary_stat": "attack",
     "initial_min": 55,
     "initial_max": 73,
@@ -3447,7 +3575,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_dagger_10"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_bow_10",
@@ -3456,7 +3585,7 @@
     "tier": 10,
     "slot": "bow",
     "equip_skill": "combat",
-    "equip_level": 32,
+    "equip_level": 50,
     "primary_stat": "attack",
     "initial_min": 61,
     "initial_max": 81,
@@ -3472,7 +3601,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_bow_10"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_staff_10",
@@ -3481,7 +3611,7 @@
     "tier": 10,
     "slot": "staff",
     "equip_skill": "combat",
-    "equip_level": 32,
+    "equip_level": 50,
     "primary_stat": "magic",
     "initial_min": 61,
     "initial_max": 81,
@@ -3497,7 +3627,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_staff_10"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_shield_10",
@@ -3506,7 +3637,7 @@
     "tier": 10,
     "slot": "shield",
     "equip_skill": "combat",
-    "equip_level": 32,
+    "equip_level": 50,
     "primary_stat": "defence",
     "initial_min": 50,
     "initial_max": 67,
@@ -3522,7 +3653,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_shield_10"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_helm_10",
@@ -3531,7 +3663,7 @@
     "tier": 10,
     "slot": "helm",
     "equip_skill": "combat",
-    "equip_level": 32,
+    "equip_level": 50,
     "primary_stat": "defence",
     "initial_min": 25,
     "initial_max": 33,
@@ -3547,7 +3679,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_helm_10"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_chest_10",
@@ -3556,7 +3689,7 @@
     "tier": 10,
     "slot": "chest",
     "equip_skill": "combat",
-    "equip_level": 32,
+    "equip_level": 50,
     "primary_stat": "defence",
     "initial_min": 56,
     "initial_max": 75,
@@ -3572,7 +3705,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_chest_10"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_legs_10",
@@ -3581,7 +3715,7 @@
     "tier": 10,
     "slot": "legs",
     "equip_skill": "combat",
-    "equip_level": 32,
+    "equip_level": 50,
     "primary_stat": "defence",
     "initial_min": 38,
     "initial_max": 50,
@@ -3597,7 +3731,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_legs_10"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_gloves_10",
@@ -3606,7 +3741,7 @@
     "tier": 10,
     "slot": "gloves",
     "equip_skill": "combat",
-    "equip_level": 32,
+    "equip_level": 50,
     "primary_stat": "defence",
     "initial_min": 19,
     "initial_max": 25,
@@ -3622,7 +3757,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_gloves_10"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_boots_10",
@@ -3631,7 +3767,7 @@
     "tier": 10,
     "slot": "boots",
     "equip_skill": "combat",
-    "equip_level": 32,
+    "equip_level": 50,
     "primary_stat": "defence",
     "initial_min": 25,
     "initial_max": 33,
@@ -3647,7 +3783,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_boots_10"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_amulet_10",
@@ -3656,7 +3793,7 @@
     "tier": 10,
     "slot": "amulet",
     "equip_skill": "combat",
-    "equip_level": 32,
+    "equip_level": 50,
     "primary_stat": "max_hp",
     "initial_min": 177,
     "initial_max": 236,
@@ -3672,7 +3809,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_amulet_10"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_ring_10",
@@ -3681,7 +3819,7 @@
     "tier": 10,
     "slot": "ring",
     "equip_skill": "combat",
-    "equip_level": 32,
+    "equip_level": 50,
     "primary_stat": "max_hp",
     "initial_min": 70,
     "initial_max": 94,
@@ -3697,7 +3835,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_ring_10"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_earring_10",
@@ -3706,7 +3845,7 @@
     "tier": 10,
     "slot": "earring",
     "equip_skill": "combat",
-    "equip_level": 32,
+    "equip_level": 50,
     "primary_stat": "max_hp",
     "initial_min": 88,
     "initial_max": 118,
@@ -3722,12 +3861,13 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_earring_10"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "hidden_10",
     "equipment_code": "EQ-T10-HIDDEN-STAFF",
-    "name": "Regent\u2019s Last Word",
+    "name": "Regent’s Last Word",
     "tier": 10,
     "slot": "staff",
     "equip_skill": "combat",
@@ -3756,7 +3896,7 @@
     "tier": 11,
     "slot": "sword",
     "equip_skill": "combat",
-    "equip_level": 37,
+    "equip_level": 54,
     "primary_stat": "attack",
     "initial_min": 68,
     "initial_max": 91,
@@ -3772,7 +3912,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_sword_11"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_axe_11",
@@ -3781,7 +3922,7 @@
     "tier": 11,
     "slot": "axe",
     "equip_skill": "combat",
-    "equip_level": 37,
+    "equip_level": 54,
     "primary_stat": "attack",
     "initial_min": 79,
     "initial_max": 105,
@@ -3797,7 +3938,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_axe_11"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_dagger_11",
@@ -3806,7 +3948,7 @@
     "tier": 11,
     "slot": "dagger",
     "equip_skill": "combat",
-    "equip_level": 37,
+    "equip_level": 54,
     "primary_stat": "attack",
     "initial_min": 62,
     "initial_max": 82,
@@ -3822,7 +3964,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_dagger_11"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_bow_11",
@@ -3831,7 +3974,7 @@
     "tier": 11,
     "slot": "bow",
     "equip_skill": "combat",
-    "equip_level": 37,
+    "equip_level": 54,
     "primary_stat": "attack",
     "initial_min": 68,
     "initial_max": 91,
@@ -3847,7 +3990,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_bow_11"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_staff_11",
@@ -3856,7 +4000,7 @@
     "tier": 11,
     "slot": "staff",
     "equip_skill": "combat",
-    "equip_level": 37,
+    "equip_level": 54,
     "primary_stat": "magic",
     "initial_min": 68,
     "initial_max": 91,
@@ -3872,7 +4016,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_staff_11"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_shield_11",
@@ -3881,7 +4026,7 @@
     "tier": 11,
     "slot": "shield",
     "equip_skill": "combat",
-    "equip_level": 37,
+    "equip_level": 54,
     "primary_stat": "defence",
     "initial_min": 61,
     "initial_max": 81,
@@ -3897,7 +4042,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_shield_11"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_helm_11",
@@ -3906,7 +4052,7 @@
     "tier": 11,
     "slot": "helm",
     "equip_skill": "combat",
-    "equip_level": 37,
+    "equip_level": 54,
     "primary_stat": "defence",
     "initial_min": 30,
     "initial_max": 40,
@@ -3922,7 +4068,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_helm_11"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_chest_11",
@@ -3931,7 +4078,7 @@
     "tier": 11,
     "slot": "chest",
     "equip_skill": "combat",
-    "equip_level": 37,
+    "equip_level": 54,
     "primary_stat": "defence",
     "initial_min": 68,
     "initial_max": 91,
@@ -3947,7 +4094,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_chest_11"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_legs_11",
@@ -3956,7 +4104,7 @@
     "tier": 11,
     "slot": "legs",
     "equip_skill": "combat",
-    "equip_level": 37,
+    "equip_level": 54,
     "primary_stat": "defence",
     "initial_min": 46,
     "initial_max": 61,
@@ -3972,7 +4120,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_legs_11"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_gloves_11",
@@ -3981,7 +4130,7 @@
     "tier": 11,
     "slot": "gloves",
     "equip_skill": "combat",
-    "equip_level": 37,
+    "equip_level": 54,
     "primary_stat": "defence",
     "initial_min": 22,
     "initial_max": 30,
@@ -3997,7 +4146,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_gloves_11"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_boots_11",
@@ -4006,7 +4156,7 @@
     "tier": 11,
     "slot": "boots",
     "equip_skill": "combat",
-    "equip_level": 37,
+    "equip_level": 54,
     "primary_stat": "defence",
     "initial_min": 30,
     "initial_max": 40,
@@ -4022,7 +4172,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_boots_11"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_amulet_11",
@@ -4031,7 +4182,7 @@
     "tier": 11,
     "slot": "amulet",
     "equip_skill": "combat",
-    "equip_level": 37,
+    "equip_level": 54,
     "primary_stat": "max_hp",
     "initial_min": 198,
     "initial_max": 264,
@@ -4047,7 +4198,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_amulet_11"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_ring_11",
@@ -4056,7 +4208,7 @@
     "tier": 11,
     "slot": "ring",
     "equip_skill": "combat",
-    "equip_level": 37,
+    "equip_level": 54,
     "primary_stat": "max_hp",
     "initial_min": 79,
     "initial_max": 105,
@@ -4072,7 +4224,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_ring_11"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_earring_11",
@@ -4081,7 +4234,7 @@
     "tier": 11,
     "slot": "earring",
     "equip_skill": "combat",
-    "equip_level": 37,
+    "equip_level": 54,
     "primary_stat": "max_hp",
     "initial_min": 99,
     "initial_max": 132,
@@ -4097,7 +4250,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_earring_11"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "hidden_11",
@@ -4131,7 +4285,7 @@
     "tier": 12,
     "slot": "sword",
     "equip_skill": "combat",
-    "equip_level": 42,
+    "equip_level": 58,
     "primary_stat": "attack",
     "initial_min": 77,
     "initial_max": 103,
@@ -4147,7 +4301,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_sword_12"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_axe_12",
@@ -4156,7 +4311,7 @@
     "tier": 12,
     "slot": "axe",
     "equip_skill": "combat",
-    "equip_level": 42,
+    "equip_level": 58,
     "primary_stat": "attack",
     "initial_min": 88,
     "initial_max": 118,
@@ -4172,7 +4327,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_axe_12"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_dagger_12",
@@ -4181,7 +4337,7 @@
     "tier": 12,
     "slot": "dagger",
     "equip_skill": "combat",
-    "equip_level": 42,
+    "equip_level": 58,
     "primary_stat": "attack",
     "initial_min": 70,
     "initial_max": 93,
@@ -4197,7 +4353,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_dagger_12"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_bow_12",
@@ -4206,7 +4363,7 @@
     "tier": 12,
     "slot": "bow",
     "equip_skill": "combat",
-    "equip_level": 42,
+    "equip_level": 58,
     "primary_stat": "attack",
     "initial_min": 77,
     "initial_max": 103,
@@ -4222,7 +4379,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_bow_12"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_staff_12",
@@ -4231,7 +4389,7 @@
     "tier": 12,
     "slot": "staff",
     "equip_skill": "combat",
-    "equip_level": 42,
+    "equip_level": 58,
     "primary_stat": "magic",
     "initial_min": 77,
     "initial_max": 103,
@@ -4247,7 +4405,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_staff_12"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_shield_12",
@@ -4256,7 +4415,7 @@
     "tier": 12,
     "slot": "shield",
     "equip_skill": "combat",
-    "equip_level": 42,
+    "equip_level": 58,
     "primary_stat": "defence",
     "initial_min": 73,
     "initial_max": 97,
@@ -4272,7 +4431,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_shield_12"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_helm_12",
@@ -4281,7 +4441,7 @@
     "tier": 12,
     "slot": "helm",
     "equip_skill": "combat",
-    "equip_level": 42,
+    "equip_level": 58,
     "primary_stat": "defence",
     "initial_min": 36,
     "initial_max": 48,
@@ -4297,7 +4457,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_helm_12"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_chest_12",
@@ -4306,7 +4467,7 @@
     "tier": 12,
     "slot": "chest",
     "equip_skill": "combat",
-    "equip_level": 42,
+    "equip_level": 58,
     "primary_stat": "defence",
     "initial_min": 82,
     "initial_max": 109,
@@ -4322,7 +4483,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_chest_12"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_legs_12",
@@ -4331,7 +4493,7 @@
     "tier": 12,
     "slot": "legs",
     "equip_skill": "combat",
-    "equip_level": 42,
+    "equip_level": 58,
     "primary_stat": "defence",
     "initial_min": 55,
     "initial_max": 73,
@@ -4347,7 +4509,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_legs_12"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_gloves_12",
@@ -4356,7 +4519,7 @@
     "tier": 12,
     "slot": "gloves",
     "equip_skill": "combat",
-    "equip_level": 42,
+    "equip_level": 58,
     "primary_stat": "defence",
     "initial_min": 27,
     "initial_max": 36,
@@ -4372,7 +4535,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_gloves_12"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_boots_12",
@@ -4381,7 +4545,7 @@
     "tier": 12,
     "slot": "boots",
     "equip_skill": "combat",
-    "equip_level": 42,
+    "equip_level": 58,
     "primary_stat": "defence",
     "initial_min": 36,
     "initial_max": 48,
@@ -4397,7 +4561,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_boots_12"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_amulet_12",
@@ -4406,7 +4571,7 @@
     "tier": 12,
     "slot": "amulet",
     "equip_skill": "combat",
-    "equip_level": 42,
+    "equip_level": 58,
     "primary_stat": "max_hp",
     "initial_min": 220,
     "initial_max": 293,
@@ -4422,7 +4587,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_amulet_12"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_ring_12",
@@ -4431,7 +4597,7 @@
     "tier": 12,
     "slot": "ring",
     "equip_skill": "combat",
-    "equip_level": 42,
+    "equip_level": 58,
     "primary_stat": "max_hp",
     "initial_min": 88,
     "initial_max": 117,
@@ -4447,7 +4613,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_ring_12"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_earring_12",
@@ -4456,7 +4623,7 @@
     "tier": 12,
     "slot": "earring",
     "equip_skill": "combat",
-    "equip_level": 42,
+    "equip_level": 58,
     "primary_stat": "max_hp",
     "initial_min": 110,
     "initial_max": 147,
@@ -4472,7 +4639,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_earring_12"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "hidden_12",
@@ -4506,7 +4674,7 @@
     "tier": 13,
     "slot": "sword",
     "equip_skill": "combat",
-    "equip_level": 47,
+    "equip_level": 62,
     "primary_stat": "attack",
     "initial_min": 86,
     "initial_max": 115,
@@ -4522,7 +4690,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_sword_13"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_axe_13",
@@ -4531,7 +4700,7 @@
     "tier": 13,
     "slot": "axe",
     "equip_skill": "combat",
-    "equip_level": 47,
+    "equip_level": 62,
     "primary_stat": "attack",
     "initial_min": 100,
     "initial_max": 133,
@@ -4547,7 +4716,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_axe_13"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_dagger_13",
@@ -4556,7 +4726,7 @@
     "tier": 13,
     "slot": "dagger",
     "equip_skill": "combat",
-    "equip_level": 47,
+    "equip_level": 62,
     "primary_stat": "attack",
     "initial_min": 78,
     "initial_max": 104,
@@ -4572,7 +4742,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_dagger_13"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_bow_13",
@@ -4581,7 +4752,7 @@
     "tier": 13,
     "slot": "bow",
     "equip_skill": "combat",
-    "equip_level": 47,
+    "equip_level": 62,
     "primary_stat": "attack",
     "initial_min": 86,
     "initial_max": 115,
@@ -4597,7 +4768,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_bow_13"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_staff_13",
@@ -4606,7 +4778,7 @@
     "tier": 13,
     "slot": "staff",
     "equip_skill": "combat",
-    "equip_level": 47,
+    "equip_level": 62,
     "primary_stat": "magic",
     "initial_min": 86,
     "initial_max": 115,
@@ -4622,7 +4794,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_staff_13"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_shield_13",
@@ -4631,7 +4804,7 @@
     "tier": 13,
     "slot": "shield",
     "equip_skill": "combat",
-    "equip_level": 47,
+    "equip_level": 62,
     "primary_stat": "defence",
     "initial_min": 86,
     "initial_max": 115,
@@ -4647,7 +4820,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_shield_13"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_helm_13",
@@ -4656,7 +4830,7 @@
     "tier": 13,
     "slot": "helm",
     "equip_skill": "combat",
-    "equip_level": 47,
+    "equip_level": 62,
     "primary_stat": "defence",
     "initial_min": 44,
     "initial_max": 58,
@@ -4672,7 +4846,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_helm_13"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_chest_13",
@@ -4681,7 +4856,7 @@
     "tier": 13,
     "slot": "chest",
     "equip_skill": "combat",
-    "equip_level": 47,
+    "equip_level": 62,
     "primary_stat": "defence",
     "initial_min": 98,
     "initial_max": 130,
@@ -4697,7 +4872,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_chest_13"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_legs_13",
@@ -4706,7 +4882,7 @@
     "tier": 13,
     "slot": "legs",
     "equip_skill": "combat",
-    "equip_level": 47,
+    "equip_level": 62,
     "primary_stat": "defence",
     "initial_min": 65,
     "initial_max": 87,
@@ -4722,7 +4898,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_legs_13"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_gloves_13",
@@ -4731,7 +4908,7 @@
     "tier": 13,
     "slot": "gloves",
     "equip_skill": "combat",
-    "equip_level": 47,
+    "equip_level": 62,
     "primary_stat": "defence",
     "initial_min": 32,
     "initial_max": 43,
@@ -4747,7 +4924,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_gloves_13"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_boots_13",
@@ -4756,7 +4934,7 @@
     "tier": 13,
     "slot": "boots",
     "equip_skill": "combat",
-    "equip_level": 47,
+    "equip_level": 62,
     "primary_stat": "defence",
     "initial_min": 44,
     "initial_max": 58,
@@ -4772,7 +4950,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_boots_13"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_amulet_13",
@@ -4781,7 +4960,7 @@
     "tier": 13,
     "slot": "amulet",
     "equip_skill": "combat",
-    "equip_level": 47,
+    "equip_level": 62,
     "primary_stat": "max_hp",
     "initial_min": 243,
     "initial_max": 324,
@@ -4797,7 +4976,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_amulet_13"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_ring_13",
@@ -4806,7 +4986,7 @@
     "tier": 13,
     "slot": "ring",
     "equip_skill": "combat",
-    "equip_level": 47,
+    "equip_level": 62,
     "primary_stat": "max_hp",
     "initial_min": 98,
     "initial_max": 130,
@@ -4822,7 +5002,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_ring_13"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_earring_13",
@@ -4831,7 +5012,7 @@
     "tier": 13,
     "slot": "earring",
     "equip_skill": "combat",
-    "equip_level": 47,
+    "equip_level": 62,
     "primary_stat": "max_hp",
     "initial_min": 122,
     "initial_max": 162,
@@ -4847,12 +5028,13 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_earring_13"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "hidden_13",
     "equipment_code": "EQ-T13-HIDDEN-DAGGER",
-    "name": "Hunter\u2019s Lost Moon",
+    "name": "Hunter’s Lost Moon",
     "tier": 13,
     "slot": "dagger",
     "equip_skill": "combat",
@@ -4881,7 +5063,7 @@
     "tier": 14,
     "slot": "sword",
     "equip_skill": "combat",
-    "equip_level": 52,
+    "equip_level": 66,
     "primary_stat": "attack",
     "initial_min": 97,
     "initial_max": 129,
@@ -4897,7 +5079,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_sword_14"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_axe_14",
@@ -4906,7 +5089,7 @@
     "tier": 14,
     "slot": "axe",
     "equip_skill": "combat",
-    "equip_level": 52,
+    "equip_level": 66,
     "primary_stat": "attack",
     "initial_min": 111,
     "initial_max": 148,
@@ -4922,7 +5105,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_axe_14"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_dagger_14",
@@ -4931,7 +5115,7 @@
     "tier": 14,
     "slot": "dagger",
     "equip_skill": "combat",
-    "equip_level": 52,
+    "equip_level": 66,
     "primary_stat": "attack",
     "initial_min": 87,
     "initial_max": 116,
@@ -4947,7 +5131,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_dagger_14"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_bow_14",
@@ -4956,7 +5141,7 @@
     "tier": 14,
     "slot": "bow",
     "equip_skill": "combat",
-    "equip_level": 52,
+    "equip_level": 66,
     "primary_stat": "attack",
     "initial_min": 97,
     "initial_max": 129,
@@ -4972,7 +5157,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_bow_14"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_staff_14",
@@ -4981,7 +5167,7 @@
     "tier": 14,
     "slot": "staff",
     "equip_skill": "combat",
-    "equip_level": 52,
+    "equip_level": 66,
     "primary_stat": "magic",
     "initial_min": 97,
     "initial_max": 129,
@@ -4997,7 +5183,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_staff_14"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_shield_14",
@@ -5006,7 +5193,7 @@
     "tier": 14,
     "slot": "shield",
     "equip_skill": "combat",
-    "equip_level": 52,
+    "equip_level": 66,
     "primary_stat": "defence",
     "initial_min": 104,
     "initial_max": 138,
@@ -5022,7 +5209,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_shield_14"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_helm_14",
@@ -5031,7 +5219,7 @@
     "tier": 14,
     "slot": "helm",
     "equip_skill": "combat",
-    "equip_level": 52,
+    "equip_level": 66,
     "primary_stat": "defence",
     "initial_min": 52,
     "initial_max": 69,
@@ -5047,7 +5235,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_helm_14"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_chest_14",
@@ -5056,7 +5245,7 @@
     "tier": 14,
     "slot": "chest",
     "equip_skill": "combat",
-    "equip_level": 52,
+    "equip_level": 66,
     "primary_stat": "defence",
     "initial_min": 117,
     "initial_max": 156,
@@ -5072,7 +5261,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_chest_14"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_legs_14",
@@ -5081,7 +5271,7 @@
     "tier": 14,
     "slot": "legs",
     "equip_skill": "combat",
-    "equip_level": 52,
+    "equip_level": 66,
     "primary_stat": "defence",
     "initial_min": 78,
     "initial_max": 104,
@@ -5097,7 +5287,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_legs_14"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_gloves_14",
@@ -5106,7 +5297,7 @@
     "tier": 14,
     "slot": "gloves",
     "equip_skill": "combat",
-    "equip_level": 52,
+    "equip_level": 66,
     "primary_stat": "defence",
     "initial_min": 39,
     "initial_max": 52,
@@ -5122,7 +5313,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_gloves_14"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_boots_14",
@@ -5131,7 +5323,7 @@
     "tier": 14,
     "slot": "boots",
     "equip_skill": "combat",
-    "equip_level": 52,
+    "equip_level": 66,
     "primary_stat": "defence",
     "initial_min": 52,
     "initial_max": 69,
@@ -5147,7 +5339,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_boots_14"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_amulet_14",
@@ -5156,7 +5349,7 @@
     "tier": 14,
     "slot": "amulet",
     "equip_skill": "combat",
-    "equip_level": 52,
+    "equip_level": 66,
     "primary_stat": "max_hp",
     "initial_min": 268,
     "initial_max": 358,
@@ -5172,7 +5365,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_amulet_14"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_ring_14",
@@ -5181,7 +5375,7 @@
     "tier": 14,
     "slot": "ring",
     "equip_skill": "combat",
-    "equip_level": 52,
+    "equip_level": 66,
     "primary_stat": "max_hp",
     "initial_min": 107,
     "initial_max": 143,
@@ -5197,7 +5391,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_ring_14"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "gear_earring_14",
@@ -5206,7 +5401,7 @@
     "tier": 14,
     "slot": "earring",
     "equip_skill": "combat",
-    "equip_level": 52,
+    "equip_level": 66,
     "primary_stat": "max_hp",
     "initial_min": 134,
     "initial_max": 179,
@@ -5222,7 +5417,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_earring_14"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "specialist"
   },
   {
     "id": "hidden_14",
@@ -5256,7 +5452,7 @@
     "tier": 15,
     "slot": "sword",
     "equip_skill": "combat",
-    "equip_level": 58,
+    "equip_level": 74,
     "primary_stat": "attack",
     "initial_min": 107,
     "initial_max": 143,
@@ -5272,7 +5468,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_sword_15"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_axe_15",
@@ -5281,7 +5478,7 @@
     "tier": 15,
     "slot": "axe",
     "equip_skill": "combat",
-    "equip_level": 58,
+    "equip_level": 74,
     "primary_stat": "attack",
     "initial_min": 123,
     "initial_max": 164,
@@ -5297,7 +5494,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_axe_15"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_dagger_15",
@@ -5306,7 +5504,7 @@
     "tier": 15,
     "slot": "dagger",
     "equip_skill": "combat",
-    "equip_level": 58,
+    "equip_level": 74,
     "primary_stat": "attack",
     "initial_min": 97,
     "initial_max": 129,
@@ -5322,7 +5520,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_dagger_15"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_bow_15",
@@ -5331,7 +5530,7 @@
     "tier": 15,
     "slot": "bow",
     "equip_skill": "combat",
-    "equip_level": 58,
+    "equip_level": 74,
     "primary_stat": "attack",
     "initial_min": 107,
     "initial_max": 143,
@@ -5347,7 +5546,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_bow_15"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_staff_15",
@@ -5356,7 +5556,7 @@
     "tier": 15,
     "slot": "staff",
     "equip_skill": "combat",
-    "equip_level": 58,
+    "equip_level": 74,
     "primary_stat": "magic",
     "initial_min": 107,
     "initial_max": 143,
@@ -5372,7 +5572,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_staff_15"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_shield_15",
@@ -5381,7 +5582,7 @@
     "tier": 15,
     "slot": "shield",
     "equip_skill": "combat",
-    "equip_level": 58,
+    "equip_level": 74,
     "primary_stat": "defence",
     "initial_min": 124,
     "initial_max": 166,
@@ -5397,7 +5598,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_shield_15"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_helm_15",
@@ -5406,7 +5608,7 @@
     "tier": 15,
     "slot": "helm",
     "equip_skill": "combat",
-    "equip_level": 58,
+    "equip_level": 74,
     "primary_stat": "defence",
     "initial_min": 62,
     "initial_max": 83,
@@ -5422,7 +5624,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_helm_15"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_chest_15",
@@ -5431,7 +5634,7 @@
     "tier": 15,
     "slot": "chest",
     "equip_skill": "combat",
-    "equip_level": 58,
+    "equip_level": 74,
     "primary_stat": "defence",
     "initial_min": 140,
     "initial_max": 186,
@@ -5447,7 +5650,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_chest_15"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_legs_15",
@@ -5456,7 +5660,7 @@
     "tier": 15,
     "slot": "legs",
     "equip_skill": "combat",
-    "equip_level": 58,
+    "equip_level": 74,
     "primary_stat": "defence",
     "initial_min": 93,
     "initial_max": 124,
@@ -5472,7 +5676,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_legs_15"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_gloves_15",
@@ -5481,7 +5686,7 @@
     "tier": 15,
     "slot": "gloves",
     "equip_skill": "combat",
-    "equip_level": 58,
+    "equip_level": 74,
     "primary_stat": "defence",
     "initial_min": 46,
     "initial_max": 62,
@@ -5497,7 +5702,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_gloves_15"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_boots_15",
@@ -5506,7 +5712,7 @@
     "tier": 15,
     "slot": "boots",
     "equip_skill": "combat",
-    "equip_level": 58,
+    "equip_level": 74,
     "primary_stat": "defence",
     "initial_min": 62,
     "initial_max": 83,
@@ -5522,7 +5728,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_boots_15"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_amulet_15",
@@ -5531,7 +5738,7 @@
     "tier": 15,
     "slot": "amulet",
     "equip_skill": "combat",
-    "equip_level": 58,
+    "equip_level": 74,
     "primary_stat": "max_hp",
     "initial_min": 295,
     "initial_max": 393,
@@ -5547,7 +5754,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_amulet_15"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_ring_15",
@@ -5556,7 +5764,7 @@
     "tier": 15,
     "slot": "ring",
     "equip_skill": "combat",
-    "equip_level": 58,
+    "equip_level": 74,
     "primary_stat": "max_hp",
     "initial_min": 118,
     "initial_max": 157,
@@ -5572,7 +5780,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_ring_15"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_earring_15",
@@ -5581,7 +5790,7 @@
     "tier": 15,
     "slot": "earring",
     "equip_skill": "combat",
-    "equip_level": 58,
+    "equip_level": 74,
     "primary_stat": "max_hp",
     "initial_min": 147,
     "initial_max": 196,
@@ -5597,7 +5806,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_earring_15"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "hidden_15",
@@ -5631,7 +5841,7 @@
     "tier": 16,
     "slot": "sword",
     "equip_skill": "combat",
-    "equip_level": 64,
+    "equip_level": 78,
     "primary_stat": "attack",
     "initial_min": 118,
     "initial_max": 158,
@@ -5647,7 +5857,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_sword_16"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_axe_16",
@@ -5656,7 +5867,7 @@
     "tier": 16,
     "slot": "axe",
     "equip_skill": "combat",
-    "equip_level": 64,
+    "equip_level": 78,
     "primary_stat": "attack",
     "initial_min": 136,
     "initial_max": 182,
@@ -5672,7 +5883,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_axe_16"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_dagger_16",
@@ -5681,7 +5893,7 @@
     "tier": 16,
     "slot": "dagger",
     "equip_skill": "combat",
-    "equip_level": 64,
+    "equip_level": 78,
     "primary_stat": "attack",
     "initial_min": 106,
     "initial_max": 142,
@@ -5697,7 +5909,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_dagger_16"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_bow_16",
@@ -5706,7 +5919,7 @@
     "tier": 16,
     "slot": "bow",
     "equip_skill": "combat",
-    "equip_level": 64,
+    "equip_level": 78,
     "primary_stat": "attack",
     "initial_min": 118,
     "initial_max": 158,
@@ -5722,7 +5935,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_bow_16"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_staff_16",
@@ -5731,7 +5945,7 @@
     "tier": 16,
     "slot": "staff",
     "equip_skill": "combat",
-    "equip_level": 64,
+    "equip_level": 78,
     "primary_stat": "magic",
     "initial_min": 118,
     "initial_max": 158,
@@ -5747,7 +5961,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_staff_16"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_shield_16",
@@ -5756,7 +5971,7 @@
     "tier": 16,
     "slot": "shield",
     "equip_skill": "combat",
-    "equip_level": 64,
+    "equip_level": 78,
     "primary_stat": "defence",
     "initial_min": 148,
     "initial_max": 198,
@@ -5772,7 +5987,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_shield_16"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_helm_16",
@@ -5781,7 +5997,7 @@
     "tier": 16,
     "slot": "helm",
     "equip_skill": "combat",
-    "equip_level": 64,
+    "equip_level": 78,
     "primary_stat": "defence",
     "initial_min": 74,
     "initial_max": 99,
@@ -5797,7 +6013,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_helm_16"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_chest_16",
@@ -5806,7 +6023,7 @@
     "tier": 16,
     "slot": "chest",
     "equip_skill": "combat",
-    "equip_level": 64,
+    "equip_level": 78,
     "primary_stat": "defence",
     "initial_min": 166,
     "initial_max": 222,
@@ -5822,7 +6039,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_chest_16"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_legs_16",
@@ -5831,7 +6049,7 @@
     "tier": 16,
     "slot": "legs",
     "equip_skill": "combat",
-    "equip_level": 64,
+    "equip_level": 78,
     "primary_stat": "defence",
     "initial_min": 111,
     "initial_max": 148,
@@ -5847,7 +6065,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_legs_16"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_gloves_16",
@@ -5856,7 +6075,7 @@
     "tier": 16,
     "slot": "gloves",
     "equip_skill": "combat",
-    "equip_level": 64,
+    "equip_level": 78,
     "primary_stat": "defence",
     "initial_min": 56,
     "initial_max": 74,
@@ -5872,7 +6091,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_gloves_16"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_boots_16",
@@ -5881,7 +6101,7 @@
     "tier": 16,
     "slot": "boots",
     "equip_skill": "combat",
-    "equip_level": 64,
+    "equip_level": 78,
     "primary_stat": "defence",
     "initial_min": 74,
     "initial_max": 99,
@@ -5897,7 +6117,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_boots_16"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_amulet_16",
@@ -5906,7 +6127,7 @@
     "tier": 16,
     "slot": "amulet",
     "equip_skill": "combat",
-    "equip_level": 64,
+    "equip_level": 78,
     "primary_stat": "max_hp",
     "initial_min": 322,
     "initial_max": 430,
@@ -5922,7 +6143,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_amulet_16"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_ring_16",
@@ -5931,7 +6153,7 @@
     "tier": 16,
     "slot": "ring",
     "equip_skill": "combat",
-    "equip_level": 64,
+    "equip_level": 78,
     "primary_stat": "max_hp",
     "initial_min": 129,
     "initial_max": 172,
@@ -5947,7 +6169,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_ring_16"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_earring_16",
@@ -5956,7 +6179,7 @@
     "tier": 16,
     "slot": "earring",
     "equip_skill": "combat",
-    "equip_level": 64,
+    "equip_level": 78,
     "primary_stat": "max_hp",
     "initial_min": 161,
     "initial_max": 215,
@@ -5972,12 +6195,13 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_earring_16"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "hidden_16",
     "equipment_code": "EQ-T16-HIDDEN-SWORD",
-    "name": "Constellation\u2019s Fall",
+    "name": "Constellation’s Fall",
     "tier": 16,
     "slot": "sword",
     "equip_skill": "combat",
@@ -6006,7 +6230,7 @@
     "tier": 17,
     "slot": "sword",
     "equip_skill": "combat",
-    "equip_level": 71,
+    "equip_level": 82,
     "primary_stat": "attack",
     "initial_min": 130,
     "initial_max": 174,
@@ -6022,7 +6246,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_sword_17"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_axe_17",
@@ -6031,7 +6256,7 @@
     "tier": 17,
     "slot": "axe",
     "equip_skill": "combat",
-    "equip_level": 71,
+    "equip_level": 82,
     "primary_stat": "attack",
     "initial_min": 151,
     "initial_max": 201,
@@ -6047,7 +6272,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_axe_17"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_dagger_17",
@@ -6056,7 +6282,7 @@
     "tier": 17,
     "slot": "dagger",
     "equip_skill": "combat",
-    "equip_level": 71,
+    "equip_level": 82,
     "primary_stat": "attack",
     "initial_min": 118,
     "initial_max": 157,
@@ -6072,7 +6298,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_dagger_17"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_bow_17",
@@ -6081,7 +6308,7 @@
     "tier": 17,
     "slot": "bow",
     "equip_skill": "combat",
-    "equip_level": 71,
+    "equip_level": 82,
     "primary_stat": "attack",
     "initial_min": 130,
     "initial_max": 174,
@@ -6097,7 +6324,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_bow_17"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_staff_17",
@@ -6106,7 +6334,7 @@
     "tier": 17,
     "slot": "staff",
     "equip_skill": "combat",
-    "equip_level": 71,
+    "equip_level": 82,
     "primary_stat": "magic",
     "initial_min": 130,
     "initial_max": 174,
@@ -6122,7 +6350,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_staff_17"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_shield_17",
@@ -6131,7 +6360,7 @@
     "tier": 17,
     "slot": "shield",
     "equip_skill": "combat",
-    "equip_level": 71,
+    "equip_level": 82,
     "primary_stat": "defence",
     "initial_min": 177,
     "initial_max": 236,
@@ -6147,7 +6376,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_shield_17"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_helm_17",
@@ -6156,7 +6386,7 @@
     "tier": 17,
     "slot": "helm",
     "equip_skill": "combat",
-    "equip_level": 71,
+    "equip_level": 82,
     "primary_stat": "defence",
     "initial_min": 88,
     "initial_max": 118,
@@ -6172,7 +6402,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_helm_17"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_chest_17",
@@ -6181,7 +6412,7 @@
     "tier": 17,
     "slot": "chest",
     "equip_skill": "combat",
-    "equip_level": 71,
+    "equip_level": 82,
     "primary_stat": "defence",
     "initial_min": 199,
     "initial_max": 265,
@@ -6197,7 +6428,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_chest_17"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_legs_17",
@@ -6206,7 +6438,7 @@
     "tier": 17,
     "slot": "legs",
     "equip_skill": "combat",
-    "equip_level": 71,
+    "equip_level": 82,
     "primary_stat": "defence",
     "initial_min": 133,
     "initial_max": 177,
@@ -6222,7 +6454,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_legs_17"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_gloves_17",
@@ -6231,7 +6464,7 @@
     "tier": 17,
     "slot": "gloves",
     "equip_skill": "combat",
-    "equip_level": 71,
+    "equip_level": 82,
     "primary_stat": "defence",
     "initial_min": 66,
     "initial_max": 88,
@@ -6247,7 +6480,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_gloves_17"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_boots_17",
@@ -6256,7 +6490,7 @@
     "tier": 17,
     "slot": "boots",
     "equip_skill": "combat",
-    "equip_level": 71,
+    "equip_level": 82,
     "primary_stat": "defence",
     "initial_min": 88,
     "initial_max": 118,
@@ -6272,7 +6506,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_boots_17"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_amulet_17",
@@ -6281,7 +6516,7 @@
     "tier": 17,
     "slot": "amulet",
     "equip_skill": "combat",
-    "equip_level": 71,
+    "equip_level": 82,
     "primary_stat": "max_hp",
     "initial_min": 352,
     "initial_max": 469,
@@ -6297,7 +6532,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_amulet_17"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_ring_17",
@@ -6306,7 +6542,7 @@
     "tier": 17,
     "slot": "ring",
     "equip_skill": "combat",
-    "equip_level": 71,
+    "equip_level": 82,
     "primary_stat": "max_hp",
     "initial_min": 141,
     "initial_max": 188,
@@ -6322,7 +6558,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_ring_17"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_earring_17",
@@ -6331,7 +6568,7 @@
     "tier": 17,
     "slot": "earring",
     "equip_skill": "combat",
-    "equip_level": 71,
+    "equip_level": 82,
     "primary_stat": "max_hp",
     "initial_min": 176,
     "initial_max": 234,
@@ -6347,12 +6584,13 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_earring_17"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "hidden_17",
     "equipment_code": "EQ-T17-HIDDEN-AXE",
-    "name": "Varkhoss\u2019s Regret",
+    "name": "Varkhoss’s Regret",
     "tier": 17,
     "slot": "axe",
     "equip_skill": "combat",
@@ -6381,7 +6619,7 @@
     "tier": 18,
     "slot": "sword",
     "equip_skill": "combat",
-    "equip_level": 78,
+    "equip_level": 86,
     "primary_stat": "attack",
     "initial_min": 144,
     "initial_max": 192,
@@ -6397,7 +6635,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_sword_18"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_axe_18",
@@ -6406,7 +6645,7 @@
     "tier": 18,
     "slot": "axe",
     "equip_skill": "combat",
-    "equip_level": 78,
+    "equip_level": 86,
     "primary_stat": "attack",
     "initial_min": 166,
     "initial_max": 221,
@@ -6422,7 +6661,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_axe_18"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_dagger_18",
@@ -6431,7 +6671,7 @@
     "tier": 18,
     "slot": "dagger",
     "equip_skill": "combat",
-    "equip_level": 78,
+    "equip_level": 86,
     "primary_stat": "attack",
     "initial_min": 130,
     "initial_max": 173,
@@ -6447,7 +6687,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_dagger_18"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_bow_18",
@@ -6456,7 +6697,7 @@
     "tier": 18,
     "slot": "bow",
     "equip_skill": "combat",
-    "equip_level": 78,
+    "equip_level": 86,
     "primary_stat": "attack",
     "initial_min": 144,
     "initial_max": 192,
@@ -6472,7 +6713,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_bow_18"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_staff_18",
@@ -6481,7 +6723,7 @@
     "tier": 18,
     "slot": "staff",
     "equip_skill": "combat",
-    "equip_level": 78,
+    "equip_level": 86,
     "primary_stat": "magic",
     "initial_min": 144,
     "initial_max": 192,
@@ -6497,7 +6739,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_staff_18"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_shield_18",
@@ -6506,7 +6749,7 @@
     "tier": 18,
     "slot": "shield",
     "equip_skill": "combat",
-    "equip_level": 78,
+    "equip_level": 86,
     "primary_stat": "defence",
     "initial_min": 211,
     "initial_max": 281,
@@ -6522,7 +6765,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_shield_18"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_helm_18",
@@ -6531,7 +6775,7 @@
     "tier": 18,
     "slot": "helm",
     "equip_skill": "combat",
-    "equip_level": 78,
+    "equip_level": 86,
     "primary_stat": "defence",
     "initial_min": 106,
     "initial_max": 141,
@@ -6547,7 +6791,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_helm_18"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_chest_18",
@@ -6556,7 +6801,7 @@
     "tier": 18,
     "slot": "chest",
     "equip_skill": "combat",
-    "equip_level": 78,
+    "equip_level": 86,
     "primary_stat": "defence",
     "initial_min": 237,
     "initial_max": 316,
@@ -6572,7 +6817,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_chest_18"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_legs_18",
@@ -6581,7 +6827,7 @@
     "tier": 18,
     "slot": "legs",
     "equip_skill": "combat",
-    "equip_level": 78,
+    "equip_level": 86,
     "primary_stat": "defence",
     "initial_min": 158,
     "initial_max": 211,
@@ -6597,7 +6843,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_legs_18"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_gloves_18",
@@ -6606,7 +6853,7 @@
     "tier": 18,
     "slot": "gloves",
     "equip_skill": "combat",
-    "equip_level": 78,
+    "equip_level": 86,
     "primary_stat": "defence",
     "initial_min": 79,
     "initial_max": 105,
@@ -6622,7 +6869,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_gloves_18"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_boots_18",
@@ -6631,7 +6879,7 @@
     "tier": 18,
     "slot": "boots",
     "equip_skill": "combat",
-    "equip_level": 78,
+    "equip_level": 86,
     "primary_stat": "defence",
     "initial_min": 106,
     "initial_max": 141,
@@ -6647,7 +6895,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_boots_18"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_amulet_18",
@@ -6656,7 +6905,7 @@
     "tier": 18,
     "slot": "amulet",
     "equip_skill": "combat",
-    "equip_level": 78,
+    "equip_level": 86,
     "primary_stat": "max_hp",
     "initial_min": 382,
     "initial_max": 510,
@@ -6672,7 +6921,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_amulet_18"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_ring_18",
@@ -6681,7 +6931,7 @@
     "tier": 18,
     "slot": "ring",
     "equip_skill": "combat",
-    "equip_level": 78,
+    "equip_level": 86,
     "primary_stat": "max_hp",
     "initial_min": 153,
     "initial_max": 204,
@@ -6697,7 +6947,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_ring_18"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_earring_18",
@@ -6706,7 +6957,7 @@
     "tier": 18,
     "slot": "earring",
     "equip_skill": "combat",
-    "equip_level": 78,
+    "equip_level": 86,
     "primary_stat": "max_hp",
     "initial_min": 191,
     "initial_max": 255,
@@ -6722,7 +6973,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_earring_18"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "hidden_18",
@@ -6756,7 +7008,7 @@
     "tier": 19,
     "slot": "sword",
     "equip_skill": "combat",
-    "equip_level": 86,
+    "equip_level": 90,
     "primary_stat": "attack",
     "initial_min": 158,
     "initial_max": 210,
@@ -6772,7 +7024,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_sword_19"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_axe_19",
@@ -6781,7 +7034,7 @@
     "tier": 19,
     "slot": "axe",
     "equip_skill": "combat",
-    "equip_level": 86,
+    "equip_level": 90,
     "primary_stat": "attack",
     "initial_min": 182,
     "initial_max": 242,
@@ -6797,7 +7050,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_axe_19"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_dagger_19",
@@ -6806,7 +7060,7 @@
     "tier": 19,
     "slot": "dagger",
     "equip_skill": "combat",
-    "equip_level": 86,
+    "equip_level": 90,
     "primary_stat": "attack",
     "initial_min": 142,
     "initial_max": 189,
@@ -6822,7 +7076,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_dagger_19"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_bow_19",
@@ -6831,7 +7086,7 @@
     "tier": 19,
     "slot": "bow",
     "equip_skill": "combat",
-    "equip_level": 86,
+    "equip_level": 90,
     "primary_stat": "attack",
     "initial_min": 158,
     "initial_max": 210,
@@ -6847,7 +7102,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_bow_19"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_staff_19",
@@ -6856,7 +7112,7 @@
     "tier": 19,
     "slot": "staff",
     "equip_skill": "combat",
-    "equip_level": 86,
+    "equip_level": 90,
     "primary_stat": "magic",
     "initial_min": 158,
     "initial_max": 210,
@@ -6872,7 +7128,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_staff_19"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_shield_19",
@@ -6881,7 +7138,7 @@
     "tier": 19,
     "slot": "shield",
     "equip_skill": "combat",
-    "equip_level": 86,
+    "equip_level": 90,
     "primary_stat": "defence",
     "initial_min": 252,
     "initial_max": 336,
@@ -6897,7 +7154,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_shield_19"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_helm_19",
@@ -6906,7 +7164,7 @@
     "tier": 19,
     "slot": "helm",
     "equip_skill": "combat",
-    "equip_level": 86,
+    "equip_level": 90,
     "primary_stat": "defence",
     "initial_min": 126,
     "initial_max": 168,
@@ -6922,7 +7180,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_helm_19"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_chest_19",
@@ -6931,7 +7190,7 @@
     "tier": 19,
     "slot": "chest",
     "equip_skill": "combat",
-    "equip_level": 86,
+    "equip_level": 90,
     "primary_stat": "defence",
     "initial_min": 284,
     "initial_max": 378,
@@ -6947,7 +7206,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_chest_19"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_legs_19",
@@ -6956,7 +7216,7 @@
     "tier": 19,
     "slot": "legs",
     "equip_skill": "combat",
-    "equip_level": 86,
+    "equip_level": 90,
     "primary_stat": "defence",
     "initial_min": 189,
     "initial_max": 252,
@@ -6972,7 +7232,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_legs_19"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_gloves_19",
@@ -6981,7 +7242,7 @@
     "tier": 19,
     "slot": "gloves",
     "equip_skill": "combat",
-    "equip_level": 86,
+    "equip_level": 90,
     "primary_stat": "defence",
     "initial_min": 94,
     "initial_max": 126,
@@ -6997,7 +7258,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_gloves_19"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_boots_19",
@@ -7006,7 +7268,7 @@
     "tier": 19,
     "slot": "boots",
     "equip_skill": "combat",
-    "equip_level": 86,
+    "equip_level": 90,
     "primary_stat": "defence",
     "initial_min": 126,
     "initial_max": 168,
@@ -7022,7 +7284,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_boots_19"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_amulet_19",
@@ -7031,7 +7294,7 @@
     "tier": 19,
     "slot": "amulet",
     "equip_skill": "combat",
-    "equip_level": 86,
+    "equip_level": 90,
     "primary_stat": "max_hp",
     "initial_min": 416,
     "initial_max": 554,
@@ -7047,7 +7310,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_amulet_19"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_ring_19",
@@ -7056,7 +7320,7 @@
     "tier": 19,
     "slot": "ring",
     "equip_skill": "combat",
-    "equip_level": 86,
+    "equip_level": 90,
     "primary_stat": "max_hp",
     "initial_min": 166,
     "initial_max": 222,
@@ -7072,7 +7336,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_ring_19"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_earring_19",
@@ -7081,7 +7346,7 @@
     "tier": 19,
     "slot": "earring",
     "equip_skill": "combat",
-    "equip_level": 86,
+    "equip_level": 90,
     "primary_stat": "max_hp",
     "initial_min": 208,
     "initial_max": 277,
@@ -7097,7 +7362,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_earring_19"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "hidden_19",
@@ -7131,7 +7397,7 @@
     "tier": 20,
     "slot": "sword",
     "equip_skill": "combat",
-    "equip_level": 95,
+    "equip_level": 99,
     "primary_stat": "attack",
     "initial_min": 172,
     "initial_max": 230,
@@ -7147,7 +7413,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_sword_20"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_axe_20",
@@ -7156,7 +7423,7 @@
     "tier": 20,
     "slot": "axe",
     "equip_skill": "combat",
-    "equip_level": 95,
+    "equip_level": 99,
     "primary_stat": "attack",
     "initial_min": 198,
     "initial_max": 264,
@@ -7172,7 +7439,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_axe_20"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_dagger_20",
@@ -7181,7 +7449,7 @@
     "tier": 20,
     "slot": "dagger",
     "equip_skill": "combat",
-    "equip_level": 95,
+    "equip_level": 99,
     "primary_stat": "attack",
     "initial_min": 155,
     "initial_max": 207,
@@ -7197,7 +7465,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_dagger_20"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_bow_20",
@@ -7206,7 +7475,7 @@
     "tier": 20,
     "slot": "bow",
     "equip_skill": "combat",
-    "equip_level": 95,
+    "equip_level": 99,
     "primary_stat": "attack",
     "initial_min": 172,
     "initial_max": 230,
@@ -7222,7 +7491,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_bow_20"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_staff_20",
@@ -7231,7 +7501,7 @@
     "tier": 20,
     "slot": "staff",
     "equip_skill": "combat",
-    "equip_level": 95,
+    "equip_level": 99,
     "primary_stat": "magic",
     "initial_min": 172,
     "initial_max": 230,
@@ -7247,7 +7517,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_staff_20"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_shield_20",
@@ -7256,7 +7527,7 @@
     "tier": 20,
     "slot": "shield",
     "equip_skill": "combat",
-    "equip_level": 95,
+    "equip_level": 99,
     "primary_stat": "defence",
     "initial_min": 301,
     "initial_max": 401,
@@ -7272,7 +7543,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_shield_20"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_helm_20",
@@ -7281,7 +7553,7 @@
     "tier": 20,
     "slot": "helm",
     "equip_skill": "combat",
-    "equip_level": 95,
+    "equip_level": 99,
     "primary_stat": "defence",
     "initial_min": 151,
     "initial_max": 201,
@@ -7297,7 +7569,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_helm_20"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_chest_20",
@@ -7306,7 +7579,7 @@
     "tier": 20,
     "slot": "chest",
     "equip_skill": "combat",
-    "equip_level": 95,
+    "equip_level": 99,
     "primary_stat": "defence",
     "initial_min": 338,
     "initial_max": 451,
@@ -7322,7 +7595,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_chest_20"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_legs_20",
@@ -7331,7 +7605,7 @@
     "tier": 20,
     "slot": "legs",
     "equip_skill": "combat",
-    "equip_level": 95,
+    "equip_level": 99,
     "primary_stat": "defence",
     "initial_min": 226,
     "initial_max": 301,
@@ -7347,7 +7621,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_legs_20"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_gloves_20",
@@ -7356,7 +7631,7 @@
     "tier": 20,
     "slot": "gloves",
     "equip_skill": "combat",
-    "equip_level": 95,
+    "equip_level": 99,
     "primary_stat": "defence",
     "initial_min": 112,
     "initial_max": 150,
@@ -7372,7 +7647,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_gloves_20"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_boots_20",
@@ -7381,7 +7657,7 @@
     "tier": 20,
     "slot": "boots",
     "equip_skill": "combat",
-    "equip_level": 95,
+    "equip_level": 99,
     "primary_stat": "defence",
     "initial_min": 151,
     "initial_max": 201,
@@ -7397,7 +7673,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_boots_20"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_amulet_20",
@@ -7406,7 +7683,7 @@
     "tier": 20,
     "slot": "amulet",
     "equip_skill": "combat",
-    "equip_level": 95,
+    "equip_level": 99,
     "primary_stat": "max_hp",
     "initial_min": 450,
     "initial_max": 600,
@@ -7422,7 +7699,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_amulet_20"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_ring_20",
@@ -7431,7 +7709,7 @@
     "tier": 20,
     "slot": "ring",
     "equip_skill": "combat",
-    "equip_level": 95,
+    "equip_level": 99,
     "primary_stat": "max_hp",
     "initial_min": 180,
     "initial_max": 240,
@@ -7447,7 +7725,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_ring_20"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "gear_earring_20",
@@ -7456,7 +7735,7 @@
     "tier": 20,
     "slot": "earring",
     "equip_skill": "combat",
-    "equip_level": 95,
+    "equip_level": 99,
     "primary_stat": "max_hp",
     "initial_min": 225,
     "initial_max": 300,
@@ -7472,7 +7751,8 @@
       "type": "recipe",
       "recipe_id": "recipe_gear_earring_20"
     },
-    "status": "proposed"
+    "status": "proposed",
+    "craft_profile": "masterwork"
   },
   {
     "id": "hidden_20",

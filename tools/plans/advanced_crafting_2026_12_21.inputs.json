@@ -1,0 +1,33 @@
+{
+  "content_sha256": {
+    "armour_stats.json": "26c8f2d8665ec68aa5237b265b28827b41c0fd11cf836ef36d4b33ba52fa5abf",
+    "boss_challenges.json": "75ddf328ca457cd944cac7c51c9afe9c8bb719fea37a3edee40d0ae0ec70b4b9",
+    "boss_schedule.json": "3b9ebe67eb836b96de2eecff564c986fa6a445f8881ed1424427b383e70597d4",
+    "bosses.json": "b0e26e466a8d73bf9b1a8709bd9725ff6b8c76160042dbe244575815e5001ae0",
+    "combat_balance.json": "45fb91a3f3b396cc3c46c7a7af01249136f2e63aec7f87ea972b652d21f6b61c",
+    "combat_xp_curve.json": "b4894b13eb10c3dcc8fff34d973899f472e3eb4a8f73909a4454e7140ff3326b",
+    "constellations.json": "8cb79cbce8defdd6e3a9169d8840c8c506c5b09830acaa1614b9302720b338b9",
+    "equipment.json": "ac05311c65a0f63e0e06bdd212721bff74755515b56c5e7965217cc8064858e4",
+    "loot_tables.json": "be6b138910443ea6abe10396da0511b99c9fcfe19e6b27c043dd3fa0d5c76aae",
+    "mock_monsters.json": "80f79bdb2a90e9a76555a67d0090b69f3bd3bbb6d9de156ea22c00e1d94fc854",
+    "monsters.json": "6bdb07525446c016dea5456991dffdde5a4c7f0b832a2a86ec0bd6a075e3ab54",
+    "monsters.validation.json": "15c156cabb2ddc3280d0f3403dbe16562d4cb643fd7d4d27020b1fcc943aa66c",
+    "recipes.json": "db16f855caf23880ae56936b7e97ccd8f5dd5343a1f0aae5aaead893dce6916a",
+    "resources.json": "ac8bf0387d36670a706edd7af4602a32a6becb912e7e4943c6be50012a06be6b",
+    "skills.json": "8001b092a4d025c3a3a8f1af827da108117611baa8120503e01b0a0de376cd88",
+    "starweaving_trees.json": "61e7aec2bccff147175a0785c5824fc0c24f9618217481ddc4c2e15bce52637a",
+    "tiers.json": "59151a7097ea833a3452ac8577f20e18ec591d70bdb0be299292b0a348be9dad",
+    "trade_items.json": "162be8e4a8c9e2c4e179f37723f5ae1ffc3e3329ab548a6a6def231ee5d09213",
+    "training.json": "c1e3e86f50cd3198898a7d8b6d9d17a6efee154b31dc942b80b1bfbff816e970",
+    "weapon_stats.json": "075aabe751fb38a35c65189584f77e5df57afa831d3e94e389d3d3353f86b6a7",
+    "world_bosses.json": "eafed39b30dabf6dc8624fab21a8febe3ec2bbaa5ebbadd689782a1ccd5c8444",
+    "world_bosses.source_v1.json": "03091c546b1135da46a86f8092fe7c9bcf36f8b6f339168be7727c2f67d2157b",
+    "xp_curve.json": "b37893c36656e2708571868a59d3c794860a29a50fab0d75740fe81d4e3c01e0"
+  },
+  "ordinary_gain_budget_pp": 10,
+  "cap_stress_gain_budget_pp": 20,
+  "new_crossings_above_85_allowed": 0,
+  "heldout_fights_per_case": 1000,
+  "rows": 130,
+  "cases_per_row": 5
+}

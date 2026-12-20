@@ -94,215 +94,215 @@ Proposed templates. Every template has a stable equipment code and disclosed bas
 | EQ-T06-RING-BASE | gear_ring_06 | Garnet Ring | 37 | 6 | max_hp | 42–56 | 75% | 56 | 3 | free | recipe_gear_ring_06 |
 | EQ-T06-EARRING-BASE | gear_earring_06 | Garnet Earring | 37 | 6 | max_hp | 52–70 | 75% | 70 | 3 | free | recipe_gear_earring_06 |
 | EQ-T06-HIDDEN-SWORD | hidden_06 | Miremother’s Mercy | 16 | 6 | attack | 34–45 | 75% | 45 | 4 | seal_eligible_bound | boss_06 |
-| EQ-T07-SWORD-BASE | gear_sword_07 | Cobalt Sword | 20 | 7 | attack | 40–53 | 75% | 53 | 4 | free | recipe_gear_sword_07 |
-| EQ-T07-AXE-BASE | gear_axe_07 | Cobalt Axe | 20 | 7 | attack | 46–61 | 75% | 61 | 4 | free | recipe_gear_axe_07 |
-| EQ-T07-DAGGER-BASE | gear_dagger_07 | Cobalt Dagger | 20 | 7 | attack | 36–48 | 75% | 48 | 4 | free | recipe_gear_dagger_07 |
-| EQ-T07-BOW-BASE | gear_bow_07 | Cedar Bow | 20 | 7 | attack | 40–53 | 75% | 53 | 4 | free | recipe_gear_bow_07 |
-| EQ-T07-STAFF-BASE | gear_staff_07 | Cedar Staff | 20 | 7 | magic | 40–53 | 75% | 53 | 4 | free | recipe_gear_staff_07 |
-| EQ-T07-SHIELD-BASE | gear_shield_07 | Cobalt Shield | 20 | 7 | defence | 28–38 | 75% | 38 | 4 | free | recipe_gear_shield_07 |
-| EQ-T07-HELM-BASE | gear_helm_07 | Cobalt Helm | 20 | 7 | defence | 14–19 | 75% | 19 | 4 | free | recipe_gear_helm_07 |
-| EQ-T07-CHEST-BASE | gear_chest_07 | Cobalt Chest | 20 | 7 | defence | 32–42 | 75% | 42 | 4 | free | recipe_gear_chest_07 |
-| EQ-T07-LEGS-BASE | gear_legs_07 | Cobalt Legs | 20 | 7 | defence | 21–28 | 75% | 28 | 4 | free | recipe_gear_legs_07 |
-| EQ-T07-GLOVES-BASE | gear_gloves_07 | Cobalt Gloves | 20 | 7 | defence | 10–14 | 75% | 14 | 4 | free | recipe_gear_gloves_07 |
-| EQ-T07-BOOTS-BASE | gear_boots_07 | Cobalt Boots | 20 | 7 | defence | 14–19 | 75% | 19 | 4 | free | recipe_gear_boots_07 |
-| EQ-T07-AMULET-BASE | gear_amulet_07 | Amethyst Amulet | 20 | 7 | max_hp | 122–162 | 75% | 162 | 4 | free | recipe_gear_amulet_07 |
-| EQ-T07-RING-BASE | gear_ring_07 | Amethyst Ring | 20 | 7 | max_hp | 49–65 | 75% | 65 | 4 | free | recipe_gear_ring_07 |
-| EQ-T07-EARRING-BASE | gear_earring_07 | Amethyst Earring | 20 | 7 | max_hp | 61–81 | 75% | 81 | 4 | free | recipe_gear_earring_07 |
+| EQ-T07-SWORD-BASE | gear_sword_07 | Cobalt Sword | 38 | 7 | attack | 40–53 | 75% | 53 | 4 | free | recipe_gear_sword_07 |
+| EQ-T07-AXE-BASE | gear_axe_07 | Cobalt Axe | 38 | 7 | attack | 46–61 | 75% | 61 | 4 | free | recipe_gear_axe_07 |
+| EQ-T07-DAGGER-BASE | gear_dagger_07 | Cobalt Dagger | 38 | 7 | attack | 36–48 | 75% | 48 | 4 | free | recipe_gear_dagger_07 |
+| EQ-T07-BOW-BASE | gear_bow_07 | Cedar Bow | 38 | 7 | attack | 40–53 | 75% | 53 | 4 | free | recipe_gear_bow_07 |
+| EQ-T07-STAFF-BASE | gear_staff_07 | Cedar Staff | 38 | 7 | magic | 40–53 | 75% | 53 | 4 | free | recipe_gear_staff_07 |
+| EQ-T07-SHIELD-BASE | gear_shield_07 | Cobalt Shield | 38 | 7 | defence | 28–38 | 75% | 38 | 4 | free | recipe_gear_shield_07 |
+| EQ-T07-HELM-BASE | gear_helm_07 | Cobalt Helm | 38 | 7 | defence | 14–19 | 75% | 19 | 4 | free | recipe_gear_helm_07 |
+| EQ-T07-CHEST-BASE | gear_chest_07 | Cobalt Chest | 38 | 7 | defence | 32–42 | 75% | 42 | 4 | free | recipe_gear_chest_07 |
+| EQ-T07-LEGS-BASE | gear_legs_07 | Cobalt Legs | 38 | 7 | defence | 21–28 | 75% | 28 | 4 | free | recipe_gear_legs_07 |
+| EQ-T07-GLOVES-BASE | gear_gloves_07 | Cobalt Gloves | 38 | 7 | defence | 10–14 | 75% | 14 | 4 | free | recipe_gear_gloves_07 |
+| EQ-T07-BOOTS-BASE | gear_boots_07 | Cobalt Boots | 38 | 7 | defence | 14–19 | 75% | 19 | 4 | free | recipe_gear_boots_07 |
+| EQ-T07-AMULET-BASE | gear_amulet_07 | Amethyst Amulet | 38 | 7 | max_hp | 122–162 | 75% | 162 | 4 | free | recipe_gear_amulet_07 |
+| EQ-T07-RING-BASE | gear_ring_07 | Amethyst Ring | 38 | 7 | max_hp | 49–65 | 75% | 65 | 4 | free | recipe_gear_ring_07 |
+| EQ-T07-EARRING-BASE | gear_earring_07 | Amethyst Earring | 38 | 7 | max_hp | 61–81 | 75% | 81 | 4 | free | recipe_gear_earring_07 |
 | EQ-T07-HIDDEN-AXE | hidden_07 | Silent Bell | 20 | 7 | attack | 46–61 | 75% | 61 | 5 | seal_eligible_bound | boss_07 |
-| EQ-T08-SWORD-BASE | gear_sword_08 | Nickel Sword | 24 | 8 | attack | 46–61 | 75% | 61 | 4 | free | recipe_gear_sword_08 |
-| EQ-T08-AXE-BASE | gear_axe_08 | Nickel Axe | 24 | 8 | attack | 53–71 | 75% | 71 | 4 | free | recipe_gear_axe_08 |
-| EQ-T08-DAGGER-BASE | gear_dagger_08 | Nickel Dagger | 24 | 8 | attack | 41–55 | 75% | 55 | 4 | free | recipe_gear_dagger_08 |
-| EQ-T08-BOW-BASE | gear_bow_08 | Walnut Bow | 24 | 8 | attack | 46–61 | 75% | 61 | 4 | free | recipe_gear_bow_08 |
-| EQ-T08-STAFF-BASE | gear_staff_08 | Walnut Staff | 24 | 8 | magic | 46–61 | 75% | 61 | 4 | free | recipe_gear_staff_08 |
-| EQ-T08-SHIELD-BASE | gear_shield_08 | Nickel Shield | 24 | 8 | defence | 35–47 | 75% | 47 | 4 | free | recipe_gear_shield_08 |
-| EQ-T08-HELM-BASE | gear_helm_08 | Nickel Helm | 24 | 8 | defence | 17–23 | 75% | 23 | 4 | free | recipe_gear_helm_08 |
-| EQ-T08-CHEST-BASE | gear_chest_08 | Nickel Chest | 24 | 8 | defence | 40–53 | 75% | 53 | 4 | free | recipe_gear_chest_08 |
-| EQ-T08-LEGS-BASE | gear_legs_08 | Nickel Legs | 24 | 8 | defence | 26–35 | 75% | 35 | 4 | free | recipe_gear_legs_08 |
-| EQ-T08-GLOVES-BASE | gear_gloves_08 | Nickel Gloves | 24 | 8 | defence | 14–18 | 75% | 18 | 4 | free | recipe_gear_gloves_08 |
-| EQ-T08-BOOTS-BASE | gear_boots_08 | Nickel Boots | 24 | 8 | defence | 17–23 | 75% | 23 | 4 | free | recipe_gear_boots_08 |
-| EQ-T08-AMULET-BASE | gear_amulet_08 | Aquamarine Amulet | 24 | 8 | max_hp | 139–185 | 75% | 185 | 4 | free | recipe_gear_amulet_08 |
-| EQ-T08-RING-BASE | gear_ring_08 | Aquamarine Ring | 24 | 8 | max_hp | 56–74 | 75% | 74 | 4 | free | recipe_gear_ring_08 |
-| EQ-T08-EARRING-BASE | gear_earring_08 | Aquamarine Earring | 24 | 8 | max_hp | 69–92 | 75% | 92 | 4 | free | recipe_gear_earring_08 |
+| EQ-T08-SWORD-BASE | gear_sword_08 | Nickel Sword | 42 | 8 | attack | 46–61 | 75% | 61 | 4 | free | recipe_gear_sword_08 |
+| EQ-T08-AXE-BASE | gear_axe_08 | Nickel Axe | 42 | 8 | attack | 53–71 | 75% | 71 | 4 | free | recipe_gear_axe_08 |
+| EQ-T08-DAGGER-BASE | gear_dagger_08 | Nickel Dagger | 42 | 8 | attack | 41–55 | 75% | 55 | 4 | free | recipe_gear_dagger_08 |
+| EQ-T08-BOW-BASE | gear_bow_08 | Walnut Bow | 42 | 8 | attack | 46–61 | 75% | 61 | 4 | free | recipe_gear_bow_08 |
+| EQ-T08-STAFF-BASE | gear_staff_08 | Walnut Staff | 42 | 8 | magic | 46–61 | 75% | 61 | 4 | free | recipe_gear_staff_08 |
+| EQ-T08-SHIELD-BASE | gear_shield_08 | Nickel Shield | 42 | 8 | defence | 35–47 | 75% | 47 | 4 | free | recipe_gear_shield_08 |
+| EQ-T08-HELM-BASE | gear_helm_08 | Nickel Helm | 42 | 8 | defence | 17–23 | 75% | 23 | 4 | free | recipe_gear_helm_08 |
+| EQ-T08-CHEST-BASE | gear_chest_08 | Nickel Chest | 42 | 8 | defence | 40–53 | 75% | 53 | 4 | free | recipe_gear_chest_08 |
+| EQ-T08-LEGS-BASE | gear_legs_08 | Nickel Legs | 42 | 8 | defence | 26–35 | 75% | 35 | 4 | free | recipe_gear_legs_08 |
+| EQ-T08-GLOVES-BASE | gear_gloves_08 | Nickel Gloves | 42 | 8 | defence | 14–18 | 75% | 18 | 4 | free | recipe_gear_gloves_08 |
+| EQ-T08-BOOTS-BASE | gear_boots_08 | Nickel Boots | 42 | 8 | defence | 17–23 | 75% | 23 | 4 | free | recipe_gear_boots_08 |
+| EQ-T08-AMULET-BASE | gear_amulet_08 | Aquamarine Amulet | 42 | 8 | max_hp | 139–185 | 75% | 185 | 4 | free | recipe_gear_amulet_08 |
+| EQ-T08-RING-BASE | gear_ring_08 | Aquamarine Ring | 42 | 8 | max_hp | 56–74 | 75% | 74 | 4 | free | recipe_gear_ring_08 |
+| EQ-T08-EARRING-BASE | gear_earring_08 | Aquamarine Earring | 42 | 8 | max_hp | 69–92 | 75% | 92 | 4 | free | recipe_gear_earring_08 |
 | EQ-T08-HIDDEN-DAGGER | hidden_08 | Ashen Testament | 24 | 8 | attack | 41–55 | 75% | 55 | 5 | seal_eligible_bound | boss_08 |
-| EQ-T09-SWORD-BASE | gear_sword_09 | Chromite Sword | 28 | 9 | attack | 53–71 | 75% | 71 | 4 | free | recipe_gear_sword_09 |
-| EQ-T09-AXE-BASE | gear_axe_09 | Chromite Axe | 28 | 9 | attack | 61–81 | 75% | 81 | 4 | free | recipe_gear_axe_09 |
-| EQ-T09-DAGGER-BASE | gear_dagger_09 | Chromite Dagger | 28 | 9 | attack | 48–64 | 75% | 64 | 4 | free | recipe_gear_dagger_09 |
-| EQ-T09-BOW-BASE | gear_bow_09 | Yew Bow | 28 | 9 | attack | 53–71 | 75% | 71 | 4 | free | recipe_gear_bow_09 |
-| EQ-T09-STAFF-BASE | gear_staff_09 | Yew Staff | 28 | 9 | magic | 53–71 | 75% | 71 | 4 | free | recipe_gear_staff_09 |
-| EQ-T09-SHIELD-BASE | gear_shield_09 | Chromite Shield | 28 | 9 | defence | 42–56 | 75% | 56 | 4 | free | recipe_gear_shield_09 |
-| EQ-T09-HELM-BASE | gear_helm_09 | Chromite Helm | 28 | 9 | defence | 21–28 | 75% | 28 | 4 | free | recipe_gear_helm_09 |
-| EQ-T09-CHEST-BASE | gear_chest_09 | Chromite Chest | 28 | 9 | defence | 47–63 | 75% | 63 | 4 | free | recipe_gear_chest_09 |
-| EQ-T09-LEGS-BASE | gear_legs_09 | Chromite Legs | 28 | 9 | defence | 32–42 | 75% | 42 | 4 | free | recipe_gear_legs_09 |
-| EQ-T09-GLOVES-BASE | gear_gloves_09 | Chromite Gloves | 28 | 9 | defence | 16–21 | 75% | 21 | 4 | free | recipe_gear_gloves_09 |
-| EQ-T09-BOOTS-BASE | gear_boots_09 | Chromite Boots | 28 | 9 | defence | 21–28 | 75% | 28 | 4 | free | recipe_gear_boots_09 |
-| EQ-T09-AMULET-BASE | gear_amulet_09 | Sapphire Amulet | 28 | 9 | max_hp | 158–210 | 75% | 210 | 4 | free | recipe_gear_amulet_09 |
-| EQ-T09-RING-BASE | gear_ring_09 | Sapphire Ring | 28 | 9 | max_hp | 63–84 | 75% | 84 | 4 | free | recipe_gear_ring_09 |
-| EQ-T09-EARRING-BASE | gear_earring_09 | Sapphire Earring | 28 | 9 | max_hp | 79–105 | 75% | 105 | 4 | free | recipe_gear_earring_09 |
+| EQ-T09-SWORD-BASE | gear_sword_09 | Chromite Sword | 46 | 9 | attack | 53–71 | 75% | 71 | 4 | free | recipe_gear_sword_09 |
+| EQ-T09-AXE-BASE | gear_axe_09 | Chromite Axe | 46 | 9 | attack | 61–81 | 75% | 81 | 4 | free | recipe_gear_axe_09 |
+| EQ-T09-DAGGER-BASE | gear_dagger_09 | Chromite Dagger | 46 | 9 | attack | 48–64 | 75% | 64 | 4 | free | recipe_gear_dagger_09 |
+| EQ-T09-BOW-BASE | gear_bow_09 | Yew Bow | 46 | 9 | attack | 53–71 | 75% | 71 | 4 | free | recipe_gear_bow_09 |
+| EQ-T09-STAFF-BASE | gear_staff_09 | Yew Staff | 46 | 9 | magic | 53–71 | 75% | 71 | 4 | free | recipe_gear_staff_09 |
+| EQ-T09-SHIELD-BASE | gear_shield_09 | Chromite Shield | 46 | 9 | defence | 42–56 | 75% | 56 | 4 | free | recipe_gear_shield_09 |
+| EQ-T09-HELM-BASE | gear_helm_09 | Chromite Helm | 46 | 9 | defence | 21–28 | 75% | 28 | 4 | free | recipe_gear_helm_09 |
+| EQ-T09-CHEST-BASE | gear_chest_09 | Chromite Chest | 46 | 9 | defence | 47–63 | 75% | 63 | 4 | free | recipe_gear_chest_09 |
+| EQ-T09-LEGS-BASE | gear_legs_09 | Chromite Legs | 46 | 9 | defence | 32–42 | 75% | 42 | 4 | free | recipe_gear_legs_09 |
+| EQ-T09-GLOVES-BASE | gear_gloves_09 | Chromite Gloves | 46 | 9 | defence | 16–21 | 75% | 21 | 4 | free | recipe_gear_gloves_09 |
+| EQ-T09-BOOTS-BASE | gear_boots_09 | Chromite Boots | 46 | 9 | defence | 21–28 | 75% | 28 | 4 | free | recipe_gear_boots_09 |
+| EQ-T09-AMULET-BASE | gear_amulet_09 | Sapphire Amulet | 46 | 9 | max_hp | 158–210 | 75% | 210 | 4 | free | recipe_gear_amulet_09 |
+| EQ-T09-RING-BASE | gear_ring_09 | Sapphire Ring | 46 | 9 | max_hp | 63–84 | 75% | 84 | 4 | free | recipe_gear_ring_09 |
+| EQ-T09-EARRING-BASE | gear_earring_09 | Sapphire Earring | 46 | 9 | max_hp | 79–105 | 75% | 105 | 4 | free | recipe_gear_earring_09 |
 | EQ-T09-HIDDEN-BOW | hidden_09 | Drowned Horizon | 28 | 9 | attack | 53–71 | 75% | 71 | 5 | seal_eligible_bound | boss_09 |
-| EQ-T10-SWORD-BASE | gear_sword_10 | Titanium Sword | 32 | 10 | attack | 61–81 | 75% | 81 | 4 | free | recipe_gear_sword_10 |
-| EQ-T10-AXE-BASE | gear_axe_10 | Titanium Axe | 32 | 10 | attack | 70–93 | 75% | 93 | 4 | free | recipe_gear_axe_10 |
-| EQ-T10-DAGGER-BASE | gear_dagger_10 | Titanium Dagger | 32 | 10 | attack | 55–73 | 75% | 73 | 4 | free | recipe_gear_dagger_10 |
-| EQ-T10-BOW-BASE | gear_bow_10 | Ironwood Bow | 32 | 10 | attack | 61–81 | 75% | 81 | 4 | free | recipe_gear_bow_10 |
-| EQ-T10-STAFF-BASE | gear_staff_10 | Ironwood Staff | 32 | 10 | magic | 61–81 | 75% | 81 | 4 | free | recipe_gear_staff_10 |
-| EQ-T10-SHIELD-BASE | gear_shield_10 | Titanium Shield | 32 | 10 | defence | 50–67 | 75% | 67 | 4 | free | recipe_gear_shield_10 |
-| EQ-T10-HELM-BASE | gear_helm_10 | Titanium Helm | 32 | 10 | defence | 25–33 | 75% | 33 | 4 | free | recipe_gear_helm_10 |
-| EQ-T10-CHEST-BASE | gear_chest_10 | Titanium Chest | 32 | 10 | defence | 56–75 | 75% | 75 | 4 | free | recipe_gear_chest_10 |
-| EQ-T10-LEGS-BASE | gear_legs_10 | Titanium Legs | 32 | 10 | defence | 38–50 | 75% | 50 | 4 | free | recipe_gear_legs_10 |
-| EQ-T10-GLOVES-BASE | gear_gloves_10 | Titanium Gloves | 32 | 10 | defence | 19–25 | 75% | 25 | 4 | free | recipe_gear_gloves_10 |
-| EQ-T10-BOOTS-BASE | gear_boots_10 | Titanium Boots | 32 | 10 | defence | 25–33 | 75% | 33 | 4 | free | recipe_gear_boots_10 |
-| EQ-T10-AMULET-BASE | gear_amulet_10 | Ruby Amulet | 32 | 10 | max_hp | 177–236 | 75% | 236 | 4 | free | recipe_gear_amulet_10 |
-| EQ-T10-RING-BASE | gear_ring_10 | Ruby Ring | 32 | 10 | max_hp | 70–94 | 75% | 94 | 4 | free | recipe_gear_ring_10 |
-| EQ-T10-EARRING-BASE | gear_earring_10 | Ruby Earring | 32 | 10 | max_hp | 88–118 | 75% | 118 | 4 | free | recipe_gear_earring_10 |
+| EQ-T10-SWORD-BASE | gear_sword_10 | Titanium Sword | 50 | 10 | attack | 61–81 | 75% | 81 | 4 | free | recipe_gear_sword_10 |
+| EQ-T10-AXE-BASE | gear_axe_10 | Titanium Axe | 50 | 10 | attack | 70–93 | 75% | 93 | 4 | free | recipe_gear_axe_10 |
+| EQ-T10-DAGGER-BASE | gear_dagger_10 | Titanium Dagger | 50 | 10 | attack | 55–73 | 75% | 73 | 4 | free | recipe_gear_dagger_10 |
+| EQ-T10-BOW-BASE | gear_bow_10 | Ironwood Bow | 50 | 10 | attack | 61–81 | 75% | 81 | 4 | free | recipe_gear_bow_10 |
+| EQ-T10-STAFF-BASE | gear_staff_10 | Ironwood Staff | 50 | 10 | magic | 61–81 | 75% | 81 | 4 | free | recipe_gear_staff_10 |
+| EQ-T10-SHIELD-BASE | gear_shield_10 | Titanium Shield | 50 | 10 | defence | 50–67 | 75% | 67 | 4 | free | recipe_gear_shield_10 |
+| EQ-T10-HELM-BASE | gear_helm_10 | Titanium Helm | 50 | 10 | defence | 25–33 | 75% | 33 | 4 | free | recipe_gear_helm_10 |
+| EQ-T10-CHEST-BASE | gear_chest_10 | Titanium Chest | 50 | 10 | defence | 56–75 | 75% | 75 | 4 | free | recipe_gear_chest_10 |
+| EQ-T10-LEGS-BASE | gear_legs_10 | Titanium Legs | 50 | 10 | defence | 38–50 | 75% | 50 | 4 | free | recipe_gear_legs_10 |
+| EQ-T10-GLOVES-BASE | gear_gloves_10 | Titanium Gloves | 50 | 10 | defence | 19–25 | 75% | 25 | 4 | free | recipe_gear_gloves_10 |
+| EQ-T10-BOOTS-BASE | gear_boots_10 | Titanium Boots | 50 | 10 | defence | 25–33 | 75% | 33 | 4 | free | recipe_gear_boots_10 |
+| EQ-T10-AMULET-BASE | gear_amulet_10 | Ruby Amulet | 50 | 10 | max_hp | 177–236 | 75% | 236 | 4 | free | recipe_gear_amulet_10 |
+| EQ-T10-RING-BASE | gear_ring_10 | Ruby Ring | 50 | 10 | max_hp | 70–94 | 75% | 94 | 4 | free | recipe_gear_ring_10 |
+| EQ-T10-EARRING-BASE | gear_earring_10 | Ruby Earring | 50 | 10 | max_hp | 88–118 | 75% | 118 | 4 | free | recipe_gear_earring_10 |
 | EQ-T10-HIDDEN-STAFF | hidden_10 | Regent’s Last Word | 32 | 10 | magic | 61–81 | 75% | 81 | 5 | seal_eligible_bound | boss_10 |
-| EQ-T11-SWORD-BASE | gear_sword_11 | Mithril Sword | 37 | 11 | attack | 68–91 | 75% | 91 | 4 | free | recipe_gear_sword_11 |
-| EQ-T11-AXE-BASE | gear_axe_11 | Mithril Axe | 37 | 11 | attack | 79–105 | 75% | 105 | 4 | free | recipe_gear_axe_11 |
-| EQ-T11-DAGGER-BASE | gear_dagger_11 | Mithril Dagger | 37 | 11 | attack | 62–82 | 75% | 82 | 4 | free | recipe_gear_dagger_11 |
-| EQ-T11-BOW-BASE | gear_bow_11 | Amberwood Bow | 37 | 11 | attack | 68–91 | 75% | 91 | 4 | free | recipe_gear_bow_11 |
-| EQ-T11-STAFF-BASE | gear_staff_11 | Amberwood Staff | 37 | 11 | magic | 68–91 | 75% | 91 | 4 | free | recipe_gear_staff_11 |
-| EQ-T11-SHIELD-BASE | gear_shield_11 | Mithril Shield | 37 | 11 | defence | 61–81 | 75% | 81 | 4 | free | recipe_gear_shield_11 |
-| EQ-T11-HELM-BASE | gear_helm_11 | Mithril Helm | 37 | 11 | defence | 30–40 | 75% | 40 | 4 | free | recipe_gear_helm_11 |
-| EQ-T11-CHEST-BASE | gear_chest_11 | Mithril Chest | 37 | 11 | defence | 68–91 | 75% | 91 | 4 | free | recipe_gear_chest_11 |
-| EQ-T11-LEGS-BASE | gear_legs_11 | Mithril Legs | 37 | 11 | defence | 46–61 | 75% | 61 | 4 | free | recipe_gear_legs_11 |
-| EQ-T11-GLOVES-BASE | gear_gloves_11 | Mithril Gloves | 37 | 11 | defence | 22–30 | 75% | 30 | 4 | free | recipe_gear_gloves_11 |
-| EQ-T11-BOOTS-BASE | gear_boots_11 | Mithril Boots | 37 | 11 | defence | 30–40 | 75% | 40 | 4 | free | recipe_gear_boots_11 |
-| EQ-T11-AMULET-BASE | gear_amulet_11 | Amber Amulet | 37 | 11 | max_hp | 198–264 | 75% | 264 | 4 | free | recipe_gear_amulet_11 |
-| EQ-T11-RING-BASE | gear_ring_11 | Amber Ring | 37 | 11 | max_hp | 79–105 | 75% | 105 | 4 | free | recipe_gear_ring_11 |
-| EQ-T11-EARRING-BASE | gear_earring_11 | Amber Earring | 37 | 11 | max_hp | 99–132 | 75% | 132 | 4 | free | recipe_gear_earring_11 |
+| EQ-T11-SWORD-BASE | gear_sword_11 | Mithril Sword | 54 | 11 | attack | 68–91 | 75% | 91 | 4 | free | recipe_gear_sword_11 |
+| EQ-T11-AXE-BASE | gear_axe_11 | Mithril Axe | 54 | 11 | attack | 79–105 | 75% | 105 | 4 | free | recipe_gear_axe_11 |
+| EQ-T11-DAGGER-BASE | gear_dagger_11 | Mithril Dagger | 54 | 11 | attack | 62–82 | 75% | 82 | 4 | free | recipe_gear_dagger_11 |
+| EQ-T11-BOW-BASE | gear_bow_11 | Amberwood Bow | 54 | 11 | attack | 68–91 | 75% | 91 | 4 | free | recipe_gear_bow_11 |
+| EQ-T11-STAFF-BASE | gear_staff_11 | Amberwood Staff | 54 | 11 | magic | 68–91 | 75% | 91 | 4 | free | recipe_gear_staff_11 |
+| EQ-T11-SHIELD-BASE | gear_shield_11 | Mithril Shield | 54 | 11 | defence | 61–81 | 75% | 81 | 4 | free | recipe_gear_shield_11 |
+| EQ-T11-HELM-BASE | gear_helm_11 | Mithril Helm | 54 | 11 | defence | 30–40 | 75% | 40 | 4 | free | recipe_gear_helm_11 |
+| EQ-T11-CHEST-BASE | gear_chest_11 | Mithril Chest | 54 | 11 | defence | 68–91 | 75% | 91 | 4 | free | recipe_gear_chest_11 |
+| EQ-T11-LEGS-BASE | gear_legs_11 | Mithril Legs | 54 | 11 | defence | 46–61 | 75% | 61 | 4 | free | recipe_gear_legs_11 |
+| EQ-T11-GLOVES-BASE | gear_gloves_11 | Mithril Gloves | 54 | 11 | defence | 22–30 | 75% | 30 | 4 | free | recipe_gear_gloves_11 |
+| EQ-T11-BOOTS-BASE | gear_boots_11 | Mithril Boots | 54 | 11 | defence | 30–40 | 75% | 40 | 4 | free | recipe_gear_boots_11 |
+| EQ-T11-AMULET-BASE | gear_amulet_11 | Amber Amulet | 54 | 11 | max_hp | 198–264 | 75% | 264 | 4 | free | recipe_gear_amulet_11 |
+| EQ-T11-RING-BASE | gear_ring_11 | Amber Ring | 54 | 11 | max_hp | 79–105 | 75% | 105 | 4 | free | recipe_gear_ring_11 |
+| EQ-T11-EARRING-BASE | gear_earring_11 | Amber Earring | 54 | 11 | max_hp | 99–132 | 75% | 132 | 4 | free | recipe_gear_earring_11 |
 | EQ-T11-HIDDEN-SWORD | hidden_11 | Amber Farewell | 37 | 11 | attack | 68–91 | 75% | 91 | 5 | seal_eligible_bound | boss_11 |
-| EQ-T12-SWORD-BASE | gear_sword_12 | Adamant Sword | 42 | 12 | attack | 77–103 | 75% | 103 | 4 | free | recipe_gear_sword_12 |
-| EQ-T12-AXE-BASE | gear_axe_12 | Adamant Axe | 42 | 12 | attack | 88–118 | 75% | 118 | 4 | free | recipe_gear_axe_12 |
-| EQ-T12-DAGGER-BASE | gear_dagger_12 | Adamant Dagger | 42 | 12 | attack | 70–93 | 75% | 93 | 4 | free | recipe_gear_dagger_12 |
-| EQ-T12-BOW-BASE | gear_bow_12 | Witchhazel Bow | 42 | 12 | attack | 77–103 | 75% | 103 | 4 | free | recipe_gear_bow_12 |
-| EQ-T12-STAFF-BASE | gear_staff_12 | Witchhazel Staff | 42 | 12 | magic | 77–103 | 75% | 103 | 4 | free | recipe_gear_staff_12 |
-| EQ-T12-SHIELD-BASE | gear_shield_12 | Adamant Shield | 42 | 12 | defence | 73–97 | 75% | 97 | 4 | free | recipe_gear_shield_12 |
-| EQ-T12-HELM-BASE | gear_helm_12 | Adamant Helm | 42 | 12 | defence | 36–48 | 75% | 48 | 4 | free | recipe_gear_helm_12 |
-| EQ-T12-CHEST-BASE | gear_chest_12 | Adamant Chest | 42 | 12 | defence | 82–109 | 75% | 109 | 4 | free | recipe_gear_chest_12 |
-| EQ-T12-LEGS-BASE | gear_legs_12 | Adamant Legs | 42 | 12 | defence | 55–73 | 75% | 73 | 4 | free | recipe_gear_legs_12 |
-| EQ-T12-GLOVES-BASE | gear_gloves_12 | Adamant Gloves | 42 | 12 | defence | 27–36 | 75% | 36 | 4 | free | recipe_gear_gloves_12 |
-| EQ-T12-BOOTS-BASE | gear_boots_12 | Adamant Boots | 42 | 12 | defence | 36–48 | 75% | 48 | 4 | free | recipe_gear_boots_12 |
-| EQ-T12-AMULET-BASE | gear_amulet_12 | Opal Amulet | 42 | 12 | max_hp | 220–293 | 75% | 293 | 4 | free | recipe_gear_amulet_12 |
-| EQ-T12-RING-BASE | gear_ring_12 | Opal Ring | 42 | 12 | max_hp | 88–117 | 75% | 117 | 4 | free | recipe_gear_ring_12 |
-| EQ-T12-EARRING-BASE | gear_earring_12 | Opal Earring | 42 | 12 | max_hp | 110–147 | 75% | 147 | 4 | free | recipe_gear_earring_12 |
+| EQ-T12-SWORD-BASE | gear_sword_12 | Adamant Sword | 58 | 12 | attack | 77–103 | 75% | 103 | 4 | free | recipe_gear_sword_12 |
+| EQ-T12-AXE-BASE | gear_axe_12 | Adamant Axe | 58 | 12 | attack | 88–118 | 75% | 118 | 4 | free | recipe_gear_axe_12 |
+| EQ-T12-DAGGER-BASE | gear_dagger_12 | Adamant Dagger | 58 | 12 | attack | 70–93 | 75% | 93 | 4 | free | recipe_gear_dagger_12 |
+| EQ-T12-BOW-BASE | gear_bow_12 | Witchhazel Bow | 58 | 12 | attack | 77–103 | 75% | 103 | 4 | free | recipe_gear_bow_12 |
+| EQ-T12-STAFF-BASE | gear_staff_12 | Witchhazel Staff | 58 | 12 | magic | 77–103 | 75% | 103 | 4 | free | recipe_gear_staff_12 |
+| EQ-T12-SHIELD-BASE | gear_shield_12 | Adamant Shield | 58 | 12 | defence | 73–97 | 75% | 97 | 4 | free | recipe_gear_shield_12 |
+| EQ-T12-HELM-BASE | gear_helm_12 | Adamant Helm | 58 | 12 | defence | 36–48 | 75% | 48 | 4 | free | recipe_gear_helm_12 |
+| EQ-T12-CHEST-BASE | gear_chest_12 | Adamant Chest | 58 | 12 | defence | 82–109 | 75% | 109 | 4 | free | recipe_gear_chest_12 |
+| EQ-T12-LEGS-BASE | gear_legs_12 | Adamant Legs | 58 | 12 | defence | 55–73 | 75% | 73 | 4 | free | recipe_gear_legs_12 |
+| EQ-T12-GLOVES-BASE | gear_gloves_12 | Adamant Gloves | 58 | 12 | defence | 27–36 | 75% | 36 | 4 | free | recipe_gear_gloves_12 |
+| EQ-T12-BOOTS-BASE | gear_boots_12 | Adamant Boots | 58 | 12 | defence | 36–48 | 75% | 48 | 4 | free | recipe_gear_boots_12 |
+| EQ-T12-AMULET-BASE | gear_amulet_12 | Opal Amulet | 58 | 12 | max_hp | 220–293 | 75% | 293 | 4 | free | recipe_gear_amulet_12 |
+| EQ-T12-RING-BASE | gear_ring_12 | Opal Ring | 58 | 12 | max_hp | 88–117 | 75% | 117 | 4 | free | recipe_gear_ring_12 |
+| EQ-T12-EARRING-BASE | gear_earring_12 | Opal Earring | 58 | 12 | max_hp | 110–147 | 75% | 147 | 4 | free | recipe_gear_earring_12 |
 | EQ-T12-HIDDEN-AXE | hidden_12 | The Unkind Joke | 42 | 12 | attack | 88–118 | 75% | 118 | 5 | seal_eligible_bound | boss_12 |
-| EQ-T13-SWORD-BASE | gear_sword_13 | Mooniron Sword | 47 | 13 | attack | 86–115 | 75% | 115 | 5 | free | recipe_gear_sword_13 |
-| EQ-T13-AXE-BASE | gear_axe_13 | Mooniron Axe | 47 | 13 | attack | 100–133 | 75% | 133 | 5 | free | recipe_gear_axe_13 |
-| EQ-T13-DAGGER-BASE | gear_dagger_13 | Mooniron Dagger | 47 | 13 | attack | 78–104 | 75% | 104 | 5 | free | recipe_gear_dagger_13 |
-| EQ-T13-BOW-BASE | gear_bow_13 | Moonwillow Bow | 47 | 13 | attack | 86–115 | 75% | 115 | 5 | free | recipe_gear_bow_13 |
-| EQ-T13-STAFF-BASE | gear_staff_13 | Moonwillow Staff | 47 | 13 | magic | 86–115 | 75% | 115 | 5 | free | recipe_gear_staff_13 |
-| EQ-T13-SHIELD-BASE | gear_shield_13 | Mooniron Shield | 47 | 13 | defence | 86–115 | 75% | 115 | 5 | free | recipe_gear_shield_13 |
-| EQ-T13-HELM-BASE | gear_helm_13 | Mooniron Helm | 47 | 13 | defence | 44–58 | 75% | 58 | 5 | free | recipe_gear_helm_13 |
-| EQ-T13-CHEST-BASE | gear_chest_13 | Mooniron Chest | 47 | 13 | defence | 98–130 | 75% | 130 | 5 | free | recipe_gear_chest_13 |
-| EQ-T13-LEGS-BASE | gear_legs_13 | Mooniron Legs | 47 | 13 | defence | 65–87 | 75% | 87 | 5 | free | recipe_gear_legs_13 |
-| EQ-T13-GLOVES-BASE | gear_gloves_13 | Mooniron Gloves | 47 | 13 | defence | 32–43 | 75% | 43 | 5 | free | recipe_gear_gloves_13 |
-| EQ-T13-BOOTS-BASE | gear_boots_13 | Mooniron Boots | 47 | 13 | defence | 44–58 | 75% | 58 | 5 | free | recipe_gear_boots_13 |
-| EQ-T13-AMULET-BASE | gear_amulet_13 | Moonstone Amulet | 47 | 13 | max_hp | 243–324 | 75% | 324 | 5 | free | recipe_gear_amulet_13 |
-| EQ-T13-RING-BASE | gear_ring_13 | Moonstone Ring | 47 | 13 | max_hp | 98–130 | 75% | 130 | 5 | free | recipe_gear_ring_13 |
-| EQ-T13-EARRING-BASE | gear_earring_13 | Moonstone Earring | 47 | 13 | max_hp | 122–162 | 75% | 162 | 5 | free | recipe_gear_earring_13 |
+| EQ-T13-SWORD-BASE | gear_sword_13 | Mooniron Sword | 62 | 13 | attack | 86–115 | 75% | 115 | 5 | free | recipe_gear_sword_13 |
+| EQ-T13-AXE-BASE | gear_axe_13 | Mooniron Axe | 62 | 13 | attack | 100–133 | 75% | 133 | 5 | free | recipe_gear_axe_13 |
+| EQ-T13-DAGGER-BASE | gear_dagger_13 | Mooniron Dagger | 62 | 13 | attack | 78–104 | 75% | 104 | 5 | free | recipe_gear_dagger_13 |
+| EQ-T13-BOW-BASE | gear_bow_13 | Moonwillow Bow | 62 | 13 | attack | 86–115 | 75% | 115 | 5 | free | recipe_gear_bow_13 |
+| EQ-T13-STAFF-BASE | gear_staff_13 | Moonwillow Staff | 62 | 13 | magic | 86–115 | 75% | 115 | 5 | free | recipe_gear_staff_13 |
+| EQ-T13-SHIELD-BASE | gear_shield_13 | Mooniron Shield | 62 | 13 | defence | 86–115 | 75% | 115 | 5 | free | recipe_gear_shield_13 |
+| EQ-T13-HELM-BASE | gear_helm_13 | Mooniron Helm | 62 | 13 | defence | 44–58 | 75% | 58 | 5 | free | recipe_gear_helm_13 |
+| EQ-T13-CHEST-BASE | gear_chest_13 | Mooniron Chest | 62 | 13 | defence | 98–130 | 75% | 130 | 5 | free | recipe_gear_chest_13 |
+| EQ-T13-LEGS-BASE | gear_legs_13 | Mooniron Legs | 62 | 13 | defence | 65–87 | 75% | 87 | 5 | free | recipe_gear_legs_13 |
+| EQ-T13-GLOVES-BASE | gear_gloves_13 | Mooniron Gloves | 62 | 13 | defence | 32–43 | 75% | 43 | 5 | free | recipe_gear_gloves_13 |
+| EQ-T13-BOOTS-BASE | gear_boots_13 | Mooniron Boots | 62 | 13 | defence | 44–58 | 75% | 58 | 5 | free | recipe_gear_boots_13 |
+| EQ-T13-AMULET-BASE | gear_amulet_13 | Moonstone Amulet | 62 | 13 | max_hp | 243–324 | 75% | 324 | 5 | free | recipe_gear_amulet_13 |
+| EQ-T13-RING-BASE | gear_ring_13 | Moonstone Ring | 62 | 13 | max_hp | 98–130 | 75% | 130 | 5 | free | recipe_gear_ring_13 |
+| EQ-T13-EARRING-BASE | gear_earring_13 | Moonstone Earring | 62 | 13 | max_hp | 122–162 | 75% | 162 | 5 | free | recipe_gear_earring_13 |
 | EQ-T13-HIDDEN-DAGGER | hidden_13 | Hunter’s Lost Moon | 47 | 13 | attack | 78–104 | 75% | 104 | 6 | seal_eligible_bound | boss_13 |
-| EQ-T14-SWORD-BASE | gear_sword_14 | Sunsteel Sword | 52 | 14 | attack | 97–129 | 75% | 129 | 5 | free | recipe_gear_sword_14 |
-| EQ-T14-AXE-BASE | gear_axe_14 | Sunsteel Axe | 52 | 14 | attack | 111–148 | 75% | 148 | 5 | free | recipe_gear_axe_14 |
-| EQ-T14-DAGGER-BASE | gear_dagger_14 | Sunsteel Dagger | 52 | 14 | attack | 87–116 | 75% | 116 | 5 | free | recipe_gear_dagger_14 |
-| EQ-T14-BOW-BASE | gear_bow_14 | Sunwood Bow | 52 | 14 | attack | 97–129 | 75% | 129 | 5 | free | recipe_gear_bow_14 |
-| EQ-T14-STAFF-BASE | gear_staff_14 | Sunwood Staff | 52 | 14 | magic | 97–129 | 75% | 129 | 5 | free | recipe_gear_staff_14 |
-| EQ-T14-SHIELD-BASE | gear_shield_14 | Sunsteel Shield | 52 | 14 | defence | 104–138 | 75% | 138 | 5 | free | recipe_gear_shield_14 |
-| EQ-T14-HELM-BASE | gear_helm_14 | Sunsteel Helm | 52 | 14 | defence | 52–69 | 75% | 69 | 5 | free | recipe_gear_helm_14 |
-| EQ-T14-CHEST-BASE | gear_chest_14 | Sunsteel Chest | 52 | 14 | defence | 117–156 | 75% | 156 | 5 | free | recipe_gear_chest_14 |
-| EQ-T14-LEGS-BASE | gear_legs_14 | Sunsteel Legs | 52 | 14 | defence | 78–104 | 75% | 104 | 5 | free | recipe_gear_legs_14 |
-| EQ-T14-GLOVES-BASE | gear_gloves_14 | Sunsteel Gloves | 52 | 14 | defence | 39–52 | 75% | 52 | 5 | free | recipe_gear_gloves_14 |
-| EQ-T14-BOOTS-BASE | gear_boots_14 | Sunsteel Boots | 52 | 14 | defence | 52–69 | 75% | 69 | 5 | free | recipe_gear_boots_14 |
-| EQ-T14-AMULET-BASE | gear_amulet_14 | Sunstone Amulet | 52 | 14 | max_hp | 268–358 | 75% | 358 | 5 | free | recipe_gear_amulet_14 |
-| EQ-T14-RING-BASE | gear_ring_14 | Sunstone Ring | 52 | 14 | max_hp | 107–143 | 75% | 143 | 5 | free | recipe_gear_ring_14 |
-| EQ-T14-EARRING-BASE | gear_earring_14 | Sunstone Earring | 52 | 14 | max_hp | 134–179 | 75% | 179 | 5 | free | recipe_gear_earring_14 |
+| EQ-T14-SWORD-BASE | gear_sword_14 | Sunsteel Sword | 66 | 14 | attack | 97–129 | 75% | 129 | 5 | free | recipe_gear_sword_14 |
+| EQ-T14-AXE-BASE | gear_axe_14 | Sunsteel Axe | 66 | 14 | attack | 111–148 | 75% | 148 | 5 | free | recipe_gear_axe_14 |
+| EQ-T14-DAGGER-BASE | gear_dagger_14 | Sunsteel Dagger | 66 | 14 | attack | 87–116 | 75% | 116 | 5 | free | recipe_gear_dagger_14 |
+| EQ-T14-BOW-BASE | gear_bow_14 | Sunwood Bow | 66 | 14 | attack | 97–129 | 75% | 129 | 5 | free | recipe_gear_bow_14 |
+| EQ-T14-STAFF-BASE | gear_staff_14 | Sunwood Staff | 66 | 14 | magic | 97–129 | 75% | 129 | 5 | free | recipe_gear_staff_14 |
+| EQ-T14-SHIELD-BASE | gear_shield_14 | Sunsteel Shield | 66 | 14 | defence | 104–138 | 75% | 138 | 5 | free | recipe_gear_shield_14 |
+| EQ-T14-HELM-BASE | gear_helm_14 | Sunsteel Helm | 66 | 14 | defence | 52–69 | 75% | 69 | 5 | free | recipe_gear_helm_14 |
+| EQ-T14-CHEST-BASE | gear_chest_14 | Sunsteel Chest | 66 | 14 | defence | 117–156 | 75% | 156 | 5 | free | recipe_gear_chest_14 |
+| EQ-T14-LEGS-BASE | gear_legs_14 | Sunsteel Legs | 66 | 14 | defence | 78–104 | 75% | 104 | 5 | free | recipe_gear_legs_14 |
+| EQ-T14-GLOVES-BASE | gear_gloves_14 | Sunsteel Gloves | 66 | 14 | defence | 39–52 | 75% | 52 | 5 | free | recipe_gear_gloves_14 |
+| EQ-T14-BOOTS-BASE | gear_boots_14 | Sunsteel Boots | 66 | 14 | defence | 52–69 | 75% | 69 | 5 | free | recipe_gear_boots_14 |
+| EQ-T14-AMULET-BASE | gear_amulet_14 | Sunstone Amulet | 66 | 14 | max_hp | 268–358 | 75% | 358 | 5 | free | recipe_gear_amulet_14 |
+| EQ-T14-RING-BASE | gear_ring_14 | Sunstone Ring | 66 | 14 | max_hp | 107–143 | 75% | 143 | 5 | free | recipe_gear_ring_14 |
+| EQ-T14-EARRING-BASE | gear_earring_14 | Sunstone Earring | 66 | 14 | max_hp | 134–179 | 75% | 179 | 5 | free | recipe_gear_earring_14 |
 | EQ-T14-HIDDEN-BOW | hidden_14 | Sunless Crownblade | 52 | 14 | attack | 97–129 | 75% | 129 | 6 | seal_eligible_bound | boss_14 |
-| EQ-T15-SWORD-BASE | gear_sword_15 | Voidiron Sword | 58 | 15 | attack | 107–143 | 75% | 143 | 5 | seal_eligible_bound | recipe_gear_sword_15 |
-| EQ-T15-AXE-BASE | gear_axe_15 | Voidiron Axe | 58 | 15 | attack | 123–164 | 75% | 164 | 5 | seal_eligible_bound | recipe_gear_axe_15 |
-| EQ-T15-DAGGER-BASE | gear_dagger_15 | Voidiron Dagger | 58 | 15 | attack | 97–129 | 75% | 129 | 5 | seal_eligible_bound | recipe_gear_dagger_15 |
-| EQ-T15-BOW-BASE | gear_bow_15 | Voidroot Bow | 58 | 15 | attack | 107–143 | 75% | 143 | 5 | seal_eligible_bound | recipe_gear_bow_15 |
-| EQ-T15-STAFF-BASE | gear_staff_15 | Voidroot Staff | 58 | 15 | magic | 107–143 | 75% | 143 | 5 | seal_eligible_bound | recipe_gear_staff_15 |
-| EQ-T15-SHIELD-BASE | gear_shield_15 | Voidiron Shield | 58 | 15 | defence | 124–166 | 75% | 166 | 5 | seal_eligible_bound | recipe_gear_shield_15 |
-| EQ-T15-HELM-BASE | gear_helm_15 | Voidiron Helm | 58 | 15 | defence | 62–83 | 75% | 83 | 5 | seal_eligible_bound | recipe_gear_helm_15 |
-| EQ-T15-CHEST-BASE | gear_chest_15 | Voidiron Chest | 58 | 15 | defence | 140–186 | 75% | 186 | 5 | seal_eligible_bound | recipe_gear_chest_15 |
-| EQ-T15-LEGS-BASE | gear_legs_15 | Voidiron Legs | 58 | 15 | defence | 93–124 | 75% | 124 | 5 | seal_eligible_bound | recipe_gear_legs_15 |
-| EQ-T15-GLOVES-BASE | gear_gloves_15 | Voidiron Gloves | 58 | 15 | defence | 46–62 | 75% | 62 | 5 | seal_eligible_bound | recipe_gear_gloves_15 |
-| EQ-T15-BOOTS-BASE | gear_boots_15 | Voidiron Boots | 58 | 15 | defence | 62–83 | 75% | 83 | 5 | seal_eligible_bound | recipe_gear_boots_15 |
-| EQ-T15-AMULET-BASE | gear_amulet_15 | Void Obsidian Amulet | 58 | 15 | max_hp | 295–393 | 75% | 393 | 5 | seal_eligible_bound | recipe_gear_amulet_15 |
-| EQ-T15-RING-BASE | gear_ring_15 | Void Obsidian Ring | 58 | 15 | max_hp | 118–157 | 75% | 157 | 5 | seal_eligible_bound | recipe_gear_ring_15 |
-| EQ-T15-EARRING-BASE | gear_earring_15 | Void Obsidian Earring | 58 | 15 | max_hp | 147–196 | 75% | 196 | 5 | seal_eligible_bound | recipe_gear_earring_15 |
+| EQ-T15-SWORD-BASE | gear_sword_15 | Voidiron Sword | 74 | 15 | attack | 107–143 | 75% | 143 | 5 | seal_eligible_bound | recipe_gear_sword_15 |
+| EQ-T15-AXE-BASE | gear_axe_15 | Voidiron Axe | 74 | 15 | attack | 123–164 | 75% | 164 | 5 | seal_eligible_bound | recipe_gear_axe_15 |
+| EQ-T15-DAGGER-BASE | gear_dagger_15 | Voidiron Dagger | 74 | 15 | attack | 97–129 | 75% | 129 | 5 | seal_eligible_bound | recipe_gear_dagger_15 |
+| EQ-T15-BOW-BASE | gear_bow_15 | Voidroot Bow | 74 | 15 | attack | 107–143 | 75% | 143 | 5 | seal_eligible_bound | recipe_gear_bow_15 |
+| EQ-T15-STAFF-BASE | gear_staff_15 | Voidroot Staff | 74 | 15 | magic | 107–143 | 75% | 143 | 5 | seal_eligible_bound | recipe_gear_staff_15 |
+| EQ-T15-SHIELD-BASE | gear_shield_15 | Voidiron Shield | 74 | 15 | defence | 124–166 | 75% | 166 | 5 | seal_eligible_bound | recipe_gear_shield_15 |
+| EQ-T15-HELM-BASE | gear_helm_15 | Voidiron Helm | 74 | 15 | defence | 62–83 | 75% | 83 | 5 | seal_eligible_bound | recipe_gear_helm_15 |
+| EQ-T15-CHEST-BASE | gear_chest_15 | Voidiron Chest | 74 | 15 | defence | 140–186 | 75% | 186 | 5 | seal_eligible_bound | recipe_gear_chest_15 |
+| EQ-T15-LEGS-BASE | gear_legs_15 | Voidiron Legs | 74 | 15 | defence | 93–124 | 75% | 124 | 5 | seal_eligible_bound | recipe_gear_legs_15 |
+| EQ-T15-GLOVES-BASE | gear_gloves_15 | Voidiron Gloves | 74 | 15 | defence | 46–62 | 75% | 62 | 5 | seal_eligible_bound | recipe_gear_gloves_15 |
+| EQ-T15-BOOTS-BASE | gear_boots_15 | Voidiron Boots | 74 | 15 | defence | 62–83 | 75% | 83 | 5 | seal_eligible_bound | recipe_gear_boots_15 |
+| EQ-T15-AMULET-BASE | gear_amulet_15 | Void Obsidian Amulet | 74 | 15 | max_hp | 295–393 | 75% | 393 | 5 | seal_eligible_bound | recipe_gear_amulet_15 |
+| EQ-T15-RING-BASE | gear_ring_15 | Void Obsidian Ring | 74 | 15 | max_hp | 118–157 | 75% | 157 | 5 | seal_eligible_bound | recipe_gear_ring_15 |
+| EQ-T15-EARRING-BASE | gear_earring_15 | Void Obsidian Earring | 74 | 15 | max_hp | 147–196 | 75% | 196 | 5 | seal_eligible_bound | recipe_gear_earring_15 |
 | EQ-T15-HIDDEN-STAFF | hidden_15 | Hunger Beyond | 58 | 15 | magic | 107–143 | 75% | 143 | 6 | seal_eligible_bound | boss_15 |
-| EQ-T16-SWORD-BASE | gear_sword_16 | Astralite Sword | 64 | 16 | attack | 118–158 | 75% | 158 | 5 | seal_eligible_bound | recipe_gear_sword_16 |
-| EQ-T16-AXE-BASE | gear_axe_16 | Astralite Axe | 64 | 16 | attack | 136–182 | 75% | 182 | 5 | seal_eligible_bound | recipe_gear_axe_16 |
-| EQ-T16-DAGGER-BASE | gear_dagger_16 | Astralite Dagger | 64 | 16 | attack | 106–142 | 75% | 142 | 5 | seal_eligible_bound | recipe_gear_dagger_16 |
-| EQ-T16-BOW-BASE | gear_bow_16 | Starbough Bow | 64 | 16 | attack | 118–158 | 75% | 158 | 5 | seal_eligible_bound | recipe_gear_bow_16 |
-| EQ-T16-STAFF-BASE | gear_staff_16 | Starbough Staff | 64 | 16 | magic | 118–158 | 75% | 158 | 5 | seal_eligible_bound | recipe_gear_staff_16 |
-| EQ-T16-SHIELD-BASE | gear_shield_16 | Astralite Shield | 64 | 16 | defence | 148–198 | 75% | 198 | 5 | seal_eligible_bound | recipe_gear_shield_16 |
-| EQ-T16-HELM-BASE | gear_helm_16 | Astralite Helm | 64 | 16 | defence | 74–99 | 75% | 99 | 5 | seal_eligible_bound | recipe_gear_helm_16 |
-| EQ-T16-CHEST-BASE | gear_chest_16 | Astralite Chest | 64 | 16 | defence | 166–222 | 75% | 222 | 5 | seal_eligible_bound | recipe_gear_chest_16 |
-| EQ-T16-LEGS-BASE | gear_legs_16 | Astralite Legs | 64 | 16 | defence | 111–148 | 75% | 148 | 5 | seal_eligible_bound | recipe_gear_legs_16 |
-| EQ-T16-GLOVES-BASE | gear_gloves_16 | Astralite Gloves | 64 | 16 | defence | 56–74 | 75% | 74 | 5 | seal_eligible_bound | recipe_gear_gloves_16 |
-| EQ-T16-BOOTS-BASE | gear_boots_16 | Astralite Boots | 64 | 16 | defence | 74–99 | 75% | 99 | 5 | seal_eligible_bound | recipe_gear_boots_16 |
-| EQ-T16-AMULET-BASE | gear_amulet_16 | Astral Beryl Amulet | 64 | 16 | max_hp | 322–430 | 75% | 430 | 5 | seal_eligible_bound | recipe_gear_amulet_16 |
-| EQ-T16-RING-BASE | gear_ring_16 | Astral Beryl Ring | 64 | 16 | max_hp | 129–172 | 75% | 172 | 5 | seal_eligible_bound | recipe_gear_ring_16 |
-| EQ-T16-EARRING-BASE | gear_earring_16 | Astral Beryl Earring | 64 | 16 | max_hp | 161–215 | 75% | 215 | 5 | seal_eligible_bound | recipe_gear_earring_16 |
+| EQ-T16-SWORD-BASE | gear_sword_16 | Astralite Sword | 78 | 16 | attack | 118–158 | 75% | 158 | 5 | seal_eligible_bound | recipe_gear_sword_16 |
+| EQ-T16-AXE-BASE | gear_axe_16 | Astralite Axe | 78 | 16 | attack | 136–182 | 75% | 182 | 5 | seal_eligible_bound | recipe_gear_axe_16 |
+| EQ-T16-DAGGER-BASE | gear_dagger_16 | Astralite Dagger | 78 | 16 | attack | 106–142 | 75% | 142 | 5 | seal_eligible_bound | recipe_gear_dagger_16 |
+| EQ-T16-BOW-BASE | gear_bow_16 | Starbough Bow | 78 | 16 | attack | 118–158 | 75% | 158 | 5 | seal_eligible_bound | recipe_gear_bow_16 |
+| EQ-T16-STAFF-BASE | gear_staff_16 | Starbough Staff | 78 | 16 | magic | 118–158 | 75% | 158 | 5 | seal_eligible_bound | recipe_gear_staff_16 |
+| EQ-T16-SHIELD-BASE | gear_shield_16 | Astralite Shield | 78 | 16 | defence | 148–198 | 75% | 198 | 5 | seal_eligible_bound | recipe_gear_shield_16 |
+| EQ-T16-HELM-BASE | gear_helm_16 | Astralite Helm | 78 | 16 | defence | 74–99 | 75% | 99 | 5 | seal_eligible_bound | recipe_gear_helm_16 |
+| EQ-T16-CHEST-BASE | gear_chest_16 | Astralite Chest | 78 | 16 | defence | 166–222 | 75% | 222 | 5 | seal_eligible_bound | recipe_gear_chest_16 |
+| EQ-T16-LEGS-BASE | gear_legs_16 | Astralite Legs | 78 | 16 | defence | 111–148 | 75% | 148 | 5 | seal_eligible_bound | recipe_gear_legs_16 |
+| EQ-T16-GLOVES-BASE | gear_gloves_16 | Astralite Gloves | 78 | 16 | defence | 56–74 | 75% | 74 | 5 | seal_eligible_bound | recipe_gear_gloves_16 |
+| EQ-T16-BOOTS-BASE | gear_boots_16 | Astralite Boots | 78 | 16 | defence | 74–99 | 75% | 99 | 5 | seal_eligible_bound | recipe_gear_boots_16 |
+| EQ-T16-AMULET-BASE | gear_amulet_16 | Astral Beryl Amulet | 78 | 16 | max_hp | 322–430 | 75% | 430 | 5 | seal_eligible_bound | recipe_gear_amulet_16 |
+| EQ-T16-RING-BASE | gear_ring_16 | Astral Beryl Ring | 78 | 16 | max_hp | 129–172 | 75% | 172 | 5 | seal_eligible_bound | recipe_gear_ring_16 |
+| EQ-T16-EARRING-BASE | gear_earring_16 | Astral Beryl Earring | 78 | 16 | max_hp | 161–215 | 75% | 215 | 5 | seal_eligible_bound | recipe_gear_earring_16 |
 | EQ-T16-HIDDEN-SWORD | hidden_16 | Constellation’s Fall | 64 | 16 | attack | 118–158 | 75% | 158 | 6 | seal_eligible_bound | boss_16 |
-| EQ-T17-SWORD-BASE | gear_sword_17 | Dragonite Sword | 71 | 17 | attack | 130–174 | 75% | 174 | 5 | seal_eligible_bound | recipe_gear_sword_17 |
-| EQ-T17-AXE-BASE | gear_axe_17 | Dragonite Axe | 71 | 17 | attack | 151–201 | 75% | 201 | 5 | seal_eligible_bound | recipe_gear_axe_17 |
-| EQ-T17-DAGGER-BASE | gear_dagger_17 | Dragonite Dagger | 71 | 17 | attack | 118–157 | 75% | 157 | 5 | seal_eligible_bound | recipe_gear_dagger_17 |
-| EQ-T17-BOW-BASE | gear_bow_17 | Dragonwood Bow | 71 | 17 | attack | 130–174 | 75% | 174 | 5 | seal_eligible_bound | recipe_gear_bow_17 |
-| EQ-T17-STAFF-BASE | gear_staff_17 | Dragonwood Staff | 71 | 17 | magic | 130–174 | 75% | 174 | 5 | seal_eligible_bound | recipe_gear_staff_17 |
-| EQ-T17-SHIELD-BASE | gear_shield_17 | Dragonite Shield | 71 | 17 | defence | 177–236 | 75% | 236 | 5 | seal_eligible_bound | recipe_gear_shield_17 |
-| EQ-T17-HELM-BASE | gear_helm_17 | Dragonite Helm | 71 | 17 | defence | 88–118 | 75% | 118 | 5 | seal_eligible_bound | recipe_gear_helm_17 |
-| EQ-T17-CHEST-BASE | gear_chest_17 | Dragonite Chest | 71 | 17 | defence | 199–265 | 75% | 265 | 5 | seal_eligible_bound | recipe_gear_chest_17 |
-| EQ-T17-LEGS-BASE | gear_legs_17 | Dragonite Legs | 71 | 17 | defence | 133–177 | 75% | 177 | 5 | seal_eligible_bound | recipe_gear_legs_17 |
-| EQ-T17-GLOVES-BASE | gear_gloves_17 | Dragonite Gloves | 71 | 17 | defence | 66–88 | 75% | 88 | 5 | seal_eligible_bound | recipe_gear_gloves_17 |
-| EQ-T17-BOOTS-BASE | gear_boots_17 | Dragonite Boots | 71 | 17 | defence | 88–118 | 75% | 118 | 5 | seal_eligible_bound | recipe_gear_boots_17 |
-| EQ-T17-AMULET-BASE | gear_amulet_17 | Dragon Garnet Amulet | 71 | 17 | max_hp | 352–469 | 75% | 469 | 5 | seal_eligible_bound | recipe_gear_amulet_17 |
-| EQ-T17-RING-BASE | gear_ring_17 | Dragon Garnet Ring | 71 | 17 | max_hp | 141–188 | 75% | 188 | 5 | seal_eligible_bound | recipe_gear_ring_17 |
-| EQ-T17-EARRING-BASE | gear_earring_17 | Dragon Garnet Earring | 71 | 17 | max_hp | 176–234 | 75% | 234 | 5 | seal_eligible_bound | recipe_gear_earring_17 |
+| EQ-T17-SWORD-BASE | gear_sword_17 | Dragonite Sword | 82 | 17 | attack | 130–174 | 75% | 174 | 5 | seal_eligible_bound | recipe_gear_sword_17 |
+| EQ-T17-AXE-BASE | gear_axe_17 | Dragonite Axe | 82 | 17 | attack | 151–201 | 75% | 201 | 5 | seal_eligible_bound | recipe_gear_axe_17 |
+| EQ-T17-DAGGER-BASE | gear_dagger_17 | Dragonite Dagger | 82 | 17 | attack | 118–157 | 75% | 157 | 5 | seal_eligible_bound | recipe_gear_dagger_17 |
+| EQ-T17-BOW-BASE | gear_bow_17 | Dragonwood Bow | 82 | 17 | attack | 130–174 | 75% | 174 | 5 | seal_eligible_bound | recipe_gear_bow_17 |
+| EQ-T17-STAFF-BASE | gear_staff_17 | Dragonwood Staff | 82 | 17 | magic | 130–174 | 75% | 174 | 5 | seal_eligible_bound | recipe_gear_staff_17 |
+| EQ-T17-SHIELD-BASE | gear_shield_17 | Dragonite Shield | 82 | 17 | defence | 177–236 | 75% | 236 | 5 | seal_eligible_bound | recipe_gear_shield_17 |
+| EQ-T17-HELM-BASE | gear_helm_17 | Dragonite Helm | 82 | 17 | defence | 88–118 | 75% | 118 | 5 | seal_eligible_bound | recipe_gear_helm_17 |
+| EQ-T17-CHEST-BASE | gear_chest_17 | Dragonite Chest | 82 | 17 | defence | 199–265 | 75% | 265 | 5 | seal_eligible_bound | recipe_gear_chest_17 |
+| EQ-T17-LEGS-BASE | gear_legs_17 | Dragonite Legs | 82 | 17 | defence | 133–177 | 75% | 177 | 5 | seal_eligible_bound | recipe_gear_legs_17 |
+| EQ-T17-GLOVES-BASE | gear_gloves_17 | Dragonite Gloves | 82 | 17 | defence | 66–88 | 75% | 88 | 5 | seal_eligible_bound | recipe_gear_gloves_17 |
+| EQ-T17-BOOTS-BASE | gear_boots_17 | Dragonite Boots | 82 | 17 | defence | 88–118 | 75% | 118 | 5 | seal_eligible_bound | recipe_gear_boots_17 |
+| EQ-T17-AMULET-BASE | gear_amulet_17 | Dragon Garnet Amulet | 82 | 17 | max_hp | 352–469 | 75% | 469 | 5 | seal_eligible_bound | recipe_gear_amulet_17 |
+| EQ-T17-RING-BASE | gear_ring_17 | Dragon Garnet Ring | 82 | 17 | max_hp | 141–188 | 75% | 188 | 5 | seal_eligible_bound | recipe_gear_ring_17 |
+| EQ-T17-EARRING-BASE | gear_earring_17 | Dragon Garnet Earring | 82 | 17 | max_hp | 176–234 | 75% | 234 | 5 | seal_eligible_bound | recipe_gear_earring_17 |
 | EQ-T17-HIDDEN-AXE | hidden_17 | Varkhoss’s Regret | 71 | 17 | attack | 151–201 | 75% | 201 | 6 | seal_eligible_bound | boss_17 |
-| EQ-T18-SWORD-BASE | gear_sword_18 | Godglass Sword | 78 | 18 | attack | 144–192 | 75% | 192 | 5 | seal_eligible_bound | recipe_gear_sword_18 |
-| EQ-T18-AXE-BASE | gear_axe_18 | Godglass Axe | 78 | 18 | attack | 166–221 | 75% | 221 | 5 | seal_eligible_bound | recipe_gear_axe_18 |
-| EQ-T18-DAGGER-BASE | gear_dagger_18 | Godglass Dagger | 78 | 18 | attack | 130–173 | 75% | 173 | 5 | seal_eligible_bound | recipe_gear_dagger_18 |
-| EQ-T18-BOW-BASE | gear_bow_18 | Godroot Bow | 78 | 18 | attack | 144–192 | 75% | 192 | 5 | seal_eligible_bound | recipe_gear_bow_18 |
-| EQ-T18-STAFF-BASE | gear_staff_18 | Godroot Staff | 78 | 18 | magic | 144–192 | 75% | 192 | 5 | seal_eligible_bound | recipe_gear_staff_18 |
-| EQ-T18-SHIELD-BASE | gear_shield_18 | Godglass Shield | 78 | 18 | defence | 211–281 | 75% | 281 | 5 | seal_eligible_bound | recipe_gear_shield_18 |
-| EQ-T18-HELM-BASE | gear_helm_18 | Godglass Helm | 78 | 18 | defence | 106–141 | 75% | 141 | 5 | seal_eligible_bound | recipe_gear_helm_18 |
-| EQ-T18-CHEST-BASE | gear_chest_18 | Godglass Chest | 78 | 18 | defence | 237–316 | 75% | 316 | 5 | seal_eligible_bound | recipe_gear_chest_18 |
-| EQ-T18-LEGS-BASE | gear_legs_18 | Godglass Legs | 78 | 18 | defence | 158–211 | 75% | 211 | 5 | seal_eligible_bound | recipe_gear_legs_18 |
-| EQ-T18-GLOVES-BASE | gear_gloves_18 | Godglass Gloves | 78 | 18 | defence | 79–105 | 75% | 105 | 5 | seal_eligible_bound | recipe_gear_gloves_18 |
-| EQ-T18-BOOTS-BASE | gear_boots_18 | Godglass Boots | 78 | 18 | defence | 106–141 | 75% | 141 | 5 | seal_eligible_bound | recipe_gear_boots_18 |
-| EQ-T18-AMULET-BASE | gear_amulet_18 | Divine Prism Amulet | 78 | 18 | max_hp | 382–510 | 75% | 510 | 5 | seal_eligible_bound | recipe_gear_amulet_18 |
-| EQ-T18-RING-BASE | gear_ring_18 | Divine Prism Ring | 78 | 18 | max_hp | 153–204 | 75% | 204 | 5 | seal_eligible_bound | recipe_gear_ring_18 |
-| EQ-T18-EARRING-BASE | gear_earring_18 | Divine Prism Earring | 78 | 18 | max_hp | 191–255 | 75% | 255 | 5 | seal_eligible_bound | recipe_gear_earring_18 |
+| EQ-T18-SWORD-BASE | gear_sword_18 | Godglass Sword | 86 | 18 | attack | 144–192 | 75% | 192 | 5 | seal_eligible_bound | recipe_gear_sword_18 |
+| EQ-T18-AXE-BASE | gear_axe_18 | Godglass Axe | 86 | 18 | attack | 166–221 | 75% | 221 | 5 | seal_eligible_bound | recipe_gear_axe_18 |
+| EQ-T18-DAGGER-BASE | gear_dagger_18 | Godglass Dagger | 86 | 18 | attack | 130–173 | 75% | 173 | 5 | seal_eligible_bound | recipe_gear_dagger_18 |
+| EQ-T18-BOW-BASE | gear_bow_18 | Godroot Bow | 86 | 18 | attack | 144–192 | 75% | 192 | 5 | seal_eligible_bound | recipe_gear_bow_18 |
+| EQ-T18-STAFF-BASE | gear_staff_18 | Godroot Staff | 86 | 18 | magic | 144–192 | 75% | 192 | 5 | seal_eligible_bound | recipe_gear_staff_18 |
+| EQ-T18-SHIELD-BASE | gear_shield_18 | Godglass Shield | 86 | 18 | defence | 211–281 | 75% | 281 | 5 | seal_eligible_bound | recipe_gear_shield_18 |
+| EQ-T18-HELM-BASE | gear_helm_18 | Godglass Helm | 86 | 18 | defence | 106–141 | 75% | 141 | 5 | seal_eligible_bound | recipe_gear_helm_18 |
+| EQ-T18-CHEST-BASE | gear_chest_18 | Godglass Chest | 86 | 18 | defence | 237–316 | 75% | 316 | 5 | seal_eligible_bound | recipe_gear_chest_18 |
+| EQ-T18-LEGS-BASE | gear_legs_18 | Godglass Legs | 86 | 18 | defence | 158–211 | 75% | 211 | 5 | seal_eligible_bound | recipe_gear_legs_18 |
+| EQ-T18-GLOVES-BASE | gear_gloves_18 | Godglass Gloves | 86 | 18 | defence | 79–105 | 75% | 105 | 5 | seal_eligible_bound | recipe_gear_gloves_18 |
+| EQ-T18-BOOTS-BASE | gear_boots_18 | Godglass Boots | 86 | 18 | defence | 106–141 | 75% | 141 | 5 | seal_eligible_bound | recipe_gear_boots_18 |
+| EQ-T18-AMULET-BASE | gear_amulet_18 | Divine Prism Amulet | 86 | 18 | max_hp | 382–510 | 75% | 510 | 5 | seal_eligible_bound | recipe_gear_amulet_18 |
+| EQ-T18-RING-BASE | gear_ring_18 | Divine Prism Ring | 86 | 18 | max_hp | 153–204 | 75% | 204 | 5 | seal_eligible_bound | recipe_gear_ring_18 |
+| EQ-T18-EARRING-BASE | gear_earring_18 | Divine Prism Earring | 86 | 18 | max_hp | 191–255 | 75% | 255 | 5 | seal_eligible_bound | recipe_gear_earring_18 |
 | EQ-T18-HIDDEN-DAGGER | hidden_18 | Prayer Without a God | 78 | 18 | attack | 130–173 | 75% | 173 | 6 | seal_eligible_bound | boss_18 |
-| EQ-T19-SWORD-BASE | gear_sword_19 | Aetherium Sword | 86 | 19 | attack | 158–210 | 75% | 210 | 6 | seal_eligible_bound | recipe_gear_sword_19 |
-| EQ-T19-AXE-BASE | gear_axe_19 | Aetherium Axe | 86 | 19 | attack | 182–242 | 75% | 242 | 6 | seal_eligible_bound | recipe_gear_axe_19 |
-| EQ-T19-DAGGER-BASE | gear_dagger_19 | Aetherium Dagger | 86 | 19 | attack | 142–189 | 75% | 189 | 6 | seal_eligible_bound | recipe_gear_dagger_19 |
-| EQ-T19-BOW-BASE | gear_bow_19 | Aetherbloom Bow | 86 | 19 | attack | 158–210 | 75% | 210 | 6 | seal_eligible_bound | recipe_gear_bow_19 |
-| EQ-T19-STAFF-BASE | gear_staff_19 | Aetherbloom Staff | 86 | 19 | magic | 158–210 | 75% | 210 | 6 | seal_eligible_bound | recipe_gear_staff_19 |
-| EQ-T19-SHIELD-BASE | gear_shield_19 | Aetherium Shield | 86 | 19 | defence | 252–336 | 75% | 336 | 6 | seal_eligible_bound | recipe_gear_shield_19 |
-| EQ-T19-HELM-BASE | gear_helm_19 | Aetherium Helm | 86 | 19 | defence | 126–168 | 75% | 168 | 6 | seal_eligible_bound | recipe_gear_helm_19 |
-| EQ-T19-CHEST-BASE | gear_chest_19 | Aetherium Chest | 86 | 19 | defence | 284–378 | 75% | 378 | 6 | seal_eligible_bound | recipe_gear_chest_19 |
-| EQ-T19-LEGS-BASE | gear_legs_19 | Aetherium Legs | 86 | 19 | defence | 189–252 | 75% | 252 | 6 | seal_eligible_bound | recipe_gear_legs_19 |
-| EQ-T19-GLOVES-BASE | gear_gloves_19 | Aetherium Gloves | 86 | 19 | defence | 94–126 | 75% | 126 | 6 | seal_eligible_bound | recipe_gear_gloves_19 |
-| EQ-T19-BOOTS-BASE | gear_boots_19 | Aetherium Boots | 86 | 19 | defence | 126–168 | 75% | 168 | 6 | seal_eligible_bound | recipe_gear_boots_19 |
-| EQ-T19-AMULET-BASE | gear_amulet_19 | Aether Crystal Amulet | 86 | 19 | max_hp | 416–554 | 75% | 554 | 6 | seal_eligible_bound | recipe_gear_amulet_19 |
-| EQ-T19-RING-BASE | gear_ring_19 | Aether Crystal Ring | 86 | 19 | max_hp | 166–222 | 75% | 222 | 6 | seal_eligible_bound | recipe_gear_ring_19 |
-| EQ-T19-EARRING-BASE | gear_earring_19 | Aether Crystal Earring | 86 | 19 | max_hp | 208–277 | 75% | 277 | 6 | seal_eligible_bound | recipe_gear_earring_19 |
+| EQ-T19-SWORD-BASE | gear_sword_19 | Aetherium Sword | 90 | 19 | attack | 158–210 | 75% | 210 | 6 | seal_eligible_bound | recipe_gear_sword_19 |
+| EQ-T19-AXE-BASE | gear_axe_19 | Aetherium Axe | 90 | 19 | attack | 182–242 | 75% | 242 | 6 | seal_eligible_bound | recipe_gear_axe_19 |
+| EQ-T19-DAGGER-BASE | gear_dagger_19 | Aetherium Dagger | 90 | 19 | attack | 142–189 | 75% | 189 | 6 | seal_eligible_bound | recipe_gear_dagger_19 |
+| EQ-T19-BOW-BASE | gear_bow_19 | Aetherbloom Bow | 90 | 19 | attack | 158–210 | 75% | 210 | 6 | seal_eligible_bound | recipe_gear_bow_19 |
+| EQ-T19-STAFF-BASE | gear_staff_19 | Aetherbloom Staff | 90 | 19 | magic | 158–210 | 75% | 210 | 6 | seal_eligible_bound | recipe_gear_staff_19 |
+| EQ-T19-SHIELD-BASE | gear_shield_19 | Aetherium Shield | 90 | 19 | defence | 252–336 | 75% | 336 | 6 | seal_eligible_bound | recipe_gear_shield_19 |
+| EQ-T19-HELM-BASE | gear_helm_19 | Aetherium Helm | 90 | 19 | defence | 126–168 | 75% | 168 | 6 | seal_eligible_bound | recipe_gear_helm_19 |
+| EQ-T19-CHEST-BASE | gear_chest_19 | Aetherium Chest | 90 | 19 | defence | 284–378 | 75% | 378 | 6 | seal_eligible_bound | recipe_gear_chest_19 |
+| EQ-T19-LEGS-BASE | gear_legs_19 | Aetherium Legs | 90 | 19 | defence | 189–252 | 75% | 252 | 6 | seal_eligible_bound | recipe_gear_legs_19 |
+| EQ-T19-GLOVES-BASE | gear_gloves_19 | Aetherium Gloves | 90 | 19 | defence | 94–126 | 75% | 126 | 6 | seal_eligible_bound | recipe_gear_gloves_19 |
+| EQ-T19-BOOTS-BASE | gear_boots_19 | Aetherium Boots | 90 | 19 | defence | 126–168 | 75% | 168 | 6 | seal_eligible_bound | recipe_gear_boots_19 |
+| EQ-T19-AMULET-BASE | gear_amulet_19 | Aether Crystal Amulet | 90 | 19 | max_hp | 416–554 | 75% | 554 | 6 | seal_eligible_bound | recipe_gear_amulet_19 |
+| EQ-T19-RING-BASE | gear_ring_19 | Aether Crystal Ring | 90 | 19 | max_hp | 166–222 | 75% | 222 | 6 | seal_eligible_bound | recipe_gear_ring_19 |
+| EQ-T19-EARRING-BASE | gear_earring_19 | Aether Crystal Earring | 90 | 19 | max_hp | 208–277 | 75% | 277 | 6 | seal_eligible_bound | recipe_gear_earring_19 |
 | EQ-T19-HIDDEN-BOW | hidden_19 | Coil of Becoming | 86 | 19 | attack | 158–210 | 93% | 210 | 7 | seal_eligible_bound | boss_19 |
-| EQ-T20-SWORD-BASE | gear_sword_20 | Worldheart Sword | 95 | 20 | attack | 172–230 | 75% | 230 | 6 | seal_eligible_bound | recipe_gear_sword_20 |
-| EQ-T20-AXE-BASE | gear_axe_20 | Worldheart Axe | 95 | 20 | attack | 198–264 | 75% | 264 | 6 | seal_eligible_bound | recipe_gear_axe_20 |
-| EQ-T20-DAGGER-BASE | gear_dagger_20 | Worldheart Dagger | 95 | 20 | attack | 155–207 | 75% | 207 | 6 | seal_eligible_bound | recipe_gear_dagger_20 |
-| EQ-T20-BOW-BASE | gear_bow_20 | Worldtree Bow | 95 | 20 | attack | 172–230 | 75% | 230 | 6 | seal_eligible_bound | recipe_gear_bow_20 |
-| EQ-T20-STAFF-BASE | gear_staff_20 | Worldtree Staff | 95 | 20 | magic | 172–230 | 75% | 230 | 6 | seal_eligible_bound | recipe_gear_staff_20 |
-| EQ-T20-SHIELD-BASE | gear_shield_20 | Worldheart Shield | 95 | 20 | defence | 301–401 | 75% | 401 | 6 | seal_eligible_bound | recipe_gear_shield_20 |
-| EQ-T20-HELM-BASE | gear_helm_20 | Worldheart Helm | 95 | 20 | defence | 151–201 | 75% | 201 | 6 | seal_eligible_bound | recipe_gear_helm_20 |
-| EQ-T20-CHEST-BASE | gear_chest_20 | Worldheart Chest | 95 | 20 | defence | 338–451 | 75% | 451 | 6 | seal_eligible_bound | recipe_gear_chest_20 |
-| EQ-T20-LEGS-BASE | gear_legs_20 | Worldheart Legs | 95 | 20 | defence | 226–301 | 75% | 301 | 6 | seal_eligible_bound | recipe_gear_legs_20 |
-| EQ-T20-GLOVES-BASE | gear_gloves_20 | Worldheart Gloves | 95 | 20 | defence | 112–150 | 75% | 150 | 6 | seal_eligible_bound | recipe_gear_gloves_20 |
-| EQ-T20-BOOTS-BASE | gear_boots_20 | Worldheart Boots | 95 | 20 | defence | 151–201 | 75% | 201 | 6 | seal_eligible_bound | recipe_gear_boots_20 |
-| EQ-T20-AMULET-BASE | gear_amulet_20 | Worldheart Diamond Amulet | 95 | 20 | max_hp | 450–600 | 75% | 600 | 6 | seal_eligible_bound | recipe_gear_amulet_20 |
-| EQ-T20-RING-BASE | gear_ring_20 | Worldheart Diamond Ring | 95 | 20 | max_hp | 180–240 | 75% | 240 | 6 | seal_eligible_bound | recipe_gear_ring_20 |
-| EQ-T20-EARRING-BASE | gear_earring_20 | Worldheart Diamond Earring | 95 | 20 | max_hp | 225–300 | 75% | 300 | 6 | seal_eligible_bound | recipe_gear_earring_20 |
+| EQ-T20-SWORD-BASE | gear_sword_20 | Worldheart Sword | 99 | 20 | attack | 172–230 | 75% | 230 | 6 | seal_eligible_bound | recipe_gear_sword_20 |
+| EQ-T20-AXE-BASE | gear_axe_20 | Worldheart Axe | 99 | 20 | attack | 198–264 | 75% | 264 | 6 | seal_eligible_bound | recipe_gear_axe_20 |
+| EQ-T20-DAGGER-BASE | gear_dagger_20 | Worldheart Dagger | 99 | 20 | attack | 155–207 | 75% | 207 | 6 | seal_eligible_bound | recipe_gear_dagger_20 |
+| EQ-T20-BOW-BASE | gear_bow_20 | Worldtree Bow | 99 | 20 | attack | 172–230 | 75% | 230 | 6 | seal_eligible_bound | recipe_gear_bow_20 |
+| EQ-T20-STAFF-BASE | gear_staff_20 | Worldtree Staff | 99 | 20 | magic | 172–230 | 75% | 230 | 6 | seal_eligible_bound | recipe_gear_staff_20 |
+| EQ-T20-SHIELD-BASE | gear_shield_20 | Worldheart Shield | 99 | 20 | defence | 301–401 | 75% | 401 | 6 | seal_eligible_bound | recipe_gear_shield_20 |
+| EQ-T20-HELM-BASE | gear_helm_20 | Worldheart Helm | 99 | 20 | defence | 151–201 | 75% | 201 | 6 | seal_eligible_bound | recipe_gear_helm_20 |
+| EQ-T20-CHEST-BASE | gear_chest_20 | Worldheart Chest | 99 | 20 | defence | 338–451 | 75% | 451 | 6 | seal_eligible_bound | recipe_gear_chest_20 |
+| EQ-T20-LEGS-BASE | gear_legs_20 | Worldheart Legs | 99 | 20 | defence | 226–301 | 75% | 301 | 6 | seal_eligible_bound | recipe_gear_legs_20 |
+| EQ-T20-GLOVES-BASE | gear_gloves_20 | Worldheart Gloves | 99 | 20 | defence | 112–150 | 75% | 150 | 6 | seal_eligible_bound | recipe_gear_gloves_20 |
+| EQ-T20-BOOTS-BASE | gear_boots_20 | Worldheart Boots | 99 | 20 | defence | 151–201 | 75% | 201 | 6 | seal_eligible_bound | recipe_gear_boots_20 |
+| EQ-T20-AMULET-BASE | gear_amulet_20 | Worldheart Diamond Amulet | 99 | 20 | max_hp | 450–600 | 75% | 600 | 6 | seal_eligible_bound | recipe_gear_amulet_20 |
+| EQ-T20-RING-BASE | gear_ring_20 | Worldheart Diamond Ring | 99 | 20 | max_hp | 180–240 | 75% | 240 | 6 | seal_eligible_bound | recipe_gear_ring_20 |
+| EQ-T20-EARRING-BASE | gear_earring_20 | Worldheart Diamond Earring | 99 | 20 | max_hp | 225–300 | 75% | 300 | 6 | seal_eligible_bound | recipe_gear_earring_20 |
 | EQ-T20-HIDDEN-STAFF | hidden_20 | Root of All Roads | 95 | 20 | magic | 172–230 | 93% | 230 | 7 | seal_eligible_bound | boss_20 |
 | EQ-T01-HM-THORNBACK-BOAR-01 | gear_hearthmeadow_thornback_boar_01 | Meadowhide Leggings | 1 | 1–2 | defence | 4–8 | 75% | 8 | 3 | free | hearthmeadow_normal_04_thornback_boar |
 | EQ-T01-HM-COPPER-BEETLE-01 | gear_hearthmeadow_copper_beetle_01 | Copperleaf Buckler | 3 | 1–2 | defence | 6–11 | 75% | 11 | 3 | free | hearthmeadow_normal_05_copper_beetle |

@@ -4856,5 +4856,829 @@
       "duration_seconds": 1800,
       "stacking": "highest_only_per_effect"
     }
+  },
+  {
+    "id": "crafting_essence_01",
+    "name": "Tier 1 Crafting Essence",
+    "family": "crafting_essence",
+    "tier": 1,
+    "required_skill": "crafting",
+    "required_level": 1,
+    "region": "Hearthmeadow",
+    "regions": [
+      "Hearthmeadow"
+    ],
+    "use": "Salvage unequipped same-tier gear; consumed by advanced crafting",
+    "trade_policy": "bound",
+    "status": "implemented_initial_tuning",
+    "source": {
+      "type": "equipment_salvage",
+      "tier": 1
+    }
+  },
+  {
+    "id": "crafting_essence_02",
+    "name": "Tier 2 Crafting Essence",
+    "family": "crafting_essence",
+    "tier": 2,
+    "required_skill": "crafting",
+    "required_level": 3,
+    "region": "Hearthmeadow",
+    "regions": [
+      "Hearthmeadow",
+      "Ironroot Quarry"
+    ],
+    "use": "Salvage unequipped same-tier gear; consumed by advanced crafting",
+    "trade_policy": "bound",
+    "status": "implemented_initial_tuning",
+    "source": {
+      "type": "equipment_salvage",
+      "tier": 2
+    }
+  },
+  {
+    "id": "crafting_essence_03",
+    "name": "Tier 3 Crafting Essence",
+    "family": "crafting_essence",
+    "tier": 3,
+    "required_skill": "crafting",
+    "required_level": 6,
+    "region": "Hearthmeadow",
+    "regions": [
+      "Hearthmeadow",
+      "Ironroot Quarry"
+    ],
+    "use": "Salvage unequipped same-tier gear; consumed by advanced crafting",
+    "trade_policy": "bound",
+    "status": "implemented_initial_tuning",
+    "source": {
+      "type": "equipment_salvage",
+      "tier": 3
+    }
+  },
+  {
+    "id": "crafting_essence_04",
+    "name": "Tier 4 Crafting Essence",
+    "family": "crafting_essence",
+    "tier": 4,
+    "required_skill": "crafting",
+    "required_level": 9,
+    "region": "Ironroot Quarry",
+    "regions": [
+      "Ironroot Quarry",
+      "Tideglass Coast"
+    ],
+    "use": "Salvage unequipped same-tier gear; consumed by advanced crafting",
+    "trade_policy": "bound",
+    "status": "implemented_initial_tuning",
+    "source": {
+      "type": "equipment_salvage",
+      "tier": 4
+    }
+  },
+  {
+    "id": "crafting_essence_05",
+    "name": "Tier 5 Crafting Essence",
+    "family": "crafting_essence",
+    "tier": 5,
+    "required_skill": "crafting",
+    "required_level": 12,
+    "region": "Ironroot Quarry",
+    "regions": [
+      "Ironroot Quarry",
+      "Tideglass Coast"
+    ],
+    "use": "Salvage unequipped same-tier gear; consumed by advanced crafting",
+    "trade_policy": "bound",
+    "status": "implemented_initial_tuning",
+    "source": {
+      "type": "equipment_salvage",
+      "tier": 5
+    }
+  },
+  {
+    "id": "crafting_essence_06",
+    "name": "Tier 6 Crafting Essence",
+    "family": "crafting_essence",
+    "tier": 6,
+    "required_skill": "crafting",
+    "required_level": 16,
+    "region": "Tideglass Coast",
+    "regions": [
+      "Tideglass Coast",
+      "Thornwatch Marsh"
+    ],
+    "use": "Salvage unequipped same-tier gear; consumed by advanced crafting",
+    "trade_policy": "bound",
+    "status": "implemented_initial_tuning",
+    "source": {
+      "type": "equipment_salvage",
+      "tier": 6
+    }
+  },
+  {
+    "id": "crafting_essence_07",
+    "name": "Tier 7 Crafting Essence",
+    "family": "crafting_essence",
+    "tier": 7,
+    "required_skill": "crafting",
+    "required_level": 20,
+    "region": "Tideglass Coast",
+    "regions": [
+      "Tideglass Coast",
+      "Thornwatch Marsh"
+    ],
+    "use": "Salvage unequipped same-tier gear; consumed by advanced crafting",
+    "trade_policy": "bound",
+    "status": "implemented_initial_tuning",
+    "source": {
+      "type": "equipment_salvage",
+      "tier": 7
+    }
+  },
+  {
+    "id": "crafting_essence_08",
+    "name": "Tier 8 Crafting Essence",
+    "family": "crafting_essence",
+    "tier": 8,
+    "required_skill": "crafting",
+    "required_level": 24,
+    "region": "Thornwatch Marsh",
+    "regions": [
+      "Thornwatch Marsh",
+      "Sunken Archive"
+    ],
+    "use": "Salvage unequipped same-tier gear; consumed by advanced crafting",
+    "trade_policy": "bound",
+    "status": "implemented_initial_tuning",
+    "source": {
+      "type": "equipment_salvage",
+      "tier": 8
+    }
+  },
+  {
+    "id": "crafting_essence_09",
+    "name": "Tier 9 Crafting Essence",
+    "family": "crafting_essence",
+    "tier": 9,
+    "required_skill": "crafting",
+    "required_level": 28,
+    "region": "Thornwatch Marsh",
+    "regions": [
+      "Thornwatch Marsh",
+      "Sunken Archive"
+    ],
+    "use": "Salvage unequipped same-tier gear; consumed by advanced crafting",
+    "trade_policy": "bound",
+    "status": "implemented_initial_tuning",
+    "source": {
+      "type": "equipment_salvage",
+      "tier": 9
+    }
+  },
+  {
+    "id": "crafting_essence_10",
+    "name": "Tier 10 Crafting Essence",
+    "family": "crafting_essence",
+    "tier": 10,
+    "required_skill": "crafting",
+    "required_level": 32,
+    "region": "Sunken Archive",
+    "regions": [
+      "Sunken Archive",
+      "Stormpeak Range"
+    ],
+    "use": "Salvage unequipped same-tier gear; consumed by advanced crafting",
+    "trade_policy": "bound",
+    "status": "implemented_initial_tuning",
+    "source": {
+      "type": "equipment_salvage",
+      "tier": 10
+    }
+  },
+  {
+    "id": "crafting_essence_11",
+    "name": "Tier 11 Crafting Essence",
+    "family": "crafting_essence",
+    "tier": 11,
+    "required_skill": "crafting",
+    "required_level": 37,
+    "region": "Sunken Archive",
+    "regions": [
+      "Sunken Archive",
+      "Stormpeak Range"
+    ],
+    "use": "Salvage unequipped same-tier gear; consumed by advanced crafting",
+    "trade_policy": "bound",
+    "status": "implemented_initial_tuning",
+    "source": {
+      "type": "equipment_salvage",
+      "tier": 11
+    }
+  },
+  {
+    "id": "crafting_essence_12",
+    "name": "Tier 12 Crafting Essence",
+    "family": "crafting_essence",
+    "tier": 12,
+    "required_skill": "crafting",
+    "required_level": 42,
+    "region": "Stormpeak Range",
+    "regions": [
+      "Stormpeak Range",
+      "Obsidian Foundry"
+    ],
+    "use": "Salvage unequipped same-tier gear; consumed by advanced crafting",
+    "trade_policy": "bound",
+    "status": "implemented_initial_tuning",
+    "source": {
+      "type": "equipment_salvage",
+      "tier": 12
+    }
+  },
+  {
+    "id": "crafting_essence_13",
+    "name": "Tier 13 Crafting Essence",
+    "family": "crafting_essence",
+    "tier": 13,
+    "required_skill": "crafting",
+    "required_level": 47,
+    "region": "Stormpeak Range",
+    "regions": [
+      "Stormpeak Range",
+      "Obsidian Foundry"
+    ],
+    "use": "Salvage unequipped same-tier gear; consumed by advanced crafting",
+    "trade_policy": "bound",
+    "status": "implemented_initial_tuning",
+    "source": {
+      "type": "equipment_salvage",
+      "tier": 13
+    }
+  },
+  {
+    "id": "crafting_essence_14",
+    "name": "Tier 14 Crafting Essence",
+    "family": "crafting_essence",
+    "tier": 14,
+    "required_skill": "crafting",
+    "required_level": 52,
+    "region": "Obsidian Foundry",
+    "regions": [
+      "Obsidian Foundry",
+      "Moonveil Necropolis"
+    ],
+    "use": "Salvage unequipped same-tier gear; consumed by advanced crafting",
+    "trade_policy": "bound",
+    "status": "implemented_initial_tuning",
+    "source": {
+      "type": "equipment_salvage",
+      "tier": 14
+    }
+  },
+  {
+    "id": "crafting_essence_15",
+    "name": "Tier 15 Crafting Essence",
+    "family": "crafting_essence",
+    "tier": 15,
+    "required_skill": "crafting",
+    "required_level": 58,
+    "region": "Obsidian Foundry",
+    "regions": [
+      "Obsidian Foundry",
+      "Moonveil Necropolis"
+    ],
+    "use": "Salvage unequipped same-tier gear; consumed by advanced crafting",
+    "trade_policy": "bound",
+    "status": "implemented_initial_tuning",
+    "source": {
+      "type": "equipment_salvage",
+      "tier": 15
+    }
+  },
+  {
+    "id": "crafting_essence_16",
+    "name": "Tier 16 Crafting Essence",
+    "family": "crafting_essence",
+    "tier": 16,
+    "required_skill": "crafting",
+    "required_level": 64,
+    "region": "Moonveil Necropolis",
+    "regions": [
+      "Moonveil Necropolis",
+      "Verdant Expanse"
+    ],
+    "use": "Salvage unequipped same-tier gear; consumed by advanced crafting",
+    "trade_policy": "bound",
+    "status": "implemented_initial_tuning",
+    "source": {
+      "type": "equipment_salvage",
+      "tier": 16
+    }
+  },
+  {
+    "id": "crafting_essence_17",
+    "name": "Tier 17 Crafting Essence",
+    "family": "crafting_essence",
+    "tier": 17,
+    "required_skill": "crafting",
+    "required_level": 71,
+    "region": "Moonveil Necropolis",
+    "regions": [
+      "Moonveil Necropolis",
+      "Verdant Expanse"
+    ],
+    "use": "Salvage unequipped same-tier gear; consumed by advanced crafting",
+    "trade_policy": "bound",
+    "status": "implemented_initial_tuning",
+    "source": {
+      "type": "equipment_salvage",
+      "tier": 17
+    }
+  },
+  {
+    "id": "crafting_essence_18",
+    "name": "Tier 18 Crafting Essence",
+    "family": "crafting_essence",
+    "tier": 18,
+    "required_skill": "crafting",
+    "required_level": 78,
+    "region": "Verdant Expanse",
+    "regions": [
+      "Verdant Expanse",
+      "Crystal Rift"
+    ],
+    "use": "Salvage unequipped same-tier gear; consumed by advanced crafting",
+    "trade_policy": "bound",
+    "status": "implemented_initial_tuning",
+    "source": {
+      "type": "equipment_salvage",
+      "tier": 18
+    }
+  },
+  {
+    "id": "crafting_essence_19",
+    "name": "Tier 19 Crafting Essence",
+    "family": "crafting_essence",
+    "tier": 19,
+    "required_skill": "crafting",
+    "required_level": 86,
+    "region": "Verdant Expanse",
+    "regions": [
+      "Verdant Expanse",
+      "Crystal Rift"
+    ],
+    "use": "Salvage unequipped same-tier gear; consumed by advanced crafting",
+    "trade_policy": "bound",
+    "status": "implemented_initial_tuning",
+    "source": {
+      "type": "equipment_salvage",
+      "tier": 19
+    }
+  },
+  {
+    "id": "crafting_essence_20",
+    "name": "Tier 20 Crafting Essence",
+    "family": "crafting_essence",
+    "tier": 20,
+    "required_skill": "crafting",
+    "required_level": 95,
+    "region": "Crystal Rift",
+    "regions": [
+      "Crystal Rift"
+    ],
+    "use": "Salvage unequipped same-tier gear; consumed by advanced crafting",
+    "trade_policy": "bound",
+    "status": "implemented_initial_tuning",
+    "source": {
+      "type": "equipment_salvage",
+      "tier": 20
+    }
+  },
+  {
+    "id": "crafting_pattern_07",
+    "name": "Tier 7 Specialist Pattern Fragment",
+    "family": "crafting_pattern",
+    "tier": 7,
+    "required_skill": "crafting",
+    "required_level": 20,
+    "region": "Tideglass Coast",
+    "regions": [
+      "Tideglass Coast",
+      "Thornwatch Marsh"
+    ],
+    "use": "Two fragments are consumed for each specialist craft",
+    "trade_policy": "bound",
+    "status": "implemented_initial_tuning",
+    "source": {
+      "type": "crafting_drop",
+      "zone_id": "sunken_archive",
+      "rank": "elite",
+      "chance": 0.25
+    }
+  },
+  {
+    "id": "crafting_pattern_08",
+    "name": "Tier 8 Specialist Pattern Fragment",
+    "family": "crafting_pattern",
+    "tier": 8,
+    "required_skill": "crafting",
+    "required_level": 24,
+    "region": "Thornwatch Marsh",
+    "regions": [
+      "Thornwatch Marsh",
+      "Sunken Archive"
+    ],
+    "use": "Two fragments are consumed for each specialist craft",
+    "trade_policy": "bound",
+    "status": "implemented_initial_tuning",
+    "source": {
+      "type": "crafting_drop",
+      "zone_id": "sunken_archive",
+      "rank": "elite",
+      "chance": 0.25
+    }
+  },
+  {
+    "id": "crafting_pattern_09",
+    "name": "Tier 9 Specialist Pattern Fragment",
+    "family": "crafting_pattern",
+    "tier": 9,
+    "required_skill": "crafting",
+    "required_level": 28,
+    "region": "Thornwatch Marsh",
+    "regions": [
+      "Thornwatch Marsh",
+      "Sunken Archive"
+    ],
+    "use": "Two fragments are consumed for each specialist craft",
+    "trade_policy": "bound",
+    "status": "implemented_initial_tuning",
+    "source": {
+      "type": "crafting_drop",
+      "zone_id": "stormpeak_range",
+      "rank": "elite",
+      "chance": 0.25
+    }
+  },
+  {
+    "id": "crafting_pattern_10",
+    "name": "Tier 10 Specialist Pattern Fragment",
+    "family": "crafting_pattern",
+    "tier": 10,
+    "required_skill": "crafting",
+    "required_level": 32,
+    "region": "Sunken Archive",
+    "regions": [
+      "Sunken Archive",
+      "Stormpeak Range"
+    ],
+    "use": "Two fragments are consumed for each specialist craft",
+    "trade_policy": "bound",
+    "status": "implemented_initial_tuning",
+    "source": {
+      "type": "crafting_drop",
+      "zone_id": "stormpeak_range",
+      "rank": "elite",
+      "chance": 0.25
+    }
+  },
+  {
+    "id": "crafting_pattern_11",
+    "name": "Tier 11 Specialist Pattern Fragment",
+    "family": "crafting_pattern",
+    "tier": 11,
+    "required_skill": "crafting",
+    "required_level": 37,
+    "region": "Sunken Archive",
+    "regions": [
+      "Sunken Archive",
+      "Stormpeak Range"
+    ],
+    "use": "Two fragments are consumed for each specialist craft",
+    "trade_policy": "bound",
+    "status": "implemented_initial_tuning",
+    "source": {
+      "type": "crafting_drop",
+      "zone_id": "obsidian_foundry",
+      "rank": "elite",
+      "chance": 0.25
+    }
+  },
+  {
+    "id": "crafting_pattern_12",
+    "name": "Tier 12 Specialist Pattern Fragment",
+    "family": "crafting_pattern",
+    "tier": 12,
+    "required_skill": "crafting",
+    "required_level": 42,
+    "region": "Stormpeak Range",
+    "regions": [
+      "Stormpeak Range",
+      "Obsidian Foundry"
+    ],
+    "use": "Two fragments are consumed for each specialist craft",
+    "trade_policy": "bound",
+    "status": "implemented_initial_tuning",
+    "source": {
+      "type": "crafting_drop",
+      "zone_id": "obsidian_foundry",
+      "rank": "elite",
+      "chance": 0.25
+    }
+  },
+  {
+    "id": "crafting_pattern_13",
+    "name": "Tier 13 Specialist Pattern Fragment",
+    "family": "crafting_pattern",
+    "tier": 13,
+    "required_skill": "crafting",
+    "required_level": 47,
+    "region": "Stormpeak Range",
+    "regions": [
+      "Stormpeak Range",
+      "Obsidian Foundry"
+    ],
+    "use": "Two fragments are consumed for each specialist craft",
+    "trade_policy": "bound",
+    "status": "implemented_initial_tuning",
+    "source": {
+      "type": "crafting_drop",
+      "zone_id": "moonveil_necropolis",
+      "rank": "elite",
+      "chance": 0.25
+    }
+  },
+  {
+    "id": "crafting_pattern_14",
+    "name": "Tier 14 Specialist Pattern Fragment",
+    "family": "crafting_pattern",
+    "tier": 14,
+    "required_skill": "crafting",
+    "required_level": 52,
+    "region": "Obsidian Foundry",
+    "regions": [
+      "Obsidian Foundry",
+      "Moonveil Necropolis"
+    ],
+    "use": "Two fragments are consumed for each specialist craft",
+    "trade_policy": "bound",
+    "status": "implemented_initial_tuning",
+    "source": {
+      "type": "crafting_drop",
+      "zone_id": "moonveil_necropolis",
+      "rank": "elite",
+      "chance": 0.25
+    }
+  },
+  {
+    "id": "crafting_blueprint_15",
+    "name": "Tier 15 Masterwork Blueprint",
+    "family": "crafting_blueprint",
+    "tier": 15,
+    "required_skill": "crafting",
+    "required_level": 58,
+    "region": "Obsidian Foundry",
+    "regions": [
+      "Obsidian Foundry",
+      "Moonveil Necropolis"
+    ],
+    "use": "Keep one to unlock all same-tier masterwork recipes; never consumed",
+    "trade_policy": "bound",
+    "status": "implemented_initial_tuning",
+    "source": {
+      "type": "crafting_drop",
+      "monster_id": "verdant_expanse_boss_01_the_root_king",
+      "chance": 1.0
+    }
+  },
+  {
+    "id": "crafting_component_15",
+    "name": "Tier 15 Masterwork Core",
+    "family": "crafting_component",
+    "tier": 15,
+    "required_skill": "crafting",
+    "required_level": 58,
+    "region": "Obsidian Foundry",
+    "regions": [
+      "Obsidian Foundry",
+      "Moonveil Necropolis"
+    ],
+    "use": "Named-boss component consumed by masterwork crafting",
+    "trade_policy": "bound",
+    "status": "implemented_initial_tuning",
+    "source": {
+      "type": "crafting_drop",
+      "monster_id": "verdant_expanse_boss_01_the_root_king",
+      "chance": 1.0
+    }
+  },
+  {
+    "id": "crafting_blueprint_16",
+    "name": "Tier 16 Masterwork Blueprint",
+    "family": "crafting_blueprint",
+    "tier": 16,
+    "required_skill": "crafting",
+    "required_level": 64,
+    "region": "Moonveil Necropolis",
+    "regions": [
+      "Moonveil Necropolis",
+      "Verdant Expanse"
+    ],
+    "use": "Keep one to unlock all same-tier masterwork recipes; never consumed",
+    "trade_policy": "bound",
+    "status": "implemented_initial_tuning",
+    "source": {
+      "type": "crafting_drop",
+      "monster_id": "verdant_expanse_boss_01_the_root_king",
+      "chance": 1.0
+    }
+  },
+  {
+    "id": "crafting_component_16",
+    "name": "Tier 16 Masterwork Core",
+    "family": "crafting_component",
+    "tier": 16,
+    "required_skill": "crafting",
+    "required_level": 64,
+    "region": "Moonveil Necropolis",
+    "regions": [
+      "Moonveil Necropolis",
+      "Verdant Expanse"
+    ],
+    "use": "Named-boss component consumed by masterwork crafting",
+    "trade_policy": "bound",
+    "status": "implemented_initial_tuning",
+    "source": {
+      "type": "crafting_drop",
+      "monster_id": "verdant_expanse_boss_01_the_root_king",
+      "chance": 1.0
+    }
+  },
+  {
+    "id": "crafting_blueprint_17",
+    "name": "Tier 17 Masterwork Blueprint",
+    "family": "crafting_blueprint",
+    "tier": 17,
+    "required_skill": "crafting",
+    "required_level": 71,
+    "region": "Moonveil Necropolis",
+    "regions": [
+      "Moonveil Necropolis",
+      "Verdant Expanse"
+    ],
+    "use": "Keep one to unlock all same-tier masterwork recipes; never consumed",
+    "trade_policy": "bound",
+    "status": "implemented_initial_tuning",
+    "source": {
+      "type": "crafting_drop",
+      "monster_id": "crystal_rift_boss_01_the_crystal_king",
+      "chance": 1.0
+    }
+  },
+  {
+    "id": "crafting_component_17",
+    "name": "Tier 17 Masterwork Core",
+    "family": "crafting_component",
+    "tier": 17,
+    "required_skill": "crafting",
+    "required_level": 71,
+    "region": "Moonveil Necropolis",
+    "regions": [
+      "Moonveil Necropolis",
+      "Verdant Expanse"
+    ],
+    "use": "Named-boss component consumed by masterwork crafting",
+    "trade_policy": "bound",
+    "status": "implemented_initial_tuning",
+    "source": {
+      "type": "crafting_drop",
+      "monster_id": "crystal_rift_boss_01_the_crystal_king",
+      "chance": 1.0
+    }
+  },
+  {
+    "id": "crafting_blueprint_18",
+    "name": "Tier 18 Masterwork Blueprint",
+    "family": "crafting_blueprint",
+    "tier": 18,
+    "required_skill": "crafting",
+    "required_level": 78,
+    "region": "Verdant Expanse",
+    "regions": [
+      "Verdant Expanse",
+      "Crystal Rift"
+    ],
+    "use": "Keep one to unlock all same-tier masterwork recipes; never consumed",
+    "trade_policy": "bound",
+    "status": "implemented_initial_tuning",
+    "source": {
+      "type": "crafting_drop",
+      "monster_id": "crystal_rift_boss_01_the_crystal_king",
+      "chance": 1.0
+    }
+  },
+  {
+    "id": "crafting_component_18",
+    "name": "Tier 18 Masterwork Core",
+    "family": "crafting_component",
+    "tier": 18,
+    "required_skill": "crafting",
+    "required_level": 78,
+    "region": "Verdant Expanse",
+    "regions": [
+      "Verdant Expanse",
+      "Crystal Rift"
+    ],
+    "use": "Named-boss component consumed by masterwork crafting",
+    "trade_policy": "bound",
+    "status": "implemented_initial_tuning",
+    "source": {
+      "type": "crafting_drop",
+      "monster_id": "crystal_rift_boss_01_the_crystal_king",
+      "chance": 1.0
+    }
+  },
+  {
+    "id": "crafting_blueprint_19",
+    "name": "Tier 19 Masterwork Blueprint",
+    "family": "crafting_blueprint",
+    "tier": 19,
+    "required_skill": "crafting",
+    "required_level": 86,
+    "region": "Verdant Expanse",
+    "regions": [
+      "Verdant Expanse",
+      "Crystal Rift"
+    ],
+    "use": "Keep one to unlock all same-tier masterwork recipes; never consumed",
+    "trade_policy": "bound",
+    "status": "implemented_initial_tuning",
+    "source": {
+      "type": "crafting_drop",
+      "monster_id": "voidborne_citadel_boss_01_the_null_commander",
+      "chance": 1.0
+    }
+  },
+  {
+    "id": "crafting_component_19",
+    "name": "Tier 19 Masterwork Core",
+    "family": "crafting_component",
+    "tier": 19,
+    "required_skill": "crafting",
+    "required_level": 86,
+    "region": "Verdant Expanse",
+    "regions": [
+      "Verdant Expanse",
+      "Crystal Rift"
+    ],
+    "use": "Named-boss component consumed by masterwork crafting",
+    "trade_policy": "bound",
+    "status": "implemented_initial_tuning",
+    "source": {
+      "type": "crafting_drop",
+      "monster_id": "voidborne_citadel_boss_01_the_null_commander",
+      "chance": 1.0
+    }
+  },
+  {
+    "id": "crafting_blueprint_20",
+    "name": "Tier 20 Masterwork Blueprint",
+    "family": "crafting_blueprint",
+    "tier": 20,
+    "required_skill": "crafting",
+    "required_level": 95,
+    "region": "Crystal Rift",
+    "regions": [
+      "Crystal Rift"
+    ],
+    "use": "Keep one to unlock all same-tier masterwork recipes; never consumed",
+    "trade_policy": "bound",
+    "status": "implemented_initial_tuning",
+    "source": {
+      "type": "crafting_drop",
+      "monster_id": "astral_wastes_boss_01_the_astral_devourer",
+      "chance": 1.0
+    }
+  },
+  {
+    "id": "crafting_component_20",
+    "name": "Tier 20 Masterwork Core",
+    "family": "crafting_component",
+    "tier": 20,
+    "required_skill": "crafting",
+    "required_level": 95,
+    "region": "Crystal Rift",
+    "regions": [
+      "Crystal Rift"
+    ],
+    "use": "Named-boss component consumed by masterwork crafting",
+    "trade_policy": "bound",
+    "status": "implemented_initial_tuning",
+    "source": {
+      "type": "crafting_drop",
+      "monster_id": "astral_wastes_boss_01_the_astral_devourer",
+      "chance": 1.0
+    }
   }
 ]

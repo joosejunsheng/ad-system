@@ -1,5 +1,16 @@
 # Project progress
 
+### 2026-12-21 — Existing crafted gear completed through tier 20
+
+Completed the 196 remaining existing recipes (280 total), preserving equipment identities, names, artwork and original raw ingredients. Added specialist/masterwork rolls, compatible primary attributes, disclosed ranges, elite fragments, retained boss blueprints, cores and same-tier salvage with explicit destruction confirmation. Crafting/salvage are atomic, combat-locked and owner-scoped replayable; instant crafting grants no XP. No framework/schema changes, live save changes, region activation or deployment.
+
+Affected: backend content/gear/crafting/salvage/loot/API and transaction/audit tests; frontend crafting API/view/salvage/material-art aliases and isolated browser fixture; canonical recipes/equipment/resources, generator reconciliation, validator, material tables, contract and decision 167. Separate existing workspace combat/art/naming changes are preserved.
+
+Verification: full backend tests with disposable PostgreSQL and vet passed; final targeted gear/transaction tests and frontend build passed. Browser fixture verified attribute payloads, blueprint locks and explicit salvage confirmation. Content reconciliation/identity/source checks passed; full content validator remains blocked by the existing missing equipment SVG tracker link. Boss comparison: 130 matchups, 650,000 held-out fights, no new crossing above 85%; largest normal gain 6.3 pp, all-cap stress gain 16.8 pp. The old Field Gear five-point guard failed, so advanced acceptance explicitly allows 10 pp normal/20 pp stress while retaining the 85% ceiling. See [full evidence and limitations](docs/gameplay/ADVANCED_CRAFTING_BALANCE_2026_12_21.md).
+
+Complete locally. Next: acquisition-time/economy and masterwork-value playtesting, existing boss-tuning gaps and separate recrafting work. Existing saved gear is not rerolled. Backend content reload is required to expose this implementation in a running server.
+
+
 ### 2026-12-20 — Natural regional equipment names
 
 Revised the uniform region/Elite/slot naming after founder feedback. Authored names use local materials, roles and landmarks alongside selected region names, with varied boss motifs. Explicit names live in tools/equipment_display_names.json and are applied by the generator naming module. Updated equipment data, readable table, art labels and preview. Crafted, hidden-boss and final-two-region names remain unchanged.
