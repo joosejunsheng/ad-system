@@ -1,5 +1,8 @@
 # Design decisions
 
+177. **Restore the public homepage and retain the original for comparison (user direction, 2026-12-21).** Visiting `/` must show the game introduction before registration, using the current logo and painted fantasy theme with cinematic presentation. Sign-in and registration are separate entry points; gameplay remains gated. Keep the old homepage available as an explicitly labelled reference, not as a source of live statistics or gameplay promises. The new page uses actual skill/region artwork and accurate eight-hour activity messaging, without mock live player counts or boss countdowns. A new hero landscape is permitted for this redesign.
+
+
 Recorded 2026-12-05, last updated 2026-12-18, Asia/Singapore. Confirmed means selected or explicitly stated by the user; proposed means a design default that still needs testing or approval.
 
 ## Confirmed requirements

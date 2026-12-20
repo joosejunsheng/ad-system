@@ -1,5 +1,14 @@
 # Project progress
 
+## Public homepage restoration (2026-12-21)
+
+Restored a public entrance at `/`; the whole-app AuthGate had hidden the original landing page. Added a cinematic homepage using the existing gold logo and painted assets, one new valley hero illustration, interactive region and visage previews, responsive navigation, and explicit `/login` and `/register` entry points. Gameplay stays behind AuthGate. Password-reset/email-verification paths retain their existing handling. The original design is available at `/reference/home`, visibly labelled as illustrative reference content; its demo numbers are not live game data. Reference interactions do not load or mutate a player account.
+
+Affected frontend files: `SiteRouter`, `siteRoute`, `HomePage`, `LegacyHome`, their styles, `main.tsx`, the AuthGate entry-mode/backlink changes, a route regression test, and `public/ui/landing/journey-hero.webp`. Source art/provenance: `docs/art/homepage/`. User-requested original design reference: `docs/design/homepage-reference/`.
+
+Verification: production build and three route regression tests pass. Browser review at desktop and 390px mobile confirmed the public homepage, no mobile horizontal overflow, menu opening/closing, region and visage selection, correct registration/sign-in tabs, homepage return link, and readable original-reference banner. No account was submitted and no deployment was performed. Other account, cleanup and content work in the shared workspace remains separate. Next: review the local homepage and deploy through the normal release workflow when requested.
+
+
 ### 2026-12-20 — Complete resource actors and regional gear redraws
 
 Generated and installed 18 remaining standing trees, 20 mineable ore deposits and all 30 requested Ironroot Quarry/Tideglass Coast gear redraws. The original Willow/Birch PNG masters and runtime files remain byte-for-byte unchanged. Shared skillArt mapping now selects every wood/ore resource in the timed HUD and Sanctuary Now card. Archived the two generic actor SVGs, all 30 previous gear masters/runtime PNGs/WebPs and prior size variants. Refreshed gear thumbnails and corrected the art manifest's current names/tiers and obsolete placeholder descriptions. Canonical gameplay data is unchanged.

@@ -1,5 +1,8 @@
 # Aetherdungeon
 
+The public site now opens on a cinematic fantasy homepage at `/`, with separate sign-in (`/login`), registration (`/register`) and game (`/play`) routes. The user-requested original design remains viewable at `/reference/home` for comparison; its illustrative demo content is not a gameplay contract. See [homepage reference notes](docs/design/homepage-reference/README.md).
+
+
 A desktop-browser idle fantasy MMO with deep skills, equipment crafting, player trading, and a permanent conversation-based story. Aetherdungeon is the working project label. The creator is building with AI assistance, including original generated artwork.
 
 This README is the development plan. [PROGRESS.md](PROGRESS.md) is the authoritative task-status and work-history file. Update both when the scope or next milestone changes; record changed product decisions in [docs/DECISIONS.md](docs/DECISIONS.md).
