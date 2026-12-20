@@ -246,7 +246,7 @@ Current art uses painted PNG masters and compressed WebP runtime images, includi
 175. **Hunt-ended notifications (user direction, 2026-12-20: "Add notifications when the hunt finishes").**
     - **Email** when a solo hunt ends while the player is away. A hunt's course is fixed at start, so a background job (every minute, only when accounts and `Mail.Mode` are set) plays the rest of each new solo hunt without saving and records when it will end, either the full 8 hours or the losing fight (`hunt_notifications`). At that time it emails "Your hunt in <zone> is complete" or "Your hero fell while hunting in <zone>" with a link to the game, at most once per hunt. Skipped when the player stopped or replaced the hunt, turned emails off, has not confirmed their email (decision 173), used the game in the last 3 minutes, or the email is over 6 hours late. Party hunts get no email (their end depends on other players).
     - **Browser alert** when a hunt ends while the game is open in a background tab, opt-in per browser (asks the browser's permission). While the tab is hidden and a hunt runs, the game checks hunt status every 2 minutes for this.
-    - **Setting:** a "When a hunt ends" strip on the Sanctuary: "Email me" (on by default, saved on the account: `huntEmails`, `POST /v1/api/account/notifications`) and "Alert in this browser" (off by default).
+    - **UI hidden (user direction, 2026-12-20):** hide the "When a hunt ends" settings strip because it pushes Sanctuary content outside the viewport. Keep email delivery, browser alert processing, saved preferences and the notification API intact. Existing browser opt-ins still apply; no preference is reset.
 
 ## Cleanup policy (176)
 

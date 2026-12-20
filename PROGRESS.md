@@ -1,5 +1,10 @@
 # Current project handoff
 
+## Hunt notification controls hidden (2026-12-20)
+
+Hidden the Sanctuary hunt-notification settings strip at the layout layer so it contributes no height or margin and cannot push the main content downward. Email delivery, browser alert hooks, saved preferences and notification APIs remain unchanged. Existing browser opt-ins continue to work. Change is limited to viewport.css; no backend or account mutation. Verification: production build passed with the existing dynamic-import warning. Browser check of the production Dashboard fixture at 1280×720 confirmed the strip has display:none and zero layout boxes; workspace scroll/client dimensions both match (1090×662), with no overflow. No live account or deployment used.
+
+
 ## Account-page monster previews (2026-12-21)
 
 Per the user's revised direction, login and registration show only the original fixed four Hearthmeadow monsters: Mossrat, Thornroot Treant, Mossback the Pantry Thief and Lantern Moth. Removed random selection, timed rotation and tab-change reselection to limit the artwork showcased publicly. Kept the larger 96px desktop/70px mobile frames and padding. This limits the account-page showcase; it does not add asset access control.
