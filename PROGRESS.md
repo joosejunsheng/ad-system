@@ -1,5 +1,12 @@
 # Project progress
 
+### 2026-12-20 — Play header hierarchy and mobile layout
+
+Aligned the page title with the main panel and the logo with the sidebar. Logo now returns to Sanctuary. Added a quiet section label, labeled gold wallet, grouped utility control and visible keyboard focus. Desktop retains its 58px height. Narrow screens use an 88px two-row header to keep title and wallet readable. Scoped rules live in playHeader.css.
+
+Production build passed with existing bundle/import warnings. Browser preview verified desktop and 390px mobile layouts, no horizontal overflow, and light/dark toggle. Live play required sign-in, so visual checks used the production header in the sample-data HUD fixture. Authenticated navigation was not exercised. Committed locally, no deployment.
+
+
 ### 2026-12-21 — Existing crafted gear completed through tier 20
 
 Completed the 196 remaining existing recipes (280 total), preserving equipment identities, names, artwork and original raw ingredients. Added specialist/masterwork rolls, compatible primary attributes, disclosed ranges, elite fragments, retained boss blueprints, cores and same-tier salvage with explicit destruction confirmation. Crafting/salvage are atomic, combat-locked and owner-scoped replayable; instant crafting grants no XP. No framework/schema changes, live save changes, region activation or deployment.
