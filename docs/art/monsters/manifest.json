@@ -8,16 +8,11 @@
       "rank": "normal",
       "family": "beast",
       "zone_id": "hearthmeadow",
-      "svg": "svg/hearthmeadow_normal_01_mossrat.svg",
+      "svg": "svg/hearthmeadow_normal_01_mossrat.png",
       "art_status": "painted_png_generated",
       "review_status": "individual_user_approval_pending",
       "integration_status": "frontend_mapped",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
       "master": "svg/hearthmeadow_normal_01_mossrat.png",
       "generation_record": "zone-1-2-generated.json"
@@ -28,16 +23,11 @@
       "rank": "normal",
       "family": "elemental",
       "zone_id": "hearthmeadow",
-      "svg": "svg/hearthmeadow_normal_02_thistle_sprite.svg",
+      "svg": "svg/hearthmeadow_normal_02_thistle_sprite.png",
       "art_status": "painted_png_generated",
       "review_status": "individual_user_approval_pending",
       "integration_status": "frontend_mapped",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
       "master": "svg/hearthmeadow_normal_02_thistle_sprite.png",
       "generation_record": "zone-1-2-generated.json"
@@ -48,16 +38,11 @@
       "rank": "normal",
       "family": "demon",
       "zone_id": "hearthmeadow",
-      "svg": "svg/hearthmeadow_normal_03_pantry_imp.svg",
+      "svg": "svg/hearthmeadow_normal_03_pantry_imp.png",
       "art_status": "painted_png_generated",
       "review_status": "individual_user_approval_pending",
       "integration_status": "frontend_mapped",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
       "master": "svg/hearthmeadow_normal_03_pantry_imp.png",
       "generation_record": "zone-1-2-generated.json"
@@ -68,16 +53,11 @@
       "rank": "normal",
       "family": "beast",
       "zone_id": "hearthmeadow",
-      "svg": "svg/hearthmeadow_normal_04_thornback_boar.svg",
+      "svg": "svg/hearthmeadow_normal_04_thornback_boar.png",
       "art_status": "painted_png_generated",
       "review_status": "individual_user_approval_pending",
       "integration_status": "frontend_mapped",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
       "master": "svg/hearthmeadow_normal_04_thornback_boar.png",
       "generation_record": "zone-1-2-generated.json"
@@ -92,14 +72,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "insect",
       "zone_index": 1,
-      "svg": "svg/hearthmeadow_normal_05_copper_beetle.svg",
+      "svg": "svg/hearthmeadow_normal_05_copper_beetle.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/hearthmeadow_normal_05_copper_beetle.png",
       "generation_record": "zone-1-2-generated.json"
     },
@@ -113,14 +88,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "insect",
       "zone_index": 1,
-      "svg": "svg/hearthmeadow_normal_06_lantern_moth.svg",
+      "svg": "svg/hearthmeadow_normal_06_lantern_moth.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/hearthmeadow_normal_06_lantern_moth.png",
       "generation_record": "zone-1-2-generated.json"
     },
@@ -134,14 +104,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "plant",
       "zone_index": 1,
-      "svg": "svg/hearthmeadow_normal_07_willow_rootlurker.svg",
+      "svg": "svg/hearthmeadow_normal_07_willow_rootlurker.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/hearthmeadow_normal_07_willow_rootlurker.png",
       "generation_record": "zone-1-2-generated.json"
     },
@@ -155,14 +120,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 1,
-      "svg": "svg/hearthmeadow_normal_08_hollow_wisp.svg",
+      "svg": "svg/hearthmeadow_normal_08_hollow_wisp.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/hearthmeadow_normal_08_hollow_wisp.png",
       "generation_record": "zone-1-2-generated.json"
     },
@@ -176,14 +136,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 1,
-      "svg": "svg/hearthmeadow_normal_09_meadow_hare.svg",
+      "svg": "svg/hearthmeadow_normal_09_meadow_hare.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/hearthmeadow_normal_09_meadow_hare.png",
       "generation_record": "zone-1-2-generated.json"
     },
@@ -197,14 +152,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 1,
-      "svg": "svg/hearthmeadow_normal_10_barrow_crow.svg",
+      "svg": "svg/hearthmeadow_normal_10_barrow_crow.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/hearthmeadow_normal_10_barrow_crow.png",
       "generation_record": "zone-1-2-generated.json"
     },
@@ -218,14 +168,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "dragonkin",
       "zone_index": 1,
-      "svg": "svg/hearthmeadow_normal_11_young_drakelet.svg",
+      "svg": "svg/hearthmeadow_normal_11_young_drakelet.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/hearthmeadow_normal_11_young_drakelet.png",
       "generation_record": "zone-1-2-generated.json"
     },
@@ -239,14 +184,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 1,
-      "svg": "svg/hearthmeadow_normal_12_bramble_warden.svg",
+      "svg": "svg/hearthmeadow_normal_12_bramble_warden.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/hearthmeadow_normal_12_bramble_warden.png",
       "generation_record": "zone-1-2-generated.json"
     },
@@ -260,14 +200,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "plant",
       "zone_index": 1,
-      "svg": "svg/hearthmeadow_elite_01_thornroot_treant.svg",
+      "svg": "svg/hearthmeadow_elite_01_thornroot_treant.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/hearthmeadow_elite_01_thornroot_treant.png",
       "generation_record": "zone-1-2-generated.json"
     },
@@ -281,14 +216,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 1,
-      "svg": "svg/hearthmeadow_elite_02_briarclaw_matriarch.svg",
+      "svg": "svg/hearthmeadow_elite_02_briarclaw_matriarch.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/hearthmeadow_elite_02_briarclaw_matriarch.png",
       "generation_record": "zone-1-2-generated.json"
     },
@@ -302,14 +232,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 1,
-      "svg": "svg/hearthmeadow_elite_03_copperhorn_charger.svg",
+      "svg": "svg/hearthmeadow_elite_03_copperhorn_charger.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/hearthmeadow_elite_03_copperhorn_charger.png",
       "generation_record": "zone-1-2-generated.json"
     },
@@ -323,14 +248,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "elemental",
       "zone_index": 1,
-      "svg": "svg/hearthmeadow_elite_04_old_well_warden.svg",
+      "svg": "svg/hearthmeadow_elite_04_old_well_warden.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/hearthmeadow_elite_04_old_well_warden.png",
       "generation_record": "zone-1-2-generated.json"
     },
@@ -340,16 +260,11 @@
       "rank": "boss",
       "family": "beast",
       "zone_id": "hearthmeadow",
-      "svg": "svg/hearthmeadow_boss_01_mossback_the_pantry_thief.svg",
+      "svg": "svg/hearthmeadow_boss_01_mossback_the_pantry_thief.png",
       "art_status": "painted_png_generated",
       "review_status": "individual_user_approval_pending",
       "integration_status": "frontend_mapped",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
       "master": "svg/hearthmeadow_boss_01_mossback_the_pantry_thief.png",
       "generation_record": "zone-1-2-generated.json"
@@ -360,16 +275,11 @@
       "rank": "boss",
       "family": "plant",
       "zone_id": "hearthmeadow",
-      "svg": "svg/hearthmeadow_boss_02_bramblehorn.svg",
+      "svg": "svg/hearthmeadow_boss_02_bramblehorn.png",
       "art_status": "painted_png_generated",
       "review_status": "individual_user_approval_pending",
       "integration_status": "frontend_mapped",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
       "master": "svg/hearthmeadow_boss_02_bramblehorn.png",
       "generation_record": "zone-1-2-generated.json"
@@ -384,14 +294,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 2,
-      "svg": "svg/ironroot_quarry_normal_01_mole.svg",
+      "svg": "svg/ironroot_quarry_normal_01_mole.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/ironroot_quarry_normal_01_mole.png",
       "generation_record": "zone-1-2-generated.json"
     },
@@ -405,14 +310,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 2,
-      "svg": "svg/ironroot_quarry_normal_02_harrier.svg",
+      "svg": "svg/ironroot_quarry_normal_02_harrier.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/ironroot_quarry_normal_02_harrier.png",
       "generation_record": "zone-1-2-generated.json"
     },
@@ -426,14 +326,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 2,
-      "svg": "svg/ironroot_quarry_normal_03_driller.svg",
+      "svg": "svg/ironroot_quarry_normal_03_driller.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/ironroot_quarry_normal_03_driller.png",
       "generation_record": "zone-1-2-generated.json"
     },
@@ -447,14 +342,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 2,
-      "svg": "svg/ironroot_quarry_normal_04_gnawer.svg",
+      "svg": "svg/ironroot_quarry_normal_04_gnawer.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/ironroot_quarry_normal_04_gnawer.png",
       "generation_record": "zone-1-2-generated.json"
     },
@@ -468,14 +358,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 2,
-      "svg": "svg/ironroot_quarry_normal_05_lizard.svg",
+      "svg": "svg/ironroot_quarry_normal_05_lizard.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/ironroot_quarry_normal_05_lizard.png",
       "generation_record": "zone-1-2-generated.json"
     },
@@ -489,14 +374,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 2,
-      "svg": "svg/ironroot_quarry_normal_06_wasp.svg",
+      "svg": "svg/ironroot_quarry_normal_06_wasp.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/ironroot_quarry_normal_06_wasp.png",
       "generation_record": "zone-1-2-generated.json"
     },
@@ -510,14 +390,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 2,
-      "svg": "svg/ironroot_quarry_normal_07_golem.svg",
+      "svg": "svg/ironroot_quarry_normal_07_golem.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/ironroot_quarry_normal_07_golem.png",
       "generation_record": "zone-1-2-generated.json"
     },
@@ -531,14 +406,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "elemental",
       "zone_index": 2,
-      "svg": "svg/ironroot_quarry_normal_08_spark.svg",
+      "svg": "svg/ironroot_quarry_normal_08_spark.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/ironroot_quarry_normal_08_spark.png",
       "generation_record": "zone-1-2-generated.json"
     },
@@ -552,14 +422,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 2,
-      "svg": "svg/ironroot_quarry_normal_09_rat.svg",
+      "svg": "svg/ironroot_quarry_normal_09_rat.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/ironroot_quarry_normal_09_rat.png",
       "generation_record": "zone-1-2-generated.json"
     },
@@ -573,14 +438,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 2,
-      "svg": "svg/ironroot_quarry_normal_10_mine.svg",
+      "svg": "svg/ironroot_quarry_normal_10_mine.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/ironroot_quarry_normal_10_mine.png",
       "generation_record": "zone-1-2-generated.json"
     },
@@ -594,14 +454,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 2,
-      "svg": "svg/ironroot_quarry_normal_11_bat.svg",
+      "svg": "svg/ironroot_quarry_normal_11_bat.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/ironroot_quarry_normal_11_bat.png",
       "generation_record": "zone-1-2-generated.json"
     },
@@ -615,14 +470,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "humanoid",
       "zone_index": 2,
-      "svg": "svg/ironroot_quarry_normal_12_gremlin.svg",
+      "svg": "svg/ironroot_quarry_normal_12_gremlin.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/ironroot_quarry_normal_12_gremlin.png",
       "generation_record": "zone-1-2-generated.json"
     },
@@ -636,14 +486,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 2,
-      "svg": "svg/ironroot_quarry_elite_01_forge_warden.svg",
+      "svg": "svg/ironroot_quarry_elite_01_forge_warden.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/ironroot_quarry_elite_01_forge_warden.png",
       "generation_record": "zone-1-2-generated.json"
     },
@@ -657,14 +502,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "elemental",
       "zone_index": 2,
-      "svg": "svg/ironroot_quarry_elite_02_quarry_siren.svg",
+      "svg": "svg/ironroot_quarry_elite_02_quarry_siren.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/ironroot_quarry_elite_02_quarry_siren.png",
       "generation_record": "zone-1-2-generated.json"
     },
@@ -678,14 +518,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 2,
-      "svg": "svg/ironroot_quarry_elite_03_razorwing_foreman.svg",
+      "svg": "svg/ironroot_quarry_elite_03_razorwing_foreman.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/ironroot_quarry_elite_03_razorwing_foreman.png",
       "generation_record": "zone-1-2-generated.json"
     },
@@ -699,14 +534,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 2,
-      "svg": "svg/ironroot_quarry_elite_04_molten_surveyor.svg",
+      "svg": "svg/ironroot_quarry_elite_04_molten_surveyor.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/ironroot_quarry_elite_04_molten_surveyor.png",
       "generation_record": "zone-1-2-generated.json"
     },
@@ -720,14 +550,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 2,
-      "svg": "svg/ironroot_quarry_boss_01_the_quarry_king.svg",
+      "svg": "svg/ironroot_quarry_boss_01_the_quarry_king.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/ironroot_quarry_boss_01_the_quarry_king.png",
       "generation_record": "zone-1-2-generated.json"
     },
@@ -741,14 +566,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 2,
-      "svg": "svg/ironroot_quarry_boss_02_the_deep_maw.svg",
+      "svg": "svg/ironroot_quarry_boss_02_the_deep_maw.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/ironroot_quarry_boss_02_the_deep_maw.png",
       "generation_record": "zone-1-2-generated.json"
     },
@@ -762,14 +582,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 3,
-      "svg": "svg/tideglass_coast_normal_01_crab.svg",
+      "svg": "svg/tideglass_coast_normal_01_crab.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/tideglass_coast_normal_01_crab.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -783,14 +598,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 3,
-      "svg": "svg/tideglass_coast_normal_02_gull.svg",
+      "svg": "svg/tideglass_coast_normal_02_gull.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/tideglass_coast_normal_02_gull.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -804,14 +614,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "elemental",
       "zone_index": 3,
-      "svg": "svg/tideglass_coast_normal_03_nymph.svg",
+      "svg": "svg/tideglass_coast_normal_03_nymph.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/tideglass_coast_normal_03_nymph.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -825,14 +630,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "plant",
       "zone_index": 3,
-      "svg": "svg/tideglass_coast_normal_04_stalker.svg",
+      "svg": "svg/tideglass_coast_normal_04_stalker.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/tideglass_coast_normal_04_stalker.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -846,14 +646,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 3,
-      "svg": "svg/tideglass_coast_normal_05_eel.svg",
+      "svg": "svg/tideglass_coast_normal_05_eel.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/tideglass_coast_normal_05_eel.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -867,14 +662,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 3,
-      "svg": "svg/tideglass_coast_normal_06_brute.svg",
+      "svg": "svg/tideglass_coast_normal_06_brute.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/tideglass_coast_normal_06_brute.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -888,14 +678,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 3,
-      "svg": "svg/tideglass_coast_normal_07_drone.svg",
+      "svg": "svg/tideglass_coast_normal_07_drone.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/tideglass_coast_normal_07_drone.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -909,14 +694,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 3,
-      "svg": "svg/tideglass_coast_normal_08_lurker.svg",
+      "svg": "svg/tideglass_coast_normal_08_lurker.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/tideglass_coast_normal_08_lurker.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -930,14 +710,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "elemental",
       "zone_index": 3,
-      "svg": "svg/tideglass_coast_normal_09_wisp.svg",
+      "svg": "svg/tideglass_coast_normal_09_wisp.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/tideglass_coast_normal_09_wisp.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -951,14 +726,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "undead",
       "zone_index": 3,
-      "svg": "svg/tideglass_coast_normal_10_raider.svg",
+      "svg": "svg/tideglass_coast_normal_10_raider.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/tideglass_coast_normal_10_raider.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -972,14 +742,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 3,
-      "svg": "svg/tideglass_coast_normal_11_ray.svg",
+      "svg": "svg/tideglass_coast_normal_11_ray.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/tideglass_coast_normal_11_ray.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -993,14 +758,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 3,
-      "svg": "svg/tideglass_coast_normal_12_mimic.svg",
+      "svg": "svg/tideglass_coast_normal_12_mimic.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/tideglass_coast_normal_12_mimic.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1014,14 +774,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 3,
-      "svg": "svg/tideglass_coast_elite_01_coral_bastion.svg",
+      "svg": "svg/tideglass_coast_elite_01_coral_bastion.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/tideglass_coast_elite_01_coral_bastion.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1035,14 +790,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "elemental",
       "zone_index": 3,
-      "svg": "svg/tideglass_coast_elite_02_stormwake_siren.svg",
+      "svg": "svg/tideglass_coast_elite_02_stormwake_siren.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/tideglass_coast_elite_02_stormwake_siren.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1056,14 +806,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 3,
-      "svg": "svg/tideglass_coast_elite_03_riptide_stalker.svg",
+      "svg": "svg/tideglass_coast_elite_03_riptide_stalker.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/tideglass_coast_elite_03_riptide_stalker.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1077,14 +822,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "undead",
       "zone_index": 3,
-      "svg": "svg/tideglass_coast_elite_04_saltforged_captain.svg",
+      "svg": "svg/tideglass_coast_elite_04_saltforged_captain.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/tideglass_coast_elite_04_saltforged_captain.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1098,14 +838,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 3,
-      "svg": "svg/tideglass_coast_boss_01_the_salt_leviathan.svg",
+      "svg": "svg/tideglass_coast_boss_01_the_salt_leviathan.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/tideglass_coast_boss_01_the_salt_leviathan.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1119,14 +854,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "elemental",
       "zone_index": 3,
-      "svg": "svg/tideglass_coast_boss_02_the_glass_reaper.svg",
+      "svg": "svg/tideglass_coast_boss_02_the_glass_reaper.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/tideglass_coast_boss_02_the_glass_reaper.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1140,14 +870,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 4,
-      "svg": "svg/thornwatch_marsh_normal_01_tortoise.svg",
+      "svg": "svg/thornwatch_marsh_normal_01_tortoise.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/thornwatch_marsh_normal_01_tortoise.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1161,14 +886,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "insect",
       "zone_index": 4,
-      "svg": "svg/thornwatch_marsh_normal_02_gnat.svg",
+      "svg": "svg/thornwatch_marsh_normal_02_gnat.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/thornwatch_marsh_normal_02_gnat.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1182,14 +902,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "humanoid",
       "zone_index": 4,
-      "svg": "svg/thornwatch_marsh_normal_03_hexer.svg",
+      "svg": "svg/thornwatch_marsh_normal_03_hexer.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/thornwatch_marsh_normal_03_hexer.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1203,14 +918,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 4,
-      "svg": "svg/thornwatch_marsh_normal_04_toad.svg",
+      "svg": "svg/thornwatch_marsh_normal_04_toad.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/thornwatch_marsh_normal_04_toad.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1224,14 +934,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "plant",
       "zone_index": 4,
-      "svg": "svg/thornwatch_marsh_normal_05_stalker.svg",
+      "svg": "svg/thornwatch_marsh_normal_05_stalker.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/thornwatch_marsh_normal_05_stalker.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1245,14 +950,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 4,
-      "svg": "svg/thornwatch_marsh_normal_06_crocodile.svg",
+      "svg": "svg/thornwatch_marsh_normal_06_crocodile.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/thornwatch_marsh_normal_06_crocodile.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1266,14 +966,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "undead",
       "zone_index": 4,
-      "svg": "svg/thornwatch_marsh_normal_07_husk.svg",
+      "svg": "svg/thornwatch_marsh_normal_07_husk.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/thornwatch_marsh_normal_07_husk.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1287,14 +982,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 4,
-      "svg": "svg/thornwatch_marsh_normal_08_siltworm.svg",
+      "svg": "svg/thornwatch_marsh_normal_08_siltworm.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/thornwatch_marsh_normal_08_siltworm.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1308,14 +998,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 4,
-      "svg": "svg/thornwatch_marsh_normal_09_kite.svg",
+      "svg": "svg/thornwatch_marsh_normal_09_kite.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/thornwatch_marsh_normal_09_kite.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1329,14 +1014,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "elemental",
       "zone_index": 4,
-      "svg": "svg/thornwatch_marsh_normal_10_wisp.svg",
+      "svg": "svg/thornwatch_marsh_normal_10_wisp.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/thornwatch_marsh_normal_10_wisp.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1350,14 +1030,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "undead",
       "zone_index": 4,
-      "svg": "svg/thornwatch_marsh_normal_11_ghoul.svg",
+      "svg": "svg/thornwatch_marsh_normal_11_ghoul.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/thornwatch_marsh_normal_11_ghoul.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1371,14 +1046,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "ooze",
       "zone_index": 4,
-      "svg": "svg/thornwatch_marsh_normal_12_slime.svg",
+      "svg": "svg/thornwatch_marsh_normal_12_slime.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/thornwatch_marsh_normal_12_slime.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1392,14 +1062,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 4,
-      "svg": "svg/thornwatch_marsh_elite_01_rotfen_behemoth.svg",
+      "svg": "svg/thornwatch_marsh_elite_01_rotfen_behemoth.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/thornwatch_marsh_elite_01_rotfen_behemoth.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1413,14 +1078,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "humanoid",
       "zone_index": 4,
-      "svg": "svg/thornwatch_marsh_elite_02_plagueglass_witch.svg",
+      "svg": "svg/thornwatch_marsh_elite_02_plagueglass_witch.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/thornwatch_marsh_elite_02_plagueglass_witch.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1434,14 +1094,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "insect",
       "zone_index": 4,
-      "svg": "svg/thornwatch_marsh_elite_03_needlewing_broodmother.svg",
+      "svg": "svg/thornwatch_marsh_elite_03_needlewing_broodmother.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/thornwatch_marsh_elite_03_needlewing_broodmother.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1455,14 +1110,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "undead",
       "zone_index": 4,
-      "svg": "svg/thornwatch_marsh_elite_04_mirewatch_reaper.svg",
+      "svg": "svg/thornwatch_marsh_elite_04_mirewatch_reaper.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/thornwatch_marsh_elite_04_mirewatch_reaper.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1476,14 +1126,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 4,
-      "svg": "svg/thornwatch_marsh_boss_01_the_bog_hydra.svg",
+      "svg": "svg/thornwatch_marsh_boss_01_the_bog_hydra.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/thornwatch_marsh_boss_01_the_bog_hydra.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1497,14 +1142,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "plant",
       "zone_index": 4,
-      "svg": "svg/thornwatch_marsh_boss_02_the_thorn_king.svg",
+      "svg": "svg/thornwatch_marsh_boss_02_the_thorn_king.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/thornwatch_marsh_boss_02_the_thorn_king.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1518,14 +1158,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 5,
-      "svg": "svg/sunken_archive_normal_01_sentinel.svg",
+      "svg": "svg/sunken_archive_normal_01_sentinel.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/sunken_archive_normal_01_sentinel.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1539,14 +1174,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 5,
-      "svg": "svg/sunken_archive_normal_02_familiar.svg",
+      "svg": "svg/sunken_archive_normal_02_familiar.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/sunken_archive_normal_02_familiar.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1560,14 +1190,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "undead",
       "zone_index": 5,
-      "svg": "svg/sunken_archive_normal_03_curator.svg",
+      "svg": "svg/sunken_archive_normal_03_curator.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/sunken_archive_normal_03_curator.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1581,14 +1206,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 5,
-      "svg": "svg/sunken_archive_normal_04_gnawer.svg",
+      "svg": "svg/sunken_archive_normal_04_gnawer.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/sunken_archive_normal_04_gnawer.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1602,14 +1222,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "elemental",
       "zone_index": 5,
-      "svg": "svg/sunken_archive_normal_05_eel.svg",
+      "svg": "svg/sunken_archive_normal_05_eel.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/sunken_archive_normal_05_eel.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1623,14 +1238,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 5,
-      "svg": "svg/sunken_archive_normal_06_golem.svg",
+      "svg": "svg/sunken_archive_normal_06_golem.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/sunken_archive_normal_06_golem.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1644,14 +1254,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 5,
-      "svg": "svg/sunken_archive_normal_07_mimic.svg",
+      "svg": "svg/sunken_archive_normal_07_mimic.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/sunken_archive_normal_07_mimic.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1665,14 +1270,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "undead",
       "zone_index": 5,
-      "svg": "svg/sunken_archive_normal_08_archer.svg",
+      "svg": "svg/sunken_archive_normal_08_archer.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/sunken_archive_normal_08_archer.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1686,14 +1286,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "undead",
       "zone_index": 5,
-      "svg": "svg/sunken_archive_normal_09_scholar.svg",
+      "svg": "svg/sunken_archive_normal_09_scholar.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/sunken_archive_normal_09_scholar.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1707,14 +1302,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "elemental",
       "zone_index": 5,
-      "svg": "svg/sunken_archive_normal_10_wisp.svg",
+      "svg": "svg/sunken_archive_normal_10_wisp.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/sunken_archive_normal_10_wisp.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1728,14 +1318,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "insect",
       "zone_index": 5,
-      "svg": "svg/sunken_archive_normal_11_scarab.svg",
+      "svg": "svg/sunken_archive_normal_11_scarab.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/sunken_archive_normal_11_scarab.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1749,14 +1334,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 5,
-      "svg": "svg/sunken_archive_normal_12_folio.svg",
+      "svg": "svg/sunken_archive_normal_12_folio.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/sunken_archive_normal_12_folio.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1770,14 +1350,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 5,
-      "svg": "svg/sunken_archive_elite_01_grand_indexer.svg",
+      "svg": "svg/sunken_archive_elite_01_grand_indexer.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/sunken_archive_elite_01_grand_indexer.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1791,14 +1366,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "undead",
       "zone_index": 5,
-      "svg": "svg/sunken_archive_elite_02_abyssal_lecturer.svg",
+      "svg": "svg/sunken_archive_elite_02_abyssal_lecturer.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/sunken_archive_elite_02_abyssal_lecturer.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1812,14 +1382,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 5,
-      "svg": "svg/sunken_archive_elite_03_margin_stalker.svg",
+      "svg": "svg/sunken_archive_elite_03_margin_stalker.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/sunken_archive_elite_03_margin_stalker.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1833,14 +1398,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "undead",
       "zone_index": 5,
-      "svg": "svg/sunken_archive_elite_04_flooded_archivist.svg",
+      "svg": "svg/sunken_archive_elite_04_flooded_archivist.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/sunken_archive_elite_04_flooded_archivist.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1854,14 +1414,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 5,
-      "svg": "svg/sunken_archive_boss_01_the_black_tome.svg",
+      "svg": "svg/sunken_archive_boss_01_the_black_tome.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/sunken_archive_boss_01_the_black_tome.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1875,14 +1430,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "undead",
       "zone_index": 5,
-      "svg": "svg/sunken_archive_boss_02_the_drowned_librarian.svg",
+      "svg": "svg/sunken_archive_boss_02_the_drowned_librarian.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/sunken_archive_boss_02_the_drowned_librarian.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1896,14 +1446,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 6,
-      "svg": "svg/stormpeak_range_normal_01_ram.svg",
+      "svg": "svg/stormpeak_range_normal_01_ram.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/stormpeak_range_normal_01_ram.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1917,14 +1462,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 6,
-      "svg": "svg/stormpeak_range_normal_02_roc.svg",
+      "svg": "svg/stormpeak_range_normal_02_roc.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/stormpeak_range_normal_02_roc.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1938,14 +1478,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "elemental",
       "zone_index": 6,
-      "svg": "svg/stormpeak_range_normal_03_wisp.svg",
+      "svg": "svg/stormpeak_range_normal_03_wisp.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/stormpeak_range_normal_03_wisp.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1959,14 +1494,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 6,
-      "svg": "svg/stormpeak_range_normal_04_lynx.svg",
+      "svg": "svg/stormpeak_range_normal_04_lynx.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/stormpeak_range_normal_04_lynx.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -1980,14 +1510,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "dragonkin",
       "zone_index": 6,
-      "svg": "svg/stormpeak_range_normal_05_drake.svg",
+      "svg": "svg/stormpeak_range_normal_05_drake.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/stormpeak_range_normal_05_drake.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -2001,14 +1526,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 6,
-      "svg": "svg/stormpeak_range_normal_06_yak.svg",
+      "svg": "svg/stormpeak_range_normal_06_yak.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/stormpeak_range_normal_06_yak.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -2022,14 +1542,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 6,
-      "svg": "svg/stormpeak_range_normal_07_golem.svg",
+      "svg": "svg/stormpeak_range_normal_07_golem.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/stormpeak_range_normal_07_golem.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -2043,14 +1558,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "humanoid",
       "zone_index": 6,
-      "svg": "svg/stormpeak_range_normal_08_stormhunter.svg",
+      "svg": "svg/stormpeak_range_normal_08_stormhunter.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/stormpeak_range_normal_08_stormhunter.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -2064,14 +1574,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "undead",
       "zone_index": 6,
-      "svg": "svg/stormpeak_range_normal_09_husk.svg",
+      "svg": "svg/stormpeak_range_normal_09_husk.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/stormpeak_range_normal_09_husk.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -2085,14 +1590,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "elemental",
       "zone_index": 6,
-      "svg": "svg/stormpeak_range_normal_10_sprite.svg",
+      "svg": "svg/stormpeak_range_normal_10_sprite.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/stormpeak_range_normal_10_sprite.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -2106,14 +1606,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 6,
-      "svg": "svg/stormpeak_range_normal_11_condor.svg",
+      "svg": "svg/stormpeak_range_normal_11_condor.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/stormpeak_range_normal_11_condor.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -2127,14 +1622,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 6,
-      "svg": "svg/stormpeak_range_normal_12_ibex.svg",
+      "svg": "svg/stormpeak_range_normal_12_ibex.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/stormpeak_range_normal_12_ibex.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -2148,14 +1638,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 6,
-      "svg": "svg/stormpeak_range_elite_01_tempest_titan.svg",
+      "svg": "svg/stormpeak_range_elite_01_tempest_titan.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/stormpeak_range_elite_01_tempest_titan.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -2169,14 +1654,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "humanoid",
       "zone_index": 6,
-      "svg": "svg/stormpeak_range_elite_02_froststorm_oracle.svg",
+      "svg": "svg/stormpeak_range_elite_02_froststorm_oracle.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/stormpeak_range_elite_02_froststorm_oracle.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -2190,14 +1670,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 6,
-      "svg": "svg/stormpeak_range_elite_03_skyfang_alpha.svg",
+      "svg": "svg/stormpeak_range_elite_03_skyfang_alpha.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/stormpeak_range_elite_03_skyfang_alpha.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -2211,14 +1686,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "humanoid",
       "zone_index": 6,
-      "svg": "svg/stormpeak_range_elite_04_thunderclad_champion.svg",
+      "svg": "svg/stormpeak_range_elite_04_thunderclad_champion.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/stormpeak_range_elite_04_thunderclad_champion.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -2232,14 +1702,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "dragonkin",
       "zone_index": 6,
-      "svg": "svg/stormpeak_range_boss_01_the_storm_crown.svg",
+      "svg": "svg/stormpeak_range_boss_01_the_storm_crown.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/stormpeak_range_boss_01_the_storm_crown.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -2253,14 +1718,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "elemental",
       "zone_index": 6,
-      "svg": "svg/stormpeak_range_boss_02_the_white_death.svg",
+      "svg": "svg/stormpeak_range_boss_02_the_white_death.png",
       "visual_review": "reviewed_all_roster_sheets_and_rank_ladders",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/stormpeak_range_boss_02_the_white_death.png",
       "generation_record": "zone-3-6-generated.json"
     },
@@ -2274,13 +1734,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 7,
-      "svg": "svg/obsidian_foundry_normal_01_hound.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/obsidian_foundry_normal_01_hound.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/obsidian_foundry_normal_01_hound.png",
       "generation_record": "remaining-painted-generated.json"
@@ -2295,13 +1750,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 7,
-      "svg": "svg/obsidian_foundry_normal_02_drone.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/obsidian_foundry_normal_02_drone.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/obsidian_foundry_normal_02_drone.png",
       "generation_record": "remaining-painted-generated.json"
@@ -2316,13 +1766,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "elemental",
       "zone_index": 7,
-      "svg": "svg/obsidian_foundry_normal_03_wisp.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/obsidian_foundry_normal_03_wisp.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/obsidian_foundry_normal_03_wisp.png",
       "generation_record": "remaining-painted-generated.json"
@@ -2337,13 +1782,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 7,
-      "svg": "svg/obsidian_foundry_normal_04_skitterer.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/obsidian_foundry_normal_04_skitterer.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/obsidian_foundry_normal_04_skitterer.png",
       "generation_record": "remaining-painted-generated.json"
@@ -2358,13 +1798,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 7,
-      "svg": "svg/obsidian_foundry_normal_05_serpent.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/obsidian_foundry_normal_05_serpent.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/obsidian_foundry_normal_05_serpent.png",
       "generation_record": "remaining-painted-generated.json"
@@ -2379,13 +1814,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 7,
-      "svg": "svg/obsidian_foundry_normal_06_brute.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/obsidian_foundry_normal_06_brute.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/obsidian_foundry_normal_06_brute.png",
       "generation_record": "remaining-painted-generated.json"
@@ -2400,13 +1830,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 7,
-      "svg": "svg/obsidian_foundry_normal_07_guardian.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/obsidian_foundry_normal_07_guardian.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/obsidian_foundry_normal_07_guardian.png",
       "generation_record": "remaining-painted-generated.json"
@@ -2421,13 +1846,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "humanoid",
       "zone_index": 7,
-      "svg": "svg/obsidian_foundry_normal_08_rifleman.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/obsidian_foundry_normal_08_rifleman.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/obsidian_foundry_normal_08_rifleman.png",
       "generation_record": "remaining-painted-generated.json"
@@ -2442,13 +1862,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "undead",
       "zone_index": 7,
-      "svg": "svg/obsidian_foundry_normal_09_husk.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/obsidian_foundry_normal_09_husk.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/obsidian_foundry_normal_09_husk.png",
       "generation_record": "remaining-painted-generated.json"
@@ -2463,13 +1878,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "elemental",
       "zone_index": 7,
-      "svg": "svg/obsidian_foundry_normal_10_spark.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/obsidian_foundry_normal_10_spark.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/obsidian_foundry_normal_10_spark.png",
       "generation_record": "remaining-painted-generated.json"
@@ -2484,13 +1894,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "insect",
       "zone_index": 7,
-      "svg": "svg/obsidian_foundry_normal_11_beetle.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/obsidian_foundry_normal_11_beetle.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/obsidian_foundry_normal_11_beetle.png",
       "generation_record": "remaining-painted-generated.json"
@@ -2505,13 +1910,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "undead",
       "zone_index": 7,
-      "svg": "svg/obsidian_foundry_normal_12_shade.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/obsidian_foundry_normal_12_shade.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/obsidian_foundry_normal_12_shade.png",
       "generation_record": "remaining-painted-generated.json"
@@ -2526,13 +1926,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 7,
-      "svg": "svg/obsidian_foundry_elite_01_obsidian_juggernaut.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/obsidian_foundry_elite_01_obsidian_juggernaut.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/obsidian_foundry_elite_01_obsidian_juggernaut.png",
       "generation_record": "remaining-painted-generated.json"
@@ -2547,13 +1942,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "elemental",
       "zone_index": 7,
-      "svg": "svg/obsidian_foundry_elite_02_crucible_seer.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/obsidian_foundry_elite_02_crucible_seer.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/obsidian_foundry_elite_02_crucible_seer.png",
       "generation_record": "remaining-painted-generated.json"
@@ -2568,13 +1958,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "humanoid",
       "zone_index": 7,
-      "svg": "svg/obsidian_foundry_elite_03_sootstep_executioner.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/obsidian_foundry_elite_03_sootstep_executioner.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/obsidian_foundry_elite_03_sootstep_executioner.png",
       "generation_record": "remaining-painted-generated.json"
@@ -2589,13 +1974,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 7,
-      "svg": "svg/obsidian_foundry_elite_04_forgeheart_marshal.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/obsidian_foundry_elite_04_forgeheart_marshal.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/obsidian_foundry_elite_04_forgeheart_marshal.png",
       "generation_record": "remaining-painted-generated.json"
@@ -2610,13 +1990,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 7,
-      "svg": "svg/obsidian_foundry_boss_01_the_world_anvil.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/obsidian_foundry_boss_01_the_world_anvil.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/obsidian_foundry_boss_01_the_world_anvil.png",
       "generation_record": "remaining-painted-generated.json"
@@ -2631,13 +2006,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "elemental",
       "zone_index": 7,
-      "svg": "svg/obsidian_foundry_boss_02_the_cinder_emperor.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/obsidian_foundry_boss_02_the_cinder_emperor.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/obsidian_foundry_boss_02_the_cinder_emperor.png",
       "generation_record": "remaining-painted-generated.json"
@@ -2652,13 +2022,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "undead",
       "zone_index": 8,
-      "svg": "svg/moonveil_necropolis_normal_01_revenant.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/moonveil_necropolis_normal_01_revenant.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/moonveil_necropolis_normal_01_revenant.png",
       "generation_record": "remaining-painted-generated.json"
@@ -2673,13 +2038,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 8,
-      "svg": "svg/moonveil_necropolis_normal_02_moonbat.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/moonveil_necropolis_normal_02_moonbat.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/moonveil_necropolis_normal_02_moonbat.png",
       "generation_record": "remaining-painted-generated.json"
@@ -2694,13 +2054,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "undead",
       "zone_index": 8,
-      "svg": "svg/moonveil_necropolis_normal_03_specter.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/moonveil_necropolis_normal_03_specter.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/moonveil_necropolis_normal_03_specter.png",
       "generation_record": "remaining-painted-generated.json"
@@ -2715,13 +2070,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "undead",
       "zone_index": 8,
-      "svg": "svg/moonveil_necropolis_normal_04_skulker.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/moonveil_necropolis_normal_04_skulker.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/moonveil_necropolis_normal_04_skulker.png",
       "generation_record": "remaining-painted-generated.json"
@@ -2736,13 +2086,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "elemental",
       "zone_index": 8,
-      "svg": "svg/moonveil_necropolis_normal_05_soulflame.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/moonveil_necropolis_normal_05_soulflame.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/moonveil_necropolis_normal_05_soulflame.png",
       "generation_record": "remaining-painted-generated.json"
@@ -2757,13 +2102,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "undead",
       "zone_index": 8,
-      "svg": "svg/moonveil_necropolis_normal_06_tombbreaker.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/moonveil_necropolis_normal_06_tombbreaker.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/moonveil_necropolis_normal_06_tombbreaker.png",
       "generation_record": "remaining-painted-generated.json"
@@ -2778,13 +2118,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 8,
-      "svg": "svg/moonveil_necropolis_normal_07_mimic.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/moonveil_necropolis_normal_07_mimic.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/moonveil_necropolis_normal_07_mimic.png",
       "generation_record": "remaining-painted-generated.json"
@@ -2799,13 +2134,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "undead",
       "zone_index": 8,
-      "svg": "svg/moonveil_necropolis_normal_08_archer.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/moonveil_necropolis_normal_08_archer.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/moonveil_necropolis_normal_08_archer.png",
       "generation_record": "remaining-painted-generated.json"
@@ -2820,13 +2150,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "undead",
       "zone_index": 8,
-      "svg": "svg/moonveil_necropolis_normal_09_shade.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/moonveil_necropolis_normal_09_shade.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/moonveil_necropolis_normal_09_shade.png",
       "generation_record": "remaining-painted-generated.json"
@@ -2841,13 +2166,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "elemental",
       "zone_index": 8,
-      "svg": "svg/moonveil_necropolis_normal_10_wisp.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/moonveil_necropolis_normal_10_wisp.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/moonveil_necropolis_normal_10_wisp.png",
       "generation_record": "remaining-painted-generated.json"
@@ -2862,13 +2182,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "insect",
       "zone_index": 8,
-      "svg": "svg/moonveil_necropolis_normal_11_scarab.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/moonveil_necropolis_normal_11_scarab.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/moonveil_necropolis_normal_11_scarab.png",
       "generation_record": "remaining-painted-generated.json"
@@ -2883,13 +2198,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "undead",
       "zone_index": 8,
-      "svg": "svg/moonveil_necropolis_normal_12_priest.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/moonveil_necropolis_normal_12_priest.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/moonveil_necropolis_normal_12_priest.png",
       "generation_record": "remaining-painted-generated.json"
@@ -2904,13 +2214,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 8,
-      "svg": "svg/moonveil_necropolis_elite_01_mausoleum_guardian.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/moonveil_necropolis_elite_01_mausoleum_guardian.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/moonveil_necropolis_elite_01_mausoleum_guardian.png",
       "generation_record": "remaining-painted-generated.json"
@@ -2925,13 +2230,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "undead",
       "zone_index": 8,
-      "svg": "svg/moonveil_necropolis_elite_02_moonveil_necromancer.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/moonveil_necropolis_elite_02_moonveil_necromancer.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/moonveil_necropolis_elite_02_moonveil_necromancer.png",
       "generation_record": "remaining-painted-generated.json"
@@ -2946,13 +2246,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "undead",
       "zone_index": 8,
-      "svg": "svg/moonveil_necropolis_elite_03_gravewind_assassin.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/moonveil_necropolis_elite_03_gravewind_assassin.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/moonveil_necropolis_elite_03_gravewind_assassin.png",
       "generation_record": "remaining-painted-generated.json"
@@ -2967,13 +2262,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "undead",
       "zone_index": 8,
-      "svg": "svg/moonveil_necropolis_elite_04_crypt_lord.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/moonveil_necropolis_elite_04_crypt_lord.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/moonveil_necropolis_elite_04_crypt_lord.png",
       "generation_record": "remaining-painted-generated.json"
@@ -2988,13 +2278,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "undead",
       "zone_index": 8,
-      "svg": "svg/moonveil_necropolis_boss_01_the_pale_regent.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/moonveil_necropolis_boss_01_the_pale_regent.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/moonveil_necropolis_boss_01_the_pale_regent.png",
       "generation_record": "remaining-painted-generated.json"
@@ -3009,13 +2294,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "aberration",
       "zone_index": 8,
-      "svg": "svg/moonveil_necropolis_boss_02_the_moon_eater.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/moonveil_necropolis_boss_02_the_moon_eater.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/moonveil_necropolis_boss_02_the_moon_eater.png",
       "generation_record": "remaining-painted-generated.json"
@@ -3030,13 +2310,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 9,
-      "svg": "svg/verdant_expanse_normal_01_gorilla.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/verdant_expanse_normal_01_gorilla.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/verdant_expanse_normal_01_gorilla.png",
       "generation_record": "remaining-painted-generated.json"
@@ -3051,13 +2326,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "insect",
       "zone_index": 9,
-      "svg": "svg/verdant_expanse_normal_02_mantis.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/verdant_expanse_normal_02_mantis.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/verdant_expanse_normal_02_mantis.png",
       "generation_record": "remaining-painted-generated.json"
@@ -3072,13 +2342,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "plant",
       "zone_index": 9,
-      "svg": "svg/verdant_expanse_normal_03_oracle.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/verdant_expanse_normal_03_oracle.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/verdant_expanse_normal_03_oracle.png",
       "generation_record": "remaining-painted-generated.json"
@@ -3093,13 +2358,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 9,
-      "svg": "svg/verdant_expanse_normal_04_thorncat.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/verdant_expanse_normal_04_thorncat.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/verdant_expanse_normal_04_thorncat.png",
       "generation_record": "remaining-painted-generated.json"
@@ -3114,13 +2374,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "plant",
       "zone_index": 9,
-      "svg": "svg/verdant_expanse_normal_05_sunspore.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/verdant_expanse_normal_05_sunspore.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/verdant_expanse_normal_05_sunspore.png",
       "generation_record": "remaining-painted-generated.json"
@@ -3135,13 +2390,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 9,
-      "svg": "svg/verdant_expanse_normal_06_brute.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/verdant_expanse_normal_06_brute.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/verdant_expanse_normal_06_brute.png",
       "generation_record": "remaining-painted-generated.json"
@@ -3156,13 +2406,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "plant",
       "zone_index": 9,
-      "svg": "svg/verdant_expanse_normal_07_guardian.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/verdant_expanse_normal_07_guardian.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/verdant_expanse_normal_07_guardian.png",
       "generation_record": "remaining-painted-generated.json"
@@ -3177,13 +2422,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "humanoid",
       "zone_index": 9,
-      "svg": "svg/verdant_expanse_normal_08_stalker.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/verdant_expanse_normal_08_stalker.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/verdant_expanse_normal_08_stalker.png",
       "generation_record": "remaining-painted-generated.json"
@@ -3198,13 +2438,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "undead",
       "zone_index": 9,
-      "svg": "svg/verdant_expanse_normal_09_husk.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/verdant_expanse_normal_09_husk.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/verdant_expanse_normal_09_husk.png",
       "generation_record": "remaining-painted-generated.json"
@@ -3219,13 +2454,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "elemental",
       "zone_index": 9,
-      "svg": "svg/verdant_expanse_normal_10_sprite.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/verdant_expanse_normal_10_sprite.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/verdant_expanse_normal_10_sprite.png",
       "generation_record": "remaining-painted-generated.json"
@@ -3240,13 +2470,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "insect",
       "zone_index": 9,
-      "svg": "svg/verdant_expanse_normal_11_beetle.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/verdant_expanse_normal_11_beetle.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/verdant_expanse_normal_11_beetle.png",
       "generation_record": "remaining-painted-generated.json"
@@ -3261,13 +2486,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "ooze",
       "zone_index": 9,
-      "svg": "svg/verdant_expanse_normal_12_slime.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/verdant_expanse_normal_12_slime.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/verdant_expanse_normal_12_slime.png",
       "generation_record": "remaining-painted-generated.json"
@@ -3282,13 +2502,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "plant",
       "zone_index": 9,
-      "svg": "svg/verdant_expanse_elite_01_elder_ironbark.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/verdant_expanse_elite_01_elder_ironbark.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/verdant_expanse_elite_01_elder_ironbark.png",
       "generation_record": "remaining-painted-generated.json"
@@ -3303,13 +2518,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "plant",
       "zone_index": 9,
-      "svg": "svg/verdant_expanse_elite_02_venom_bloom_seer.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/verdant_expanse_elite_02_venom_bloom_seer.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/verdant_expanse_elite_02_venom_bloom_seer.png",
       "generation_record": "remaining-painted-generated.json"
@@ -3324,13 +2534,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 9,
-      "svg": "svg/verdant_expanse_elite_03_razorvine_panther.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/verdant_expanse_elite_03_razorvine_panther.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/verdant_expanse_elite_03_razorvine_panther.png",
       "generation_record": "remaining-painted-generated.json"
@@ -3345,13 +2550,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "humanoid",
       "zone_index": 9,
-      "svg": "svg/verdant_expanse_elite_04_primal_warchief.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/verdant_expanse_elite_04_primal_warchief.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/verdant_expanse_elite_04_primal_warchief.png",
       "generation_record": "remaining-painted-generated.json"
@@ -3366,13 +2566,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "plant",
       "zone_index": 9,
-      "svg": "svg/verdant_expanse_boss_01_the_root_king.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/verdant_expanse_boss_01_the_root_king.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/verdant_expanse_boss_01_the_root_king.png",
       "generation_record": "remaining-painted-generated.json"
@@ -3387,13 +2582,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 9,
-      "svg": "svg/verdant_expanse_boss_02_the_verdant_maw.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/verdant_expanse_boss_02_the_verdant_maw.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/verdant_expanse_boss_02_the_verdant_maw.png",
       "generation_record": "remaining-painted-generated.json"
@@ -3408,13 +2598,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 10,
-      "svg": "svg/crystal_rift_normal_01_golem.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/crystal_rift_normal_01_golem.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/crystal_rift_normal_01_golem.png",
       "generation_record": "remaining-painted-generated.json"
@@ -3429,13 +2614,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 10,
-      "svg": "svg/crystal_rift_normal_02_shardwing.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/crystal_rift_normal_02_shardwing.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/crystal_rift_normal_02_shardwing.png",
       "generation_record": "remaining-painted-generated.json"
@@ -3450,13 +2630,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "elemental",
       "zone_index": 10,
-      "svg": "svg/crystal_rift_normal_03_wisp.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/crystal_rift_normal_03_wisp.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/crystal_rift_normal_03_wisp.png",
       "generation_record": "remaining-painted-generated.json"
@@ -3471,13 +2646,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 10,
-      "svg": "svg/crystal_rift_normal_04_stalker.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/crystal_rift_normal_04_stalker.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/crystal_rift_normal_04_stalker.png",
       "generation_record": "remaining-painted-generated.json"
@@ -3492,13 +2662,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 10,
-      "svg": "svg/crystal_rift_normal_05_crystal.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/crystal_rift_normal_05_crystal.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/crystal_rift_normal_05_crystal.png",
       "generation_record": "remaining-painted-generated.json"
@@ -3513,13 +2678,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 10,
-      "svg": "svg/crystal_rift_normal_06_brute.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/crystal_rift_normal_06_brute.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/crystal_rift_normal_06_brute.png",
       "generation_record": "remaining-painted-generated.json"
@@ -3534,13 +2694,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 10,
-      "svg": "svg/crystal_rift_normal_07_guardian.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/crystal_rift_normal_07_guardian.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/crystal_rift_normal_07_guardian.png",
       "generation_record": "remaining-painted-generated.json"
@@ -3555,13 +2710,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "humanoid",
       "zone_index": 10,
-      "svg": "svg/crystal_rift_normal_08_marksman.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/crystal_rift_normal_08_marksman.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/crystal_rift_normal_08_marksman.png",
       "generation_record": "remaining-painted-generated.json"
@@ -3576,13 +2726,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "undead",
       "zone_index": 10,
-      "svg": "svg/crystal_rift_normal_09_husk.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/crystal_rift_normal_09_husk.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/crystal_rift_normal_09_husk.png",
       "generation_record": "remaining-painted-generated.json"
@@ -3597,13 +2742,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "elemental",
       "zone_index": 10,
-      "svg": "svg/crystal_rift_normal_10_sprite.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/crystal_rift_normal_10_sprite.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/crystal_rift_normal_10_sprite.png",
       "generation_record": "remaining-painted-generated.json"
@@ -3618,13 +2758,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "insect",
       "zone_index": 10,
-      "svg": "svg/crystal_rift_normal_11_scarab.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/crystal_rift_normal_11_scarab.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/crystal_rift_normal_11_scarab.png",
       "generation_record": "remaining-painted-generated.json"
@@ -3639,13 +2774,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "ooze",
       "zone_index": 10,
-      "svg": "svg/crystal_rift_normal_12_ooze.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/crystal_rift_normal_12_ooze.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/crystal_rift_normal_12_ooze.png",
       "generation_record": "remaining-painted-generated.json"
@@ -3660,13 +2790,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 10,
-      "svg": "svg/crystal_rift_elite_01_prismatic_bulwark.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/crystal_rift_elite_01_prismatic_bulwark.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/crystal_rift_elite_01_prismatic_bulwark.png",
       "generation_record": "remaining-painted-generated.json"
@@ -3681,13 +2806,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "elemental",
       "zone_index": 10,
-      "svg": "svg/crystal_rift_elite_02_choir_of_shards.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/crystal_rift_elite_02_choir_of_shards.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/crystal_rift_elite_02_choir_of_shards.png",
       "generation_record": "remaining-painted-generated.json"
@@ -3702,13 +2822,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 10,
-      "svg": "svg/crystal_rift_elite_03_riftclaw_prowler.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/crystal_rift_elite_03_riftclaw_prowler.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/crystal_rift_elite_03_riftclaw_prowler.png",
       "generation_record": "remaining-painted-generated.json"
@@ -3723,13 +2838,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 10,
-      "svg": "svg/crystal_rift_elite_04_crystal_warden.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/crystal_rift_elite_04_crystal_warden.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/crystal_rift_elite_04_crystal_warden.png",
       "generation_record": "remaining-painted-generated.json"
@@ -3744,13 +2854,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 10,
-      "svg": "svg/crystal_rift_boss_01_the_crystal_king.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/crystal_rift_boss_01_the_crystal_king.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/crystal_rift_boss_01_the_crystal_king.png",
       "generation_record": "remaining-painted-generated.json"
@@ -3765,13 +2870,8 @@
       "review_status": "individual_user_approval_pending",
       "family": "aberration",
       "zone_index": 10,
-      "svg": "svg/crystal_rift_boss_02_the_rift_sovereign.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/crystal_rift_boss_02_the_rift_sovereign.png",
+      "png_sizes": [],
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
       "master": "svg/crystal_rift_boss_02_the_rift_sovereign.png",
       "generation_record": "remaining-painted-generated.json"
@@ -3786,14 +2886,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 11,
-      "svg": "svg/voidborne_citadel_normal_01_sentinel.svg",
+      "svg": "svg/voidborne_citadel_normal_01_sentinel.png",
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/voidborne_citadel_normal_01_sentinel.png",
       "generation_record": "remaining-painted-generated.json"
     },
@@ -3807,14 +2902,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "demon",
       "zone_index": 11,
-      "svg": "svg/voidborne_citadel_normal_02_imp.svg",
+      "svg": "svg/voidborne_citadel_normal_02_imp.png",
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/voidborne_citadel_normal_02_imp.png",
       "generation_record": "remaining-painted-generated.json"
     },
@@ -3828,14 +2918,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "humanoid",
       "zone_index": 11,
-      "svg": "svg/voidborne_citadel_normal_03_adept.svg",
+      "svg": "svg/voidborne_citadel_normal_03_adept.png",
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/voidborne_citadel_normal_03_adept.png",
       "generation_record": "remaining-painted-generated.json"
     },
@@ -3849,14 +2934,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 11,
-      "svg": "svg/voidborne_citadel_normal_04_hound.svg",
+      "svg": "svg/voidborne_citadel_normal_04_hound.png",
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/voidborne_citadel_normal_04_hound.png",
       "generation_record": "remaining-painted-generated.json"
     },
@@ -3870,14 +2950,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "elemental",
       "zone_index": 11,
-      "svg": "svg/voidborne_citadel_normal_05_spark.svg",
+      "svg": "svg/voidborne_citadel_normal_05_spark.png",
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/voidborne_citadel_normal_05_spark.png",
       "generation_record": "remaining-painted-generated.json"
     },
@@ -3891,14 +2966,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "aberration",
       "zone_index": 11,
-      "svg": "svg/voidborne_citadel_normal_06_brute.svg",
+      "svg": "svg/voidborne_citadel_normal_06_brute.png",
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/voidborne_citadel_normal_06_brute.png",
       "generation_record": "remaining-painted-generated.json"
     },
@@ -3912,14 +2982,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 11,
-      "svg": "svg/voidborne_citadel_normal_07_guardian.svg",
+      "svg": "svg/voidborne_citadel_normal_07_guardian.png",
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/voidborne_citadel_normal_07_guardian.png",
       "generation_record": "remaining-painted-generated.json"
     },
@@ -3933,14 +2998,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "humanoid",
       "zone_index": 11,
-      "svg": "svg/voidborne_citadel_normal_08_cultist.svg",
+      "svg": "svg/voidborne_citadel_normal_08_cultist.png",
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/voidborne_citadel_normal_08_cultist.png",
       "generation_record": "remaining-painted-generated.json"
     },
@@ -3954,14 +3014,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "undead",
       "zone_index": 11,
-      "svg": "svg/voidborne_citadel_normal_09_legionnaire.svg",
+      "svg": "svg/voidborne_citadel_normal_09_legionnaire.png",
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/voidborne_citadel_normal_09_legionnaire.png",
       "generation_record": "remaining-painted-generated.json"
     },
@@ -3975,14 +3030,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "elemental",
       "zone_index": 11,
-      "svg": "svg/voidborne_citadel_normal_10_wisp.svg",
+      "svg": "svg/voidborne_citadel_normal_10_wisp.png",
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/voidborne_citadel_normal_10_wisp.png",
       "generation_record": "remaining-painted-generated.json"
     },
@@ -3996,14 +3046,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "insect",
       "zone_index": 11,
-      "svg": "svg/voidborne_citadel_normal_11_scarab.svg",
+      "svg": "svg/voidborne_citadel_normal_11_scarab.png",
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/voidborne_citadel_normal_11_scarab.png",
       "generation_record": "remaining-painted-generated.json"
     },
@@ -4017,14 +3062,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "ooze",
       "zone_index": 11,
-      "svg": "svg/voidborne_citadel_normal_12_slime.svg",
+      "svg": "svg/voidborne_citadel_normal_12_slime.png",
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/voidborne_citadel_normal_12_slime.png",
       "generation_record": "remaining-painted-generated.json"
     },
@@ -4038,14 +3078,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 11,
-      "svg": "svg/voidborne_citadel_elite_01_citadel_bulwark.svg",
+      "svg": "svg/voidborne_citadel_elite_01_citadel_bulwark.png",
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/voidborne_citadel_elite_01_citadel_bulwark.png",
       "generation_record": "remaining-painted-generated.json"
     },
@@ -4059,14 +3094,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "humanoid",
       "zone_index": 11,
-      "svg": "svg/voidborne_citadel_elite_02_void_cantor.svg",
+      "svg": "svg/voidborne_citadel_elite_02_void_cantor.png",
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/voidborne_citadel_elite_02_void_cantor.png",
       "generation_record": "remaining-painted-generated.json"
     },
@@ -4080,14 +3110,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 11,
-      "svg": "svg/voidborne_citadel_elite_03_night_riftstalker.svg",
+      "svg": "svg/voidborne_citadel_elite_03_night_riftstalker.png",
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/voidborne_citadel_elite_03_night_riftstalker.png",
       "generation_record": "remaining-painted-generated.json"
     },
@@ -4101,14 +3126,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "undead",
       "zone_index": 11,
-      "svg": "svg/voidborne_citadel_elite_04_dread_marshal.svg",
+      "svg": "svg/voidborne_citadel_elite_04_dread_marshal.png",
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/voidborne_citadel_elite_04_dread_marshal.png",
       "generation_record": "remaining-painted-generated.json"
     },
@@ -4122,14 +3142,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "undead",
       "zone_index": 11,
-      "svg": "svg/voidborne_citadel_boss_01_the_null_commander.svg",
+      "svg": "svg/voidborne_citadel_boss_01_the_null_commander.png",
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/voidborne_citadel_boss_01_the_null_commander.png",
       "generation_record": "remaining-painted-generated.json"
     },
@@ -4143,14 +3158,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "aberration",
       "zone_index": 11,
-      "svg": "svg/voidborne_citadel_boss_02_the_void_herald.svg",
+      "svg": "svg/voidborne_citadel_boss_02_the_void_herald.png",
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/voidborne_citadel_boss_02_the_void_herald.png",
       "generation_record": "remaining-painted-generated.json"
     },
@@ -4164,14 +3174,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 12,
-      "svg": "svg/astral_wastes_normal_01_carapace.svg",
+      "svg": "svg/astral_wastes_normal_01_carapace.png",
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/astral_wastes_normal_01_carapace.png",
       "generation_record": "remaining-painted-generated.json"
     },
@@ -4185,14 +3190,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "elemental",
       "zone_index": 12,
-      "svg": "svg/astral_wastes_normal_02_wisp.svg",
+      "svg": "svg/astral_wastes_normal_02_wisp.png",
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/astral_wastes_normal_02_wisp.png",
       "generation_record": "remaining-painted-generated.json"
     },
@@ -4206,14 +3206,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "humanoid",
       "zone_index": 12,
-      "svg": "svg/astral_wastes_normal_03_acolyte.svg",
+      "svg": "svg/astral_wastes_normal_03_acolyte.png",
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/astral_wastes_normal_03_acolyte.png",
       "generation_record": "remaining-painted-generated.json"
     },
@@ -4227,14 +3222,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 12,
-      "svg": "svg/astral_wastes_normal_04_riftstalker.svg",
+      "svg": "svg/astral_wastes_normal_04_riftstalker.png",
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/astral_wastes_normal_04_riftstalker.png",
       "generation_record": "remaining-painted-generated.json"
     },
@@ -4248,14 +3238,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "dragonkin",
       "zone_index": 12,
-      "svg": "svg/astral_wastes_normal_05_drake.svg",
+      "svg": "svg/astral_wastes_normal_05_drake.png",
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/astral_wastes_normal_05_drake.png",
       "generation_record": "remaining-painted-generated.json"
     },
@@ -4269,14 +3254,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "aberration",
       "zone_index": 12,
-      "svg": "svg/astral_wastes_normal_06_brute.svg",
+      "svg": "svg/astral_wastes_normal_06_brute.png",
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/astral_wastes_normal_06_brute.png",
       "generation_record": "remaining-painted-generated.json"
     },
@@ -4290,14 +3270,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 12,
-      "svg": "svg/astral_wastes_normal_07_sentinel.svg",
+      "svg": "svg/astral_wastes_normal_07_sentinel.png",
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/astral_wastes_normal_07_sentinel.png",
       "generation_record": "remaining-painted-generated.json"
     },
@@ -4311,14 +3286,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "humanoid",
       "zone_index": 12,
-      "svg": "svg/astral_wastes_normal_08_ranger.svg",
+      "svg": "svg/astral_wastes_normal_08_ranger.png",
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/astral_wastes_normal_08_ranger.png",
       "generation_record": "remaining-painted-generated.json"
     },
@@ -4332,14 +3302,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "undead",
       "zone_index": 12,
-      "svg": "svg/astral_wastes_normal_09_constellation.svg",
+      "svg": "svg/astral_wastes_normal_09_constellation.png",
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/astral_wastes_normal_09_constellation.png",
       "generation_record": "remaining-painted-generated.json"
     },
@@ -4353,14 +3318,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "elemental",
       "zone_index": 12,
-      "svg": "svg/astral_wastes_normal_10_sprite.svg",
+      "svg": "svg/astral_wastes_normal_10_sprite.png",
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/astral_wastes_normal_10_sprite.png",
       "generation_record": "remaining-painted-generated.json"
     },
@@ -4374,14 +3334,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "insect",
       "zone_index": 12,
-      "svg": "svg/astral_wastes_normal_11_scarab.svg",
+      "svg": "svg/astral_wastes_normal_11_scarab.png",
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/astral_wastes_normal_11_scarab.png",
       "generation_record": "remaining-painted-generated.json"
     },
@@ -4395,14 +3350,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "ooze",
       "zone_index": 12,
-      "svg": "svg/astral_wastes_normal_12_ooze.svg",
+      "svg": "svg/astral_wastes_normal_12_ooze.png",
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/astral_wastes_normal_12_ooze.png",
       "generation_record": "remaining-painted-generated.json"
     },
@@ -4416,14 +3366,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 12,
-      "svg": "svg/astral_wastes_elite_01_eclipse_arbiter.svg",
+      "svg": "svg/astral_wastes_elite_01_eclipse_arbiter.png",
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/astral_wastes_elite_01_eclipse_arbiter.png",
       "generation_record": "remaining-painted-generated.json"
     },
@@ -4437,14 +3382,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "humanoid",
       "zone_index": 12,
-      "svg": "svg/astral_wastes_elite_02_astral_seer.svg",
+      "svg": "svg/astral_wastes_elite_02_astral_seer.png",
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/astral_wastes_elite_02_astral_seer.png",
       "generation_record": "remaining-painted-generated.json"
     },
@@ -4458,14 +3398,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "beast",
       "zone_index": 12,
-      "svg": "svg/astral_wastes_elite_03_phaseclaw_alpha.svg",
+      "svg": "svg/astral_wastes_elite_03_phaseclaw_alpha.png",
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/astral_wastes_elite_03_phaseclaw_alpha.png",
       "generation_record": "remaining-painted-generated.json"
     },
@@ -4479,14 +3414,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "construct",
       "zone_index": 12,
-      "svg": "svg/astral_wastes_elite_04_starforged_executioner.svg",
+      "svg": "svg/astral_wastes_elite_04_starforged_executioner.png",
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/astral_wastes_elite_04_starforged_executioner.png",
       "generation_record": "remaining-painted-generated.json"
     },
@@ -4500,14 +3430,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "aberration",
       "zone_index": 12,
-      "svg": "svg/astral_wastes_boss_01_the_astral_devourer.svg",
+      "svg": "svg/astral_wastes_boss_01_the_astral_devourer.png",
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/astral_wastes_boss_01_the_astral_devourer.png",
       "generation_record": "remaining-painted-generated.json"
     },
@@ -4521,14 +3446,9 @@
       "review_status": "individual_user_approval_pending",
       "family": "elemental",
       "zone_index": 12,
-      "svg": "svg/astral_wastes_boss_02_the_last_star.svg",
+      "svg": "svg/astral_wastes_boss_02_the_last_star.png",
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/astral_wastes_boss_02_the_last_star.png",
       "generation_record": "remaining-painted-generated.json"
     },
@@ -4543,14 +3463,9 @@
       "zone_id": "world_boss",
       "zone_index": 13,
       "presentation": "A burning monarch that turns the sky red.",
-      "svg": "svg/world_ashen_tyrant.svg",
+      "svg": "svg/world_ashen_tyrant.png",
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/world_ashen_tyrant.png",
       "generation_record": "remaining-painted-generated.json"
     },
@@ -4565,14 +3480,9 @@
       "zone_id": "world_boss",
       "zone_index": 14,
       "presentation": "A dead king marching beneath a black banner.",
-      "svg": "svg/world_grave_sovereign.svg",
+      "svg": "svg/world_grave_sovereign.png",
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/world_grave_sovereign.png",
       "generation_record": "remaining-painted-generated.json"
     },
@@ -4587,14 +3497,9 @@
       "zone_id": "world_boss",
       "zone_index": 15,
       "presentation": "A sea of teeth swallowing the horizon.",
-      "svg": "svg/world_abyssal_maw.svg",
+      "svg": "svg/world_abyssal_maw.png",
       "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/world_abyssal_maw.png",
       "generation_record": "remaining-painted-generated.json"
     },
@@ -4609,18 +3514,15 @@
       "zone_id": "world_boss",
       "zone_index": 16,
       "presentation": "A chained war engine built to end cities.",
-      "svg": "svg/world_worldbreaker.svg",
+      "svg": "svg/world_worldbreaker.png",
       "visual_review": "dark_revision_reviewed_light_and_dark_runtime_2026_12_21",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "png_sizes": [],
       "master": "svg/world_worldbreaker.png",
       "generation_record": "remaining-painted-generated.json",
       "portrait_revision": "oppressive_basalt_titan_2026_12_21"
     }
   ],
-  "current_format": "220 painted PNG masters; historical SVG exports are archived"
+  "current_format": "PNG master / WebP runtime",
+  "integration_note": "220 current painted PNG masters; frontend uses 256px WebP exports only. Earlier versions live in Git history.",
+  "style": "painted fantasy"
 }

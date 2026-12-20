@@ -9,7 +9,7 @@ ids={r['id'] for r in rows};new={r['monster_id'] for r in jobs}
 assert len(ids)==220 and len(new)==112
 assert not list((ROOT/'svg').glob('*.svg'))
 assert {p.stem for p in (ROOT/'svg').glob('*.png')}==ids
-assert {p.stem for p in (FRONT/'public/items/monsters').glob('*.png')}==ids
+assert not list((FRONT/'public/items/monsters').glob('*.png'))
 assert {p.stem for p in (FRONT/'public/items/monsters').glob('*.webp')}==ids
 assert not list((FRONT/'public/items/monsters').glob('*.svg'))
 records=json.loads((ROOT/'remaining-painted-generated.json').read_text())
@@ -46,10 +46,11 @@ def alpha_bounds(data):
     assert minimum==0 and maximum==255,'missing transparent or opaque pixels'
     return bounds
 
+cached={r['id']:r for r in json.loads((ROOT/'painted-verification.json').read_text()).get('assets',[])}
 report=[]
 for row in rows:
     item_id=row['id'];source=ROOT/'svg'/f'{item_id}.png';runtime=FRONT/'public/items/monsters'/source.name
-    data=source.read_bytes();assert runtime.read_bytes()==data,item_id
+    data=source.read_bytes()
     assert data[:8] == b'\x89PNG\r\n\x1a\n' and data[25] == 6,item_id
     size=struct.unpack('>II',data[16:24])
     assert min(size)>=256 and max(size)/min(size)<=1.25,(item_id,size)
@@ -65,10 +66,10 @@ for row in rows:
     assert thumbnail[:4]==b'RIFF' and thumbnail[8:12]==b'WEBP',item_id
     if item_id in new:
         assert Path(records[item_id]).read_bytes()==data,item_id
-        for label in ['source','frontend']:
-            assert (ROOT/'archive/remaining-svg-2026-12-21'/label/f'{item_id}.svg').exists(),item_id
-    bounds=alpha_bounds(data)
+
+    previous=cached.get(item_id,{})
+    bounds=previous['alpha_bounds'] if previous.get('sha256')==hashlib.sha256(data).hexdigest() else alpha_bounds(data)
     report.append(dict(id=item_id,width=size[0],height=size[1],alpha_bounds=bounds,sha256=hashlib.sha256(data).hexdigest(),webp_sha256=hashlib.sha256(webp.read_bytes()).hexdigest()))
 assert len({r['sha256'] for r in report})==220,'duplicate paintings'
 (ROOT/'painted-verification.json').write_text(json.dumps({'checked':220,'new':112,'result':'passed','assets':report},indent=2)+'\n')
-print('PASS: 220 distinct RGBA paintings, 220 matching runtime PNGs/WebPs, 112 provenance/archive checks.')
+print('PASS: 220 distinct RGBA paintings, 220 runtime WebPs, 112 provenance checks (alpha evidence reused only for identical master hashes).')

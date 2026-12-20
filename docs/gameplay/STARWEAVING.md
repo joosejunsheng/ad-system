@@ -1,50 +1,40 @@
-# Starweaving
+# Persistent Starweaving
 
-**Current implementation:** [Persistent nine-star system](STARWEAVING_IMPLEMENTATION.md) (decision 161). The draft sections below are historical; the server-backed ranked trees now replace the browser preview.
+Implemented 2026-12-20 (Asia/Singapore), decision 161. The nine-star system replaces the browser-only draft preview. Earlier draft trees and their gold/material Combat bonuses are historical. No preview XP is imported into saved characters.
 
-Written 2026-12-05 (Asia/Singapore). Confirmed parts are recorded as decision 25 in [DECISIONS.md](../DECISIONS.md). Names and numbers are proposals; the generated table is [catalogue/constellations.md](../catalogue/tables/constellations.md).
+## Delivered behaviour
 
-## Confirmed (user, 2026-12-05)
+- Nine independently studied stars: Fishing, Mining, Woodcutting, Herbalism, Cooking, Alchemy, Crafting training, Enhancing training and Combat. Every node has five purchasable ranks; all can eventually be bought and all benefits stay active together.
+- Study occupies the ordinary one-action slot and settles completed 30-second cycles for at most eight hours. Each start snapshots study rates. Starting study replaces the prior idle activity/Farm through the existing settlement transaction.
+- Study earns separate skill XP and spendable star XP. At skill level 99, study still earns star XP. A fully purchased star cannot start another study, and purchasing its final rank stops its current study after settlement.
+- Rank level gates: 1, 15, 35, 60, 85. Second branch nodes additionally require level 15 and rank 1 in the predecessor. Initial costs per rank: 2,000 / 6,000 / 20,000 / 60,000 / 150,000 star XP. These are initial tuning values, not validated retention targets.
+- Spendable star XP per cycle: 10 + floor(Starweaving level / 5). Skill XP: round(15.84 × 1.15^tierIndex), using the highest unlocked canonical tier milestone at run start. The two quantities never substitute for each other.
+- Gathering max: 10% duration reduction, 5% guaranteed extra output plus 5% expected proc output, 10% guaranteed XP plus 5% expected proc XP. Mining's signature is a 2.5% chance for two extra base ore awards. Other gathering signatures give one extra base award at 5%.
+- Cooking/Alchemy max: 10% duration reduction, 5% preservation chance, 5% extra-output chance, 10% XP plus 5% bonus-XP chance. Crafting/Enhancing training omit output bonuses. Preservation requires paying the full cycle inputs; it cannot fund an otherwise unaffordable cycle.
+- Combat max: 10% weapon/relic XP plus independent 5% extra-base-XP chances; 5% outgoing damage before mitigation, across melee/ranged/magic. Damage multiplies the existing offensive damage result once; no gold/material bonus. Existing base-XP mastery/redirection behaviour is preserved, but Starweaving does not multiply a capped weapon's redirected share as relic bonus XP.
+- Bonuses freeze in action rules or combat loadouts at start; purchases cannot rewrite active actions. Seeded bonus rolls are stable across retries and settlement chunking. Guaranteed fractions carry across runs. No extra output recursively awards XP or triggers bonus rolls.
+- Herbalism and Enhancing stars can be studied, but do not unlock unavailable activity content. Instant Smelting and equipment crafting/enhancement remain unaffected. Study does not grant items, change the offline cap, or add another action slot.
+- UI displays nine stars, three branches per star, five rank markers per node, costs, requirements and earned totals. Ascended and Completed Firmament labels derive from purchased ranks plus level 99. Profile cosmetics and Sanctuary ornaments remain future presentation work, not granted inventory items.
 
-- Starweaving is a new skill, levelled 1–99 independently like every other skill.
-- It trains like mining, woodcutting or fishing: studying a constellation is an ordinary idle action in the one action slot, with the same eight-hour limit and restart.
-- Levelling Starweaving unlocks new constellations. Constellations give **permanent** bonuses to other skills that are trained by idling (e.g. efficiency or XP gain for mining, woodcutting, fishing).
-- Starweaving is part of the first external playtest.
+## Source and persistence
 
-The original pitch described switching between constellations to customise bonuses. The user's later answer ("passive permanent") supersedes that: bonuses are kept, not swapped.
+`tools/build_starweaving.py` owns the cumulative-tree seed and writes `data/content/starweaving_trees.json` and the byte-identical backend `internal/domain/starweaving_catalog.json`. This is separate from `tools/build_catalogue.py`'s legacy constellation data; do not regenerate the old catalogue to tune this system. A backend test checks canonical/embedded equality.
 
-## Proposed rules (implemented in the prototype)
+Framework table `character_starweaving` stores character-owned JSON progress (star XP, node ranks and fractional remainders), with a foreign key to characters. The existing character action-slot transaction serializes study settlement and purchases. Purchases require the expected current rank and an idempotency key; retries return the saved response without charging again. Completed action rewards continue through the existing settlement and inventory ledgers.
 
-- **Study:** pick an unlocked constellation and study it. Each completed cycle gives Starweaving XP and charts one cycle of that constellation. No materials are used and nothing is produced.
-- **Ranks:** every `cycles_per_rank` completed cycles of one constellation earns a rank, up to 5. Each rank permanently adds that constellation's `per_rank_percent` to its target skill. Progress is never lost.
-- **Effects:**
-  - `yield`: extra output per gathering cycle. It is paid out deterministically from the cumulative total (5% means 1 extra item per 20 cycles), so there is no randomness and retries cannot duplicate it.
-  - `speed`: shorter cycles (seconds × (1 − bonus)).
-  - `xp`: more XP per cycle (XP × (1 + bonus)), with fractions carried the same way.
-- **Cap:** the total bonus for any one skill and effect is capped at 25%. The validator rejects content that could exceed it.
-- **Snapshot:** a running action keeps the bonuses it started with. New ranks apply from the next start, which keeps settlement deterministic.
-- **What it never touches:** instant crafting and enhancing rolls, item caps, enhancement attempts, success probabilities, and the eight-hour limit. Crafting and enhancing constellations speed up only their idle training. This keeps decisions 9, 10 and 16 intact.
+## HTTP contract
 
-## Proposed content
+Authenticated routes:
 
-- 22 constellations: three at Starweaving level 1 (mining yield, woodcutting speed, fishing XP), then one at each later milestone (3, 6, 9, … 95). The six constellations of the removed tiers were dropped (decision 67).
-- Targets cycle through herbalism, cooking, alchemy, crafting, enhancing, combat, mining, woodcutting and fishing.
-- Higher constellations give more per rank (1.0% rising to 3.2%) and need more cycles per rank (120 rising to 1,120).
-- Study cycles take 30–105 seconds and give 24–324 XP.
-- The prototype loads the first two tiers: the three level-1 constellations and The Dewdrop Hare (herbalism yield, level 6).
-- Proposed place name: Stargazer's Knoll.
+- `GET /v1/game/starweaving`: settles eligible progress; returns `state`, `stars` (server-owned nodes), `rankLevels`, `rankCosts`, `serverNow`.
+- `POST /v1/game/actions/start`: `{skillId:"starweaving", targetId:"fishing", requestId:...}`. Target is a star ID.
+- `POST /v1/game/starweaving/buy`: `{starId, nodeId, expectedRank, requestId}`. Nodes use stable IDs such as `combat.might`.
+- Existing stop/settle routes handle study. Failed purchases return structured errors; wrong rank, locked prerequisites and insufficient funds cannot mutate progress.
 
-## Open questions
+## Validation and rollout
 
-- **Combat:** the pitch mentioned combat damage. The proposal gives combat XP and speed instead, because combat formulas are undecided and a damage bonus raises the power ceiling. Confirm or change this when combat is designed.
-- **Stacking with the subscription:** stacking with the +5% XP and +5% speed subscription boost is multiplicative under this proposal. The combined effect should be modelled with the subscription numbers.
-- **Balance:** cap size, rank count, cycles per rank and per-rank values are untested.
-- **Selling the output:** whether Starweaving should also produce a tradable item (e.g. star charts) for the marketplace.
+Full backend Go test suite passed against disposable PostgreSQL, including the new HTTP persistence/retry/purchased-speed test. Domain tests cover all nine stars fully purchased, level-99 progression, eight-hour expiry, preservation affordability, retry/chunk invariance and canonical content equality. Combat tests cover the exact once-only damage factor on all three channels. Framework tests, including rerunnable migrations, passed using UTF-8 PostgreSQL. Backend vet/build and framework vet passed. Frontend production build and two focused render tests passed; mounted browser verification covered the nine-star sky and Combat branches.
 
-## Cumulative benefits proposal (2026-12-20)
+After explicit founder approval, the configured Supabase migration completed and the local backend restarted on port 8787. Its new route responds with the expected 401 without credentials. Authentication/purchase behaviour was tested in disposable databases; no production character was granted study XP or ranks for testing. Startup used the existing workspace's combat-curve reconciliation and logged nine attribute-level recalculations without XP changes.
 
-The founder explicitly confirmed that every node can eventually be maxed and all earned bonuses accumulate permanently (decision 158). See [ranked benefits and full-completion totals](STARWEAVING_BENEFITS.md) for the proposed replacement benefit package, level-99 handling and completion rewards. Its numbers and gates remain unapproved; draft 2 above and the browser preview have not been rebuilt.
-
-### Combat revision (2026-12-20)
-
-The founder requested damage in place of Combat gold/material buffs (decision 160). The [current benefits proposal](STARWEAVING_BENEFITS.md#combat-experience-and-damage) now uses Weapon XP, Relic XP and Might branches. Earlier Spoils and no-combat-power text above is superseded in direction; +5% damage is proposed balance only. The browser preview remains unchanged.
+The full content validator is blocked by a pre-existing equipment tracker link to archived `svg/gear_sword_01.svg` (Python 3.12). The default Python is also too old for that validator's existing f-string syntax. Build warnings remain for the existing frontend bundle size/dynamic imports. A fresh complete 24-boss zero/max-Starweaving balance matrix and long-horizon economic/pacing simulation have not been run; +5% changes the combat ceiling and remains a tuning risk.

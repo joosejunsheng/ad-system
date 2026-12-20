@@ -1,0 +1,20 @@
+{
+  "docs/gameplay/STARWEAVING_IMPLEMENTATION.md": "docs/gameplay/STARWEAVING.md",
+  "docs/gameplay/STARWEAVING_BENEFITS.md": "docs/gameplay/STARWEAVING.md",
+  "docs/research/STARWEAVING_RESEARCH.md": "docs/gameplay/STARWEAVING.md",
+  "docs/catalogue/tables/constellations.md": "docs/gameplay/STARWEAVING.md",
+  "docs/gameplay/COMBAT_STATS.md": "docs/gameplay/COMBAT_SYSTEM_DESIGN.md",
+  "docs/catalogue/encounters/BOSSES_LEGACY.md": "docs/catalogue/encounters/WORLD_BOSS_SYSTEM.md",
+  "docs/catalogue/tables/bosses.md": "docs/catalogue/encounters/WORLD_BOSS_SYSTEM.md",
+  "docs/catalogue/tables/boss_schedule.md": "docs/catalogue/encounters/WORLD_BOSS_SYSTEM.md",
+  "docs/architecture/COMBAT_FOOD_AND_ENDPOINT_TEST_PLAN.md": "docs/architecture/BACKEND_API.md",
+  "docs/art/equipment/STARTER_CRAFTED_PNG.md": "docs/art/equipment/README.md",
+  "docs/art/items/POTION_PNG.md": "docs/art/items/README.md",
+  "docs/art/items/LOG_FISH_PNG.md": "docs/art/items/README.md",
+  "docs/art/items/SIX_ZONE_LOOT_PNG.md": "docs/art/items/README.md",
+  "docs/art/monsters/ZONE_1_2_PNG.md": "docs/art/monsters/README.md",
+  "docs/art/monsters/ART-DIRECTION.md": "docs/art/monsters/README.md",
+  "docs/art/monsters/REMAINING_PAINTED.md": "docs/art/monsters/README.md",
+  "docs/art/monsters/ZONE_3_6_PNG.md": "docs/art/monsters/README.md",
+  "docs/art/MISSING_ART.md": "docs/art/README.md"
+}

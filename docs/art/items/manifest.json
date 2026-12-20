@@ -9,15 +9,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 1,
-      "svg": "svg/ore_01.svg",
+      "svg": "svg/ore_01.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/ore_01.png"
     },
     {
       "id": "wood_01",
@@ -27,15 +23,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 2,
-      "svg": "svg/wood_01.svg",
+      "svg": "svg/wood_01.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/wood_01.png"
     },
     {
       "id": "herb_01",
@@ -45,15 +37,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 3,
-      "svg": "svg/herb_01.svg",
+      "svg": "svg/herb_01.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/herb_01.png"
     },
     {
       "id": "fish_01",
@@ -63,15 +51,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 4,
-      "svg": "svg/fish_01.svg",
+      "svg": "svg/fish_01.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/fish_01.png"
     },
     {
       "id": "gem_01",
@@ -81,15 +65,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 5,
-      "svg": "svg/gem_01.svg",
+      "svg": "svg/gem_01.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/gem_01.png"
     },
     {
       "id": "hide_01",
@@ -99,15 +79,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 6,
-      "svg": "svg/hide_01.svg",
+      "svg": "svg/hide_01.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/hide_01.png"
     },
     {
       "id": "fibre_01",
@@ -117,15 +93,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 7,
-      "svg": "svg/fibre_01.svg",
+      "svg": "svg/fibre_01.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/fibre_01.png"
     },
     {
       "id": "bar_01",
@@ -135,15 +107,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 8,
-      "svg": "svg/bar_01.svg",
+      "svg": "svg/bar_01.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/bar_01.png"
     },
     {
       "id": "food_01",
@@ -153,15 +121,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 9,
-      "svg": "svg/food_01.svg",
+      "svg": "svg/food_01.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/food_01.png"
     },
     {
       "id": "potion_01",
@@ -171,16 +135,12 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 10,
-      "svg": "svg/potion_01.svg",
+      "svg": "svg/potion_01.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
-      "preserved_legacy_asset": "ad-frontend/public/items/potions/03-verdant-dew.svg"
+      "png_sizes": [],
+      "preserved_legacy_asset": "ad-frontend/public/items/potions/03-verdant-dew.svg",
+      "master": "svg/potion_01.png"
     },
     {
       "id": "ore_02",
@@ -190,15 +150,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 11,
-      "svg": "svg/ore_02.svg",
+      "svg": "svg/ore_02.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/ore_02.png"
     },
     {
       "id": "wood_02",
@@ -208,15 +164,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 12,
-      "svg": "svg/wood_02.svg",
+      "svg": "svg/wood_02.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/wood_02.png"
     },
     {
       "id": "herb_02",
@@ -226,15 +178,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 13,
-      "svg": "svg/herb_02.svg",
+      "svg": "svg/herb_02.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/herb_02.png"
     },
     {
       "id": "fish_02",
@@ -244,15 +192,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 14,
-      "svg": "svg/fish_02.svg",
+      "svg": "svg/fish_02.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/fish_02.png"
     },
     {
       "id": "gem_02",
@@ -262,15 +206,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 15,
-      "svg": "svg/gem_02.svg",
+      "svg": "svg/gem_02.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/gem_02.png"
     },
     {
       "id": "hide_02",
@@ -280,15 +220,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 16,
-      "svg": "svg/hide_02.svg",
+      "svg": "svg/hide_02.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/hide_02.png"
     },
     {
       "id": "fibre_02",
@@ -298,15 +234,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 17,
-      "svg": "svg/fibre_02.svg",
+      "svg": "svg/fibre_02.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/fibre_02.png"
     },
     {
       "id": "bar_02",
@@ -316,15 +248,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 18,
-      "svg": "svg/bar_02.svg",
+      "svg": "svg/bar_02.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/bar_02.png"
     },
     {
       "id": "food_02",
@@ -334,15 +262,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 19,
-      "svg": "svg/food_02.svg",
+      "svg": "svg/food_02.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/food_02.png"
     },
     {
       "id": "potion_02",
@@ -352,16 +276,12 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 20,
-      "svg": "svg/potion_02.svg",
+      "svg": "svg/potion_02.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
-      "preserved_legacy_asset": "ad-frontend/public/items/potions/01-ruby-heart.svg"
+      "png_sizes": [],
+      "preserved_legacy_asset": "ad-frontend/public/items/potions/01-ruby-heart.svg",
+      "master": "svg/potion_02.png"
     },
     {
       "id": "ore_03",
@@ -371,15 +291,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 21,
-      "svg": "svg/ore_03.svg",
+      "svg": "svg/ore_03.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/ore_03.png"
     },
     {
       "id": "wood_03",
@@ -389,15 +305,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 22,
-      "svg": "svg/wood_03.svg",
+      "svg": "svg/wood_03.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/wood_03.png"
     },
     {
       "id": "herb_03",
@@ -407,15 +319,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 23,
-      "svg": "svg/herb_03.svg",
+      "svg": "svg/herb_03.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/herb_03.png"
     },
     {
       "id": "fish_03",
@@ -425,15 +333,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 24,
-      "svg": "svg/fish_03.svg",
+      "svg": "svg/fish_03.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/fish_03.png"
     },
     {
       "id": "gem_03",
@@ -443,15 +347,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 25,
-      "svg": "svg/gem_03.svg",
+      "svg": "svg/gem_03.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/gem_03.png"
     },
     {
       "id": "hide_03",
@@ -461,15 +361,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 26,
-      "svg": "svg/hide_03.svg",
+      "svg": "svg/hide_03.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/hide_03.png"
     },
     {
       "id": "fibre_03",
@@ -479,15 +375,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 27,
-      "svg": "svg/fibre_03.svg",
+      "svg": "svg/fibre_03.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/fibre_03.png"
     },
     {
       "id": "bar_03",
@@ -497,15 +389,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 28,
-      "svg": "svg/bar_03.svg",
+      "svg": "svg/bar_03.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/bar_03.png"
     },
     {
       "id": "food_03",
@@ -515,15 +403,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 29,
-      "svg": "svg/food_03.svg",
+      "svg": "svg/food_03.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/food_03.png"
     },
     {
       "id": "potion_03",
@@ -533,15 +417,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 30,
-      "svg": "svg/potion_03.svg",
+      "svg": "svg/potion_03.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/potion_03.png"
     },
     {
       "id": "ore_04",
@@ -551,15 +431,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 31,
-      "svg": "svg/ore_04.svg",
+      "svg": "svg/ore_04.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/ore_04.png"
     },
     {
       "id": "wood_04",
@@ -569,15 +445,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 32,
-      "svg": "svg/wood_04.svg",
+      "svg": "svg/wood_04.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/wood_04.png"
     },
     {
       "id": "herb_04",
@@ -587,15 +459,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 33,
-      "svg": "svg/herb_04.svg",
+      "svg": "svg/herb_04.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/herb_04.png"
     },
     {
       "id": "fish_04",
@@ -605,15 +473,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 34,
-      "svg": "svg/fish_04.svg",
+      "svg": "svg/fish_04.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/fish_04.png"
     },
     {
       "id": "gem_04",
@@ -623,15 +487,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 35,
-      "svg": "svg/gem_04.svg",
+      "svg": "svg/gem_04.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/gem_04.png"
     },
     {
       "id": "hide_04",
@@ -641,15 +501,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 36,
-      "svg": "svg/hide_04.svg",
+      "svg": "svg/hide_04.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/hide_04.png"
     },
     {
       "id": "fibre_04",
@@ -659,15 +515,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 37,
-      "svg": "svg/fibre_04.svg",
+      "svg": "svg/fibre_04.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/fibre_04.png"
     },
     {
       "id": "bar_04",
@@ -677,15 +529,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 38,
-      "svg": "svg/bar_04.svg",
+      "svg": "svg/bar_04.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/bar_04.png"
     },
     {
       "id": "food_04",
@@ -695,15 +543,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 39,
-      "svg": "svg/food_04.svg",
+      "svg": "svg/food_04.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/food_04.png"
     },
     {
       "id": "potion_04",
@@ -713,15 +557,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 40,
-      "svg": "svg/potion_04.svg",
+      "svg": "svg/potion_04.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/potion_04.png"
     },
     {
       "id": "ore_05",
@@ -731,15 +571,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 41,
-      "svg": "svg/ore_05.svg",
+      "svg": "svg/ore_05.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/ore_05.png"
     },
     {
       "id": "wood_05",
@@ -749,15 +585,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 42,
-      "svg": "svg/wood_05.svg",
+      "svg": "svg/wood_05.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/wood_05.png"
     },
     {
       "id": "herb_05",
@@ -767,15 +599,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 43,
-      "svg": "svg/herb_05.svg",
+      "svg": "svg/herb_05.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/herb_05.png"
     },
     {
       "id": "fish_05",
@@ -785,15 +613,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 44,
-      "svg": "svg/fish_05.svg",
+      "svg": "svg/fish_05.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/fish_05.png"
     },
     {
       "id": "gem_05",
@@ -803,15 +627,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 45,
-      "svg": "svg/gem_05.svg",
+      "svg": "svg/gem_05.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/gem_05.png"
     },
     {
       "id": "hide_05",
@@ -821,15 +641,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 46,
-      "svg": "svg/hide_05.svg",
+      "svg": "svg/hide_05.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/hide_05.png"
     },
     {
       "id": "fibre_05",
@@ -839,15 +655,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 47,
-      "svg": "svg/fibre_05.svg",
+      "svg": "svg/fibre_05.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/fibre_05.png"
     },
     {
       "id": "bar_05",
@@ -857,15 +669,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 48,
-      "svg": "svg/bar_05.svg",
+      "svg": "svg/bar_05.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/bar_05.png"
     },
     {
       "id": "food_05",
@@ -875,15 +683,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 49,
-      "svg": "svg/food_05.svg",
+      "svg": "svg/food_05.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/food_05.png"
     },
     {
       "id": "potion_05",
@@ -893,15 +697,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 50,
-      "svg": "svg/potion_05.svg",
+      "svg": "svg/potion_05.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/potion_05.png"
     },
     {
       "id": "ore_06",
@@ -911,15 +711,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 51,
-      "svg": "svg/ore_06.svg",
+      "svg": "svg/ore_06.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/ore_06.png"
     },
     {
       "id": "wood_06",
@@ -929,15 +725,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 52,
-      "svg": "svg/wood_06.svg",
+      "svg": "svg/wood_06.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/wood_06.png"
     },
     {
       "id": "herb_06",
@@ -947,15 +739,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 53,
-      "svg": "svg/herb_06.svg",
+      "svg": "svg/herb_06.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/herb_06.png"
     },
     {
       "id": "fish_06",
@@ -965,15 +753,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 54,
-      "svg": "svg/fish_06.svg",
+      "svg": "svg/fish_06.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/fish_06.png"
     },
     {
       "id": "gem_06",
@@ -983,15 +767,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 55,
-      "svg": "svg/gem_06.svg",
+      "svg": "svg/gem_06.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/gem_06.png"
     },
     {
       "id": "hide_06",
@@ -1001,15 +781,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 56,
-      "svg": "svg/hide_06.svg",
+      "svg": "svg/hide_06.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/hide_06.png"
     },
     {
       "id": "fibre_06",
@@ -1019,15 +795,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 57,
-      "svg": "svg/fibre_06.svg",
+      "svg": "svg/fibre_06.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/fibre_06.png"
     },
     {
       "id": "bar_06",
@@ -1037,15 +809,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 58,
-      "svg": "svg/bar_06.svg",
+      "svg": "svg/bar_06.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/bar_06.png"
     },
     {
       "id": "food_06",
@@ -1055,15 +823,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 59,
-      "svg": "svg/food_06.svg",
+      "svg": "svg/food_06.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/food_06.png"
     },
     {
       "id": "potion_06",
@@ -1073,15 +837,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 60,
-      "svg": "svg/potion_06.svg",
+      "svg": "svg/potion_06.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/potion_06.png"
     },
     {
       "id": "ore_07",
@@ -1091,15 +851,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 61,
-      "svg": "svg/ore_07.svg",
+      "svg": "svg/ore_07.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/ore_07.png"
     },
     {
       "id": "wood_07",
@@ -1109,15 +865,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 62,
-      "svg": "svg/wood_07.svg",
+      "svg": "svg/wood_07.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/wood_07.png"
     },
     {
       "id": "herb_07",
@@ -1127,15 +879,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 63,
-      "svg": "svg/herb_07.svg",
+      "svg": "svg/herb_07.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/herb_07.png"
     },
     {
       "id": "fish_07",
@@ -1145,15 +893,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 64,
-      "svg": "svg/fish_07.svg",
+      "svg": "svg/fish_07.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/fish_07.png"
     },
     {
       "id": "gem_07",
@@ -1163,15 +907,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 65,
-      "svg": "svg/gem_07.svg",
+      "svg": "svg/gem_07.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/gem_07.png"
     },
     {
       "id": "hide_07",
@@ -1181,15 +921,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 66,
-      "svg": "svg/hide_07.svg",
+      "svg": "svg/hide_07.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/hide_07.png"
     },
     {
       "id": "fibre_07",
@@ -1199,15 +935,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 67,
-      "svg": "svg/fibre_07.svg",
+      "svg": "svg/fibre_07.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/fibre_07.png"
     },
     {
       "id": "bar_07",
@@ -1217,15 +949,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 68,
-      "svg": "svg/bar_07.svg",
+      "svg": "svg/bar_07.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/bar_07.png"
     },
     {
       "id": "food_07",
@@ -1235,15 +963,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 69,
-      "svg": "svg/food_07.svg",
+      "svg": "svg/food_07.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/food_07.png"
     },
     {
       "id": "potion_07",
@@ -1253,15 +977,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 70,
-      "svg": "svg/potion_07.svg",
+      "svg": "svg/potion_07.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/potion_07.png"
     },
     {
       "id": "ore_08",
@@ -1271,15 +991,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 71,
-      "svg": "svg/ore_08.svg",
+      "svg": "svg/ore_08.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/ore_08.png"
     },
     {
       "id": "wood_08",
@@ -1289,15 +1005,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 72,
-      "svg": "svg/wood_08.svg",
+      "svg": "svg/wood_08.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/wood_08.png"
     },
     {
       "id": "herb_08",
@@ -1307,15 +1019,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 73,
-      "svg": "svg/herb_08.svg",
+      "svg": "svg/herb_08.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/herb_08.png"
     },
     {
       "id": "fish_08",
@@ -1325,15 +1033,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 74,
-      "svg": "svg/fish_08.svg",
+      "svg": "svg/fish_08.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/fish_08.png"
     },
     {
       "id": "gem_08",
@@ -1343,15 +1047,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 75,
-      "svg": "svg/gem_08.svg",
+      "svg": "svg/gem_08.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/gem_08.png"
     },
     {
       "id": "hide_08",
@@ -1361,15 +1061,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 76,
-      "svg": "svg/hide_08.svg",
+      "svg": "svg/hide_08.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/hide_08.png"
     },
     {
       "id": "fibre_08",
@@ -1379,15 +1075,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 77,
-      "svg": "svg/fibre_08.svg",
+      "svg": "svg/fibre_08.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/fibre_08.png"
     },
     {
       "id": "bar_08",
@@ -1397,15 +1089,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 78,
-      "svg": "svg/bar_08.svg",
+      "svg": "svg/bar_08.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/bar_08.png"
     },
     {
       "id": "food_08",
@@ -1415,15 +1103,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 79,
-      "svg": "svg/food_08.svg",
+      "svg": "svg/food_08.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/food_08.png"
     },
     {
       "id": "potion_08",
@@ -1433,15 +1117,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 80,
-      "svg": "svg/potion_08.svg",
+      "svg": "svg/potion_08.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/potion_08.png"
     },
     {
       "id": "ore_09",
@@ -1451,15 +1131,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 81,
-      "svg": "svg/ore_09.svg",
+      "svg": "svg/ore_09.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/ore_09.png"
     },
     {
       "id": "wood_09",
@@ -1469,15 +1145,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 82,
-      "svg": "svg/wood_09.svg",
+      "svg": "svg/wood_09.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/wood_09.png"
     },
     {
       "id": "herb_09",
@@ -1487,15 +1159,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 83,
-      "svg": "svg/herb_09.svg",
+      "svg": "svg/herb_09.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/herb_09.png"
     },
     {
       "id": "fish_09",
@@ -1505,15 +1173,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 84,
-      "svg": "svg/fish_09.svg",
+      "svg": "svg/fish_09.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/fish_09.png"
     },
     {
       "id": "gem_09",
@@ -1523,15 +1187,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 85,
-      "svg": "svg/gem_09.svg",
+      "svg": "svg/gem_09.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/gem_09.png"
     },
     {
       "id": "hide_09",
@@ -1541,15 +1201,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 86,
-      "svg": "svg/hide_09.svg",
+      "svg": "svg/hide_09.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/hide_09.png"
     },
     {
       "id": "fibre_09",
@@ -1559,15 +1215,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 87,
-      "svg": "svg/fibre_09.svg",
+      "svg": "svg/fibre_09.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/fibre_09.png"
     },
     {
       "id": "bar_09",
@@ -1577,15 +1229,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 88,
-      "svg": "svg/bar_09.svg",
+      "svg": "svg/bar_09.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/bar_09.png"
     },
     {
       "id": "food_09",
@@ -1595,15 +1243,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 89,
-      "svg": "svg/food_09.svg",
+      "svg": "svg/food_09.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/food_09.png"
     },
     {
       "id": "potion_09",
@@ -1613,15 +1257,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 90,
-      "svg": "svg/potion_09.svg",
+      "svg": "svg/potion_09.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/potion_09.png"
     },
     {
       "id": "ore_10",
@@ -1631,15 +1271,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 91,
-      "svg": "svg/ore_10.svg",
+      "svg": "svg/ore_10.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/ore_10.png"
     },
     {
       "id": "wood_10",
@@ -1649,15 +1285,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 92,
-      "svg": "svg/wood_10.svg",
+      "svg": "svg/wood_10.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/wood_10.png"
     },
     {
       "id": "herb_10",
@@ -1667,15 +1299,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 93,
-      "svg": "svg/herb_10.svg",
+      "svg": "svg/herb_10.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/herb_10.png"
     },
     {
       "id": "fish_10",
@@ -1685,15 +1313,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 94,
-      "svg": "svg/fish_10.svg",
+      "svg": "svg/fish_10.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/fish_10.png"
     },
     {
       "id": "gem_10",
@@ -1703,15 +1327,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 95,
-      "svg": "svg/gem_10.svg",
+      "svg": "svg/gem_10.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/gem_10.png"
     },
     {
       "id": "hide_10",
@@ -1721,15 +1341,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 96,
-      "svg": "svg/hide_10.svg",
+      "svg": "svg/hide_10.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/hide_10.png"
     },
     {
       "id": "fibre_10",
@@ -1739,15 +1355,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 97,
-      "svg": "svg/fibre_10.svg",
+      "svg": "svg/fibre_10.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/fibre_10.png"
     },
     {
       "id": "bar_10",
@@ -1757,15 +1369,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 98,
-      "svg": "svg/bar_10.svg",
+      "svg": "svg/bar_10.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/bar_10.png"
     },
     {
       "id": "food_10",
@@ -1775,15 +1383,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 99,
-      "svg": "svg/food_10.svg",
+      "svg": "svg/food_10.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/food_10.png"
     },
     {
       "id": "potion_10",
@@ -1793,15 +1397,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 100,
-      "svg": "svg/potion_10.svg",
+      "svg": "svg/potion_10.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/potion_10.png"
     },
     {
       "id": "ore_11",
@@ -1811,15 +1411,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 101,
-      "svg": "svg/ore_11.svg",
+      "svg": "svg/ore_11.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/ore_11.png"
     },
     {
       "id": "wood_11",
@@ -1829,15 +1425,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 102,
-      "svg": "svg/wood_11.svg",
+      "svg": "svg/wood_11.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/wood_11.png"
     },
     {
       "id": "herb_11",
@@ -1847,15 +1439,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 103,
-      "svg": "svg/herb_11.svg",
+      "svg": "svg/herb_11.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/herb_11.png"
     },
     {
       "id": "fish_11",
@@ -1865,15 +1453,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 104,
-      "svg": "svg/fish_11.svg",
+      "svg": "svg/fish_11.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/fish_11.png"
     },
     {
       "id": "gem_11",
@@ -1883,15 +1467,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 105,
-      "svg": "svg/gem_11.svg",
+      "svg": "svg/gem_11.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/gem_11.png"
     },
     {
       "id": "hide_11",
@@ -1901,15 +1481,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 106,
-      "svg": "svg/hide_11.svg",
+      "svg": "svg/hide_11.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/hide_11.png"
     },
     {
       "id": "fibre_11",
@@ -1919,15 +1495,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 107,
-      "svg": "svg/fibre_11.svg",
+      "svg": "svg/fibre_11.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/fibre_11.png"
     },
     {
       "id": "bar_11",
@@ -1937,15 +1509,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 108,
-      "svg": "svg/bar_11.svg",
+      "svg": "svg/bar_11.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/bar_11.png"
     },
     {
       "id": "food_11",
@@ -1955,15 +1523,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 109,
-      "svg": "svg/food_11.svg",
+      "svg": "svg/food_11.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/food_11.png"
     },
     {
       "id": "potion_11",
@@ -1973,15 +1537,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 110,
-      "svg": "svg/potion_11.svg",
+      "svg": "svg/potion_11.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/potion_11.png"
     },
     {
       "id": "ore_12",
@@ -1991,15 +1551,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 111,
-      "svg": "svg/ore_12.svg",
+      "svg": "svg/ore_12.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/ore_12.png"
     },
     {
       "id": "wood_12",
@@ -2009,15 +1565,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 112,
-      "svg": "svg/wood_12.svg",
+      "svg": "svg/wood_12.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/wood_12.png"
     },
     {
       "id": "herb_12",
@@ -2027,15 +1579,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 113,
-      "svg": "svg/herb_12.svg",
+      "svg": "svg/herb_12.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/herb_12.png"
     },
     {
       "id": "fish_12",
@@ -2045,15 +1593,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 114,
-      "svg": "svg/fish_12.svg",
+      "svg": "svg/fish_12.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/fish_12.png"
     },
     {
       "id": "gem_12",
@@ -2063,15 +1607,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 115,
-      "svg": "svg/gem_12.svg",
+      "svg": "svg/gem_12.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/gem_12.png"
     },
     {
       "id": "hide_12",
@@ -2081,15 +1621,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 116,
-      "svg": "svg/hide_12.svg",
+      "svg": "svg/hide_12.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/hide_12.png"
     },
     {
       "id": "fibre_12",
@@ -2099,15 +1635,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 117,
-      "svg": "svg/fibre_12.svg",
+      "svg": "svg/fibre_12.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/fibre_12.png"
     },
     {
       "id": "bar_12",
@@ -2117,15 +1649,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 118,
-      "svg": "svg/bar_12.svg",
+      "svg": "svg/bar_12.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/bar_12.png"
     },
     {
       "id": "food_12",
@@ -2135,15 +1663,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 119,
-      "svg": "svg/food_12.svg",
+      "svg": "svg/food_12.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/food_12.png"
     },
     {
       "id": "potion_12",
@@ -2153,15 +1677,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 120,
-      "svg": "svg/potion_12.svg",
+      "svg": "svg/potion_12.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/potion_12.png"
     },
     {
       "id": "ore_13",
@@ -2171,15 +1691,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 121,
-      "svg": "svg/ore_13.svg",
+      "svg": "svg/ore_13.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/ore_13.png"
     },
     {
       "id": "wood_13",
@@ -2189,15 +1705,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 122,
-      "svg": "svg/wood_13.svg",
+      "svg": "svg/wood_13.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/wood_13.png"
     },
     {
       "id": "herb_13",
@@ -2207,15 +1719,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 123,
-      "svg": "svg/herb_13.svg",
+      "svg": "svg/herb_13.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/herb_13.png"
     },
     {
       "id": "fish_13",
@@ -2225,15 +1733,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 124,
-      "svg": "svg/fish_13.svg",
+      "svg": "svg/fish_13.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/fish_13.png"
     },
     {
       "id": "gem_13",
@@ -2243,15 +1747,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 125,
-      "svg": "svg/gem_13.svg",
+      "svg": "svg/gem_13.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/gem_13.png"
     },
     {
       "id": "hide_13",
@@ -2261,15 +1761,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 126,
-      "svg": "svg/hide_13.svg",
+      "svg": "svg/hide_13.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/hide_13.png"
     },
     {
       "id": "fibre_13",
@@ -2279,15 +1775,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 127,
-      "svg": "svg/fibre_13.svg",
+      "svg": "svg/fibre_13.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/fibre_13.png"
     },
     {
       "id": "bar_13",
@@ -2297,15 +1789,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 128,
-      "svg": "svg/bar_13.svg",
+      "svg": "svg/bar_13.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/bar_13.png"
     },
     {
       "id": "food_13",
@@ -2315,15 +1803,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 129,
-      "svg": "svg/food_13.svg",
+      "svg": "svg/food_13.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/food_13.png"
     },
     {
       "id": "potion_13",
@@ -2333,15 +1817,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 130,
-      "svg": "svg/potion_13.svg",
+      "svg": "svg/potion_13.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/potion_13.png"
     },
     {
       "id": "ore_14",
@@ -2351,15 +1831,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 131,
-      "svg": "svg/ore_14.svg",
+      "svg": "svg/ore_14.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/ore_14.png"
     },
     {
       "id": "wood_14",
@@ -2369,15 +1845,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 132,
-      "svg": "svg/wood_14.svg",
+      "svg": "svg/wood_14.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/wood_14.png"
     },
     {
       "id": "herb_14",
@@ -2387,15 +1859,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 133,
-      "svg": "svg/herb_14.svg",
+      "svg": "svg/herb_14.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/herb_14.png"
     },
     {
       "id": "fish_14",
@@ -2405,15 +1873,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 134,
-      "svg": "svg/fish_14.svg",
+      "svg": "svg/fish_14.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/fish_14.png"
     },
     {
       "id": "gem_14",
@@ -2423,15 +1887,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 135,
-      "svg": "svg/gem_14.svg",
+      "svg": "svg/gem_14.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/gem_14.png"
     },
     {
       "id": "hide_14",
@@ -2441,15 +1901,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 136,
-      "svg": "svg/hide_14.svg",
+      "svg": "svg/hide_14.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/hide_14.png"
     },
     {
       "id": "fibre_14",
@@ -2459,15 +1915,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 137,
-      "svg": "svg/fibre_14.svg",
+      "svg": "svg/fibre_14.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/fibre_14.png"
     },
     {
       "id": "bar_14",
@@ -2477,15 +1929,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 138,
-      "svg": "svg/bar_14.svg",
+      "svg": "svg/bar_14.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/bar_14.png"
     },
     {
       "id": "food_14",
@@ -2495,15 +1943,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 139,
-      "svg": "svg/food_14.svg",
+      "svg": "svg/food_14.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/food_14.png"
     },
     {
       "id": "potion_14",
@@ -2513,15 +1957,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 140,
-      "svg": "svg/potion_14.svg",
+      "svg": "svg/potion_14.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/potion_14.png"
     },
     {
       "id": "ore_15",
@@ -2531,15 +1971,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 141,
-      "svg": "svg/ore_15.svg",
+      "svg": "svg/ore_15.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/ore_15.png"
     },
     {
       "id": "wood_15",
@@ -2549,15 +1985,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 142,
-      "svg": "svg/wood_15.svg",
+      "svg": "svg/wood_15.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/wood_15.png"
     },
     {
       "id": "herb_15",
@@ -2567,15 +1999,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 143,
-      "svg": "svg/herb_15.svg",
+      "svg": "svg/herb_15.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/herb_15.png"
     },
     {
       "id": "fish_15",
@@ -2585,15 +2013,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 144,
-      "svg": "svg/fish_15.svg",
+      "svg": "svg/fish_15.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/fish_15.png"
     },
     {
       "id": "gem_15",
@@ -2603,15 +2027,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 145,
-      "svg": "svg/gem_15.svg",
+      "svg": "svg/gem_15.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/gem_15.png"
     },
     {
       "id": "hide_15",
@@ -2621,15 +2041,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 146,
-      "svg": "svg/hide_15.svg",
+      "svg": "svg/hide_15.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/hide_15.png"
     },
     {
       "id": "fibre_15",
@@ -2639,15 +2055,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 147,
-      "svg": "svg/fibre_15.svg",
+      "svg": "svg/fibre_15.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/fibre_15.png"
     },
     {
       "id": "bar_15",
@@ -2657,15 +2069,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 148,
-      "svg": "svg/bar_15.svg",
+      "svg": "svg/bar_15.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/bar_15.png"
     },
     {
       "id": "food_15",
@@ -2675,15 +2083,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 149,
-      "svg": "svg/food_15.svg",
+      "svg": "svg/food_15.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/food_15.png"
     },
     {
       "id": "potion_15",
@@ -2693,15 +2097,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 150,
-      "svg": "svg/potion_15.svg",
+      "svg": "svg/potion_15.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/potion_15.png"
     },
     {
       "id": "ore_16",
@@ -2711,15 +2111,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 151,
-      "svg": "svg/ore_16.svg",
+      "svg": "svg/ore_16.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/ore_16.png"
     },
     {
       "id": "wood_16",
@@ -2729,15 +2125,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 152,
-      "svg": "svg/wood_16.svg",
+      "svg": "svg/wood_16.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/wood_16.png"
     },
     {
       "id": "herb_16",
@@ -2747,15 +2139,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 153,
-      "svg": "svg/herb_16.svg",
+      "svg": "svg/herb_16.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/herb_16.png"
     },
     {
       "id": "fish_16",
@@ -2765,15 +2153,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 154,
-      "svg": "svg/fish_16.svg",
+      "svg": "svg/fish_16.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/fish_16.png"
     },
     {
       "id": "gem_16",
@@ -2783,15 +2167,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 155,
-      "svg": "svg/gem_16.svg",
+      "svg": "svg/gem_16.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/gem_16.png"
     },
     {
       "id": "hide_16",
@@ -2801,15 +2181,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 156,
-      "svg": "svg/hide_16.svg",
+      "svg": "svg/hide_16.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/hide_16.png"
     },
     {
       "id": "fibre_16",
@@ -2819,15 +2195,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 157,
-      "svg": "svg/fibre_16.svg",
+      "svg": "svg/fibre_16.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/fibre_16.png"
     },
     {
       "id": "bar_16",
@@ -2837,15 +2209,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 158,
-      "svg": "svg/bar_16.svg",
+      "svg": "svg/bar_16.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/bar_16.png"
     },
     {
       "id": "food_16",
@@ -2855,15 +2223,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 159,
-      "svg": "svg/food_16.svg",
+      "svg": "svg/food_16.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/food_16.png"
     },
     {
       "id": "potion_16",
@@ -2873,15 +2237,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 160,
-      "svg": "svg/potion_16.svg",
+      "svg": "svg/potion_16.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/potion_16.png"
     },
     {
       "id": "ore_17",
@@ -2891,15 +2251,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 161,
-      "svg": "svg/ore_17.svg",
+      "svg": "svg/ore_17.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/ore_17.png"
     },
     {
       "id": "wood_17",
@@ -2909,15 +2265,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 162,
-      "svg": "svg/wood_17.svg",
+      "svg": "svg/wood_17.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/wood_17.png"
     },
     {
       "id": "herb_17",
@@ -2927,15 +2279,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 163,
-      "svg": "svg/herb_17.svg",
+      "svg": "svg/herb_17.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/herb_17.png"
     },
     {
       "id": "fish_17",
@@ -2945,15 +2293,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 164,
-      "svg": "svg/fish_17.svg",
+      "svg": "svg/fish_17.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/fish_17.png"
     },
     {
       "id": "gem_17",
@@ -2963,15 +2307,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 165,
-      "svg": "svg/gem_17.svg",
+      "svg": "svg/gem_17.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/gem_17.png"
     },
     {
       "id": "hide_17",
@@ -2981,15 +2321,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 166,
-      "svg": "svg/hide_17.svg",
+      "svg": "svg/hide_17.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/hide_17.png"
     },
     {
       "id": "fibre_17",
@@ -2999,15 +2335,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 167,
-      "svg": "svg/fibre_17.svg",
+      "svg": "svg/fibre_17.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/fibre_17.png"
     },
     {
       "id": "bar_17",
@@ -3017,15 +2349,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 168,
-      "svg": "svg/bar_17.svg",
+      "svg": "svg/bar_17.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/bar_17.png"
     },
     {
       "id": "food_17",
@@ -3035,15 +2363,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 169,
-      "svg": "svg/food_17.svg",
+      "svg": "svg/food_17.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/food_17.png"
     },
     {
       "id": "potion_17",
@@ -3053,15 +2377,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 170,
-      "svg": "svg/potion_17.svg",
+      "svg": "svg/potion_17.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/potion_17.png"
     },
     {
       "id": "ore_18",
@@ -3071,15 +2391,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 171,
-      "svg": "svg/ore_18.svg",
+      "svg": "svg/ore_18.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/ore_18.png"
     },
     {
       "id": "wood_18",
@@ -3089,15 +2405,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 172,
-      "svg": "svg/wood_18.svg",
+      "svg": "svg/wood_18.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/wood_18.png"
     },
     {
       "id": "herb_18",
@@ -3107,15 +2419,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 173,
-      "svg": "svg/herb_18.svg",
+      "svg": "svg/herb_18.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/herb_18.png"
     },
     {
       "id": "fish_18",
@@ -3125,15 +2433,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 174,
-      "svg": "svg/fish_18.svg",
+      "svg": "svg/fish_18.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/fish_18.png"
     },
     {
       "id": "gem_18",
@@ -3143,15 +2447,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 175,
-      "svg": "svg/gem_18.svg",
+      "svg": "svg/gem_18.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/gem_18.png"
     },
     {
       "id": "hide_18",
@@ -3161,15 +2461,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 176,
-      "svg": "svg/hide_18.svg",
+      "svg": "svg/hide_18.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/hide_18.png"
     },
     {
       "id": "fibre_18",
@@ -3179,15 +2475,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 177,
-      "svg": "svg/fibre_18.svg",
+      "svg": "svg/fibre_18.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/fibre_18.png"
     },
     {
       "id": "bar_18",
@@ -3197,15 +2489,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 178,
-      "svg": "svg/bar_18.svg",
+      "svg": "svg/bar_18.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/bar_18.png"
     },
     {
       "id": "food_18",
@@ -3215,15 +2503,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 179,
-      "svg": "svg/food_18.svg",
+      "svg": "svg/food_18.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/food_18.png"
     },
     {
       "id": "potion_18",
@@ -3233,15 +2517,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 180,
-      "svg": "svg/potion_18.svg",
+      "svg": "svg/potion_18.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/potion_18.png"
     },
     {
       "id": "ore_19",
@@ -3251,15 +2531,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 181,
-      "svg": "svg/ore_19.svg",
+      "svg": "svg/ore_19.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/ore_19.png"
     },
     {
       "id": "wood_19",
@@ -3269,15 +2545,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 182,
-      "svg": "svg/wood_19.svg",
+      "svg": "svg/wood_19.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/wood_19.png"
     },
     {
       "id": "herb_19",
@@ -3287,15 +2559,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 183,
-      "svg": "svg/herb_19.svg",
+      "svg": "svg/herb_19.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/herb_19.png"
     },
     {
       "id": "fish_19",
@@ -3305,15 +2573,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 184,
-      "svg": "svg/fish_19.svg",
+      "svg": "svg/fish_19.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/fish_19.png"
     },
     {
       "id": "gem_19",
@@ -3323,15 +2587,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 185,
-      "svg": "svg/gem_19.svg",
+      "svg": "svg/gem_19.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/gem_19.png"
     },
     {
       "id": "hide_19",
@@ -3341,15 +2601,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 186,
-      "svg": "svg/hide_19.svg",
+      "svg": "svg/hide_19.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/hide_19.png"
     },
     {
       "id": "fibre_19",
@@ -3359,15 +2615,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 187,
-      "svg": "svg/fibre_19.svg",
+      "svg": "svg/fibre_19.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/fibre_19.png"
     },
     {
       "id": "bar_19",
@@ -3377,15 +2629,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 188,
-      "svg": "svg/bar_19.svg",
+      "svg": "svg/bar_19.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/bar_19.png"
     },
     {
       "id": "food_19",
@@ -3395,15 +2643,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 189,
-      "svg": "svg/food_19.svg",
+      "svg": "svg/food_19.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/food_19.png"
     },
     {
       "id": "potion_19",
@@ -3413,15 +2657,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 190,
-      "svg": "svg/potion_19.svg",
+      "svg": "svg/potion_19.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/potion_19.png"
     },
     {
       "id": "ore_20",
@@ -3431,15 +2671,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 191,
-      "svg": "svg/ore_20.svg",
+      "svg": "svg/ore_20.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/ore_20.png"
     },
     {
       "id": "wood_20",
@@ -3449,15 +2685,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 192,
-      "svg": "svg/wood_20.svg",
+      "svg": "svg/wood_20.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/wood_20.png"
     },
     {
       "id": "herb_20",
@@ -3467,15 +2699,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 193,
-      "svg": "svg/herb_20.svg",
+      "svg": "svg/herb_20.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/herb_20.png"
     },
     {
       "id": "fish_20",
@@ -3485,15 +2713,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 194,
-      "svg": "svg/fish_20.svg",
+      "svg": "svg/fish_20.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/fish_20.png"
     },
     {
       "id": "gem_20",
@@ -3503,15 +2727,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 195,
-      "svg": "svg/gem_20.svg",
+      "svg": "svg/gem_20.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/gem_20.png"
     },
     {
       "id": "hide_20",
@@ -3521,15 +2741,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 196,
-      "svg": "svg/hide_20.svg",
+      "svg": "svg/hide_20.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/hide_20.png"
     },
     {
       "id": "fibre_20",
@@ -3539,15 +2755,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 197,
-      "svg": "svg/fibre_20.svg",
+      "svg": "svg/fibre_20.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/fibre_20.png"
     },
     {
       "id": "bar_20",
@@ -3557,15 +2769,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 198,
-      "svg": "svg/bar_20.svg",
+      "svg": "svg/bar_20.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/bar_20.png"
     },
     {
       "id": "food_20",
@@ -3575,15 +2783,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 199,
-      "svg": "svg/food_20.svg",
+      "svg": "svg/food_20.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/food_20.png"
     },
     {
       "id": "potion_20",
@@ -3593,15 +2797,11 @@
       "source": "data/content/resources.json",
       "art_status": "render_verified",
       "index": 200,
-      "svg": "svg/potion_20.svg",
+      "svg": "svg/potion_20.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/potion_20.png"
     },
     {
       "id": "sigil_hearthmeadow",
@@ -3611,15 +2811,11 @@
       "source": "data/content/boss_challenges.json",
       "art_status": "render_verified",
       "index": 201,
-      "svg": "svg/sigil_hearthmeadow.svg",
+      "svg": "svg/sigil_hearthmeadow.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/sigil_hearthmeadow.png"
     },
     {
       "id": "trophy_pilfered_pantry_hoard",
@@ -3629,15 +2825,11 @@
       "source": "data/content/boss_challenges.json",
       "art_status": "render_verified",
       "index": 202,
-      "svg": "svg/trophy_pilfered_pantry_hoard.svg",
+      "svg": "svg/trophy_pilfered_pantry_hoard.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/trophy_pilfered_pantry_hoard.png"
     },
     {
       "id": "trophy_bramblehorn_antler_shard",
@@ -3647,15 +2839,11 @@
       "source": "data/content/boss_challenges.json",
       "art_status": "render_verified",
       "index": 203,
-      "svg": "svg/trophy_bramblehorn_antler_shard.svg",
+      "svg": "svg/trophy_bramblehorn_antler_shard.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/trophy_bramblehorn_antler_shard.png"
     },
     {
       "id": "emblem_bulwark",
@@ -3665,15 +2853,11 @@
       "source": "ad-backend/internal/content/emblems.go",
       "art_status": "render_verified",
       "index": 204,
-      "svg": "svg/emblem_bulwark.svg",
+      "svg": "svg/emblem_bulwark.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/emblem_bulwark.png"
     },
     {
       "id": "emblem_ward",
@@ -3683,15 +2867,11 @@
       "source": "ad-backend/internal/content/emblems.go",
       "art_status": "render_verified",
       "index": 205,
-      "svg": "svg/emblem_ward.svg",
+      "svg": "svg/emblem_ward.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/emblem_ward.png"
     },
     {
       "id": "emblem_fortune",
@@ -3701,15 +2881,11 @@
       "source": "ad-backend/internal/content/emblems.go",
       "art_status": "render_verified",
       "index": 206,
-      "svg": "svg/emblem_fortune.svg",
+      "svg": "svg/emblem_fortune.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/emblem_fortune.png"
     },
     {
       "id": "trade_writ",
@@ -3720,15 +2896,11 @@
       "art_status": "render_verified",
       "availability": "proposed_only",
       "index": 207,
-      "svg": "svg/trade_writ.svg",
+      "svg": "svg/trade_writ.png",
       "review_status": "awaiting_user_review",
       "integration_status": "frontend_mapped_verified",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ]
+      "png_sizes": [],
+      "master": "svg/trade_writ.png"
     },
     {
       "index": 208,
@@ -3739,15 +2911,11 @@
       "tier": null,
       "source": "ad-backend runtime definitions",
       "art_status": "render_verified",
-      "svg": "svg/aether_dust.svg",
-      "png_sizes": [
-        40,
-        64,
-        128,
-        256
-      ],
+      "svg": "svg/aether_dust.png",
+      "png_sizes": [],
       "integration_status": "frontend_mapped",
-      "review_status": "awaiting_user_review"
+      "review_status": "awaiting_user_review",
+      "master": "svg/aether_dust.png"
     },
     {
       "index": 209,
@@ -3758,10 +2926,11 @@
       "zone_id": "ironroot_quarry",
       "source": "data/content/boss_challenges.json",
       "art_status": "svg_final",
-      "svg": "svg/sigil_ironroot_quarry.svg",
+      "svg": "svg/sigil_ironroot_quarry.png",
       "png_sizes": [],
       "integration_status": "frontend_mapped_verified",
-      "review_status": "awaiting_user_review"
+      "review_status": "awaiting_user_review",
+      "master": "svg/sigil_ironroot_quarry.png"
     },
     {
       "index": 210,
@@ -3772,10 +2941,11 @@
       "zone_id": "ironroot_quarry",
       "source": "data/content/boss_challenges.json",
       "art_status": "svg_final",
-      "svg": "svg/trophy_quarry_king_core.svg",
+      "svg": "svg/trophy_quarry_king_core.png",
       "png_sizes": [],
       "integration_status": "frontend_mapped_verified",
-      "review_status": "awaiting_user_review"
+      "review_status": "awaiting_user_review",
+      "master": "svg/trophy_quarry_king_core.png"
     },
     {
       "index": 211,
@@ -3786,10 +2956,11 @@
       "zone_id": "ironroot_quarry",
       "source": "data/content/boss_challenges.json",
       "art_status": "svg_final",
-      "svg": "svg/trophy_deep_maw_fang.svg",
+      "svg": "svg/trophy_deep_maw_fang.png",
       "png_sizes": [],
       "integration_status": "frontend_mapped_verified",
-      "review_status": "awaiting_user_review"
+      "review_status": "awaiting_user_review",
+      "master": "svg/trophy_deep_maw_fang.png"
     },
     {
       "index": 212,
@@ -3800,10 +2971,11 @@
       "zone_id": "tideglass_coast",
       "source": "data/content/boss_challenges.json",
       "art_status": "svg_final",
-      "svg": "svg/sigil_tideglass_coast.svg",
+      "svg": "svg/sigil_tideglass_coast.png",
       "png_sizes": [],
       "integration_status": "frontend_mapped_verified",
-      "review_status": "awaiting_user_review"
+      "review_status": "awaiting_user_review",
+      "master": "svg/sigil_tideglass_coast.png"
     },
     {
       "index": 213,
@@ -3814,10 +2986,11 @@
       "zone_id": "tideglass_coast",
       "source": "data/content/boss_challenges.json",
       "art_status": "svg_final",
-      "svg": "svg/trophy_salt_leviathan_scale.svg",
+      "svg": "svg/trophy_salt_leviathan_scale.png",
       "png_sizes": [],
       "integration_status": "frontend_mapped_verified",
-      "review_status": "awaiting_user_review"
+      "review_status": "awaiting_user_review",
+      "master": "svg/trophy_salt_leviathan_scale.png"
     },
     {
       "index": 214,
@@ -3828,10 +3001,11 @@
       "zone_id": "tideglass_coast",
       "source": "data/content/boss_challenges.json",
       "art_status": "svg_final",
-      "svg": "svg/trophy_glass_reaper_shard.svg",
+      "svg": "svg/trophy_glass_reaper_shard.png",
       "png_sizes": [],
       "integration_status": "frontend_mapped_verified",
-      "review_status": "awaiting_user_review"
+      "review_status": "awaiting_user_review",
+      "master": "svg/trophy_glass_reaper_shard.png"
     },
     {
       "index": 215,
@@ -3842,10 +3016,11 @@
       "zone_id": "thornwatch_marsh",
       "source": "data/content/boss_challenges.json",
       "art_status": "svg_final",
-      "svg": "svg/sigil_thornwatch_marsh.svg",
+      "svg": "svg/sigil_thornwatch_marsh.png",
       "png_sizes": [],
       "integration_status": "frontend_mapped_verified",
-      "review_status": "awaiting_user_review"
+      "review_status": "awaiting_user_review",
+      "master": "svg/sigil_thornwatch_marsh.png"
     },
     {
       "index": 216,
@@ -3856,10 +3031,11 @@
       "zone_id": "thornwatch_marsh",
       "source": "data/content/boss_challenges.json",
       "art_status": "svg_final",
-      "svg": "svg/trophy_bog_hydra_fang.svg",
+      "svg": "svg/trophy_bog_hydra_fang.png",
       "png_sizes": [],
       "integration_status": "frontend_mapped_verified",
-      "review_status": "awaiting_user_review"
+      "review_status": "awaiting_user_review",
+      "master": "svg/trophy_bog_hydra_fang.png"
     },
     {
       "index": 217,
@@ -3870,10 +3046,11 @@
       "zone_id": "thornwatch_marsh",
       "source": "data/content/boss_challenges.json",
       "art_status": "svg_final",
-      "svg": "svg/trophy_thorn_king_crown.svg",
+      "svg": "svg/trophy_thorn_king_crown.png",
       "png_sizes": [],
       "integration_status": "frontend_mapped_verified",
-      "review_status": "awaiting_user_review"
+      "review_status": "awaiting_user_review",
+      "master": "svg/trophy_thorn_king_crown.png"
     },
     {
       "index": 218,
@@ -3884,10 +3061,11 @@
       "zone_id": "sunken_archive",
       "source": "data/content/boss_challenges.json",
       "art_status": "svg_final",
-      "svg": "svg/sigil_sunken_archive.svg",
+      "svg": "svg/sigil_sunken_archive.png",
       "png_sizes": [],
       "integration_status": "frontend_mapped_verified",
-      "review_status": "awaiting_user_review"
+      "review_status": "awaiting_user_review",
+      "master": "svg/sigil_sunken_archive.png"
     },
     {
       "index": 219,
@@ -3898,10 +3076,11 @@
       "zone_id": "sunken_archive",
       "source": "data/content/boss_challenges.json",
       "art_status": "svg_final",
-      "svg": "svg/trophy_black_tome_page.svg",
+      "svg": "svg/trophy_black_tome_page.png",
       "png_sizes": [],
       "integration_status": "frontend_mapped_verified",
-      "review_status": "awaiting_user_review"
+      "review_status": "awaiting_user_review",
+      "master": "svg/trophy_black_tome_page.png"
     },
     {
       "index": 220,
@@ -3912,10 +3091,11 @@
       "zone_id": "sunken_archive",
       "source": "data/content/boss_challenges.json",
       "art_status": "svg_final",
-      "svg": "svg/trophy_drowned_librarian_key.svg",
+      "svg": "svg/trophy_drowned_librarian_key.png",
       "png_sizes": [],
       "integration_status": "frontend_mapped_verified",
-      "review_status": "awaiting_user_review"
+      "review_status": "awaiting_user_review",
+      "master": "svg/trophy_drowned_librarian_key.png"
     },
     {
       "index": 221,
@@ -3926,10 +3106,11 @@
       "zone_id": "stormpeak_range",
       "source": "data/content/boss_challenges.json",
       "art_status": "svg_final",
-      "svg": "svg/sigil_stormpeak_range.svg",
+      "svg": "svg/sigil_stormpeak_range.png",
       "png_sizes": [],
       "integration_status": "frontend_mapped_verified",
-      "review_status": "awaiting_user_review"
+      "review_status": "awaiting_user_review",
+      "master": "svg/sigil_stormpeak_range.png"
     },
     {
       "index": 222,
@@ -3940,10 +3121,11 @@
       "zone_id": "stormpeak_range",
       "source": "data/content/boss_challenges.json",
       "art_status": "svg_final",
-      "svg": "svg/trophy_storm_crown_shard.svg",
+      "svg": "svg/trophy_storm_crown_shard.png",
       "png_sizes": [],
       "integration_status": "frontend_mapped_verified",
-      "review_status": "awaiting_user_review"
+      "review_status": "awaiting_user_review",
+      "master": "svg/trophy_storm_crown_shard.png"
     },
     {
       "index": 223,
@@ -3954,10 +3136,11 @@
       "zone_id": "stormpeak_range",
       "source": "data/content/boss_challenges.json",
       "art_status": "svg_final",
-      "svg": "svg/trophy_white_death_frost_core.svg",
+      "svg": "svg/trophy_white_death_frost_core.png",
       "png_sizes": [],
       "integration_status": "frontend_mapped_verified",
-      "review_status": "awaiting_user_review"
+      "review_status": "awaiting_user_review",
+      "master": "svg/trophy_white_death_frost_core.png"
     },
     {
       "index": 224,
@@ -3968,10 +3151,11 @@
       "zone_id": "obsidian_foundry",
       "source": "data/content/boss_challenges.json",
       "art_status": "svg_final",
-      "svg": "svg/sigil_obsidian_foundry.svg",
+      "svg": "svg/sigil_obsidian_foundry.png",
       "png_sizes": [],
       "integration_status": "frontend_mapped_verified",
-      "review_status": "awaiting_user_review"
+      "review_status": "awaiting_user_review",
+      "master": "svg/sigil_obsidian_foundry.png"
     },
     {
       "index": 225,
@@ -3982,10 +3166,11 @@
       "zone_id": "obsidian_foundry",
       "source": "data/content/boss_challenges.json",
       "art_status": "svg_final",
-      "svg": "svg/trophy_world_anvil_fragment.svg",
+      "svg": "svg/trophy_world_anvil_fragment.png",
       "png_sizes": [],
       "integration_status": "frontend_mapped_verified",
-      "review_status": "awaiting_user_review"
+      "review_status": "awaiting_user_review",
+      "master": "svg/trophy_world_anvil_fragment.png"
     },
     {
       "index": 226,
@@ -3996,10 +3181,11 @@
       "zone_id": "obsidian_foundry",
       "source": "data/content/boss_challenges.json",
       "art_status": "svg_final",
-      "svg": "svg/trophy_cinder_emperor_ember.svg",
+      "svg": "svg/trophy_cinder_emperor_ember.png",
       "png_sizes": [],
       "integration_status": "frontend_mapped_verified",
-      "review_status": "awaiting_user_review"
+      "review_status": "awaiting_user_review",
+      "master": "svg/trophy_cinder_emperor_ember.png"
     },
     {
       "index": 227,
@@ -4010,10 +3196,11 @@
       "zone_id": "moonveil_necropolis",
       "source": "data/content/boss_challenges.json",
       "art_status": "svg_final",
-      "svg": "svg/sigil_moonveil_necropolis.svg",
+      "svg": "svg/sigil_moonveil_necropolis.png",
       "png_sizes": [],
       "integration_status": "frontend_mapped_verified",
-      "review_status": "awaiting_user_review"
+      "review_status": "awaiting_user_review",
+      "master": "svg/sigil_moonveil_necropolis.png"
     },
     {
       "index": 228,
@@ -4024,10 +3211,11 @@
       "zone_id": "moonveil_necropolis",
       "source": "data/content/boss_challenges.json",
       "art_status": "svg_final",
-      "svg": "svg/trophy_pale_regent_sceptre.svg",
+      "svg": "svg/trophy_pale_regent_sceptre.png",
       "png_sizes": [],
       "integration_status": "frontend_mapped_verified",
-      "review_status": "awaiting_user_review"
+      "review_status": "awaiting_user_review",
+      "master": "svg/trophy_pale_regent_sceptre.png"
     },
     {
       "index": 229,
@@ -4038,10 +3226,11 @@
       "zone_id": "moonveil_necropolis",
       "source": "data/content/boss_challenges.json",
       "art_status": "svg_final",
-      "svg": "svg/trophy_moon_eater_eye.svg",
+      "svg": "svg/trophy_moon_eater_eye.png",
       "png_sizes": [],
       "integration_status": "frontend_mapped_verified",
-      "review_status": "awaiting_user_review"
+      "review_status": "awaiting_user_review",
+      "master": "svg/trophy_moon_eater_eye.png"
     },
     {
       "index": 230,
@@ -4052,10 +3241,11 @@
       "zone_id": "verdant_expanse",
       "source": "data/content/boss_challenges.json",
       "art_status": "svg_final",
-      "svg": "svg/sigil_verdant_expanse.svg",
+      "svg": "svg/sigil_verdant_expanse.png",
       "png_sizes": [],
       "integration_status": "frontend_mapped_verified",
-      "review_status": "awaiting_user_review"
+      "review_status": "awaiting_user_review",
+      "master": "svg/sigil_verdant_expanse.png"
     },
     {
       "index": 231,
@@ -4066,10 +3256,11 @@
       "zone_id": "verdant_expanse",
       "source": "data/content/boss_challenges.json",
       "art_status": "svg_final",
-      "svg": "svg/trophy_root_king_heartwood.svg",
+      "svg": "svg/trophy_root_king_heartwood.png",
       "png_sizes": [],
       "integration_status": "frontend_mapped_verified",
-      "review_status": "awaiting_user_review"
+      "review_status": "awaiting_user_review",
+      "master": "svg/trophy_root_king_heartwood.png"
     },
     {
       "index": 232,
@@ -4080,10 +3271,11 @@
       "zone_id": "verdant_expanse",
       "source": "data/content/boss_challenges.json",
       "art_status": "svg_final",
-      "svg": "svg/trophy_verdant_maw_tusk.svg",
+      "svg": "svg/trophy_verdant_maw_tusk.png",
       "png_sizes": [],
       "integration_status": "frontend_mapped_verified",
-      "review_status": "awaiting_user_review"
+      "review_status": "awaiting_user_review",
+      "master": "svg/trophy_verdant_maw_tusk.png"
     },
     {
       "index": 233,
@@ -4094,10 +3286,11 @@
       "zone_id": "crystal_rift",
       "source": "data/content/boss_challenges.json",
       "art_status": "svg_final",
-      "svg": "svg/sigil_crystal_rift.svg",
+      "svg": "svg/sigil_crystal_rift.png",
       "png_sizes": [],
       "integration_status": "frontend_mapped_verified",
-      "review_status": "awaiting_user_review"
+      "review_status": "awaiting_user_review",
+      "master": "svg/sigil_crystal_rift.png"
     },
     {
       "index": 234,
@@ -4108,10 +3301,11 @@
       "zone_id": "crystal_rift",
       "source": "data/content/boss_challenges.json",
       "art_status": "svg_final",
-      "svg": "svg/trophy_crystal_king_prism.svg",
+      "svg": "svg/trophy_crystal_king_prism.png",
       "png_sizes": [],
       "integration_status": "frontend_mapped_verified",
-      "review_status": "awaiting_user_review"
+      "review_status": "awaiting_user_review",
+      "master": "svg/trophy_crystal_king_prism.png"
     },
     {
       "index": 235,
@@ -4122,10 +3316,11 @@
       "zone_id": "crystal_rift",
       "source": "data/content/boss_challenges.json",
       "art_status": "svg_final",
-      "svg": "svg/trophy_rift_sovereign_core.svg",
+      "svg": "svg/trophy_rift_sovereign_core.png",
       "png_sizes": [],
       "integration_status": "frontend_mapped_verified",
-      "review_status": "awaiting_user_review"
+      "review_status": "awaiting_user_review",
+      "master": "svg/trophy_rift_sovereign_core.png"
     },
     {
       "index": 236,
@@ -4136,10 +3331,11 @@
       "zone_id": "voidborne_citadel",
       "source": "data/content/boss_challenges.json",
       "art_status": "svg_final",
-      "svg": "svg/sigil_voidborne_citadel.svg",
+      "svg": "svg/sigil_voidborne_citadel.png",
       "png_sizes": [],
       "integration_status": "frontend_mapped_verified",
-      "review_status": "awaiting_user_review"
+      "review_status": "awaiting_user_review",
+      "master": "svg/sigil_voidborne_citadel.png"
     },
     {
       "index": 237,
@@ -4150,10 +3346,11 @@
       "zone_id": "voidborne_citadel",
       "source": "data/content/boss_challenges.json",
       "art_status": "svg_final",
-      "svg": "svg/trophy_null_commander_banner.svg",
+      "svg": "svg/trophy_null_commander_banner.png",
       "png_sizes": [],
       "integration_status": "frontend_mapped_verified",
-      "review_status": "awaiting_user_review"
+      "review_status": "awaiting_user_review",
+      "master": "svg/trophy_null_commander_banner.png"
     },
     {
       "index": 238,
@@ -4164,10 +3361,11 @@
       "zone_id": "voidborne_citadel",
       "source": "data/content/boss_challenges.json",
       "art_status": "svg_final",
-      "svg": "svg/trophy_void_herald_horn.svg",
+      "svg": "svg/trophy_void_herald_horn.png",
       "png_sizes": [],
       "integration_status": "frontend_mapped_verified",
-      "review_status": "awaiting_user_review"
+      "review_status": "awaiting_user_review",
+      "master": "svg/trophy_void_herald_horn.png"
     },
     {
       "index": 239,
@@ -4178,10 +3376,11 @@
       "zone_id": "astral_wastes",
       "source": "data/content/boss_challenges.json",
       "art_status": "svg_final",
-      "svg": "svg/sigil_astral_wastes.svg",
+      "svg": "svg/sigil_astral_wastes.png",
       "png_sizes": [],
       "integration_status": "frontend_mapped_verified",
-      "review_status": "awaiting_user_review"
+      "review_status": "awaiting_user_review",
+      "master": "svg/sigil_astral_wastes.png"
     },
     {
       "index": 240,
@@ -4192,10 +3391,11 @@
       "zone_id": "astral_wastes",
       "source": "data/content/boss_challenges.json",
       "art_status": "svg_final",
-      "svg": "svg/trophy_astral_devourer_maw.svg",
+      "svg": "svg/trophy_astral_devourer_maw.png",
       "png_sizes": [],
       "integration_status": "frontend_mapped_verified",
-      "review_status": "awaiting_user_review"
+      "review_status": "awaiting_user_review",
+      "master": "svg/trophy_astral_devourer_maw.png"
     },
     {
       "index": 241,
@@ -4206,11 +3406,14 @@
       "zone_id": "astral_wastes",
       "source": "data/content/boss_challenges.json",
       "art_status": "svg_final",
-      "svg": "svg/trophy_last_star_ember.svg",
+      "svg": "svg/trophy_last_star_ember.png",
       "png_sizes": [],
       "integration_status": "frontend_mapped_verified",
-      "review_status": "awaiting_user_review"
+      "review_status": "awaiting_user_review",
+      "master": "svg/trophy_last_star_ember.png"
     }
   ],
-  "integration_note": "207 canonical catalogue items plus Aether Dust. Twelve obsolete name-based inventory IDs are retired, not merged. Legacy drawings archived outside the active collection."
+  "integration_note": "241 current painted PNG masters; frontend uses 256px WebP exports only. Earlier versions live in Git history.",
+  "style": "painted fantasy",
+  "current_format": "PNG master / WebP runtime"
 }

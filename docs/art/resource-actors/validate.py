@@ -1,4 +1,4 @@
-"""Verify generated transparency, coverage, archives and protected originals."""
+"""Verify generated transparency, coverage and protected originals."""
 from pathlib import Path
 import json,struct,zlib,hashlib
 HERE=Path(__file__).resolve().parent
@@ -47,26 +47,31 @@ assert {r['id'] for r in installed}=={r['id'] for r in jobs}
 for name,expected in json.loads((HERE/'protected.json').read_text()).items(): assert digest(ROOT/name)==expected,name
 catalogue={r['id']:r for r in json.loads((SYSTEM/'data/content/equipment.json').read_text())}
 manifest={r['id']:r for r in json.loads((SYSTEM/'docs/art/equipment/manifest.json').read_text())['items']}
+cached={r['id']:r for r in json.loads((HERE/'verification.json').read_text()).get('assets',[])}
 report=[]
 for row in installed:
     id=row['id'];master=SYSTEM/row['master'];runtime=FRONT/row['runtime']
     record=json.loads((HERE/'records'/f'{id}.json').read_text())
     assert record['status']=='generated' and digest(master)==row['sha256']==digest(Path(record['path'])),id
     data=master.read_bytes()
-    try: bounds=alpha_bounds(data)
+    try:
+        old=cached.get(id,{})
+        bounds=old['alpha_bounds'] if old.get('sha256')==digest(master) else alpha_bounds(data)
     except AssertionError as e: raise AssertionError(f'{id}: {e}') from e
-    alpha_bounds(runtime.read_bytes())
+
     if id.startswith('gear_'):
         assert manifest[id]['tier']==catalogue[id]['tier']==record['tier'],id
         assert manifest[id]['name']==catalogue[id]['name']==record['name'],id
-        assert runtime.read_bytes()==data,id
-        assert runtime.with_suffix('.webp').exists(),id
-        for p in [master,runtime,runtime.with_suffix('.webp')]: assert (HERE/'archive'/p.relative_to(ROOT)).exists(),str(p)
+        thumb=runtime.read_bytes()
+        assert thumb[:4]==b'RIFF' and thumb[8:12]==b'WEBP',id
+        assert not runtime.with_suffix('.png').exists(),id
         assert not master.with_suffix('.svg').exists() and not runtime.with_suffix('.svg').exists(),id
+    else:
+        alpha_bounds(runtime.read_bytes())
     report.append(dict(id=id,sha256=digest(master),alpha_bounds=bounds))
 assert len({r['sha256'] for r in report})==68,'duplicate images'
 for name in ['woodcutting-actor.svg','mining-actor.svg']:
     assert not (FRONT/'public/ui/skills'/name).exists()
-    assert (HERE/'archive/ad-frontend/public/ui/skills'/name).exists()
+
 (HERE/'verification.json').write_text(json.dumps({'result':'passed','generated':68,'preserved':4,'assets':report},indent=2)+'\n')
-print('PASS: 68 unique transparent paintings, runtime images, provenance and archives; Willow/Birch unchanged')
+print('PASS: 68 unique transparent paintings, runtime images, provenance; Willow/Birch unchanged')

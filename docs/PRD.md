@@ -1,6 +1,6 @@
 # Idle fantasy MMO product requirements
 
-Version 0.4, 2026-12-09. This document preserves the design interview and subsequent resource, equipment, encounter, and per-skill-level requirements. Confirmed behaviours are distinguished from proposals in the decision log.
+Current consolidated requirements, 2026-12-21 (Asia/Singapore). Confirmed behaviour is distinguished from future scope and implementation tuning in the current decisions and contracts.
 
 ## Vision and audience
 
@@ -14,7 +14,7 @@ Desktop web browser first, mobile later. One creator with AI assistance, includi
 
 ## Independent progression
 
-Mining, woodcutting, fishing, cooking, herbalism, alchemy, smelting, crafting, enhancing and starweaving each independently span levels 1–99. Smelting refines a bar from a few pieces of the same-tier ore; it has no alloy recipes. The latest combat design uses seven independent primary-attribute skill tracks (Strength, Agility, Dexterity, Intelligence, Vitality, Wisdom and Luck), also 1–99; these are not a shared character level. All tracks share one XP curve whose XP stops at the level-99 threshold (decision 67). Starweaving (added 2026-12-05) trains like gathering and grants permanent, capped bonuses to other idle-trained skills; see [gameplay/STARWEAVING.md](gameplay/STARWEAVING.md). Characters can eventually learn everything. There is no fixed class; equipment selects combat style. Every content requirement names its skill, rather than using an ambiguous player level.
+Mining, woodcutting, fishing, cooking, herbalism, alchemy, smelting, crafting, enhancing and starweaving each independently span levels 1–99. Smelting refines a bar from a few pieces of the same-tier ore; it has no alloy recipes. The latest combat design uses seven independent primary-attribute skill tracks (Strength, Agility, Dexterity, Intelligence, Vitality, Wisdom and Luck), also 1–99; these are not a shared character level. Non-combat skills use the skilling XP curve; combat attributes use the separate faster combat curve. Trained XP stops at the corresponding level-99 threshold. Starweaving (added 2026-12-05) trains like gathering and grants permanent, capped bonuses to other idle-trained skills; see [gameplay/STARWEAVING.md](gameplay/STARWEAVING.md). Characters can eventually learn everything. There is no fixed class; equipment selects combat style. Every content requirement names its skill, rather than using an ambiguous player level.
 
 Newcomers follow the same progression as veterans without special catch-up bonuses. Permanent chapters and a stable power ceiling allow eventual access to the same content. Additional regions should not automatically raise that ceiling.
 
@@ -26,11 +26,11 @@ Server time and stored action state govern rewards. Replayed requests cannot dup
 
 ## Combat
 
-Automatic repeated encounters (combat Farms) use selected gear and food and follow the same eight-hour limit as every other action. Defeat stops combat without equipment loss. The latest authoritative contract is [gameplay/COMBAT_SYSTEM_DESIGN.md](gameplay/COMBAT_SYSTEM_DESIGN.md): seven independent attribute tracks start at level 1 and currently cap at 99; Melee, Ranged and Magic are the only damage channels; weapon affinity trains one attribute and relics train Vitality/Wisdom/Luck. The Go package derives stats, resolves seeded attacks and simulates deterministic PvE encounters, with all balance values configurable. Since 2026-12-09 the Go backend serves server-random fights against active catalog zones and an 8-hour timestamp-settled Farm with persistent attribute XP; gear ownership, food and catalog loot are still not connected. The Python combat-first client and [COMBAT_STATS.md](gameplay/COMBAT_STATS.md) are legacy until a save migration is approved. The final supplied monster catalog and World Boss contract live in [catalogue/encounters/README.md](catalogue/encounters/README.md); only explicitly activated content appears in a playtest.
+Automatic repeated encounters (combat Farms) use selected gear and food and follow the same eight-hour limit as every other action. Defeat stops combat without equipment loss. The latest authoritative contract is [gameplay/COMBAT_SYSTEM_DESIGN.md](gameplay/COMBAT_SYSTEM_DESIGN.md): seven independent attribute tracks start at level 1 and currently cap at 99; Melee, Ranged and Magic are the only damage channels; weapon affinity trains one attribute and relics train Vitality/Wisdom/Luck. The Go package derives stats, resolves seeded attacks and simulates deterministic PvE encounters, with all balance values configurable. The Go backend persists character equipment, health, healing supplies, catalog loot and attribute XP. Hunts draw deterministic zone encounters from frozen run rules; defeat ends the hunt. All twelve combat zones have internal progression-gated activation. The final supplied monster catalog and World Boss contract live in [catalogue/encounters/README.md](catalogue/encounters/README.md); only explicitly activated content appears in a playtest.
 
 ## Crafting and enhancing
 
-Equipment crafting is instant and consumes materials. Initial stats are random within disclosed ranges. Crafting skill raises the floor and improves odds while respecting the template's absolute caps.
+Equipment crafting is instant and consumes materials. Tiers 1–6 use fixed fallback profiles; tiers 7–20 use disclosed specialist/masterwork ranges and compatible attribute selection. Existing recipe and equipment IDs are retained. See [equipment crafting](gameplay/EQUIPMENT_CRAFTING.md). Crafting skill raises the floor and improves odds while respecting the template's absolute caps.
 
 Enhancing is instant, consumes materials, and uses a limited item attempt. Failures also use an attempt and never destroy equipment. Higher enhancing skill improves success and gains within the same absolute caps. An exhausted item may remain below its maximum.
 
@@ -40,7 +40,7 @@ Display material costs, skill requirements, current possible rolls, absolute cap
 
 ## Resources and recipes
 
-Provide more than 20 proposed ore, wood, herb, fish, and associated production entries spanning skill levels 1–99. Each family has 20 milestone entries in the initial catalogue. Each entry has a stable ID, level, location, output/use, and action or recipe reference.
+Each family has 20 milestone entries in the initial catalogue. Each entry has a stable ID, level, location, output/use, and action or recipe reference.
 
 Some equipment recipes are known automatically at the required crafting level; others need an acquired blueprint. Recipes must be obtainable without already owning their own output. Hidden boss weapons have boss-drop sources and are not ordinary crafts.
 
@@ -60,13 +60,13 @@ Final storyline, named gods, and chapter scripts are not yet approved. Content n
 
 Shared economy and persistent identity create the initial MMO connection. Core story is solo-friendly; selected advanced goals can benefit from or require cooperation. Guild bosses and member-funded construction follow the first playtest. Leader-scheduled guild activity is an eventual requirement; an idle-friendly enrolment/contribution window is proposed.
 
-The final supplied World Boss contract uses two public-map events per UTC day (`00:00` and `12:00`), five weighted tiers and four named bosses. The earlier 36-encounter schedule is retained only as legacy history. Hidden equipment drops encourage discovery without making a rare drop a mandatory story gate.
+The final supplied World Boss contract uses two public-map events per UTC day (`00:00` and `12:00`), five weighted tiers and four named bosses. World Boss gameplay is not implemented. Worldbreaker is intended to be the strongest World Boss. Hidden equipment drops encourage discovery without making a rare drop a mandatory story gate.
 
 ## Presentation
 
 Readable IdleMMO-inspired panels with original, more polished/cooler graphics. Prioritise item silhouettes, region illustrations, NPC portraits, and coherent monster art. AI assets need a shared art guide and review. No cinematics or full voice acting in scope.
 
-Home defaults to the character profile and stats. Satchel and equipment management belong in a separate Inventory view, rather than permanent home panels (confirmed 2026-12-07). Skill activities are reached through Explore or skill navigation. The running activity remains visible across views.
+Home defaults to Sanctuary, with Now, Next Goal and an explicitly in-development World Boss card. Satchel and equipment management belong in a separate Inventory view, rather than permanent home panels . Skill activities are reached through Explore or skill navigation. The running activity remains visible across views.
 
 ## Monetisation
 

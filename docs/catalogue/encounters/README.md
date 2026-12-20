@@ -20,7 +20,7 @@ The JSON files are the runtime-oriented source for future Go content loading. Th
 1. [Monster system handbook](MONSTER_SYSTEM.md) for rank rules, party scaling, abilities and validation boundaries.
 2. [Monster catalog](MONSTER_CATALOG.md) for the complete zone-by-zone roster and numbers.
 3. [World Boss system](WORLD_BOSS_SYSTEM.md) for scheduled public-map events, qualification, contribution and rewards.
-4. [Legacy boss proposal](BOSSES_LEGACY.md) only when tracing the superseded 36-spawn / hidden-drop proposal.
+4. [Legacy boss proposal](WORLD_BOSS_SYSTEM.md) only when tracing the superseded 36-spawn / hidden-drop proposal.
 
 ## Latest contract notes
 

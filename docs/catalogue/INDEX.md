@@ -1,6 +1,6 @@
 # Content catalogue index
 
-Generated economy tables are proposed and editable. Every individual skill has 99 levels on one shared XP curve (fastest route to 99: about 2,963–6,061 hours, depending on the skill); there are 20 item tiers, not 20 skill levels. The final supplied monster and World Boss encounter contract is indexed below but kept in `catalogue/encounters/`.
+Generated economy tables are proposed and editable. Every non-combat skill has 99 levels on the skilling XP curve (fastest route to 99: about 2,963–6,061 hours, depending on the skill); there are 20 item tiers, not 20 skill levels. The final supplied monster and World Boss encounter contract is indexed below but kept in `catalogue/encounters/`.
 
 | Family | Entries | Catalogue |
 |---|---|---|
@@ -25,9 +25,6 @@ Generated economy tables are proposed and editable. Every individual skill has 9
 | Combat balance anchors | 12 | [Combat balance](tables/combat_balance.md) |
 | All recipes | 340 | [Recipes](tables/recipes.md) |
 | Training actions | 40 | [Training](tables/training.md) |
-| Starweaving constellations | 22 | [Constellations](tables/constellations.md) |
-| Legacy proposed world bosses | 20 | [Legacy bosses](tables/bosses.md) |
-| Legacy daily boss spawns | 36 | [Legacy schedule](tables/boss_schedule.md) |
 | Final catalog monsters | 216 | [Encounter catalogue](encounters/README.md) |
 | Combat loot profiles | 216 | [Encounter catalogue](encounters/README.md#generated-combat-loot-and-active-first-region-scope) |
 | Final World Bosses | 4 | [World Boss system](encounters/WORLD_BOSS_SYSTEM.md) |
@@ -59,7 +56,7 @@ Generated economy tables are proposed and editable. Every individual skill has 9
 
 ## XP curve
 
-Shared by every skill and combat attribute. XP stops at 111,109,010 (level 99); reaching it marks the skill Mastered (buff to be designed). At pace 1.0 an idle action earns 2,880 XP/hour at tier 1 and 15% more per tier; each skill has its own pace (decision 79), so the fastest route to 99 takes 2,963–6,061 hours depending on the skill.
+Non-combat skill curve; combat attributes use their separate combat curve. XP stops at 111,109,010 (level 99); reaching it marks the skill Mastered (buff to be designed). At pace 1.0 an idle action earns 2,880 XP/hour at tier 1 and 15% more per tier; each skill has its own pace (decision 79), so the fastest route to 99 takes 2,963–6,061 hours depending on the skill.
 
 | Level | Total XP | XP to next |
 |---|---|---|

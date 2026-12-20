@@ -1,7 +1,7 @@
-# Worldbreaker reference redesign
+# Worldbreaker current design
 
-The founder requested the horned turquoise-crystal stone titan from the supplied promotional image, designated as the strongest World Boss, then requested a more oppressive look. The final portrait uses dark basalt, heavy shadows and a hostile looming stance. This is the intended boss hierarchy; playable World Boss balance remains future work.
+The strongest intended World Boss is a horned stone titan with turquoise forehead and heart crystals, oppressive dark basalt, heavy shadows and a looming hostile stance. World Boss encounters and numeric balance remain future work.
 
-Built-in image generation produced both revisions. Exact prompts and generated-file provenance: `generation.json` and `dark-generation.json`. The final master is `../svg/world_worldbreaker.png`; frontend PNG and 256px WebP are updated. Original mechanical portrait and the brighter first revision are archived here with the supplied reference.
+The current master is [world_worldbreaker.png](../svg/world_worldbreaker.png). The frontend serves its 256px WebP export. [dark-generation.json](dark-generation.json) preserves the exact final prompt and provenance; [reference.png](reference.png) is the supplied design reference. Earlier mechanical and bright versions have been removed; Git history retains them.
 
-Verified all 220 master files, final PNG transparency and source/runtime equality. Updated the final asset hash in painted-verification.json. Browser checked all four World Boss portraits and the replacement on light/dark surfaces through production MonsterPortrait. No gameplay stats or deployment changed.
+All 220 painted monster identities remain present. The final portrait was checked on light and dark surfaces using the production component. Artwork does not change gameplay values.

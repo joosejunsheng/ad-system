@@ -1,36 +1,29 @@
 {
+  "format": "PNG masters / WebP runtime",
   "assets": [
     {
-      "file": "armoury.svg",
-      "bytes": 11005,
-      "sha256": "3e49d85f53b795d633240993de41533e9385f002c1d3a54eb83219013718c225"
+      "file": "armoury.png",
+      "sha256": "cccf8449559431381a31ab06e34f876576d7884cca66bf15aecb10e22eb67944"
     },
     {
-      "file": "forge.svg",
-      "bytes": 6035,
-      "sha256": "e015ef8187edce459b6b171d367215ac9b8b8c049d9c6dda67db9cf54042b47e"
+      "file": "forge.png",
+      "sha256": "77a9c734b6ed411338528238d0818396010d515cafde73c2f9417c2f2148a86e"
     },
     {
-      "file": "sanctuary-courtyard.svg",
-      "bytes": 57943,
-      "sha256": "fc5e0b9737d9df3c78aa7b90e250c4498c905e88c4f0ad767fe1619acc29a0e2"
+      "file": "mustering-hall.png",
+      "sha256": "d5d442f4a9b61443a2763c510ad9e6d461042f25f70c4d6c3267b00f8deabc41"
     },
     {
-      "file": "trailhead.svg",
-      "bytes": 4250,
-      "sha256": "a47c4edc9cf53cffdc45278bdcbfa24db89ed130c2d0f9a2a4cc43c1dcee31d9"
+      "file": "sanctuary-courtyard.png",
+      "sha256": "ee6a7ee10e1a9c5429395610776ec6577f7d3098671f53513f27dd9031d54f36"
     },
     {
-      "file": "workbench.svg",
-      "bytes": 3585,
-      "sha256": "d80396672e682665733ba1039d3491d88974069db7cad109ed6eae7895ad0398"
+      "file": "trailhead.png",
+      "sha256": "d066caa07e50bb4d104531535dd42d9d7d4019c5058a61450d227af4eb1cdd42"
+    },
+    {
+      "file": "workbench.png",
+      "sha256": "0f90269bfcd15b79dcffd3236544c4575d8ea182d0bb7dc9e74de1f526732fe6"
     }
-  ],
-  "integration": "implemented",
-  "frontend_tests": 118,
-  "hud_and_sanctuary_browser_checks": 50,
-  "independent_review": "passed_no_blockers",
-  "live_account_tested": false,
-  "committed": false,
-  "deployed": false
+  ]
 }
