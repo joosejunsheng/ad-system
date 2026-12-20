@@ -1,5 +1,12 @@
 # Current project handoff
 
+## Inventory column collapse fixed (2026-12-20)
+
+The lazy-loaded Inventory stylesheet restored an obsolete outer three-column grid after the shell CSS. Its single child, SectionTabs, then packed all three real panels into the first outer column. Increased the shell wrapper selector specificity so only the inner responsive SectionTabs owns the column grid, independent of stylesheet order. Change is limited to viewport.css; inventory data, notification logic and other working changes are preserved.
+
+Verification: production build passed with the existing dynamic-import warning. An isolated 729-item fixture deliberately loaded Inventory CSS last. At 1908×916 the wrapper and inner grid both span 1682px, with columns 582/611/465px; satchel scrolling advanced to 857px and appended items from 48 to 72. At 390×844, the active panel spans 370px and document width stays 390px. Removed the temporary reproduction fixture afterward. Earlier standard HUD checks loaded shell styles last and therefore missed this production-order issue. Completed locally; no live account changes or deployment.
+
+
 ## Hunt notification controls hidden (2026-12-20)
 
 Hidden the Sanctuary hunt-notification settings strip at the layout layer so it contributes no height or margin and cannot push the main content downward. Email delivery, browser alert hooks, saved preferences and notification APIs remain unchanged. Existing browser opt-ins continue to work. Change is limited to viewport.css; no backend or account mutation. Verification: production build passed with the existing dynamic-import warning. Browser check of the production Dashboard fixture at 1280×720 confirmed the strip has display:none and zero layout boxes; workspace scroll/client dimensions both match (1090×662), with no overflow. No live account or deployment used.
