@@ -1,5 +1,12 @@
 # Current project handoff
 
+## Account-page monster previews (2026-12-21)
+
+Login and registration now select four unique monsters from all 216 ordinary regional encounters, excluding hidden/world bosses. Visible pages rotate every 12 seconds without repeating the preceding group; switching account tabs selects a new group. Rotation pauses while the document is hidden and cleans up on unmount. Existing MonsterIcon/WebP fallback remains in use. Frames increased from 84px to 96px on desktop and 60px to 70px on mobile, with inner padding and wider desktop gaps. Mobile image sizing overrides inline icon dimensions; added top space for the homepage backlink.
+
+Files: frontend `AuthGate.tsx`, `pitchMonsters.ts`, and `auth.css`. Verification: production build passed; 1,000 sampled groups each contained four unique canonical ordinary monsters with no preceding-group repeats and existing WebP files, collectively covering all 216 identities. Browser verified image loading, account-tab refresh, automatic rotation, 96px desktop/70px mobile frames and no horizontal overflow at 390px. No account submissions or deployment. Next: review the updated account-page presentation.
+
+
 ## Public homepage restoration (2026-12-21)
 
 Restored a public entrance at `/`; the whole-app AuthGate had hidden the original landing page. Added a cinematic homepage using the existing gold logo and painted assets, one new valley hero illustration, interactive region and visage previews, responsive navigation, and explicit `/login` and `/register` entry points. Gameplay stays behind AuthGate. Password-reset/email-verification paths retain their existing handling. The original design is available at `/reference/home`, visibly labelled as illustrative reference content; its demo numbers are not live game data. Reference interactions do not load or mutate a player account.

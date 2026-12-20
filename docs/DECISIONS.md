@@ -1,5 +1,8 @@
 # Current product decisions
 
+178. **Random account-page monster artwork (user direction, 2026-12-21).** The four login/registration monsters should vary across the regional catalogue and exclude hidden bosses. Use distinct monsters in each group. Implementation rotates visible pages every 12 seconds, excludes the previous group on rotation, and refreshes on account-tab changes. Enlarge circular borders and give monsters more inner space on desktop and mobile. This is presentation only and changes no encounters or availability.
+
+
 177. **Restore the public homepage and retain the original for comparison (user direction, 2026-12-21).** Visiting `/` must show the game introduction before registration, using the current logo and painted fantasy theme with cinematic presentation. Sign-in and registration are separate entry points; gameplay remains gated. Keep the old homepage available as an explicitly labelled reference, not as a source of live statistics or gameplay promises. The new page uses actual skill/region artwork and accurate eight-hour activity messaging, without mock live player counts or boss countdowns. A new hero landscape is permitted for this redesign.
 
 
