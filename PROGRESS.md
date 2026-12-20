@@ -1,5 +1,13 @@
 # Project progress
 
+### 2026-12-20 — Fully completable Starweaving benefits proposal
+
+- Founder confirmed every node can eventually be maxed, with all earned benefits permanently active together. Recorded decision 158 and added `docs/gameplay/STARWEAVING_BENEFITS.md`, linked from Starweaving.
+- Proposed exact ranked gathering, production, training and Combat benefits; simultaneous totals, preservation rules, level-99 star-XP continuation, completion rewards and progression gates. Numerical balance and gates remain proposals; no runtime or catalogue changes.
+- Verification: arithmetic assertions and staged whitespace check passed. No gameplay tests or progression/economy simulation performed; rank costs and combined subscription balance remain open.
+- Next: simulate full-tree progression and economy to price ranks, then implement the server-backed Fishing slice.
+
+
 ### 2026-12-20 — Starweaving comparative research and endgame recommendation
 
 - Added [research report](docs/research/STARWEAVING_RESEARCH.md) comparing Melvor Astrology, RuneScape 3 relics, WoW Classic talents, EVE training and Guild Wars 2 Masteries with linked sources and applicability limits.

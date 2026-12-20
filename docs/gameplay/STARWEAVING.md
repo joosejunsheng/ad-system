@@ -38,3 +38,7 @@ The original pitch described switching between constellations to customise bonus
 - **Stacking with the subscription:** stacking with the +5% XP and +5% speed subscription boost is multiplicative under this proposal. The combined effect should be modelled with the subscription numbers.
 - **Balance:** cap size, rank count, cycles per rank and per-rank values are untested.
 - **Selling the output:** whether Starweaving should also produce a tradable item (e.g. star charts) for the marketplace.
+
+## Cumulative benefits proposal (2026-12-20)
+
+The founder explicitly confirmed that every node can eventually be maxed and all earned bonuses accumulate permanently (decision 158). See [ranked benefits and full-completion totals](STARWEAVING_BENEFITS.md) for the proposed replacement benefit package, level-99 handling and completion rewards. Its numbers and gates remain unapproved; draft 2 above and the browser preview have not been rebuilt.
