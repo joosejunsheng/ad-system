@@ -1,5 +1,9 @@
 # Current project handoff
 
+## Gold A favicon (2026-12-20)
+
+Replaced the full-wordmark favicon link with an isolated gold A and its curved flourish. Added a transparent 64px PNG plus 32px ICO fallback in frontend public assets; the ICO also resolves the existing notification icon path. Retained the generated extraction master and provenance in docs/art/brand, and updated decision 163. Verified small-size appearance, dimensions, alpha, production build and emitted icon links/files; build passes with the existing BossPanel dynamic-import warning. Committed locally, no deployment. Next: normal release.
+
 ## Fantasy interface surfaces and scrollbars (2026-12-20)
 
 Completed the matching dark/light surface layer in frontend `fantasy-theme.css`, imported by `viewport.css`: panels, sidebar, navigation, buttons, form controls, mobile navigation and account cards now share the background palettes. Replaced heavy paper borders with fine seams and rounded surfaces. Applied thin themed scrollbars with transparent tracks globally, including nested lists and dialogs, retaining native scrolling and forced-colour support. Updated decision 122 to replace the superseded brown-theme contract. No artwork or gameplay changes.
