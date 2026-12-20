@@ -1,5 +1,14 @@
 # Project progress
 
+### 2026-12-20 — Colorful character visages and Sanctuary polish
+
+Remade all six existing character visages with built-in image generation, retaining identities and silhouettes with distinct full-color palettes. Saved PNG masters, prompts and archived the original monochrome WebPs in docs/art/visages. Shared 640px runtime WebPs update selection, profile and combat portraits. Added a gold portrait frame at desktop/mobile sizes.
+
+Reworked the Worldbreaker coming-soon card with an existing Obsidian Foundry backdrop, crown motif and explicit in-development text. Removed unannounced schedule and reward promises. No playable World Boss behavior was added.
+
+Build passed with existing warnings. Browser reviewed all six portraits, desktop Sanctuary, 390px mobile framing, loaded portrait dimensions and no horizontal overflow. Corrected a theme rule overriding the teaser backdrop during review. Used the sample-data HUD fixture, not authenticated gameplay. Committed locally; no deployment.
+
+
 ### 2026-12-20 — Play header hierarchy and mobile layout
 
 Aligned the page title with the main panel and the logo with the sidebar. Logo now returns to Sanctuary. Added a quiet section label, labeled gold wallet, grouped utility control and visible keyboard focus. Desktop retains its 58px height. Narrow screens use an 88px two-row header to keep title and wallet readable. Scoped rules live in playHeader.css.
