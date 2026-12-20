@@ -322,3 +322,7 @@ The visage endpoint uses `visageId` instead of `skillId`. `Idempotency-Key` take
 ## Deliberate non-goals in this slice
 
 There is no email verification, password-reset flow, CSRF policy, account/alt-limit policy, marketplace, guild operation, combat encounter replay, equipment mutation, `character_events` writes for idle actions, or payment integration yet. Rate limiting covers only check-email, register and login, in memory per process. Registration is not safe to expose publicly until the abuse-prevention pieces are implemented.
+
+## Persistent Starweaving
+
+See [Starweaving implementation](../gameplay/STARWEAVING_IMPLEMENTATION.md#http-contract) for GET `/v1/game/starweaving`, POST `/v1/game/starweaving/buy`, study start/stop and the server-owned catalogue.

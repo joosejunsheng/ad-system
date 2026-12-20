@@ -1,5 +1,14 @@
 # Project progress
 
+### 2026-12-20 — Persistent nine-star Starweaving implemented and activated locally
+
+- Implemented all nine cumulative star trees, server-owned catalogue, 30-second/eight-hour study, permanent ranked purchases and level-99 completion. Added framework progress table, action-slot transactions, stable bonus settlement, ingredient preservation, and frozen Combat XP/+5% damage effects. Replaced the browser preview with the saved-character UI.
+- Canonical seed and catalogue: `tools/build_starweaving.py`, `data/content/starweaving_trees.json`. Full contract, affected components, initial costs and limits: [implementation](docs/gameplay/STARWEAVING_IMPLEMENTATION.md).
+- Verification: full backend tests with disposable PostgreSQL; full framework tests with UTF-8 PostgreSQL; backend vet/build and framework vet; frontend build and two focused render tests passed. Browser fixture verified nine stars and Combat branches. Default Python validator failed on existing syntax; Python 3.12 reached the pre-existing broken equipment SVG link. Initial sandbox listeners/cache writes and test-DB encoding needed corrected execution settings; resolved.
+- Supabase migration was initially rejected by automatic review for missing external-schema authorization. Founder explicitly approved migration/restart; migration succeeded, backend restarted on 8787, and authenticated route smoke check returned expected 401 without credentials. No production XP/ranks were granted for tests. Existing startup combat-curve reconciliation recalculated nine attribute levels.
+- Complete: core system and local activation. Remaining: full zero/max 24-boss balance and long-horizon economy/pacing simulations; profile/Sanctuary completion cosmetics. Next: playtest costs and full-sky output before further tuning.
+
+
 ### 2026-12-20 — Combat star damage direction
 
 - Founder requested damage instead of Combat gold/material buffs. Recorded decision 160 and revised the benefits proposal to Weapon XP, Relic XP and Might branches; proposed two five-rank damage nodes total +5% damage.

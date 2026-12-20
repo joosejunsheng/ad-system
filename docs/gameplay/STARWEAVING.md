@@ -1,5 +1,7 @@
 # Starweaving
 
+**Current implementation:** [Persistent nine-star system](STARWEAVING_IMPLEMENTATION.md) (decision 161). The draft sections below are historical; the server-backed ranked trees now replace the browser preview.
+
 Written 2026-12-05 (Asia/Singapore). Confirmed parts are recorded as decision 25 in [DECISIONS.md](../DECISIONS.md). Names and numbers are proposals; the generated table is [catalogue/constellations.md](../catalogue/tables/constellations.md).
 
 ## Confirmed (user, 2026-12-05)

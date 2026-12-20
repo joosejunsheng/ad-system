@@ -1,0 +1,461 @@
+{
+  "stars": [
+    {
+      "id": "fishing",
+      "name": "The Heron",
+      "nodes": [
+        {
+          "id": "fishing.speed",
+          "name": "Steady Hands",
+          "branch": "Swiftness",
+          "effect": "speed",
+          "perRank": 1
+        },
+        {
+          "id": "fishing.speed2",
+          "name": "Practised Rhythm",
+          "branch": "Swiftness",
+          "effect": "speed",
+          "perRank": 1,
+          "requires": "fishing.speed"
+        },
+        {
+          "id": "fishing.output",
+          "name": "Abundance",
+          "branch": "Bounty",
+          "effect": "output",
+          "perRank": 1
+        },
+        {
+          "id": "fishing.signature",
+          "name": "Double Harvest",
+          "branch": "Bounty",
+          "effect": "outputProc",
+          "perRank": 1,
+          "requires": "fishing.output"
+        },
+        {
+          "id": "fishing.xp",
+          "name": "Clear Understanding",
+          "branch": "Insight",
+          "effect": "xp",
+          "perRank": 2
+        },
+        {
+          "id": "fishing.xp_proc",
+          "name": "Brilliant Discovery",
+          "branch": "Insight",
+          "effect": "xpProc",
+          "perRank": 1,
+          "requires": "fishing.xp"
+        }
+      ]
+    },
+    {
+      "id": "mining",
+      "name": "The Lantern-Bearer",
+      "nodes": [
+        {
+          "id": "mining.speed",
+          "name": "Steady Hands",
+          "branch": "Swiftness",
+          "effect": "speed",
+          "perRank": 1
+        },
+        {
+          "id": "mining.speed2",
+          "name": "Practised Rhythm",
+          "branch": "Swiftness",
+          "effect": "speed",
+          "perRank": 1,
+          "requires": "mining.speed"
+        },
+        {
+          "id": "mining.output",
+          "name": "Abundance",
+          "branch": "Bounty",
+          "effect": "output",
+          "perRank": 1
+        },
+        {
+          "id": "mining.signature",
+          "name": "Motherlode",
+          "branch": "Bounty",
+          "effect": "tripleProc",
+          "perRank": 0.5,
+          "requires": "mining.output"
+        },
+        {
+          "id": "mining.xp",
+          "name": "Clear Understanding",
+          "branch": "Insight",
+          "effect": "xp",
+          "perRank": 2
+        },
+        {
+          "id": "mining.xp_proc",
+          "name": "Brilliant Discovery",
+          "branch": "Insight",
+          "effect": "xpProc",
+          "perRank": 1,
+          "requires": "mining.xp"
+        }
+      ]
+    },
+    {
+      "id": "woodcutting",
+      "name": "The Willow Crown",
+      "nodes": [
+        {
+          "id": "woodcutting.speed",
+          "name": "Steady Hands",
+          "branch": "Swiftness",
+          "effect": "speed",
+          "perRank": 1
+        },
+        {
+          "id": "woodcutting.speed2",
+          "name": "Practised Rhythm",
+          "branch": "Swiftness",
+          "effect": "speed",
+          "perRank": 1,
+          "requires": "woodcutting.speed"
+        },
+        {
+          "id": "woodcutting.output",
+          "name": "Abundance",
+          "branch": "Bounty",
+          "effect": "output",
+          "perRank": 1
+        },
+        {
+          "id": "woodcutting.signature",
+          "name": "Double Harvest",
+          "branch": "Bounty",
+          "effect": "outputProc",
+          "perRank": 1,
+          "requires": "woodcutting.output"
+        },
+        {
+          "id": "woodcutting.xp",
+          "name": "Clear Understanding",
+          "branch": "Insight",
+          "effect": "xp",
+          "perRank": 2
+        },
+        {
+          "id": "woodcutting.xp_proc",
+          "name": "Brilliant Discovery",
+          "branch": "Insight",
+          "effect": "xpProc",
+          "perRank": 1,
+          "requires": "woodcutting.xp"
+        }
+      ]
+    },
+    {
+      "id": "herbalism",
+      "name": "The Bloom",
+      "nodes": [
+        {
+          "id": "herbalism.speed",
+          "name": "Steady Hands",
+          "branch": "Swiftness",
+          "effect": "speed",
+          "perRank": 1
+        },
+        {
+          "id": "herbalism.speed2",
+          "name": "Practised Rhythm",
+          "branch": "Swiftness",
+          "effect": "speed",
+          "perRank": 1,
+          "requires": "herbalism.speed"
+        },
+        {
+          "id": "herbalism.output",
+          "name": "Abundance",
+          "branch": "Bounty",
+          "effect": "output",
+          "perRank": 1
+        },
+        {
+          "id": "herbalism.signature",
+          "name": "Double Harvest",
+          "branch": "Bounty",
+          "effect": "outputProc",
+          "perRank": 1,
+          "requires": "herbalism.output"
+        },
+        {
+          "id": "herbalism.xp",
+          "name": "Clear Understanding",
+          "branch": "Insight",
+          "effect": "xp",
+          "perRank": 2
+        },
+        {
+          "id": "herbalism.xp_proc",
+          "name": "Brilliant Discovery",
+          "branch": "Insight",
+          "effect": "xpProc",
+          "perRank": 1,
+          "requires": "herbalism.xp"
+        }
+      ]
+    },
+    {
+      "id": "cooking",
+      "name": "The Hearth",
+      "nodes": [
+        {
+          "id": "cooking.speed",
+          "name": "Steady Hands",
+          "branch": "Swiftness",
+          "effect": "speed",
+          "perRank": 1
+        },
+        {
+          "id": "cooking.speed2",
+          "name": "Practised Rhythm",
+          "branch": "Swiftness",
+          "effect": "speed",
+          "perRank": 1,
+          "requires": "cooking.speed"
+        },
+        {
+          "id": "cooking.preserve",
+          "name": "Careful Practice",
+          "branch": "Thrift",
+          "effect": "preserve",
+          "perRank": 1
+        },
+        {
+          "id": "cooking.signature",
+          "name": "Double Harvest",
+          "branch": "Thrift",
+          "effect": "outputProc",
+          "perRank": 1,
+          "requires": "cooking.preserve"
+        },
+        {
+          "id": "cooking.xp",
+          "name": "Clear Understanding",
+          "branch": "Insight",
+          "effect": "xp",
+          "perRank": 2
+        },
+        {
+          "id": "cooking.xp_proc",
+          "name": "Brilliant Discovery",
+          "branch": "Insight",
+          "effect": "xpProc",
+          "perRank": 1,
+          "requires": "cooking.xp"
+        }
+      ]
+    },
+    {
+      "id": "alchemy",
+      "name": "The Chalice",
+      "nodes": [
+        {
+          "id": "alchemy.speed",
+          "name": "Steady Hands",
+          "branch": "Swiftness",
+          "effect": "speed",
+          "perRank": 1
+        },
+        {
+          "id": "alchemy.speed2",
+          "name": "Practised Rhythm",
+          "branch": "Swiftness",
+          "effect": "speed",
+          "perRank": 1,
+          "requires": "alchemy.speed"
+        },
+        {
+          "id": "alchemy.preserve",
+          "name": "Careful Practice",
+          "branch": "Thrift",
+          "effect": "preserve",
+          "perRank": 1
+        },
+        {
+          "id": "alchemy.signature",
+          "name": "Double Harvest",
+          "branch": "Thrift",
+          "effect": "outputProc",
+          "perRank": 1,
+          "requires": "alchemy.preserve"
+        },
+        {
+          "id": "alchemy.xp",
+          "name": "Clear Understanding",
+          "branch": "Insight",
+          "effect": "xp",
+          "perRank": 2
+        },
+        {
+          "id": "alchemy.xp_proc",
+          "name": "Brilliant Discovery",
+          "branch": "Insight",
+          "effect": "xpProc",
+          "perRank": 1,
+          "requires": "alchemy.xp"
+        }
+      ]
+    },
+    {
+      "id": "crafting",
+      "name": "The Anvil",
+      "nodes": [
+        {
+          "id": "crafting.speed",
+          "name": "Steady Hands",
+          "branch": "Swiftness",
+          "effect": "speed",
+          "perRank": 1
+        },
+        {
+          "id": "crafting.speed2",
+          "name": "Practised Rhythm",
+          "branch": "Swiftness",
+          "effect": "speed",
+          "perRank": 1,
+          "requires": "crafting.speed"
+        },
+        {
+          "id": "crafting.preserve",
+          "name": "Careful Practice",
+          "branch": "Thrift",
+          "effect": "preserve",
+          "perRank": 1
+        },
+        {
+          "id": "crafting.xp",
+          "name": "Clear Understanding",
+          "branch": "Insight",
+          "effect": "xp",
+          "perRank": 2
+        },
+        {
+          "id": "crafting.xp_proc",
+          "name": "Brilliant Discovery",
+          "branch": "Insight",
+          "effect": "xpProc",
+          "perRank": 1,
+          "requires": "crafting.xp"
+        }
+      ]
+    },
+    {
+      "id": "enhancing",
+      "name": "The Prism",
+      "nodes": [
+        {
+          "id": "enhancing.speed",
+          "name": "Steady Hands",
+          "branch": "Swiftness",
+          "effect": "speed",
+          "perRank": 1
+        },
+        {
+          "id": "enhancing.speed2",
+          "name": "Practised Rhythm",
+          "branch": "Swiftness",
+          "effect": "speed",
+          "perRank": 1,
+          "requires": "enhancing.speed"
+        },
+        {
+          "id": "enhancing.preserve",
+          "name": "Careful Practice",
+          "branch": "Thrift",
+          "effect": "preserve",
+          "perRank": 1
+        },
+        {
+          "id": "enhancing.xp",
+          "name": "Clear Understanding",
+          "branch": "Insight",
+          "effect": "xp",
+          "perRank": 2
+        },
+        {
+          "id": "enhancing.xp_proc",
+          "name": "Brilliant Discovery",
+          "branch": "Insight",
+          "effect": "xpProc",
+          "perRank": 1,
+          "requires": "enhancing.xp"
+        }
+      ]
+    },
+    {
+      "id": "combat",
+      "name": "The Shield-Maiden",
+      "nodes": [
+        {
+          "id": "combat.weapon",
+          "name": "Battle Study",
+          "branch": "Weapon XP",
+          "effect": "weaponXP",
+          "perRank": 2
+        },
+        {
+          "id": "combat.weapon_proc",
+          "name": "Battle Insight",
+          "branch": "Weapon XP",
+          "effect": "weaponProc",
+          "perRank": 1,
+          "requires": "combat.weapon"
+        },
+        {
+          "id": "combat.relic",
+          "name": "Ancient Lessons",
+          "branch": "Relic XP",
+          "effect": "relicXP",
+          "perRank": 2
+        },
+        {
+          "id": "combat.relic_proc",
+          "name": "Relic Insight",
+          "branch": "Relic XP",
+          "effect": "relicProc",
+          "perRank": 1,
+          "requires": "combat.relic"
+        },
+        {
+          "id": "combat.might",
+          "name": "Celestial Force",
+          "branch": "Might",
+          "effect": "damage",
+          "perRank": 0.5
+        },
+        {
+          "id": "combat.might2",
+          "name": "Astral Power",
+          "branch": "Might",
+          "effect": "damage",
+          "perRank": 0.5,
+          "requires": "combat.might"
+        }
+      ]
+    }
+  ],
+  "rankLevels": [
+    1,
+    15,
+    35,
+    60,
+    85
+  ],
+  "rankCosts": [
+    2000,
+    6000,
+    20000,
+    60000,
+    150000
+  ]
+}
