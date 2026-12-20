@@ -1,0 +1,11 @@
+{
+  "prompt": {
+    "monster_id": "world_worldbreaker",
+    "name": "The Worldbreaker",
+    "zone_id": "world_boss",
+    "rank": "world_boss",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: The Worldbreaker, world_boss construct from world boss. A colossal chained city-destroying war engine construct with huge articulated siege arms, layered stone-and-iron armour, great anchor chains and a furnace core. Monumental imposing silhouette with several large coherent forms; preserve generous transparent padding. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  "source": "/Users/junshengtan/.codex/generated_images/01a29344-3360-70e3-993a-1b8c27f80344/exec-77aa06e8-e10b-4e9a-8ed9-7fa140bb019f.png"
+}

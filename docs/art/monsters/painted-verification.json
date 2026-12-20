@@ -2855,13 +2855,13 @@
       "width": 1254,
       "height": 1254,
       "alpha_bounds": [
-        8,
-        8,
-        1246,
-        1238
+        6,
+        12,
+        1247,
+        1243
       ],
-      "sha256": "a269c9fba6ae75e4b6f55138841d10eb24df5e964ab76fda10ae8b846a278c01",
-      "webp_sha256": "31d8c5c8b4ac1468362990af3126f474e4802819f050c8a40fbf1e2d17e8ab0d"
+      "sha256": "534b673c441f9d7b3701a816da0626e59be6cbe7c96c41b42686ffea8ca48467",
+      "webp_sha256": "5b5d7d47fcc13a825b7d733cc217032d7e896593a2e59622ba27c8ee0b45e00c"
     }
   ],
   "preserved_earlier_masters": 108

@@ -4610,7 +4610,7 @@
       "zone_index": 16,
       "presentation": "A chained war engine built to end cities.",
       "svg": "svg/world_worldbreaker.svg",
-      "visual_review": "reviewed_in_production_portrait_gallery_2026_12_21",
+      "visual_review": "dark_revision_reviewed_light_and_dark_runtime_2026_12_21",
       "png_sizes": [
         40,
         64,
@@ -4618,7 +4618,8 @@
         256
       ],
       "master": "svg/world_worldbreaker.png",
-      "generation_record": "remaining-painted-generated.json"
+      "generation_record": "remaining-painted-generated.json",
+      "portrait_revision": "oppressive_basalt_titan_2026_12_21"
     }
   ],
   "current_format": "220 painted PNG masters; historical SVG exports are archived"

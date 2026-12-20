@@ -1,5 +1,11 @@
 # Project progress
 
+### 2026-12-21 — Oppressive Worldbreaker redesign
+
+Replaced the mechanical Worldbreaker portrait with the founder-referenced horned stone titan, then revised it to dark basalt and an oppressive epic-fantasy style. Updated source/runtime PNG and WebP, current generation records, manifest and verification hash; preserved previous versions and exact prompts under docs/art/monsters/worldbreaker-redesign. Worldbreaker is designated the intended strongest World Boss; numeric encounter balance remains future work.
+
+All 220 masters validated. New PNG alpha and byte equality passed; production portrait gallery checked on light/dark surfaces. Completed locally in scoped artwork commits; no gameplay or deployment changes. Next: player review.
+
 ### 2026-12-20 — Illustrated activity cards and skill scenery
 
 Generated six full-color skill landscapes and transparent Willow/Birch tree PNGs. Installed shared scenery for Now and timed skill HUDs; hunting/boss cards use their region, Starweaving reuses the observatory, and Next Goal carries its objective region. Added Starweaving navigation from Now. Trees follow wood_01/wood_02. Archived seven replaced SVG scenes, preserved full PNG masters and generation prompts in docs/art/skill-scenes. Other skill actors and higher-tier trees retain existing placeholders.
