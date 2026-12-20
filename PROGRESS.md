@@ -6,6 +6,13 @@ Generated six full-color skill landscapes and transparent Willow/Birch tree PNGs
 
 Frontend build and all four existing next-goal tests passed. Browser sample-data preview checked all seven skill backgrounds, Willow/Birch switching, Starweaving card navigation and 390px mobile layout without horizontal overflow. PNG alpha verified. Existing build bundle/dynamic-import warnings remain. No live account or deployment used. Complete locally; next step is player review. Scoped commits preserve concurrent gameplay/UI work.
 
+### 2026-12-21 — Complete painted monster catalogue
+
+Replaced all 112 remaining SVG portraits (zones 7–12 and four World Bosses) with individually generated transparent paintings. All 220 canonical identities now have painted PNG masters and matching runtime PNG/WebP assets. Preserved the earlier 108 paintings byte-for-byte; archived the replaced source/runtime SVGs. Added exact prompts, generation records, a promotion helper, validation report, updated manifest/tracker and an isolated production-component bestiary fixture. Refreshed the existing local format map; unrelated art-loader work remains separate.
+
+Verification: 220-master validator passed; all 108 baseline hashes matched; browser decoded 220/220 portraits and every new portrait was visually reviewed by zone, with additional light-background checks. Nine focused monster-art tests and frontend build passed (existing sandbox WebSocket and bundle/import warnings). Full alpha/uniqueness/source-runtime/provenance scan passed for all 220 portraits. No gameplay values, account state, zone activation or deployment changed. See [completion record](docs/art/monsters/REMAINING_PAINTED.md). Completed in scoped local commits (frontend `bf17369` and matching source-art commit). Next: player review.
+
+
 ### 2026-12-20 — Colorful character visages and Sanctuary polish
 
 Remade all six existing character visages with built-in image generation, retaining identities and silhouettes with distinct full-color palettes. Saved PNG masters, prompts and archived the original monochrome WebPs in docs/art/visages. Shared 640px runtime WebPs update selection, profile and combat portraits. Added a gold portrait frame at desktop/mobile sizes.

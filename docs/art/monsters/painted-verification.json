@@ -1,0 +1,2868 @@
+{
+  "checked": 220,
+  "new": 112,
+  "result": "passed",
+  "assets": [
+    {
+      "id": "hearthmeadow_normal_01_mossrat",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        24,
+        204,
+        1239,
+        1069
+      ],
+      "sha256": "ede7c21899210ea3b357158be49bebd0862f7261f26feb4c0416731dfe25ef1f",
+      "webp_sha256": "b043dcfb0b5790c738dc6d37e74f124910825d30d05d73d2470299b77f94f5a6"
+    },
+    {
+      "id": "hearthmeadow_normal_02_thistle_sprite",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        64,
+        21,
+        1190,
+        1198
+      ],
+      "sha256": "8b7069e0bbfd50687c820232619965d06c4ea47e7fae6b3d5ec52d8ffb99ded2",
+      "webp_sha256": "e47d2104e85fa247c01b2674726c3d0be6e2a5f78dce694b1690c75230d2f0d8"
+    },
+    {
+      "id": "hearthmeadow_normal_03_pantry_imp",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        91,
+        25,
+        1168,
+        1243
+      ],
+      "sha256": "d619d4722e0b646a0c5af5d08a504cb683f9e9fe1fc9ffeffb3467e7d072b0d1",
+      "webp_sha256": "0738bd425fa1cf17a120424a23d4b614b3d9082080eff79cd77a64e2326d4552"
+    },
+    {
+      "id": "hearthmeadow_normal_04_thornback_boar",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        35,
+        136,
+        1222,
+        1140
+      ],
+      "sha256": "69d4bda49b6e54f0ad7c71f10b000411ed30938c997a30b657cf793ebc455bcc",
+      "webp_sha256": "99af03ad641e7d5a4ba4b45343a7e02871c950584483b0f52641680446850b55"
+    },
+    {
+      "id": "hearthmeadow_normal_05_copper_beetle",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        44,
+        229,
+        1202,
+        1068
+      ],
+      "sha256": "ca580f8437c384019a51ff126e035287d1930090f4c7b5caac96909bc3234017",
+      "webp_sha256": "d3e171ceda6b324e1afc2cb62af69f89a3af9cfa69624eefea1a09e3bb66ceb9"
+    },
+    {
+      "id": "hearthmeadow_normal_06_lantern_moth",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        15,
+        88,
+        1244,
+        1171
+      ],
+      "sha256": "26ba766aa5a11f59b3f4565ae09e7ca05859f9dee51ae083c5d7b8b536ba6791",
+      "webp_sha256": "bd6dfe60a78707f320feb9de796fb39e71c9bdb7a36ca07787253dadf48c7e15"
+    },
+    {
+      "id": "hearthmeadow_normal_07_willow_rootlurker",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        43,
+        57,
+        1212,
+        1199
+      ],
+      "sha256": "edeef750ff8d336b0ac16b44f5afa709b267d8a741666cfa6decb24600c07de1",
+      "webp_sha256": "d462ea777ddcb2d103761d2f09781738eff012fce0996c4ea4caf7d940bfef46"
+    },
+    {
+      "id": "hearthmeadow_normal_08_hollow_wisp",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        52,
+        19,
+        1205,
+        1199
+      ],
+      "sha256": "987de0889a666d54da0ac7983404853d5f77640418866d8595795f491f9f3651",
+      "webp_sha256": "b3352ba8683923e4a34e6a6443889afae2a29cfc7a09824c712e9502ae0142bb"
+    },
+    {
+      "id": "hearthmeadow_normal_09_meadow_hare",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        73,
+        12,
+        1131,
+        1229
+      ],
+      "sha256": "58c446166fafdea988f2252e9fcbd6300af9f395f1d04294e1de737ea4edc4b9",
+      "webp_sha256": "bcad2981a9d9b8c1aec748f0d3e583d463ff72d57483b5893ba1b554ffbaa236"
+    },
+    {
+      "id": "hearthmeadow_normal_10_barrow_crow",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        79,
+        184,
+        1175,
+        1105
+      ],
+      "sha256": "ae4c34a7fb7c1ef0f02f6d3031da01fdcc6f40ecebe6f71c7ae9df49117e0a46",
+      "webp_sha256": "c8260fef1950e7af8ff07c24e443a63063a0cc74c488e89fcc7dac5ef78a0763"
+    },
+    {
+      "id": "hearthmeadow_normal_11_young_drakelet",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        58,
+        83,
+        1182,
+        1169
+      ],
+      "sha256": "31206b9a9cb3f3424cd2306aad69413eb05b71cf3f7a254b9d2ea3d13d4b7566",
+      "webp_sha256": "79f909417e99d518c6250279c4fb7d051d39cb6af61e5e09c307dc717d9f6d82"
+    },
+    {
+      "id": "hearthmeadow_normal_12_bramble_warden",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        46,
+        82,
+        1209,
+        1202
+      ],
+      "sha256": "c0edc15ed9a67cd4e26c929952a1123b948be6213dca62fe386eb1e5203b6b11",
+      "webp_sha256": "7d3df75fcb0bb97d88bc97454513311a8aa7d5cb6e36bc16a2661f0bc82dcd84"
+    },
+    {
+      "id": "hearthmeadow_elite_01_thornroot_treant",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        60,
+        14,
+        1184,
+        1240
+      ],
+      "sha256": "63251802e062d8e34e7b553e75f88bd7d515ab1fd6d12e8fb2e0a75572a87f45",
+      "webp_sha256": "034a7a8a2f2f8e279612789fd7bccc48d73d2562879d05254a9ca50f1433c3bd"
+    },
+    {
+      "id": "hearthmeadow_elite_02_briarclaw_matriarch",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        33,
+        5,
+        1223,
+        1254
+      ],
+      "sha256": "5702f912080facd78435dcb3ca8c40cc5d80da479d65d58c8249e7f523db77e1",
+      "webp_sha256": "f0e4f49dbc878800567b16dc02085a656e8ac5d92654ad5043a4cc72a07bf354"
+    },
+    {
+      "id": "hearthmeadow_elite_03_copperhorn_charger",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        10,
+        8,
+        1243,
+        1243
+      ],
+      "sha256": "ae7eeeb4050b8cea8d5443c0440216b14de0c08639d420176ef6f5429af331f8",
+      "webp_sha256": "d882ac84cdb2e2663fbb4e760c059a72f3a831990bd65bde7ca2d1a6f4b449db"
+    },
+    {
+      "id": "hearthmeadow_elite_04_old_well_warden",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        3,
+        0,
+        1249,
+        1248
+      ],
+      "sha256": "9737c81a2382d67e098b7ce0c22b75284f187116952bb637d38aa269136a9da3",
+      "webp_sha256": "454ae4472dd811ce8fb93c9d1a15398f93c8b3113c681920cd606921a9007e91"
+    },
+    {
+      "id": "hearthmeadow_boss_01_mossback_the_pantry_thief",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        9,
+        12,
+        1242,
+        1242
+      ],
+      "sha256": "73f8d4eaa318325fd661c48918195e3cc3cc1480fb2e7da8b7ddb4d63cc90f95",
+      "webp_sha256": "23b12dc01d3f4d9783d3dc09eca09a0c4d739c29529a4fb5c93149b4bd3bc7c2"
+    },
+    {
+      "id": "hearthmeadow_boss_02_bramblehorn",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        69,
+        11,
+        1186,
+        1244
+      ],
+      "sha256": "d3ede5ed2b7d604168cdde9fe5ac256f8011f46b124e63c1b49640986a32b72b",
+      "webp_sha256": "2125a6dc108894977364ee9114efc6c4ea2d82448e399424da6f5caae59b24be"
+    },
+    {
+      "id": "ironroot_quarry_normal_01_mole",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        19,
+        154,
+        1230,
+        1122
+      ],
+      "sha256": "09de5404c8c87b8cdf0b32cacbc876741e42505a6d2a6eca051d3c14b0ca596b",
+      "webp_sha256": "66ccd4fef2345105c1885f09bbd307c14a9ee94b8c62cfbd0379213b62db7979"
+    },
+    {
+      "id": "ironroot_quarry_normal_02_harrier",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        28,
+        45,
+        1225,
+        1219
+      ],
+      "sha256": "336e4e84ecc20ecd8619a9f900234417e5e8ece4be8a33552bb15ef353f42c79",
+      "webp_sha256": "5760710c75bf5fc66524a4948c142fa3abc347fc8dc1d51cebcb6bf81dc46edc"
+    },
+    {
+      "id": "ironroot_quarry_normal_03_driller",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        28,
+        104,
+        1215,
+        1174
+      ],
+      "sha256": "64804dd85a0d7887b3a94ae6b79a2c353bcce373177ef06866b81dbc2b8ab7ca",
+      "webp_sha256": "8b224e3ff9c3d71e8c185a335ac4e1548722a34fbf15b609c3b30e06cf29a460"
+    },
+    {
+      "id": "ironroot_quarry_normal_04_gnawer",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        13,
+        169,
+        1240,
+        1124
+      ],
+      "sha256": "6d713cd34560412267a003aac67460438211d44d416448ac02f406073987f9d6",
+      "webp_sha256": "c4683c56b68b0ffe186fa1f4925353f45ea39fed84176cfade34d5049ae5c705"
+    },
+    {
+      "id": "ironroot_quarry_normal_05_lizard",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        31,
+        184,
+        1246,
+        1082
+      ],
+      "sha256": "839182099f7ae90e75a275374a13dfffc210211a92e63f6ee340553402769b6a",
+      "webp_sha256": "0b2c77fc49c2bc0d2d1bb11a75cfdf7db0efdedbf5960af49f7f7e1d7b9635d3"
+    },
+    {
+      "id": "ironroot_quarry_normal_06_wasp",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        32,
+        65,
+        1227,
+        1190
+      ],
+      "sha256": "2f0e9e913d44fc79acbfd4ad9d09fbea3a9f73fe79777a54aab09bdee5991284",
+      "webp_sha256": "d2a1270080378ea96a6aec44213f2f2d6ddcc2ce5608e35bea477dad9b069e82"
+    },
+    {
+      "id": "ironroot_quarry_normal_07_golem",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        16,
+        99,
+        1239,
+        1171
+      ],
+      "sha256": "081f557e5b3c175de0d4c92a0315671d8b7e834d875946c40f876527005ced1e",
+      "webp_sha256": "afe57d292bb8fb3fc655c397c8aaf383668682a8eec075774715e6a9f57d46a6"
+    },
+    {
+      "id": "ironroot_quarry_normal_08_spark",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        114,
+        21,
+        1121,
+        1230
+      ],
+      "sha256": "55bfb42a5c4786b91caf1f0fc3bfbd709295800ad9b61de04acd4e8dd80968bb",
+      "webp_sha256": "edc4bed83e79ac354c57a503c8df144d578aad42c0cad538dce33caac4721f37"
+    },
+    {
+      "id": "ironroot_quarry_normal_09_rat",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        17,
+        211,
+        1237,
+        1058
+      ],
+      "sha256": "ee7113345b9ecb650e15248b2231372dd60c2e2b7da061bfa61816b36d97a166",
+      "webp_sha256": "a6c694ee0f5f478891c12941eda10a19c83c68e5bb28b7ee781533f75c930541"
+    },
+    {
+      "id": "ironroot_quarry_normal_10_mine",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        113,
+        13,
+        1109,
+        1211
+      ],
+      "sha256": "fbfa061439e69d17fb7b847b2e7c2460b8c1250fd206d33aef24b2a63b6b8ee5",
+      "webp_sha256": "a64f561d24aed3b0acd1bb2404409c5a218dedd4a2a57b83be74d07c2c664f7a"
+    },
+    {
+      "id": "ironroot_quarry_normal_11_bat",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        11,
+        160,
+        1238,
+        999
+      ],
+      "sha256": "af10fda753daf59910826ba2e393d5199a6652e83372ae44172d3d38c6b33e8e",
+      "webp_sha256": "20354c398bcf58a3d00c7cc541e8ccbd2f305fb179728361a8649535a3ce8062"
+    },
+    {
+      "id": "ironroot_quarry_normal_12_gremlin",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        107,
+        16,
+        1192,
+        1240
+      ],
+      "sha256": "4607e8e53eb9b9f8a294effccd11892374a09cf793c6d6c76dffab908c8a6085",
+      "webp_sha256": "d6d4f9337322424bab1e3ed884a83d44f70012ec4bfccb968f96b2c5b72133c0"
+    },
+    {
+      "id": "ironroot_quarry_elite_01_forge_warden",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        9,
+        2,
+        1249,
+        1250
+      ],
+      "sha256": "e5ce24cd697f06a84f51a40c7d7b23e509f4e680d85ae757980e9bf24753331b",
+      "webp_sha256": "b7869a33bbf8848de4f30d9a539fa8eb64896d00812125c8e616b7e8146ef1d9"
+    },
+    {
+      "id": "ironroot_quarry_elite_02_quarry_siren",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        46,
+        5,
+        1215,
+        1243
+      ],
+      "sha256": "0059259b2028dfa91609e4cdec96e448f138480b2824324c45b8da16261e4ca1",
+      "webp_sha256": "0221a7c416e890ca17587c2acf5440a9f9364534f2513a14b0cb211afbe839d9"
+    },
+    {
+      "id": "ironroot_quarry_elite_03_razorwing_foreman",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        3,
+        9,
+        1251,
+        1249
+      ],
+      "sha256": "81bf64fdcce2e0403dc7e56ae0e892a5c2ccafb4df618269781e1f464ef11581",
+      "webp_sha256": "c4fe1ace2df4a9921e1c3cab455359de8bd82ae7b135533c346f5be88ccb309e"
+    },
+    {
+      "id": "ironroot_quarry_elite_04_molten_surveyor",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        19,
+        8,
+        1228,
+        1249
+      ],
+      "sha256": "351e82069b5e5678d67736667a09940df6bb387f479e8118990860be58f12556",
+      "webp_sha256": "254662cacb4408624fb72d528b25c1ab2783cc40fa80f33667a84a925b01bb26"
+    },
+    {
+      "id": "ironroot_quarry_boss_01_the_quarry_king",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        5,
+        8,
+        1249,
+        1248
+      ],
+      "sha256": "366d961264e0c530f654c0f13ada1ea518aa7794188b6214d6ce708a93de827a",
+      "webp_sha256": "9fa84e85865a292463b5579db0d0eb4affdb7ce78ee92169a2deeaebce630841"
+    },
+    {
+      "id": "ironroot_quarry_boss_02_the_deep_maw",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        12,
+        83,
+        1242,
+        1214
+      ],
+      "sha256": "8b69297a10ab61448a0b9c3ed45e5f5b2f2a3600d14ab64f718f3a8803660160",
+      "webp_sha256": "1b8d5df4b5113cdd1e9d285123bab985a7f6464192bf46ef7eb40481f8f10803"
+    },
+    {
+      "id": "tideglass_coast_normal_01_crab",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        27,
+        144,
+        1197,
+        1086
+      ],
+      "sha256": "9a6650283238ca1320ab57bf473d03491df8a6adfd08f16fd39f9444b342a318",
+      "webp_sha256": "ef19cf62fac812605a3db8b939966730724e38566209f13c8eca0abb9d69aad4"
+    },
+    {
+      "id": "tideglass_coast_normal_02_gull",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        25,
+        148,
+        1230,
+        1149
+      ],
+      "sha256": "4bcb03959df0f7ec21ea568e64fdf8ad5f75add345dec4e14c66f35c3ea9ebe1",
+      "webp_sha256": "dbf74899b639e718376637789b89f9dea1350470649e7e8594986d6b969df067"
+    },
+    {
+      "id": "tideglass_coast_normal_03_nymph",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        141,
+        28,
+        1128,
+        1226
+      ],
+      "sha256": "cf45f265fe4712a5de2f51d8d814b8e7850537f5a104cedaead95ba6f4e92de9",
+      "webp_sha256": "3763b7b83798795ce8fca68e6011b81391a679e4a2b4bed8e7e0f42dc8c693b9"
+    },
+    {
+      "id": "tideglass_coast_normal_04_stalker",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        33,
+        57,
+        1216,
+        1204
+      ],
+      "sha256": "5e1ecef15c513c92b7e411e0f447a10f2ac3148b126d81f8fdd8575de4a75c5b",
+      "webp_sha256": "acbcb00f2c454ae6aeab4ad821d956486cbc5b9bdb344883e5b2f49ee74a6483"
+    },
+    {
+      "id": "tideglass_coast_normal_05_eel",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        116,
+        61,
+        1149,
+        1183
+      ],
+      "sha256": "685feffb14e129149bc105523cc61385c5dbe8480e7848c54c8f934d77442a99",
+      "webp_sha256": "906764edd48177cdd2566954d514afa4a5c37f38ffe00f0602b2736c37645f2a"
+    },
+    {
+      "id": "tideglass_coast_normal_06_brute",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        21,
+        94,
+        1230,
+        1155
+      ],
+      "sha256": "ea216170c539878884017ac349716618584239745eb3fb1731732ca4b4b702d3",
+      "webp_sha256": "bdd4748792af9e1674b289a8aeb7b21144ae9491c7e7fddb2dd43bafde95172d"
+    },
+    {
+      "id": "tideglass_coast_normal_07_drone",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        96,
+        58,
+        1159,
+        1197
+      ],
+      "sha256": "13635922e8889a3478c137d69b82f866026254510c8032556b3fc6ccfa9ef708",
+      "webp_sha256": "e3273b8727021094ea7268bf410aa90535f5bfb9e21c9b4d12de3788a07f0822"
+    },
+    {
+      "id": "tideglass_coast_normal_08_lurker",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        47,
+        103,
+        1207,
+        1157
+      ],
+      "sha256": "cb8600130e62a9d51e3a5212ae2176e2760d76f58d11eea1a6a15f0e2514e457",
+      "webp_sha256": "47122f9b2babb436abe95bf715b9cb1dcae7eaee08c77afa305a6517eb523377"
+    },
+    {
+      "id": "tideglass_coast_normal_09_wisp",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        70,
+        130,
+        1183,
+        1050
+      ],
+      "sha256": "55ea9754811aa2d31ca4171bb7091cde3029a7fd43c4448a1f99716c0f2162ad",
+      "webp_sha256": "8b1a32fad44ffc2a053375614a07d3884a180fd7af41e76aff8672730682f4e0"
+    },
+    {
+      "id": "tideglass_coast_normal_10_raider",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        161,
+        9,
+        1074,
+        1245
+      ],
+      "sha256": "d4888fca9b489ba73686cedc71b9845923da94786e29e7557f7b1a2ab98c9c30",
+      "webp_sha256": "b7759f50abfdec8098cf7ec8465db46b4e6ae30efce3c4423f504d771224b617"
+    },
+    {
+      "id": "tideglass_coast_normal_11_ray",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        39,
+        126,
+        1225,
+        1146
+      ],
+      "sha256": "da99bf769719ba8759e534b8059954fe995b9b325c4e35b297b2b0da6c5e7d54",
+      "webp_sha256": "15909a9aed52d04cb1ea60b0c375093f97f97d079071a4fbe986fee4f5dcc2b5"
+    },
+    {
+      "id": "tideglass_coast_normal_12_mimic",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        59,
+        45,
+        1169,
+        1215
+      ],
+      "sha256": "a9e49df0c8f84e454652c989fade09903d9ea3f5373699e23a92a7356bf230c0",
+      "webp_sha256": "a5a02de62f148c363c8867848675d664df692420ea28ee7ed6c134e2492f243f"
+    },
+    {
+      "id": "tideglass_coast_elite_01_coral_bastion",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        45,
+        11,
+        1210,
+        1243
+      ],
+      "sha256": "2cf7fe15601daad5403bce0aa56566e8d9368ecb4142a089a5b3fbb9c0d9c15d",
+      "webp_sha256": "ad1cbd6ea7c7258aa04623fde664b4788403f86762b9ef9ea025f87d4063d0c1"
+    },
+    {
+      "id": "tideglass_coast_elite_02_stormwake_siren",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        25,
+        5,
+        1229,
+        1243
+      ],
+      "sha256": "8aa7fdcc9ac0ebcf8428f94b85045a876edc7b98941153e57c41104abb7be3f3",
+      "webp_sha256": "fabf243b152e4a175a6654d4be64424d56cc3e94491b1b6d0b11a5e35d1ff9f6"
+    },
+    {
+      "id": "tideglass_coast_elite_03_riptide_stalker",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        30,
+        71,
+        1223,
+        1198
+      ],
+      "sha256": "abe213a2f33eb4189dab9ebfc56c12170af0235d912534856183606cffc243a1",
+      "webp_sha256": "67bae1ef5ab358360f05694dafd1ef1ae1746c25899a92693f6bbc1f465cc0c1"
+    },
+    {
+      "id": "tideglass_coast_elite_04_saltforged_captain",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        46,
+        5,
+        1208,
+        1246
+      ],
+      "sha256": "22775da5cdc3cf3cdc8b4280aedfe9c46299ec0b2188451b864f94ae953e8197",
+      "webp_sha256": "b60ac1ec3bc2c9c9010848a31f8fb10bdfe5261364ea3d31069770e0e52ba1b0"
+    },
+    {
+      "id": "tideglass_coast_boss_01_the_salt_leviathan",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        66,
+        18,
+        1205,
+        1239
+      ],
+      "sha256": "717f8444df3149a641a65f9010da18e6d08147777cb383e66835626397a77d2c",
+      "webp_sha256": "f2cb70d0661b23905311ecdb2b4ca4a6412b409d4dd0f7c56c1b36fc67a31a59"
+    },
+    {
+      "id": "tideglass_coast_boss_02_the_glass_reaper",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        16,
+        11,
+        1242,
+        1241
+      ],
+      "sha256": "aac70070328646dad796ebbf2b3d34c10975999671528a079d34f337d591ddde",
+      "webp_sha256": "128e37c66acd800e944e99af35b9c377b292f810440d1338ce2d3627fbd007e7"
+    },
+    {
+      "id": "thornwatch_marsh_normal_01_tortoise",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        41,
+        68,
+        1213,
+        1201
+      ],
+      "sha256": "fe4f39a8aa78de0608296f227b7e10c3774a4f8ad0d5ab3ca18decc40a459730",
+      "webp_sha256": "7c9bbbc948ab9c26575f24c49aebfbbf3f534148c99f56454d5f2d94b0410beb"
+    },
+    {
+      "id": "thornwatch_marsh_normal_02_gnat",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        27,
+        60,
+        1215,
+        1208
+      ],
+      "sha256": "17b35f5610afa5eea817ac1f03386735abd38100d5d8f07e252162fc652ddba5",
+      "webp_sha256": "66ba0f46a82e3fe74ffa06713087fa94bf0e9d8068b97586eb40e9f253031561"
+    },
+    {
+      "id": "thornwatch_marsh_normal_03_hexer",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        67,
+        13,
+        1183,
+        1243
+      ],
+      "sha256": "65947e38c655985901d4fc8cab3d66c43e9cb84872efaec3cbdf4b1b2b7232bb",
+      "webp_sha256": "75bd9de0c81ce7c4bdb86cad050d4aab60379ec902af5e1162fd8f8e5172a15f"
+    },
+    {
+      "id": "thornwatch_marsh_normal_04_toad",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        20,
+        168,
+        1226,
+        1140
+      ],
+      "sha256": "79454a4082a2f402ba6bbc2292cbf21fbabf886f9976c4bfdda4a5aff9c19b1e",
+      "webp_sha256": "710970e3d39d3abcea3c1501da733900b53c7b59201919901aae3396e5e860fa"
+    },
+    {
+      "id": "thornwatch_marsh_normal_05_stalker",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        77,
+        11,
+        1193,
+        1243
+      ],
+      "sha256": "630d25ed0a2945d0fd1e53c0639e4d57e0d5f3a6b1297f5b65ebe657cfc01065",
+      "webp_sha256": "19968c9ea0618d74fa1fc56b69a43d4fbebe9b65614f02bfbdcb38c9931e8651"
+    },
+    {
+      "id": "thornwatch_marsh_normal_06_crocodile",
+      "width": 1312,
+      "height": 1199,
+      "alpha_bounds": [
+        45,
+        119,
+        1283,
+        1114
+      ],
+      "sha256": "ac7aec91ef4d355c5b38a26e8ebdce43e337bba0edb0d582fba74f86fa883718",
+      "webp_sha256": "49bac14ca7f5d7f053ddd7f930160cac7b43a9cf5d2a8ca2534cc2488565351d"
+    },
+    {
+      "id": "thornwatch_marsh_normal_07_husk",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        56,
+        54,
+        1196,
+        1209
+      ],
+      "sha256": "4b59fb9c7239f73500dc3ee46719b3b11bddc0c463c10b9a23ca76f13d1dbf46",
+      "webp_sha256": "e7f37b7d852e3cc2b931f4e710e8da805395c834b2c195f715bc2b4c1d274aac"
+    },
+    {
+      "id": "thornwatch_marsh_normal_08_siltworm",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        58,
+        59,
+        1190,
+        1217
+      ],
+      "sha256": "bdbdf7c93c58199da8f59f9e070dc8ca8c0474c7b11479a1e33bb5a0da986d9b",
+      "webp_sha256": "77b47fb7adb65089647c28eb1502aabde6021470a7da8b0bd599b79664ce1ca1"
+    },
+    {
+      "id": "thornwatch_marsh_normal_09_kite",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        7,
+        9,
+        1246,
+        1246
+      ],
+      "sha256": "52d5c8b3b76c50910e538334ddf5d095a1b47ab1fcf54eb73c2537604df33c14",
+      "webp_sha256": "c211ef3d395b3436530533d73a416fc46af6e2544bd2160b679857faade27891"
+    },
+    {
+      "id": "thornwatch_marsh_normal_10_wisp",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        144,
+        14,
+        1104,
+        1215
+      ],
+      "sha256": "19686acf1b34725bde1289e564bb757a63949e4cd1049867f1c4d1633c849594",
+      "webp_sha256": "f4c78cadf05a2dea2a4d15276f78054c156debb1bc33022de9ba0da90c3337a5"
+    },
+    {
+      "id": "thornwatch_marsh_normal_11_ghoul",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        33,
+        47,
+        1229,
+        1227
+      ],
+      "sha256": "f7e2c953a0183a8913114bf43a15ca0145ee4d3e077c132f28b5485c88b21c5a",
+      "webp_sha256": "7e0b54f5bd73dd4f3b6398083b107c5e95ade4f1a8bd157bbbe9eb2be690feda"
+    },
+    {
+      "id": "thornwatch_marsh_normal_12_slime",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        76,
+        169,
+        1168,
+        1104
+      ],
+      "sha256": "923ef24e7c4cd17ea2d0e802362ed9e55e5ea408477e2c66ee9f963224f19eee",
+      "webp_sha256": "e88f13bae351c2ede39ea81a82380c80578f1091365e5b40933d6f98304f20b9"
+    },
+    {
+      "id": "thornwatch_marsh_elite_01_rotfen_behemoth",
+      "width": 1312,
+      "height": 1199,
+      "alpha_bounds": [
+        29,
+        57,
+        1278,
+        1143
+      ],
+      "sha256": "c05772f0924924bb1acd129dfb7308e8791bb2d4bd79461922ec6a5192aa1e7c",
+      "webp_sha256": "91154c9e3ed9a19f275aab45812258fcbb51a8aee49c9f512fd569152349075e"
+    },
+    {
+      "id": "thornwatch_marsh_elite_02_plagueglass_witch",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        83,
+        7,
+        1120,
+        1246
+      ],
+      "sha256": "2cd0113541c0c541d87f85628d8f8db9f212ae1b0f4dcc7f0795f34f108b77ae",
+      "webp_sha256": "4458f5ba0db38e5c1079ba3b4b3ac37c1a47c377483cc66c5b9cda961ee24c76"
+    },
+    {
+      "id": "thornwatch_marsh_elite_03_needlewing_broodmother",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        41,
+        14,
+        1206,
+        1240
+      ],
+      "sha256": "99cbcdbe0301969edcdf5f00d47aa12b3726e41699fc5f1013f1930591ff58b4",
+      "webp_sha256": "3f6caca06a24e645c3456b973398d8fe343010f9761c742874f036b5cd382704"
+    },
+    {
+      "id": "thornwatch_marsh_elite_04_mirewatch_reaper",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        61,
+        22,
+        1165,
+        1229
+      ],
+      "sha256": "f31a84d558b9e02e246edaf1573ee7c561726fbc4e1ea576d612dc315425ed44",
+      "webp_sha256": "f3d6dc94fede861b29175026b6c6eff3ef05e5e648240173acb1efc635ef900a"
+    },
+    {
+      "id": "thornwatch_marsh_boss_01_the_bog_hydra",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        17,
+        15,
+        1238,
+        1252
+      ],
+      "sha256": "035e41f0fb54c43ef35441601da474035ed54f9110628449435d789c39b7a5c8",
+      "webp_sha256": "b93716755f66b13a80c1746adb2766e41cafa33e1cf26def76cc6a06153b2878"
+    },
+    {
+      "id": "thornwatch_marsh_boss_02_the_thorn_king",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        25,
+        8,
+        1212,
+        1242
+      ],
+      "sha256": "b4ff5cdb18574a8fbb872d8e5584a31c233cac7d1594cbcc5d69e4b4bb63dc7d",
+      "webp_sha256": "9bcaca0870ef141ebe0f807d8987f174ea224def7a083b5421e144b39dd34dd7"
+    },
+    {
+      "id": "sunken_archive_normal_01_sentinel",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        33,
+        98,
+        1226,
+        1210
+      ],
+      "sha256": "821f6dba47a8e10733f010f2962eb9a4e36cf6bd3fda8984c86162478fea77df",
+      "webp_sha256": "f3ffd2539c280205585cd4d9f99468b98aa7f864604cc1c7eb1231e1c222ac67"
+    },
+    {
+      "id": "sunken_archive_normal_02_familiar",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        29,
+        97,
+        1214,
+        1139
+      ],
+      "sha256": "d92a3d334f6f3eb1cb4902dd0374524b43aab5e3ee21547b1b0b68e122ad5d3c",
+      "webp_sha256": "4bd8aadd2d8036b2c81a8ed64a6c2527018db2fa1f8b91f0f255f67ecd7f757a"
+    },
+    {
+      "id": "sunken_archive_normal_03_curator",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        161,
+        14,
+        1064,
+        1244
+      ],
+      "sha256": "8fc2f4703ee2af4ee8b4f5e0d35a892375c67b8d5d2b5b627545e2fefa49cea7",
+      "webp_sha256": "e8351e1520439ccd74810a3cbdd09c6eb52f18f2e67ce5f3ca4ec1a320cfc6ae"
+    },
+    {
+      "id": "sunken_archive_normal_04_gnawer",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        100,
+        51,
+        1178,
+        1210
+      ],
+      "sha256": "8cc38c3f62e452b1211c427c6c8eec364658e0a2cbc6695f8686e86ffd023a92",
+      "webp_sha256": "93a14fa91de88fbd1db6d04d8064047b77d06f4d9748e7e5ad4adb6a98ca3aa6"
+    },
+    {
+      "id": "sunken_archive_normal_05_eel",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        101,
+        29,
+        1148,
+        1237
+      ],
+      "sha256": "062a9367dba0100ee829a57170f850b7cdf69f1191f75bf1cf8edbc0808962cb",
+      "webp_sha256": "8c9e5fd392f3d8d996c0da628c6aa9acf8499802523bf91ddcec55f94832e472"
+    },
+    {
+      "id": "sunken_archive_normal_06_golem",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        25,
+        105,
+        1229,
+        1176
+      ],
+      "sha256": "bd4f7f992fce2ad8781c5c6433d6d4ad101c2350e771758cf8eb7a5dd22909ed",
+      "webp_sha256": "36917ea9c5b20d940519e70c04e8d7f2c04248be4579fde49a75e1854f7de7d0"
+    },
+    {
+      "id": "sunken_archive_normal_07_mimic",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        97,
+        70,
+        1145,
+        1212
+      ],
+      "sha256": "71b72e4e28da290e5adb8c4fbf52b6201ccad79ececa05fe82d3af2d8e9580f5",
+      "webp_sha256": "409245ce72f225f9b350e23230e977d20471fd856aa92a774a2aa0858308200f"
+    },
+    {
+      "id": "sunken_archive_normal_08_archer",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        125,
+        63,
+        1173,
+        1208
+      ],
+      "sha256": "3c25db531612c041859d5f9d71880c125e3fc287aa3c9e03cccd8897fc2a7dc8",
+      "webp_sha256": "5cac2f6579bf8b8237fcd17a4f18a22f703396865e6b4fdab6d6a31d34342579"
+    },
+    {
+      "id": "sunken_archive_normal_09_scholar",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        85,
+        97,
+        1137,
+        1196
+      ],
+      "sha256": "af67269b31540abb08998e4fe5674d5ede8e2d81e21ac277318c16f434fd5389",
+      "webp_sha256": "d3c0d226fba0c5deb49c9de53e50727c59fe278ca1fbe5a12a22c982a6b8c705"
+    },
+    {
+      "id": "sunken_archive_normal_10_wisp",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        184,
+        23,
+        1067,
+        1231
+      ],
+      "sha256": "7008e79cb7dfcf7959ce13aa383271e8bcc4cbb077d827e02b84c0b57d97ec09",
+      "webp_sha256": "a5a3163c312db8cb7f4996f73edb6736c37fd5561dfc0d0d29e2ead6f6a81abd"
+    },
+    {
+      "id": "sunken_archive_normal_11_scarab",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        30,
+        204,
+        1224,
+        1112
+      ],
+      "sha256": "38727ae15aed996a72e3cc557e9c82fb66c72751a76ca3ea7c1684fc63c337a1",
+      "webp_sha256": "7ed8f6caf041657148d7d0eb4014c51723f2bdddf7de5fe15802d4b0336fccd5"
+    },
+    {
+      "id": "sunken_archive_normal_12_folio",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        37,
+        59,
+        1225,
+        1199
+      ],
+      "sha256": "b95022259d2bc1f2aabd59cebe854b87b2a29d1bd3dd1c1b33693f6dc82da3ed",
+      "webp_sha256": "a4ecbdf6b2c6bd16d092fdefed5662c8976b0a8c19a9eaba11f7e8bc60de5346"
+    },
+    {
+      "id": "sunken_archive_elite_01_grand_indexer",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        14,
+        15,
+        1242,
+        1210
+      ],
+      "sha256": "de08bbab36b6e802c774adfb7c30849587b9edde0756a8b33321aa7f4502d074",
+      "webp_sha256": "bbe281491cfd29ed2180aea0b22e269218f8179376b6816e9e4b33e09dd8ecdc"
+    },
+    {
+      "id": "sunken_archive_elite_02_abyssal_lecturer",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        133,
+        8,
+        1122,
+        1246
+      ],
+      "sha256": "991b5d7609c00d38e3ae217b0e033367fb4c80194bc4419f677c02b1ea21b983",
+      "webp_sha256": "e99a77f71c2c163e4d8713f5e928af1c078235ab0b4578d56203396497b7c9f1"
+    },
+    {
+      "id": "sunken_archive_elite_03_margin_stalker",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        23,
+        75,
+        1222,
+        1221
+      ],
+      "sha256": "b093577d3153dd5362262098d4efc1ef99a31aa231cead7d80ac13894bd1ac5c",
+      "webp_sha256": "1f2d5c1fb52ff1ace4edceb1de691d7d31d794d85934bcf77033b132caf9404d"
+    },
+    {
+      "id": "sunken_archive_elite_04_flooded_archivist",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        84,
+        8,
+        1173,
+        1239
+      ],
+      "sha256": "e6774d6f5ce11dd11fb7809189cdf3cec988d5a5baf798eecb1080c5880e84db",
+      "webp_sha256": "55fd7bdc8d9d08cb358c72cedd36b1330dc16e9e2722bec4aeaffc4653c41306"
+    },
+    {
+      "id": "sunken_archive_boss_01_the_black_tome",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        21,
+        18,
+        1234,
+        1227
+      ],
+      "sha256": "1acaff5228cd7b1e21caa09ce9b0983163a8e64d1a7a43cb7ece6dcf122f78c3",
+      "webp_sha256": "0af380dc6911b349083a556ba4fe4d50f2e1d26b1eead750b3df18429dca8d4c"
+    },
+    {
+      "id": "sunken_archive_boss_02_the_drowned_librarian",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        26,
+        16,
+        1240,
+        1239
+      ],
+      "sha256": "ca3c0dc63c7af9d779bf6d36ec2583a40752cc1a1ce808df38ab508d8c0e5281",
+      "webp_sha256": "1dd0f23b68041b2a0647266949047ff3ac2c196539c99a077a1a14f2abe1797f"
+    },
+    {
+      "id": "stormpeak_range_normal_01_ram",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        80,
+        53,
+        1185,
+        1223
+      ],
+      "sha256": "b0234a385c4502847ac76d73cc6ba63ede15384ded30e21eef94dac19b24798e",
+      "webp_sha256": "614d8461363f2f6bb6dffe73c92355fa1e0ad8fb621aaec125c921af6fad0ca7"
+    },
+    {
+      "id": "stormpeak_range_normal_02_roc",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        14,
+        76,
+        1240,
+        1185
+      ],
+      "sha256": "5b578930fc036d9db28f15b556d1f5661739e7cab3ce1f0ad50c58d7c25e3df8",
+      "webp_sha256": "e2fbdae53e61c7dfe8f780369f86e25560aaf84d94e66537f99323bf57422d3e"
+    },
+    {
+      "id": "stormpeak_range_normal_03_wisp",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        37,
+        105,
+        1206,
+        1155
+      ],
+      "sha256": "73498a618f9ea23e05f572d77016f84ba65fe44937f7ecc5944186227a01170a",
+      "webp_sha256": "c485ec5618bf4c518f00585b66948c6176d62a8038c2ccf7fc5098d5292c61a5"
+    },
+    {
+      "id": "stormpeak_range_normal_04_lynx",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        21,
+        90,
+        1222,
+        1133
+      ],
+      "sha256": "8dd66cab3c9ff19e9ecc3898eafbfbc82122d3f5c8d2ea359cdcf00512737332",
+      "webp_sha256": "dbf21ddc4ec07ac1a3b0acfcc649d67b1a7bae49d9e7fab9c3fc6a4f469fd196"
+    },
+    {
+      "id": "stormpeak_range_normal_05_drake",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        15,
+        101,
+        1241,
+        1159
+      ],
+      "sha256": "ebe86e6d25c0d8fb1c45a40a2024ebfa66053883793bb2f05dfa062832088d81",
+      "webp_sha256": "9b586c7c1a20e6fb2c4387ffde860700782a623b40db4c58d5479eca3c8c5563"
+    },
+    {
+      "id": "stormpeak_range_normal_06_yak",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        44,
+        22,
+        1223,
+        1236
+      ],
+      "sha256": "aff3f331e00f420c741793a0175a00cdb7f5f273d052425b7604e8c1a6f60468",
+      "webp_sha256": "06bebab5c0160c032e858c8e7f9a42acd404dffc3bc83aa24bc78fd742e17fda"
+    },
+    {
+      "id": "stormpeak_range_normal_07_golem",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        25,
+        84,
+        1228,
+        1199
+      ],
+      "sha256": "7e2c74c70fa588a39530dc7a7d04534e81ae9842e2866f7642078f2105af2b26",
+      "webp_sha256": "f004850e32050b3249bfc0c4569977fb8397beba94eee7d83550ff75d0bd8e31"
+    },
+    {
+      "id": "stormpeak_range_normal_08_stormhunter",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        92,
+        21,
+        1098,
+        1235
+      ],
+      "sha256": "021cea6afb19d2e1556d3779d95f7209388d5b88ae2ccb672908fdedaba511ac",
+      "webp_sha256": "2f09c34b60fbe532beb424a29b7fd09594d7bd027c040f55cbff9b607305e3e2"
+    },
+    {
+      "id": "stormpeak_range_normal_09_husk",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        177,
+        25,
+        1074,
+        1225
+      ],
+      "sha256": "9d3c9721e948ace053a72e9592489931cdafbcf97699e5eab956913fdb94b58f",
+      "webp_sha256": "ae89f4066f90da494bbf16cadd387f3b0ab87d239ae6ac03d286ab58077ef5b4"
+    },
+    {
+      "id": "stormpeak_range_normal_10_sprite",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        68,
+        63,
+        1187,
+        1201
+      ],
+      "sha256": "06d44b751fd362484f0fa9864936e4dc5817d1c5b88ed21a0fa3dedc56ae8abe",
+      "webp_sha256": "89a2272f823543fc1ca9c474a8a9ec8c5e2ca5621744df420e23e0e68d33ebca"
+    },
+    {
+      "id": "stormpeak_range_normal_11_condor",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        19,
+        60,
+        1238,
+        1218
+      ],
+      "sha256": "1ed66bbce2e112e9055ab7c5e5ec96432cf795de4bad945b458feb7ffeecd81c",
+      "webp_sha256": "aa7fe38bb7ed09d3d8d7a22971847f360f8fd74e5860539ed6f268f2e1f8556c"
+    },
+    {
+      "id": "stormpeak_range_normal_12_ibex",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        187,
+        7,
+        1055,
+        1233
+      ],
+      "sha256": "2cf436e5a12c1f4471eabe1f06cb81cca75f347b93c351f3927938cefe2d01df",
+      "webp_sha256": "5df1671d6ed9f6dfdfaf34b5c6b9b93639c549c04f92e95f3d01013d71832b1c"
+    },
+    {
+      "id": "stormpeak_range_elite_01_tempest_titan",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        10,
+        9,
+        1243,
+        1240
+      ],
+      "sha256": "3a3b52f995e8f566683287414a10fafb7b52ac5a0f41f242676c6724619879c3",
+      "webp_sha256": "b3798e9a9ed3e518682886f4f965c79111ceb3bab3117bc42e62e5b8d56bffd2"
+    },
+    {
+      "id": "stormpeak_range_elite_02_froststorm_oracle",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        94,
+        8,
+        1157,
+        1247
+      ],
+      "sha256": "f492ba0943a4101c5fa1f9f9db75a58f85ee4d6a5e30f37568c9f3abe199b517",
+      "webp_sha256": "3570d8e3d1545a012a999524de944dd06d659535c35e05e87488aab51c3ba1f2"
+    },
+    {
+      "id": "stormpeak_range_elite_03_skyfang_alpha",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        14,
+        13,
+        1247,
+        1242
+      ],
+      "sha256": "82bcb6100003cd687844cebf7c0d24df66dbc8c7b4771e0b63204e02728ac233",
+      "webp_sha256": "00532ea262283489f813e9b595c03e908b329be1549cebf9955d55de7088ad56"
+    },
+    {
+      "id": "stormpeak_range_elite_04_thunderclad_champion",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        30,
+        32,
+        1215,
+        1226
+      ],
+      "sha256": "a37557252c4a4a22cf2c043ffc66a779dd3fe253bc353cf31e1d456b2ff6fb18",
+      "webp_sha256": "bc9239ce3e58a9658268f73db0bc8c1655583c14215cd843732cbb498ea2c9f1"
+    },
+    {
+      "id": "stormpeak_range_boss_01_the_storm_crown",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        13,
+        15,
+        1238,
+        1232
+      ],
+      "sha256": "a083ea918bb2f6d87d9d72e251ada5c4ca9979b62dd6de28d89e3ef3694d620e",
+      "webp_sha256": "4b69d77016d368f3ea87dbde1a8fb76d431870450971774e685a205be3b19c3f"
+    },
+    {
+      "id": "stormpeak_range_boss_02_the_white_death",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        13,
+        35,
+        1237,
+        1226
+      ],
+      "sha256": "09518ad5c8b0de69421f683eb51ab0ad1e829ded5b0972752da154b39ad3f5b7",
+      "webp_sha256": "5fe5640babf54730a05b835d4c61237275267993aa2ebb1016aaf2125c414e44"
+    },
+    {
+      "id": "obsidian_foundry_normal_01_hound",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        52,
+        7,
+        1179,
+        1190
+      ],
+      "sha256": "0c3c48cd99a7863b8c3f707623aed5cbbef86b601b03a50be1b379e21c50a03d",
+      "webp_sha256": "056aab736cd5f69a6c5ef88437f8ff44970afdbc462c68989e1c75268fd46fac"
+    },
+    {
+      "id": "obsidian_foundry_normal_02_drone",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        61,
+        58,
+        1202,
+        1213
+      ],
+      "sha256": "e45e1792b51076c5decbea0145395d8939b6faa904ee21e7a8e31ed2652dff5e",
+      "webp_sha256": "069000fdf3c54bb8c899377b2fce0efe76f1e354c032361842e63fbe8b12758e"
+    },
+    {
+      "id": "obsidian_foundry_normal_03_wisp",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        146,
+        20,
+        1093,
+        1201
+      ],
+      "sha256": "6634d07466b13d2bd1e4eb137e0c3d0f52e4e3460f2091d013082171c3bea116",
+      "webp_sha256": "7189f7a608c63287ffe0f547faf688eacc74efa6cfaff6229b4ef4363a4489ad"
+    },
+    {
+      "id": "obsidian_foundry_normal_04_skitterer",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        48,
+        234,
+        1215,
+        1082
+      ],
+      "sha256": "cbbd80d3e8027529808b76897caeacb1ac8efe86789cc41055938637c62489b8",
+      "webp_sha256": "5ee86a95db8448b913fc3d74717f949522e4b548d037ff2a5dfcc52a136e984f"
+    },
+    {
+      "id": "obsidian_foundry_normal_05_serpent",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        72,
+        42,
+        1167,
+        1234
+      ],
+      "sha256": "d6240d2a607586882e9f88ffe2057db1c48290545af455fbcad34129ea8baa9e",
+      "webp_sha256": "44b653f4eb33e5a2e6b258be356784e88420d556941aea144ebbd56b4680962c"
+    },
+    {
+      "id": "obsidian_foundry_normal_06_brute",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        6,
+        12,
+        1246,
+        1238
+      ],
+      "sha256": "ba90588bb1505dba534e49f4388b55af5432faad551ea721c7e509f60015a73c",
+      "webp_sha256": "c5d339c2e71bcbddc4efc33f667f4a22707c28f123e6645a09d65db1b72d7453"
+    },
+    {
+      "id": "obsidian_foundry_normal_07_guardian",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        8,
+        97,
+        1249,
+        1166
+      ],
+      "sha256": "fc003018d57a73fea06d0703b91135d5b27494b93408e17673774cf8509b65c2",
+      "webp_sha256": "48ffc6a1fec0d200f292f3416148df8dea39315db5d548295e8fb99122dda418"
+    },
+    {
+      "id": "obsidian_foundry_normal_08_rifleman",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        248,
+        15,
+        1121,
+        1243
+      ],
+      "sha256": "fd6420e56f44a93fd23c2fd6b3d761e29f1c049f3ebb8dfaba70e570bdb51e49",
+      "webp_sha256": "34baa86d6edcf7e3fe0bce37573ea3e38386220171a3a5e8c8d247ca46c7a008"
+    },
+    {
+      "id": "obsidian_foundry_normal_09_husk",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        19,
+        25,
+        1235,
+        1239
+      ],
+      "sha256": "9188ce2e1ff0b348b5a9cf3c0dff695bd77d15196f1da97a2f880201bf8823db",
+      "webp_sha256": "2c29b992dfe8420599c8b9928e6621e4251c0c43b8440ea56ebea73c5429d22f"
+    },
+    {
+      "id": "obsidian_foundry_normal_10_spark",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        21,
+        28,
+        1227,
+        1209
+      ],
+      "sha256": "18a5a773295d60c753a8fc9e7cf7596f66daae5499351bfdd05903f1246fed04",
+      "webp_sha256": "f66536f51449a64f02060bbd5b8b5772d6ccada38ac2e5ceb42953b14a1db30b"
+    },
+    {
+      "id": "obsidian_foundry_normal_11_beetle",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        43,
+        199,
+        1231,
+        1120
+      ],
+      "sha256": "bdc77489610479a6c3a5abbd3fae3a2c101e9d62e13d0c19be984d0ce39531d5",
+      "webp_sha256": "efe277381a67294cf865c1b2dc992d7af823e3117862a8e904d6c1ada6cc85f5"
+    },
+    {
+      "id": "obsidian_foundry_normal_12_shade",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        72,
+        29,
+        1185,
+        1235
+      ],
+      "sha256": "955a4c8b64615e1749218aaba25cdac74619bb5fc400f88f4c517dcb3552e3cf",
+      "webp_sha256": "cfa4fc9551d9e7349e34d04ee2b63142e62f1bd2f7376d4cd0983b8acf9b83c9"
+    },
+    {
+      "id": "obsidian_foundry_elite_01_obsidian_juggernaut",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        11,
+        6,
+        1243,
+        1244
+      ],
+      "sha256": "da83958b31ca0f5c1e4b6ff3bf994c0da30ba4b2e26ef283dc4f5595014e4ec6",
+      "webp_sha256": "7cb8a9f025700216b031097aec079b8ea02ff50d0247ce3ead9e03ddbc1fc268"
+    },
+    {
+      "id": "obsidian_foundry_elite_02_crucible_seer",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        6,
+        4,
+        1248,
+        1236
+      ],
+      "sha256": "d28c944a7e19e765e1af44dbafc434dce73513da5759cb343fe9a40c673f3bc3",
+      "webp_sha256": "dc4763ad43d4ec59f1946e86e7a1a9990c6977076071a17e9e079852544c0cdc"
+    },
+    {
+      "id": "obsidian_foundry_elite_03_sootstep_executioner",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        16,
+        8,
+        1241,
+        1247
+      ],
+      "sha256": "021ec720342695755df84d56b03dbb85fa7d7e62c72405b547f52dba86361bdf",
+      "webp_sha256": "e7ab723177adf742c505095710c9eb4bf5e0629cc0cb4c69e27a991a53942304"
+    },
+    {
+      "id": "obsidian_foundry_elite_04_forgeheart_marshal",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        29,
+        3,
+        1150,
+        1239
+      ],
+      "sha256": "5e79c3a140cfcfcf21b279baabd5c9b5b3ba8088e6b40f6ecc2dd9d2ee9353f5",
+      "webp_sha256": "cbc423a9672ad07585c23cca217ae46d5e345cfda1287dcd674b4d36043a951e"
+    },
+    {
+      "id": "obsidian_foundry_boss_01_the_world_anvil",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        21,
+        87,
+        1229,
+        1200
+      ],
+      "sha256": "02db19eccfafb6a28b25e6ce0f7f14937d8316b67b0ffed985540fda56e5f497",
+      "webp_sha256": "480842709dff51d7e4e753a9f7df38b54195d40f5e0cffe5b0d3689352ac5bd6"
+    },
+    {
+      "id": "obsidian_foundry_boss_02_the_cinder_emperor",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        18,
+        2,
+        1236,
+        1232
+      ],
+      "sha256": "9de0ec2cbd9e2c2cd578825e2a637b0406bb5e7d6b47fb378783a680e1339d6a",
+      "webp_sha256": "91fccc07c6be907c4791fbbe79cab41c1df2823a2641dd7e1d9d4606e83dea62"
+    },
+    {
+      "id": "moonveil_necropolis_normal_01_revenant",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        34,
+        9,
+        1202,
+        1239
+      ],
+      "sha256": "0e63341c4cb636fb86b792e695c196c6f5dcde78496a2a27cddc9f7e5313a873",
+      "webp_sha256": "cee4c0f91205459c012acd4d3dfa519bb84c1085d06fc764c3f51e896e9ce35d"
+    },
+    {
+      "id": "moonveil_necropolis_normal_02_moonbat",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        24,
+        31,
+        1221,
+        1191
+      ],
+      "sha256": "c3a1c390ca4aaaed184dd728c208cc9a3712cfad9d55fef3061c299b40284c4c",
+      "webp_sha256": "5d9b631eefeb00dcb13547d33e0eceac2dc8ceca6feb1457ab1b57410b7ea080"
+    },
+    {
+      "id": "moonveil_necropolis_normal_03_specter",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        85,
+        27,
+        1197,
+        1223
+      ],
+      "sha256": "fb2d93988d0d9c0f4046b4e229115e26042d6a49a2ba60308545c64e70b0d67e",
+      "webp_sha256": "3a880b876072271e3369bb079efc0af61fa71c3457434528ba2b0b55d92734f7"
+    },
+    {
+      "id": "moonveil_necropolis_normal_04_skulker",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        53,
+        131,
+        1222,
+        1216
+      ],
+      "sha256": "d53eb8778e12610807c678ae45ff1253a0b43ce9f9bddc9205f37f39a016a0d1",
+      "webp_sha256": "5fdb1b269138506603dde503689064148edb421f536cbab77c6ad11d8e9a3a85"
+    },
+    {
+      "id": "moonveil_necropolis_normal_05_soulflame",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        125,
+        14,
+        1125,
+        1239
+      ],
+      "sha256": "7418201ee669a54a2c19eda1f685a8ca07bcb6109feebaa01285996c8868019c",
+      "webp_sha256": "8efc44e6708550a7f9997ea78ba8fd3a2dd9046acea2166a525ed222143ca900"
+    },
+    {
+      "id": "moonveil_necropolis_normal_06_tombbreaker",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        48,
+        45,
+        1225,
+        1225
+      ],
+      "sha256": "bb33bf6a5d37f1c6a4fed1c4e108b5d98a56e301889d16b59f3b4fbc2224a3f0",
+      "webp_sha256": "02bd723bc90138f00dceb6003708ac49d687bc2314b1434c2b75791714b96900"
+    },
+    {
+      "id": "moonveil_necropolis_normal_07_mimic",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        26,
+        113,
+        1226,
+        1178
+      ],
+      "sha256": "84c28e52ea6512957e7f2a8720d9eb06913799e8a3a392b8be526925ce936c10",
+      "webp_sha256": "6de45db9bdd1bdafa8e02d0379751eb762b8e82b51cd74c04ce90dd1b3ce13b6"
+    },
+    {
+      "id": "moonveil_necropolis_normal_08_archer",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        83,
+        18,
+        1175,
+        1234
+      ],
+      "sha256": "9278e9b34b480ef1118480ebf596779716fda88079fff17099bf3a6957ae8be9",
+      "webp_sha256": "cce890b3e03d32891c4c6fd771b23f8529efec69029e5c5c0f85e52332c5d574"
+    },
+    {
+      "id": "moonveil_necropolis_normal_09_shade",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        52,
+        18,
+        1173,
+        1241
+      ],
+      "sha256": "bcb8b00ed2b979efdd40756840b99f3cbb96a71c13fb5ecfd94b44d2147c7eea",
+      "webp_sha256": "1f95cfb6eb8413e18d16c724d68cbdd7c13e4a2d1cb6e0044774f6528462174d"
+    },
+    {
+      "id": "moonveil_necropolis_normal_10_wisp",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        50,
+        17,
+        1177,
+        1223
+      ],
+      "sha256": "cd5da03aa4c88329b18aac1f762334302c8c3e13bbb2595fd527ab9cbdee1647",
+      "webp_sha256": "4367016bfbf4cdaf3380a25c40075488f7a2cdc48c92a3b0417f4de05c78b1f1"
+    },
+    {
+      "id": "moonveil_necropolis_normal_11_scarab",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        14,
+        171,
+        1236,
+        1122
+      ],
+      "sha256": "ffd15645dec11e8fd5ae778b0e6266980024aa8d62da5579de7133d335cca41a",
+      "webp_sha256": "b189aa7fe4c65ebc5b1ab70478aa1bfe1b468c0acc54fea92afa0a78149956f6"
+    },
+    {
+      "id": "moonveil_necropolis_normal_12_priest",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        159,
+        9,
+        1086,
+        1243
+      ],
+      "sha256": "269083e5568e296c9d23f08779c1906e73a6b11068586e085d8d2b0e63ed5f20",
+      "webp_sha256": "a918eec8e058a0b9ccc912287ad5dd12e72a02333015a445207349d1668c80d9"
+    },
+    {
+      "id": "moonveil_necropolis_elite_01_mausoleum_guardian",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        28,
+        3,
+        1241,
+        1250
+      ],
+      "sha256": "333d7db922f765d40b697c62d85869d83b3d3c4ae00f729a3db20aa7dfeabc78",
+      "webp_sha256": "6ff33f0598b70106a7d92d171f48fc9f3c22f38223a0b22396a2386cf57792f8"
+    },
+    {
+      "id": "moonveil_necropolis_elite_02_moonveil_necromancer",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        38,
+        2,
+        1242,
+        1251
+      ],
+      "sha256": "ed046ec192574786daf110bf400364e33a0f6a8db30ea4644dfd78076774f3be",
+      "webp_sha256": "bfaa541f6dbdad2fe52d12aac1caaa9d7848d3de1d148a28ae118092cf2439bb"
+    },
+    {
+      "id": "moonveil_necropolis_elite_03_gravewind_assassin",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        16,
+        16,
+        1238,
+        1231
+      ],
+      "sha256": "cb1303969eb2a398bb5c252deec9fd37e97051b9de5cb6b9c02d7730ee59788d",
+      "webp_sha256": "df04da5b2f7cab332575c23bde02b8a32d0d4a049f1467f6549394f748f5af97"
+    },
+    {
+      "id": "moonveil_necropolis_elite_04_crypt_lord",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        9,
+        9,
+        1243,
+        1251
+      ],
+      "sha256": "30f91d43dd7ee2a36bd6d85ffffd00c7c99cac65a16a90a545005224e3395474",
+      "webp_sha256": "d8830033a87878141907969f9ddd388c31d75a9300fecc0affd22396b7f0ece0"
+    },
+    {
+      "id": "moonveil_necropolis_boss_01_the_pale_regent",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        17,
+        6,
+        1239,
+        1251
+      ],
+      "sha256": "c640ef8fbfe65eeadb93350dc09ea329d47a690bf4a818e88a0bcb87815a7443",
+      "webp_sha256": "601eed6519a1ec86edeee95a5cc08523254884fed90f53e340c98bc0079c29e0"
+    },
+    {
+      "id": "moonveil_necropolis_boss_02_the_moon_eater",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        40,
+        0,
+        1240,
+        1250
+      ],
+      "sha256": "7aab04c208fd4c0701596421dd5037b8d146a8de96b543f45357630a89f65019",
+      "webp_sha256": "d071b14023773e7abab1d80316faaab2b196ad5fc4d7276335d14ea1fdeca6fa"
+    },
+    {
+      "id": "verdant_expanse_normal_01_gorilla",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        78,
+        12,
+        1159,
+        1241
+      ],
+      "sha256": "3908fa501c1fb35aba856ed01272a187023c04cad96a681cad6f6fe0b583d40f",
+      "webp_sha256": "c93175f77758d535e859ad35cea25d85147de55e5689f9c457df9c66a4b5c055"
+    },
+    {
+      "id": "verdant_expanse_normal_02_mantis",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        41,
+        19,
+        1224,
+        1233
+      ],
+      "sha256": "2d6cd04a66552f0ff6c173d1910198036afe8cccd7fbecdde5ae63a07641ff5f",
+      "webp_sha256": "65ceadc9f1e97a358f5b6db1bbad10eaf08622798f896b5131bdb44d2594b110"
+    },
+    {
+      "id": "verdant_expanse_normal_03_oracle",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        65,
+        12,
+        1194,
+        1237
+      ],
+      "sha256": "a381a9e2a9c76d9c0bfc132d30b72de1924907e38aa8b7a00c44228ea059e018",
+      "webp_sha256": "2522d808c1177ad1b94ce11e8a49f22072dbb023e7d2aa7721d2b14a38830cf1"
+    },
+    {
+      "id": "verdant_expanse_normal_04_thorncat",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        96,
+        102,
+        1204,
+        1172
+      ],
+      "sha256": "4eb3ae6b3cd1607a0a5b9703403d3218be4ddf58c8fe7b93dc6523bac895e679",
+      "webp_sha256": "a31c4ca07e23828cdd42c80d6f818483879d419c84780f575915336b02afc971"
+    },
+    {
+      "id": "verdant_expanse_normal_05_sunspore",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        109,
+        16,
+        1132,
+        1237
+      ],
+      "sha256": "504c7cc866e1eb79d27cf9833d0b8efd30385a665a6659c12812a4d1e6bcf2bd",
+      "webp_sha256": "18d42bc7a32f3be7739a864a7f5e57ed73bd9b0e6951b4549c30e81c2b2e40f9"
+    },
+    {
+      "id": "verdant_expanse_normal_06_brute",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        14,
+        128,
+        1236,
+        1141
+      ],
+      "sha256": "48b28f7af8ffedd3d776be0f3fe7f69f157f2b33ed6fbbfab198d0e04835239a",
+      "webp_sha256": "e527d79031b829dffdb68d31baac7b7a28c7ca66fc132b75b65d7a9bc7c06244"
+    },
+    {
+      "id": "verdant_expanse_normal_07_guardian",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        41,
+        20,
+        1219,
+        1223
+      ],
+      "sha256": "c52a6d8624513bafd1cc2bf8a32831d889ba86fb0a53b1770b470293fcaa3e4e",
+      "webp_sha256": "946340d7ed30c4f4fec811ebbd1411f92279f1ade8df9f4c931bcd849afc3d6a"
+    },
+    {
+      "id": "verdant_expanse_normal_08_stalker",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        66,
+        11,
+        1241,
+        1234
+      ],
+      "sha256": "0bee4837d8c41eee6101a8b5606dc64275f42d634cecdec76305cd63349e5ee3",
+      "webp_sha256": "229e87fce591be2b99d21a78907773331e194685dc207f91b6a29f4f8a7c8b29"
+    },
+    {
+      "id": "verdant_expanse_normal_09_husk",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        119,
+        17,
+        1139,
+        1235
+      ],
+      "sha256": "5e40571af0ea8fde33abda67fbb37a6ef16884ab26be2e686bfaee6e4bc32ace",
+      "webp_sha256": "f5f672612c3ee31b5e3c9e2d2501d052f559534e3de7b8b523cd499d63900769"
+    },
+    {
+      "id": "verdant_expanse_normal_10_sprite",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        90,
+        0,
+        1165,
+        1226
+      ],
+      "sha256": "9f9f155f7e71b0c23f2bfec17dd0d427433f46404bfc5de6f342e9927ca27e38",
+      "webp_sha256": "656e3655076a4e61b4632b8c8af8d6afc409e8fef003b09f6e30ac73ad366312"
+    },
+    {
+      "id": "verdant_expanse_normal_11_beetle",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        14,
+        176,
+        1227,
+        1152
+      ],
+      "sha256": "cfe9a7984bfd42c2ebcda1023938953e977a3ef85d675e53074ffc1085de0228",
+      "webp_sha256": "18fc10105abd1340cf8cdb8fa542985e91fd5d2f02aa408c2aa28243586a97f8"
+    },
+    {
+      "id": "verdant_expanse_normal_12_slime",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        66,
+        178,
+        1182,
+        1113
+      ],
+      "sha256": "916d34897db498010beda25dd52c889a45bc8ee3200118e87fb245b7c0b49cf3",
+      "webp_sha256": "bae8f85b242470a80eb6684300c504b8a54adb0095cbd13e4d808f8610df8043"
+    },
+    {
+      "id": "verdant_expanse_elite_01_elder_ironbark",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        87,
+        5,
+        1167,
+        1242
+      ],
+      "sha256": "647b9d6a6e15370f1ee1ffab99492f47eef10645c71719737c6362438898bce3",
+      "webp_sha256": "d8aa455a7920445bcf3d1880bb618183370d304f882186ce63885de13d7e924e"
+    },
+    {
+      "id": "verdant_expanse_elite_02_venom_bloom_seer",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        22,
+        5,
+        1224,
+        1234
+      ],
+      "sha256": "6a1f66f82c61b1551bc18b4d3f39382e1fc614ba5b5876356ed626bad32116d3",
+      "webp_sha256": "211a14ec1797fb4b115a6cc13222b326c72038b7d396453d3b5121c1a7d72809"
+    },
+    {
+      "id": "verdant_expanse_elite_03_razorvine_panther",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        20,
+        9,
+        1233,
+        1241
+      ],
+      "sha256": "02a42bec82d3c18bbc81775e1f2f6ca15ba07dee330a92cd6b563f12b0a9eec1",
+      "webp_sha256": "728ef805156c1a0fff2cf7113deaebe97d975643bd9c1cabc7a5f1320c2aeaca"
+    },
+    {
+      "id": "verdant_expanse_elite_04_primal_warchief",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        40,
+        0,
+        1240,
+        1254
+      ],
+      "sha256": "aa27d23262bc83b3abfdc1781d6fe571157abf133a7776bdbcc5d53df8fe6ecc",
+      "webp_sha256": "9ac162e75a0ac9e95add0fb17c6db4c72fd4ed722dcf4d85bfba70c0f53c431e"
+    },
+    {
+      "id": "verdant_expanse_boss_01_the_root_king",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        31,
+        1,
+        1222,
+        1248
+      ],
+      "sha256": "2663fd926d7560b9a40e26e0fb760a87b0031af84312e77d97e019ab0741f380",
+      "webp_sha256": "ed788822e127b4cd99a60d05ebc6792febb25a6eee8dbc9c9a6b7c905d4d5449"
+    },
+    {
+      "id": "verdant_expanse_boss_02_the_verdant_maw",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        24,
+        62,
+        1243,
+        1236
+      ],
+      "sha256": "5117a2413e0419d71340b54092b5e3cdc0117e337afab8585716d09d779ad85c",
+      "webp_sha256": "e5b3f4aca158609c6ef43c4ee25a594c6585590a427ce93b6fdb7bb084aa1218"
+    },
+    {
+      "id": "crystal_rift_normal_01_golem",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        36,
+        101,
+        1201,
+        1178
+      ],
+      "sha256": "1a5556be42e5e6986dc09ad150be3fa40ff2b5dfdc28b13cb3f4b7d4c959340a",
+      "webp_sha256": "3fa04ca44e3a1d111cf536b438b9d536367feba03002acf77f7ad8d35ddf35dd"
+    },
+    {
+      "id": "crystal_rift_normal_02_shardwing",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        25,
+        161,
+        1237,
+        1103
+      ],
+      "sha256": "664b2ca9c10e3ece4d87d6a976c065a8fbe209f5351290ff24e15a06b20eba27",
+      "webp_sha256": "55da71c88e194d31633e3fddf47229945121f261e11729cc2b8bc0a0bf288f46"
+    },
+    {
+      "id": "crystal_rift_normal_03_wisp",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        94,
+        71,
+        1159,
+        1179
+      ],
+      "sha256": "89c828e5dc07ba576c818707913f3a16c416c2f60e4725b1f5a28a1735d62b14",
+      "webp_sha256": "9864fe27acf948436e984e4f73d5fc6639faaa86cb6b2fde578fff5e6adb006b"
+    },
+    {
+      "id": "crystal_rift_normal_04_stalker",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        46,
+        146,
+        1222,
+        1109
+      ],
+      "sha256": "11387af9df225a1e94aa2f4d1f66583ec9455bbdd8844ee57c7c0db280efa9d6",
+      "webp_sha256": "d9784163d99b8bf300d5b637b9e9f1a7431c2b63667f6db31a268e77a27ee6f4"
+    },
+    {
+      "id": "crystal_rift_normal_05_crystal",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        33,
+        80,
+        1216,
+        1133
+      ],
+      "sha256": "535b46af2acd58ebb8208b701e0f210b8314b1a83c34023fb96b3d6df45aacc2",
+      "webp_sha256": "31a20250945dd9f8e4679f0bc9db36dfeecc7ab8a4d011f0e3c556d0ed3b3d66"
+    },
+    {
+      "id": "crystal_rift_normal_06_brute",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        33,
+        27,
+        1221,
+        1228
+      ],
+      "sha256": "7bdd0a567f37bca1bc6a78175b06caaaf8ac5cca994f8ad2450fe8c67b875afd",
+      "webp_sha256": "c21b4e0f1c68da2f542b670352c151a712bbff3e3fccc81d34b005c5e13e1747"
+    },
+    {
+      "id": "crystal_rift_normal_07_guardian",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        54,
+        11,
+        1189,
+        1230
+      ],
+      "sha256": "d1d7775d3289364fed08f2d7115cc5f83fd6a82e2f3f591b274145f7801a5b82",
+      "webp_sha256": "e3478dff1ca8d9691e9de7ae5fa3527cc5b6df9681cbe998443ed99838f5a042"
+    },
+    {
+      "id": "crystal_rift_normal_08_marksman",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        90,
+        1,
+        1164,
+        1253
+      ],
+      "sha256": "c75c00d63500fd49b64c7fd18cdcd1b04a20fd9286bdef56d392daa6904e6fca",
+      "webp_sha256": "951e0b0fcd0045a80221d10a5adff641fb46818459241f617298e73edf42a9bf"
+    },
+    {
+      "id": "crystal_rift_normal_09_husk",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        148,
+        54,
+        1117,
+        1225
+      ],
+      "sha256": "58321f175419e188a10eb12936a79b23a19b5e21b3493b12978f5da9cfd51ae9",
+      "webp_sha256": "2927e7374cafdb2f54fc951f1d4f8c7b3a8cb638601c7dca7bb7cdb85e06b7f3"
+    },
+    {
+      "id": "crystal_rift_normal_10_sprite",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        51,
+        115,
+        1203,
+        1139
+      ],
+      "sha256": "c8a6d668ed1e662949db0eec6fd587b2cf23f3419b6d2263f88ab6c3c6738f2b",
+      "webp_sha256": "771ae9db18b97695acd3d3ab93bcfe015939d0a1910f329c09ceaafb35a8e752"
+    },
+    {
+      "id": "crystal_rift_normal_11_scarab",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        26,
+        159,
+        1227,
+        1144
+      ],
+      "sha256": "06a7dec71ac657bf9452f22b7cab73fefbe7f27dae407487fd928d890dec4ba5",
+      "webp_sha256": "b673ad4de756bdabcd3a5155ff6c89469b2035a37f8043ff8e9722840902018a"
+    },
+    {
+      "id": "crystal_rift_normal_12_ooze",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        26,
+        128,
+        1219,
+        1117
+      ],
+      "sha256": "ffaa9ee9ca1ac8cc1554213a91cf44811a4149d9823eb2094a907b32df57cf8f",
+      "webp_sha256": "abeb3219e932182c8b93f344bea0e7e7888431f8aae6eb79247bc0a0a4dcce51"
+    },
+    {
+      "id": "crystal_rift_elite_01_prismatic_bulwark",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        20,
+        22,
+        1231,
+        1238
+      ],
+      "sha256": "9ab3f8473a98d4534e5aae055fb3cdf4221db997eb5c3023706ea9261117b5c7",
+      "webp_sha256": "0f3f562ee200f834a0fae3f7be731b2c960cc7332c5ec6b4d6ac3346172b4f3b"
+    },
+    {
+      "id": "crystal_rift_elite_02_choir_of_shards",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        55,
+        0,
+        1186,
+        1222
+      ],
+      "sha256": "f9921c7cd6abaf7f57cdb84777dafd5fca7b99ad266864f48ab0ea4eeafad74b",
+      "webp_sha256": "58aaeed073affa85b0eb07a64acca918c48b1eca0dea64b17c5b68dae94c351b"
+    },
+    {
+      "id": "crystal_rift_elite_03_riftclaw_prowler",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        25,
+        19,
+        1222,
+        1235
+      ],
+      "sha256": "b659c9f635ade4fcc334069a99b18ff170d7111e25d319cd1e2e00d1b91905e6",
+      "webp_sha256": "402573116a8a588f05cae3bd034588fd5e2dd09e6181f2ad18a4d0e3d3e3c3cb"
+    },
+    {
+      "id": "crystal_rift_elite_04_crystal_warden",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        64,
+        8,
+        1132,
+        1246
+      ],
+      "sha256": "34df92f660be1b06e69c25c22bf6b81bff636b0bca72240cf2ea26365acf0a41",
+      "webp_sha256": "e8efeb301de1380a466c7d05d219e33951dc813237c512f13c068e92763714ff"
+    },
+    {
+      "id": "crystal_rift_boss_01_the_crystal_king",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        31,
+        8,
+        1243,
+        1244
+      ],
+      "sha256": "76b630a7d3227d543f9cb66f7bb178d47bea03f30f06ee5edf9fbd5a1af6e3a0",
+      "webp_sha256": "8c1a35ff5cd3077796a84dd697518207c08641d2e6c4037abec839bcb2d9d428"
+    },
+    {
+      "id": "crystal_rift_boss_02_the_rift_sovereign",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        11,
+        15,
+        1244,
+        1241
+      ],
+      "sha256": "8acadb361065001066397622e8e1f526c7103d0d04edd10d728c0e0d8eb92652",
+      "webp_sha256": "fd517d9b677332844b6fa3fdbda0065c9fc547eddb7f6bbf4f495ee16ae41d1d"
+    },
+    {
+      "id": "voidborne_citadel_normal_01_sentinel",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        51,
+        44,
+        1202,
+        1229
+      ],
+      "sha256": "32777744f39e7a7d9e9d1b2b6b2b9eaff4cd2597a1de99eb1100b59b68ed7398",
+      "webp_sha256": "0d66d5c9ba138732f70e0309ea3d720940e32bd5931f3329e68a674cd13b5bc2"
+    },
+    {
+      "id": "voidborne_citadel_normal_02_imp",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        18,
+        28,
+        1241,
+        1236
+      ],
+      "sha256": "22732294f6487df5c1b50795a81d7a87dbd2a1585fb320e6eb827e49446607ad",
+      "webp_sha256": "d9470613bc2898ec7161165ed383515908c41fdd3159a110ec55b36bcc5c796b"
+    },
+    {
+      "id": "voidborne_citadel_normal_03_adept",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        189,
+        12,
+        1130,
+        1243
+      ],
+      "sha256": "502bade83d33fb07b34b335761aa00ba708b1d056ed76e6acc9d08f035e54aa9",
+      "webp_sha256": "ed9139c397ad91f0d83a38fc499a2f0cc69297ff79e2d0ae3890b674eb89e378"
+    },
+    {
+      "id": "voidborne_citadel_normal_04_hound",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        99,
+        21,
+        1177,
+        1242
+      ],
+      "sha256": "5593502876a278b35f8bf0618723075b73672f0a1fc640f056bc4355f926cd43",
+      "webp_sha256": "cf3ba4d9b9d4d8124465b66e28e330b94600bd72f01302f313b47761efd16137"
+    },
+    {
+      "id": "voidborne_citadel_normal_05_spark",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        42,
+        25,
+        1212,
+        1228
+      ],
+      "sha256": "474fd2e04b68fa4be90be86a57163eba5a4d48a4e5f7cf80fbbdb4a85834fffa",
+      "webp_sha256": "8dee28bf9e64b59514eae86e2af5f60fc67fa98f9f9ea44b7f9f36a9218a9ba9"
+    },
+    {
+      "id": "voidborne_citadel_normal_06_brute",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        28,
+        36,
+        1233,
+        1241
+      ],
+      "sha256": "9d27049c5c0481fbff793fd7f2919e766a8ec3dea4f9c5176e536651a450468c",
+      "webp_sha256": "0c6f194d357c168d95216314ea797e146b0786e06a4c3a143104a99974634a6a"
+    },
+    {
+      "id": "voidborne_citadel_normal_07_guardian",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        98,
+        6,
+        1147,
+        1240
+      ],
+      "sha256": "9aae211b4eff4d16d5edf88efae185287407bdb5e22b1f67fd36ee05f777f720",
+      "webp_sha256": "53d5b1e76acfb6b087940e8d242996afc489399d5552541be9e04bae9b349d2b"
+    },
+    {
+      "id": "voidborne_citadel_normal_08_cultist",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        184,
+        9,
+        1149,
+        1246
+      ],
+      "sha256": "6747cf9d59968d8edcf0017c468da7f98b4b86b9bc299b136165a918e2af9563",
+      "webp_sha256": "0ed5db88ab12a4d9a95fd384dccc0b5702ed4a8ed72b88d688a39501289ba550"
+    },
+    {
+      "id": "voidborne_citadel_normal_09_legionnaire",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        51,
+        12,
+        1212,
+        1220
+      ],
+      "sha256": "a3002efb883620cf9dc1206d1ce9cb1a72b4ad46b06b34a61bca044648daec6f",
+      "webp_sha256": "2e501e0d493d771b53d06ac1eead4306958d878c44fa4e19c9d43f9b7dfa840c"
+    },
+    {
+      "id": "voidborne_citadel_normal_10_wisp",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        87,
+        22,
+        1169,
+        1236
+      ],
+      "sha256": "31ab8c6b3f6d33f8c443abbb8008d9b5da97ada2058efdfcbf2526e0cac13840",
+      "webp_sha256": "3e55a0afb78fbaa0498f08a5e80fc609b62c34c5ea8edb2e5d21560f0f3320de"
+    },
+    {
+      "id": "voidborne_citadel_normal_11_scarab",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        27,
+        122,
+        1227,
+        1172
+      ],
+      "sha256": "b79a7a311a25d354bd38ea12dd3e11288a5c9fd403a2edbaeabd62fc9db1741f",
+      "webp_sha256": "f532cf5f23942cc8b1aaddc2d872a59149fa1c259a15daeb70710db3e9534e24"
+    },
+    {
+      "id": "voidborne_citadel_normal_12_slime",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        36,
+        176,
+        1227,
+        1085
+      ],
+      "sha256": "23c38b240baebf9f41e3540e479a7f13936f383f5f1fc7247845a8339279f8bf",
+      "webp_sha256": "d488389a48e158f243d00456eca8d609a6715f981fa071b1cc650399faab37f7"
+    },
+    {
+      "id": "voidborne_citadel_elite_01_citadel_bulwark",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        14,
+        11,
+        1240,
+        1236
+      ],
+      "sha256": "0369b04304b848ea4123e73d7b946e79563cab207dc59f0e4c728464cce696e3",
+      "webp_sha256": "3a930685ec1410f6c4b623cfb008427012236d26fe5448ce7c3b3d5bbc7108c8"
+    },
+    {
+      "id": "voidborne_citadel_elite_02_void_cantor",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        61,
+        9,
+        1192,
+        1245
+      ],
+      "sha256": "2be618773c49fafa759ba7ea2e35b46502095503acdae397637ec7c38a0358b0",
+      "webp_sha256": "ad89f2453464ac901c2fa65e9e5cfcd756ca2313f406d09a5a881a9c4001159d"
+    },
+    {
+      "id": "voidborne_citadel_elite_03_night_riftstalker",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        7,
+        51,
+        1245,
+        1217
+      ],
+      "sha256": "418157b3ff9a8ea76579df1b7cc06f19b9d7785fec6c4af50e3c3959f35b91e5",
+      "webp_sha256": "be67f30a34d21a0f5c2b6e96fea9526bf244546ed3a0a3d98aac3b2aa39cc911"
+    },
+    {
+      "id": "voidborne_citadel_elite_04_dread_marshal",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        10,
+        3,
+        1246,
+        1244
+      ],
+      "sha256": "32cf11c7eaeada3a335e07165da380bc1595f6e1c7e22d3716adee5a9298dcbf",
+      "webp_sha256": "447a0b179144d0a4c9097868bd5d6d447d9502b371a12a76badf9152c96a73ff"
+    },
+    {
+      "id": "voidborne_citadel_boss_01_the_null_commander",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        11,
+        8,
+        1244,
+        1238
+      ],
+      "sha256": "c3bac0fec7b881977a69eadd28b253b96d9fda2f1b8defcdeaab2aff62a64aa3",
+      "webp_sha256": "72a5fde96c65356913815a26b1ef62d9d213914b14f2ef411d4fa9740a856ffa"
+    },
+    {
+      "id": "voidborne_citadel_boss_02_the_void_herald",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        15,
+        9,
+        1238,
+        1238
+      ],
+      "sha256": "bb237372ad50cefc14b5cda33bef63bca59daf00b0a0d0a8086c72cd9c836003",
+      "webp_sha256": "52830815c41e1c1481ec9ad6f07a6a4d7332bfe521017fe328dba3355be7ffb2"
+    },
+    {
+      "id": "astral_wastes_normal_01_carapace",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        18,
+        156,
+        1200,
+        1122
+      ],
+      "sha256": "83900bc09955f61f3fbc397be36aba8ac651fc72d252b7f969a9b8beaae59bd5",
+      "webp_sha256": "354dfc36df6bde31a2cde2592b9776ae22cd74ce6eff5bbee356c37880e4dd12"
+    },
+    {
+      "id": "astral_wastes_normal_02_wisp",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        54,
+        28,
+        1205,
+        1222
+      ],
+      "sha256": "e93910daa9cfced6bf445a86d1555bcb7d15427be7a1cd5880293812357e375e",
+      "webp_sha256": "bd932abccf6945bfdc8c40d45f9ed797468d57c15c705a705c555b85ead10b69"
+    },
+    {
+      "id": "astral_wastes_normal_03_acolyte",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        167,
+        12,
+        1018,
+        1239
+      ],
+      "sha256": "4b9df4034a7d2b023a860b30beb74f0912026248227fbcf6bac941a1ce1c2a9e",
+      "webp_sha256": "9135cbe684df10e936ba37d307c98a9fa884d79b19f985dc3227f439e1e7402f"
+    },
+    {
+      "id": "astral_wastes_normal_04_riftstalker",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        44,
+        109,
+        1227,
+        1178
+      ],
+      "sha256": "0842e0f894614f2f044127164813613c1e3f895f1896763067526232fdf20657",
+      "webp_sha256": "5138f079eed1cfb45e3874da7c1261b8513561a7fa0b91b62cabb7c24904e853"
+    },
+    {
+      "id": "astral_wastes_normal_05_drake",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        25,
+        101,
+        1225,
+        1163
+      ],
+      "sha256": "7efeb40f26b52e33d87fa62b3b774b736efa72c323ee1e742a243a29db5444eb",
+      "webp_sha256": "3a64ca4314f9f5966268e4f33f46de5438730c55e3060d6bde7c795ee72c08b9"
+    },
+    {
+      "id": "astral_wastes_normal_06_brute",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        10,
+        18,
+        1245,
+        1235
+      ],
+      "sha256": "36b7a1e615c9ceea5c9864617179c3973907f42fcecf8e06da7fc00da064aa07",
+      "webp_sha256": "5d17c098f6ebb3e2b742522d1f589e929e02ba6a221de8d137c2a8a68197cc93"
+    },
+    {
+      "id": "astral_wastes_normal_07_sentinel",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        117,
+        6,
+        1047,
+        1248
+      ],
+      "sha256": "f3780021340d081a4a12148745a879fe05211424508758715b9b4d333b22165f",
+      "webp_sha256": "d9f1aa5027190922c1f4f9a394aabdd350f044940ca1b43aa5937ef7fea34db1"
+    },
+    {
+      "id": "astral_wastes_normal_08_ranger",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        72,
+        9,
+        1101,
+        1243
+      ],
+      "sha256": "a5e90ccd768aa35a12b4b5ba1b847976ca12fa40d3468d7dcf97eb94dba425fa",
+      "webp_sha256": "50f6cdaadd444f02d77bffbabd664165783d7367936ce177935938c26804a147"
+    },
+    {
+      "id": "astral_wastes_normal_09_constellation",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        53,
+        12,
+        1229,
+        1241
+      ],
+      "sha256": "fa009a6523a98ef26d9033d4e48f4d95f9e9a80120c65b34f47167f40fe3bad4",
+      "webp_sha256": "739b2b5a363123b34053bd7834fce83692d4b4055e56f239ef5275ed12dabb49"
+    },
+    {
+      "id": "astral_wastes_normal_10_sprite",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        66,
+        11,
+        1177,
+        1227
+      ],
+      "sha256": "d9feaa9816f81d2426b4970905bce878eccae87d3d202b23f334a79d6a51451c",
+      "webp_sha256": "9a5c4934cd366b41d7483e0c1865e748e46f4b86468cba29acfbdb4089e5ebe0"
+    },
+    {
+      "id": "astral_wastes_normal_11_scarab",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        36,
+        187,
+        1218,
+        1128
+      ],
+      "sha256": "41967e07824f2d103905e416cd3fb8e44ed4e21dea561221665e36d56ebab580",
+      "webp_sha256": "45112e70d23753161a5e00ed5fccb9246de743f6af38954736f95425ab7e3c0b"
+    },
+    {
+      "id": "astral_wastes_normal_12_ooze",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        90,
+        96,
+        1163,
+        1150
+      ],
+      "sha256": "a674c31eed3c2f3548c85b3d997aac091ab7dbaf4d3f382c991613c7f6d9a921",
+      "webp_sha256": "a44853cfb1194f25bbbebfb36dda0625d44ae9c5903d36c57e10eda062db76c0"
+    },
+    {
+      "id": "astral_wastes_elite_01_eclipse_arbiter",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        49,
+        2,
+        1205,
+        1247
+      ],
+      "sha256": "06ad37ac27749ed2360f8ec88b29092ddac5a69ac9aa08026391345fc868a814",
+      "webp_sha256": "f9b655af9d6acb1195ea11968a4ae7fab8791e81783a540e043472a06c035838"
+    },
+    {
+      "id": "astral_wastes_elite_02_astral_seer",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        93,
+        8,
+        1150,
+        1243
+      ],
+      "sha256": "bd4ac88e6ef3c83b2f549b5c73df0e242efe3da79b335ad419a7e93b44d8fcbf",
+      "webp_sha256": "e466c1bf9d67adfa431894b114086356e6bd83c37b176f0cda8d9f01e984c6c7"
+    },
+    {
+      "id": "astral_wastes_elite_03_phaseclaw_alpha",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        12,
+        18,
+        1245,
+        1242
+      ],
+      "sha256": "706983fb0c271559d30a604ef36b5dc5ac10d6ac163bbecb8cbb1d7fe643289f",
+      "webp_sha256": "60cc2747790fdb3033551834c66fecd2d7400a7d58fb66923314beecdd266e41"
+    },
+    {
+      "id": "astral_wastes_elite_04_starforged_executioner",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        65,
+        15,
+        1243,
+        1243
+      ],
+      "sha256": "a22febe02f801dbe3a4fbd2cc17a4d4b8eb52522a9d385bd1afe0d8839200526",
+      "webp_sha256": "d13076f3329f9885a36d361b7f1575d3ae8c3e1281cae18f4196afcad3864a56"
+    },
+    {
+      "id": "astral_wastes_boss_01_the_astral_devourer",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        16,
+        51,
+        1241,
+        1217
+      ],
+      "sha256": "231206357ffa09322ce49ba040ba9b24993b68c1676e5f2331b6cec7784644e8",
+      "webp_sha256": "b45c74396a4d9e100af3c6b4e78aed3c24193eb23a8a3c95d11fa1bbfd448f73"
+    },
+    {
+      "id": "astral_wastes_boss_02_the_last_star",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        6,
+        5,
+        1250,
+        1235
+      ],
+      "sha256": "6d4268f6939c94731383f1b08e7b425b6c73fd726045e70586365a946f748657",
+      "webp_sha256": "2b3e41e13f5d769eb99ab255e21abf5dad3d4090ea610dfc948d0aa99326c617"
+    },
+    {
+      "id": "world_ashen_tyrant",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        10,
+        9,
+        1245,
+        1244
+      ],
+      "sha256": "76a9a0e43b2ed79d483790bd23bada285e9dc371f3e350fe3a163139b7cfc8ce",
+      "webp_sha256": "380487054f8453b1567fff008b572e11f668f24d9398d2607573a64f41a4e7d6"
+    },
+    {
+      "id": "world_grave_sovereign",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        36,
+        2,
+        1228,
+        1240
+      ],
+      "sha256": "9b9b2957c3758a62c21252cb0d9619b0e158cf9bc8cc91b3bb4edf370e26ca02",
+      "webp_sha256": "c21c8b6b5c183e8150325ec1b364ea920815914e6d26aa9e13a7c3c4337cf66a"
+    },
+    {
+      "id": "world_abyssal_maw",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        10,
+        46,
+        1233,
+        1217
+      ],
+      "sha256": "8489a2defeed42785b2b0392ef25d335c01f4de32a59bff2b78a1d0b9f3e3fac",
+      "webp_sha256": "81f399c43b8b3b3680448637008dde11921420a3020fd39a4c58554dc53f9df5"
+    },
+    {
+      "id": "world_worldbreaker",
+      "width": 1254,
+      "height": 1254,
+      "alpha_bounds": [
+        8,
+        8,
+        1246,
+        1238
+      ],
+      "sha256": "a269c9fba6ae75e4b6f55138841d10eb24df5e964ab76fda10ae8b846a278c01",
+      "webp_sha256": "31d8c5c8b4ac1468362990af3126f474e4802819f050c8a40fbf1e2d17e8ab0d"
+    }
+  ],
+  "preserved_earlier_masters": 108
+}

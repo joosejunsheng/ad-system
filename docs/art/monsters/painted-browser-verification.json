@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-21",
+  "fixture": "ad-frontend/test/painted-monsters.html",
+  "component": "MonsterPortrait",
+  "decoded": 220,
+  "expected": 220,
+  "new_portraits_visually_reviewed": 112,
+  "zones_reviewed": [
+    "obsidian_foundry",
+    "moonveil_necropolis",
+    "verdant_expanse",
+    "crystal_rift",
+    "voidborne_citadel",
+    "astral_wastes",
+    "world_boss"
+  ],
+  "light_background_review": [
+    "astral_wastes",
+    "world_boss"
+  ],
+  "account_mutation": false,
+  "individual_user_approval": false
+}

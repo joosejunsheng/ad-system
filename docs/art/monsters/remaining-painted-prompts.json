@@ -1,0 +1,898 @@
+[
+  {
+    "monster_id": "obsidian_foundry_normal_01_hound",
+    "name": "Hound",
+    "zone_id": "obsidian_foundry",
+    "rank": "normal",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. One polished fantasy RPG monster portrait cutout for Aetherdungeon: Hound, a normal construct from the Obsidian Foundry. A four-legged mechanical hunting hound with interlocking black iron plates, heavy riveted shoulders, furnace-orange eyes, articulated steel paws and a segmented tail; readable canine anatomy. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident warm dark outlines, glossy highlights, rounded dimensional forms. Match high-quality painted RPG inventory art. Full single creature centered, three-quarter view, entire silhouette and appendages visible with generous transparent padding; upper-left light. Square canvas, creature fills 80%. Truly transparent background. No floor, shadow plane, frame, text, labels, watermark, or UI. Not flat vector shapes, not photorealistic, not 3D render. Normal rank: compact silhouette and restrained details."
+  },
+  {
+    "monster_id": "obsidian_foundry_normal_02_drone",
+    "name": "Drone",
+    "zone_id": "obsidian_foundry",
+    "rank": "normal",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Drone, normal construct from obsidian foundry. A squat hovering furnace maintenance automaton with a round iron boiler body, three articulated tool arms, a single amber lens and short brass exhaust pipes. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "obsidian_foundry_normal_03_wisp",
+    "name": "Wisp",
+    "zone_id": "obsidian_foundry",
+    "rank": "normal",
+    "family": "elemental",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Wisp, normal elemental from obsidian foundry. A living curled ember spirit, with a charcoal mask-like face inside a teardrop of orange flame and two tapering smoky arms. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "obsidian_foundry_normal_04_skitterer",
+    "name": "Skitterer",
+    "zone_id": "obsidian_foundry",
+    "rank": "normal",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Skitterer, normal beast from obsidian foundry. A low six-legged volcanic cave predator with overlapping basalt shell segments, clawed feet and two curved sensory feelers. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "obsidian_foundry_normal_05_serpent",
+    "name": "Serpent",
+    "zone_id": "obsidian_foundry",
+    "rank": "normal",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Serpent, normal beast from obsidian foundry. A coiled muscular volcanic serpent with dark scale armour, copper belly plates, a broad horned head and restrained ember fissures. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "obsidian_foundry_normal_06_brute",
+    "name": "Brute",
+    "zone_id": "obsidian_foundry",
+    "rank": "normal",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Brute, normal construct from obsidian foundry. A broad furnace labour golem with black iron fists, a barrel-shaped torso, squat articulated legs and an amber chest vent. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "obsidian_foundry_normal_07_guardian",
+    "name": "Guardian",
+    "zone_id": "obsidian_foundry",
+    "rank": "normal",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Guardian, normal construct from obsidian foundry. A rigid four-legged forge guardian automaton with a tower-shield chest, angular armoured face and heavy segmented hammer arms. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "obsidian_foundry_normal_08_rifleman",
+    "name": "Rifleman",
+    "zone_id": "obsidian_foundry",
+    "rank": "normal",
+    "family": "humanoid",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Rifleman, normal humanoid from obsidian foundry. A weathered fantasy foundry rifleman in charcoal leather and riveted shoulder armour, carrying one brass single-shot flintlock, full figure with boots visible. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "obsidian_foundry_normal_09_husk",
+    "name": "Husk",
+    "zone_id": "obsidian_foundry",
+    "rank": "normal",
+    "family": "undead",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Husk, normal undead from obsidian foundry. A skeletal furnace worker with soot-dark bones, torn leather apron, heavy iron gauntlets and a crooked clinker rake. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "obsidian_foundry_normal_10_spark",
+    "name": "Spark",
+    "zone_id": "obsidian_foundry",
+    "rank": "normal",
+    "family": "elemental",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Spark, normal elemental from obsidian foundry. A lively compact fire elemental with a bright angular amber core, several bold curved flame limbs and an expressive small face. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "obsidian_foundry_normal_11_beetle",
+    "name": "Beetle",
+    "zone_id": "obsidian_foundry",
+    "rank": "normal",
+    "family": "insect",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Beetle, normal insect from obsidian foundry. A six-legged iron-shelled beetle with broad copper mandibles, distinct antennae and overlapping black carapace panels. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "obsidian_foundry_normal_12_shade",
+    "name": "Shade",
+    "zone_id": "obsidian_foundry",
+    "rank": "normal",
+    "family": "undead",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Shade, normal undead from obsidian foundry. A hooded soot specter with a ragged charcoal robe, hollow pale eyes, two long skeletal hands and a tapering spectral lower body. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "obsidian_foundry_elite_01_obsidian_juggernaut",
+    "name": "Obsidian Juggernaut",
+    "zone_id": "obsidian_foundry",
+    "rank": "elite",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Obsidian Juggernaut, elite construct from obsidian foundry. A massive siege automaton with broad interlocking obsidian armour, piston fists, a recessed furnace core and two grounded pillar legs. Visibly powerful mature anatomy and layered protection, assertive stance. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "obsidian_foundry_elite_02_crucible_seer",
+    "name": "Crucible Seer",
+    "zone_id": "obsidian_foundry",
+    "rank": "elite",
+    "family": "elemental",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Crucible Seer, elite elemental from obsidian foundry. A floating molten elemental seer rising from a cracked crucible body, broad flame mantle, expressive mask and two large gesturing ember hands. Visibly powerful mature anatomy and layered protection, assertive stance. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "obsidian_foundry_elite_03_sootstep_executioner",
+    "name": "Sootstep Executioner",
+    "zone_id": "obsidian_foundry",
+    "rank": "elite",
+    "family": "humanoid",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Sootstep Executioner, elite humanoid from obsidian foundry. A powerful masked forge executioner in layered soot-black armour, wide planted stance and one huge hooked execution axe. Visibly powerful mature anatomy and layered protection, assertive stance. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "obsidian_foundry_elite_04_forgeheart_marshal",
+    "name": "Forgeheart Marshal",
+    "zone_id": "obsidian_foundry",
+    "rank": "elite",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Forgeheart Marshal, elite construct from obsidian foundry. A commanding humanoid forge automaton with layered black metal shoulders, red furnace-heart chest and a long heavy smithing hammer. Visibly powerful mature anatomy and layered protection, assertive stance. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "obsidian_foundry_boss_01_the_world_anvil",
+    "name": "The World Anvil",
+    "zone_id": "obsidian_foundry",
+    "rank": "boss",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: The World Anvil, boss construct from obsidian foundry. A monumental walking anvil construct: enormous unmistakable anvil torso, massive articulated hammer arms, four stone-and-iron legs, furnace seams and heroic siege silhouette. Monumental imposing silhouette with several large coherent forms; preserve generous transparent padding. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "obsidian_foundry_boss_02_the_cinder_emperor",
+    "name": "The Cinder Emperor",
+    "zone_id": "obsidian_foundry",
+    "rank": "boss",
+    "family": "elemental",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: The Cinder Emperor, boss elemental from obsidian foundry. A regal towering fire elemental monarch with a flowing mantle of sculpted flame, volcanic armour, stern ember face and broad molten sceptre. Monumental imposing silhouette with several large coherent forms; preserve generous transparent padding. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "moonveil_necropolis_normal_01_revenant",
+    "name": "Revenant",
+    "zone_id": "moonveil_necropolis",
+    "rank": "normal",
+    "family": "undead",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Revenant, normal undead from moonveil necropolis. A risen skeletal warrior with ancient silver funeral armour, torn blue-grey cloak and a chipped short sword. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "moonveil_necropolis_normal_02_moonbat",
+    "name": "Moonbat",
+    "zone_id": "moonveil_necropolis",
+    "rank": "normal",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Moonbat, normal beast from moonveil necropolis. A large pale nocturnal bat with broad folded crescent wings, furry body, large ears and dark claws. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "moonveil_necropolis_normal_03_specter",
+    "name": "Specter",
+    "zone_id": "moonveil_necropolis",
+    "rank": "normal",
+    "family": "undead",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Specter, normal undead from moonveil necropolis. A floating mournful ghost with translucent blue-grey layered robes, long trailing arms and an expressive hollow-eyed face. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "moonveil_necropolis_normal_04_skulker",
+    "name": "Skulker",
+    "zone_id": "moonveil_necropolis",
+    "rank": "normal",
+    "family": "undead",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Skulker, normal undead from moonveil necropolis. A crouching crypt ghoul with long jointed limbs, bony shoulders, torn grave cloth and large gripping fingers. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "moonveil_necropolis_normal_05_soulflame",
+    "name": "Soulflame",
+    "zone_id": "moonveil_necropolis",
+    "rank": "normal",
+    "family": "elemental",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Soulflame, normal elemental from moonveil necropolis. A cool violet soul-flame elemental wrapped around a small weathered funerary mask, with two clear flame arms. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "moonveil_necropolis_normal_06_tombbreaker",
+    "name": "Tombbreaker",
+    "zone_id": "moonveil_necropolis",
+    "rank": "normal",
+    "family": "undead",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Tombbreaker, normal undead from moonveil necropolis. A burly skeletal tombbreaker carrying a broken stone grave slab as a hammer, bandaged arms and heavy ancient boots. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "moonveil_necropolis_normal_07_mimic",
+    "name": "Mimic",
+    "zone_id": "moonveil_necropolis",
+    "rank": "normal",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Mimic, normal construct from moonveil necropolis. A squat animated funerary chest with stone-carved panels, four claw-like legs and a tooth-lined opening; no humanoid anatomy. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "moonveil_necropolis_normal_08_archer",
+    "name": "Archer",
+    "zone_id": "moonveil_necropolis",
+    "rank": "normal",
+    "family": "undead",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Archer, normal undead from moonveil necropolis. A skeletal archer in a ragged moon-grey hood, full body with an ancient curved bow and a quiver of bone arrows. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "moonveil_necropolis_normal_09_shade",
+    "name": "Shade",
+    "zone_id": "moonveil_necropolis",
+    "rank": "normal",
+    "family": "undead",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Shade, normal undead from moonveil necropolis. A slender undead shade with a broad torn funeral cloak, skeletal face and long scythe-like forearms. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "moonveil_necropolis_normal_10_wisp",
+    "name": "Wisp",
+    "zone_id": "moonveil_necropolis",
+    "rank": "normal",
+    "family": "elemental",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Wisp, normal elemental from moonveil necropolis. A small living moonlight wisp with a round pale face, two curled spectral streamers and a clear pearl-blue core. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "moonveil_necropolis_normal_11_scarab",
+    "name": "Scarab",
+    "zone_id": "moonveil_necropolis",
+    "rank": "normal",
+    "family": "insect",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Scarab, normal insect from moonveil necropolis. A large dark silver funerary scarab with six jointed legs, engraved carapace, two broad mandibles and visible antennae. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "moonveil_necropolis_normal_12_priest",
+    "name": "Priest",
+    "zone_id": "moonveil_necropolis",
+    "rank": "normal",
+    "family": "undead",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Priest, normal undead from moonveil necropolis. A skeletal funeral priest with layered pale robes, a tall worn ceremonial collar and a crooked bone staff. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "moonveil_necropolis_elite_01_mausoleum_guardian",
+    "name": "Mausoleum Guardian",
+    "zone_id": "moonveil_necropolis",
+    "rank": "elite",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Mausoleum Guardian, elite construct from moonveil necropolis. A huge mausoleum guardian built from carved tombstone masonry, vaulted shoulders, heavy stone fists and a stern sculpted face. Visibly powerful mature anatomy and layered protection, assertive stance. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "moonveil_necropolis_elite_02_moonveil_necromancer",
+    "name": "Moonveil Necromancer",
+    "zone_id": "moonveil_necropolis",
+    "rank": "elite",
+    "family": "undead",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Moonveil Necromancer, elite undead from moonveil necropolis. A commanding skeletal necromancer in dense layered moon-blue robes, large bone mantle and a staff enclosing a pale soul-flame. Visibly powerful mature anatomy and layered protection, assertive stance. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "moonveil_necropolis_elite_03_gravewind_assassin",
+    "name": "Gravewind Assassin",
+    "zone_id": "moonveil_necropolis",
+    "rank": "elite",
+    "family": "undead",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Gravewind Assassin, elite undead from moonveil necropolis. A lithe skeletal assassin crouched in ragged funeral cloth, elongated bone armour and two curved daggers; readable limbs. Visibly powerful mature anatomy and layered protection, assertive stance. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "moonveil_necropolis_elite_04_crypt_lord",
+    "name": "Crypt Lord",
+    "zone_id": "moonveil_necropolis",
+    "rank": "elite",
+    "family": "undead",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Crypt Lord, elite undead from moonveil necropolis. A broad armoured crypt lord with ossified plate, a tattered violet cloak, heavy axe and proud intimidating stance. Visibly powerful mature anatomy and layered protection, assertive stance. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "moonveil_necropolis_boss_01_the_pale_regent",
+    "name": "The Pale Regent",
+    "zone_id": "moonveil_necropolis",
+    "rank": "boss",
+    "family": "undead",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: The Pale Regent, boss undead from moonveil necropolis. A monumental undead regent with an ornate skeletal face, layered silver funeral armour, broad tattered royal mantle and huge ceremonial glaive. Monumental imposing silhouette with several large coherent forms; preserve generous transparent padding. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "moonveil_necropolis_boss_02_the_moon_eater",
+    "name": "The Moon Eater",
+    "zone_id": "moonveil_necropolis",
+    "rank": "boss",
+    "family": "aberration",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: The Moon Eater, boss aberration from moonveil necropolis. A colossal crescent-shaped aberration: pale segmented body curls around a vast dark central maw, long framing horn-like limbs and several pearl eyes; a creature, not a moon badge. Monumental imposing silhouette with several large coherent forms; preserve generous transparent padding. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "verdant_expanse_normal_01_gorilla",
+    "name": "Gorilla",
+    "zone_id": "verdant_expanse",
+    "rank": "normal",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Gorilla, normal beast from verdant expanse. A powerful silverback jungle gorilla with moss on its shoulders, thick forearms and broad dark-green leaf markings. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "verdant_expanse_normal_02_mantis",
+    "name": "Mantis",
+    "zone_id": "verdant_expanse",
+    "rank": "normal",
+    "family": "insect",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Mantis, normal insect from verdant expanse. A large orchid mantis with six clearly jointed limbs, two serrated grasping forelegs and layered leaf-like wing cases. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "verdant_expanse_normal_03_oracle",
+    "name": "Oracle",
+    "zone_id": "verdant_expanse",
+    "rank": "normal",
+    "family": "plant",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Oracle, normal plant from verdant expanse. A sentient flowering tree oracle with a wooden face, branching hands, root feet and a leafy hood around its head. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "verdant_expanse_normal_04_thorncat",
+    "name": "Thorncat",
+    "zone_id": "verdant_expanse",
+    "rank": "normal",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Thorncat, normal beast from verdant expanse. A sleek muscular jungle cat with a dark spotted coat, thorny natural shoulder ridges and a curling vine-like tail. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "verdant_expanse_normal_05_sunspore",
+    "name": "Sunspore",
+    "zone_id": "verdant_expanse",
+    "rank": "normal",
+    "family": "plant",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Sunspore, normal plant from verdant expanse. A walking golden mushroom plant creature with broad layered cap, expressive stalk face, root feet and two leaf arms. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "verdant_expanse_normal_06_brute",
+    "name": "Brute",
+    "zone_id": "verdant_expanse",
+    "rank": "normal",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Brute, normal beast from verdant expanse. A heavy tusked prehistoric jungle beast with four powerful legs, a shaggy mossy back and thick leaf-like natural armour. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "verdant_expanse_normal_07_guardian",
+    "name": "Guardian",
+    "zone_id": "verdant_expanse",
+    "rank": "normal",
+    "family": "plant",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Guardian, normal plant from verdant expanse. A rooted wooden guardian with a broad bark chest, two great branch fists, expressive carved face and thick root legs. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "verdant_expanse_normal_08_stalker",
+    "name": "Stalker",
+    "zone_id": "verdant_expanse",
+    "rank": "normal",
+    "family": "humanoid",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Stalker, normal humanoid from verdant expanse. A wary jungle hunter with woven leaf camouflage, a long wooden spear, layered hide armour and full visible legs. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "verdant_expanse_normal_09_husk",
+    "name": "Husk",
+    "zone_id": "verdant_expanse",
+    "rank": "normal",
+    "family": "undead",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Husk, normal undead from verdant expanse. A botanical undead husk with exposed old bones entwined in thick vines, a leaf mantle and root-bound feet. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "verdant_expanse_normal_10_sprite",
+    "name": "Sprite",
+    "zone_id": "verdant_expanse",
+    "rank": "normal",
+    "family": "elemental",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Sprite, normal elemental from verdant expanse. A bright forest elemental sprite with a rounded face, leaf-like wings, a tiny bark torso and curled vine limbs. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "verdant_expanse_normal_11_beetle",
+    "name": "Beetle",
+    "zone_id": "verdant_expanse",
+    "rank": "normal",
+    "family": "insect",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Beetle, normal insect from verdant expanse. A bulky six-legged jungle beetle with shiny emerald shell plates, copper horns and leafy moss gathered on its back. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "verdant_expanse_normal_12_slime",
+    "name": "Slime",
+    "zone_id": "verdant_expanse",
+    "rank": "normal",
+    "family": "ooze",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Slime, normal ooze from verdant expanse. A translucent green jungle slime with a simple alert face, suspended seeds and leaves, and three rounded pseudopods. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "verdant_expanse_elite_01_elder_ironbark",
+    "name": "Elder Ironbark",
+    "zone_id": "verdant_expanse",
+    "rank": "elite",
+    "family": "plant",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Elder Ironbark, elite plant from verdant expanse. An ancient towering ironbark tree guardian with huge bark-plated shoulders, deeply furrowed face, root fists and a dense leafy crown. Visibly powerful mature anatomy and layered protection, assertive stance. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "verdant_expanse_elite_02_venom_bloom_seer",
+    "name": "Venom Bloom Seer",
+    "zone_id": "verdant_expanse",
+    "rank": "elite",
+    "family": "plant",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Venom Bloom Seer, elite plant from verdant expanse. A mature sentient carnivorous flower seer with a broad purple petal hood, wooden face, coiled root feet and two thorned vine arms. Visibly powerful mature anatomy and layered protection, assertive stance. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "verdant_expanse_elite_03_razorvine_panther",
+    "name": "Razorvine Panther",
+    "zone_id": "verdant_expanse",
+    "rank": "elite",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Razorvine Panther, elite beast from verdant expanse. A powerful jungle panther with layered thorn armour, long curling razor-vine tail and low stalking stance. Visibly powerful mature anatomy and layered protection, assertive stance. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "verdant_expanse_elite_04_primal_warchief",
+    "name": "Primal Warchief",
+    "zone_id": "verdant_expanse",
+    "rank": "elite",
+    "family": "humanoid",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Primal Warchief, elite humanoid from verdant expanse. A massive jungle warchief in layered carved wood and hide armour, great tusk shoulder pieces and a broad stone cleaver. Visibly powerful mature anatomy and layered protection, assertive stance. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "verdant_expanse_boss_01_the_root_king",
+    "name": "The Root King",
+    "zone_id": "verdant_expanse",
+    "rank": "boss",
+    "family": "plant",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: The Root King, boss plant from verdant expanse. A colossal botanical monarch with interwoven root torso, massive branching arms, ancient expressive tree face and wide leaf canopy; all features botanical. Monumental imposing silhouette with several large coherent forms; preserve generous transparent padding. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "verdant_expanse_boss_02_the_verdant_maw",
+    "name": "The Verdant Maw",
+    "zone_id": "verdant_expanse",
+    "rank": "boss",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: The Verdant Maw, boss beast from verdant expanse. A gigantic prehistoric jungle predator with a broad toothy maw, enormous forelimbs, thick fern-like dorsal plates and a heavy curling tail. Monumental imposing silhouette with several large coherent forms; preserve generous transparent padding. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "crystal_rift_normal_01_golem",
+    "name": "Golem",
+    "zone_id": "crystal_rift",
+    "rank": "normal",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Golem, normal construct from crystal rift. A compact mineral golem built of interlocked turquoise quartz blocks, heavy fists and short crystal legs. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "crystal_rift_normal_02_shardwing",
+    "name": "Shardwing",
+    "zone_id": "crystal_rift",
+    "rank": "normal",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Shardwing, normal beast from crystal rift. A small rift drake with translucent violet prism wings, a sleek scaled body and long pointed tail; entire wings visible. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "crystal_rift_normal_03_wisp",
+    "name": "Wisp",
+    "zone_id": "crystal_rift",
+    "rank": "normal",
+    "family": "elemental",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Wisp, normal elemental from crystal rift. A living crystal wisp with a central blue faceted face and three suspended translucent shard limbs. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "crystal_rift_normal_04_stalker",
+    "name": "Stalker",
+    "zone_id": "crystal_rift",
+    "rank": "normal",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Stalker, normal beast from crystal rift. A low four-legged crystalline feline with angular mineral armour, long clear prism claws and a pointed tail. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "crystal_rift_normal_05_crystal",
+    "name": "Crystal",
+    "zone_id": "crystal_rift",
+    "rank": "normal",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Crystal, normal construct from crystal rift. An animated cluster of tall amethyst crystals with a central carved face, two large hinged crystal arms and small rocky feet. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "crystal_rift_normal_06_brute",
+    "name": "Brute",
+    "zone_id": "crystal_rift",
+    "rank": "normal",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Brute, normal construct from crystal rift. A broad rough mineral brute with massive pink quartz fists, chunky angular shoulders and squat dark stone legs. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "crystal_rift_normal_07_guardian",
+    "name": "Guardian",
+    "zone_id": "crystal_rift",
+    "rank": "normal",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Guardian, normal construct from crystal rift. A crystalline guardian with a shield-shaped chest, paired prism forearms, narrow luminous eyes and heavy interlocked legs. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "crystal_rift_normal_08_marksman",
+    "name": "Marksman",
+    "zone_id": "crystal_rift",
+    "rank": "normal",
+    "family": "humanoid",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Marksman, normal humanoid from crystal rift. A fantasy rift marksman in layered mineral scale armour carrying a crystal-limbed crossbow, full visible figure. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "crystal_rift_normal_09_husk",
+    "name": "Husk",
+    "zone_id": "crystal_rift",
+    "rank": "normal",
+    "family": "undead",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Husk, normal undead from crystal rift. A skeletal wanderer partly encased in translucent blue crystal, ragged cloth and angular mineral growths on its shoulders. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "crystal_rift_normal_10_sprite",
+    "name": "Sprite",
+    "zone_id": "crystal_rift",
+    "rank": "normal",
+    "family": "elemental",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Sprite, normal elemental from crystal rift. A playful angular crystal elemental sprite with a clear faceted face and four large translucent petal-like wings. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "crystal_rift_normal_11_scarab",
+    "name": "Scarab",
+    "zone_id": "crystal_rift",
+    "rank": "normal",
+    "family": "insect",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Scarab, normal insect from crystal rift. A six-legged prismatic scarab with a brilliant angular carapace, gemlike antennae and two broad mineral mandibles. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "crystal_rift_normal_12_ooze",
+    "name": "Ooze",
+    "zone_id": "crystal_rift",
+    "rank": "normal",
+    "family": "ooze",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Ooze, normal ooze from crystal rift. A translucent violet rift ooze with embedded quartz fragments, simple alert eyes and rounded crystalline pseudopods. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "crystal_rift_elite_01_prismatic_bulwark",
+    "name": "Prismatic Bulwark",
+    "zone_id": "crystal_rift",
+    "rank": "elite",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Prismatic Bulwark, elite construct from crystal rift. A massive many-layered crystal bulwark golem with a broad radial shield torso, great mineral arms and grounded stone legs. Visibly powerful mature anatomy and layered protection, assertive stance. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "crystal_rift_elite_02_choir_of_shards",
+    "name": "Choir of Shards",
+    "zone_id": "crystal_rift",
+    "rank": "elite",
+    "family": "elemental",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Choir of Shards, elite elemental from crystal rift. A single coherent shard elemental formed from a floating ring of large singing crystal faces surrounding one central faceted core. Visibly powerful mature anatomy and layered protection, assertive stance. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "crystal_rift_elite_03_riftclaw_prowler",
+    "name": "Riftclaw Prowler",
+    "zone_id": "crystal_rift",
+    "rank": "elite",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Riftclaw Prowler, elite beast from crystal rift. A powerful rift prowler with a long feline body, layered prism shoulder armour, large crystal talons and a high arched tail. Visibly powerful mature anatomy and layered protection, assertive stance. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "crystal_rift_elite_04_crystal_warden",
+    "name": "Crystal Warden",
+    "zone_id": "crystal_rift",
+    "rank": "elite",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Crystal Warden, elite construct from crystal rift. A tall crystal warden automaton with interlocking mineral plate, huge prism halberd and broad geometric shoulders. Visibly powerful mature anatomy and layered protection, assertive stance. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "crystal_rift_boss_01_the_crystal_king",
+    "name": "The Crystal King",
+    "zone_id": "crystal_rift",
+    "rank": "boss",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: The Crystal King, boss construct from crystal rift. A monumental crystal monarch construct with commanding radial mineral shoulders, a stern faceted face, broad quartz legs and a large prism sceptre. Monumental imposing silhouette with several large coherent forms; preserve generous transparent padding. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "crystal_rift_boss_02_the_rift_sovereign",
+    "name": "The Rift Sovereign",
+    "zone_id": "crystal_rift",
+    "rank": "boss",
+    "family": "aberration",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: The Rift Sovereign, boss aberration from crystal rift. A vast alien rift sovereign with an angular many-jointed body, four long framing mineral limbs, huge prism head and multiple crystal eyes. Monumental imposing silhouette with several large coherent forms; preserve generous transparent padding. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "voidborne_citadel_normal_01_sentinel",
+    "name": "Sentinel",
+    "zone_id": "voidborne_citadel",
+    "rank": "normal",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Sentinel, normal construct from voidborne citadel. A fortress sentinel automaton with heavy black plate, broad rectangular shoulders, jointed legs and a dark violet recessed visor. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "voidborne_citadel_normal_02_imp",
+    "name": "Imp",
+    "zone_id": "voidborne_citadel",
+    "rank": "normal",
+    "family": "demon",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Imp, normal demon from voidborne citadel. A wiry winged citadel imp with curved horns, bat ears, dark blue skin, clawed feet and a curling pointed tail. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "voidborne_citadel_normal_03_adept",
+    "name": "Adept",
+    "zone_id": "voidborne_citadel",
+    "rank": "normal",
+    "family": "humanoid",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Adept, normal humanoid from voidborne citadel. A humanoid void adept in layered indigo scholar robes with a tall segmented collar and an angular black staff. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "voidborne_citadel_normal_04_hound",
+    "name": "Hound",
+    "zone_id": "voidborne_citadel",
+    "rank": "normal",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Hound, normal beast from voidborne citadel. A muscular four-legged void hound with long ears, dark armoured hide, pale eyes and a forked curling tail. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "voidborne_citadel_normal_05_spark",
+    "name": "Spark",
+    "zone_id": "voidborne_citadel",
+    "rank": "normal",
+    "family": "elemental",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Spark, normal elemental from voidborne citadel. A compact violet void elemental with a central faceted face, curled dark flame limbs and several isolated broken stone fragments. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "voidborne_citadel_normal_06_brute",
+    "name": "Brute",
+    "zone_id": "voidborne_citadel",
+    "rank": "normal",
+    "family": "aberration",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Brute, normal aberration from voidborne citadel. A broad alien citadel brute with four muscular arms, layered dark natural armour, a small recessed face and heavy bent legs. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "voidborne_citadel_normal_07_guardian",
+    "name": "Guardian",
+    "zone_id": "voidborne_citadel",
+    "rank": "normal",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Guardian, normal construct from voidborne citadel. A heavily armoured citadel guardian construct with a huge shield torso, iron gauntlets and long segmented legs. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "voidborne_citadel_normal_08_cultist",
+    "name": "Cultist",
+    "zone_id": "voidborne_citadel",
+    "rank": "normal",
+    "family": "humanoid",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Cultist, normal humanoid from voidborne citadel. A hooded citadel cultist in ragged indigo ceremonial robes, an angular face mask and a hooked dark metal staff. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "voidborne_citadel_normal_09_legionnaire",
+    "name": "Legionnaire",
+    "zone_id": "voidborne_citadel",
+    "rank": "normal",
+    "family": "undead",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Legionnaire, normal undead from voidborne citadel. A skeletal fortress legionnaire with black plate armour, ragged violet cloak, tall shield and a long chipped sword. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "voidborne_citadel_normal_10_wisp",
+    "name": "Wisp",
+    "zone_id": "voidborne_citadel",
+    "rank": "normal",
+    "family": "elemental",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Wisp, normal elemental from voidborne citadel. A floating void wisp with a pearl-eyed dark central face and three broad tapering purple spectral trails. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "voidborne_citadel_normal_11_scarab",
+    "name": "Scarab",
+    "zone_id": "voidborne_citadel",
+    "rank": "normal",
+    "family": "insect",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Scarab, normal insect from voidborne citadel. A six-legged black citadel scarab with fortress-like interlocking shell plates, pale violet antennae and broad mandibles. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "voidborne_citadel_normal_12_slime",
+    "name": "Slime",
+    "zone_id": "voidborne_citadel",
+    "rank": "normal",
+    "family": "ooze",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Slime, normal ooze from voidborne citadel. A dense dark-violet slime with floating broken stone fragments inside, pale expressive eyes and four thick pseudopods. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "voidborne_citadel_elite_01_citadel_bulwark",
+    "name": "Citadel Bulwark",
+    "zone_id": "voidborne_citadel",
+    "rank": "elite",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Citadel Bulwark, elite construct from voidborne citadel. A giant fortress bulwark automaton with crenellated shoulder plates, two enormous shield arms and heavy interlocking black legs. Visibly powerful mature anatomy and layered protection, assertive stance. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "voidborne_citadel_elite_02_void_cantor",
+    "name": "Void Cantor",
+    "zone_id": "voidborne_citadel",
+    "rank": "elite",
+    "family": "humanoid",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Void Cantor, elite humanoid from voidborne citadel. A commanding void cantor in dense layered indigo robes with a wide rigid collar, open chanting pose and a large tuning-fork staff. Visibly powerful mature anatomy and layered protection, assertive stance. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "voidborne_citadel_elite_03_night_riftstalker",
+    "name": "Night Riftstalker",
+    "zone_id": "voidborne_citadel",
+    "rank": "elite",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Night Riftstalker, elite beast from voidborne citadel. A powerful six-limbed night predator with extended feline anatomy, segmented dark carapace, long curved claws and a whipping tail. Visibly powerful mature anatomy and layered protection, assertive stance. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "voidborne_citadel_elite_04_dread_marshal",
+    "name": "Dread Marshal",
+    "zone_id": "voidborne_citadel",
+    "rank": "elite",
+    "family": "undead",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Dread Marshal, elite undead from voidborne citadel. A towering undead marshal with mature skeletal face, fortress-grade black armour, tattered officer mantle and huge two-handed glaive. Visibly powerful mature anatomy and layered protection, assertive stance. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "voidborne_citadel_boss_01_the_null_commander",
+    "name": "The Null Commander",
+    "zone_id": "voidborne_citadel",
+    "rank": "boss",
+    "family": "undead",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: The Null Commander, boss undead from voidborne citadel. A monumental undead commander with broad black fortress armour, angular shoulder wings, stern skull face and a massive command blade. Monumental imposing silhouette with several large coherent forms; preserve generous transparent padding. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "voidborne_citadel_boss_02_the_void_herald",
+    "name": "The Void Herald",
+    "zone_id": "voidborne_citadel",
+    "rank": "boss",
+    "family": "aberration",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: The Void Herald, boss aberration from voidborne citadel. A gigantic void herald aberration with a floating many-jointed dark body, a ring of broken geometric armour, long framing limbs and a deep central eye. Monumental imposing silhouette with several large coherent forms; preserve generous transparent padding. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "astral_wastes_normal_01_carapace",
+    "name": "Carapace",
+    "zone_id": "astral_wastes",
+    "rank": "normal",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Carapace, normal construct from astral wastes. An ancient star-metal carapace automaton with six jointed legs, a domed layered silver shell, crescent pincers and blue inset lenses. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "astral_wastes_normal_02_wisp",
+    "name": "Wisp",
+    "zone_id": "astral_wastes",
+    "rank": "normal",
+    "family": "elemental",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Wisp, normal elemental from astral wastes. A living astral wisp with a compact silver-blue core, expressive face and two long curling comet-like arms. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "astral_wastes_normal_03_acolyte",
+    "name": "Acolyte",
+    "zone_id": "astral_wastes",
+    "rank": "normal",
+    "family": "humanoid",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Acolyte, normal humanoid from astral wastes. A celestial acolyte in layered ancient silver-blue robes, bronze astrolabe staff, face visible beneath a hood and full visible feet. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "astral_wastes_normal_04_riftstalker",
+    "name": "Riftstalker",
+    "zone_id": "astral_wastes",
+    "rank": "normal",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Riftstalker, normal beast from astral wastes. A lean astral rift predator with four long jointed legs, star-metal scale ridges, crescent claws and a long sweeping tail. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "astral_wastes_normal_05_drake",
+    "name": "Drake",
+    "zone_id": "astral_wastes",
+    "rank": "normal",
+    "family": "dragonkin",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Drake, normal dragonkin from astral wastes. A young celestial drake with silver-blue scales, broad crescent wings, four small clawed limbs and a curled armoured tail. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "astral_wastes_normal_06_brute",
+    "name": "Brute",
+    "zone_id": "astral_wastes",
+    "rank": "normal",
+    "family": "aberration",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Brute, normal aberration from astral wastes. A large astral aberration with heavy asymmetric natural armour, three thick gripping arms, a compact many-eyed head and strong legs. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "astral_wastes_normal_07_sentinel",
+    "name": "Sentinel",
+    "zone_id": "astral_wastes",
+    "rank": "normal",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Sentinel, normal construct from astral wastes. A tall ancient celestial sentinel automaton with interlocking bronze-silver armour, crescent shoulders, long spear and articulated legs. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "astral_wastes_normal_08_ranger",
+    "name": "Ranger",
+    "zone_id": "astral_wastes",
+    "rank": "normal",
+    "family": "humanoid",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Ranger, normal humanoid from astral wastes. A weathered celestial ranger in star-metal scale armour, a flowing pale cloak and a long crescent bow, full figure. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "astral_wastes_normal_09_constellation",
+    "name": "Constellation",
+    "zone_id": "astral_wastes",
+    "rank": "normal",
+    "family": "undead",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Constellation, normal undead from astral wastes. An undead celestial warrior made of ancient skeletal bones connected by dark blue spectral strands, ruined silver armour and long bony limbs; a creature rather than a diagram. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "astral_wastes_normal_10_sprite",
+    "name": "Sprite",
+    "zone_id": "astral_wastes",
+    "rank": "normal",
+    "family": "elemental",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Sprite, normal elemental from astral wastes. A small astral elemental with a luminous expressive face, silver crescent wings and two curled dark-blue ribbon legs. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "astral_wastes_normal_11_scarab",
+    "name": "Scarab",
+    "zone_id": "astral_wastes",
+    "rank": "normal",
+    "family": "insect",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Scarab, normal insect from astral wastes. A large celestial scarab with six articulated legs, domed star-metal carapace, crescent horn and two delicate antennae. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "astral_wastes_normal_12_ooze",
+    "name": "Ooze",
+    "zone_id": "astral_wastes",
+    "rank": "normal",
+    "family": "ooze",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Ooze, normal ooze from astral wastes. A translucent deep-blue celestial ooze with suspended silver fragments, clear expressive eyes and rounded comet-tail pseudopods. Compact distinct silhouette with restrained details. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "astral_wastes_elite_01_eclipse_arbiter",
+    "name": "Eclipse Arbiter",
+    "zone_id": "astral_wastes",
+    "rank": "elite",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Eclipse Arbiter, elite construct from astral wastes. A huge ancient eclipse arbiter automaton with broad silver crescent shoulder blades, black bronze torso, giant armoured hands and grounded legs. Visibly powerful mature anatomy and layered protection, assertive stance. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "astral_wastes_elite_02_astral_seer",
+    "name": "Astral Seer",
+    "zone_id": "astral_wastes",
+    "rank": "elite",
+    "family": "humanoid",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Astral Seer, elite humanoid from astral wastes. A commanding astral seer in layered pale ceremonial robes with a large astrolabe collar, silver staff and expressive aged face. Visibly powerful mature anatomy and layered protection, assertive stance. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "astral_wastes_elite_03_phaseclaw_alpha",
+    "name": "Phaseclaw Alpha",
+    "zone_id": "astral_wastes",
+    "rank": "elite",
+    "family": "beast",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Phaseclaw Alpha, elite beast from astral wastes. A massive celestial alpha predator with thick scaled forelimbs, four long crescent claws, an armoured feline body and a high sweeping tail. Visibly powerful mature anatomy and layered protection, assertive stance. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "astral_wastes_elite_04_starforged_executioner",
+    "name": "Starforged Executioner",
+    "zone_id": "astral_wastes",
+    "rank": "elite",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: Starforged Executioner, elite construct from astral wastes. A towering starforged execution automaton with huge layered crescent arms, a stern recessed mask and a two-handed celestial axe. Visibly powerful mature anatomy and layered protection, assertive stance. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "astral_wastes_boss_01_the_astral_devourer",
+    "name": "The Astral Devourer",
+    "zone_id": "astral_wastes",
+    "rank": "boss",
+    "family": "aberration",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: The Astral Devourer, boss aberration from astral wastes. A colossal celestial devourer aberration with a vast circular maw, ancient star-metal shell plates and six long framing crescent limbs. Monumental imposing silhouette with several large coherent forms; preserve generous transparent padding. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "astral_wastes_boss_02_the_last_star",
+    "name": "The Last Star",
+    "zone_id": "astral_wastes",
+    "rank": "boss",
+    "family": "elemental",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: The Last Star, boss elemental from astral wastes. A monumental living star elemental embodied as a towering creature: stern radiant face, broad molten silver torso, enormous sweeping flame arms and comet-like lower limbs; never a decorative star badge. Monumental imposing silhouette with several large coherent forms; preserve generous transparent padding. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "world_ashen_tyrant",
+    "name": "The Ashen Tyrant",
+    "zone_id": "world_boss",
+    "rank": "world_boss",
+    "family": "elemental",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: The Ashen Tyrant, world_boss elemental from world boss. A monumental burning monarch elemental with colossal volcanic shoulders, layered molten armour, a huge crown-like flame mane and a massive fire sceptre. Monumental imposing silhouette with several large coherent forms; preserve generous transparent padding. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "world_grave_sovereign",
+    "name": "The Grave Sovereign",
+    "zone_id": "world_boss",
+    "rank": "world_boss",
+    "family": "undead",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: The Grave Sovereign, world_boss undead from world boss. A colossal skeletal sovereign beneath an enormous torn black banner, ancient funeral plate, a regal skull face and a monumental curved glaive. Monumental imposing silhouette with several large coherent forms; preserve generous transparent padding. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "world_abyssal_maw",
+    "name": "The Abyssal Maw",
+    "zone_id": "world_boss",
+    "rank": "world_boss",
+    "family": "aberration",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: The Abyssal Maw, world_boss aberration from world boss. A gigantic abyssal sea aberration with a horizon-wide circular toothy maw, layered dark sea armour and long framing tentacles; entire silhouette visible. Monumental imposing silhouette with several large coherent forms; preserve generous transparent padding. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  },
+  {
+    "monster_id": "world_worldbreaker",
+    "name": "The Worldbreaker",
+    "zone_id": "world_boss",
+    "rank": "world_boss",
+    "family": "construct",
+    "prompt": "Use case: stylized-concept. Asset: one polished fantasy RPG monster portrait cutout. Soft storybook cartoon illustration, rich hand-painted shading, chunky readable shapes, confident dark warm outlines, glossy highlights, rounded dimensional forms, charming but combat-ready. Similar finish to high-quality illustrated RPG inventory icons, not flat SVG shapes, not pixel art, not photorealistic or 3D render. Full single creature centered in a square canvas, three-quarter view, entire silhouette and appendages visible with generous transparent margin, occupies about 80% of canvas, readable at 64px. Upper-left light. Truly transparent background, no floor, no shadow plane, no frame, no text, no labels, no UI, no watermark. Species-specific anatomy. Subject: The Worldbreaker, world_boss construct from world boss. A colossal chained city-destroying war engine construct with huge articulated siege arms, layered stone-and-iron armour, great anchor chains and a furnace core. Monumental imposing silhouette with several large coherent forms; preserve generous transparent padding. Match the painted finish of the preceding Hearthmeadow through Stormpeak portraits."
+  }
+]

@@ -1,10 +1,14 @@
 # First Forge — complete creature artwork
 
-## Soft storybook redraw — 2026-12-19 (decision 129)
+## Painted portrait completion — 2026-12-21
+
+The current repaint covers 220 canonical identities: 144 normals, 48 elites, 24 zone bosses and four World Bosses. The first 108 paintings are preserved; the remaining 112 have been replaced with individually generated transparent paintings. See [current completion record](REMAINING_PAINTED.md). The older SVG and raster-export reports below describe previous artwork, not completion of this repaint.
+
+## Historical SVG redraw — 2026-12-19 (decision 129)
 
 All 220 masters in `svg/` were replaced with soft storybook portraits matching the equipment art: same IDs, filenames and titles. Generate with `python3 tools/monster_art.py` (from ad-system; `--out`, `--preview-dir`, `--only`); body plans and zone palettes are in `tools/monster_parts.py`. Gradients and clip paths are now allowed, and PNG exports are retired, so `validate.py` checks the SVGs only. The sections below describe the earlier flat-style set; its PNGs, render checks, roster sheets and bestiary are historical.
 
-## Current integration — 2026-12-18
+## Historical integration — 2026-12-18
 
 All 220 SVGs are now exact-ID mapped and synchronized to frontend public assets. Portraits appear in active Farm combat, Sanctuary duels, boss cards and returned boss reports. Name-only aggregate Farm history remains text: no ambiguous name-to-ID guesses. Parent reran 115 tests and production build, all three art checks, and eight automatic mounted fixture checks. Author browser evidence includes three further desktop/mobile checks (11 total), with all 220 assets decoded. Isolated fixture only; no live account mutation or deployment. Independent integration review passed with no security or logic blockers. Temporary preview stopped after verification. `frontend-*.png` and `frontend-browser-verification.json` record evidence. Earlier artwork-only archive/gallery remain historical deliverables; no content activation implied.
 
