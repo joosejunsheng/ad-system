@@ -1,5 +1,13 @@
 # Project progress
 
+### 2026-12-20 — Starweaving comparative research and endgame recommendation
+
+- Added [research report](docs/research/STARWEAVING_RESEARCH.md) comparing Melvor Astrology, RuneScape 3 relics, WoW Classic talents, EVE training and Guild Wars 2 Masteries with linked sources and applicability limits.
+- Proposed lifetime progression, bounded economic bonuses, level-99 handling and staged delivery; identified draft-2 timing, stacking, next-tier access and XP feedback gaps. Recommendations remain unapproved; runtime, canonical content and existing milestones are unchanged.
+- Verification: reviewed against Starweaving draft 2 and current product constraints; checked report links and whitespace. No gameplay tests or balance simulations run for this documentation task. Melvor's original wiki was inaccessible; release-note mirror and community database limitations are disclosed.
+- Next: agree reward budget and first-capstone horizon, then simulate exact rates before implementing persistent progression.
+
+
 ### 2026-12-20 — Regional combat landscapes and Sanctuary art
 
 Added twelve 2172 × 724 regional landscapes plus a Sanctuary courtyard and five destination icons. PNG masters and prompts live under docs/art/{regions,sanctuary}. The frontend uses WebP in public/ui, with regionArt, CombatConsole and Dashboard selecting the images. The mustering hall has its own banners. Preview via /test/region-landscapes.html and /test/sanctuary-art.html in Vite.
