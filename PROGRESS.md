@@ -1,5 +1,13 @@
 # Project progress
 
+### 2026-12-20 — Premium nine-star observatory UI
+
+- Founder approved the constellation mock for all nine stars, preserving progression and buffs, with a premedieval astronomy background. Replaced the functional card presentation with connected SVG branches, five-rank sockets, a persistent nine-star selector, current/next/max bonus inspector and live study dock. Combat retains its central Might branch and existing damage benefits.
+- Added original ancient observatory artwork and nine painted medallions; masters and generation prompts are in [art provenance](docs/art/starweaving/README.md). Runtime assets are optimized WebP. Live React/CSS controls support keyboard focus, locked/invested/available states, reduced motion and desktop/tablet/mobile layouts.
+- Affected frontend: `src/features/starweaving/StarweavingView.tsx`, `starweavingLive.css`, `public/ui/starweaving/`, `test/starweaving.browser.jsx`, `test/starweaving.test.mjs`. No changes to saved progression, canonical balance, backend or database in this presentation pass.
+- Verification: TypeScript/Vite production build and four focused tests passed. Browser fixture checked every star/node count, rank purchase with XP deduction and next-level gate, start/stop study, prerequisite lock and full completion; visually reviewed desktop/laptop and 390px mobile. Fixture writes are isolated from saved games. Existing bundle warnings and nonfatal sandbox Vite HMR socket warning remain. Known unrelated content-validator equipment-link failure is unchanged.
+- Complete: approved constellation UI for all nine stars. Next: founder visual/playtest feedback; previously recorded economy and boss balance simulations remain separate follow-up work.
+
 ### 2026-12-20 — Persistent nine-star Starweaving implemented and activated locally
 
 - Implemented all nine cumulative star trees, server-owned catalogue, 30-second/eight-hour study, permanent ranked purchases and level-99 completion. Added framework progress table, action-slot transactions, stable bonus settlement, ingredient preservation, and frozen Combat XP/+5% damage effects. Replaced the browser preview with the saved-character UI.
