@@ -1,5 +1,11 @@
 # Current project handoff
 
+## Fantasy interface surfaces and scrollbars (2026-12-20)
+
+Completed the matching dark/light surface layer in frontend `fantasy-theme.css`, imported by `viewport.css`: panels, sidebar, navigation, buttons, form controls, mobile navigation and account cards now share the background palettes. Replaced heavy paper borders with fine seams and rounded surfaces. Applied thin themed scrollbars with transparent tracks globally, including nested lists and dialogs, retaining native scrolling and forced-colour support. Updated decision 122 to replace the superseded brown-theme contract. No artwork or gameplay changes.
+
+Verification: production build and eight existing HUD/theme checks passed (existing BossPanel dynamic-import warning remains). Browser checked the matching login card, dark/light Inventory at 1440×900, sidebar and satchel scrolling, and mobile light Inventory at 390×844; document width remains 390px. Computed scrollbars are thin with transparent tracks in both modes. Completed locally; no deployment or live account changes. Next: player aesthetic review.
+
 ## Matching fantasy backgrounds (2026-12-20)
 
 Generated a moonlit teal fantasy valley and matching pearl/sage morning painting. Login/register and dark gameplay share the dark image; light gameplay uses its companion. Preserved current theme behavior and region/skill illustrations. Full PNG masters and exact prompts/hashes are in docs/art/backdrop; runtime WebPs total about 260 KiB. Removed replaced ancient-wall assets and their one-off generator.
