@@ -1,0 +1,29 @@
+{
+  "dark": {
+    "prompt": "Use case: stylized-concept. Asset: premium fantasy RPG website and gameplay base background for Aetherdungeon, a wide 16:9 landscape painting, ideally 2560x1440. Create a beautiful dark enchanted high-fantasy landscape at blue hour: layered ancient mountain silhouettes, a distant elegant ruined citadel on the far right cliff, an old arched stone bridge low in the scene, misty forest and a winding river catching restrained turquoise moonlight. Sparse tiny warm amber window lights. The visual language is richly painted storybook fantasy with sophisticated atmospheric perspective, subtle brushwork, beautiful natural forms, cinematic but quiet, matching gold serif UI and illustrated fantasy gear. Composition is designed to sit UNDER many UI panels: central 65 percent is a broad calm dark blue-green misty valley with extremely low detail and gentle contrast, interest concentrated along the far left and far right edges and lower 20 percent, upper middle dark and uncluttered. Deep midnight navy, desaturated teal, charcoal green and restrained old gold. Clearly illustrated environment, not a texture, no cave wall, no petroglyphs, no runes, no repeated patterns, no prominent moon or bright sun, no characters, no text, no logos, no frames, no interface. Keep the whole painting atmospheric and readable behind UI, no large bright focal point in the center. Opaque background.",
+    "source": "/Users/junshengtan/.codex/generated_images/01a29344-3360-70e3-993a-1b8c27f80344/exec-fecb9678-6281-49ef-be3f-e4e1e01415cb.png",
+    "master": "fantasy-dark.png",
+    "runtime": "public/ui/backgrounds/fantasy-dark.webp",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "sha256": "8caf3c7c46a9fac7ca1543778add548f8cb618579ec018e274cccf4beeda377c",
+    "webp_bytes": 80538,
+    "export": "cwebp -q 82 (native dimensions)"
+  },
+  "light": {
+    "prompt": "Use case: lighting-weather edit. Create the matching LIGHT MODE version of this exact Aetherdungeon fantasy background. Preserve the same composition and geographic landmarks: foreground tree on far left, old arched bridge low in frame, river through broad misty central valley, mountains, ruined citadel on far right cliff. Change night to soft luminous early morning with pearl mist, pale warm ivory sky, gentle desaturated sage-green forests, blue-gray mountains, weathered warm limestone and subtle champagne sunlight. Premium richly painted storybook fantasy, serene and elegant, no harsh yellow wash. Central 65 percent stays spacious and visually quiet with extremely low contrast, suitable underneath parchment UI panels with dark text. Edge landmarks are gently defined, the overall brightness is appropriate for LIGHT mode. No text, runes, symbols, interface, characters, logos, prominent bright sun, or repeated patterns. Wide 16:9, opaque background. Keep this a companion painting of the same place, not a different scene.",
+    "source": "/Users/junshengtan/.codex/generated_images/01a29344-3360-70e3-993a-1b8c27f80344/exec-d1a9b21f-1a71-4a0d-9dc5-6fbc51472819.png",
+    "reference": "fantasy-dark.png",
+    "master": "fantasy-light.png",
+    "runtime": "public/ui/backgrounds/fantasy-light.webp",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "sha256": "58336be9d4e430739fa568c870058412bae860c91d708fe8fed09c152e7a4e32",
+    "webp_bytes": 185586,
+    "export": "cwebp -q 82 (native dimensions)"
+  }
+}

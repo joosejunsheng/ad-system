@@ -1,5 +1,12 @@
 # Current project handoff
 
+## Matching fantasy backgrounds (2026-12-20)
+
+Generated a moonlit teal fantasy valley and matching pearl/sage morning painting. Login/register and dark gameplay share the dark image; light gameplay uses its companion. Preserved current theme behavior and region/skill illustrations. Full PNG masters and exact prompts/hashes are in docs/art/backdrop; runtime WebPs total about 260 KiB. Removed replaced ancient-wall assets and their one-off generator.
+
+Verification: production build and eight focused HUD/theme tests passed; existing dynamic-import warning remains. Browser checked login, registration, dark/light Inventory, and registration at 390×844 with no horizontal overflow. No form submitted, live account changed or service deployed. Completed locally; next is player aesthetic review.
+
+
 ## Inventory column collapse fixed (2026-12-20)
 
 The lazy-loaded Inventory stylesheet restored an obsolete outer three-column grid after the shell CSS. Its single child, SectionTabs, then packed all three real panels into the first outer column. Increased the shell wrapper selector specificity so only the inner responsive SectionTabs owns the column grid, independent of stylesheet order. Change is limited to viewport.css; inventory data, notification logic and other working changes are preserved.
