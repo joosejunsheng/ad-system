@@ -1,0 +1,6812 @@
+[
+  {
+    "index": 15,
+    "id": "hidden_01",
+    "name": "Pantry Keyblade",
+    "tier": 1,
+    "slot": "sword",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/hidden_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "01"
+  },
+  {
+    "index": 30,
+    "id": "hidden_02",
+    "name": "Briar Oath",
+    "tier": 2,
+    "slot": "axe",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/hidden_02.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "02"
+  },
+  {
+    "index": 45,
+    "id": "hidden_03",
+    "name": "Howl Between Leaves",
+    "tier": 3,
+    "slot": "dagger",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/hidden_03.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "02"
+  },
+  {
+    "index": 46,
+    "id": "gear_sword_04",
+    "name": "Coalstone Sword",
+    "tier": 4,
+    "slot": "sword",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_sword_04.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "02"
+  },
+  {
+    "index": 47,
+    "id": "gear_axe_04",
+    "name": "Coalstone Axe",
+    "tier": 4,
+    "slot": "axe",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_axe_04.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "02"
+  },
+  {
+    "index": 48,
+    "id": "gear_dagger_04",
+    "name": "Coalstone Dagger",
+    "tier": 4,
+    "slot": "dagger",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_dagger_04.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "02"
+  },
+  {
+    "index": 49,
+    "id": "gear_bow_04",
+    "name": "Oak Bow",
+    "tier": 4,
+    "slot": "bow",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_bow_04.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "02"
+  },
+  {
+    "index": 50,
+    "id": "gear_staff_04",
+    "name": "Oak Staff",
+    "tier": 4,
+    "slot": "staff",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_staff_04.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "02"
+  },
+  {
+    "index": 51,
+    "id": "gear_shield_04",
+    "name": "Coalstone Shield",
+    "tier": 4,
+    "slot": "shield",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_shield_04.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "02"
+  },
+  {
+    "index": 52,
+    "id": "gear_helm_04",
+    "name": "Coalstone Helm",
+    "tier": 4,
+    "slot": "helm",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_helm_04.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "02"
+  },
+  {
+    "index": 53,
+    "id": "gear_chest_04",
+    "name": "Coalstone Chest",
+    "tier": 4,
+    "slot": "chest",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_chest_04.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "02"
+  },
+  {
+    "index": 54,
+    "id": "gear_legs_04",
+    "name": "Coalstone Legs",
+    "tier": 4,
+    "slot": "legs",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_legs_04.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "02"
+  },
+  {
+    "index": 55,
+    "id": "gear_gloves_04",
+    "name": "Coalstone Gloves",
+    "tier": 4,
+    "slot": "gloves",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_gloves_04.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "02"
+  },
+  {
+    "index": 56,
+    "id": "gear_boots_04",
+    "name": "Coalstone Boots",
+    "tier": 4,
+    "slot": "boots",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_boots_04.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "02"
+  },
+  {
+    "index": 57,
+    "id": "gear_amulet_04",
+    "name": "Carnelian Amulet",
+    "tier": 4,
+    "slot": "amulet",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_amulet_04.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "02"
+  },
+  {
+    "index": 58,
+    "id": "gear_ring_04",
+    "name": "Carnelian Ring",
+    "tier": 4,
+    "slot": "ring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_ring_04.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "02"
+  },
+  {
+    "index": 59,
+    "id": "gear_earring_04",
+    "name": "Carnelian Earring",
+    "tier": 4,
+    "slot": "earring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_earring_04.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "02"
+  },
+  {
+    "index": 60,
+    "id": "hidden_04",
+    "name": "Wellkeeper\u2019s Promise",
+    "tier": 4,
+    "slot": "bow",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/hidden_04.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "02"
+  },
+  {
+    "index": 61,
+    "id": "gear_sword_05",
+    "name": "Silver Sword",
+    "tier": 5,
+    "slot": "sword",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_sword_05.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "02"
+  },
+  {
+    "index": 62,
+    "id": "gear_axe_05",
+    "name": "Silver Axe",
+    "tier": 5,
+    "slot": "axe",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_axe_05.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "02"
+  },
+  {
+    "index": 63,
+    "id": "gear_dagger_05",
+    "name": "Silver Dagger",
+    "tier": 5,
+    "slot": "dagger",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_dagger_05.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "02"
+  },
+  {
+    "index": 64,
+    "id": "gear_bow_05",
+    "name": "Maple Bow",
+    "tier": 5,
+    "slot": "bow",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_bow_05.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "02"
+  },
+  {
+    "index": 65,
+    "id": "gear_staff_05",
+    "name": "Maple Staff",
+    "tier": 5,
+    "slot": "staff",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_staff_05.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "02"
+  },
+  {
+    "index": 66,
+    "id": "gear_shield_05",
+    "name": "Silver Shield",
+    "tier": 5,
+    "slot": "shield",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_shield_05.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "02"
+  },
+  {
+    "index": 67,
+    "id": "gear_helm_05",
+    "name": "Silver Helm",
+    "tier": 5,
+    "slot": "helm",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_helm_05.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "02"
+  },
+  {
+    "index": 68,
+    "id": "gear_chest_05",
+    "name": "Silver Chest",
+    "tier": 5,
+    "slot": "chest",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_chest_05.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "02"
+  },
+  {
+    "index": 69,
+    "id": "gear_legs_05",
+    "name": "Silver Legs",
+    "tier": 5,
+    "slot": "legs",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_legs_05.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "02"
+  },
+  {
+    "index": 70,
+    "id": "gear_gloves_05",
+    "name": "Silver Gloves",
+    "tier": 5,
+    "slot": "gloves",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_gloves_05.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "02"
+  },
+  {
+    "index": 71,
+    "id": "gear_boots_05",
+    "name": "Silver Boots",
+    "tier": 5,
+    "slot": "boots",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_boots_05.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 72,
+    "id": "gear_amulet_05",
+    "name": "Citrine Amulet",
+    "tier": 5,
+    "slot": "amulet",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_amulet_05.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 73,
+    "id": "gear_ring_05",
+    "name": "Citrine Ring",
+    "tier": 5,
+    "slot": "ring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_ring_05.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 74,
+    "id": "gear_earring_05",
+    "name": "Citrine Earring",
+    "tier": 5,
+    "slot": "earring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_earring_05.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 75,
+    "id": "hidden_05",
+    "name": "Antler of Returning",
+    "tier": 5,
+    "slot": "staff",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/hidden_05.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 76,
+    "id": "gear_sword_06",
+    "name": "Gold Sword",
+    "tier": 6,
+    "slot": "sword",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_sword_06.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 77,
+    "id": "gear_axe_06",
+    "name": "Gold Axe",
+    "tier": 6,
+    "slot": "axe",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_axe_06.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 78,
+    "id": "gear_dagger_06",
+    "name": "Gold Dagger",
+    "tier": 6,
+    "slot": "dagger",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_dagger_06.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 79,
+    "id": "gear_bow_06",
+    "name": "Ash Bow",
+    "tier": 6,
+    "slot": "bow",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_bow_06.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 80,
+    "id": "gear_staff_06",
+    "name": "Ash Staff",
+    "tier": 6,
+    "slot": "staff",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_staff_06.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 81,
+    "id": "gear_shield_06",
+    "name": "Gold Shield",
+    "tier": 6,
+    "slot": "shield",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_shield_06.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 82,
+    "id": "gear_helm_06",
+    "name": "Gold Helm",
+    "tier": 6,
+    "slot": "helm",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_helm_06.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 83,
+    "id": "gear_chest_06",
+    "name": "Gold Chest",
+    "tier": 6,
+    "slot": "chest",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_chest_06.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 84,
+    "id": "gear_legs_06",
+    "name": "Gold Legs",
+    "tier": 6,
+    "slot": "legs",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_legs_06.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 85,
+    "id": "gear_gloves_06",
+    "name": "Gold Gloves",
+    "tier": 6,
+    "slot": "gloves",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_gloves_06.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 86,
+    "id": "gear_boots_06",
+    "name": "Gold Boots",
+    "tier": 6,
+    "slot": "boots",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_boots_06.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 87,
+    "id": "gear_amulet_06",
+    "name": "Garnet Amulet",
+    "tier": 6,
+    "slot": "amulet",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_amulet_06.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 88,
+    "id": "gear_ring_06",
+    "name": "Garnet Ring",
+    "tier": 6,
+    "slot": "ring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_ring_06.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 89,
+    "id": "gear_earring_06",
+    "name": "Garnet Earring",
+    "tier": 6,
+    "slot": "earring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_earring_06.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 90,
+    "id": "hidden_06",
+    "name": "Miremother\u2019s Mercy",
+    "tier": 6,
+    "slot": "sword",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/hidden_06.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 91,
+    "id": "gear_sword_07",
+    "name": "Cobalt Sword",
+    "tier": 7,
+    "slot": "sword",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_sword_07.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 92,
+    "id": "gear_axe_07",
+    "name": "Cobalt Axe",
+    "tier": 7,
+    "slot": "axe",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_axe_07.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 93,
+    "id": "gear_dagger_07",
+    "name": "Cobalt Dagger",
+    "tier": 7,
+    "slot": "dagger",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_dagger_07.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 94,
+    "id": "gear_bow_07",
+    "name": "Cedar Bow",
+    "tier": 7,
+    "slot": "bow",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_bow_07.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 95,
+    "id": "gear_staff_07",
+    "name": "Cedar Staff",
+    "tier": 7,
+    "slot": "staff",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_staff_07.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 96,
+    "id": "gear_shield_07",
+    "name": "Cobalt Shield",
+    "tier": 7,
+    "slot": "shield",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_shield_07.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 97,
+    "id": "gear_helm_07",
+    "name": "Cobalt Helm",
+    "tier": 7,
+    "slot": "helm",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_helm_07.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 98,
+    "id": "gear_chest_07",
+    "name": "Cobalt Chest",
+    "tier": 7,
+    "slot": "chest",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_chest_07.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 99,
+    "id": "gear_legs_07",
+    "name": "Cobalt Legs",
+    "tier": 7,
+    "slot": "legs",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_legs_07.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 100,
+    "id": "gear_gloves_07",
+    "name": "Cobalt Gloves",
+    "tier": 7,
+    "slot": "gloves",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_gloves_07.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 101,
+    "id": "gear_boots_07",
+    "name": "Cobalt Boots",
+    "tier": 7,
+    "slot": "boots",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_boots_07.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 102,
+    "id": "gear_amulet_07",
+    "name": "Amethyst Amulet",
+    "tier": 7,
+    "slot": "amulet",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_amulet_07.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 103,
+    "id": "gear_ring_07",
+    "name": "Amethyst Ring",
+    "tier": 7,
+    "slot": "ring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_ring_07.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 104,
+    "id": "gear_earring_07",
+    "name": "Amethyst Earring",
+    "tier": 7,
+    "slot": "earring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_earring_07.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 105,
+    "id": "hidden_07",
+    "name": "Silent Bell",
+    "tier": 7,
+    "slot": "axe",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/hidden_07.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 106,
+    "id": "gear_sword_08",
+    "name": "Nickel Sword",
+    "tier": 8,
+    "slot": "sword",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_sword_08.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 107,
+    "id": "gear_axe_08",
+    "name": "Nickel Axe",
+    "tier": 8,
+    "slot": "axe",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_axe_08.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 108,
+    "id": "gear_dagger_08",
+    "name": "Nickel Dagger",
+    "tier": 8,
+    "slot": "dagger",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_dagger_08.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 109,
+    "id": "gear_bow_08",
+    "name": "Walnut Bow",
+    "tier": 8,
+    "slot": "bow",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_bow_08.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 110,
+    "id": "gear_staff_08",
+    "name": "Walnut Staff",
+    "tier": 8,
+    "slot": "staff",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_staff_08.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 111,
+    "id": "gear_shield_08",
+    "name": "Nickel Shield",
+    "tier": 8,
+    "slot": "shield",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_shield_08.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 112,
+    "id": "gear_helm_08",
+    "name": "Nickel Helm",
+    "tier": 8,
+    "slot": "helm",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_helm_08.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 113,
+    "id": "gear_chest_08",
+    "name": "Nickel Chest",
+    "tier": 8,
+    "slot": "chest",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_chest_08.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 114,
+    "id": "gear_legs_08",
+    "name": "Nickel Legs",
+    "tier": 8,
+    "slot": "legs",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_legs_08.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 115,
+    "id": "gear_gloves_08",
+    "name": "Nickel Gloves",
+    "tier": 8,
+    "slot": "gloves",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_gloves_08.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 116,
+    "id": "gear_boots_08",
+    "name": "Nickel Boots",
+    "tier": 8,
+    "slot": "boots",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_boots_08.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 117,
+    "id": "gear_amulet_08",
+    "name": "Aquamarine Amulet",
+    "tier": 8,
+    "slot": "amulet",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_amulet_08.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 118,
+    "id": "gear_ring_08",
+    "name": "Aquamarine Ring",
+    "tier": 8,
+    "slot": "ring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_ring_08.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 119,
+    "id": "gear_earring_08",
+    "name": "Aquamarine Earring",
+    "tier": 8,
+    "slot": "earring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_earring_08.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 120,
+    "id": "hidden_08",
+    "name": "Ashen Testament",
+    "tier": 8,
+    "slot": "dagger",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/hidden_08.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 121,
+    "id": "gear_sword_09",
+    "name": "Chromite Sword",
+    "tier": 9,
+    "slot": "sword",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_sword_09.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 122,
+    "id": "gear_axe_09",
+    "name": "Chromite Axe",
+    "tier": 9,
+    "slot": "axe",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_axe_09.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 123,
+    "id": "gear_dagger_09",
+    "name": "Chromite Dagger",
+    "tier": 9,
+    "slot": "dagger",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_dagger_09.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 124,
+    "id": "gear_bow_09",
+    "name": "Yew Bow",
+    "tier": 9,
+    "slot": "bow",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_bow_09.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 125,
+    "id": "gear_staff_09",
+    "name": "Yew Staff",
+    "tier": 9,
+    "slot": "staff",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_staff_09.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 126,
+    "id": "gear_shield_09",
+    "name": "Chromite Shield",
+    "tier": 9,
+    "slot": "shield",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_shield_09.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 127,
+    "id": "gear_helm_09",
+    "name": "Chromite Helm",
+    "tier": 9,
+    "slot": "helm",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_helm_09.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 128,
+    "id": "gear_chest_09",
+    "name": "Chromite Chest",
+    "tier": 9,
+    "slot": "chest",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_chest_09.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 129,
+    "id": "gear_legs_09",
+    "name": "Chromite Legs",
+    "tier": 9,
+    "slot": "legs",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_legs_09.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 130,
+    "id": "gear_gloves_09",
+    "name": "Chromite Gloves",
+    "tier": 9,
+    "slot": "gloves",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_gloves_09.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 131,
+    "id": "gear_boots_09",
+    "name": "Chromite Boots",
+    "tier": 9,
+    "slot": "boots",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_boots_09.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 132,
+    "id": "gear_amulet_09",
+    "name": "Sapphire Amulet",
+    "tier": 9,
+    "slot": "amulet",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_amulet_09.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 133,
+    "id": "gear_ring_09",
+    "name": "Sapphire Ring",
+    "tier": 9,
+    "slot": "ring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_ring_09.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 134,
+    "id": "gear_earring_09",
+    "name": "Sapphire Earring",
+    "tier": 9,
+    "slot": "earring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_earring_09.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 135,
+    "id": "hidden_09",
+    "name": "Drowned Horizon",
+    "tier": 9,
+    "slot": "bow",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/hidden_09.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 136,
+    "id": "gear_sword_10",
+    "name": "Titanium Sword",
+    "tier": 10,
+    "slot": "sword",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_sword_10.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 137,
+    "id": "gear_axe_10",
+    "name": "Titanium Axe",
+    "tier": 10,
+    "slot": "axe",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_axe_10.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 138,
+    "id": "gear_dagger_10",
+    "name": "Titanium Dagger",
+    "tier": 10,
+    "slot": "dagger",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_dagger_10.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 139,
+    "id": "gear_bow_10",
+    "name": "Ironwood Bow",
+    "tier": 10,
+    "slot": "bow",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_bow_10.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 140,
+    "id": "gear_staff_10",
+    "name": "Ironwood Staff",
+    "tier": 10,
+    "slot": "staff",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_staff_10.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 141,
+    "id": "gear_shield_10",
+    "name": "Titanium Shield",
+    "tier": 10,
+    "slot": "shield",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_shield_10.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 142,
+    "id": "gear_helm_10",
+    "name": "Titanium Helm",
+    "tier": 10,
+    "slot": "helm",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_helm_10.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 143,
+    "id": "gear_chest_10",
+    "name": "Titanium Chest",
+    "tier": 10,
+    "slot": "chest",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_chest_10.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 144,
+    "id": "gear_legs_10",
+    "name": "Titanium Legs",
+    "tier": 10,
+    "slot": "legs",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_legs_10.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 145,
+    "id": "gear_gloves_10",
+    "name": "Titanium Gloves",
+    "tier": 10,
+    "slot": "gloves",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_gloves_10.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 146,
+    "id": "gear_boots_10",
+    "name": "Titanium Boots",
+    "tier": 10,
+    "slot": "boots",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_boots_10.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 147,
+    "id": "gear_amulet_10",
+    "name": "Ruby Amulet",
+    "tier": 10,
+    "slot": "amulet",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_amulet_10.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 148,
+    "id": "gear_ring_10",
+    "name": "Ruby Ring",
+    "tier": 10,
+    "slot": "ring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_ring_10.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 149,
+    "id": "gear_earring_10",
+    "name": "Ruby Earring",
+    "tier": 10,
+    "slot": "earring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_earring_10.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 150,
+    "id": "hidden_10",
+    "name": "Regent\u2019s Last Word",
+    "tier": 10,
+    "slot": "staff",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/hidden_10.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "03"
+  },
+  {
+    "index": 151,
+    "id": "gear_sword_11",
+    "name": "Mithril Sword",
+    "tier": 11,
+    "slot": "sword",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_sword_11.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 152,
+    "id": "gear_axe_11",
+    "name": "Mithril Axe",
+    "tier": 11,
+    "slot": "axe",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_axe_11.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 153,
+    "id": "gear_dagger_11",
+    "name": "Mithril Dagger",
+    "tier": 11,
+    "slot": "dagger",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_dagger_11.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 154,
+    "id": "gear_bow_11",
+    "name": "Amberwood Bow",
+    "tier": 11,
+    "slot": "bow",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_bow_11.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 155,
+    "id": "gear_staff_11",
+    "name": "Amberwood Staff",
+    "tier": 11,
+    "slot": "staff",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_staff_11.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 156,
+    "id": "gear_shield_11",
+    "name": "Mithril Shield",
+    "tier": 11,
+    "slot": "shield",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_shield_11.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 157,
+    "id": "gear_helm_11",
+    "name": "Mithril Helm",
+    "tier": 11,
+    "slot": "helm",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_helm_11.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 158,
+    "id": "gear_chest_11",
+    "name": "Mithril Chest",
+    "tier": 11,
+    "slot": "chest",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_chest_11.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 159,
+    "id": "gear_legs_11",
+    "name": "Mithril Legs",
+    "tier": 11,
+    "slot": "legs",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_legs_11.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 160,
+    "id": "gear_gloves_11",
+    "name": "Mithril Gloves",
+    "tier": 11,
+    "slot": "gloves",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_gloves_11.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 161,
+    "id": "gear_boots_11",
+    "name": "Mithril Boots",
+    "tier": 11,
+    "slot": "boots",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_boots_11.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 162,
+    "id": "gear_amulet_11",
+    "name": "Amber Amulet",
+    "tier": 11,
+    "slot": "amulet",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_amulet_11.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 163,
+    "id": "gear_ring_11",
+    "name": "Amber Ring",
+    "tier": 11,
+    "slot": "ring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_ring_11.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 164,
+    "id": "gear_earring_11",
+    "name": "Amber Earring",
+    "tier": 11,
+    "slot": "earring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_earring_11.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 165,
+    "id": "hidden_11",
+    "name": "Amber Farewell",
+    "tier": 11,
+    "slot": "sword",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/hidden_11.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 166,
+    "id": "gear_sword_12",
+    "name": "Adamant Sword",
+    "tier": 12,
+    "slot": "sword",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_sword_12.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 167,
+    "id": "gear_axe_12",
+    "name": "Adamant Axe",
+    "tier": 12,
+    "slot": "axe",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_axe_12.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 168,
+    "id": "gear_dagger_12",
+    "name": "Adamant Dagger",
+    "tier": 12,
+    "slot": "dagger",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_dagger_12.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 169,
+    "id": "gear_bow_12",
+    "name": "Witchhazel Bow",
+    "tier": 12,
+    "slot": "bow",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_bow_12.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 170,
+    "id": "gear_staff_12",
+    "name": "Witchhazel Staff",
+    "tier": 12,
+    "slot": "staff",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_staff_12.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 171,
+    "id": "gear_shield_12",
+    "name": "Adamant Shield",
+    "tier": 12,
+    "slot": "shield",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_shield_12.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 172,
+    "id": "gear_helm_12",
+    "name": "Adamant Helm",
+    "tier": 12,
+    "slot": "helm",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_helm_12.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 173,
+    "id": "gear_chest_12",
+    "name": "Adamant Chest",
+    "tier": 12,
+    "slot": "chest",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_chest_12.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 174,
+    "id": "gear_legs_12",
+    "name": "Adamant Legs",
+    "tier": 12,
+    "slot": "legs",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_legs_12.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 175,
+    "id": "gear_gloves_12",
+    "name": "Adamant Gloves",
+    "tier": 12,
+    "slot": "gloves",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_gloves_12.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 176,
+    "id": "gear_boots_12",
+    "name": "Adamant Boots",
+    "tier": 12,
+    "slot": "boots",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_boots_12.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 177,
+    "id": "gear_amulet_12",
+    "name": "Opal Amulet",
+    "tier": 12,
+    "slot": "amulet",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_amulet_12.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 178,
+    "id": "gear_ring_12",
+    "name": "Opal Ring",
+    "tier": 12,
+    "slot": "ring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_ring_12.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 179,
+    "id": "gear_earring_12",
+    "name": "Opal Earring",
+    "tier": 12,
+    "slot": "earring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_earring_12.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 180,
+    "id": "hidden_12",
+    "name": "The Unkind Joke",
+    "tier": 12,
+    "slot": "axe",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/hidden_12.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 181,
+    "id": "gear_sword_13",
+    "name": "Mooniron Sword",
+    "tier": 13,
+    "slot": "sword",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_sword_13.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 182,
+    "id": "gear_axe_13",
+    "name": "Mooniron Axe",
+    "tier": 13,
+    "slot": "axe",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_axe_13.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 183,
+    "id": "gear_dagger_13",
+    "name": "Mooniron Dagger",
+    "tier": 13,
+    "slot": "dagger",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_dagger_13.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 184,
+    "id": "gear_bow_13",
+    "name": "Moonwillow Bow",
+    "tier": 13,
+    "slot": "bow",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_bow_13.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 185,
+    "id": "gear_staff_13",
+    "name": "Moonwillow Staff",
+    "tier": 13,
+    "slot": "staff",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_staff_13.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 186,
+    "id": "gear_shield_13",
+    "name": "Mooniron Shield",
+    "tier": 13,
+    "slot": "shield",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_shield_13.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 187,
+    "id": "gear_helm_13",
+    "name": "Mooniron Helm",
+    "tier": 13,
+    "slot": "helm",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_helm_13.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 188,
+    "id": "gear_chest_13",
+    "name": "Mooniron Chest",
+    "tier": 13,
+    "slot": "chest",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_chest_13.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 189,
+    "id": "gear_legs_13",
+    "name": "Mooniron Legs",
+    "tier": 13,
+    "slot": "legs",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_legs_13.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 190,
+    "id": "gear_gloves_13",
+    "name": "Mooniron Gloves",
+    "tier": 13,
+    "slot": "gloves",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_gloves_13.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 191,
+    "id": "gear_boots_13",
+    "name": "Mooniron Boots",
+    "tier": 13,
+    "slot": "boots",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_boots_13.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 192,
+    "id": "gear_amulet_13",
+    "name": "Moonstone Amulet",
+    "tier": 13,
+    "slot": "amulet",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_amulet_13.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 193,
+    "id": "gear_ring_13",
+    "name": "Moonstone Ring",
+    "tier": 13,
+    "slot": "ring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_ring_13.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 194,
+    "id": "gear_earring_13",
+    "name": "Moonstone Earring",
+    "tier": 13,
+    "slot": "earring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_earring_13.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 195,
+    "id": "hidden_13",
+    "name": "Hunter\u2019s Lost Moon",
+    "tier": 13,
+    "slot": "dagger",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/hidden_13.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 196,
+    "id": "gear_sword_14",
+    "name": "Sunsteel Sword",
+    "tier": 14,
+    "slot": "sword",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_sword_14.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 197,
+    "id": "gear_axe_14",
+    "name": "Sunsteel Axe",
+    "tier": 14,
+    "slot": "axe",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_axe_14.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 198,
+    "id": "gear_dagger_14",
+    "name": "Sunsteel Dagger",
+    "tier": 14,
+    "slot": "dagger",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_dagger_14.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 199,
+    "id": "gear_bow_14",
+    "name": "Sunwood Bow",
+    "tier": 14,
+    "slot": "bow",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_bow_14.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 200,
+    "id": "gear_staff_14",
+    "name": "Sunwood Staff",
+    "tier": 14,
+    "slot": "staff",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_staff_14.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 201,
+    "id": "gear_shield_14",
+    "name": "Sunsteel Shield",
+    "tier": 14,
+    "slot": "shield",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_shield_14.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 202,
+    "id": "gear_helm_14",
+    "name": "Sunsteel Helm",
+    "tier": 14,
+    "slot": "helm",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_helm_14.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 203,
+    "id": "gear_chest_14",
+    "name": "Sunsteel Chest",
+    "tier": 14,
+    "slot": "chest",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_chest_14.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 204,
+    "id": "gear_legs_14",
+    "name": "Sunsteel Legs",
+    "tier": 14,
+    "slot": "legs",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_legs_14.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 205,
+    "id": "gear_gloves_14",
+    "name": "Sunsteel Gloves",
+    "tier": 14,
+    "slot": "gloves",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_gloves_14.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 206,
+    "id": "gear_boots_14",
+    "name": "Sunsteel Boots",
+    "tier": 14,
+    "slot": "boots",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_boots_14.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 207,
+    "id": "gear_amulet_14",
+    "name": "Sunstone Amulet",
+    "tier": 14,
+    "slot": "amulet",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_amulet_14.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 208,
+    "id": "gear_ring_14",
+    "name": "Sunstone Ring",
+    "tier": 14,
+    "slot": "ring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_ring_14.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 209,
+    "id": "gear_earring_14",
+    "name": "Sunstone Earring",
+    "tier": 14,
+    "slot": "earring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_earring_14.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 210,
+    "id": "hidden_14",
+    "name": "Sunless Crownblade",
+    "tier": 14,
+    "slot": "bow",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/hidden_14.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 211,
+    "id": "gear_sword_15",
+    "name": "Voidiron Sword",
+    "tier": 15,
+    "slot": "sword",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_sword_15.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 212,
+    "id": "gear_axe_15",
+    "name": "Voidiron Axe",
+    "tier": 15,
+    "slot": "axe",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_axe_15.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 213,
+    "id": "gear_dagger_15",
+    "name": "Voidiron Dagger",
+    "tier": 15,
+    "slot": "dagger",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_dagger_15.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 214,
+    "id": "gear_bow_15",
+    "name": "Voidroot Bow",
+    "tier": 15,
+    "slot": "bow",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_bow_15.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 215,
+    "id": "gear_staff_15",
+    "name": "Voidroot Staff",
+    "tier": 15,
+    "slot": "staff",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_staff_15.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 216,
+    "id": "gear_shield_15",
+    "name": "Voidiron Shield",
+    "tier": 15,
+    "slot": "shield",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_shield_15.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 217,
+    "id": "gear_helm_15",
+    "name": "Voidiron Helm",
+    "tier": 15,
+    "slot": "helm",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_helm_15.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 218,
+    "id": "gear_chest_15",
+    "name": "Voidiron Chest",
+    "tier": 15,
+    "slot": "chest",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_chest_15.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 219,
+    "id": "gear_legs_15",
+    "name": "Voidiron Legs",
+    "tier": 15,
+    "slot": "legs",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_legs_15.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 220,
+    "id": "gear_gloves_15",
+    "name": "Voidiron Gloves",
+    "tier": 15,
+    "slot": "gloves",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_gloves_15.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 221,
+    "id": "gear_boots_15",
+    "name": "Voidiron Boots",
+    "tier": 15,
+    "slot": "boots",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_boots_15.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 222,
+    "id": "gear_amulet_15",
+    "name": "Void Obsidian Amulet",
+    "tier": 15,
+    "slot": "amulet",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_amulet_15.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 223,
+    "id": "gear_ring_15",
+    "name": "Void Obsidian Ring",
+    "tier": 15,
+    "slot": "ring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_ring_15.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 224,
+    "id": "gear_earring_15",
+    "name": "Void Obsidian Earring",
+    "tier": 15,
+    "slot": "earring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_earring_15.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 225,
+    "id": "hidden_15",
+    "name": "Hunger Beyond",
+    "tier": 15,
+    "slot": "staff",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/hidden_15.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 226,
+    "id": "gear_sword_16",
+    "name": "Astralite Sword",
+    "tier": 16,
+    "slot": "sword",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_sword_16.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 227,
+    "id": "gear_axe_16",
+    "name": "Astralite Axe",
+    "tier": 16,
+    "slot": "axe",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_axe_16.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 228,
+    "id": "gear_dagger_16",
+    "name": "Astralite Dagger",
+    "tier": 16,
+    "slot": "dagger",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_dagger_16.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 229,
+    "id": "gear_bow_16",
+    "name": "Starbough Bow",
+    "tier": 16,
+    "slot": "bow",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_bow_16.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 230,
+    "id": "gear_staff_16",
+    "name": "Starbough Staff",
+    "tier": 16,
+    "slot": "staff",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_staff_16.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "04"
+  },
+  {
+    "index": 231,
+    "id": "gear_shield_16",
+    "name": "Astralite Shield",
+    "tier": 16,
+    "slot": "shield",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_shield_16.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 232,
+    "id": "gear_helm_16",
+    "name": "Astralite Helm",
+    "tier": 16,
+    "slot": "helm",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_helm_16.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 233,
+    "id": "gear_chest_16",
+    "name": "Astralite Chest",
+    "tier": 16,
+    "slot": "chest",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_chest_16.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 234,
+    "id": "gear_legs_16",
+    "name": "Astralite Legs",
+    "tier": 16,
+    "slot": "legs",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_legs_16.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 235,
+    "id": "gear_gloves_16",
+    "name": "Astralite Gloves",
+    "tier": 16,
+    "slot": "gloves",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_gloves_16.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 236,
+    "id": "gear_boots_16",
+    "name": "Astralite Boots",
+    "tier": 16,
+    "slot": "boots",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_boots_16.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 237,
+    "id": "gear_amulet_16",
+    "name": "Astral Beryl Amulet",
+    "tier": 16,
+    "slot": "amulet",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_amulet_16.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 238,
+    "id": "gear_ring_16",
+    "name": "Astral Beryl Ring",
+    "tier": 16,
+    "slot": "ring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_ring_16.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 239,
+    "id": "gear_earring_16",
+    "name": "Astral Beryl Earring",
+    "tier": 16,
+    "slot": "earring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_earring_16.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 240,
+    "id": "hidden_16",
+    "name": "Constellation\u2019s Fall",
+    "tier": 16,
+    "slot": "sword",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/hidden_16.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 241,
+    "id": "gear_sword_17",
+    "name": "Dragonite Sword",
+    "tier": 17,
+    "slot": "sword",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_sword_17.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 242,
+    "id": "gear_axe_17",
+    "name": "Dragonite Axe",
+    "tier": 17,
+    "slot": "axe",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_axe_17.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 243,
+    "id": "gear_dagger_17",
+    "name": "Dragonite Dagger",
+    "tier": 17,
+    "slot": "dagger",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_dagger_17.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 244,
+    "id": "gear_bow_17",
+    "name": "Dragonwood Bow",
+    "tier": 17,
+    "slot": "bow",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_bow_17.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 245,
+    "id": "gear_staff_17",
+    "name": "Dragonwood Staff",
+    "tier": 17,
+    "slot": "staff",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_staff_17.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 246,
+    "id": "gear_shield_17",
+    "name": "Dragonite Shield",
+    "tier": 17,
+    "slot": "shield",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_shield_17.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 247,
+    "id": "gear_helm_17",
+    "name": "Dragonite Helm",
+    "tier": 17,
+    "slot": "helm",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_helm_17.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 248,
+    "id": "gear_chest_17",
+    "name": "Dragonite Chest",
+    "tier": 17,
+    "slot": "chest",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_chest_17.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 249,
+    "id": "gear_legs_17",
+    "name": "Dragonite Legs",
+    "tier": 17,
+    "slot": "legs",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_legs_17.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 250,
+    "id": "gear_gloves_17",
+    "name": "Dragonite Gloves",
+    "tier": 17,
+    "slot": "gloves",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_gloves_17.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 251,
+    "id": "gear_boots_17",
+    "name": "Dragonite Boots",
+    "tier": 17,
+    "slot": "boots",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_boots_17.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 252,
+    "id": "gear_amulet_17",
+    "name": "Dragon Garnet Amulet",
+    "tier": 17,
+    "slot": "amulet",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_amulet_17.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 253,
+    "id": "gear_ring_17",
+    "name": "Dragon Garnet Ring",
+    "tier": 17,
+    "slot": "ring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_ring_17.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 254,
+    "id": "gear_earring_17",
+    "name": "Dragon Garnet Earring",
+    "tier": 17,
+    "slot": "earring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_earring_17.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 255,
+    "id": "hidden_17",
+    "name": "Varkhoss\u2019s Regret",
+    "tier": 17,
+    "slot": "axe",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/hidden_17.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 256,
+    "id": "gear_sword_18",
+    "name": "Godglass Sword",
+    "tier": 18,
+    "slot": "sword",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_sword_18.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 257,
+    "id": "gear_axe_18",
+    "name": "Godglass Axe",
+    "tier": 18,
+    "slot": "axe",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_axe_18.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 258,
+    "id": "gear_dagger_18",
+    "name": "Godglass Dagger",
+    "tier": 18,
+    "slot": "dagger",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_dagger_18.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 259,
+    "id": "gear_bow_18",
+    "name": "Godroot Bow",
+    "tier": 18,
+    "slot": "bow",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_bow_18.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 260,
+    "id": "gear_staff_18",
+    "name": "Godroot Staff",
+    "tier": 18,
+    "slot": "staff",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_staff_18.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 261,
+    "id": "gear_shield_18",
+    "name": "Godglass Shield",
+    "tier": 18,
+    "slot": "shield",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_shield_18.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 262,
+    "id": "gear_helm_18",
+    "name": "Godglass Helm",
+    "tier": 18,
+    "slot": "helm",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_helm_18.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 263,
+    "id": "gear_chest_18",
+    "name": "Godglass Chest",
+    "tier": 18,
+    "slot": "chest",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_chest_18.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 264,
+    "id": "gear_legs_18",
+    "name": "Godglass Legs",
+    "tier": 18,
+    "slot": "legs",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_legs_18.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 265,
+    "id": "gear_gloves_18",
+    "name": "Godglass Gloves",
+    "tier": 18,
+    "slot": "gloves",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_gloves_18.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 266,
+    "id": "gear_boots_18",
+    "name": "Godglass Boots",
+    "tier": 18,
+    "slot": "boots",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_boots_18.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 267,
+    "id": "gear_amulet_18",
+    "name": "Divine Prism Amulet",
+    "tier": 18,
+    "slot": "amulet",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_amulet_18.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 268,
+    "id": "gear_ring_18",
+    "name": "Divine Prism Ring",
+    "tier": 18,
+    "slot": "ring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_ring_18.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 269,
+    "id": "gear_earring_18",
+    "name": "Divine Prism Earring",
+    "tier": 18,
+    "slot": "earring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_earring_18.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 270,
+    "id": "hidden_18",
+    "name": "Prayer Without a God",
+    "tier": 18,
+    "slot": "dagger",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/hidden_18.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 271,
+    "id": "gear_sword_19",
+    "name": "Aetherium Sword",
+    "tier": 19,
+    "slot": "sword",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_sword_19.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 272,
+    "id": "gear_axe_19",
+    "name": "Aetherium Axe",
+    "tier": 19,
+    "slot": "axe",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_axe_19.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 273,
+    "id": "gear_dagger_19",
+    "name": "Aetherium Dagger",
+    "tier": 19,
+    "slot": "dagger",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_dagger_19.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 274,
+    "id": "gear_bow_19",
+    "name": "Aetherbloom Bow",
+    "tier": 19,
+    "slot": "bow",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_bow_19.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 275,
+    "id": "gear_staff_19",
+    "name": "Aetherbloom Staff",
+    "tier": 19,
+    "slot": "staff",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_staff_19.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 276,
+    "id": "gear_shield_19",
+    "name": "Aetherium Shield",
+    "tier": 19,
+    "slot": "shield",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_shield_19.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 277,
+    "id": "gear_helm_19",
+    "name": "Aetherium Helm",
+    "tier": 19,
+    "slot": "helm",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_helm_19.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 278,
+    "id": "gear_chest_19",
+    "name": "Aetherium Chest",
+    "tier": 19,
+    "slot": "chest",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_chest_19.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 279,
+    "id": "gear_legs_19",
+    "name": "Aetherium Legs",
+    "tier": 19,
+    "slot": "legs",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_legs_19.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 280,
+    "id": "gear_gloves_19",
+    "name": "Aetherium Gloves",
+    "tier": 19,
+    "slot": "gloves",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_gloves_19.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 281,
+    "id": "gear_boots_19",
+    "name": "Aetherium Boots",
+    "tier": 19,
+    "slot": "boots",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_boots_19.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 282,
+    "id": "gear_amulet_19",
+    "name": "Aether Crystal Amulet",
+    "tier": 19,
+    "slot": "amulet",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_amulet_19.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 283,
+    "id": "gear_ring_19",
+    "name": "Aether Crystal Ring",
+    "tier": 19,
+    "slot": "ring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_ring_19.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 284,
+    "id": "gear_earring_19",
+    "name": "Aether Crystal Earring",
+    "tier": 19,
+    "slot": "earring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_earring_19.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 285,
+    "id": "hidden_19",
+    "name": "Coil of Becoming",
+    "tier": 19,
+    "slot": "bow",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/hidden_19.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 286,
+    "id": "gear_sword_20",
+    "name": "Worldheart Sword",
+    "tier": 20,
+    "slot": "sword",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_sword_20.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 287,
+    "id": "gear_axe_20",
+    "name": "Worldheart Axe",
+    "tier": 20,
+    "slot": "axe",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_axe_20.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 288,
+    "id": "gear_dagger_20",
+    "name": "Worldheart Dagger",
+    "tier": 20,
+    "slot": "dagger",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_dagger_20.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 289,
+    "id": "gear_bow_20",
+    "name": "Worldtree Bow",
+    "tier": 20,
+    "slot": "bow",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_bow_20.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 290,
+    "id": "gear_staff_20",
+    "name": "Worldtree Staff",
+    "tier": 20,
+    "slot": "staff",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_staff_20.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 291,
+    "id": "gear_shield_20",
+    "name": "Worldheart Shield",
+    "tier": 20,
+    "slot": "shield",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_shield_20.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 292,
+    "id": "gear_helm_20",
+    "name": "Worldheart Helm",
+    "tier": 20,
+    "slot": "helm",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_helm_20.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 293,
+    "id": "gear_chest_20",
+    "name": "Worldheart Chest",
+    "tier": 20,
+    "slot": "chest",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_chest_20.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 294,
+    "id": "gear_legs_20",
+    "name": "Worldheart Legs",
+    "tier": 20,
+    "slot": "legs",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_legs_20.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 295,
+    "id": "gear_gloves_20",
+    "name": "Worldheart Gloves",
+    "tier": 20,
+    "slot": "gloves",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_gloves_20.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 296,
+    "id": "gear_boots_20",
+    "name": "Worldheart Boots",
+    "tier": 20,
+    "slot": "boots",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_boots_20.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 297,
+    "id": "gear_amulet_20",
+    "name": "Worldheart Diamond Amulet",
+    "tier": 20,
+    "slot": "amulet",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_amulet_20.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 298,
+    "id": "gear_ring_20",
+    "name": "Worldheart Diamond Ring",
+    "tier": 20,
+    "slot": "ring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_ring_20.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 299,
+    "id": "gear_earring_20",
+    "name": "Worldheart Diamond Earring",
+    "tier": 20,
+    "slot": "earring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_earring_20.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 300,
+    "id": "hidden_20",
+    "name": "Root of All Roads",
+    "tier": 20,
+    "slot": "staff",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/hidden_20.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "05"
+  },
+  {
+    "index": 415,
+    "id": "gear_obsidian_foundry_normal_01_01",
+    "name": "Houndplate Greaves",
+    "tier": 11,
+    "slot": "legs",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_obsidian_foundry_normal_01_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 416,
+    "id": "gear_obsidian_foundry_normal_02_01",
+    "name": "Bellows Buckler",
+    "tier": 11,
+    "slot": "shield",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_obsidian_foundry_normal_02_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 417,
+    "id": "gear_obsidian_foundry_normal_03_01",
+    "name": "Emberweave Gloves",
+    "tier": 11,
+    "slot": "gloves",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_obsidian_foundry_normal_03_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 418,
+    "id": "gear_obsidian_foundry_normal_04_01",
+    "name": "Slagshell Helm",
+    "tier": 11,
+    "slot": "helm",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_obsidian_foundry_normal_04_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 419,
+    "id": "gear_obsidian_foundry_elite_01_01",
+    "name": "Obsidian Staff",
+    "tier": 12,
+    "slot": "staff",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_obsidian_foundry_elite_01_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 420,
+    "id": "gear_obsidian_foundry_elite_01_02",
+    "name": "Juggernaut Plate",
+    "tier": 12,
+    "slot": "chest",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_obsidian_foundry_elite_01_02.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 421,
+    "id": "gear_obsidian_foundry_elite_02_01",
+    "name": "Crucible Bow",
+    "tier": 12,
+    "slot": "bow",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_obsidian_foundry_elite_02_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 422,
+    "id": "gear_obsidian_foundry_elite_02_02",
+    "name": "Seer's Ashen Boots",
+    "tier": 12,
+    "slot": "boots",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_obsidian_foundry_elite_02_02.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 423,
+    "id": "gear_obsidian_foundry_elite_03_01",
+    "name": "Executioner's Blade",
+    "tier": 12,
+    "slot": "sword",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_obsidian_foundry_elite_03_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 424,
+    "id": "gear_obsidian_foundry_elite_03_02",
+    "name": "Sootstep Gauntlets",
+    "tier": 12,
+    "slot": "gloves",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_obsidian_foundry_elite_03_02.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 425,
+    "id": "gear_obsidian_foundry_elite_04_01",
+    "name": "Marshal's Rivet Dagger",
+    "tier": 12,
+    "slot": "dagger",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_obsidian_foundry_elite_04_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 426,
+    "id": "gear_obsidian_foundry_elite_04_02",
+    "name": "Forgeheart Bulwark",
+    "tier": 12,
+    "slot": "shield",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_obsidian_foundry_elite_04_02.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 427,
+    "id": "gear_obsidian_foundry_boss_01_01",
+    "name": "Anvilborn Sword",
+    "tier": 12,
+    "slot": "sword",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_obsidian_foundry_boss_01_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 428,
+    "id": "gear_obsidian_foundry_boss_01_02",
+    "name": "Worldforge Cuirass",
+    "tier": 12,
+    "slot": "chest",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_obsidian_foundry_boss_01_02.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 429,
+    "id": "gear_obsidian_foundry_boss_01_03",
+    "name": "Anvil Heart Amulet",
+    "tier": 12,
+    "slot": "amulet",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_obsidian_foundry_boss_01_03.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 430,
+    "id": "gear_obsidian_foundry_boss_01_04",
+    "name": "Hammerspark Earrings",
+    "tier": 12,
+    "slot": "earring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_obsidian_foundry_boss_01_04.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 431,
+    "id": "gear_obsidian_foundry_boss_02_01",
+    "name": "Emperor's Cinder Axe",
+    "tier": 12,
+    "slot": "axe",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_obsidian_foundry_boss_02_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 432,
+    "id": "gear_obsidian_foundry_boss_02_02",
+    "name": "Cinderguard Greaves",
+    "tier": 12,
+    "slot": "legs",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_obsidian_foundry_boss_02_02.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 433,
+    "id": "gear_obsidian_foundry_boss_02_03",
+    "name": "Ember Crown Ring",
+    "tier": 12,
+    "slot": "ring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_obsidian_foundry_boss_02_03.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 434,
+    "id": "gear_moonveil_necropolis_normal_01_01",
+    "name": "Gravebound Greaves",
+    "tier": 13,
+    "slot": "legs",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_moonveil_necropolis_normal_01_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 435,
+    "id": "gear_moonveil_necropolis_normal_02_01",
+    "name": "Moonbat Wing Shield",
+    "tier": 13,
+    "slot": "shield",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_moonveil_necropolis_normal_02_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 436,
+    "id": "gear_moonveil_necropolis_normal_03_01",
+    "name": "Wailing Wraps",
+    "tier": 13,
+    "slot": "gloves",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_moonveil_necropolis_normal_03_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 437,
+    "id": "gear_moonveil_necropolis_normal_04_01",
+    "name": "Skulker's Cowl",
+    "tier": 13,
+    "slot": "helm",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_moonveil_necropolis_normal_04_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 438,
+    "id": "gear_moonveil_necropolis_elite_01_01",
+    "name": "Mausoleum Staff",
+    "tier": 14,
+    "slot": "staff",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_moonveil_necropolis_elite_01_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 439,
+    "id": "gear_moonveil_necropolis_elite_01_02",
+    "name": "Guardian's Tomb Plate",
+    "tier": 14,
+    "slot": "chest",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_moonveil_necropolis_elite_01_02.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 440,
+    "id": "gear_moonveil_necropolis_elite_02_01",
+    "name": "Necromancer's Bonebow",
+    "tier": 14,
+    "slot": "bow",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_moonveil_necropolis_elite_02_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 441,
+    "id": "gear_moonveil_necropolis_elite_02_02",
+    "name": "Moonveil Slippers",
+    "tier": 14,
+    "slot": "boots",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_moonveil_necropolis_elite_02_02.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 442,
+    "id": "gear_moonveil_necropolis_elite_03_01",
+    "name": "Gravewind Blade",
+    "tier": 14,
+    "slot": "sword",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_moonveil_necropolis_elite_03_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 443,
+    "id": "gear_moonveil_necropolis_elite_03_02",
+    "name": "Assassin's Grave Gloves",
+    "tier": 14,
+    "slot": "gloves",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_moonveil_necropolis_elite_03_02.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 444,
+    "id": "gear_moonveil_necropolis_elite_04_01",
+    "name": "Crypt Lord's Stiletto",
+    "tier": 14,
+    "slot": "dagger",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_moonveil_necropolis_elite_04_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 445,
+    "id": "gear_moonveil_necropolis_elite_04_02",
+    "name": "Cryptstone Shield",
+    "tier": 14,
+    "slot": "shield",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_moonveil_necropolis_elite_04_02.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 446,
+    "id": "gear_moonveil_necropolis_boss_01_01",
+    "name": "Regent's Pale Sword",
+    "tier": 14,
+    "slot": "sword",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_moonveil_necropolis_boss_01_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 447,
+    "id": "gear_moonveil_necropolis_boss_01_02",
+    "name": "Pale Court Mail",
+    "tier": 14,
+    "slot": "chest",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_moonveil_necropolis_boss_01_02.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 448,
+    "id": "gear_moonveil_necropolis_boss_01_03",
+    "name": "Regent's Locket",
+    "tier": 14,
+    "slot": "amulet",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_moonveil_necropolis_boss_01_03.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 449,
+    "id": "gear_moonveil_necropolis_boss_01_04",
+    "name": "Moonpale Earrings",
+    "tier": 14,
+    "slot": "earring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_moonveil_necropolis_boss_01_04.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 450,
+    "id": "gear_moonveil_necropolis_boss_02_01",
+    "name": "Moon Eater Axe",
+    "tier": 14,
+    "slot": "axe",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_moonveil_necropolis_boss_02_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 451,
+    "id": "gear_moonveil_necropolis_boss_02_02",
+    "name": "Eclipse Greaves",
+    "tier": 14,
+    "slot": "legs",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_moonveil_necropolis_boss_02_02.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 452,
+    "id": "gear_moonveil_necropolis_boss_02_03",
+    "name": "Devoured Moon Ring",
+    "tier": 14,
+    "slot": "ring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_moonveil_necropolis_boss_02_03.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 453,
+    "id": "gear_verdant_expanse_normal_01_01",
+    "name": "Gorillahide Greaves",
+    "tier": 15,
+    "slot": "legs",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_verdant_expanse_normal_01_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 454,
+    "id": "gear_verdant_expanse_normal_02_01",
+    "name": "Mantis Shell Shield",
+    "tier": 15,
+    "slot": "shield",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_verdant_expanse_normal_02_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 455,
+    "id": "gear_verdant_expanse_normal_03_01",
+    "name": "Bloomweave Gloves",
+    "tier": 15,
+    "slot": "gloves",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_verdant_expanse_normal_03_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 456,
+    "id": "gear_verdant_expanse_normal_04_01",
+    "name": "Thorncat Hood",
+    "tier": 15,
+    "slot": "helm",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_verdant_expanse_normal_04_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 457,
+    "id": "gear_verdant_expanse_elite_01_01",
+    "name": "Ironbark Staff",
+    "tier": 16,
+    "slot": "staff",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_verdant_expanse_elite_01_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 458,
+    "id": "gear_verdant_expanse_elite_01_02",
+    "name": "Elderbark Cuirass",
+    "tier": 16,
+    "slot": "chest",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_verdant_expanse_elite_01_02.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 459,
+    "id": "gear_verdant_expanse_elite_02_01",
+    "name": "Venombloom Bow",
+    "tier": 16,
+    "slot": "bow",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_verdant_expanse_elite_02_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 460,
+    "id": "gear_verdant_expanse_elite_02_02",
+    "name": "Seer's Petal Boots",
+    "tier": 16,
+    "slot": "boots",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_verdant_expanse_elite_02_02.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 461,
+    "id": "gear_verdant_expanse_elite_03_01",
+    "name": "Razorvine Blade",
+    "tier": 16,
+    "slot": "sword",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_verdant_expanse_elite_03_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 462,
+    "id": "gear_verdant_expanse_elite_03_02",
+    "name": "Panther Claw Grips",
+    "tier": 16,
+    "slot": "gloves",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_verdant_expanse_elite_03_02.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 463,
+    "id": "gear_verdant_expanse_elite_04_01",
+    "name": "Warchief's Fang Dagger",
+    "tier": 16,
+    "slot": "dagger",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_verdant_expanse_elite_04_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 464,
+    "id": "gear_verdant_expanse_elite_04_02",
+    "name": "Primal Hide Shield",
+    "tier": 16,
+    "slot": "shield",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_verdant_expanse_elite_04_02.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 465,
+    "id": "gear_verdant_expanse_boss_01_01",
+    "name": "Rootking Blade",
+    "tier": 16,
+    "slot": "sword",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_verdant_expanse_boss_01_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 466,
+    "id": "gear_verdant_expanse_boss_01_02",
+    "name": "Heartwood Mail",
+    "tier": 16,
+    "slot": "chest",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_verdant_expanse_boss_01_02.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 467,
+    "id": "gear_verdant_expanse_boss_01_03",
+    "name": "Seed of Ages Amulet",
+    "tier": 16,
+    "slot": "amulet",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_verdant_expanse_boss_01_03.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 468,
+    "id": "gear_verdant_expanse_boss_01_04",
+    "name": "Rootcurl Earrings",
+    "tier": 16,
+    "slot": "earring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_verdant_expanse_boss_01_04.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 469,
+    "id": "gear_verdant_expanse_boss_02_01",
+    "name": "Verdant Maw Axe",
+    "tier": 16,
+    "slot": "axe",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_verdant_expanse_boss_02_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 470,
+    "id": "gear_verdant_expanse_boss_02_02",
+    "name": "Mawvine Greaves",
+    "tier": 16,
+    "slot": "legs",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_verdant_expanse_boss_02_02.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 471,
+    "id": "gear_verdant_expanse_boss_02_03",
+    "name": "Overgrowth Ring",
+    "tier": 16,
+    "slot": "ring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_verdant_expanse_boss_02_03.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 472,
+    "id": "gear_crystal_rift_normal_01_01",
+    "name": "Quartzplate Greaves",
+    "tier": 17,
+    "slot": "legs",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_crystal_rift_normal_01_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 473,
+    "id": "gear_crystal_rift_normal_02_01",
+    "name": "Shardwing Shield",
+    "tier": 17,
+    "slot": "shield",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_crystal_rift_normal_02_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 474,
+    "id": "gear_crystal_rift_normal_03_01",
+    "name": "Refraction Gloves",
+    "tier": 17,
+    "slot": "gloves",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_crystal_rift_normal_03_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 475,
+    "id": "gear_crystal_rift_normal_04_01",
+    "name": "Glint Helm",
+    "tier": 17,
+    "slot": "helm",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_crystal_rift_normal_04_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 476,
+    "id": "gear_crystal_rift_elite_01_01",
+    "name": "Prismatic Staff",
+    "tier": 18,
+    "slot": "staff",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_crystal_rift_elite_01_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 477,
+    "id": "gear_crystal_rift_elite_01_02",
+    "name": "Bulwark Crystal Plate",
+    "tier": 18,
+    "slot": "chest",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_crystal_rift_elite_01_02.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 478,
+    "id": "gear_crystal_rift_elite_02_01",
+    "name": "Choirsong Bow",
+    "tier": 18,
+    "slot": "bow",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_crystal_rift_elite_02_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 479,
+    "id": "gear_crystal_rift_elite_02_02",
+    "name": "Shardstep Boots",
+    "tier": 18,
+    "slot": "boots",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_crystal_rift_elite_02_02.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 480,
+    "id": "gear_crystal_rift_elite_03_01",
+    "name": "Riftclaw Blade",
+    "tier": 18,
+    "slot": "sword",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_crystal_rift_elite_03_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 481,
+    "id": "gear_crystal_rift_elite_03_02",
+    "name": "Prowler Grips",
+    "tier": 18,
+    "slot": "gloves",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_crystal_rift_elite_03_02.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 482,
+    "id": "gear_crystal_rift_elite_04_01",
+    "name": "Warden's Shard Dagger",
+    "tier": 18,
+    "slot": "dagger",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_crystal_rift_elite_04_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 483,
+    "id": "gear_crystal_rift_elite_04_02",
+    "name": "Crystal Warden Shield",
+    "tier": 18,
+    "slot": "shield",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_crystal_rift_elite_04_02.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 484,
+    "id": "gear_crystal_rift_boss_01_01",
+    "name": "Crystal King's Sword",
+    "tier": 18,
+    "slot": "sword",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_crystal_rift_boss_01_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 485,
+    "id": "gear_crystal_rift_boss_01_02",
+    "name": "Faceted Royal Mail",
+    "tier": 18,
+    "slot": "chest",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_crystal_rift_boss_01_02.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 486,
+    "id": "gear_crystal_rift_boss_01_03",
+    "name": "Kingsprism Amulet",
+    "tier": 18,
+    "slot": "amulet",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_crystal_rift_boss_01_03.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 487,
+    "id": "gear_crystal_rift_boss_01_04",
+    "name": "Facet Earrings",
+    "tier": 18,
+    "slot": "earring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_crystal_rift_boss_01_04.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 488,
+    "id": "gear_crystal_rift_boss_02_01",
+    "name": "Riftsplitter Axe",
+    "tier": 18,
+    "slot": "axe",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_crystal_rift_boss_02_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 489,
+    "id": "gear_crystal_rift_boss_02_02",
+    "name": "Sovereign Greaves",
+    "tier": 18,
+    "slot": "legs",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_crystal_rift_boss_02_02.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 490,
+    "id": "gear_crystal_rift_boss_02_03",
+    "name": "Ring of the Rift",
+    "tier": 18,
+    "slot": "ring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_crystal_rift_boss_02_03.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 491,
+    "id": "gear_voidborne_citadel_normal_01_01",
+    "name": "Voidplate Greaves",
+    "tier": 19,
+    "slot": "legs",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_voidborne_citadel_normal_01_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 492,
+    "id": "gear_voidborne_citadel_normal_02_01",
+    "name": "Imp Horn Buckler",
+    "tier": 19,
+    "slot": "shield",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_voidborne_citadel_normal_02_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 493,
+    "id": "gear_voidborne_citadel_normal_03_01",
+    "name": "Adept's Shadow Gloves",
+    "tier": 19,
+    "slot": "gloves",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_voidborne_citadel_normal_03_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 494,
+    "id": "gear_voidborne_citadel_normal_04_01",
+    "name": "Houndskull Helm",
+    "tier": 19,
+    "slot": "helm",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_voidborne_citadel_normal_04_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 495,
+    "id": "gear_voidborne_citadel_elite_01_01",
+    "name": "Citadel Staff",
+    "tier": 19,
+    "slot": "staff",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_voidborne_citadel_elite_01_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 496,
+    "id": "gear_voidborne_citadel_elite_01_02",
+    "name": "Bulwark Voidmail",
+    "tier": 19,
+    "slot": "chest",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_voidborne_citadel_elite_01_02.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 497,
+    "id": "gear_voidborne_citadel_elite_02_01",
+    "name": "Cantor's Hymnbow",
+    "tier": 19,
+    "slot": "bow",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_voidborne_citadel_elite_02_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 498,
+    "id": "gear_voidborne_citadel_elite_02_02",
+    "name": "Void Cantor Boots",
+    "tier": 19,
+    "slot": "boots",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_voidborne_citadel_elite_02_02.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 499,
+    "id": "gear_voidborne_citadel_elite_03_01",
+    "name": "Nightrift Blade",
+    "tier": 19,
+    "slot": "sword",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_voidborne_citadel_elite_03_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 500,
+    "id": "gear_voidborne_citadel_elite_03_02",
+    "name": "Riftstalker Grips",
+    "tier": 19,
+    "slot": "gloves",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_voidborne_citadel_elite_03_02.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 501,
+    "id": "gear_voidborne_citadel_elite_04_01",
+    "name": "Dread Dagger",
+    "tier": 19,
+    "slot": "dagger",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_voidborne_citadel_elite_04_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 502,
+    "id": "gear_voidborne_citadel_elite_04_02",
+    "name": "Marshal's Dread Shield",
+    "tier": 19,
+    "slot": "shield",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_voidborne_citadel_elite_04_02.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 503,
+    "id": "gear_voidborne_citadel_boss_01_01",
+    "name": "Null Commander's Blade",
+    "tier": 19,
+    "slot": "sword",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_voidborne_citadel_boss_01_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 504,
+    "id": "gear_voidborne_citadel_boss_01_02",
+    "name": "Nullplate Cuirass",
+    "tier": 19,
+    "slot": "chest",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_voidborne_citadel_boss_01_02.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 505,
+    "id": "gear_voidborne_citadel_boss_01_03",
+    "name": "Null Sigil Amulet",
+    "tier": 19,
+    "slot": "amulet",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_voidborne_citadel_boss_01_03.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 506,
+    "id": "gear_voidborne_citadel_boss_01_04",
+    "name": "Commander's Earrings",
+    "tier": 19,
+    "slot": "earring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_voidborne_citadel_boss_01_04.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 507,
+    "id": "gear_voidborne_citadel_boss_02_01",
+    "name": "Herald's Void Axe",
+    "tier": 19,
+    "slot": "axe",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_voidborne_citadel_boss_02_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 508,
+    "id": "gear_voidborne_citadel_boss_02_02",
+    "name": "Voidwalk Greaves",
+    "tier": 19,
+    "slot": "legs",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_voidborne_citadel_boss_02_02.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 509,
+    "id": "gear_voidborne_citadel_boss_02_03",
+    "name": "Herald's Ring",
+    "tier": 19,
+    "slot": "ring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_voidborne_citadel_boss_02_03.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 510,
+    "id": "gear_astral_wastes_normal_01_01",
+    "name": "Carapace Greaves",
+    "tier": 19,
+    "slot": "legs",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_astral_wastes_normal_01_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 511,
+    "id": "gear_astral_wastes_normal_02_01",
+    "name": "Wisplight Shield",
+    "tier": 19,
+    "slot": "shield",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_astral_wastes_normal_02_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 512,
+    "id": "gear_astral_wastes_normal_03_01",
+    "name": "Acolyte's Starwraps",
+    "tier": 19,
+    "slot": "gloves",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_astral_wastes_normal_03_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 513,
+    "id": "gear_astral_wastes_normal_04_01",
+    "name": "Riftstalker Helm",
+    "tier": 19,
+    "slot": "helm",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_astral_wastes_normal_04_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 514,
+    "id": "gear_astral_wastes_elite_01_01",
+    "name": "Eclipse Staff",
+    "tier": 20,
+    "slot": "staff",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_astral_wastes_elite_01_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 515,
+    "id": "gear_astral_wastes_elite_01_02",
+    "name": "Arbiter's Eclipse Plate",
+    "tier": 20,
+    "slot": "chest",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_astral_wastes_elite_01_02.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 516,
+    "id": "gear_astral_wastes_elite_02_01",
+    "name": "Seer's Starbow",
+    "tier": 20,
+    "slot": "bow",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_astral_wastes_elite_02_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 517,
+    "id": "gear_astral_wastes_elite_02_02",
+    "name": "Astral Treads",
+    "tier": 20,
+    "slot": "boots",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_astral_wastes_elite_02_02.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 518,
+    "id": "gear_astral_wastes_elite_03_01",
+    "name": "Phaseclaw Blade",
+    "tier": 20,
+    "slot": "sword",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_astral_wastes_elite_03_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 519,
+    "id": "gear_astral_wastes_elite_03_02",
+    "name": "Phase Grips",
+    "tier": 20,
+    "slot": "gloves",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_astral_wastes_elite_03_02.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 520,
+    "id": "gear_astral_wastes_elite_04_01",
+    "name": "Starforged Dirk",
+    "tier": 20,
+    "slot": "dagger",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_astral_wastes_elite_04_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 521,
+    "id": "gear_astral_wastes_elite_04_02",
+    "name": "Executioner's Starshield",
+    "tier": 20,
+    "slot": "shield",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_astral_wastes_elite_04_02.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 522,
+    "id": "gear_astral_wastes_boss_01_01",
+    "name": "Devourer's Fang",
+    "tier": 20,
+    "slot": "sword",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_astral_wastes_boss_01_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 523,
+    "id": "gear_astral_wastes_boss_01_02",
+    "name": "Event Horizon Mail",
+    "tier": 20,
+    "slot": "chest",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_astral_wastes_boss_01_02.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 524,
+    "id": "gear_astral_wastes_boss_01_03",
+    "name": "Singularity Amulet",
+    "tier": 20,
+    "slot": "amulet",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_astral_wastes_boss_01_03.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 525,
+    "id": "gear_astral_wastes_boss_01_04",
+    "name": "Starhunger Earrings",
+    "tier": 20,
+    "slot": "earring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_astral_wastes_boss_01_04.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 526,
+    "id": "gear_astral_wastes_boss_02_01",
+    "name": "Last Light Axe",
+    "tier": 20,
+    "slot": "axe",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_astral_wastes_boss_02_01.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 527,
+    "id": "gear_astral_wastes_boss_02_02",
+    "name": "Dying Star Greaves",
+    "tier": 20,
+    "slot": "legs",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_astral_wastes_boss_02_02.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  },
+  {
+    "index": 528,
+    "id": "gear_astral_wastes_boss_02_03",
+    "name": "Ring of the Last Star",
+    "tier": 20,
+    "slot": "ring",
+    "art_status": "render_verified",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "svg": "svg/gear_astral_wastes_boss_02_03.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "batch": "06",
+    "identity_status": "provisional_placeholder"
+  }
+]

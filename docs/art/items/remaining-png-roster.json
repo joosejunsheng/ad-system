@@ -1,0 +1,2164 @@
+[
+  {
+    "id": "bar_01",
+    "name": "Copper Bar",
+    "family": "bar",
+    "tier": 1,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 8,
+    "svg": "svg/bar_01.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "food_01",
+    "name": "Pond Minnow Broth",
+    "family": "food",
+    "tier": 1,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 9,
+    "svg": "svg/food_01.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "bar_02",
+    "name": "Tin Bar",
+    "family": "bar",
+    "tier": 2,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 18,
+    "svg": "svg/bar_02.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "food_02",
+    "name": "Brook Perch Skewers",
+    "family": "food",
+    "tier": 2,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 19,
+    "svg": "svg/food_02.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "bar_03",
+    "name": "Iron Bar",
+    "family": "bar",
+    "tier": 3,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 28,
+    "svg": "svg/bar_03.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "food_03",
+    "name": "River Trout Stew",
+    "family": "food",
+    "tier": 3,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 29,
+    "svg": "svg/food_03.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "bar_04",
+    "name": "Coalstone Bar",
+    "family": "bar",
+    "tier": 4,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 38,
+    "svg": "svg/bar_04.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "food_04",
+    "name": "Silver Carp Pie",
+    "family": "food",
+    "tier": 4,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 39,
+    "svg": "svg/food_04.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "potion_04",
+    "name": "Honeybell Essence",
+    "family": "potion",
+    "tier": 4,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 40,
+    "svg": "svg/potion_04.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "bar_05",
+    "name": "Silver Bar",
+    "family": "bar",
+    "tier": 5,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 48,
+    "svg": "svg/bar_05.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "food_05",
+    "name": "Redfin Bass Broth",
+    "family": "food",
+    "tier": 5,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 49,
+    "svg": "svg/food_05.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "potion_05",
+    "name": "Foxsage Tonic",
+    "family": "potion",
+    "tier": 5,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 50,
+    "svg": "svg/potion_05.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "bar_06",
+    "name": "Gold Bar",
+    "family": "bar",
+    "tier": 6,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 58,
+    "svg": "svg/bar_06.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "food_06",
+    "name": "Marsh Eel Skewers",
+    "family": "food",
+    "tier": 6,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 59,
+    "svg": "svg/food_06.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "potion_06",
+    "name": "Riverbalm Elixir",
+    "family": "potion",
+    "tier": 6,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 60,
+    "svg": "svg/potion_06.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "bar_07",
+    "name": "Cobalt Bar",
+    "family": "bar",
+    "tier": 7,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 68,
+    "svg": "svg/bar_07.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "food_07",
+    "name": "Lake Salmon Stew",
+    "family": "food",
+    "tier": 7,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 69,
+    "svg": "svg/food_07.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "potion_07",
+    "name": "Thornmoss Draught",
+    "family": "potion",
+    "tier": 7,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 70,
+    "svg": "svg/potion_07.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "bar_08",
+    "name": "Nickel Bar",
+    "family": "bar",
+    "tier": 8,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 78,
+    "svg": "svg/bar_08.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "food_08",
+    "name": "Stone Catfish Pie",
+    "family": "food",
+    "tier": 8,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 79,
+    "svg": "svg/food_08.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "potion_08",
+    "name": "Cinderfern Essence",
+    "family": "potion",
+    "tier": 8,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 80,
+    "svg": "svg/potion_08.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "bar_09",
+    "name": "Chromite Bar",
+    "family": "bar",
+    "tier": 9,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 88,
+    "svg": "svg/bar_09.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "food_09",
+    "name": "Bluegill Bream Broth",
+    "family": "food",
+    "tier": 9,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 89,
+    "svg": "svg/food_09.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "potion_09",
+    "name": "Bluecap Tonic",
+    "family": "potion",
+    "tier": 9,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 90,
+    "svg": "svg/potion_09.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "bar_10",
+    "name": "Titanium Bar",
+    "family": "bar",
+    "tier": 10,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 98,
+    "svg": "svg/bar_10.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "food_10",
+    "name": "Ironjaw Pike Skewers",
+    "family": "food",
+    "tier": 10,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 99,
+    "svg": "svg/food_10.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "potion_10",
+    "name": "Silvernettle Elixir",
+    "family": "potion",
+    "tier": 10,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 100,
+    "svg": "svg/potion_10.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "ore_11",
+    "name": "Mithril Ore",
+    "family": "ore",
+    "tier": 11,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 101,
+    "svg": "svg/ore_11.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "herb_11",
+    "name": "Amberlotus",
+    "family": "herb",
+    "tier": 11,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 103,
+    "svg": "svg/herb_11.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "bar_11",
+    "name": "Mithril Bar",
+    "family": "bar",
+    "tier": 11,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 108,
+    "svg": "svg/bar_11.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "food_11",
+    "name": "Amber Koi Stew",
+    "family": "food",
+    "tier": 11,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 109,
+    "svg": "svg/food_11.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "potion_11",
+    "name": "Amberlotus Draught",
+    "family": "potion",
+    "tier": 11,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 110,
+    "svg": "svg/potion_11.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "ore_12",
+    "name": "Adamant Ore",
+    "family": "ore",
+    "tier": 12,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 111,
+    "svg": "svg/ore_12.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "herb_12",
+    "name": "Witchbloom",
+    "family": "herb",
+    "tier": 12,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 113,
+    "svg": "svg/herb_12.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "gem_12",
+    "name": "Opal",
+    "family": "gem",
+    "tier": 12,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 115,
+    "svg": "svg/gem_12.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "hide_12",
+    "name": "Hex Panther Hide",
+    "family": "hide",
+    "tier": 12,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 116,
+    "svg": "svg/hide_12.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "fibre_12",
+    "name": "Witch Thread",
+    "family": "fibre",
+    "tier": 12,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 117,
+    "svg": "svg/fibre_12.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "bar_12",
+    "name": "Adamant Bar",
+    "family": "bar",
+    "tier": 12,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 118,
+    "svg": "svg/bar_12.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "food_12",
+    "name": "Witchwater Loach Pie",
+    "family": "food",
+    "tier": 12,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 119,
+    "svg": "svg/food_12.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "potion_12",
+    "name": "Witchbloom Essence",
+    "family": "potion",
+    "tier": 12,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 120,
+    "svg": "svg/potion_12.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "ore_13",
+    "name": "Mooniron Ore",
+    "family": "ore",
+    "tier": 13,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 121,
+    "svg": "svg/ore_13.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "herb_13",
+    "name": "Moonpetal",
+    "family": "herb",
+    "tier": 13,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 123,
+    "svg": "svg/herb_13.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "gem_13",
+    "name": "Moonstone",
+    "family": "gem",
+    "tier": 13,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 125,
+    "svg": "svg/gem_13.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "hide_13",
+    "name": "Moon Lynx Hide",
+    "family": "hide",
+    "tier": 13,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 126,
+    "svg": "svg/hide_13.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "fibre_13",
+    "name": "Moon Linen",
+    "family": "fibre",
+    "tier": 13,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 127,
+    "svg": "svg/fibre_13.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "bar_13",
+    "name": "Mooniron Bar",
+    "family": "bar",
+    "tier": 13,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 128,
+    "svg": "svg/bar_13.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "food_13",
+    "name": "Moon Carp Broth",
+    "family": "food",
+    "tier": 13,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 129,
+    "svg": "svg/food_13.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "potion_13",
+    "name": "Moonpetal Tonic",
+    "family": "potion",
+    "tier": 13,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 130,
+    "svg": "svg/potion_13.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "ore_14",
+    "name": "Sunsteel Ore",
+    "family": "ore",
+    "tier": 14,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 131,
+    "svg": "svg/ore_14.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "herb_14",
+    "name": "Sunorchid",
+    "family": "herb",
+    "tier": 14,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 133,
+    "svg": "svg/herb_14.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "gem_14",
+    "name": "Sunstone",
+    "family": "gem",
+    "tier": 14,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 135,
+    "svg": "svg/gem_14.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "hide_14",
+    "name": "Sun Lion Hide",
+    "family": "hide",
+    "tier": 14,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 136,
+    "svg": "svg/hide_14.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "fibre_14",
+    "name": "Sun Cotton",
+    "family": "fibre",
+    "tier": 14,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 137,
+    "svg": "svg/fibre_14.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "bar_14",
+    "name": "Sunsteel Bar",
+    "family": "bar",
+    "tier": 14,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 138,
+    "svg": "svg/bar_14.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "food_14",
+    "name": "Sunscale Tuna Skewers",
+    "family": "food",
+    "tier": 14,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 139,
+    "svg": "svg/food_14.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "potion_14",
+    "name": "Sunorchid Elixir",
+    "family": "potion",
+    "tier": 14,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 140,
+    "svg": "svg/potion_14.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "ore_15",
+    "name": "Voidiron Ore",
+    "family": "ore",
+    "tier": 15,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 141,
+    "svg": "svg/ore_15.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "herb_15",
+    "name": "Voidmoss",
+    "family": "herb",
+    "tier": 15,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 143,
+    "svg": "svg/herb_15.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "gem_15",
+    "name": "Void Obsidian",
+    "family": "gem",
+    "tier": 15,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 145,
+    "svg": "svg/gem_15.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "hide_15",
+    "name": "Void Stalker Hide",
+    "family": "hide",
+    "tier": 15,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 146,
+    "svg": "svg/hide_15.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "fibre_15",
+    "name": "Void Fibre",
+    "family": "fibre",
+    "tier": 15,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 147,
+    "svg": "svg/fibre_15.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "bar_15",
+    "name": "Voidiron Bar",
+    "family": "bar",
+    "tier": 15,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 148,
+    "svg": "svg/bar_15.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "food_15",
+    "name": "Void Eel Stew",
+    "family": "food",
+    "tier": 15,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 149,
+    "svg": "svg/food_15.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "potion_15",
+    "name": "Voidmoss Draught",
+    "family": "potion",
+    "tier": 15,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 150,
+    "svg": "svg/potion_15.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "ore_16",
+    "name": "Astralite Ore",
+    "family": "ore",
+    "tier": 16,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 151,
+    "svg": "svg/ore_16.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "herb_16",
+    "name": "Starflower",
+    "family": "herb",
+    "tier": 16,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 153,
+    "svg": "svg/herb_16.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "gem_16",
+    "name": "Astral Beryl",
+    "family": "gem",
+    "tier": 16,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 155,
+    "svg": "svg/gem_16.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "hide_16",
+    "name": "Star Wyrm Hide",
+    "family": "hide",
+    "tier": 16,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 156,
+    "svg": "svg/hide_16.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "fibre_16",
+    "name": "Star Silk",
+    "family": "fibre",
+    "tier": 16,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 157,
+    "svg": "svg/fibre_16.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "bar_16",
+    "name": "Astralite Bar",
+    "family": "bar",
+    "tier": 16,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 158,
+    "svg": "svg/bar_16.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "food_16",
+    "name": "Starfin Pie",
+    "family": "food",
+    "tier": 16,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 159,
+    "svg": "svg/food_16.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "potion_16",
+    "name": "Starflower Essence",
+    "family": "potion",
+    "tier": 16,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 160,
+    "svg": "svg/potion_16.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "ore_17",
+    "name": "Dragonite Ore",
+    "family": "ore",
+    "tier": 17,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 161,
+    "svg": "svg/ore_17.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "herb_17",
+    "name": "Dragonbasil",
+    "family": "herb",
+    "tier": 17,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 163,
+    "svg": "svg/herb_17.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "gem_17",
+    "name": "Dragon Garnet",
+    "family": "gem",
+    "tier": 17,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 165,
+    "svg": "svg/gem_17.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "hide_17",
+    "name": "Ancient Dragon Hide",
+    "family": "hide",
+    "tier": 17,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 166,
+    "svg": "svg/hide_17.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "fibre_17",
+    "name": "Dragon Floss",
+    "family": "fibre",
+    "tier": 17,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 167,
+    "svg": "svg/fibre_17.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "bar_17",
+    "name": "Dragonite Bar",
+    "family": "bar",
+    "tier": 17,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 168,
+    "svg": "svg/bar_17.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "food_17",
+    "name": "Dragon Gar Broth",
+    "family": "food",
+    "tier": 17,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 169,
+    "svg": "svg/food_17.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "potion_17",
+    "name": "Dragonbasil Tonic",
+    "family": "potion",
+    "tier": 17,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 170,
+    "svg": "svg/potion_17.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "ore_18",
+    "name": "Godglass Ore",
+    "family": "ore",
+    "tier": 18,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 171,
+    "svg": "svg/ore_18.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "herb_18",
+    "name": "Godtear",
+    "family": "herb",
+    "tier": 18,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 173,
+    "svg": "svg/herb_18.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "gem_18",
+    "name": "Divine Prism",
+    "family": "gem",
+    "tier": 18,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 175,
+    "svg": "svg/gem_18.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "hide_18",
+    "name": "Temple Chimera Hide",
+    "family": "hide",
+    "tier": 18,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 176,
+    "svg": "svg/hide_18.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "fibre_18",
+    "name": "Sacred Linen",
+    "family": "fibre",
+    "tier": 18,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 177,
+    "svg": "svg/fibre_18.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "bar_18",
+    "name": "Godglass Bar",
+    "family": "bar",
+    "tier": 18,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 178,
+    "svg": "svg/bar_18.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "food_18",
+    "name": "Sacred Marlin Skewers",
+    "family": "food",
+    "tier": 18,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 179,
+    "svg": "svg/food_18.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "potion_18",
+    "name": "Godtear Elixir",
+    "family": "potion",
+    "tier": 18,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 180,
+    "svg": "svg/potion_18.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "ore_19",
+    "name": "Aetherium Ore",
+    "family": "ore",
+    "tier": 19,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 181,
+    "svg": "svg/ore_19.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "herb_19",
+    "name": "Aetherlotus",
+    "family": "herb",
+    "tier": 19,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 183,
+    "svg": "svg/herb_19.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "gem_19",
+    "name": "Aether Crystal",
+    "family": "gem",
+    "tier": 19,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 185,
+    "svg": "svg/gem_19.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "hide_19",
+    "name": "Aether Serpent Hide",
+    "family": "hide",
+    "tier": 19,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 186,
+    "svg": "svg/hide_19.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "fibre_19",
+    "name": "Aether Thread",
+    "family": "fibre",
+    "tier": 19,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 187,
+    "svg": "svg/fibre_19.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "bar_19",
+    "name": "Aetherium Bar",
+    "family": "bar",
+    "tier": 19,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 188,
+    "svg": "svg/bar_19.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "food_19",
+    "name": "Aether Skate Stew",
+    "family": "food",
+    "tier": 19,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 189,
+    "svg": "svg/food_19.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "potion_19",
+    "name": "Aetherlotus Draught",
+    "family": "potion",
+    "tier": 19,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 190,
+    "svg": "svg/potion_19.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "ore_20",
+    "name": "Worldheart Ore",
+    "family": "ore",
+    "tier": 20,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 191,
+    "svg": "svg/ore_20.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "herb_20",
+    "name": "Worldseed",
+    "family": "herb",
+    "tier": 20,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 193,
+    "svg": "svg/herb_20.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "gem_20",
+    "name": "Worldheart Diamond",
+    "family": "gem",
+    "tier": 20,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 195,
+    "svg": "svg/gem_20.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "hide_20",
+    "name": "Worldroot Behemoth Hide",
+    "family": "hide",
+    "tier": 20,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 196,
+    "svg": "svg/hide_20.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "fibre_20",
+    "name": "Worldweave",
+    "family": "fibre",
+    "tier": 20,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 197,
+    "svg": "svg/fibre_20.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "bar_20",
+    "name": "Worldheart Bar",
+    "family": "bar",
+    "tier": 20,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 198,
+    "svg": "svg/bar_20.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "food_20",
+    "name": "Worldsea Leviathan Fry Pie",
+    "family": "food",
+    "tier": 20,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 199,
+    "svg": "svg/food_20.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "potion_20",
+    "name": "Worldseed Essence",
+    "family": "potion",
+    "tier": 20,
+    "source": "data/content/resources.json",
+    "art_status": "render_verified",
+    "index": 200,
+    "svg": "svg/potion_20.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "id": "trade_writ",
+    "name": "Trade Writ",
+    "family": "writ",
+    "tier": null,
+    "source": "data/content/trade_items.json",
+    "art_status": "render_verified",
+    "availability": "proposed_only",
+    "index": 207,
+    "svg": "svg/trade_writ.svg",
+    "review_status": "awaiting_user_review",
+    "integration_status": "frontend_mapped_verified",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ]
+  },
+  {
+    "index": 208,
+    "id": "aether_dust",
+    "runtime_id": "aether_dust",
+    "name": "Aether Dust",
+    "family": "currency",
+    "tier": null,
+    "source": "ad-backend runtime definitions",
+    "art_status": "render_verified",
+    "svg": "svg/aether_dust.svg",
+    "png_sizes": [
+      40,
+      64,
+      128,
+      256
+    ],
+    "integration_status": "frontend_mapped",
+    "review_status": "awaiting_user_review"
+  },
+  {
+    "index": 224,
+    "id": "sigil_obsidian_foundry",
+    "name": "Obsidian Foundry Boss Sigil",
+    "family": "sigil",
+    "tier": null,
+    "zone_id": "obsidian_foundry",
+    "source": "data/content/boss_challenges.json",
+    "art_status": "svg_final",
+    "svg": "svg/sigil_obsidian_foundry.svg",
+    "png_sizes": [],
+    "integration_status": "frontend_mapped_verified",
+    "review_status": "awaiting_user_review"
+  },
+  {
+    "index": 225,
+    "id": "trophy_world_anvil_fragment",
+    "name": "World Anvil Fragment",
+    "family": "trophy",
+    "tier": null,
+    "zone_id": "obsidian_foundry",
+    "source": "data/content/boss_challenges.json",
+    "art_status": "svg_final",
+    "svg": "svg/trophy_world_anvil_fragment.svg",
+    "png_sizes": [],
+    "integration_status": "frontend_mapped_verified",
+    "review_status": "awaiting_user_review"
+  },
+  {
+    "index": 226,
+    "id": "trophy_cinder_emperor_ember",
+    "name": "Cinder Emperor Ember",
+    "family": "trophy",
+    "tier": null,
+    "zone_id": "obsidian_foundry",
+    "source": "data/content/boss_challenges.json",
+    "art_status": "svg_final",
+    "svg": "svg/trophy_cinder_emperor_ember.svg",
+    "png_sizes": [],
+    "integration_status": "frontend_mapped_verified",
+    "review_status": "awaiting_user_review"
+  },
+  {
+    "index": 227,
+    "id": "sigil_moonveil_necropolis",
+    "name": "Moonveil Necropolis Boss Sigil",
+    "family": "sigil",
+    "tier": null,
+    "zone_id": "moonveil_necropolis",
+    "source": "data/content/boss_challenges.json",
+    "art_status": "svg_final",
+    "svg": "svg/sigil_moonveil_necropolis.svg",
+    "png_sizes": [],
+    "integration_status": "frontend_mapped_verified",
+    "review_status": "awaiting_user_review"
+  },
+  {
+    "index": 228,
+    "id": "trophy_pale_regent_sceptre",
+    "name": "Pale Regent's Sceptre",
+    "family": "trophy",
+    "tier": null,
+    "zone_id": "moonveil_necropolis",
+    "source": "data/content/boss_challenges.json",
+    "art_status": "svg_final",
+    "svg": "svg/trophy_pale_regent_sceptre.svg",
+    "png_sizes": [],
+    "integration_status": "frontend_mapped_verified",
+    "review_status": "awaiting_user_review"
+  },
+  {
+    "index": 229,
+    "id": "trophy_moon_eater_eye",
+    "name": "Moon Eater Eye",
+    "family": "trophy",
+    "tier": null,
+    "zone_id": "moonveil_necropolis",
+    "source": "data/content/boss_challenges.json",
+    "art_status": "svg_final",
+    "svg": "svg/trophy_moon_eater_eye.svg",
+    "png_sizes": [],
+    "integration_status": "frontend_mapped_verified",
+    "review_status": "awaiting_user_review"
+  },
+  {
+    "index": 230,
+    "id": "sigil_verdant_expanse",
+    "name": "Verdant Expanse Boss Sigil",
+    "family": "sigil",
+    "tier": null,
+    "zone_id": "verdant_expanse",
+    "source": "data/content/boss_challenges.json",
+    "art_status": "svg_final",
+    "svg": "svg/sigil_verdant_expanse.svg",
+    "png_sizes": [],
+    "integration_status": "frontend_mapped_verified",
+    "review_status": "awaiting_user_review"
+  },
+  {
+    "index": 231,
+    "id": "trophy_root_king_heartwood",
+    "name": "Root King's Heartwood",
+    "family": "trophy",
+    "tier": null,
+    "zone_id": "verdant_expanse",
+    "source": "data/content/boss_challenges.json",
+    "art_status": "svg_final",
+    "svg": "svg/trophy_root_king_heartwood.svg",
+    "png_sizes": [],
+    "integration_status": "frontend_mapped_verified",
+    "review_status": "awaiting_user_review"
+  },
+  {
+    "index": 232,
+    "id": "trophy_verdant_maw_tusk",
+    "name": "Verdant Maw Tusk",
+    "family": "trophy",
+    "tier": null,
+    "zone_id": "verdant_expanse",
+    "source": "data/content/boss_challenges.json",
+    "art_status": "svg_final",
+    "svg": "svg/trophy_verdant_maw_tusk.svg",
+    "png_sizes": [],
+    "integration_status": "frontend_mapped_verified",
+    "review_status": "awaiting_user_review"
+  },
+  {
+    "index": 233,
+    "id": "sigil_crystal_rift",
+    "name": "Crystal Rift Boss Sigil",
+    "family": "sigil",
+    "tier": null,
+    "zone_id": "crystal_rift",
+    "source": "data/content/boss_challenges.json",
+    "art_status": "svg_final",
+    "svg": "svg/sigil_crystal_rift.svg",
+    "png_sizes": [],
+    "integration_status": "frontend_mapped_verified",
+    "review_status": "awaiting_user_review"
+  },
+  {
+    "index": 234,
+    "id": "trophy_crystal_king_prism",
+    "name": "Crystal King's Prism",
+    "family": "trophy",
+    "tier": null,
+    "zone_id": "crystal_rift",
+    "source": "data/content/boss_challenges.json",
+    "art_status": "svg_final",
+    "svg": "svg/trophy_crystal_king_prism.svg",
+    "png_sizes": [],
+    "integration_status": "frontend_mapped_verified",
+    "review_status": "awaiting_user_review"
+  },
+  {
+    "index": 235,
+    "id": "trophy_rift_sovereign_core",
+    "name": "Rift Sovereign Core",
+    "family": "trophy",
+    "tier": null,
+    "zone_id": "crystal_rift",
+    "source": "data/content/boss_challenges.json",
+    "art_status": "svg_final",
+    "svg": "svg/trophy_rift_sovereign_core.svg",
+    "png_sizes": [],
+    "integration_status": "frontend_mapped_verified",
+    "review_status": "awaiting_user_review"
+  },
+  {
+    "index": 236,
+    "id": "sigil_voidborne_citadel",
+    "name": "Voidborne Citadel Boss Sigil",
+    "family": "sigil",
+    "tier": null,
+    "zone_id": "voidborne_citadel",
+    "source": "data/content/boss_challenges.json",
+    "art_status": "svg_final",
+    "svg": "svg/sigil_voidborne_citadel.svg",
+    "png_sizes": [],
+    "integration_status": "frontend_mapped_verified",
+    "review_status": "awaiting_user_review"
+  },
+  {
+    "index": 237,
+    "id": "trophy_null_commander_banner",
+    "name": "Null Commander's Banner",
+    "family": "trophy",
+    "tier": null,
+    "zone_id": "voidborne_citadel",
+    "source": "data/content/boss_challenges.json",
+    "art_status": "svg_final",
+    "svg": "svg/trophy_null_commander_banner.svg",
+    "png_sizes": [],
+    "integration_status": "frontend_mapped_verified",
+    "review_status": "awaiting_user_review"
+  },
+  {
+    "index": 238,
+    "id": "trophy_void_herald_horn",
+    "name": "Void Herald's Horn",
+    "family": "trophy",
+    "tier": null,
+    "zone_id": "voidborne_citadel",
+    "source": "data/content/boss_challenges.json",
+    "art_status": "svg_final",
+    "svg": "svg/trophy_void_herald_horn.svg",
+    "png_sizes": [],
+    "integration_status": "frontend_mapped_verified",
+    "review_status": "awaiting_user_review"
+  },
+  {
+    "index": 239,
+    "id": "sigil_astral_wastes",
+    "name": "Astral Wastes Boss Sigil",
+    "family": "sigil",
+    "tier": null,
+    "zone_id": "astral_wastes",
+    "source": "data/content/boss_challenges.json",
+    "art_status": "svg_final",
+    "svg": "svg/sigil_astral_wastes.svg",
+    "png_sizes": [],
+    "integration_status": "frontend_mapped_verified",
+    "review_status": "awaiting_user_review"
+  },
+  {
+    "index": 240,
+    "id": "trophy_astral_devourer_maw",
+    "name": "Astral Devourer's Maw",
+    "family": "trophy",
+    "tier": null,
+    "zone_id": "astral_wastes",
+    "source": "data/content/boss_challenges.json",
+    "art_status": "svg_final",
+    "svg": "svg/trophy_astral_devourer_maw.svg",
+    "png_sizes": [],
+    "integration_status": "frontend_mapped_verified",
+    "review_status": "awaiting_user_review"
+  },
+  {
+    "index": 241,
+    "id": "trophy_last_star_ember",
+    "name": "Last Star Ember",
+    "family": "trophy",
+    "tier": null,
+    "zone_id": "astral_wastes",
+    "source": "data/content/boss_challenges.json",
+    "art_status": "svg_final",
+    "svg": "svg/trophy_last_star_ember.svg",
+    "png_sizes": [],
+    "integration_status": "frontend_mapped_verified",
+    "review_status": "awaiting_user_review"
+  }
+]

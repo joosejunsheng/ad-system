@@ -1,5 +1,14 @@
 # Project progress
 
+### 2026-12-20 — Remaining item and equipment raster artwork
+
+Completed all 124 remaining stack-item and 372 equipment SVG replacements. Built-in image generation produced 492 icons. With explicit user permission, Silver Dagger, Ash Bow, Amberwood Bow and Godglass Dagger were locally recolored after service rejections, preserving original dimensions and alpha. Existing PNG art was reused. Crafted tiers retain their base slot designs.
+
+Full PNG masters and per-item generation records are stored under docs/art/items and docs/art/equipment. Runtime PNG and 256px WebP copies are installed, 992 source/runtime SVGs are archived, and the current workspace format manifest was refreshed. Searchable preview at /test/remaining-art.html.
+
+Verification passed for all 496 unique PNGs, chunk checksums, source/runtime equality and original archives. Production build passed with existing dynamic-import warnings. Browser spot review covered materials, food, potions and all remaining bows. No exhaustive visual review or authenticated gameplay test was performed. Complete locally, not deployed.
+
+
 ### 2026-12-20 — Tier 3–6 fallback crafting implemented and boss-checked
 
 - Added 56 active recipes (84 total), server-validated compatible primary attributes for tiers 3–6, and exact stat/equip previews in Crafting. Existing tier 1–2 output remains unchanged; instant crafting still grants no XP and preserves atomic debit, replay and combat locks. No framework/schema change.
