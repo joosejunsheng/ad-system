@@ -1,5 +1,11 @@
 # Project progress
 
+### 2026-12-20 — Illustrated activity cards and skill scenery
+
+Generated six full-color skill landscapes and transparent Willow/Birch tree PNGs. Installed shared scenery for Now and timed skill HUDs; hunting/boss cards use their region, Starweaving reuses the observatory, and Next Goal carries its objective region. Added Starweaving navigation from Now. Trees follow wood_01/wood_02. Archived seven replaced SVG scenes, preserved full PNG masters and generation prompts in docs/art/skill-scenes. Other skill actors and higher-tier trees retain existing placeholders.
+
+Frontend build and all four existing next-goal tests passed. Browser sample-data preview checked all seven skill backgrounds, Willow/Birch switching, Starweaving card navigation and 390px mobile layout without horizontal overflow. PNG alpha verified. Existing build bundle/dynamic-import warnings remain. No live account or deployment used. Complete locally; next step is player review. Scoped commits preserve concurrent gameplay/UI work.
+
 ### 2026-12-20 — Colorful character visages and Sanctuary polish
 
 Remade all six existing character visages with built-in image generation, retaining identities and silhouettes with distinct full-color palettes. Saved PNG masters, prompts and archived the original monochrome WebPs in docs/art/visages. Shared 640px runtime WebPs update selection, profile and combat portraits. Added a gold portrait frame at desktop/mobile sizes.
