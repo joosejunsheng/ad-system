@@ -1,5 +1,12 @@
 # Project progress
 
+### 2026-12-20 — Combat star damage direction
+
+- Founder requested damage instead of Combat gold/material buffs. Recorded decision 160 and revised the benefits proposal to Weapon XP, Relic XP and Might branches; proposed two five-rank damage nodes total +5% damage.
+- Defined damage eligibility, one-time application, endgame relevance and indirect economic impact. No runtime changes. Boss/Farm balance simulation remains required; +5% is unapproved balance.
+- Verification: reviewed all Combat benefit references in the revised proposal and staged whitespace check. Next: validate zero/max Starweaving against encounter balance before implementation.
+
+
 ### 2026-12-20 — Fully completable Starweaving benefits proposal
 
 - Founder confirmed every node can eventually be maxed, with all earned benefits permanently active together. Recorded decision 158 and added `docs/gameplay/STARWEAVING_BENEFITS.md`, linked from Starweaving.

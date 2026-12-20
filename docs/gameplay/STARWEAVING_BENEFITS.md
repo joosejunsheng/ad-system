@@ -24,7 +24,7 @@ These are total rewards for each finished star, including its signature nodes—
 | Alchemy | 10% shorter cycles; 5% ingredient preservation; +5% expected potion output; +15% Alchemy XP |
 | Crafting idle training | 10% shorter training cycles; 5% training-material preservation; +15% training XP |
 | Enhancing idle training, when available | 10% shorter training cycles; 5% training-material preservation; +15% training XP |
-| Combat | +15% expected XP for each attribute the encounter normally trains; +10% ordinary hunt gold; +10% expected ordinary hunt materials |
+| Combat | +15% expected XP for each attribute the encounter normally trains; +5% outgoing damage across Melee, Ranged and Magic; no gold/material bonuses |
 
 Smelting's instant production receives no bonus. A future separate Smelting training action could use the training-only package after its gameplay contract exists. No star modifies instant equipment crafting, enhancement odds, equipment quality or attempts. No self-buffing Starweaving star is proposed: studying the accelerator should not recursively accelerate itself.
 
@@ -67,9 +67,9 @@ Preservation returns that cycle's ordinary recipe/training ingredients after a s
 
 These effects improve food/potion supply without making individual food stronger or altering potion potency/duration/stacking. Training-only stars remain useful while levelling but have a finite completed purpose at 99; do not invent ongoing roll buffs just to keep them productive forever.
 
-## Combat: experience and spoils
+## Combat: experience and damage
 
-Keep the founder's weapon/relic structure. These nodes apply only to eligible won encounters; no combat duration, damage, defence, healing or win-chance modifier.
+Founder revision, 2026-12-20: replace gold/material benefits with damage. Keep the weapon/relic XP branches. XP applies to eligible won encounters; damage applies during combat. The damage direction is confirmed; +5% and its allocation below are proposed balance. This supersedes the earlier no-combat-power proposal. No direct combat-speed, defence or healing modifier.
 
 | Branch / node | Ranks | Each rank grants | Fully ranked |
 |---|---:|---|---|
@@ -77,17 +77,18 @@ Keep the founder's weapon/relic structure. These nodes apply only to eligible wo
 | Weapon — Battle Insight | 5 | +1% chance of an additional base weapon-attribute XP award | +5% expected |
 | Relic — Ancient Lessons | 5 | +2% base relic-attribute XP | +10% |
 | Relic — Relic Insight | 5 | +1% chance of an additional base relic-attribute XP award | +5% expected |
-| Spoils — Provisioner | 5 | +2% ordinary hunt gold | +10% |
-| Spoils — Resourceful Hunter | 5 | +1% ordinary hunt material quantities | +5% |
-| Spoils — Lucky Salvage | 5 | +1% chance of an extra copy of the base eligible material award | +5% expected |
+| Might — Celestial Force | 5 | +0.5 percentage points outgoing damage | +2.5% |
+| Might — Astral Power | 5 | +0.5 percentage points outgoing damage | another +2.5% |
 
 Calculate XP bonuses after the normal attribute split. No relic means its branch gives no reward; the normal weapon-only allocation still receives weapon bonuses. Mastered attributes discard XP as usual, without redistribution. If both slots train the same attribute, calculate each share once and combine; never multiply the entire award twice.
 
-Spoils affects only a whitelist of ordinary stackable Farm materials and Farm gold. It does not reroll loot tables or duplicate gear, sigils, trophies, first-clear rewards, quest rewards or World Boss rewards. A base award of zero remains zero. Ordinary XP bonuses may apply to an eligible boss win, but Spoils does not. Existing drop rules stay intact.
+Damage ranks add within Starweaving: multiplier = 1 + 0.005 × total purchased Might ranks, maximum 1.05. Apply once to eligible outgoing attack damage after ordinary offensive modifiers and before target mitigation, retaining existing rounding. Applies to Melee, Ranged and Magic in manual combat, Farm and implemented boss encounters. Do not multiply damage again for critical hits or secondary settlement. Future damage-over-time, reflected damage and World Boss integration require an explicit eligibility contract before activation. Snapshot the bonus at encounter/run start as with other Starweaving effects.
+
+No extra gold, materials, gear, sigils or trophies are awarded by these nodes. Damage can nevertheless improve survival, kills/hour and resource income indirectly; it changes the maximum combat power budget. Validate current boss contracts and Farm sustain with zero and maximum Starweaving, across supported weapon styles. No existing item stat cap or attribute cap is changed. Combination with other damage bonuses needs an explicit shared stacking contract before implementation.
 
 ## Progression and capstones
 
-Proposal: unlock the first node in each branch at Starweaving 1, and the second at 15. Permit node rank 1/2/3/4/5 at Starweaving 1/15/35/60/85 respectively; second nodes therefore begin at 15. Combat Lucky Salvage opens at 35. Deeper nodes need rank 1 of the preceding branch node. These gates spread gameplay benefits across the skill without demanding that every early node be maxed first.
+Proposal: unlock the first node in each branch at Starweaving 1, and the second at 15. Permit node rank 1/2/3/4/5 at Starweaving 1/15/35/60/85 respectively; second nodes therefore begin at 15. Deeper nodes need rank 1 of the preceding branch node. These gates spread gameplay benefits across the skill without demanding that every early node be maxed first.
 
 At level 99, fully purchasing a star unlocks its named **Ascended** capstone: a unique star appearance, activity effect and profile crest. It adds no hidden multiplier; the table already shows the full gameplay reward. Maxing all released stars grants **The Completed Firmament**, a title and Sanctuary sky decoration. Future stars add visibly separate completion achievements, preserving previously earned titles.
 
@@ -103,12 +104,12 @@ At full completion, before other systems:
 - Gathering and production XP/hour: 1.15 / 0.90 = **1.2778×**.
 - Cooking/Alchemy output/hour: 1.05 / 0.90 = **1.1667×**, if supplies last.
 - Cooking/Alchemy output per ingredient: 1.05 / 0.95 = **1.1053×**. Consumption/hour is 0.95 / 0.90 = 1.0556× baseline while continuously running, despite preservation.
-- Combat XP/eligible win: **1.15×** expected; ordinary hunt gold/materials: **1.10×** expected. Actual XP/hour also depends on encounter availability and success.
+- Combat XP/eligible win: **1.15×** expected; outgoing attack damage before mitigation: **1.05×**. Actual damage dealt and rewards/hour depend on mitigation, rounding, encounter duration and success; no direct loot multiplier.
 
-These totals include all nodes at once. Subscription, equipment, pets and other future systems require a combined balance simulation; this proposal does not resolve their stacking contract. Attribute XP acceleration changes when power is reached but not maximum attribute stats.
+These totals include all nodes at once. Subscription, equipment, pets and other future systems require a combined balance simulation; this proposal does not resolve their stacking contract. Attribute XP acceleration changes when power is reached; the new damage branch also raises combat power at equal attributes and gear and must be included in endgame balance.
 
-At target-skill 99, XP nodes remain owned but grant no overflow currency or extra levels. Gathering output/speed and production efficiency continue to benefit the economy; combat spoils remain useful. At Starweaving 99, unfinished trees remain studyable. When everything is purchased, the player is finished until new permanent content is authored. No prestige reset, forced daily attendance or infinite stat inflation is required to sustain the promise.
+At target-skill 99, XP nodes remain owned but grant no overflow currency or extra levels. Gathering output/speed and production efficiency continue to benefit the economy; combat damage remains useful. At Starweaving 99, unfinished trees remain studyable. When everything is purchased, the player is finished until new permanent content is authored. No prestige reset, forced daily attendance or infinite stat inflation is required to sustain the promise.
 
 ## Delivery and validation
 
-Design only. First implement a server-backed Fishing slice, then the other three preview stars; production stars follow their ready skill loops. Remaining stars are long-term scope. Verify each fully ranked total, all-nodes-simultaneously eligibility, level-99 purchases, attribute splits, empty awards, preservation exhaustion, snapshot behaviour and settlement retries. Compare no-study, focused-study and mixed-study progression before choosing costs. Economy and boss-accessibility simulations remain outstanding.
+Design only. First implement a server-backed Fishing slice, then the other three preview stars; production stars follow their ready skill loops. Remaining stars are long-term scope. Verify each fully ranked total, all-nodes-simultaneously eligibility, level-99 purchases, attribute splits, empty awards, preservation exhaustion, snapshot behaviour and settlement retries. Compare no-study, focused-study and mixed-study progression before choosing costs. Economy and boss-accessibility simulations remain outstanding, including zero/max damage comparisons and damage application exactly once.

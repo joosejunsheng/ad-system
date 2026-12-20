@@ -42,3 +42,7 @@ The original pitch described switching between constellations to customise bonus
 ## Cumulative benefits proposal (2026-12-20)
 
 The founder explicitly confirmed that every node can eventually be maxed and all earned bonuses accumulate permanently (decision 158). See [ranked benefits and full-completion totals](STARWEAVING_BENEFITS.md) for the proposed replacement benefit package, level-99 handling and completion rewards. Its numbers and gates remain unapproved; draft 2 above and the browser preview have not been rebuilt.
+
+### Combat revision (2026-12-20)
+
+The founder requested damage in place of Combat gold/material buffs (decision 160). The [current benefits proposal](STARWEAVING_BENEFITS.md#combat-experience-and-damage) now uses Weapon XP, Relic XP and Might branches. Earlier Spoils and no-combat-power text above is superseded in direction; +5% damage is proposed balance only. The browser preview remains unchanged.
