@@ -1,5 +1,13 @@
 # Project progress
 
+### 2026-12-20 — Approved Aetherdungeon logo integration
+
+- Installed the founder-selected gold wordmark with turquoise crystal, upper ornament and plain bottom divider (no bottom star). Shared `BrandLogo` now replaces landing navigation/footer, loading, sign-in and gameplay-header branding; the browser icon uses the same PNG. Responsive widths and accessible image text are included.
+- Master and provenance: `docs/art/brand/`; runtime: `ad-frontend/public/brand/`, `src/shared/brand/`, `src/app/App.tsx`, `src/features/auth/AuthGate.tsx`, `src/features/dashboard/Dashboard.tsx`, `index.html`.
+- Verification: TypeScript/Vite production build passed; existing bundle-size and mixed-import warnings remain. macOS sips confirmed 2172 × 724 PNG with alpha; master/runtime bytes match. Python Pillow inspection was unavailable (module not installed), so sips was used. No browser visual check performed. No gameplay changes or deployment.
+- Complete locally. Next: visual feedback on the integrated logo at small sizes; the full wordmark favicon is necessarily less legible than the page logo.
+
+
 ### 2026-12-20 — Premium nine-star observatory UI
 
 - Founder approved the constellation mock for all nine stars, preserving progression and buffs, with a premedieval astronomy background. Replaced the functional card presentation with connected SVG branches, five-rank sockets, a persistent nine-star selector, current/next/max bonus inspector and live study dock. Combat retains its central Might branch and existing damage benefits.
