@@ -78,7 +78,7 @@ def recipe_resource_chain(output_id):
         result.extend(recipe_resource_chain(ingredient['item_id']))
     return result
 field_gear = [e for e in gear if e['source']['type'] == 'recipe' and e['tier'] <= 2]
-assert field_gear and all(by_recipe[e['source']['recipe_id']]['unlock']['type'] == 'skill_level' for e in field_gear)
+assert field_gear and all(by_recipe[e['source']['recipe_id']]['unlock']['type'] == 'skill_level' for e in gear if e['source']['type'] == 'recipe' and e['tier'] <= 6)
 for e in (e for e in gear if e['source']['type'] == 'recipe'):
     recipe_ = by_recipe[e['source']['recipe_id']]
     direct = [by_id[input_['item_id']] for input_ in recipe_['inputs']]

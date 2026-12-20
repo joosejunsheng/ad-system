@@ -1,6 +1,6 @@
 # Production and equipment recipes
 
-Proposed ingredients and unlocks. Smelting instantly makes each bar from three of the same-tier ore, grants Smelting XP and never accepts an alloy/mixed-ore input. Tier-1/tier-2 Field Gear is automatically known at its required Crafting level; it has no recipe-drop item. Equipment consumes direct hides or fibre where relevant, never leather or cloth. Boss blueprint entries reference a previous-tier encounter; they do not require the crafted output. Blueprint 5% is the chance of any blueprint from that boss pool, not 5% independently per recipe.
+Proposed ingredients and unlocks. Smelting instantly makes each bar from three of the same-tier ore, grants Smelting XP and never accepts an alloy/mixed-ore input. Tier-1 through tier-6 crafted gear is automatically known at its required Crafting level; it has no recipe-drop item. Equipment consumes direct hides or fibre where relevant, never leather or cloth. Boss blueprint entries reference a previous-tier encounter; they do not require the crafted output. Blueprint 5% is the chance of any blueprint from that boss pool, not 5% independently per recipe.
 
 | Recipe | Output | Skill level | Inputs | Method | Unlock |
 |---|---|---|---|---|---|
@@ -110,44 +110,44 @@ Proposed ingredients and unlocks. Smelting instantly makes each bar from three o
 | recipe_gear_axe_04 | Coalstone Axe | crafting 9 | 3 × Coalstone Bar, 1 × Oak Log | instant | automatic at skill level |
 | recipe_gear_dagger_04 | Coalstone Dagger | crafting 9 | 3 × Coalstone Bar, 1 × Oak Log | instant | automatic at skill level |
 | recipe_gear_bow_04 | Oak Bow | crafting 9 | 3 × Oak Log, 1 × Cotton | instant | automatic at skill level |
-| recipe_gear_staff_04 | Oak Staff | crafting 9 | 3 × Oak Log, 1 × Cotton | instant | boss_03 |
+| recipe_gear_staff_04 | Oak Staff | crafting 9 | 3 × Oak Log, 1 × Cotton | instant | automatic at skill level |
 | recipe_gear_shield_04 | Coalstone Shield | crafting 9 | 3 × Coalstone Bar, 1 × Oak Log | instant | automatic at skill level |
 | recipe_gear_helm_04 | Coalstone Helm | crafting 9 | 3 × Coalstone Bar, 1 × Hill Wolf Hide | instant | automatic at skill level |
 | recipe_gear_chest_04 | Coalstone Chest | crafting 9 | 3 × Coalstone Bar, 1 × Hill Wolf Hide | instant | automatic at skill level |
 | recipe_gear_legs_04 | Coalstone Legs | crafting 9 | 3 × Coalstone Bar, 1 × Hill Wolf Hide | instant | automatic at skill level |
 | recipe_gear_gloves_04 | Coalstone Gloves | crafting 9 | 3 × Coalstone Bar, 1 × Hill Wolf Hide | instant | automatic at skill level |
 | recipe_gear_boots_04 | Coalstone Boots | crafting 9 | 3 × Coalstone Bar, 1 × Hill Wolf Hide | instant | automatic at skill level |
-| recipe_gear_amulet_04 | Carnelian Amulet | crafting 9 | 1 × Carnelian, 1 × Coalstone Bar | instant | boss_03 |
-| recipe_gear_ring_04 | Carnelian Ring | crafting 9 | 1 × Carnelian, 1 × Coalstone Bar | instant | boss_03 |
-| recipe_gear_earring_04 | Carnelian Earring | crafting 9 | 1 × Carnelian, 1 × Coalstone Bar | instant | boss_03 |
+| recipe_gear_amulet_04 | Carnelian Amulet | crafting 9 | 1 × Carnelian, 1 × Coalstone Bar | instant | automatic at skill level |
+| recipe_gear_ring_04 | Carnelian Ring | crafting 9 | 1 × Carnelian, 1 × Coalstone Bar | instant | automatic at skill level |
+| recipe_gear_earring_04 | Carnelian Earring | crafting 9 | 1 × Carnelian, 1 × Coalstone Bar | instant | automatic at skill level |
 | recipe_gear_sword_05 | Silver Sword | crafting 12 | 3 × Silver Bar, 1 × Maple Log | instant | automatic at skill level |
 | recipe_gear_axe_05 | Silver Axe | crafting 12 | 3 × Silver Bar, 1 × Maple Log | instant | automatic at skill level |
 | recipe_gear_dagger_05 | Silver Dagger | crafting 12 | 3 × Silver Bar, 1 × Maple Log | instant | automatic at skill level |
 | recipe_gear_bow_05 | Maple Bow | crafting 12 | 3 × Maple Log, 1 × River Reed | instant | automatic at skill level |
-| recipe_gear_staff_05 | Maple Staff | crafting 12 | 3 × Maple Log, 1 × River Reed | instant | boss_04 |
+| recipe_gear_staff_05 | Maple Staff | crafting 12 | 3 × Maple Log, 1 × River Reed | instant | automatic at skill level |
 | recipe_gear_shield_05 | Silver Shield | crafting 12 | 3 × Silver Bar, 1 × Maple Log | instant | automatic at skill level |
 | recipe_gear_helm_05 | Silver Helm | crafting 12 | 3 × Silver Bar, 1 × Reed Stag Hide | instant | automatic at skill level |
 | recipe_gear_chest_05 | Silver Chest | crafting 12 | 3 × Silver Bar, 1 × Reed Stag Hide | instant | automatic at skill level |
 | recipe_gear_legs_05 | Silver Legs | crafting 12 | 3 × Silver Bar, 1 × Reed Stag Hide | instant | automatic at skill level |
 | recipe_gear_gloves_05 | Silver Gloves | crafting 12 | 3 × Silver Bar, 1 × Reed Stag Hide | instant | automatic at skill level |
 | recipe_gear_boots_05 | Silver Boots | crafting 12 | 3 × Silver Bar, 1 × Reed Stag Hide | instant | automatic at skill level |
-| recipe_gear_amulet_05 | Citrine Amulet | crafting 12 | 1 × Citrine, 1 × Silver Bar | instant | boss_04 |
-| recipe_gear_ring_05 | Citrine Ring | crafting 12 | 1 × Citrine, 1 × Silver Bar | instant | boss_04 |
-| recipe_gear_earring_05 | Citrine Earring | crafting 12 | 1 × Citrine, 1 × Silver Bar | instant | boss_04 |
-| recipe_gear_sword_06 | Gold Sword | crafting 16 | 3 × Gold Bar, 1 × Ash Log | instant | boss_05 |
-| recipe_gear_axe_06 | Gold Axe | crafting 16 | 3 × Gold Bar, 1 × Ash Log | instant | boss_05 |
-| recipe_gear_dagger_06 | Gold Dagger | crafting 16 | 3 × Gold Bar, 1 × Ash Log | instant | boss_05 |
-| recipe_gear_bow_06 | Ash Bow | crafting 16 | 3 × Ash Log, 1 × Marsh Silk | instant | boss_05 |
-| recipe_gear_staff_06 | Ash Staff | crafting 16 | 3 × Ash Log, 1 × Marsh Silk | instant | boss_05 |
-| recipe_gear_shield_06 | Gold Shield | crafting 16 | 3 × Gold Bar, 1 × Ash Log | instant | boss_05 |
-| recipe_gear_helm_06 | Gold Helm | crafting 16 | 3 × Gold Bar, 1 × Marsh Crocodile Hide | instant | boss_05 |
-| recipe_gear_chest_06 | Gold Chest | crafting 16 | 3 × Gold Bar, 1 × Marsh Crocodile Hide | instant | boss_05 |
-| recipe_gear_legs_06 | Gold Legs | crafting 16 | 3 × Gold Bar, 1 × Marsh Crocodile Hide | instant | boss_05 |
-| recipe_gear_gloves_06 | Gold Gloves | crafting 16 | 3 × Gold Bar, 1 × Marsh Crocodile Hide | instant | boss_05 |
-| recipe_gear_boots_06 | Gold Boots | crafting 16 | 3 × Gold Bar, 1 × Marsh Crocodile Hide | instant | boss_05 |
-| recipe_gear_amulet_06 | Garnet Amulet | crafting 16 | 1 × Garnet, 1 × Gold Bar | instant | boss_05 |
-| recipe_gear_ring_06 | Garnet Ring | crafting 16 | 1 × Garnet, 1 × Gold Bar | instant | boss_05 |
-| recipe_gear_earring_06 | Garnet Earring | crafting 16 | 1 × Garnet, 1 × Gold Bar | instant | boss_05 |
+| recipe_gear_amulet_05 | Citrine Amulet | crafting 12 | 1 × Citrine, 1 × Silver Bar | instant | automatic at skill level |
+| recipe_gear_ring_05 | Citrine Ring | crafting 12 | 1 × Citrine, 1 × Silver Bar | instant | automatic at skill level |
+| recipe_gear_earring_05 | Citrine Earring | crafting 12 | 1 × Citrine, 1 × Silver Bar | instant | automatic at skill level |
+| recipe_gear_sword_06 | Gold Sword | crafting 16 | 3 × Gold Bar, 1 × Ash Log | instant | automatic at skill level |
+| recipe_gear_axe_06 | Gold Axe | crafting 16 | 3 × Gold Bar, 1 × Ash Log | instant | automatic at skill level |
+| recipe_gear_dagger_06 | Gold Dagger | crafting 16 | 3 × Gold Bar, 1 × Ash Log | instant | automatic at skill level |
+| recipe_gear_bow_06 | Ash Bow | crafting 16 | 3 × Ash Log, 1 × Marsh Silk | instant | automatic at skill level |
+| recipe_gear_staff_06 | Ash Staff | crafting 16 | 3 × Ash Log, 1 × Marsh Silk | instant | automatic at skill level |
+| recipe_gear_shield_06 | Gold Shield | crafting 16 | 3 × Gold Bar, 1 × Ash Log | instant | automatic at skill level |
+| recipe_gear_helm_06 | Gold Helm | crafting 16 | 3 × Gold Bar, 1 × Marsh Crocodile Hide | instant | automatic at skill level |
+| recipe_gear_chest_06 | Gold Chest | crafting 16 | 3 × Gold Bar, 1 × Marsh Crocodile Hide | instant | automatic at skill level |
+| recipe_gear_legs_06 | Gold Legs | crafting 16 | 3 × Gold Bar, 1 × Marsh Crocodile Hide | instant | automatic at skill level |
+| recipe_gear_gloves_06 | Gold Gloves | crafting 16 | 3 × Gold Bar, 1 × Marsh Crocodile Hide | instant | automatic at skill level |
+| recipe_gear_boots_06 | Gold Boots | crafting 16 | 3 × Gold Bar, 1 × Marsh Crocodile Hide | instant | automatic at skill level |
+| recipe_gear_amulet_06 | Garnet Amulet | crafting 16 | 1 × Garnet, 1 × Gold Bar | instant | automatic at skill level |
+| recipe_gear_ring_06 | Garnet Ring | crafting 16 | 1 × Garnet, 1 × Gold Bar | instant | automatic at skill level |
+| recipe_gear_earring_06 | Garnet Earring | crafting 16 | 1 × Garnet, 1 × Gold Bar | instant | automatic at skill level |
 | recipe_gear_sword_07 | Cobalt Sword | crafting 20 | 3 × Cobalt Bar, 1 × Cedar Log | instant | automatic at skill level |
 | recipe_gear_axe_07 | Cobalt Axe | crafting 20 | 3 × Cobalt Bar, 1 × Cedar Log | instant | automatic at skill level |
 | recipe_gear_dagger_07 | Cobalt Dagger | crafting 20 | 3 × Cobalt Bar, 1 × Cedar Log | instant | automatic at skill level |

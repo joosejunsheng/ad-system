@@ -43,15 +43,15 @@ Profiles are explicit, player-visible source rules. They never add undisclosed s
 
 ## Field Gear — first implementation slice
 
-Field Gear covers the current earliest content window only: equipment templates with `tier <= 2` and source type `recipe`.
+Field Gear covers the current earliest content window only: equipment templates with `tier <= 6` and source type `recipe`.
 
 | Property | Contract |
 |---|---|
 | Crafting method | Instant; it grants no Crafting XP. Idle Crafting training remains separate. |
 | Recipe knowledge | Automatically known at the recipe's required Crafting level; no Field Gear recipe-drop item exists. |
-| Recipe authority | Client submits only recipe ID, quantity and owner-scoped request ID. Server loads all inputs, output, profile and roll rules. |
+| Recipe authority | Client submits recipe ID, quantity, owner-scoped request ID and an optional compatible primary attribute. Server loads all inputs, output, profile and roll rules. |
 | Output | One owned, durable `equipment_instance` per requested item. Gear is never credited as a stack inventory item. |
-| Profile | `field` rules create a disclosed, deterministic low-end roll. No hidden bonus or quality boost. |
+| Profile | `field` rules create a disclosed, deterministic low-end roll. No hidden bonus or quality boost. Exact stat previews and equip requirements are returned for each compatible attribute. |
 | Comparison | A same-tier normal monster drop keeps its existing 75% floor and normal line package, so it normally beats Field Gear. Elite/boss items are stronger still. |
 | Locking | Crafting is rejected during a Farm or manual battle, matching other frozen-loadout mutations. |
 | Transaction | Lock character action/combat slots, verify all inputs and Crafting level, debit ingredients through the immutable inventory ledger, create every equipment instance, and write idempotency response in one transaction. |
@@ -64,7 +64,7 @@ The field profile is intentionally simple and deterministic:
 
 - tier is the recipe template's base tier;
 - base line is the template's disclosed `initial_min`;
-- one valid primary attribute line is chosen deterministically from the template's allowed weighted pool;
+- tiers 1–2 keep their deterministic primary attribute; tiers 3–6 let the player select one primary attribute from the template’s compatible pool, at the same fixed minimum value;
 - weapon Field Gear adds no offense bonus line; armour and accessories add exactly one lowest-quality valid defensive bonus line so the durable instance remains valid equipment;
 - every stored line records its own min/max and `grey` quality;
 - an item remains valid gear and can be equipped, sold or salvaged later.
@@ -133,3 +133,20 @@ Before Specialist Crafting ships, duplicates must have a server-owned salvage pa
 7. Existing item rolls and frozen combat snapshots must remain untouched.
 8. Frontend must use the server result and refresh server inventory; it must not fabricate a local gear roll.
 9. Before enabling tiers beyond the active starter content, run progression/economy simulations and PostgreSQL integration tests against a disposable database.
+
+## Tier 3–6 activation (2026-12-20)
+
+Approved scope: activate the 56 existing tier 3–6 recipes and compatible primary-attribute selection. There are now 84 active equipment recipes. All unlock automatically at their existing Crafting levels; obsolete proposed boss-blueprint gates for these recipes are removed. Tiers 7+ remain inactive. Recipe materials and quantities are unchanged; no gathering-time claim is made.
+
+| Tier | Crafting level | Combat equip level |
+|---|---:|---:|
+| 3 | 6 | 24 |
+| 4 | 9 | 28 |
+| 5 | 12 | 32 |
+| 6 | 16 | 37 |
+
+These separate requirements are intentional. The old proposed equip levels (6/9/12/16) gave early bosses gear well above their tuning assumptions; initial simulations made Mossback a 100% win across all five weapon styles. The implementation therefore changes only the newly activated recipe templates' equip requirements. Tier 1–2 output, monster drops and boss stats remain unchanged. Weapons check their training attribute; other slots use the existing highest-combat-attribute rule.
+
+Selection is limited to tiers 3–6: extending it to tiers 1–2 also changed early boss pressure materially. Omitted selection retains the existing deterministic default for compatibility. Invalid attributes are rejected before material debit. The normal instant-craft transaction, no-XP rule, combat lock and replay behavior remain in force; no schema migration or existing-item reroll is introduced.
+
+Verification and limitations: [crafting balance report](CRAFTING_BALANCE_2026_12_20.md). These crafts fill equipment gaps after starter progression; they are not intended to replace elite/boss sets. Specialist/masterwork and salvage remain future work.

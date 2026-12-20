@@ -2216,9 +2216,7 @@
     "method": "instant",
     "skill_xp": 0,
     "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_03",
-      "roll_policy": "use_boss_shared_blueprint_pool"
+      "type": "skill_level"
     },
     "status": "proposed"
   },
@@ -2379,9 +2377,7 @@
     "method": "instant",
     "skill_xp": 0,
     "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_03",
-      "roll_policy": "use_boss_shared_blueprint_pool"
+      "type": "skill_level"
     },
     "status": "proposed"
   },
@@ -2404,9 +2400,7 @@
     "method": "instant",
     "skill_xp": 0,
     "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_03",
-      "roll_policy": "use_boss_shared_blueprint_pool"
+      "type": "skill_level"
     },
     "status": "proposed"
   },
@@ -2429,9 +2423,7 @@
     "method": "instant",
     "skill_xp": 0,
     "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_03",
-      "roll_policy": "use_boss_shared_blueprint_pool"
+      "type": "skill_level"
     },
     "status": "proposed"
   },
@@ -2546,9 +2538,7 @@
     "method": "instant",
     "skill_xp": 0,
     "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_04",
-      "roll_policy": "use_boss_shared_blueprint_pool"
+      "type": "skill_level"
     },
     "status": "proposed"
   },
@@ -2709,9 +2699,7 @@
     "method": "instant",
     "skill_xp": 0,
     "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_04",
-      "roll_policy": "use_boss_shared_blueprint_pool"
+      "type": "skill_level"
     },
     "status": "proposed"
   },
@@ -2734,9 +2722,7 @@
     "method": "instant",
     "skill_xp": 0,
     "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_04",
-      "roll_policy": "use_boss_shared_blueprint_pool"
+      "type": "skill_level"
     },
     "status": "proposed"
   },
@@ -2759,9 +2745,7 @@
     "method": "instant",
     "skill_xp": 0,
     "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_04",
-      "roll_policy": "use_boss_shared_blueprint_pool"
+      "type": "skill_level"
     },
     "status": "proposed"
   },
@@ -2784,9 +2768,7 @@
     "method": "instant",
     "skill_xp": 0,
     "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_05",
-      "roll_policy": "use_boss_shared_blueprint_pool"
+      "type": "skill_level"
     },
     "status": "proposed"
   },
@@ -2809,9 +2791,7 @@
     "method": "instant",
     "skill_xp": 0,
     "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_05",
-      "roll_policy": "use_boss_shared_blueprint_pool"
+      "type": "skill_level"
     },
     "status": "proposed"
   },
@@ -2834,9 +2814,7 @@
     "method": "instant",
     "skill_xp": 0,
     "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_05",
-      "roll_policy": "use_boss_shared_blueprint_pool"
+      "type": "skill_level"
     },
     "status": "proposed"
   },
@@ -2859,9 +2837,7 @@
     "method": "instant",
     "skill_xp": 0,
     "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_05",
-      "roll_policy": "use_boss_shared_blueprint_pool"
+      "type": "skill_level"
     },
     "status": "proposed"
   },
@@ -2884,9 +2860,7 @@
     "method": "instant",
     "skill_xp": 0,
     "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_05",
-      "roll_policy": "use_boss_shared_blueprint_pool"
+      "type": "skill_level"
     },
     "status": "proposed"
   },
@@ -2909,9 +2883,7 @@
     "method": "instant",
     "skill_xp": 0,
     "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_05",
-      "roll_policy": "use_boss_shared_blueprint_pool"
+      "type": "skill_level"
     },
     "status": "proposed"
   },
@@ -2934,9 +2906,7 @@
     "method": "instant",
     "skill_xp": 0,
     "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_05",
-      "roll_policy": "use_boss_shared_blueprint_pool"
+      "type": "skill_level"
     },
     "status": "proposed"
   },
@@ -2959,9 +2929,7 @@
     "method": "instant",
     "skill_xp": 0,
     "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_05",
-      "roll_policy": "use_boss_shared_blueprint_pool"
+      "type": "skill_level"
     },
     "status": "proposed"
   },
@@ -2984,9 +2952,7 @@
     "method": "instant",
     "skill_xp": 0,
     "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_05",
-      "roll_policy": "use_boss_shared_blueprint_pool"
+      "type": "skill_level"
     },
     "status": "proposed"
   },
@@ -3009,9 +2975,7 @@
     "method": "instant",
     "skill_xp": 0,
     "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_05",
-      "roll_policy": "use_boss_shared_blueprint_pool"
+      "type": "skill_level"
     },
     "status": "proposed"
   },
@@ -3034,9 +2998,7 @@
     "method": "instant",
     "skill_xp": 0,
     "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_05",
-      "roll_policy": "use_boss_shared_blueprint_pool"
+      "type": "skill_level"
     },
     "status": "proposed"
   },
@@ -3059,9 +3021,7 @@
     "method": "instant",
     "skill_xp": 0,
     "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_05",
-      "roll_policy": "use_boss_shared_blueprint_pool"
+      "type": "skill_level"
     },
     "status": "proposed"
   },
@@ -3084,9 +3044,7 @@
     "method": "instant",
     "skill_xp": 0,
     "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_05",
-      "roll_policy": "use_boss_shared_blueprint_pool"
+      "type": "skill_level"
     },
     "status": "proposed"
   },
@@ -3109,9 +3067,7 @@
     "method": "instant",
     "skill_xp": 0,
     "unlock": {
-      "type": "boss_blueprint",
-      "boss_id": "boss_05",
-      "roll_policy": "use_boss_shared_blueprint_pool"
+      "type": "skill_level"
     },
     "status": "proposed"
   },

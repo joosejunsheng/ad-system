@@ -1,5 +1,13 @@
 # Project progress
 
+### 2026-12-20 — Tier 3–6 fallback crafting implemented and boss-checked
+
+- Added 56 active recipes (84 total), server-validated compatible primary attributes for tiers 3–6, and exact stat/equip previews in Crafting. Existing tier 1–2 output remains unchanged; instant crafting still grants no XP and preserves atomic debit, replay and combat locks. No framework/schema change.
+- Reconciled generator, recipes/equipment JSON and readable tables: automatic Crafting unlocks at 6/9/12/16; new recipe equip levels 24/28/32/37. Original equip levels made Mossback trivial; corrected levels preserve boss/drop stats.
+- Backend files: content recipe loader/tests, field roll helpers, character crafting/equipment logic/types/handler, transactional tests, dedicated balance regression. Frontend: equipment crafting API/contract/view and payload tests. System: crafting contract, decision 164, catalogue source/data/tables, validator unlock invariant, [balance report](docs/gameplay/CRAFTING_BALANCE_2026_12_20.md), compressed evidence under tools/plans.
+- Verification: 120 boss/style matchups × 1,000 heldout seeds × five scenarios (600,000 fights); no new matchup over 85%, ordinary mixed gear has no win-rate gain, capped-craft/+5% Starweaving largest gain 3.5 points. Go focused tests/vet and disposable-PostgreSQL HTTP/crafting tests pass; frontend build and crafting tests pass. Full frontend suite 197/199, with two existing missing-SVG art failures; content validator stops on existing broken equipment SVG link. Initial sandbox listener/cache/shared-memory checks needed escalation; resolved with a disposable local database.
+- Complete locally; no deployment/restart or player-data changes. Existing unrelated edits preserved. Next: playtest resource/time costs and the new craft equip windows; browser visual check and pre-existing boss/art validation gaps remain.
+
 ### 2026-12-20 — Approved Aetherdungeon logo integration
 
 - Installed the founder-selected gold wordmark with turquoise crystal, upper ornament and plain bottom divider (no bottom star). Shared `BrandLogo` now replaces landing navigation/footer, loading, sign-in and gameplay-header branding; the browser icon uses the same PNG. Responsive widths and accessible image text are included.
