@@ -1,0 +1,959 @@
+{
+  "result": "passed",
+  "generated": 68,
+  "preserved": 4,
+  "assets": [
+    {
+      "id": "gear_ironroot_quarry_boss_01_01",
+      "sha256": "70f2e2606247588d94123296fe4d151d6fe8d4f61839e602ac1b98cc09dfa890",
+      "alpha_bounds": {
+        "bounds": [
+          55,
+          19,
+          1229,
+          1236
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "gear_ironroot_quarry_boss_01_02",
+      "sha256": "cbe5ac7304d38e9dee51553799876c02f0a1159bcb3d8392ef4c453b7cfe54fd",
+      "alpha_bounds": {
+        "bounds": [
+          65,
+          0,
+          1182,
+          1252
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "gear_ironroot_quarry_boss_01_03",
+      "sha256": "be34e18cefdc5b9739ddf5fc74dae60c30c66688c520e4f69886343c436cb2b7",
+      "alpha_bounds": {
+        "bounds": [
+          181,
+          7,
+          1071,
+          1249
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "gear_ironroot_quarry_boss_01_04",
+      "sha256": "1bfb6b1fa91daa70adf5f9177c04f3a67fde1ba4567d9acdc9731d24dfb29a93",
+      "alpha_bounds": {
+        "bounds": [
+          175,
+          22,
+          1027,
+          1201
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "gear_ironroot_quarry_boss_02_01",
+      "sha256": "445a1eae830a094be34b989c0ed8febe49ebbe2d359938440e9533bc60805de5",
+      "alpha_bounds": {
+        "bounds": [
+          24,
+          2,
+          1247,
+          1250
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "gear_ironroot_quarry_boss_02_02",
+      "sha256": "cd9b72b2cf4216dba87a9934f861c2b0d85cb77a3a97a7fedf447aa4d8248736",
+      "alpha_bounds": {
+        "bounds": [
+          295,
+          6,
+          947,
+          1252
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "gear_ironroot_quarry_boss_02_03",
+      "sha256": "2b7891255292b5ae64375ce968d845e4aa4c2e069dc9e88ce1fab4b1808459bc",
+      "alpha_bounds": {
+        "bounds": [
+          106,
+          44,
+          1138,
+          1218
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "gear_ironroot_quarry_elite_01_01",
+      "sha256": "ee3f0a013002d361d1fd32bf897ccd846b0f37c85952d221fe6957b175c8189d",
+      "alpha_bounds": {
+        "bounds": [
+          128,
+          22,
+          1198,
+          1235
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "gear_ironroot_quarry_elite_01_02",
+      "sha256": "4c8f554d342084e31352901414a8b267518ab75682858aec82087f7c259a6d38",
+      "alpha_bounds": {
+        "bounds": [
+          107,
+          13,
+          1133,
+          1249
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "gear_ironroot_quarry_elite_02_01",
+      "sha256": "87e0d6a8e8910ca4111bf865ae84bf3d9b440e8440006dc70ca42f1a10216fd7",
+      "alpha_bounds": {
+        "bounds": [
+          80,
+          15,
+          1233,
+          1239
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "gear_ironroot_quarry_elite_02_02",
+      "sha256": "de6205f0ca10ced4a89edbe2a64501b96f6e4fc43d80dba7a757ef317e4108bf",
+      "alpha_bounds": {
+        "bounds": [
+          47,
+          13,
+          1183,
+          1205
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "gear_ironroot_quarry_elite_03_01",
+      "sha256": "30e36687e668edece9c16eb373eedc97d9df722fc59698194f604443cedebe78",
+      "alpha_bounds": {
+        "bounds": [
+          71,
+          15,
+          1224,
+          1243
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "gear_ironroot_quarry_elite_03_02",
+      "sha256": "a5e3a2ad8ec14399b1cfc147cc6b44e3e206cd07ee9651f45451bf406b8349fc",
+      "alpha_bounds": {
+        "bounds": [
+          55,
+          18,
+          1162,
+          1225
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "gear_ironroot_quarry_elite_04_01",
+      "sha256": "5d466fb842d426349bae6ac3ed712a144c64817f7623e79614532e2987985a6f",
+      "alpha_bounds": {
+        "bounds": [
+          156,
+          29,
+          1207,
+          1231
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "gear_ironroot_quarry_elite_04_02",
+      "sha256": "cd48a7aa81f0bf7079c577febc4273868fa80dbc7e22c0a452ee16d8c18c2d5c",
+      "alpha_bounds": {
+        "bounds": [
+          145,
+          3,
+          1102,
+          1253
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "gear_ironroot_quarry_normal_01_01",
+      "sha256": "2f7e15046e9125491085c22fa9fdd718175849a95cc72f73906a15def7c43a19",
+      "alpha_bounds": {
+        "bounds": [
+          282,
+          0,
+          954,
+          1241
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "gear_ironroot_quarry_normal_02_01",
+      "sha256": "b7e986a533edc93eb5ca1c3e6fb68ec9896b6f47b9128609c6c45d4143c14549",
+      "alpha_bounds": {
+        "bounds": [
+          42,
+          31,
+          1204,
+          1236
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "gear_ironroot_quarry_normal_03_01",
+      "sha256": "2164ddca176f48f2b93e7c709a2529f027acc527b1d19a2d55beb7a98a7e9a68",
+      "alpha_bounds": {
+        "bounds": [
+          41,
+          9,
+          1217,
+          1246
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "gear_ironroot_quarry_normal_04_01",
+      "sha256": "2a1e940824da9019ec098389c4fe891aa9d272001d10d80d116b3c6ec1c79c9a",
+      "alpha_bounds": {
+        "bounds": [
+          83,
+          10,
+          1091,
+          1242
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "gear_tideglass_coast_boss_01_01",
+      "sha256": "6ae9e9f28db677c4b6c890170e0a8d4aafc5ff0197488ce3b9cce6133914d615",
+      "alpha_bounds": {
+        "bounds": [
+          18,
+          6,
+          1235,
+          1249
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "gear_tideglass_coast_boss_01_02",
+      "sha256": "ee2d870854db5eb3356951e1376a994528aada5a62937b84fe220fbcaa58c52e",
+      "alpha_bounds": {
+        "bounds": [
+          125,
+          5,
+          1104,
+          1247
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "gear_tideglass_coast_boss_01_03",
+      "sha256": "9dba9c774ad7fbe4c54f123e18f24af9eabcb511f0a9fbaf00be42fb036fce09",
+      "alpha_bounds": {
+        "bounds": [
+          228,
+          0,
+          1116,
+          1254
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "gear_tideglass_coast_boss_01_04",
+      "sha256": "91f461e8ff1d8a7836766fd7c2b2f305d95b7d6063ecd82462804fa8347cc15c",
+      "alpha_bounds": {
+        "bounds": [
+          145,
+          19,
+          1106,
+          1189
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "gear_tideglass_coast_boss_02_01",
+      "sha256": "151acca29d8dbb6f44d968e2981377d4d7ba0fe44aeb50308888bfb55ae69f6d",
+      "alpha_bounds": {
+        "bounds": [
+          189,
+          12,
+          1109,
+          1223
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "gear_tideglass_coast_boss_02_02",
+      "sha256": "9a4285d61c793ffa83045fea29f2803d8b83fe378010c96e6392bc562db9222a",
+      "alpha_bounds": {
+        "bounds": [
+          281,
+          8,
+          962,
+          1246
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "gear_tideglass_coast_boss_02_03",
+      "sha256": "afbd611033f313f33fa3d2ced6214eef0f7cac513f73f6f9948cf4f819716957",
+      "alpha_bounds": {
+        "bounds": [
+          168,
+          9,
+          1051,
+          1226
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "gear_tideglass_coast_normal_01_01",
+      "sha256": "5df9ba4712f318a667d0c1c43359e1ddcb316604973973cba1f0f8ae89e5a43f",
+      "alpha_bounds": {
+        "bounds": [
+          308,
+          4,
+          917,
+          1244
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "gear_tideglass_coast_normal_02_01",
+      "sha256": "9206103a5689bb04dd87363a5dbc49d3afcd42378758ef1ba2dbcb32f01263a6",
+      "alpha_bounds": {
+        "bounds": [
+          32,
+          23,
+          1217,
+          1236
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "gear_tideglass_coast_normal_03_01",
+      "sha256": "599a361dc978d5054c2b7a5cc22d5f1d3b19d0a9914d9b66defbab95f6f49370",
+      "alpha_bounds": {
+        "bounds": [
+          82,
+          15,
+          1192,
+          1235
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "gear_tideglass_coast_normal_04_01",
+      "sha256": "5fa85f2f63cd1c262ec759c750e7757dad507dc3951b359c6cc0fccfc147880d",
+      "alpha_bounds": {
+        "bounds": [
+          97,
+          19,
+          1052,
+          1245
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "ore_01",
+      "sha256": "3e49a8df01578e8e883bba3035d7365d80f4b8f3ac995d98bb4cef7db1abfdd6",
+      "alpha_bounds": {
+        "bounds": [
+          32,
+          243,
+          1209,
+          1050
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "ore_02",
+      "sha256": "7278cdfd9eeda1a45a2dc084f9f2dc316bcc9c154531e40f95a9b3cf2099e57e",
+      "alpha_bounds": {
+        "bounds": [
+          24,
+          192,
+          1230,
+          1094
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "ore_03",
+      "sha256": "aa48ee8606ea321cd6ee3f8fdfc72d756431cf7b47196d22b6d5a19ee6c89abc",
+      "alpha_bounds": {
+        "bounds": [
+          26,
+          220,
+          1232,
+          1063
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "ore_04",
+      "sha256": "b65451690c8eca0eb808ea8ef66d455c802fd7273092669ecd43a09b9a86732b",
+      "alpha_bounds": {
+        "bounds": [
+          36,
+          215,
+          1211,
+          1087
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "ore_05",
+      "sha256": "1bdb5cf3079fe05054f8379f75b6f71f33a02f639dcfc0004dbf368b23b0aea3",
+      "alpha_bounds": {
+        "bounds": [
+          154,
+          110,
+          1385,
+          924
+        ],
+        "min": 0,
+        "max": 254
+      }
+    },
+    {
+      "id": "ore_06",
+      "sha256": "8c27a18ff6fb6f3114650eb5e25448ae66875053f166138650f68390d9a5c6a6",
+      "alpha_bounds": {
+        "bounds": [
+          36,
+          235,
+          1216,
+          1059
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "ore_07",
+      "sha256": "dd465fb9e1c63e7be942fc8e2ccc1912b27ef15a9c4a8fdc27ce66c44e399201",
+      "alpha_bounds": {
+        "bounds": [
+          41,
+          198,
+          1212,
+          1081
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "ore_08",
+      "sha256": "cb8915969dab7662b906d2ee474408a1bff6a7345a58e86fb74a7c0bf8294539",
+      "alpha_bounds": {
+        "bounds": [
+          167,
+          84,
+          1369,
+          941
+        ],
+        "min": 0,
+        "max": 254
+      }
+    },
+    {
+      "id": "ore_09",
+      "sha256": "bac2b95c16ec85ceb5f222f3b1d144186d76d77922a007d20ad7d9609a345e66",
+      "alpha_bounds": {
+        "bounds": [
+          26,
+          179,
+          1227,
+          1090
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "ore_10",
+      "sha256": "0c6a181154a7de1e34cb995ce1985a92ceb031f519752251ddab353f4abbee10",
+      "alpha_bounds": {
+        "bounds": [
+          110,
+          107,
+          1420,
+          955
+        ],
+        "min": 0,
+        "max": 254
+      }
+    },
+    {
+      "id": "ore_11",
+      "sha256": "b47963bcce6d6f8094918ef4850c1a78e66e45c848a33ca0bb1ce504549f17f9",
+      "alpha_bounds": {
+        "bounds": [
+          48,
+          259,
+          1205,
+          1044
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "ore_12",
+      "sha256": "113640f35775330c657b6f9edbbf8598e1687d9e4c55baa62c872e1e8431b0ab",
+      "alpha_bounds": {
+        "bounds": [
+          44,
+          214,
+          1203,
+          1049
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "ore_13",
+      "sha256": "711aa6739afbc29ed96594d72aab0549fb0df21db618fbbf4089e1383382f611",
+      "alpha_bounds": {
+        "bounds": [
+          50,
+          238,
+          1202,
+          1047
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "ore_14",
+      "sha256": "d11178155ed950a5e09a72305f62339b49a4fa28acac72c47fc81aeb41fa74a6",
+      "alpha_bounds": {
+        "bounds": [
+          36,
+          228,
+          1203,
+          1057
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "ore_15",
+      "sha256": "13287cbfa57e3b3e2e664276369e7cbc5dad9c0df8ab232a6fb2485e9c4b7ac7",
+      "alpha_bounds": {
+        "bounds": [
+          64,
+          255,
+          1182,
+          1009
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "ore_16",
+      "sha256": "cb5ae143e37300ad311905b8ad670fb8294c35ba029e66f4b24f99c25e38c7a2",
+      "alpha_bounds": {
+        "bounds": [
+          60,
+          238,
+          1194,
+          1053
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "ore_17",
+      "sha256": "4445da94ce0028c576c9c282756947481de61fa658c089dd0beea138830c5da6",
+      "alpha_bounds": {
+        "bounds": [
+          37,
+          193,
+          1217,
+          1072
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "ore_18",
+      "sha256": "fd60dd296de6c78ac1a18a529fceef025fe63b96c96d58bd37f807026cadf786",
+      "alpha_bounds": {
+        "bounds": [
+          30,
+          194,
+          1204,
+          1078
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "ore_19",
+      "sha256": "3b40af0875613728047cf7e4db2cfde5dd7dad613b45f98c0bbfe94935006927",
+      "alpha_bounds": {
+        "bounds": [
+          31,
+          223,
+          1222,
+          1049
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "ore_20",
+      "sha256": "8c80636d701837d65de2cf40d9fd1cbdfb81b81504a679c757f90c34551d0fb7",
+      "alpha_bounds": {
+        "bounds": [
+          52,
+          244,
+          1199,
+          1038
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "wood_03",
+      "sha256": "1f5325a67892c6fc4d5cd92a20c7309375c0ee6e9346d4cd2b643677386b1a7b",
+      "alpha_bounds": {
+        "bounds": [
+          249,
+          3,
+          977,
+          1246
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "wood_04",
+      "sha256": "a5bc314ae84bcc00f25cb33720eb5841550708cc2e57803f39e0155fc7c6d334",
+      "alpha_bounds": {
+        "bounds": [
+          7,
+          12,
+          1246,
+          1231
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "wood_05",
+      "sha256": "73d694130afeacb6ae7a5e89417e124d2860af49d6170e64ed89aa37904e1243",
+      "alpha_bounds": {
+        "bounds": [
+          53,
+          11,
+          1202,
+          1228
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "wood_06",
+      "sha256": "abc56d4dfb5580dcd16ed2ba2f4e4cd941ec4a9139acdc00a4bd249ced7c37c8",
+      "alpha_bounds": {
+        "bounds": [
+          52,
+          13,
+          1206,
+          1240
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "wood_07",
+      "sha256": "56aac587cc24088f6c8c30e8543a59bc06a7a9b66ab76e85d9a1ea10283f1f34",
+      "alpha_bounds": {
+        "bounds": [
+          92,
+          8,
+          1160,
+          1246
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "wood_08",
+      "sha256": "bead516af161562e38b1608c7a244aa54c8e141f166a7bd7f291c346539d658a",
+      "alpha_bounds": {
+        "bounds": [
+          38,
+          14,
+          1212,
+          1237
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "wood_09",
+      "sha256": "46a2ae23b38bcab4d51a4a3027854d87c78a62a0204dcca07fd6f3950f49c7f7",
+      "alpha_bounds": {
+        "bounds": [
+          7,
+          5,
+          1243,
+          1246
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "wood_10",
+      "sha256": "86d12a6669dfea10b30c562a98d02e2e0f3a00f024393ae4d6d9b10ad765e1e0",
+      "alpha_bounds": {
+        "bounds": [
+          24,
+          19,
+          1232,
+          1238
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "wood_11",
+      "sha256": "0a8c46199df2e24680c9d1685e8cb313c08f4c9ca66148adb373c09f36a5b49a",
+      "alpha_bounds": {
+        "bounds": [
+          46,
+          6,
+          1203,
+          1252
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "wood_12",
+      "sha256": "3a87390997cf9e33f7b1b113f52f415a27305a372da6f941a215952e45051f58",
+      "alpha_bounds": {
+        "bounds": [
+          32,
+          10,
+          1221,
+          1242
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "wood_13",
+      "sha256": "058f8f8f98e86d1213cf30b57be405f3c1a58d7f8c95bfe6a40d144b4e1b447e",
+      "alpha_bounds": {
+        "bounds": [
+          53,
+          15,
+          1196,
+          1243
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "wood_14",
+      "sha256": "c94e4f031abd6e03eeecd65f31019a9d7b42758c3f1c11649161a6808630c962",
+      "alpha_bounds": {
+        "bounds": [
+          33,
+          15,
+          1221,
+          1237
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "wood_15",
+      "sha256": "f72aea41d276d1acaf97bb0240733a4b82ea2b3b26ef80670814a71b77bf3dc2",
+      "alpha_bounds": {
+        "bounds": [
+          92,
+          18,
+          1168,
+          1238
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "wood_16",
+      "sha256": "83b1b1982d0ea0968c4d6a6b06b7947e77c3cac43bebdb9e1d0ed25fc444917a",
+      "alpha_bounds": {
+        "bounds": [
+          75,
+          10,
+          1170,
+          1240
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "wood_17",
+      "sha256": "d4f787e31b419e50abb3d9c0529999813f115d9b3fad9ce0f252a067b6d6e3a0",
+      "alpha_bounds": {
+        "bounds": [
+          39,
+          6,
+          1202,
+          1248
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "wood_18",
+      "sha256": "12061b656b95ce9c9a4af50d7885158c679bf7294a6081f1e5f82e5eeae78889",
+      "alpha_bounds": {
+        "bounds": [
+          6,
+          22,
+          1249,
+          1237
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "wood_19",
+      "sha256": "ef926e51a4cf3a1dac18be82b1c2b0900ecd0db2ec03d63ab306ad3405deff1d",
+      "alpha_bounds": {
+        "bounds": [
+          26,
+          7,
+          1233,
+          1244
+        ],
+        "min": 0,
+        "max": 255
+      }
+    },
+    {
+      "id": "wood_20",
+      "sha256": "74a99ce23fa6d8a66b14dec6a79078e891a6a816df878c208bba52f728efb617",
+      "alpha_bounds": {
+        "bounds": [
+          11,
+          11,
+          1243,
+          1245
+        ],
+        "min": 0,
+        "max": 255
+      }
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "id": "wood_03",
+  "name": "Pine Log",
+  "kind": "tree",
+  "prompt": "Create a full standing Pine tree HUD sprite, not a log or stump: tall triangular pine with layered needle boughs and russet bark. Full canopy, trunk and exposed roots, three-quarter front view. No ground tile or platform. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people.",
+  "path": "/Users/junshengtan/.codex/generated_images/01a25aa5-21ae-70a1-8b45-030016569628/exec-5d27e768-6bdb-4f9b-9fd1-1cb860218e91.png",
+  "status": "generated"
+}

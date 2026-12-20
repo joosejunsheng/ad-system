@@ -1,5 +1,13 @@
 # Project progress
 
+### 2026-12-20 — Complete resource actors and regional gear redraws
+
+Generated and installed 18 remaining standing trees, 20 mineable ore deposits and all 30 requested Ironroot Quarry/Tideglass Coast gear redraws. The original Willow/Birch PNG masters and runtime files remain byte-for-byte unchanged. Shared skillArt mapping now selects every wood/ore resource in the timed HUD and Sanctuary Now card. Archived the two generic actor SVGs, all 30 previous gear masters/runtime PNGs/WebPs and prior size variants. Refreshed gear thumbnails and corrected the art manifest's current names/tiers and obsolete placeholder descriptions. Canonical gameplay data is unchanged.
+
+Exact prompts, generation records, 38 resource masters, archive, promotion/verification helpers and the final audit are in docs/art/resource-actors. Gear masters retain their canonical source paths. Browser gallery test/resource-art.html uses production components and no live API. All 70 images (68 new plus two preserved) were visually reviewed and decoded successfully; Mithril mining and Worldtree woodcutting HUD selection verified. Frontend build, 40-ID mapping/invalid-ID checks, 68-image uniqueness/transparency/provenance/archive checks and protected hashes passed. Existing bundle/import warnings remain. An initial overly strict body-opacity check rejected Silver Ore at alpha 254/255; its background is fully transparent. The final audit records exact alpha ranges and accepts near-opaque painted content (at least 250/255).
+
+Completed locally in scoped frontend/system commits. No deployment, live-account action, resource unlock, item rename or gameplay tuning. Next step is player aesthetic review.
+
 ### 2026-12-21 — Oppressive Worldbreaker redesign
 
 Replaced the mechanical Worldbreaker portrait with the founder-referenced horned stone titan, then revised it to dark basalt and an oppressive epic-fantasy style. Updated source/runtime PNG and WebP, current generation records, manifest and verification hash; preserved previous versions and exact prompts under docs/art/monsters/worldbreaker-redesign. Worldbreaker is designated the intended strongest World Boss; numeric encounter balance remains future work.

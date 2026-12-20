@@ -1,0 +1,440 @@
+[
+  {
+    "id": "ore_01",
+    "name": "Copper Ore",
+    "kind": "ore",
+    "prompt": "Create one mineable Copper Ore deposit HUD sprite: a low broad craggy boulder with copper-orange metallic veins in brown rock, distinctly visible embedded ore on front and top. Solid chunky mining node, not loose inventory pieces, no pickaxe, no ground platform. Three-quarter front view. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "ore_02",
+    "name": "Tin Ore",
+    "kind": "ore",
+    "prompt": "Create one mineable Tin Ore deposit HUD sprite: a low broad craggy boulder with pale silver-white tin nodules in gray stone, distinctly visible embedded ore on front and top. Solid chunky mining node, not loose inventory pieces, no pickaxe, no ground platform. Three-quarter front view. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "ore_03",
+    "name": "Iron Ore",
+    "kind": "ore",
+    "prompt": "Create one mineable Iron Ore deposit HUD sprite: a low broad craggy boulder with dark iron-gray metallic veins in rugged brown stone, distinctly visible embedded ore on front and top. Solid chunky mining node, not loose inventory pieces, no pickaxe, no ground platform. Three-quarter front view. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "wood_03",
+    "name": "Pine Log",
+    "kind": "tree",
+    "prompt": "Create a full standing Pine tree HUD sprite, not a log or stump: tall triangular pine with layered needle boughs and russet bark. Full canopy, trunk and exposed roots, three-quarter front view. No ground tile or platform. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "ore_04",
+    "name": "Coalstone Ore",
+    "kind": "ore",
+    "prompt": "Create one mineable Coalstone Ore deposit HUD sprite: a low broad craggy boulder with black coal seams with charcoal crystalline chunks, distinctly visible embedded ore on front and top. Solid chunky mining node, not loose inventory pieces, no pickaxe, no ground platform. Three-quarter front view. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "wood_04",
+    "name": "Oak Log",
+    "kind": "tree",
+    "prompt": "Create a full standing Oak tree HUD sprite, not a log or stump: broad old oak with twisting trunk and rounded deep-green canopy. Full canopy, trunk and exposed roots, three-quarter front view. No ground tile or platform. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "ore_05",
+    "name": "Silver Ore",
+    "kind": "ore",
+    "prompt": "Create one mineable Silver Ore deposit HUD sprite: a low broad craggy boulder with bright silver metallic veins in dark slate, distinctly visible embedded ore on front and top. Solid chunky mining node, not loose inventory pieces, no pickaxe, no ground platform. Three-quarter front view. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "wood_05",
+    "name": "Maple Log",
+    "kind": "tree",
+    "prompt": "Create a full standing Maple tree HUD sprite, not a log or stump: maple with five-pointed leaves, green and autumn-red foliage. Full canopy, trunk and exposed roots, three-quarter front view. No ground tile or platform. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "ore_06",
+    "name": "Gold Ore",
+    "kind": "ore",
+    "prompt": "Create one mineable Gold Ore deposit HUD sprite: a low broad craggy boulder with rich yellow-gold metallic veins in rugged gray rock, distinctly visible embedded ore on front and top. Solid chunky mining node, not loose inventory pieces, no pickaxe, no ground platform. Three-quarter front view. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "wood_06",
+    "name": "Ash Log",
+    "kind": "tree",
+    "prompt": "Create a full standing Ash tree HUD sprite, not a log or stump: elegant ash with branching gray trunk and airy compound green leaves. Full canopy, trunk and exposed roots, three-quarter front view. No ground tile or platform. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "ore_07",
+    "name": "Cobalt Ore",
+    "kind": "ore",
+    "prompt": "Create one mineable Cobalt Ore deposit HUD sprite: a low broad craggy boulder with cobalt-blue metallic veins in charcoal stone, distinctly visible embedded ore on front and top. Solid chunky mining node, not loose inventory pieces, no pickaxe, no ground platform. Three-quarter front view. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "wood_07",
+    "name": "Cedar Log",
+    "kind": "tree",
+    "prompt": "Create a full standing Cedar tree HUD sprite, not a log or stump: cedar with sweeping horizontal evergreen boughs and ridged reddish bark. Full canopy, trunk and exposed roots, three-quarter front view. No ground tile or platform. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "ore_08",
+    "name": "Nickel Ore",
+    "kind": "ore",
+    "prompt": "Create one mineable Nickel Ore deposit HUD sprite: a low broad craggy boulder with muted silvery nickel nodules with a subtle warm green cast, distinctly visible embedded ore on front and top. Solid chunky mining node, not loose inventory pieces, no pickaxe, no ground platform. Three-quarter front view. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "wood_08",
+    "name": "Walnut Log",
+    "kind": "tree",
+    "prompt": "Create a full standing Walnut tree HUD sprite, not a log or stump: walnut with dense round green crown, dark trunk and a few walnuts. Full canopy, trunk and exposed roots, three-quarter front view. No ground tile or platform. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "ore_09",
+    "name": "Chromite Ore",
+    "kind": "ore",
+    "prompt": "Create one mineable Chromite Ore deposit HUD sprite: a low broad craggy boulder with dark chrome metallic veins and reflective black-silver crystals, distinctly visible embedded ore on front and top. Solid chunky mining node, not loose inventory pieces, no pickaxe, no ground platform. Three-quarter front view. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "wood_09",
+    "name": "Yew Log",
+    "kind": "tree",
+    "prompt": "Create a full standing Yew tree HUD sprite, not a log or stump: gnarled ancient yew with dark evergreen foliage and red berries. Full canopy, trunk and exposed roots, three-quarter front view. No ground tile or platform. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "ore_10",
+    "name": "Titanium Ore",
+    "kind": "ore",
+    "prompt": "Create one mineable Titanium Ore deposit HUD sprite: a low broad craggy boulder with cool silver titanium ore with a faint blue sheen, distinctly visible embedded ore on front and top. Solid chunky mining node, not loose inventory pieces, no pickaxe, no ground platform. Three-quarter front view. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "wood_10",
+    "name": "Ironwood Log",
+    "kind": "tree",
+    "prompt": "Create a full standing Ironwood tree HUD sprite, not a log or stump: ironwood with rugged iron-gray bark and dense dark olive canopy. Full canopy, trunk and exposed roots, three-quarter front view. No ground tile or platform. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "ore_11",
+    "name": "Mithril Ore",
+    "kind": "ore",
+    "prompt": "Create one mineable Mithril Ore deposit HUD sprite: a low broad craggy boulder with icy turquoise-silver mithril veins with restrained cyan glow, distinctly visible embedded ore on front and top. Solid chunky mining node, not loose inventory pieces, no pickaxe, no ground platform. Three-quarter front view. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "wood_11",
+    "name": "Amberwood Log",
+    "kind": "tree",
+    "prompt": "Create a full standing Amberwood tree HUD sprite, not a log or stump: amberwood with amber resin seams, bronze trunk and golden-orange leaves. Full canopy, trunk and exposed roots, three-quarter front view. No ground tile or platform. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "ore_12",
+    "name": "Adamant Ore",
+    "kind": "ore",
+    "prompt": "Create one mineable Adamant Ore deposit HUD sprite: a low broad craggy boulder with deep emerald adamant metallic veins and hard angular deposits, distinctly visible embedded ore on front and top. Solid chunky mining node, not loose inventory pieces, no pickaxe, no ground platform. Three-quarter front view. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "wood_12",
+    "name": "Witchhazel Log",
+    "kind": "tree",
+    "prompt": "Create a full standing Witchhazel tree HUD sprite, not a log or stump: witchhazel with crooked limbs, olive leaves and tiny yellow star-shaped flowers. Full canopy, trunk and exposed roots, three-quarter front view. No ground tile or platform. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "ore_13",
+    "name": "Mooniron Ore",
+    "kind": "ore",
+    "prompt": "Create one mineable Mooniron Ore deposit HUD sprite: a low broad craggy boulder with pale silver mooniron with blue-violet moonlit veins, distinctly visible embedded ore on front and top. Solid chunky mining node, not loose inventory pieces, no pickaxe, no ground platform. Three-quarter front view. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "wood_13",
+    "name": "Moonwillow Log",
+    "kind": "tree",
+    "prompt": "Create a full standing Moonwillow tree HUD sprite, not a log or stump: moonwillow with flowing silver-blue hanging leaves and moonlit pale bark. Full canopy, trunk and exposed roots, three-quarter front view. No ground tile or platform. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "ore_14",
+    "name": "Sunsteel Ore",
+    "kind": "ore",
+    "prompt": "Create one mineable Sunsteel Ore deposit HUD sprite: a low broad craggy boulder with radiant gold-white sunsteel ore with amber fissures, distinctly visible embedded ore on front and top. Solid chunky mining node, not loose inventory pieces, no pickaxe, no ground platform. Three-quarter front view. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "wood_14",
+    "name": "Sunwood Log",
+    "kind": "tree",
+    "prompt": "Create a full standing Sunwood tree HUD sprite, not a log or stump: sunwood with gold leaves, warm white-gold trunk and restrained orange inner glow. Full canopy, trunk and exposed roots, three-quarter front view. No ground tile or platform. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "ore_15",
+    "name": "Voidiron Ore",
+    "kind": "ore",
+    "prompt": "Create one mineable Voidiron Ore deposit HUD sprite: a low broad craggy boulder with near-black voidiron ore with restrained violet inner glow, distinctly visible embedded ore on front and top. Solid chunky mining node, not loose inventory pieces, no pickaxe, no ground platform. Three-quarter front view. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "wood_15",
+    "name": "Voidroot Log",
+    "kind": "tree",
+    "prompt": "Create a full standing Voidroot tree HUD sprite, not a log or stump: voidroot with twisted black-purple trunk and deep violet leaves with subtle purple luminescence. Full canopy, trunk and exposed roots, three-quarter front view. No ground tile or platform. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "ore_16",
+    "name": "Astralite Ore",
+    "kind": "ore",
+    "prompt": "Create one mineable Astralite Ore deposit HUD sprite: a low broad craggy boulder with midnight-blue astralite with bright star-like silver crystal inclusions, distinctly visible embedded ore on front and top. Solid chunky mining node, not loose inventory pieces, no pickaxe, no ground platform. Three-quarter front view. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "wood_16",
+    "name": "Starbough Log",
+    "kind": "tree",
+    "prompt": "Create a full standing Starbough tree HUD sprite, not a log or stump: starbough with midnight-blue leaves, scattered tiny starlights and silver branching trunk. Full canopy, trunk and exposed roots, three-quarter front view. No ground tile or platform. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "ore_17",
+    "name": "Dragonite Ore",
+    "kind": "ore",
+    "prompt": "Create one mineable Dragonite Ore deposit HUD sprite: a low broad craggy boulder with crimson-red dragonite ore with warm molten-orange seams, distinctly visible embedded ore on front and top. Solid chunky mining node, not loose inventory pieces, no pickaxe, no ground platform. Three-quarter front view. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "wood_17",
+    "name": "Dragonwood Log",
+    "kind": "tree",
+    "prompt": "Create a full standing Dragonwood tree HUD sprite, not a log or stump: dragonwood with red scale-textured bark and fiery crimson canopy, tree not a creature. Full canopy, trunk and exposed roots, three-quarter front view. No ground tile or platform. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "ore_18",
+    "name": "Godglass Ore",
+    "kind": "ore",
+    "prompt": "Create one mineable Godglass Ore deposit HUD sprite: a low broad craggy boulder with translucent ivory-gold godglass crystal deposits in pale rock, distinctly visible embedded ore on front and top. Solid chunky mining node, not loose inventory pieces, no pickaxe, no ground platform. Three-quarter front view. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "wood_18",
+    "name": "Godroot Log",
+    "kind": "tree",
+    "prompt": "Create a full standing Godroot tree HUD sprite, not a log or stump: godroot with monumental pale ivory trunk, braided roots and radiant green-gold crown. Full canopy, trunk and exposed roots, three-quarter front view. No ground tile or platform. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "ore_19",
+    "name": "Aetherium Ore",
+    "kind": "ore",
+    "prompt": "Create one mineable Aetherium Ore deposit HUD sprite: a low broad craggy boulder with luminous turquoise and violet aetherium crystal-metal veins, distinctly visible embedded ore on front and top. Solid chunky mining node, not loose inventory pieces, no pickaxe, no ground platform. Three-quarter front view. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "wood_19",
+    "name": "Aetherbloom Log",
+    "kind": "tree",
+    "prompt": "Create a full standing Aetherbloom tree HUD sprite, not a log or stump: aetherbloom tree with turquoise foliage, lavender flowers and luminous teal sap. Full canopy, trunk and exposed roots, three-quarter front view. No ground tile or platform. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "ore_20",
+    "name": "Worldheart Ore",
+    "kind": "ore",
+    "prompt": "Create one mineable Worldheart Ore deposit HUD sprite: a low broad craggy boulder with deep emerald worldheart ore with warm golden inner core and earthy dark host rock, distinctly visible embedded ore on front and top. Solid chunky mining node, not loose inventory pieces, no pickaxe, no ground platform. Three-quarter front view. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "wood_20",
+    "name": "Worldtree Log",
+    "kind": "tree",
+    "prompt": "Create a full standing Worldtree tree HUD sprite, not a log or stump: worldtree with massive braided brown trunk, sprawling ancient roots and lush emerald canopy, miniature full tree silhouette. Full canopy, trunk and exposed roots, three-quarter front view. No ground tile or platform. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "gear_ironroot_quarry_normal_01_01",
+    "name": "Quarry Breeches",
+    "tier": 3,
+    "kind": "gear",
+    "prompt": "Redraw one fantasy RPG inventory equipment icon: Quarry Breeches. Equipment slot legs, current progression tier 3. Ironroot Quarry: practical reinforced iron and dark stone with restrained copper fittings, mineral seams and mine-worker craftsmanship. Practical regional adventurer equipment, modest ornament and clearly reinforced construction. Use the name to guide the silhouette and local details. Weapons shown whole diagonally, wearable armour empty and unworn, paired gloves/boots/earrings shown as one matching pair. Not a character. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "gear_ironroot_quarry_normal_02_01",
+    "name": "Ironroot Buckler",
+    "tier": 3,
+    "kind": "gear",
+    "prompt": "Redraw one fantasy RPG inventory equipment icon: Ironroot Buckler. Equipment slot shield, current progression tier 3. Ironroot Quarry: practical reinforced iron and dark stone with restrained copper fittings, mineral seams and mine-worker craftsmanship. Practical regional adventurer equipment, modest ornament and clearly reinforced construction. Use the name to guide the silhouette and local details. Weapons shown whole diagonally, wearable armour empty and unworn, paired gloves/boots/earrings shown as one matching pair. Not a character. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "gear_ironroot_quarry_normal_03_01",
+    "name": "Miner's Gauntlets",
+    "tier": 3,
+    "kind": "gear",
+    "prompt": "Redraw one fantasy RPG inventory equipment icon: Miner's Gauntlets. Equipment slot gloves, current progression tier 3. Ironroot Quarry: practical reinforced iron and dark stone with restrained copper fittings, mineral seams and mine-worker craftsmanship. Practical regional adventurer equipment, modest ornament and clearly reinforced construction. Use the name to guide the silhouette and local details. Weapons shown whole diagonally, wearable armour empty and unworn, paired gloves/boots/earrings shown as one matching pair. Not a character. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "gear_ironroot_quarry_normal_04_01",
+    "name": "Tunnelguard Helm",
+    "tier": 3,
+    "kind": "gear",
+    "prompt": "Redraw one fantasy RPG inventory equipment icon: Tunnelguard Helm. Equipment slot helm, current progression tier 3. Ironroot Quarry: practical reinforced iron and dark stone with restrained copper fittings, mineral seams and mine-worker craftsmanship. Practical regional adventurer equipment, modest ornament and clearly reinforced construction. Use the name to guide the silhouette and local details. Weapons shown whole diagonally, wearable armour empty and unworn, paired gloves/boots/earrings shown as one matching pair. Not a character. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "gear_ironroot_quarry_elite_01_01",
+    "name": "Ironroot Staff",
+    "tier": 3,
+    "kind": "gear",
+    "prompt": "Redraw one fantasy RPG inventory equipment icon: Ironroot Staff. Equipment slot staff, current progression tier 3. Ironroot Quarry: practical reinforced iron and dark stone with restrained copper fittings, mineral seams and mine-worker craftsmanship. Practical regional adventurer equipment, modest ornament and clearly reinforced construction. Use the name to guide the silhouette and local details. Weapons shown whole diagonally, wearable armour empty and unworn, paired gloves/boots/earrings shown as one matching pair. Not a character. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "gear_ironroot_quarry_elite_01_02",
+    "name": "Quarry Warden Plate",
+    "tier": 3,
+    "kind": "gear",
+    "prompt": "Redraw one fantasy RPG inventory equipment icon: Quarry Warden Plate. Equipment slot chest, current progression tier 3. Ironroot Quarry: practical reinforced iron and dark stone with restrained copper fittings, mineral seams and mine-worker craftsmanship. Practical regional adventurer equipment, modest ornament and clearly reinforced construction. Use the name to guide the silhouette and local details. Weapons shown whole diagonally, wearable armour empty and unworn, paired gloves/boots/earrings shown as one matching pair. Not a character. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "gear_ironroot_quarry_elite_02_01",
+    "name": "Echo Bow",
+    "tier": 3,
+    "kind": "gear",
+    "prompt": "Redraw one fantasy RPG inventory equipment icon: Echo Bow. Equipment slot bow, current progression tier 3. Ironroot Quarry: practical reinforced iron and dark stone with restrained copper fittings, mineral seams and mine-worker craftsmanship. Practical regional adventurer equipment, modest ornament and clearly reinforced construction. Use the name to guide the silhouette and local details. Weapons shown whole diagonally, wearable armour empty and unworn, paired gloves/boots/earrings shown as one matching pair. Not a character. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "gear_ironroot_quarry_elite_02_02",
+    "name": "Deep Mine Boots",
+    "tier": 3,
+    "kind": "gear",
+    "prompt": "Redraw one fantasy RPG inventory equipment icon: Deep Mine Boots. Equipment slot boots, current progression tier 3. Ironroot Quarry: practical reinforced iron and dark stone with restrained copper fittings, mineral seams and mine-worker craftsmanship. Practical regional adventurer equipment, modest ornament and clearly reinforced construction. Use the name to guide the silhouette and local details. Weapons shown whole diagonally, wearable armour empty and unworn, paired gloves/boots/earrings shown as one matching pair. Not a character. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "gear_ironroot_quarry_elite_03_01",
+    "name": "Ironroot Cutter",
+    "tier": 3,
+    "kind": "gear",
+    "prompt": "Redraw one fantasy RPG inventory equipment icon: Ironroot Cutter. Equipment slot sword, current progression tier 3. Ironroot Quarry: practical reinforced iron and dark stone with restrained copper fittings, mineral seams and mine-worker craftsmanship. Practical regional adventurer equipment, modest ornament and clearly reinforced construction. Use the name to guide the silhouette and local details. Weapons shown whole diagonally, wearable armour empty and unworn, paired gloves/boots/earrings shown as one matching pair. Not a character. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "gear_ironroot_quarry_elite_03_02",
+    "name": "Oregrip Gloves",
+    "tier": 3,
+    "kind": "gear",
+    "prompt": "Redraw one fantasy RPG inventory equipment icon: Oregrip Gloves. Equipment slot gloves, current progression tier 3. Ironroot Quarry: practical reinforced iron and dark stone with restrained copper fittings, mineral seams and mine-worker craftsmanship. Practical regional adventurer equipment, modest ornament and clearly reinforced construction. Use the name to guide the silhouette and local details. Weapons shown whole diagonally, wearable armour empty and unworn, paired gloves/boots/earrings shown as one matching pair. Not a character. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "gear_ironroot_quarry_elite_04_01",
+    "name": "Surveyor's Dagger",
+    "tier": 3,
+    "kind": "gear",
+    "prompt": "Redraw one fantasy RPG inventory equipment icon: Surveyor's Dagger. Equipment slot dagger, current progression tier 3. Ironroot Quarry: practical reinforced iron and dark stone with restrained copper fittings, mineral seams and mine-worker craftsmanship. Practical regional adventurer equipment, modest ornament and clearly reinforced construction. Use the name to guide the silhouette and local details. Weapons shown whole diagonally, wearable armour empty and unworn, paired gloves/boots/earrings shown as one matching pair. Not a character. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "gear_ironroot_quarry_elite_04_02",
+    "name": "Slag Shield",
+    "tier": 3,
+    "kind": "gear",
+    "prompt": "Redraw one fantasy RPG inventory equipment icon: Slag Shield. Equipment slot shield, current progression tier 3. Ironroot Quarry: practical reinforced iron and dark stone with restrained copper fittings, mineral seams and mine-worker craftsmanship. Practical regional adventurer equipment, modest ornament and clearly reinforced construction. Use the name to guide the silhouette and local details. Weapons shown whole diagonally, wearable armour empty and unworn, paired gloves/boots/earrings shown as one matching pair. Not a character. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "gear_ironroot_quarry_boss_01_01",
+    "name": "Quarry King's Sword",
+    "tier": 4,
+    "kind": "gear",
+    "prompt": "Redraw one fantasy RPG inventory equipment icon: Quarry King's Sword. Equipment slot sword, current progression tier 4. Ironroot Quarry: practical reinforced iron and dark stone with restrained copper fittings, mineral seams and mine-worker craftsmanship. A distinguished region-boss treasure, substantial refined construction and a restrained signature motif drawn from the name. Use the name to guide the silhouette and local details. Weapons shown whole diagonally, wearable armour empty and unworn, paired gloves/boots/earrings shown as one matching pair. Not a character. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "gear_ironroot_quarry_boss_01_02",
+    "name": "Bedrock Mail",
+    "tier": 4,
+    "kind": "gear",
+    "prompt": "Redraw one fantasy RPG inventory equipment icon: Bedrock Mail. Equipment slot chest, current progression tier 4. Ironroot Quarry: practical reinforced iron and dark stone with restrained copper fittings, mineral seams and mine-worker craftsmanship. A distinguished region-boss treasure, substantial refined construction and a restrained signature motif drawn from the name. Use the name to guide the silhouette and local details. Weapons shown whole diagonally, wearable armour empty and unworn, paired gloves/boots/earrings shown as one matching pair. Not a character. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "gear_ironroot_quarry_boss_01_03",
+    "name": "King's Core Pendant",
+    "tier": 4,
+    "kind": "gear",
+    "prompt": "Redraw one fantasy RPG inventory equipment icon: King's Core Pendant. Equipment slot amulet, current progression tier 4. Ironroot Quarry: practical reinforced iron and dark stone with restrained copper fittings, mineral seams and mine-worker craftsmanship. A distinguished region-boss treasure, substantial refined construction and a restrained signature motif drawn from the name. Use the name to guide the silhouette and local details. Weapons shown whole diagonally, wearable armour empty and unworn, paired gloves/boots/earrings shown as one matching pair. Not a character. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "gear_ironroot_quarry_boss_01_04",
+    "name": "Quarry King Earrings",
+    "tier": 4,
+    "kind": "gear",
+    "prompt": "Redraw one fantasy RPG inventory equipment icon: Quarry King Earrings. Equipment slot earring, current progression tier 4. Ironroot Quarry: practical reinforced iron and dark stone with restrained copper fittings, mineral seams and mine-worker craftsmanship. A distinguished region-boss treasure, substantial refined construction and a restrained signature motif drawn from the name. Use the name to guide the silhouette and local details. Weapons shown whole diagonally, wearable armour empty and unworn, paired gloves/boots/earrings shown as one matching pair. Not a character. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "gear_ironroot_quarry_boss_02_01",
+    "name": "Deep Maw Axe",
+    "tier": 4,
+    "kind": "gear",
+    "prompt": "Redraw one fantasy RPG inventory equipment icon: Deep Maw Axe. Equipment slot axe, current progression tier 4. Ironroot Quarry: practical reinforced iron and dark stone with restrained copper fittings, mineral seams and mine-worker craftsmanship. A distinguished region-boss treasure, substantial refined construction and a restrained signature motif drawn from the name. Use the name to guide the silhouette and local details. Weapons shown whole diagonally, wearable armour empty and unworn, paired gloves/boots/earrings shown as one matching pair. Not a character. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "gear_ironroot_quarry_boss_02_02",
+    "name": "Mawguard Greaves",
+    "tier": 4,
+    "kind": "gear",
+    "prompt": "Redraw one fantasy RPG inventory equipment icon: Mawguard Greaves. Equipment slot legs, current progression tier 4. Ironroot Quarry: practical reinforced iron and dark stone with restrained copper fittings, mineral seams and mine-worker craftsmanship. A distinguished region-boss treasure, substantial refined construction and a restrained signature motif drawn from the name. Use the name to guide the silhouette and local details. Weapons shown whole diagonally, wearable armour empty and unworn, paired gloves/boots/earrings shown as one matching pair. Not a character. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "gear_ironroot_quarry_boss_02_03",
+    "name": "Deepfang Ring",
+    "tier": 4,
+    "kind": "gear",
+    "prompt": "Redraw one fantasy RPG inventory equipment icon: Deepfang Ring. Equipment slot ring, current progression tier 4. Ironroot Quarry: practical reinforced iron and dark stone with restrained copper fittings, mineral seams and mine-worker craftsmanship. A distinguished region-boss treasure, substantial refined construction and a restrained signature motif drawn from the name. Use the name to guide the silhouette and local details. Weapons shown whole diagonally, wearable armour empty and unworn, paired gloves/boots/earrings shown as one matching pair. Not a character. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "gear_tideglass_coast_normal_01_01",
+    "name": "Tideglass Legguards",
+    "tier": 4,
+    "kind": "gear",
+    "prompt": "Redraw one fantasy RPG inventory equipment icon: Tideglass Legguards. Equipment slot legs, current progression tier 4. Tideglass Coast: sea-green glass, silver steel, weathered leather, pearl, shell and flowing tidal shapes. Practical regional adventurer equipment, modest ornament and clearly reinforced construction. Use the name to guide the silhouette and local details. Weapons shown whole diagonally, wearable armour empty and unworn, paired gloves/boots/earrings shown as one matching pair. Not a character. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "gear_tideglass_coast_normal_02_01",
+    "name": "Shell Buckler",
+    "tier": 4,
+    "kind": "gear",
+    "prompt": "Redraw one fantasy RPG inventory equipment icon: Shell Buckler. Equipment slot shield, current progression tier 4. Tideglass Coast: sea-green glass, silver steel, weathered leather, pearl, shell and flowing tidal shapes. Practical regional adventurer equipment, modest ornament and clearly reinforced construction. Use the name to guide the silhouette and local details. Weapons shown whole diagonally, wearable armour empty and unworn, paired gloves/boots/earrings shown as one matching pair. Not a character. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "gear_tideglass_coast_normal_03_01",
+    "name": "Saltwoven Gloves",
+    "tier": 4,
+    "kind": "gear",
+    "prompt": "Redraw one fantasy RPG inventory equipment icon: Saltwoven Gloves. Equipment slot gloves, current progression tier 4. Tideglass Coast: sea-green glass, silver steel, weathered leather, pearl, shell and flowing tidal shapes. Practical regional adventurer equipment, modest ornament and clearly reinforced construction. Use the name to guide the silhouette and local details. Weapons shown whole diagonally, wearable armour empty and unworn, paired gloves/boots/earrings shown as one matching pair. Not a character. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "gear_tideglass_coast_normal_04_01",
+    "name": "Kelp Hood",
+    "tier": 4,
+    "kind": "gear",
+    "prompt": "Redraw one fantasy RPG inventory equipment icon: Kelp Hood. Equipment slot helm, current progression tier 4. Tideglass Coast: sea-green glass, silver steel, weathered leather, pearl, shell and flowing tidal shapes. Practical regional adventurer equipment, modest ornament and clearly reinforced construction. Use the name to guide the silhouette and local details. Weapons shown whole diagonally, wearable armour empty and unworn, paired gloves/boots/earrings shown as one matching pair. Not a character. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "gear_tideglass_coast_boss_01_01",
+    "name": "Leviathan Sword",
+    "tier": 5,
+    "kind": "gear",
+    "prompt": "Redraw one fantasy RPG inventory equipment icon: Leviathan Sword. Equipment slot sword, current progression tier 5. Tideglass Coast: sea-green glass, silver steel, weathered leather, pearl, shell and flowing tidal shapes. A distinguished region-boss treasure, substantial refined construction and a restrained signature motif drawn from the name. Use the name to guide the silhouette and local details. Weapons shown whole diagonally, wearable armour empty and unworn, paired gloves/boots/earrings shown as one matching pair. Not a character. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "gear_tideglass_coast_boss_01_02",
+    "name": "Leviathan Scale Mail",
+    "tier": 5,
+    "kind": "gear",
+    "prompt": "Redraw one fantasy RPG inventory equipment icon: Leviathan Scale Mail. Equipment slot chest, current progression tier 5. Tideglass Coast: sea-green glass, silver steel, weathered leather, pearl, shell and flowing tidal shapes. A distinguished region-boss treasure, substantial refined construction and a restrained signature motif drawn from the name. Use the name to guide the silhouette and local details. Weapons shown whole diagonally, wearable armour empty and unworn, paired gloves/boots/earrings shown as one matching pair. Not a character. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "gear_tideglass_coast_boss_01_03",
+    "name": "Salt Pearl Pendant",
+    "tier": 5,
+    "kind": "gear",
+    "prompt": "Redraw one fantasy RPG inventory equipment icon: Salt Pearl Pendant. Equipment slot amulet, current progression tier 5. Tideglass Coast: sea-green glass, silver steel, weathered leather, pearl, shell and flowing tidal shapes. A distinguished region-boss treasure, substantial refined construction and a restrained signature motif drawn from the name. Use the name to guide the silhouette and local details. Weapons shown whole diagonally, wearable armour empty and unworn, paired gloves/boots/earrings shown as one matching pair. Not a character. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "gear_tideglass_coast_boss_01_04",
+    "name": "Leviathan Earrings",
+    "tier": 5,
+    "kind": "gear",
+    "prompt": "Redraw one fantasy RPG inventory equipment icon: Leviathan Earrings. Equipment slot earring, current progression tier 5. Tideglass Coast: sea-green glass, silver steel, weathered leather, pearl, shell and flowing tidal shapes. A distinguished region-boss treasure, substantial refined construction and a restrained signature motif drawn from the name. Use the name to guide the silhouette and local details. Weapons shown whole diagonally, wearable armour empty and unworn, paired gloves/boots/earrings shown as one matching pair. Not a character. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "gear_tideglass_coast_boss_02_01",
+    "name": "Glass Reaper Axe",
+    "tier": 5,
+    "kind": "gear",
+    "prompt": "Redraw one fantasy RPG inventory equipment icon: Glass Reaper Axe. Equipment slot axe, current progression tier 5. Tideglass Coast: sea-green glass, silver steel, weathered leather, pearl, shell and flowing tidal shapes. A distinguished region-boss treasure, substantial refined construction and a restrained signature motif drawn from the name. Use the name to guide the silhouette and local details. Weapons shown whole diagonally, wearable armour empty and unworn, paired gloves/boots/earrings shown as one matching pair. Not a character. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "gear_tideglass_coast_boss_02_02",
+    "name": "Reaper's Greaves",
+    "tier": 5,
+    "kind": "gear",
+    "prompt": "Redraw one fantasy RPG inventory equipment icon: Reaper's Greaves. Equipment slot legs, current progression tier 5. Tideglass Coast: sea-green glass, silver steel, weathered leather, pearl, shell and flowing tidal shapes. A distinguished region-boss treasure, substantial refined construction and a restrained signature motif drawn from the name. Use the name to guide the silhouette and local details. Weapons shown whole diagonally, wearable armour empty and unworn, paired gloves/boots/earrings shown as one matching pair. Not a character. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  },
+  {
+    "id": "gear_tideglass_coast_boss_02_03",
+    "name": "Glass Reaper Ring",
+    "tier": 5,
+    "kind": "gear",
+    "prompt": "Redraw one fantasy RPG inventory equipment icon: Glass Reaper Ring. Equipment slot ring, current progression tier 5. Tideglass Coast: sea-green glass, silver steel, weathered leather, pearl, shell and flowing tidal shapes. A distinguished region-boss treasure, substantial refined construction and a restrained signature motif drawn from the name. Use the name to guide the silhouette and local details. Weapons shown whole diagonally, wearable armour empty and unworn, paired gloves/boots/earrings shown as one matching pair. Not a character. Polished colorful hand-painted fantasy RPG art for Aetherdungeon, clean dark contours, dimensional painterly shading, saturated yet harmonious colors, warm highlights, readable silhouette at 160 pixels. Single isolated object, centered square image, whole subject visible with transparent margins. Actual transparent background, no scenery, no text, no UI, no frame, no checkerboard, no people."
+  }
+]
