@@ -16,6 +16,11 @@ assert len(skill_ids)==11 and {'starweaving', 'smelting'} <= skill_ids and all(x
 assert [x['level'] for x in curve]==list(range(1,MAX+1)) and curve_file['max_xp']==curve[-1]['cumulative_xp']
 assert curve[0]['cumulative_xp']==0 and all(b['cumulative_xp']>a['cumulative_xp'] for a,b in zip(curve,curve[1:]))
 steps=[b['cumulative_xp']-a['cumulative_xp'] for a,b in zip(curve,curve[1:])]
+# Combat attributes level on their own curve (decision 159): same shape rules.
+combat_curve_file=read('combat_xp_curve'); combat_curve=combat_curve_file['levels']
+assert combat_curve_file['max_level']==MAX and [x['level'] for x in combat_curve]==list(range(1,MAX+1)) and combat_curve_file['max_xp']==combat_curve[-1]['cumulative_xp']
+assert combat_curve[0]['cumulative_xp']==0 and all(b['cumulative_xp']>a['cumulative_xp'] for a,b in zip(combat_curve,combat_curve[1:]))
+assert combat_curve_file['hours_to_level_with_default_emblem']['20']<=24, 'region 1 must be leavable within three days (decision 159)'
 assert all(b>a for a,b in zip(steps,steps[1:])), 'XP per level must keep rising'
 items=resources+gear
 by_id={x['id']:x for x in items}; by_recipe={x['id']:x for x in recipes}; by_boss={x['id']:x for x in bosses}

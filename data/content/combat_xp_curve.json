@@ -1,0 +1,422 @@
+{
+  "status": "proposed",
+  "decision": 159,
+  "applies_to": "combat attributes (weapon and emblem tracks); skills use xp_curve.json",
+  "max_level": 99,
+  "max_xp": 21323918,
+  "formula": "exponential: each level needs 1.085x the XP of the one before; level 2 is set so the weapon attribute reaches 99 in 4,000 hours with the default emblem (0.75 of each win) at the measured Hearthmeadow rate (3,120 XP/hour at level 1, +1.52% per level); 3 significant figures",
+  "hours_to_level_with_default_emblem": {
+    "2": 0.3,
+    "10": 3.1,
+    "11": 3.6,
+    "15": 5.9,
+    "20": 9.8,
+    "22": 11.8,
+    "25": 15.3,
+    "30": 23.1,
+    "40": 50.3,
+    "50": 106.2,
+    "60": 222.0,
+    "75": 670.7,
+    "90": 2042.1,
+    "99": 4000.3
+  },
+  "levels": [
+    {
+      "level": 1,
+      "cumulative_xp": 0
+    },
+    {
+      "level": 2,
+      "cumulative_xp": 611
+    },
+    {
+      "level": 3,
+      "cumulative_xp": 1274
+    },
+    {
+      "level": 4,
+      "cumulative_xp": 1994
+    },
+    {
+      "level": 5,
+      "cumulative_xp": 2775
+    },
+    {
+      "level": 6,
+      "cumulative_xp": 3622
+    },
+    {
+      "level": 7,
+      "cumulative_xp": 4541
+    },
+    {
+      "level": 8,
+      "cumulative_xp": 5538
+    },
+    {
+      "level": 9,
+      "cumulative_xp": 6618
+    },
+    {
+      "level": 10,
+      "cumulative_xp": 7788
+    },
+    {
+      "level": 11,
+      "cumulative_xp": 9058
+    },
+    {
+      "level": 12,
+      "cumulative_xp": 10438
+    },
+    {
+      "level": 13,
+      "cumulative_xp": 11938
+    },
+    {
+      "level": 14,
+      "cumulative_xp": 13568
+    },
+    {
+      "level": 15,
+      "cumulative_xp": 15338
+    },
+    {
+      "level": 16,
+      "cumulative_xp": 17258
+    },
+    {
+      "level": 17,
+      "cumulative_xp": 19338
+    },
+    {
+      "level": 18,
+      "cumulative_xp": 21598
+    },
+    {
+      "level": 19,
+      "cumulative_xp": 24048
+    },
+    {
+      "level": 20,
+      "cumulative_xp": 26698
+    },
+    {
+      "level": 21,
+      "cumulative_xp": 29578
+    },
+    {
+      "level": 22,
+      "cumulative_xp": 32708
+    },
+    {
+      "level": 23,
+      "cumulative_xp": 36098
+    },
+    {
+      "level": 24,
+      "cumulative_xp": 39778
+    },
+    {
+      "level": 25,
+      "cumulative_xp": 43768
+    },
+    {
+      "level": 26,
+      "cumulative_xp": 48098
+    },
+    {
+      "level": 27,
+      "cumulative_xp": 52798
+    },
+    {
+      "level": 28,
+      "cumulative_xp": 57898
+    },
+    {
+      "level": 29,
+      "cumulative_xp": 63428
+    },
+    {
+      "level": 30,
+      "cumulative_xp": 69428
+    },
+    {
+      "level": 31,
+      "cumulative_xp": 75938
+    },
+    {
+      "level": 32,
+      "cumulative_xp": 83008
+    },
+    {
+      "level": 33,
+      "cumulative_xp": 90678
+    },
+    {
+      "level": 34,
+      "cumulative_xp": 98998
+    },
+    {
+      "level": 35,
+      "cumulative_xp": 108028
+    },
+    {
+      "level": 36,
+      "cumulative_xp": 117818
+    },
+    {
+      "level": 37,
+      "cumulative_xp": 128418
+    },
+    {
+      "level": 38,
+      "cumulative_xp": 139918
+    },
+    {
+      "level": 39,
+      "cumulative_xp": 152418
+    },
+    {
+      "level": 40,
+      "cumulative_xp": 166018
+    },
+    {
+      "level": 41,
+      "cumulative_xp": 180718
+    },
+    {
+      "level": 42,
+      "cumulative_xp": 196718
+    },
+    {
+      "level": 43,
+      "cumulative_xp": 214018
+    },
+    {
+      "level": 44,
+      "cumulative_xp": 232818
+    },
+    {
+      "level": 45,
+      "cumulative_xp": 253218
+    },
+    {
+      "level": 46,
+      "cumulative_xp": 275318
+    },
+    {
+      "level": 47,
+      "cumulative_xp": 299318
+    },
+    {
+      "level": 48,
+      "cumulative_xp": 325418
+    },
+    {
+      "level": 49,
+      "cumulative_xp": 353718
+    },
+    {
+      "level": 50,
+      "cumulative_xp": 384418
+    },
+    {
+      "level": 51,
+      "cumulative_xp": 417718
+    },
+    {
+      "level": 52,
+      "cumulative_xp": 453818
+    },
+    {
+      "level": 53,
+      "cumulative_xp": 493018
+    },
+    {
+      "level": 54,
+      "cumulative_xp": 535518
+    },
+    {
+      "level": 55,
+      "cumulative_xp": 581618
+    },
+    {
+      "level": 56,
+      "cumulative_xp": 631718
+    },
+    {
+      "level": 57,
+      "cumulative_xp": 686018
+    },
+    {
+      "level": 58,
+      "cumulative_xp": 744918
+    },
+    {
+      "level": 59,
+      "cumulative_xp": 808818
+    },
+    {
+      "level": 60,
+      "cumulative_xp": 878218
+    },
+    {
+      "level": 61,
+      "cumulative_xp": 953518
+    },
+    {
+      "level": 62,
+      "cumulative_xp": 1035218
+    },
+    {
+      "level": 63,
+      "cumulative_xp": 1123818
+    },
+    {
+      "level": 64,
+      "cumulative_xp": 1219918
+    },
+    {
+      "level": 65,
+      "cumulative_xp": 1323918
+    },
+    {
+      "level": 66,
+      "cumulative_xp": 1436918
+    },
+    {
+      "level": 67,
+      "cumulative_xp": 1559918
+    },
+    {
+      "level": 68,
+      "cumulative_xp": 1692918
+    },
+    {
+      "level": 69,
+      "cumulative_xp": 1837918
+    },
+    {
+      "level": 70,
+      "cumulative_xp": 1994918
+    },
+    {
+      "level": 71,
+      "cumulative_xp": 2164918
+    },
+    {
+      "level": 72,
+      "cumulative_xp": 2349918
+    },
+    {
+      "level": 73,
+      "cumulative_xp": 2549918
+    },
+    {
+      "level": 74,
+      "cumulative_xp": 2766918
+    },
+    {
+      "level": 75,
+      "cumulative_xp": 3002918
+    },
+    {
+      "level": 76,
+      "cumulative_xp": 3258918
+    },
+    {
+      "level": 77,
+      "cumulative_xp": 3536918
+    },
+    {
+      "level": 78,
+      "cumulative_xp": 3837918
+    },
+    {
+      "level": 79,
+      "cumulative_xp": 4164918
+    },
+    {
+      "level": 80,
+      "cumulative_xp": 4519918
+    },
+    {
+      "level": 81,
+      "cumulative_xp": 4904918
+    },
+    {
+      "level": 82,
+      "cumulative_xp": 5322918
+    },
+    {
+      "level": 83,
+      "cumulative_xp": 5775918
+    },
+    {
+      "level": 84,
+      "cumulative_xp": 6267918
+    },
+    {
+      "level": 85,
+      "cumulative_xp": 6800918
+    },
+    {
+      "level": 86,
+      "cumulative_xp": 7379918
+    },
+    {
+      "level": 87,
+      "cumulative_xp": 8007918
+    },
+    {
+      "level": 88,
+      "cumulative_xp": 8688918
+    },
+    {
+      "level": 89,
+      "cumulative_xp": 9427918
+    },
+    {
+      "level": 90,
+      "cumulative_xp": 10229918
+    },
+    {
+      "level": 91,
+      "cumulative_xp": 11099918
+    },
+    {
+      "level": 92,
+      "cumulative_xp": 12043918
+    },
+    {
+      "level": 93,
+      "cumulative_xp": 13063918
+    },
+    {
+      "level": 94,
+      "cumulative_xp": 14173918
+    },
+    {
+      "level": 95,
+      "cumulative_xp": 15383918
+    },
+    {
+      "level": 96,
+      "cumulative_xp": 16693918
+    },
+    {
+      "level": 97,
+      "cumulative_xp": 18113918
+    },
+    {
+      "level": 98,
+      "cumulative_xp": 19653918
+    },
+    {
+      "level": 99,
+      "cumulative_xp": 21323918
+    }
+  ]
+}

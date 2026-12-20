@@ -474,6 +474,17 @@ ZONE_TIERS = {
     'crystal_rift': (17, 18), 'voidborne_citadel': (19, 19), 'astral_wastes': (19, 20),
 }
 ZONE_CODE = {zone: ''.join(word[0] for word in zone.split('_')).upper() for zone in ZONE_TIERS}
+# Decision 170: each zone's boss gear must beat the previous zone's. Zone 1's
+# bosses drop tier 3-4, so Ironroot Quarry's gear rises from a flat tier 2
+# and Tideglass Coast's boss gear from 4. Gear tiers only: material loot,
+# gold, drop chances and balance anchors still follow ZONE_TIERS.
+ZONE_GEAR_TIERS = {
+    'ironroot_quarry': {'normal': 3, 'elite': 3, 'boss': 4},
+    'tideglass_coast': {'normal': 4, 'elite': 4, 'boss': 5},
+}
+def gear_tier(zone_id, rank):
+    low_tier, high_tier = ZONE_TIERS[zone_id]
+    return ZONE_GEAR_TIERS.get(zone_id, {}).get(rank, low_tier if rank == 'normal' else high_tier)
 DROP_SLOTS = {
     'normal': [('legs',), ('shield',), ('gloves',), ('helm',)],
     'elite': [('staff', 'chest'), ('bow', 'boots'), ('sword', 'gloves'), ('dagger', 'shield')],
@@ -530,7 +541,7 @@ for zone_id, entries in zone_monsters.items():
     for rank, targets in DROP_SLOTS.items():
         for ordinal, slot_group in enumerate(targets, start=1):
             monster = rank_entries[rank][ordinal-1]
-            tier = low_tier if rank == 'normal' else high_tier
+            tier = gear_tier(zone_id, rank)
             floor = {'normal': WEAPON_FLOOR, 'elite': 0.82, 'boss': 0.88}[rank]
             # Endgame bosses and their weapon unique are stronger through a
             # documented, bounded floor rather than extra hidden line rules.

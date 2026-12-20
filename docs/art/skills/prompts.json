@@ -1,0 +1,86 @@
+[
+  {
+    "id": "fishing-scene",
+    "file": "ad-frontend/public/ui/skills/fishing-scene.webp",
+    "size": "2172x724",
+    "prompt": "Hand-painted storybook game art for Aetherdungeon, matching the existing region backgrounds: confident shapes, softly inked edges, painterly gouache texture, luminous color, original design, no text, no logos, no UI. A quiet riverbank at dusk: reeds, a wooden jetty, mist over slow water, fireflies, distant willow trees. Paint one full-bleed exceptionally wide panoramic landscape, 3:1 aspect ratio (2172 x 724), side view, calm open ground across the lower middle where a single figure will stand, darker edges so overlaid text stays readable."
+  },
+  {
+    "id": "fishing-actor",
+    "file": "ad-frontend/public/ui/skills/fishing-actor.webp",
+    "size": "1024x1024, transparent",
+    "prompt": "Hand-painted storybook game art for Aetherdungeon, matching the existing region backgrounds: confident shapes, softly inked edges, painterly gouache texture, luminous color, original design, no text, no logos, no UI. Casting a long wooden fishing rod over water, line arcing out, a small catch basket at their feet. One character alone, three-quarter front view, full body, centred in a square 1024 x 1024 canvas with a transparent background, soft drop shadow under the feet, readable silhouette at 180 px; the hooded wanderer from the game's visage portraits, doing the action mid-motion."
+  },
+  {
+    "id": "mining-scene",
+    "file": "ad-frontend/public/ui/skills/mining-scene.webp",
+    "size": "2172x724",
+    "prompt": "Hand-painted storybook game art for Aetherdungeon, matching the existing region backgrounds: confident shapes, softly inked edges, painterly gouache texture, luminous color, original design, no text, no logos, no UI. A torch-lit quarry mouth in a rocky hillside: timber supports, ore veins glinting in the rock, a mine cart and scattered stones. Paint one full-bleed exceptionally wide panoramic landscape, 3:1 aspect ratio (2172 x 724), side view, calm open ground across the lower middle where a single figure will stand, darker edges so overlaid text stays readable."
+  },
+  {
+    "id": "mining-actor",
+    "file": "ad-frontend/public/ui/skills/mining-actor.webp",
+    "size": "1024x1024, transparent",
+    "prompt": "Hand-painted storybook game art for Aetherdungeon, matching the existing region backgrounds: confident shapes, softly inked edges, painterly gouache texture, luminous color, original design, no text, no logos, no UI. Swinging a pickaxe overhead at a rock face, small chips of stone flying. One character alone, three-quarter front view, full body, centred in a square 1024 x 1024 canvas with a transparent background, soft drop shadow under the feet, readable silhouette at 180 px; the hooded wanderer from the game's visage portraits, doing the action mid-motion."
+  },
+  {
+    "id": "woodcutting-scene",
+    "file": "ad-frontend/public/ui/skills/woodcutting-scene.webp",
+    "size": "2172x724",
+    "prompt": "Hand-painted storybook game art for Aetherdungeon, matching the existing region backgrounds: confident shapes, softly inked edges, painterly gouache texture, luminous color, original design, no text, no logos, no UI. An old forest clearing: tall pines and oaks, dappled light, a big chopping stump, stacked logs, drifting leaves. Paint one full-bleed exceptionally wide panoramic landscape, 3:1 aspect ratio (2172 x 724), side view, calm open ground across the lower middle where a single figure will stand, darker edges so overlaid text stays readable."
+  },
+  {
+    "id": "woodcutting-actor",
+    "file": "ad-frontend/public/ui/skills/woodcutting-actor.webp",
+    "size": "1024x1024, transparent",
+    "prompt": "Hand-painted storybook game art for Aetherdungeon, matching the existing region backgrounds: confident shapes, softly inked edges, painterly gouache texture, luminous color, original design, no text, no logos, no UI. Swinging a woodcutter's axe into a log on a stump, wood chips flying. One character alone, three-quarter front view, full body, centred in a square 1024 x 1024 canvas with a transparent background, soft drop shadow under the feet, readable silhouette at 180 px; the hooded wanderer from the game's visage portraits, doing the action mid-motion."
+  },
+  {
+    "id": "cooking-scene",
+    "file": "ad-frontend/public/ui/skills/cooking-scene.webp",
+    "size": "2172x724",
+    "prompt": "Hand-painted storybook game art for Aetherdungeon, matching the existing region backgrounds: confident shapes, softly inked edges, painterly gouache texture, luminous color, original design, no text, no logos, no UI. A warm camp kitchen at night: stone hearth with a crackling fire, hanging pots, herbs drying, a wooden prep table. Paint one full-bleed exceptionally wide panoramic landscape, 3:1 aspect ratio (2172 x 724), side view, calm open ground across the lower middle where a single figure will stand, darker edges so overlaid text stays readable."
+  },
+  {
+    "id": "cooking-actor",
+    "file": "ad-frontend/public/ui/skills/cooking-actor.webp",
+    "size": "1024x1024, transparent",
+    "prompt": "Hand-painted storybook game art for Aetherdungeon, matching the existing region backgrounds: confident shapes, softly inked edges, painterly gouache texture, luminous color, original design, no text, no logos, no UI. Tossing food in an iron pan over a fire, steam rising, apron over travel clothes. One character alone, three-quarter front view, full body, centred in a square 1024 x 1024 canvas with a transparent background, soft drop shadow under the feet, readable silhouette at 180 px; the hooded wanderer from the game's visage portraits, doing the action mid-motion."
+  },
+  {
+    "id": "crafting-scene",
+    "file": "ad-frontend/public/ui/skills/crafting-scene.webp",
+    "size": "2172x724",
+    "prompt": "Hand-painted storybook game art for Aetherdungeon, matching the existing region backgrounds: confident shapes, softly inked edges, painterly gouache texture, luminous color, original design, no text, no logos, no UI. A village smithy: glowing forge, anvil, racks of tools and bars of metal, sparks in the air, warm ember light. Paint one full-bleed exceptionally wide panoramic landscape, 3:1 aspect ratio (2172 x 724), side view, calm open ground across the lower middle where a single figure will stand, darker edges so overlaid text stays readable."
+  },
+  {
+    "id": "crafting-actor",
+    "file": "ad-frontend/public/ui/skills/crafting-actor.webp",
+    "size": "1024x1024, transparent",
+    "prompt": "Hand-painted storybook game art for Aetherdungeon, matching the existing region backgrounds: confident shapes, softly inked edges, painterly gouache texture, luminous color, original design, no text, no logos, no UI. Hammering a glowing metal bar on an anvil, sparks flying, leather apron and gloves. One character alone, three-quarter front view, full body, centred in a square 1024 x 1024 canvas with a transparent background, soft drop shadow under the feet, readable silhouette at 180 px; the hooded wanderer from the game's visage portraits, doing the action mid-motion."
+  },
+  {
+    "id": "alchemy-scene",
+    "file": "ad-frontend/public/ui/skills/alchemy-scene.webp",
+    "size": "2172x724",
+    "prompt": "Hand-painted storybook game art for Aetherdungeon, matching the existing region backgrounds: confident shapes, softly inked edges, painterly gouache texture, luminous color, original design, no text, no logos, no UI. A herbalist's cottage workshop at twilight: shelves of glass bottles and dried herbs, a bubbling cauldron with violet glow, mortar and pestle, candles and drifting luminous motes. Paint one full-bleed exceptionally wide panoramic landscape, 3:1 aspect ratio (2172 x 724), side view, calm open ground across the lower middle where a single figure will stand, darker edges so overlaid text stays readable."
+  },
+  {
+    "id": "alchemy-actor",
+    "file": "ad-frontend/public/ui/skills/alchemy-actor.webp",
+    "size": "1024x1024, transparent",
+    "prompt": "Hand-painted storybook game art for Aetherdungeon, matching the existing region backgrounds: confident shapes, softly inked edges, painterly gouache texture, luminous color, original design, no text, no logos, no UI. Pouring a glowing violet potion from a glass flask into a small bowl, a pouch of herbs at their belt. One character alone, three-quarter front view, full body, centred in a square 1024 x 1024 canvas with a transparent background, soft drop shadow under the feet, readable silhouette at 180 px; the hooded wanderer from the game's visage portraits, doing the action mid-motion."
+  },
+  {
+    "id": "starweaving-scene",
+    "file": "ad-frontend/public/ui/skills/starweaving-scene.webp",
+    "size": "2172x724",
+    "prompt": "Hand-painted storybook game art for Aetherdungeon, matching the existing region backgrounds: confident shapes, softly inked edges, painterly gouache texture, luminous color, original design, no text, no logos, no UI. Stargazer's Knoll at midnight: a grassy hilltop under a deep violet-blue sky full of stars, faint glowing lines joining stars into constellations, a brass telescope on a stone plinth, distant hills. Paint one full-bleed exceptionally wide panoramic landscape, 3:1 aspect ratio (2172 x 724), side view, calm open ground across the lower middle where a single figure will stand, darker edges so overlaid text stays readable."
+  },
+  {
+    "id": "starweaving-actor",
+    "file": "ad-frontend/public/ui/skills/starweaving-actor.webp",
+    "size": "1024x1024, transparent",
+    "prompt": "Hand-painted storybook game art for Aetherdungeon, matching the existing region backgrounds: confident shapes, softly inked edges, painterly gouache texture, luminous color, original design, no text, no logos, no UI. Holding up a brass armillary sphere toward the sky, threads of starlight running from their fingertips into it. One character alone, three-quarter front view, full body, centred in a square 1024 x 1024 canvas with a transparent background, soft drop shadow under the feet, readable silhouette at 180 px; the hooded wanderer from the game's visage portraits, doing the action mid-motion."
+  }
+]

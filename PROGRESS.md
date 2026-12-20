@@ -1,5 +1,11 @@
 # Current project handoff
 
+## Workspace commit and push (2026-12-20)
+
+User requested all remaining workspace changes be committed and pushed across all four repositories. Included account recovery/email verification and notification schemas/services/UI, session lifetime handling, combat supplies/playback and skilling/inventory updates, combat XP/content/balance changes, catalogue projections, and current artwork tooling. Previous committed cleanup, themes, backgrounds and favicon are included in the branch push.
+
+Verification: frontend npm test passed; latest production build passed with the known BossPanel dynamic-import warning. Go tests passed across framework/backend after allowing local HTTP test listeners outside the sandbox. Frontend tests emitted sandbox listener warnings but completed successfully. Content validation with Python 3.12 still fails the existing sell-price coverage assertion; default Python is too old for the validator syntax. This content gap remains unresolved and is not represented as passing. Removed one trailing CSS whitespace issue; all repository diff checks pass. No service deployment or live-data migration requested.
+
 ## Gold A favicon (2026-12-20)
 
 Replaced the full-wordmark favicon link with an isolated gold A and its curved flourish. Added a transparent 64px PNG plus 32px ICO fallback in frontend public assets; the ICO also resolves the existing notification icon path. Retained the generated extraction master and provenance in docs/art/brand, and updated decision 163. Verified small-size appearance, dimensions, alpha, production build and emitted icon links/files; build passes with the existing BossPanel dynamic-import warning. Committed locally, no deployment. Next: normal release.

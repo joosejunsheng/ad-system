@@ -323,29 +323,29 @@ Proposed templates. Every template has a stable equipment code and disclosed bas
 | EQ-T03-HM-BRAMBLEHORN-01 | gear_hearthmeadow_bramblehorn_01 | Bramblehorn Greaves | 22 | 3–4 | defence | 8–14 | 88% | 14 | 3 | free | hearthmeadow_boss_02_bramblehorn |
 | EQ-T03-HM-BRAMBLEHORN-02 | gear_hearthmeadow_bramblehorn_02 | Antler Ring | 25 | 3–4 | max_hp | 24–39 | 88% | 39 | 3 | free | hearthmeadow_boss_02_bramblehorn |
 | EQ-T03-HM-BRAMBLEHORN-03 | gear_hearthmeadow_bramblehorn_03 | Heartbriar Charm | 25 | 3–4 | max_hp | 59–99 | 88% | 99 | 3 | free | hearthmeadow_boss_02_bramblehorn |
-| EQ-T02-IQ-N01-01 | gear_ironroot_quarry_normal_01_01 | Quarry Breeches | 3 | 2 | defence | 6–8 | 75% | 8 | 3 | free | ironroot_quarry_normal_01_mole |
-| EQ-T02-IQ-N02-01 | gear_ironroot_quarry_normal_02_01 | Ironroot Buckler | 3 | 2 | defence | 8–11 | 75% | 11 | 3 | free | ironroot_quarry_normal_02_harrier |
-| EQ-T02-IQ-N03-01 | gear_ironroot_quarry_normal_03_01 | Miner's Gauntlets | 3 | 2 | defence | 3–4 | 75% | 4 | 3 | free | ironroot_quarry_normal_03_driller |
-| EQ-T02-IQ-N04-01 | gear_ironroot_quarry_normal_04_01 | Tunnelguard Helm | 3 | 2 | defence | 4–5 | 75% | 5 | 3 | free | ironroot_quarry_normal_04_gnawer |
-| EQ-T02-IQ-E01-01 | gear_ironroot_quarry_elite_01_01 | Ironroot Staff | 3 | 2 | attack | 13–17 | 82% | 17 | 3 | free | ironroot_quarry_elite_01_forge_warden |
-| EQ-T02-IQ-E01-02 | gear_ironroot_quarry_elite_01_02 | Quarry Warden Plate | 3 | 2 | defence | 9–12 | 82% | 12 | 3 | free | ironroot_quarry_elite_01_forge_warden |
-| EQ-T02-IQ-E02-01 | gear_ironroot_quarry_elite_02_01 | Echo Bow | 3 | 2 | attack | 13–17 | 82% | 17 | 3 | free | ironroot_quarry_elite_02_quarry_siren |
-| EQ-T02-IQ-E02-02 | gear_ironroot_quarry_elite_02_02 | Deep Mine Boots | 3 | 2 | defence | 4–5 | 82% | 5 | 3 | free | ironroot_quarry_elite_02_quarry_siren |
-| EQ-T02-IQ-E03-01 | gear_ironroot_quarry_elite_03_01 | Ironroot Cutter | 3 | 2 | attack | 13–17 | 82% | 17 | 3 | free | ironroot_quarry_elite_03_razorwing_foreman |
-| EQ-T02-IQ-E03-02 | gear_ironroot_quarry_elite_03_02 | Oregrip Gloves | 3 | 2 | defence | 3–4 | 82% | 4 | 3 | free | ironroot_quarry_elite_03_razorwing_foreman |
-| EQ-T02-IQ-E04-01 | gear_ironroot_quarry_elite_04_01 | Surveyor's Dagger | 3 | 2 | attack | 12–16 | 82% | 16 | 3 | free | ironroot_quarry_elite_04_molten_surveyor |
-| EQ-T02-IQ-E04-02 | gear_ironroot_quarry_elite_04_02 | Slag Shield | 3 | 2 | defence | 8–11 | 82% | 11 | 3 | free | ironroot_quarry_elite_04_molten_surveyor |
-| EQ-T02-IQ-B01-01 | gear_ironroot_quarry_boss_01_01 | Quarry King's Sword | 3 | 2 | attack | 13–17 | 88% | 17 | 3 | free | ironroot_quarry_boss_01_the_quarry_king |
-| EQ-T02-IQ-B01-02 | gear_ironroot_quarry_boss_01_02 | Bedrock Mail | 3 | 2 | defence | 9–12 | 88% | 12 | 3 | free | ironroot_quarry_boss_01_the_quarry_king |
-| EQ-T02-IQ-B01-03 | gear_ironroot_quarry_boss_01_03 | King's Core Pendant | 3 | 2 | max_hp | 45–60 | 88% | 60 | 3 | free | ironroot_quarry_boss_01_the_quarry_king |
-| EQ-T02-IQ-B01-04 | gear_ironroot_quarry_boss_01_04 | Quarry King Earrings | 3 | 2 | max_hp | 22–30 | 88% | 30 | 3 | free | ironroot_quarry_boss_01_the_quarry_king |
-| EQ-T02-IQ-B02-01 | gear_ironroot_quarry_boss_02_01 | Deep Maw Axe | 3 | 2 | attack | 15–20 | 88% | 20 | 3 | free | ironroot_quarry_boss_02_the_deep_maw |
-| EQ-T02-IQ-B02-02 | gear_ironroot_quarry_boss_02_02 | Mawguard Greaves | 3 | 2 | defence | 6–8 | 88% | 8 | 3 | free | ironroot_quarry_boss_02_the_deep_maw |
-| EQ-T02-IQ-B02-03 | gear_ironroot_quarry_boss_02_03 | Deepfang Ring | 3 | 2 | max_hp | 18–24 | 88% | 24 | 3 | free | ironroot_quarry_boss_02_the_deep_maw |
-| EQ-T03-TC-N01-01 | gear_tideglass_coast_normal_01_01 | Tideglass Legguards | 6 | 3 | defence | 8–11 | 75% | 11 | 3 | free | tideglass_coast_normal_01_crab |
-| EQ-T03-TC-N02-01 | gear_tideglass_coast_normal_02_01 | Shell Buckler | 6 | 3 | defence | 10–14 | 75% | 14 | 3 | free | tideglass_coast_normal_02_gull |
-| EQ-T03-TC-N03-01 | gear_tideglass_coast_normal_03_01 | Saltwoven Gloves | 6 | 3 | defence | 4–5 | 75% | 5 | 3 | free | tideglass_coast_normal_03_nymph |
-| EQ-T03-TC-N04-01 | gear_tideglass_coast_normal_04_01 | Kelp Hood | 6 | 3 | defence | 5–7 | 75% | 7 | 3 | free | tideglass_coast_normal_04_stalker |
+| EQ-T03-IQ-N01-01 | gear_ironroot_quarry_normal_01_01 | Quarry Breeches | 6 | 3 | defence | 8–11 | 75% | 11 | 3 | free | ironroot_quarry_normal_01_mole |
+| EQ-T03-IQ-N02-01 | gear_ironroot_quarry_normal_02_01 | Ironroot Buckler | 6 | 3 | defence | 10–14 | 75% | 14 | 3 | free | ironroot_quarry_normal_02_harrier |
+| EQ-T03-IQ-N03-01 | gear_ironroot_quarry_normal_03_01 | Miner's Gauntlets | 6 | 3 | defence | 4–5 | 75% | 5 | 3 | free | ironroot_quarry_normal_03_driller |
+| EQ-T03-IQ-N04-01 | gear_ironroot_quarry_normal_04_01 | Tunnelguard Helm | 6 | 3 | defence | 5–7 | 75% | 7 | 3 | free | ironroot_quarry_normal_04_gnawer |
+| EQ-T03-IQ-E01-01 | gear_ironroot_quarry_elite_01_01 | Ironroot Staff | 6 | 3 | attack | 18–24 | 82% | 24 | 3 | free | ironroot_quarry_elite_01_forge_warden |
+| EQ-T03-IQ-E01-02 | gear_ironroot_quarry_elite_01_02 | Quarry Warden Plate | 6 | 3 | defence | 12–16 | 82% | 16 | 3 | free | ironroot_quarry_elite_01_forge_warden |
+| EQ-T03-IQ-E02-01 | gear_ironroot_quarry_elite_02_01 | Echo Bow | 6 | 3 | attack | 18–24 | 82% | 24 | 3 | free | ironroot_quarry_elite_02_quarry_siren |
+| EQ-T03-IQ-E02-02 | gear_ironroot_quarry_elite_02_02 | Deep Mine Boots | 6 | 3 | defence | 5–7 | 82% | 7 | 3 | free | ironroot_quarry_elite_02_quarry_siren |
+| EQ-T03-IQ-E03-01 | gear_ironroot_quarry_elite_03_01 | Ironroot Cutter | 6 | 3 | attack | 18–24 | 82% | 24 | 3 | free | ironroot_quarry_elite_03_razorwing_foreman |
+| EQ-T03-IQ-E03-02 | gear_ironroot_quarry_elite_03_02 | Oregrip Gloves | 6 | 3 | defence | 4–5 | 82% | 5 | 3 | free | ironroot_quarry_elite_03_razorwing_foreman |
+| EQ-T03-IQ-E04-01 | gear_ironroot_quarry_elite_04_01 | Surveyor's Dagger | 6 | 3 | attack | 16–21 | 82% | 21 | 3 | free | ironroot_quarry_elite_04_molten_surveyor |
+| EQ-T03-IQ-E04-02 | gear_ironroot_quarry_elite_04_02 | Slag Shield | 6 | 3 | defence | 10–14 | 82% | 14 | 3 | free | ironroot_quarry_elite_04_molten_surveyor |
+| EQ-T04-IQ-B01-01 | gear_ironroot_quarry_boss_01_01 | Quarry King's Sword | 9 | 4 | attack | 22–30 | 88% | 30 | 3 | free | ironroot_quarry_boss_01_the_quarry_king |
+| EQ-T04-IQ-B01-02 | gear_ironroot_quarry_boss_01_02 | Bedrock Mail | 9 | 4 | defence | 16–21 | 88% | 21 | 3 | free | ironroot_quarry_boss_01_the_quarry_king |
+| EQ-T04-IQ-B01-03 | gear_ironroot_quarry_boss_01_03 | King's Core Pendant | 9 | 4 | max_hp | 74–99 | 88% | 99 | 3 | free | ironroot_quarry_boss_01_the_quarry_king |
+| EQ-T04-IQ-B01-04 | gear_ironroot_quarry_boss_01_04 | Quarry King Earrings | 9 | 4 | max_hp | 37–49 | 88% | 49 | 3 | free | ironroot_quarry_boss_01_the_quarry_king |
+| EQ-T04-IQ-B02-01 | gear_ironroot_quarry_boss_02_01 | Deep Maw Axe | 9 | 4 | attack | 26–35 | 88% | 35 | 3 | free | ironroot_quarry_boss_02_the_deep_maw |
+| EQ-T04-IQ-B02-02 | gear_ironroot_quarry_boss_02_02 | Mawguard Greaves | 9 | 4 | defence | 10–14 | 88% | 14 | 3 | free | ironroot_quarry_boss_02_the_deep_maw |
+| EQ-T04-IQ-B02-03 | gear_ironroot_quarry_boss_02_03 | Deepfang Ring | 9 | 4 | max_hp | 29–39 | 88% | 39 | 3 | free | ironroot_quarry_boss_02_the_deep_maw |
+| EQ-T04-TC-N01-01 | gear_tideglass_coast_normal_01_01 | Tideglass Legguards | 9 | 4 | defence | 10–14 | 75% | 14 | 3 | free | tideglass_coast_normal_01_crab |
+| EQ-T04-TC-N02-01 | gear_tideglass_coast_normal_02_01 | Shell Buckler | 9 | 4 | defence | 14–19 | 75% | 19 | 3 | free | tideglass_coast_normal_02_gull |
+| EQ-T04-TC-N03-01 | gear_tideglass_coast_normal_03_01 | Saltwoven Gloves | 9 | 4 | defence | 5–7 | 75% | 7 | 3 | free | tideglass_coast_normal_03_nymph |
+| EQ-T04-TC-N04-01 | gear_tideglass_coast_normal_04_01 | Kelp Hood | 9 | 4 | defence | 8–10 | 75% | 10 | 3 | free | tideglass_coast_normal_04_stalker |
 | EQ-T04-TC-E01-01 | gear_tideglass_coast_elite_01_01 | Tideglass Staff | 9 | 4 | attack | 22–30 | 82% | 30 | 3 | free | tideglass_coast_elite_01_coral_bastion |
 | EQ-T04-TC-E01-02 | gear_tideglass_coast_elite_01_02 | Coral Plate | 9 | 4 | defence | 16–21 | 82% | 21 | 3 | free | tideglass_coast_elite_01_coral_bastion |
 | EQ-T04-TC-E02-01 | gear_tideglass_coast_elite_02_01 | Coastwatch Bow | 9 | 4 | attack | 22–30 | 82% | 30 | 3 | free | tideglass_coast_elite_02_stormwake_siren |
@@ -354,13 +354,13 @@ Proposed templates. Every template has a stable equipment code and disclosed bas
 | EQ-T04-TC-E03-02 | gear_tideglass_coast_elite_03_02 | Brinehide Gloves | 9 | 4 | defence | 5–7 | 82% | 7 | 3 | free | tideglass_coast_elite_03_riptide_stalker |
 | EQ-T04-TC-E04-01 | gear_tideglass_coast_elite_04_01 | Saltknife | 9 | 4 | attack | 20–27 | 82% | 27 | 3 | free | tideglass_coast_elite_04_saltforged_captain |
 | EQ-T04-TC-E04-02 | gear_tideglass_coast_elite_04_02 | Tideguard Shield | 9 | 4 | defence | 14–19 | 82% | 19 | 3 | free | tideglass_coast_elite_04_saltforged_captain |
-| EQ-T04-TC-B01-01 | gear_tideglass_coast_boss_01_01 | Leviathan Sword | 9 | 4 | attack | 22–30 | 88% | 30 | 3 | free | tideglass_coast_boss_01_the_salt_leviathan |
-| EQ-T04-TC-B01-02 | gear_tideglass_coast_boss_01_02 | Leviathan Scale Mail | 9 | 4 | defence | 16–21 | 88% | 21 | 3 | free | tideglass_coast_boss_01_the_salt_leviathan |
-| EQ-T04-TC-B01-03 | gear_tideglass_coast_boss_01_03 | Salt Pearl Pendant | 9 | 4 | max_hp | 74–99 | 88% | 99 | 3 | free | tideglass_coast_boss_01_the_salt_leviathan |
-| EQ-T04-TC-B01-04 | gear_tideglass_coast_boss_01_04 | Leviathan Earrings | 9 | 4 | max_hp | 37–49 | 88% | 49 | 3 | free | tideglass_coast_boss_01_the_salt_leviathan |
-| EQ-T04-TC-B02-01 | gear_tideglass_coast_boss_02_01 | Glass Reaper Axe | 9 | 4 | attack | 26–35 | 88% | 35 | 3 | free | tideglass_coast_boss_02_the_glass_reaper |
-| EQ-T04-TC-B02-02 | gear_tideglass_coast_boss_02_02 | Reaper's Greaves | 9 | 4 | defence | 10–14 | 88% | 14 | 3 | free | tideglass_coast_boss_02_the_glass_reaper |
-| EQ-T04-TC-B02-03 | gear_tideglass_coast_boss_02_03 | Glass Reaper Ring | 9 | 4 | max_hp | 29–39 | 88% | 39 | 3 | free | tideglass_coast_boss_02_the_glass_reaper |
+| EQ-T05-TC-B01-01 | gear_tideglass_coast_boss_01_01 | Leviathan Sword | 12 | 5 | attack | 28–37 | 88% | 37 | 3 | free | tideglass_coast_boss_01_the_salt_leviathan |
+| EQ-T05-TC-B01-02 | gear_tideglass_coast_boss_01_02 | Leviathan Scale Mail | 12 | 5 | defence | 20–27 | 88% | 27 | 3 | free | tideglass_coast_boss_01_the_salt_leviathan |
+| EQ-T05-TC-B01-03 | gear_tideglass_coast_boss_01_03 | Salt Pearl Pendant | 12 | 5 | max_hp | 89–119 | 88% | 119 | 3 | free | tideglass_coast_boss_01_the_salt_leviathan |
+| EQ-T05-TC-B01-04 | gear_tideglass_coast_boss_01_04 | Leviathan Earrings | 12 | 5 | max_hp | 44–59 | 88% | 59 | 3 | free | tideglass_coast_boss_01_the_salt_leviathan |
+| EQ-T05-TC-B02-01 | gear_tideglass_coast_boss_02_01 | Glass Reaper Axe | 12 | 5 | attack | 32–43 | 88% | 43 | 3 | free | tideglass_coast_boss_02_the_glass_reaper |
+| EQ-T05-TC-B02-02 | gear_tideglass_coast_boss_02_02 | Reaper's Greaves | 12 | 5 | defence | 14–18 | 88% | 18 | 3 | free | tideglass_coast_boss_02_the_glass_reaper |
+| EQ-T05-TC-B02-03 | gear_tideglass_coast_boss_02_03 | Glass Reaper Ring | 12 | 5 | max_hp | 35–47 | 88% | 47 | 3 | free | tideglass_coast_boss_02_the_glass_reaper |
 | EQ-T05-TM-N01-01 | gear_thornwatch_marsh_normal_01_01 | Marshhide Leggings | 12 | 5 | defence | 14–18 | 75% | 18 | 3 | free | thornwatch_marsh_normal_01_tortoise |
 | EQ-T05-TM-N02-01 | gear_thornwatch_marsh_normal_02_01 | Reed Buckler | 12 | 5 | defence | 18–24 | 75% | 24 | 3 | free | thornwatch_marsh_normal_02_gnat |
 | EQ-T05-TM-N03-01 | gear_thornwatch_marsh_normal_03_01 | Thornwatch Gloves | 12 | 5 | defence | 7–9 | 75% | 9 | 3 | free | thornwatch_marsh_normal_03_hexer |
