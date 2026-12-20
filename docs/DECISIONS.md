@@ -433,6 +433,8 @@ Recorded 2026-12-05, last updated 2026-12-18, Asia/Singapore. Confirmed means se
 
 165. **Region-led monster gear names (2026-12-20).** Ordinary monster drops use their region name with small rank/slot distinctions. Regional boss names may use the boss identity. Endgame and hidden-boss gear may retain distinctive names. Implementation treats Voidborne Citadel and Astral Wastes as endgame pending founder feedback. Crafted names, immutable IDs, stats and artwork stay unchanged. See [rename mapping](catalogue/EQUIPMENT_RENAMES.md).
 
+166. **Natural regional gear names (2026-12-20, revises decision 165).** Avoid uniform region-plus-slot and Elite labels. Use a restrained mix of local materials, occupations, landmarks and occasional region names, with recognizably related boss items. Endgame and hidden-boss exceptions continue. The names are individually authored and IDs remain stable.
+
 ## Still open
 
 Game title; starting narrative canon; quest details still open (daily reset time and time zone; whether story objectives prefer deliver or gather); Starweaving balance, combat-damage bonus, and subscription stacking; mastery buff effect; whether Cooking/Alchemy should level faster than gathering, since they consume gathered items; latest combat balance numbers and the four requested simulations (the latest formulas are recorded in decision 35); attribute-point rate; multi-stat gear and equipment scale on the new stat model; enhancement costs/odds; exact training costs; recipe acquisition balance; trade fees and sinks; account/alt limits; guild priority; boss participation model; payment price and refund handling; trade-unlock permanence; any permanently bound categories; rates of expansion; ongoing content budget; numeric retention targets.

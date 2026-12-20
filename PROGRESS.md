@@ -1,5 +1,12 @@
 # Project progress
 
+### 2026-12-20 — Natural regional equipment names
+
+Revised the uniform region/Elite/slot naming after founder feedback. Authored names use local materials, roles and landmarks alongside selected region names, with varied boss motifs. Explicit names live in tools/equipment_display_names.json and are applied by the generator naming module. Updated equipment data, readable table, art labels and preview. Crafted, hidden-boss and final-two-region names remain unchanged.
+
+Verified all names are unique and all non-name fields are unchanged. Content-wide validation retains the prior resource-family assertion failure. No server restart or deployment. Complete locally; names appear after backend content reload. See docs/catalogue/EQUIPMENT_RENAMES.md for the revised list.
+
+
 ### 2026-12-20 — Region-based monster equipment names
 
 Renamed 188 drops in regions 1–10. Normal and elite equipment uses the region name plus slot, with Elite or Warden where needed for uniqueness. Regional bosses use short boss names. Preserved crafted, hidden-boss and final-two-region names. The final two regions were selected as the endgame interpretation pending founder feedback.

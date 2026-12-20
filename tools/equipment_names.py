@@ -1,26 +1,11 @@
-"""Region-led monster equipment display names. IDs and gameplay fields stay stable."""
-ENDGAME_REGIONS = {'voidborne_citadel', 'astral_wastes'}
-SLOTS = {'helm': 'Helm', 'chest': 'Chestplate', 'legs': 'Leggings', 'gloves': 'Gloves', 'boots': 'Boots', 'earring': 'Earrings'}
+"""Apply authored regional equipment display names without changing gameplay."""
+import json
+from pathlib import Path
+
+DISPLAY_NAMES = json.loads(Path(__file__).with_name('equipment_display_names.json').read_text())
 
 def apply_names(equipment, monsters):
-    monsters = {m['monster_id']: m for m in monsters}
     for item in equipment:
-        source = item['source']
-        if source['type'] not in {'monster_drop', 'zone_rank_drop'}:
-            continue
-        monster = monsters[source['monster_id']]
-        if monster['zone_id'] in ENDGAME_REGIONS:
-            continue
-        slot = SLOTS.get(item['slot'], item['slot'].title())
-        if monster['rank'] == 'boss':
-            prefix = monster['name'].removeprefix('The ')
-            if prefix == 'Mossback the Pantry Thief':
-                prefix = 'Mossback'
-        else:
-            prefix = monster['zone_name']
-            if monster['rank'] == 'elite':
-                prefix += ' Elite'
-        if item['id'] == 'gear_hearthmeadow_old_well_warden_02':
-            prefix = 'Hearthmeadow Warden'
-        item['name'] = f'{prefix} {slot}'
+        if item['source']['type'] in {'monster_drop', 'zone_rank_drop'} and item['id'] in DISPLAY_NAMES:
+            item['name'] = DISPLAY_NAMES[item['id']]
     return equipment

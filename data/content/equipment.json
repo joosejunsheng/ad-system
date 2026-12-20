@@ -1477,7 +1477,7 @@
   {
     "id": "hidden_04",
     "equipment_code": "EQ-T04-HIDDEN-BOW",
-    "name": "Wellkeeper’s Promise",
+    "name": "Wellkeeper\u2019s Promise",
     "tier": 4,
     "slot": "bow",
     "equip_skill": "combat",
@@ -2227,7 +2227,7 @@
   {
     "id": "hidden_06",
     "equipment_code": "EQ-T06-HIDDEN-SWORD",
-    "name": "Miremother’s Mercy",
+    "name": "Miremother\u2019s Mercy",
     "tier": 6,
     "slot": "sword",
     "equip_skill": "combat",
@@ -3727,7 +3727,7 @@
   {
     "id": "hidden_10",
     "equipment_code": "EQ-T10-HIDDEN-STAFF",
-    "name": "Regent’s Last Word",
+    "name": "Regent\u2019s Last Word",
     "tier": 10,
     "slot": "staff",
     "equip_skill": "combat",
@@ -4852,7 +4852,7 @@
   {
     "id": "hidden_13",
     "equipment_code": "EQ-T13-HIDDEN-DAGGER",
-    "name": "Hunter’s Lost Moon",
+    "name": "Hunter\u2019s Lost Moon",
     "tier": 13,
     "slot": "dagger",
     "equip_skill": "combat",
@@ -5977,7 +5977,7 @@
   {
     "id": "hidden_16",
     "equipment_code": "EQ-T16-HIDDEN-SWORD",
-    "name": "Constellation’s Fall",
+    "name": "Constellation\u2019s Fall",
     "tier": 16,
     "slot": "sword",
     "equip_skill": "combat",
@@ -6352,7 +6352,7 @@
   {
     "id": "hidden_17",
     "equipment_code": "EQ-T17-HIDDEN-AXE",
-    "name": "Varkhoss’s Regret",
+    "name": "Varkhoss\u2019s Regret",
     "tier": 17,
     "slot": "axe",
     "equip_skill": "combat",
@@ -7502,7 +7502,7 @@
   {
     "id": "gear_hearthmeadow_thornback_boar_01",
     "equipment_code": "EQ-T01-HM-THORNBACK-BOAR-01",
-    "name": "Hearthmeadow Leggings",
+    "name": "Meadowhide Leggings",
     "tier": 1,
     "tier_weights": [
       {
@@ -7538,7 +7538,7 @@
   {
     "id": "gear_hearthmeadow_copper_beetle_01",
     "equipment_code": "EQ-T01-HM-COPPER-BEETLE-01",
-    "name": "Hearthmeadow Shield",
+    "name": "Copperleaf Buckler",
     "tier": 1,
     "tier_weights": [
       {
@@ -7574,7 +7574,7 @@
   {
     "id": "gear_hearthmeadow_willow_rootlurker_01",
     "equipment_code": "EQ-T01-HM-WILLOW-ROOTLURKER-01",
-    "name": "Hearthmeadow Gloves",
+    "name": "Hedgerow Gloves",
     "tier": 1,
     "tier_weights": [
       {
@@ -7610,7 +7610,7 @@
   {
     "id": "gear_hearthmeadow_young_drakelet_01",
     "equipment_code": "EQ-T01-HM-YOUNG-DRAKELET-01",
-    "name": "Hearthmeadow Helm",
+    "name": "Drakescale Cap",
     "tier": 1,
     "tier_weights": [
       {
@@ -7646,7 +7646,7 @@
   {
     "id": "gear_hearthmeadow_thornroot_treant_01",
     "equipment_code": "EQ-T02-HM-THORNROOT-TREANT-01",
-    "name": "Hearthmeadow Elite Staff",
+    "name": "Hearthwood Staff",
     "tier": 2,
     "tier_weights": [
       {
@@ -7682,7 +7682,7 @@
   {
     "id": "gear_hearthmeadow_thornroot_treant_02",
     "equipment_code": "EQ-T02-HM-THORNROOT-TREANT-02",
-    "name": "Hearthmeadow Elite Chestplate",
+    "name": "Barkskin Coat",
     "tier": 2,
     "tier_weights": [
       {
@@ -7718,7 +7718,7 @@
   {
     "id": "gear_hearthmeadow_briarclaw_matriarch_01",
     "equipment_code": "EQ-T02-HM-BRIARCLAW-MATRIARCH-01",
-    "name": "Hearthmeadow Elite Bow",
+    "name": "Briar Bow",
     "tier": 2,
     "tier_weights": [
       {
@@ -7754,7 +7754,7 @@
   {
     "id": "gear_hearthmeadow_briarclaw_matriarch_02",
     "equipment_code": "EQ-T02-HM-BRIARCLAW-MATRIARCH-02",
-    "name": "Hearthmeadow Elite Boots",
+    "name": "Meadowstalker Boots",
     "tier": 2,
     "tier_weights": [
       {
@@ -7790,7 +7790,7 @@
   {
     "id": "gear_hearthmeadow_copperhorn_charger_01",
     "equipment_code": "EQ-T02-HM-COPPERHORN-CHARGER-01",
-    "name": "Hearthmeadow Elite Sword",
+    "name": "Copperhorn Sword",
     "tier": 2,
     "tier_weights": [
       {
@@ -7826,7 +7826,7 @@
   {
     "id": "gear_hearthmeadow_copperhorn_charger_02",
     "equipment_code": "EQ-T02-HM-COPPERHORN-CHARGER-02",
-    "name": "Hearthmeadow Elite Gloves",
+    "name": "Boarhide Gauntlets",
     "tier": 2,
     "tier_weights": [
       {
@@ -7862,7 +7862,7 @@
   {
     "id": "gear_hearthmeadow_old_well_warden_01",
     "equipment_code": "EQ-T02-HM-OLD-WELL-WARDEN-01",
-    "name": "Hearthmeadow Elite Shield",
+    "name": "Old Well Shield",
     "tier": 2,
     "tier_weights": [
       {
@@ -7898,7 +7898,7 @@
   {
     "id": "gear_hearthmeadow_old_well_warden_02",
     "equipment_code": "EQ-T02-HM-OLD-WELL-WARDEN-02",
-    "name": "Hearthmeadow Warden Boots",
+    "name": "Wellkeeper Boots",
     "tier": 2,
     "tier_weights": [
       {
@@ -7934,7 +7934,7 @@
   {
     "id": "gear_hearthmeadow_mossback_the_pantry_thief_01",
     "equipment_code": "EQ-T03-HM-MOSSBACK-THE-PANTRY-THIEF-01",
-    "name": "Mossback Helm",
+    "name": "Mossback Hood",
     "tier": 3,
     "tier_weights": [
       {
@@ -7970,7 +7970,7 @@
   {
     "id": "gear_hearthmeadow_mossback_the_pantry_thief_02",
     "equipment_code": "EQ-T03-HM-MOSSBACK-THE-PANTRY-THIEF-02",
-    "name": "Mossback Chestplate",
+    "name": "Pantry Guard Apron",
     "tier": 3,
     "tier_weights": [
       {
@@ -8006,7 +8006,7 @@
   {
     "id": "gear_hearthmeadow_mossback_the_pantry_thief_03",
     "equipment_code": "EQ-T03-HM-MOSSBACK-THE-PANTRY-THIEF-03",
-    "name": "Mossback Amulet",
+    "name": "Thief's Locket",
     "tier": 3,
     "tier_weights": [
       {
@@ -8078,7 +8078,7 @@
   {
     "id": "gear_hearthmeadow_bramblehorn_01",
     "equipment_code": "EQ-T03-HM-BRAMBLEHORN-01",
-    "name": "Bramblehorn Leggings",
+    "name": "Bramblehorn Greaves",
     "tier": 3,
     "tier_weights": [
       {
@@ -8114,7 +8114,7 @@
   {
     "id": "gear_hearthmeadow_bramblehorn_02",
     "equipment_code": "EQ-T03-HM-BRAMBLEHORN-02",
-    "name": "Bramblehorn Ring",
+    "name": "Antler Ring",
     "tier": 3,
     "tier_weights": [
       {
@@ -8150,7 +8150,7 @@
   {
     "id": "gear_hearthmeadow_bramblehorn_03",
     "equipment_code": "EQ-T03-HM-BRAMBLEHORN-03",
-    "name": "Bramblehorn Amulet",
+    "name": "Heartbriar Charm",
     "tier": 3,
     "tier_weights": [
       {
@@ -8186,7 +8186,7 @@
   {
     "id": "gear_ironroot_quarry_normal_01_01",
     "equipment_code": "EQ-T02-IQ-N01-01",
-    "name": "Ironroot Quarry Leggings",
+    "name": "Quarry Breeches",
     "tier": 2,
     "line_rank": "normal",
     "slot": "legs",
@@ -8214,7 +8214,7 @@
   {
     "id": "gear_ironroot_quarry_normal_02_01",
     "equipment_code": "EQ-T02-IQ-N02-01",
-    "name": "Ironroot Quarry Shield",
+    "name": "Ironroot Buckler",
     "tier": 2,
     "line_rank": "normal",
     "slot": "shield",
@@ -8242,7 +8242,7 @@
   {
     "id": "gear_ironroot_quarry_normal_03_01",
     "equipment_code": "EQ-T02-IQ-N03-01",
-    "name": "Ironroot Quarry Gloves",
+    "name": "Miner's Gauntlets",
     "tier": 2,
     "line_rank": "normal",
     "slot": "gloves",
@@ -8270,7 +8270,7 @@
   {
     "id": "gear_ironroot_quarry_normal_04_01",
     "equipment_code": "EQ-T02-IQ-N04-01",
-    "name": "Ironroot Quarry Helm",
+    "name": "Tunnelguard Helm",
     "tier": 2,
     "line_rank": "normal",
     "slot": "helm",
@@ -8298,7 +8298,7 @@
   {
     "id": "gear_ironroot_quarry_elite_01_01",
     "equipment_code": "EQ-T02-IQ-E01-01",
-    "name": "Ironroot Quarry Elite Staff",
+    "name": "Ironroot Staff",
     "tier": 2,
     "line_rank": "elite",
     "slot": "staff",
@@ -8326,7 +8326,7 @@
   {
     "id": "gear_ironroot_quarry_elite_01_02",
     "equipment_code": "EQ-T02-IQ-E01-02",
-    "name": "Ironroot Quarry Elite Chestplate",
+    "name": "Quarry Warden Plate",
     "tier": 2,
     "line_rank": "elite",
     "slot": "chest",
@@ -8354,7 +8354,7 @@
   {
     "id": "gear_ironroot_quarry_elite_02_01",
     "equipment_code": "EQ-T02-IQ-E02-01",
-    "name": "Ironroot Quarry Elite Bow",
+    "name": "Echo Bow",
     "tier": 2,
     "line_rank": "elite",
     "slot": "bow",
@@ -8382,7 +8382,7 @@
   {
     "id": "gear_ironroot_quarry_elite_02_02",
     "equipment_code": "EQ-T02-IQ-E02-02",
-    "name": "Ironroot Quarry Elite Boots",
+    "name": "Deep Mine Boots",
     "tier": 2,
     "line_rank": "elite",
     "slot": "boots",
@@ -8410,7 +8410,7 @@
   {
     "id": "gear_ironroot_quarry_elite_03_01",
     "equipment_code": "EQ-T02-IQ-E03-01",
-    "name": "Ironroot Quarry Elite Sword",
+    "name": "Ironroot Cutter",
     "tier": 2,
     "line_rank": "elite",
     "slot": "sword",
@@ -8438,7 +8438,7 @@
   {
     "id": "gear_ironroot_quarry_elite_03_02",
     "equipment_code": "EQ-T02-IQ-E03-02",
-    "name": "Ironroot Quarry Elite Gloves",
+    "name": "Oregrip Gloves",
     "tier": 2,
     "line_rank": "elite",
     "slot": "gloves",
@@ -8466,7 +8466,7 @@
   {
     "id": "gear_ironroot_quarry_elite_04_01",
     "equipment_code": "EQ-T02-IQ-E04-01",
-    "name": "Ironroot Quarry Elite Dagger",
+    "name": "Surveyor's Dagger",
     "tier": 2,
     "line_rank": "elite",
     "slot": "dagger",
@@ -8494,7 +8494,7 @@
   {
     "id": "gear_ironroot_quarry_elite_04_02",
     "equipment_code": "EQ-T02-IQ-E04-02",
-    "name": "Ironroot Quarry Elite Shield",
+    "name": "Slag Shield",
     "tier": 2,
     "line_rank": "elite",
     "slot": "shield",
@@ -8522,7 +8522,7 @@
   {
     "id": "gear_ironroot_quarry_boss_01_01",
     "equipment_code": "EQ-T02-IQ-B01-01",
-    "name": "Quarry King Sword",
+    "name": "Quarry King's Sword",
     "tier": 2,
     "line_rank": "boss",
     "slot": "sword",
@@ -8550,7 +8550,7 @@
   {
     "id": "gear_ironroot_quarry_boss_01_02",
     "equipment_code": "EQ-T02-IQ-B01-02",
-    "name": "Quarry King Chestplate",
+    "name": "Bedrock Mail",
     "tier": 2,
     "line_rank": "boss",
     "slot": "chest",
@@ -8578,7 +8578,7 @@
   {
     "id": "gear_ironroot_quarry_boss_01_03",
     "equipment_code": "EQ-T02-IQ-B01-03",
-    "name": "Quarry King Amulet",
+    "name": "King's Core Pendant",
     "tier": 2,
     "line_rank": "boss",
     "slot": "amulet",
@@ -8662,7 +8662,7 @@
   {
     "id": "gear_ironroot_quarry_boss_02_02",
     "equipment_code": "EQ-T02-IQ-B02-02",
-    "name": "Deep Maw Leggings",
+    "name": "Mawguard Greaves",
     "tier": 2,
     "line_rank": "boss",
     "slot": "legs",
@@ -8690,7 +8690,7 @@
   {
     "id": "gear_ironroot_quarry_boss_02_03",
     "equipment_code": "EQ-T02-IQ-B02-03",
-    "name": "Deep Maw Ring",
+    "name": "Deepfang Ring",
     "tier": 2,
     "line_rank": "boss",
     "slot": "ring",
@@ -8718,7 +8718,7 @@
   {
     "id": "gear_tideglass_coast_normal_01_01",
     "equipment_code": "EQ-T03-TC-N01-01",
-    "name": "Tideglass Coast Leggings",
+    "name": "Tideglass Legguards",
     "tier": 3,
     "line_rank": "normal",
     "slot": "legs",
@@ -8746,7 +8746,7 @@
   {
     "id": "gear_tideglass_coast_normal_02_01",
     "equipment_code": "EQ-T03-TC-N02-01",
-    "name": "Tideglass Coast Shield",
+    "name": "Shell Buckler",
     "tier": 3,
     "line_rank": "normal",
     "slot": "shield",
@@ -8774,7 +8774,7 @@
   {
     "id": "gear_tideglass_coast_normal_03_01",
     "equipment_code": "EQ-T03-TC-N03-01",
-    "name": "Tideglass Coast Gloves",
+    "name": "Saltwoven Gloves",
     "tier": 3,
     "line_rank": "normal",
     "slot": "gloves",
@@ -8802,7 +8802,7 @@
   {
     "id": "gear_tideglass_coast_normal_04_01",
     "equipment_code": "EQ-T03-TC-N04-01",
-    "name": "Tideglass Coast Helm",
+    "name": "Kelp Hood",
     "tier": 3,
     "line_rank": "normal",
     "slot": "helm",
@@ -8830,7 +8830,7 @@
   {
     "id": "gear_tideglass_coast_elite_01_01",
     "equipment_code": "EQ-T04-TC-E01-01",
-    "name": "Tideglass Coast Elite Staff",
+    "name": "Tideglass Staff",
     "tier": 4,
     "line_rank": "elite",
     "slot": "staff",
@@ -8858,7 +8858,7 @@
   {
     "id": "gear_tideglass_coast_elite_01_02",
     "equipment_code": "EQ-T04-TC-E01-02",
-    "name": "Tideglass Coast Elite Chestplate",
+    "name": "Coral Plate",
     "tier": 4,
     "line_rank": "elite",
     "slot": "chest",
@@ -8886,7 +8886,7 @@
   {
     "id": "gear_tideglass_coast_elite_02_01",
     "equipment_code": "EQ-T04-TC-E02-01",
-    "name": "Tideglass Coast Elite Bow",
+    "name": "Coastwatch Bow",
     "tier": 4,
     "line_rank": "elite",
     "slot": "bow",
@@ -8914,7 +8914,7 @@
   {
     "id": "gear_tideglass_coast_elite_02_02",
     "equipment_code": "EQ-T04-TC-E02-02",
-    "name": "Tideglass Coast Elite Boots",
+    "name": "Shorewalker Boots",
     "tier": 4,
     "line_rank": "elite",
     "slot": "boots",
@@ -8942,7 +8942,7 @@
   {
     "id": "gear_tideglass_coast_elite_03_01",
     "equipment_code": "EQ-T04-TC-E03-01",
-    "name": "Tideglass Coast Elite Sword",
+    "name": "Tideglass Sabre",
     "tier": 4,
     "line_rank": "elite",
     "slot": "sword",
@@ -8970,7 +8970,7 @@
   {
     "id": "gear_tideglass_coast_elite_03_02",
     "equipment_code": "EQ-T04-TC-E03-02",
-    "name": "Tideglass Coast Elite Gloves",
+    "name": "Brinehide Gloves",
     "tier": 4,
     "line_rank": "elite",
     "slot": "gloves",
@@ -8998,7 +8998,7 @@
   {
     "id": "gear_tideglass_coast_elite_04_01",
     "equipment_code": "EQ-T04-TC-E04-01",
-    "name": "Tideglass Coast Elite Dagger",
+    "name": "Saltknife",
     "tier": 4,
     "line_rank": "elite",
     "slot": "dagger",
@@ -9026,7 +9026,7 @@
   {
     "id": "gear_tideglass_coast_elite_04_02",
     "equipment_code": "EQ-T04-TC-E04-02",
-    "name": "Tideglass Coast Elite Shield",
+    "name": "Tideguard Shield",
     "tier": 4,
     "line_rank": "elite",
     "slot": "shield",
@@ -9054,7 +9054,7 @@
   {
     "id": "gear_tideglass_coast_boss_01_01",
     "equipment_code": "EQ-T04-TC-B01-01",
-    "name": "Salt Leviathan Sword",
+    "name": "Leviathan Sword",
     "tier": 4,
     "line_rank": "boss",
     "slot": "sword",
@@ -9082,7 +9082,7 @@
   {
     "id": "gear_tideglass_coast_boss_01_02",
     "equipment_code": "EQ-T04-TC-B01-02",
-    "name": "Salt Leviathan Chestplate",
+    "name": "Leviathan Scale Mail",
     "tier": 4,
     "line_rank": "boss",
     "slot": "chest",
@@ -9110,7 +9110,7 @@
   {
     "id": "gear_tideglass_coast_boss_01_03",
     "equipment_code": "EQ-T04-TC-B01-03",
-    "name": "Salt Leviathan Amulet",
+    "name": "Salt Pearl Pendant",
     "tier": 4,
     "line_rank": "boss",
     "slot": "amulet",
@@ -9138,7 +9138,7 @@
   {
     "id": "gear_tideglass_coast_boss_01_04",
     "equipment_code": "EQ-T04-TC-B01-04",
-    "name": "Salt Leviathan Earrings",
+    "name": "Leviathan Earrings",
     "tier": 4,
     "line_rank": "boss",
     "slot": "earring",
@@ -9194,7 +9194,7 @@
   {
     "id": "gear_tideglass_coast_boss_02_02",
     "equipment_code": "EQ-T04-TC-B02-02",
-    "name": "Glass Reaper Leggings",
+    "name": "Reaper's Greaves",
     "tier": 4,
     "line_rank": "boss",
     "slot": "legs",
@@ -9250,7 +9250,7 @@
   {
     "id": "gear_thornwatch_marsh_normal_01_01",
     "equipment_code": "EQ-T05-TM-N01-01",
-    "name": "Thornwatch Marsh Leggings",
+    "name": "Marshhide Leggings",
     "tier": 5,
     "line_rank": "normal",
     "slot": "legs",
@@ -9278,7 +9278,7 @@
   {
     "id": "gear_thornwatch_marsh_normal_02_01",
     "equipment_code": "EQ-T05-TM-N02-01",
-    "name": "Thornwatch Marsh Shield",
+    "name": "Reed Buckler",
     "tier": 5,
     "line_rank": "normal",
     "slot": "shield",
@@ -9306,7 +9306,7 @@
   {
     "id": "gear_thornwatch_marsh_normal_03_01",
     "equipment_code": "EQ-T05-TM-N03-01",
-    "name": "Thornwatch Marsh Gloves",
+    "name": "Thornwatch Gloves",
     "tier": 5,
     "line_rank": "normal",
     "slot": "gloves",
@@ -9334,7 +9334,7 @@
   {
     "id": "gear_thornwatch_marsh_normal_04_01",
     "equipment_code": "EQ-T05-TM-N04-01",
-    "name": "Thornwatch Marsh Helm",
+    "name": "Bogskin Hood",
     "tier": 5,
     "line_rank": "normal",
     "slot": "helm",
@@ -9362,7 +9362,7 @@
   {
     "id": "gear_thornwatch_marsh_elite_01_01",
     "equipment_code": "EQ-T06-TM-E01-01",
-    "name": "Thornwatch Marsh Elite Staff",
+    "name": "Thornwood Staff",
     "tier": 6,
     "line_rank": "elite",
     "slot": "staff",
@@ -9390,7 +9390,7 @@
   {
     "id": "gear_thornwatch_marsh_elite_01_02",
     "equipment_code": "EQ-T06-TM-E01-02",
-    "name": "Thornwatch Marsh Elite Chestplate",
+    "name": "Marsh Warden Coat",
     "tier": 6,
     "line_rank": "elite",
     "slot": "chest",
@@ -9418,7 +9418,7 @@
   {
     "id": "gear_thornwatch_marsh_elite_02_01",
     "equipment_code": "EQ-T06-TM-E02-01",
-    "name": "Thornwatch Marsh Elite Bow",
+    "name": "Fenwatch Bow",
     "tier": 6,
     "line_rank": "elite",
     "slot": "bow",
@@ -9446,7 +9446,7 @@
   {
     "id": "gear_thornwatch_marsh_elite_02_02",
     "equipment_code": "EQ-T06-TM-E02-02",
-    "name": "Thornwatch Marsh Elite Boots",
+    "name": "Mirewalker Boots",
     "tier": 6,
     "line_rank": "elite",
     "slot": "boots",
@@ -9474,7 +9474,7 @@
   {
     "id": "gear_thornwatch_marsh_elite_03_01",
     "equipment_code": "EQ-T06-TM-E03-01",
-    "name": "Thornwatch Marsh Elite Sword",
+    "name": "Thornwatch Blade",
     "tier": 6,
     "line_rank": "elite",
     "slot": "sword",
@@ -9502,7 +9502,7 @@
   {
     "id": "gear_thornwatch_marsh_elite_03_02",
     "equipment_code": "EQ-T06-TM-E03-02",
-    "name": "Thornwatch Marsh Elite Gloves",
+    "name": "Reedwoven Grips",
     "tier": 6,
     "line_rank": "elite",
     "slot": "gloves",
@@ -9530,7 +9530,7 @@
   {
     "id": "gear_thornwatch_marsh_elite_04_01",
     "equipment_code": "EQ-T06-TM-E04-01",
-    "name": "Thornwatch Marsh Elite Dagger",
+    "name": "Marshguard Dagger",
     "tier": 6,
     "line_rank": "elite",
     "slot": "dagger",
@@ -9558,7 +9558,7 @@
   {
     "id": "gear_thornwatch_marsh_elite_04_02",
     "equipment_code": "EQ-T06-TM-E04-02",
-    "name": "Thornwatch Marsh Elite Shield",
+    "name": "Thornwatch Shield",
     "tier": 6,
     "line_rank": "elite",
     "slot": "shield",
@@ -9586,7 +9586,7 @@
   {
     "id": "gear_thornwatch_marsh_boss_01_01",
     "equipment_code": "EQ-T06-TM-B01-01",
-    "name": "Bog Hydra Sword",
+    "name": "Hydra Fang Sword",
     "tier": 6,
     "line_rank": "boss",
     "slot": "sword",
@@ -9614,7 +9614,7 @@
   {
     "id": "gear_thornwatch_marsh_boss_01_02",
     "equipment_code": "EQ-T06-TM-B01-02",
-    "name": "Bog Hydra Chestplate",
+    "name": "Hydra Scale Mail",
     "tier": 6,
     "line_rank": "boss",
     "slot": "chest",
@@ -9642,7 +9642,7 @@
   {
     "id": "gear_thornwatch_marsh_boss_01_03",
     "equipment_code": "EQ-T06-TM-B01-03",
-    "name": "Bog Hydra Amulet",
+    "name": "Hydra Eye Pendant",
     "tier": 6,
     "line_rank": "boss",
     "slot": "amulet",
@@ -9670,7 +9670,7 @@
   {
     "id": "gear_thornwatch_marsh_boss_01_04",
     "equipment_code": "EQ-T06-TM-B01-04",
-    "name": "Bog Hydra Earrings",
+    "name": "Hydra Fang Earrings",
     "tier": 6,
     "line_rank": "boss",
     "slot": "earring",
@@ -9698,7 +9698,7 @@
   {
     "id": "gear_thornwatch_marsh_boss_02_01",
     "equipment_code": "EQ-T06-TM-B02-01",
-    "name": "Thorn King Axe",
+    "name": "Thorn King's Axe",
     "tier": 6,
     "line_rank": "boss",
     "slot": "axe",
@@ -9726,7 +9726,7 @@
   {
     "id": "gear_thornwatch_marsh_boss_02_02",
     "equipment_code": "EQ-T06-TM-B02-02",
-    "name": "Thorn King Leggings",
+    "name": "Thorn King Greaves",
     "tier": 6,
     "line_rank": "boss",
     "slot": "legs",
@@ -9754,7 +9754,7 @@
   {
     "id": "gear_thornwatch_marsh_boss_02_03",
     "equipment_code": "EQ-T06-TM-B02-03",
-    "name": "Thorn King Ring",
+    "name": "Thorn Crown Ring",
     "tier": 6,
     "line_rank": "boss",
     "slot": "ring",
@@ -9782,7 +9782,7 @@
   {
     "id": "gear_sunken_archive_normal_01_01",
     "equipment_code": "EQ-T07-SA-N01-01",
-    "name": "Sunken Archive Leggings",
+    "name": "Archive Guard Greaves",
     "tier": 7,
     "line_rank": "normal",
     "slot": "legs",
@@ -9810,7 +9810,7 @@
   {
     "id": "gear_sunken_archive_normal_02_01",
     "equipment_code": "EQ-T07-SA-N02-01",
-    "name": "Sunken Archive Shield",
+    "name": "Folded Page Shield",
     "tier": 7,
     "line_rank": "normal",
     "slot": "shield",
@@ -9838,7 +9838,7 @@
   {
     "id": "gear_sunken_archive_normal_03_01",
     "equipment_code": "EQ-T07-SA-N03-01",
-    "name": "Sunken Archive Gloves",
+    "name": "Curator's Gloves",
     "tier": 7,
     "line_rank": "normal",
     "slot": "gloves",
@@ -9866,7 +9866,7 @@
   {
     "id": "gear_sunken_archive_normal_04_01",
     "equipment_code": "EQ-T07-SA-N04-01",
-    "name": "Sunken Archive Helm",
+    "name": "Archive Helm",
     "tier": 7,
     "line_rank": "normal",
     "slot": "helm",
@@ -9894,7 +9894,7 @@
   {
     "id": "gear_sunken_archive_elite_01_01",
     "equipment_code": "EQ-T08-SA-E01-01",
-    "name": "Sunken Archive Elite Staff",
+    "name": "Inkwood Staff",
     "tier": 8,
     "line_rank": "elite",
     "slot": "staff",
@@ -9922,7 +9922,7 @@
   {
     "id": "gear_sunken_archive_elite_01_02",
     "equipment_code": "EQ-T08-SA-E01-02",
-    "name": "Sunken Archive Elite Chestplate",
+    "name": "Sunken Archive Mail",
     "tier": 8,
     "line_rank": "elite",
     "slot": "chest",
@@ -9950,7 +9950,7 @@
   {
     "id": "gear_sunken_archive_elite_02_01",
     "equipment_code": "EQ-T08-SA-E02-01",
-    "name": "Sunken Archive Elite Bow",
+    "name": "Archivist's Bow",
     "tier": 8,
     "line_rank": "elite",
     "slot": "bow",
@@ -9978,7 +9978,7 @@
   {
     "id": "gear_sunken_archive_elite_02_02",
     "equipment_code": "EQ-T08-SA-E02-02",
-    "name": "Sunken Archive Elite Boots",
+    "name": "Waterlogged Boots",
     "tier": 8,
     "line_rank": "elite",
     "slot": "boots",
@@ -10006,7 +10006,7 @@
   {
     "id": "gear_sunken_archive_elite_03_01",
     "equipment_code": "EQ-T08-SA-E03-01",
-    "name": "Sunken Archive Elite Sword",
+    "name": "Archive Guard Sword",
     "tier": 8,
     "line_rank": "elite",
     "slot": "sword",
@@ -10034,7 +10034,7 @@
   {
     "id": "gear_sunken_archive_elite_03_02",
     "equipment_code": "EQ-T08-SA-E03-02",
-    "name": "Sunken Archive Elite Gloves",
+    "name": "Inkstained Gloves",
     "tier": 8,
     "line_rank": "elite",
     "slot": "gloves",
@@ -10062,7 +10062,7 @@
   {
     "id": "gear_sunken_archive_elite_04_01",
     "equipment_code": "EQ-T08-SA-E04-01",
-    "name": "Sunken Archive Elite Dagger",
+    "name": "Letter Opener",
     "tier": 8,
     "line_rank": "elite",
     "slot": "dagger",
@@ -10090,7 +10090,7 @@
   {
     "id": "gear_sunken_archive_elite_04_02",
     "equipment_code": "EQ-T08-SA-E04-02",
-    "name": "Sunken Archive Elite Shield",
+    "name": "Bound Tome Shield",
     "tier": 8,
     "line_rank": "elite",
     "slot": "shield",
@@ -10146,7 +10146,7 @@
   {
     "id": "gear_sunken_archive_boss_01_02",
     "equipment_code": "EQ-T08-SA-B01-02",
-    "name": "Black Tome Chestplate",
+    "name": "Blackbinding Coat",
     "tier": 8,
     "line_rank": "boss",
     "slot": "chest",
@@ -10174,7 +10174,7 @@
   {
     "id": "gear_sunken_archive_boss_01_03",
     "equipment_code": "EQ-T08-SA-B01-03",
-    "name": "Black Tome Amulet",
+    "name": "Tomekeeper's Pendant",
     "tier": 8,
     "line_rank": "boss",
     "slot": "amulet",
@@ -10202,7 +10202,7 @@
   {
     "id": "gear_sunken_archive_boss_01_04",
     "equipment_code": "EQ-T08-SA-B01-04",
-    "name": "Black Tome Earrings",
+    "name": "Black Quill Earrings",
     "tier": 8,
     "line_rank": "boss",
     "slot": "earring",
@@ -10230,7 +10230,7 @@
   {
     "id": "gear_sunken_archive_boss_02_01",
     "equipment_code": "EQ-T08-SA-B02-01",
-    "name": "Drowned Librarian Axe",
+    "name": "Librarian's Axe",
     "tier": 8,
     "line_rank": "boss",
     "slot": "axe",
@@ -10258,7 +10258,7 @@
   {
     "id": "gear_sunken_archive_boss_02_02",
     "equipment_code": "EQ-T08-SA-B02-02",
-    "name": "Drowned Librarian Leggings",
+    "name": "Drowned Librarian Greaves",
     "tier": 8,
     "line_rank": "boss",
     "slot": "legs",
@@ -10286,7 +10286,7 @@
   {
     "id": "gear_sunken_archive_boss_02_03",
     "equipment_code": "EQ-T08-SA-B02-03",
-    "name": "Drowned Librarian Ring",
+    "name": "Librarian's Seal",
     "tier": 8,
     "line_rank": "boss",
     "slot": "ring",
@@ -10314,7 +10314,7 @@
   {
     "id": "gear_stormpeak_range_normal_01_01",
     "equipment_code": "EQ-T09-SR-N01-01",
-    "name": "Stormpeak Range Leggings",
+    "name": "Stormpeak Legguards",
     "tier": 9,
     "line_rank": "normal",
     "slot": "legs",
@@ -10342,7 +10342,7 @@
   {
     "id": "gear_stormpeak_range_normal_02_01",
     "equipment_code": "EQ-T09-SR-N02-01",
-    "name": "Stormpeak Range Shield",
+    "name": "Rocfeather Shield",
     "tier": 9,
     "line_rank": "normal",
     "slot": "shield",
@@ -10370,7 +10370,7 @@
   {
     "id": "gear_stormpeak_range_normal_03_01",
     "equipment_code": "EQ-T09-SR-N03-01",
-    "name": "Stormpeak Range Gloves",
+    "name": "Stormwoven Gloves",
     "tier": 9,
     "line_rank": "normal",
     "slot": "gloves",
@@ -10398,7 +10398,7 @@
   {
     "id": "gear_stormpeak_range_normal_04_01",
     "equipment_code": "EQ-T09-SR-N04-01",
-    "name": "Stormpeak Range Helm",
+    "name": "Snowhide Hood",
     "tier": 9,
     "line_rank": "normal",
     "slot": "helm",
@@ -10426,7 +10426,7 @@
   {
     "id": "gear_stormpeak_range_elite_01_01",
     "equipment_code": "EQ-T10-SR-E01-01",
-    "name": "Stormpeak Range Elite Staff",
+    "name": "Stormpeak Staff",
     "tier": 10,
     "line_rank": "elite",
     "slot": "staff",
@@ -10454,7 +10454,7 @@
   {
     "id": "gear_stormpeak_range_elite_01_02",
     "equipment_code": "EQ-T10-SR-E01-02",
-    "name": "Stormpeak Range Elite Chestplate",
+    "name": "Mountain Warden Plate",
     "tier": 10,
     "line_rank": "elite",
     "slot": "chest",
@@ -10482,7 +10482,7 @@
   {
     "id": "gear_stormpeak_range_elite_02_01",
     "equipment_code": "EQ-T10-SR-E02-01",
-    "name": "Stormpeak Range Elite Bow",
+    "name": "Highland Bow",
     "tier": 10,
     "line_rank": "elite",
     "slot": "bow",
@@ -10510,7 +10510,7 @@
   {
     "id": "gear_stormpeak_range_elite_02_02",
     "equipment_code": "EQ-T10-SR-E02-02",
-    "name": "Stormpeak Range Elite Boots",
+    "name": "Snowtrail Boots",
     "tier": 10,
     "line_rank": "elite",
     "slot": "boots",
@@ -10538,7 +10538,7 @@
   {
     "id": "gear_stormpeak_range_elite_03_01",
     "equipment_code": "EQ-T10-SR-E03-01",
-    "name": "Stormpeak Range Elite Sword",
+    "name": "Stormpeak Sabre",
     "tier": 10,
     "line_rank": "elite",
     "slot": "sword",
@@ -10566,7 +10566,7 @@
   {
     "id": "gear_stormpeak_range_elite_03_02",
     "equipment_code": "EQ-T10-SR-E03-02",
-    "name": "Stormpeak Range Elite Gloves",
+    "name": "Ramhide Grips",
     "tier": 10,
     "line_rank": "elite",
     "slot": "gloves",
@@ -10594,7 +10594,7 @@
   {
     "id": "gear_stormpeak_range_elite_04_01",
     "equipment_code": "EQ-T10-SR-E04-01",
-    "name": "Stormpeak Range Elite Dagger",
+    "name": "Ridgeguard Dagger",
     "tier": 10,
     "line_rank": "elite",
     "slot": "dagger",
@@ -10622,7 +10622,7 @@
   {
     "id": "gear_stormpeak_range_elite_04_02",
     "equipment_code": "EQ-T10-SR-E04-02",
-    "name": "Stormpeak Range Elite Shield",
+    "name": "Stormpeak Shield",
     "tier": 10,
     "line_rank": "elite",
     "slot": "shield",
@@ -10678,7 +10678,7 @@
   {
     "id": "gear_stormpeak_range_boss_01_02",
     "equipment_code": "EQ-T10-SR-B01-02",
-    "name": "Storm Crown Chestplate",
+    "name": "Storm Crown Mail",
     "tier": 10,
     "line_rank": "boss",
     "slot": "chest",
@@ -10706,7 +10706,7 @@
   {
     "id": "gear_stormpeak_range_boss_01_03",
     "equipment_code": "EQ-T10-SR-B01-03",
-    "name": "Storm Crown Amulet",
+    "name": "Storm Eye Pendant",
     "tier": 10,
     "line_rank": "boss",
     "slot": "amulet",
@@ -10790,7 +10790,7 @@
   {
     "id": "gear_stormpeak_range_boss_02_02",
     "equipment_code": "EQ-T10-SR-B02-02",
-    "name": "White Death Leggings",
+    "name": "White Death Greaves",
     "tier": 10,
     "line_rank": "boss",
     "slot": "legs",
@@ -10818,7 +10818,7 @@
   {
     "id": "gear_stormpeak_range_boss_02_03",
     "equipment_code": "EQ-T10-SR-B02-03",
-    "name": "White Death Ring",
+    "name": "Frostfang Ring",
     "tier": 10,
     "line_rank": "boss",
     "slot": "ring",
@@ -10846,7 +10846,7 @@
   {
     "id": "gear_obsidian_foundry_normal_01_01",
     "equipment_code": "EQ-T11-OF-N01-01",
-    "name": "Obsidian Foundry Leggings",
+    "name": "Foundry Greaves",
     "tier": 11,
     "line_rank": "normal",
     "slot": "legs",
@@ -10874,7 +10874,7 @@
   {
     "id": "gear_obsidian_foundry_normal_02_01",
     "equipment_code": "EQ-T11-OF-N02-01",
-    "name": "Obsidian Foundry Shield",
+    "name": "Iron Bellows Shield",
     "tier": 11,
     "line_rank": "normal",
     "slot": "shield",
@@ -10902,7 +10902,7 @@
   {
     "id": "gear_obsidian_foundry_normal_03_01",
     "equipment_code": "EQ-T11-OF-N03-01",
-    "name": "Obsidian Foundry Gloves",
+    "name": "Cinder Gloves",
     "tier": 11,
     "line_rank": "normal",
     "slot": "gloves",
@@ -10930,7 +10930,7 @@
   {
     "id": "gear_obsidian_foundry_normal_04_01",
     "equipment_code": "EQ-T11-OF-N04-01",
-    "name": "Obsidian Foundry Helm",
+    "name": "Foundry Guard Helm",
     "tier": 11,
     "line_rank": "normal",
     "slot": "helm",
@@ -10958,7 +10958,7 @@
   {
     "id": "gear_obsidian_foundry_elite_01_01",
     "equipment_code": "EQ-T12-OF-E01-01",
-    "name": "Obsidian Foundry Elite Staff",
+    "name": "Obsidian Staff",
     "tier": 12,
     "line_rank": "elite",
     "slot": "staff",
@@ -10986,7 +10986,7 @@
   {
     "id": "gear_obsidian_foundry_elite_01_02",
     "equipment_code": "EQ-T12-OF-E01-02",
-    "name": "Obsidian Foundry Elite Chestplate",
+    "name": "Furnace Plate",
     "tier": 12,
     "line_rank": "elite",
     "slot": "chest",
@@ -11014,7 +11014,7 @@
   {
     "id": "gear_obsidian_foundry_elite_02_01",
     "equipment_code": "EQ-T12-OF-E02-01",
-    "name": "Obsidian Foundry Elite Bow",
+    "name": "Foundry Bow",
     "tier": 12,
     "line_rank": "elite",
     "slot": "bow",
@@ -11042,7 +11042,7 @@
   {
     "id": "gear_obsidian_foundry_elite_02_02",
     "equipment_code": "EQ-T12-OF-E02-02",
-    "name": "Obsidian Foundry Elite Boots",
+    "name": "Ashwalker Boots",
     "tier": 12,
     "line_rank": "elite",
     "slot": "boots",
@@ -11070,7 +11070,7 @@
   {
     "id": "gear_obsidian_foundry_elite_03_01",
     "equipment_code": "EQ-T12-OF-E03-01",
-    "name": "Obsidian Foundry Elite Sword",
+    "name": "Obsidian Blade",
     "tier": 12,
     "line_rank": "elite",
     "slot": "sword",
@@ -11098,7 +11098,7 @@
   {
     "id": "gear_obsidian_foundry_elite_03_02",
     "equipment_code": "EQ-T12-OF-E03-02",
-    "name": "Obsidian Foundry Elite Gloves",
+    "name": "Smith's Gauntlets",
     "tier": 12,
     "line_rank": "elite",
     "slot": "gloves",
@@ -11126,7 +11126,7 @@
   {
     "id": "gear_obsidian_foundry_elite_04_01",
     "equipment_code": "EQ-T12-OF-E04-01",
-    "name": "Obsidian Foundry Elite Dagger",
+    "name": "Rivet Dagger",
     "tier": 12,
     "line_rank": "elite",
     "slot": "dagger",
@@ -11154,7 +11154,7 @@
   {
     "id": "gear_obsidian_foundry_elite_04_02",
     "equipment_code": "EQ-T12-OF-E04-02",
-    "name": "Obsidian Foundry Elite Shield",
+    "name": "Foundry Shield",
     "tier": 12,
     "line_rank": "elite",
     "slot": "shield",
@@ -11210,7 +11210,7 @@
   {
     "id": "gear_obsidian_foundry_boss_01_02",
     "equipment_code": "EQ-T12-OF-B01-02",
-    "name": "World Anvil Chestplate",
+    "name": "Worldforge Mail",
     "tier": 12,
     "line_rank": "boss",
     "slot": "chest",
@@ -11238,7 +11238,7 @@
   {
     "id": "gear_obsidian_foundry_boss_01_03",
     "equipment_code": "EQ-T12-OF-B01-03",
-    "name": "World Anvil Amulet",
+    "name": "Anvil Heart Pendant",
     "tier": 12,
     "line_rank": "boss",
     "slot": "amulet",
@@ -11266,7 +11266,7 @@
   {
     "id": "gear_obsidian_foundry_boss_01_04",
     "equipment_code": "EQ-T12-OF-B01-04",
-    "name": "World Anvil Earrings",
+    "name": "Anvil Spark Earrings",
     "tier": 12,
     "line_rank": "boss",
     "slot": "earring",
@@ -11322,7 +11322,7 @@
   {
     "id": "gear_obsidian_foundry_boss_02_02",
     "equipment_code": "EQ-T12-OF-B02-02",
-    "name": "Cinder Emperor Leggings",
+    "name": "Cinder Emperor Greaves",
     "tier": 12,
     "line_rank": "boss",
     "slot": "legs",
@@ -11350,7 +11350,7 @@
   {
     "id": "gear_obsidian_foundry_boss_02_03",
     "equipment_code": "EQ-T12-OF-B02-03",
-    "name": "Cinder Emperor Ring",
+    "name": "Ember Crown Ring",
     "tier": 12,
     "line_rank": "boss",
     "slot": "ring",
@@ -11378,7 +11378,7 @@
   {
     "id": "gear_moonveil_necropolis_normal_01_01",
     "equipment_code": "EQ-T13-MN-N01-01",
-    "name": "Moonveil Necropolis Leggings",
+    "name": "Moonveil Greaves",
     "tier": 13,
     "line_rank": "normal",
     "slot": "legs",
@@ -11406,7 +11406,7 @@
   {
     "id": "gear_moonveil_necropolis_normal_02_01",
     "equipment_code": "EQ-T13-MN-N02-01",
-    "name": "Moonveil Necropolis Shield",
+    "name": "Bone Buckler",
     "tier": 13,
     "line_rank": "normal",
     "slot": "shield",
@@ -11434,7 +11434,7 @@
   {
     "id": "gear_moonveil_necropolis_normal_03_01",
     "equipment_code": "EQ-T13-MN-N03-01",
-    "name": "Moonveil Necropolis Gloves",
+    "name": "Burial Wraps",
     "tier": 13,
     "line_rank": "normal",
     "slot": "gloves",
@@ -11462,7 +11462,7 @@
   {
     "id": "gear_moonveil_necropolis_normal_04_01",
     "equipment_code": "EQ-T13-MN-N04-01",
-    "name": "Moonveil Necropolis Helm",
+    "name": "Gravekeeper Hood",
     "tier": 13,
     "line_rank": "normal",
     "slot": "helm",
@@ -11490,7 +11490,7 @@
   {
     "id": "gear_moonveil_necropolis_elite_01_01",
     "equipment_code": "EQ-T14-MN-E01-01",
-    "name": "Moonveil Necropolis Elite Staff",
+    "name": "Moonveil Staff",
     "tier": 14,
     "line_rank": "elite",
     "slot": "staff",
@@ -11518,7 +11518,7 @@
   {
     "id": "gear_moonveil_necropolis_elite_01_02",
     "equipment_code": "EQ-T14-MN-E01-02",
-    "name": "Moonveil Necropolis Elite Chestplate",
+    "name": "Tombguard Plate",
     "tier": 14,
     "line_rank": "elite",
     "slot": "chest",
@@ -11546,7 +11546,7 @@
   {
     "id": "gear_moonveil_necropolis_elite_02_01",
     "equipment_code": "EQ-T14-MN-E02-01",
-    "name": "Moonveil Necropolis Elite Bow",
+    "name": "Moonveil Bow",
     "tier": 14,
     "line_rank": "elite",
     "slot": "bow",
@@ -11574,7 +11574,7 @@
   {
     "id": "gear_moonveil_necropolis_elite_02_02",
     "equipment_code": "EQ-T14-MN-E02-02",
-    "name": "Moonveil Necropolis Elite Boots",
+    "name": "Gravewalk Boots",
     "tier": 14,
     "line_rank": "elite",
     "slot": "boots",
@@ -11602,7 +11602,7 @@
   {
     "id": "gear_moonveil_necropolis_elite_03_01",
     "equipment_code": "EQ-T14-MN-E03-01",
-    "name": "Moonveil Necropolis Elite Sword",
+    "name": "Moonveil Sword",
     "tier": 14,
     "line_rank": "elite",
     "slot": "sword",
@@ -11630,7 +11630,7 @@
   {
     "id": "gear_moonveil_necropolis_elite_03_02",
     "equipment_code": "EQ-T14-MN-E03-02",
-    "name": "Moonveil Necropolis Elite Gloves",
+    "name": "Cryptkeeper Gloves",
     "tier": 14,
     "line_rank": "elite",
     "slot": "gloves",
@@ -11658,7 +11658,7 @@
   {
     "id": "gear_moonveil_necropolis_elite_04_01",
     "equipment_code": "EQ-T14-MN-E04-01",
-    "name": "Moonveil Necropolis Elite Dagger",
+    "name": "Burial Dagger",
     "tier": 14,
     "line_rank": "elite",
     "slot": "dagger",
@@ -11686,7 +11686,7 @@
   {
     "id": "gear_moonveil_necropolis_elite_04_02",
     "equipment_code": "EQ-T14-MN-E04-02",
-    "name": "Moonveil Necropolis Elite Shield",
+    "name": "Tombstone Shield",
     "tier": 14,
     "line_rank": "elite",
     "slot": "shield",
@@ -11742,7 +11742,7 @@
   {
     "id": "gear_moonveil_necropolis_boss_01_02",
     "equipment_code": "EQ-T14-MN-B01-02",
-    "name": "Pale Regent Chestplate",
+    "name": "Pale Court Mail",
     "tier": 14,
     "line_rank": "boss",
     "slot": "chest",
@@ -11770,7 +11770,7 @@
   {
     "id": "gear_moonveil_necropolis_boss_01_03",
     "equipment_code": "EQ-T14-MN-B01-03",
-    "name": "Pale Regent Amulet",
+    "name": "Regent's Locket",
     "tier": 14,
     "line_rank": "boss",
     "slot": "amulet",
@@ -11798,7 +11798,7 @@
   {
     "id": "gear_moonveil_necropolis_boss_01_04",
     "equipment_code": "EQ-T14-MN-B01-04",
-    "name": "Pale Regent Earrings",
+    "name": "Pale Moon Earrings",
     "tier": 14,
     "line_rank": "boss",
     "slot": "earring",
@@ -11854,7 +11854,7 @@
   {
     "id": "gear_moonveil_necropolis_boss_02_02",
     "equipment_code": "EQ-T14-MN-B02-02",
-    "name": "Moon Eater Leggings",
+    "name": "Eclipse Greaves",
     "tier": 14,
     "line_rank": "boss",
     "slot": "legs",
@@ -11910,7 +11910,7 @@
   {
     "id": "gear_verdant_expanse_normal_01_01",
     "equipment_code": "EQ-T15-VE-N01-01",
-    "name": "Verdant Expanse Leggings",
+    "name": "Verdant Hide Leggings",
     "tier": 15,
     "line_rank": "normal",
     "slot": "legs",
@@ -11938,7 +11938,7 @@
   {
     "id": "gear_verdant_expanse_normal_02_01",
     "equipment_code": "EQ-T15-VE-N02-01",
-    "name": "Verdant Expanse Shield",
+    "name": "Leafscale Shield",
     "tier": 15,
     "line_rank": "normal",
     "slot": "shield",
@@ -11966,7 +11966,7 @@
   {
     "id": "gear_verdant_expanse_normal_03_01",
     "equipment_code": "EQ-T15-VE-N03-01",
-    "name": "Verdant Expanse Gloves",
+    "name": "Bloomwoven Gloves",
     "tier": 15,
     "line_rank": "normal",
     "slot": "gloves",
@@ -11994,7 +11994,7 @@
   {
     "id": "gear_verdant_expanse_normal_04_01",
     "equipment_code": "EQ-T15-VE-N04-01",
-    "name": "Verdant Expanse Helm",
+    "name": "Canopy Hood",
     "tier": 15,
     "line_rank": "normal",
     "slot": "helm",
@@ -12022,7 +12022,7 @@
   {
     "id": "gear_verdant_expanse_elite_01_01",
     "equipment_code": "EQ-T16-VE-E01-01",
-    "name": "Verdant Expanse Elite Staff",
+    "name": "Verdant Staff",
     "tier": 16,
     "line_rank": "elite",
     "slot": "staff",
@@ -12050,7 +12050,7 @@
   {
     "id": "gear_verdant_expanse_elite_01_02",
     "equipment_code": "EQ-T16-VE-E01-02",
-    "name": "Verdant Expanse Elite Chestplate",
+    "name": "Ironbark Coat",
     "tier": 16,
     "line_rank": "elite",
     "slot": "chest",
@@ -12078,7 +12078,7 @@
   {
     "id": "gear_verdant_expanse_elite_02_01",
     "equipment_code": "EQ-T16-VE-E02-01",
-    "name": "Verdant Expanse Elite Bow",
+    "name": "Vinewood Bow",
     "tier": 16,
     "line_rank": "elite",
     "slot": "bow",
@@ -12106,7 +12106,7 @@
   {
     "id": "gear_verdant_expanse_elite_02_02",
     "equipment_code": "EQ-T16-VE-E02-02",
-    "name": "Verdant Expanse Elite Boots",
+    "name": "Canopywalker Boots",
     "tier": 16,
     "line_rank": "elite",
     "slot": "boots",
@@ -12134,7 +12134,7 @@
   {
     "id": "gear_verdant_expanse_elite_03_01",
     "equipment_code": "EQ-T16-VE-E03-01",
-    "name": "Verdant Expanse Elite Sword",
+    "name": "Verdant Blade",
     "tier": 16,
     "line_rank": "elite",
     "slot": "sword",
@@ -12162,7 +12162,7 @@
   {
     "id": "gear_verdant_expanse_elite_03_02",
     "equipment_code": "EQ-T16-VE-E03-02",
-    "name": "Verdant Expanse Elite Gloves",
+    "name": "Thornhide Grips",
     "tier": 16,
     "line_rank": "elite",
     "slot": "gloves",
@@ -12190,7 +12190,7 @@
   {
     "id": "gear_verdant_expanse_elite_04_01",
     "equipment_code": "EQ-T16-VE-E04-01",
-    "name": "Verdant Expanse Elite Dagger",
+    "name": "Jungle Fang Dagger",
     "tier": 16,
     "line_rank": "elite",
     "slot": "dagger",
@@ -12218,7 +12218,7 @@
   {
     "id": "gear_verdant_expanse_elite_04_02",
     "equipment_code": "EQ-T16-VE-E04-02",
-    "name": "Verdant Expanse Elite Shield",
+    "name": "Ironbark Shield",
     "tier": 16,
     "line_rank": "elite",
     "slot": "shield",
@@ -12246,7 +12246,7 @@
   {
     "id": "gear_verdant_expanse_boss_01_01",
     "equipment_code": "EQ-T16-VE-B01-01",
-    "name": "Root King Sword",
+    "name": "Root King's Sword",
     "tier": 16,
     "line_rank": "boss",
     "slot": "sword",
@@ -12274,7 +12274,7 @@
   {
     "id": "gear_verdant_expanse_boss_01_02",
     "equipment_code": "EQ-T16-VE-B01-02",
-    "name": "Root King Chestplate",
+    "name": "Heartwood Mail",
     "tier": 16,
     "line_rank": "boss",
     "slot": "chest",
@@ -12302,7 +12302,7 @@
   {
     "id": "gear_verdant_expanse_boss_01_03",
     "equipment_code": "EQ-T16-VE-B01-03",
-    "name": "Root King Amulet",
+    "name": "Root King Pendant",
     "tier": 16,
     "line_rank": "boss",
     "slot": "amulet",
@@ -12330,7 +12330,7 @@
   {
     "id": "gear_verdant_expanse_boss_01_04",
     "equipment_code": "EQ-T16-VE-B01-04",
-    "name": "Root King Earrings",
+    "name": "Rootcurl Earrings",
     "tier": 16,
     "line_rank": "boss",
     "slot": "earring",
@@ -12386,7 +12386,7 @@
   {
     "id": "gear_verdant_expanse_boss_02_02",
     "equipment_code": "EQ-T16-VE-B02-02",
-    "name": "Verdant Maw Leggings",
+    "name": "Verdant Maw Greaves",
     "tier": 16,
     "line_rank": "boss",
     "slot": "legs",
@@ -12414,7 +12414,7 @@
   {
     "id": "gear_verdant_expanse_boss_02_03",
     "equipment_code": "EQ-T16-VE-B02-03",
-    "name": "Verdant Maw Ring",
+    "name": "Mawroot Ring",
     "tier": 16,
     "line_rank": "boss",
     "slot": "ring",
@@ -12442,7 +12442,7 @@
   {
     "id": "gear_crystal_rift_normal_01_01",
     "equipment_code": "EQ-T17-CR-N01-01",
-    "name": "Crystal Rift Leggings",
+    "name": "Riftcrystal Greaves",
     "tier": 17,
     "line_rank": "normal",
     "slot": "legs",
@@ -12470,7 +12470,7 @@
   {
     "id": "gear_crystal_rift_normal_02_01",
     "equipment_code": "EQ-T17-CR-N02-01",
-    "name": "Crystal Rift Shield",
+    "name": "Quartz Shield",
     "tier": 17,
     "line_rank": "normal",
     "slot": "shield",
@@ -12498,7 +12498,7 @@
   {
     "id": "gear_crystal_rift_normal_03_01",
     "equipment_code": "EQ-T17-CR-N03-01",
-    "name": "Crystal Rift Gloves",
+    "name": "Prismwoven Gloves",
     "tier": 17,
     "line_rank": "normal",
     "slot": "gloves",
@@ -12526,7 +12526,7 @@
   {
     "id": "gear_crystal_rift_normal_04_01",
     "equipment_code": "EQ-T17-CR-N04-01",
-    "name": "Crystal Rift Helm",
+    "name": "Crystal Guard Helm",
     "tier": 17,
     "line_rank": "normal",
     "slot": "helm",
@@ -12554,7 +12554,7 @@
   {
     "id": "gear_crystal_rift_elite_01_01",
     "equipment_code": "EQ-T18-CR-E01-01",
-    "name": "Crystal Rift Elite Staff",
+    "name": "Riftcrystal Staff",
     "tier": 18,
     "line_rank": "elite",
     "slot": "staff",
@@ -12582,7 +12582,7 @@
   {
     "id": "gear_crystal_rift_elite_01_02",
     "equipment_code": "EQ-T18-CR-E01-02",
-    "name": "Crystal Rift Elite Chestplate",
+    "name": "Faceted Plate",
     "tier": 18,
     "line_rank": "elite",
     "slot": "chest",
@@ -12610,7 +12610,7 @@
   {
     "id": "gear_crystal_rift_elite_02_01",
     "equipment_code": "EQ-T18-CR-E02-01",
-    "name": "Crystal Rift Elite Bow",
+    "name": "Crystal Bow",
     "tier": 18,
     "line_rank": "elite",
     "slot": "bow",
@@ -12638,7 +12638,7 @@
   {
     "id": "gear_crystal_rift_elite_02_02",
     "equipment_code": "EQ-T18-CR-E02-02",
-    "name": "Crystal Rift Elite Boots",
+    "name": "Shardstep Boots",
     "tier": 18,
     "line_rank": "elite",
     "slot": "boots",
@@ -12666,7 +12666,7 @@
   {
     "id": "gear_crystal_rift_elite_03_01",
     "equipment_code": "EQ-T18-CR-E03-01",
-    "name": "Crystal Rift Elite Sword",
+    "name": "Riftcrystal Blade",
     "tier": 18,
     "line_rank": "elite",
     "slot": "sword",
@@ -12694,7 +12694,7 @@
   {
     "id": "gear_crystal_rift_elite_03_02",
     "equipment_code": "EQ-T18-CR-E03-02",
-    "name": "Crystal Rift Elite Gloves",
+    "name": "Crystal Guard Gloves",
     "tier": 18,
     "line_rank": "elite",
     "slot": "gloves",
@@ -12722,7 +12722,7 @@
   {
     "id": "gear_crystal_rift_elite_04_01",
     "equipment_code": "EQ-T18-CR-E04-01",
-    "name": "Crystal Rift Elite Dagger",
+    "name": "Shard Dagger",
     "tier": 18,
     "line_rank": "elite",
     "slot": "dagger",
@@ -12750,7 +12750,7 @@
   {
     "id": "gear_crystal_rift_elite_04_02",
     "equipment_code": "EQ-T18-CR-E04-02",
-    "name": "Crystal Rift Elite Shield",
+    "name": "Rift Warden Shield",
     "tier": 18,
     "line_rank": "elite",
     "slot": "shield",
@@ -12778,7 +12778,7 @@
   {
     "id": "gear_crystal_rift_boss_01_01",
     "equipment_code": "EQ-T18-CR-B01-01",
-    "name": "Crystal King Sword",
+    "name": "Crystal King's Sword",
     "tier": 18,
     "line_rank": "boss",
     "slot": "sword",
@@ -12806,7 +12806,7 @@
   {
     "id": "gear_crystal_rift_boss_01_02",
     "equipment_code": "EQ-T18-CR-B01-02",
-    "name": "Crystal King Chestplate",
+    "name": "Crystal Royal Mail",
     "tier": 18,
     "line_rank": "boss",
     "slot": "chest",
@@ -12834,7 +12834,7 @@
   {
     "id": "gear_crystal_rift_boss_01_03",
     "equipment_code": "EQ-T18-CR-B01-03",
-    "name": "Crystal King Amulet",
+    "name": "King's Prism Pendant",
     "tier": 18,
     "line_rank": "boss",
     "slot": "amulet",
@@ -12918,7 +12918,7 @@
   {
     "id": "gear_crystal_rift_boss_02_02",
     "equipment_code": "EQ-T18-CR-B02-02",
-    "name": "Rift Sovereign Leggings",
+    "name": "Sovereign Greaves",
     "tier": 18,
     "line_rank": "boss",
     "slot": "legs",
