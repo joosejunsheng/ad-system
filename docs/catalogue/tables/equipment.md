@@ -304,196 +304,196 @@ Proposed templates. Every template has a stable equipment code and disclosed bas
 | EQ-T20-RING-BASE | gear_ring_20 | Worldheart Diamond Ring | 95 | 20 | max_hp | 180–240 | 75% | 240 | 6 | seal_eligible_bound | recipe_gear_ring_20 |
 | EQ-T20-EARRING-BASE | gear_earring_20 | Worldheart Diamond Earring | 95 | 20 | max_hp | 225–300 | 75% | 300 | 6 | seal_eligible_bound | recipe_gear_earring_20 |
 | EQ-T20-HIDDEN-STAFF | hidden_20 | Root of All Roads | 95 | 20 | magic | 172–230 | 93% | 230 | 7 | seal_eligible_bound | boss_20 |
-| EQ-T01-HM-THORNBACK-BOAR-01 | gear_hearthmeadow_thornback_boar_01 | Boarhide Leggings | 1 | 1–2 | defence | 4–8 | 75% | 8 | 3 | free | hearthmeadow_normal_04_thornback_boar |
-| EQ-T01-HM-COPPER-BEETLE-01 | gear_hearthmeadow_copper_beetle_01 | Carapace Buckler | 3 | 1–2 | defence | 6–11 | 75% | 11 | 3 | free | hearthmeadow_normal_05_copper_beetle |
-| EQ-T01-HM-WILLOW-ROOTLURKER-01 | gear_hearthmeadow_willow_rootlurker_01 | Rootlurker Grips | 5 | 1–2 | defence | 2–4 | 75% | 4 | 3 | free | hearthmeadow_normal_07_willow_rootlurker |
-| EQ-T01-HM-YOUNG-DRAKELET-01 | gear_hearthmeadow_young_drakelet_01 | Drakelet Scale Cap | 8 | 1–2 | defence | 3–5 | 75% | 5 | 3 | free | hearthmeadow_normal_11_young_drakelet |
-| EQ-T02-HM-THORNROOT-TREANT-01 | gear_hearthmeadow_thornroot_treant_01 | Thornroot Staff | 12 | 2–3 | attack | 13–24 | 82% | 24 | 3 | free | hearthmeadow_elite_01_thornroot_treant |
-| EQ-T02-HM-THORNROOT-TREANT-02 | gear_hearthmeadow_thornroot_treant_02 | Treantbark Coat | 8 | 2–3 | defence | 9–16 | 82% | 16 | 3 | free | hearthmeadow_elite_01_thornroot_treant |
-| EQ-T02-HM-BRIARCLAW-MATRIARCH-01 | gear_hearthmeadow_briarclaw_matriarch_01 | Matriarch's Bow | 12 | 2–3 | attack | 13–24 | 82% | 24 | 3 | free | hearthmeadow_elite_02_briarclaw_matriarch |
-| EQ-T02-HM-BRIARCLAW-MATRIARCH-02 | gear_hearthmeadow_briarclaw_matriarch_02 | Briarstep Shoes | 10 | 2–3 | defence | 4–7 | 82% | 7 | 3 | free | hearthmeadow_elite_02_briarclaw_matriarch |
-| EQ-T02-HM-COPPERHORN-CHARGER-01 | gear_hearthmeadow_copperhorn_charger_01 | Copperhorn Blade | 12 | 2–3 | attack | 13–24 | 82% | 24 | 3 | free | hearthmeadow_elite_03_copperhorn_charger |
-| EQ-T02-HM-COPPERHORN-CHARGER-02 | gear_hearthmeadow_copperhorn_charger_02 | Chargerhide Gauntlets | 15 | 2–3 | defence | 3–5 | 82% | 5 | 3 | free | hearthmeadow_elite_03_copperhorn_charger |
-| EQ-T02-HM-OLD-WELL-WARDEN-01 | gear_hearthmeadow_old_well_warden_01 | Wellwarden Bulwark | 18 | 2–3 | defence | 8–14 | 82% | 14 | 3 | free | hearthmeadow_elite_04_old_well_warden |
-| EQ-T02-HM-OLD-WELL-WARDEN-02 | gear_hearthmeadow_old_well_warden_02 | Deepwell Boots | 16 | 2–3 | defence | 4–7 | 82% | 7 | 3 | free | hearthmeadow_elite_04_old_well_warden |
-| EQ-T03-HM-MOSSBACK-THE-PANTRY-THIEF-01 | gear_hearthmeadow_mossback_the_pantry_thief_01 | Mossback Hood | 15 | 3–4 | defence | 5–10 | 88% | 10 | 3 | free | hearthmeadow_boss_01_mossback_the_pantry_thief |
-| EQ-T03-HM-MOSSBACK-THE-PANTRY-THIEF-02 | gear_hearthmeadow_mossback_the_pantry_thief_02 | Stolen Apron | 18 | 3–4 | defence | 12–21 | 88% | 21 | 3 | free | hearthmeadow_boss_01_mossback_the_pantry_thief |
-| EQ-T03-HM-MOSSBACK-THE-PANTRY-THIEF-03 | gear_hearthmeadow_mossback_the_pantry_thief_03 | Pantry Thief's Locket | 20 | 3–4 | max_hp | 59–99 | 88% | 99 | 3 | free | hearthmeadow_boss_01_mossback_the_pantry_thief |
-| EQ-T03-HM-MOSSBACK-THE-PANTRY-THIEF-04 | gear_hearthmeadow_mossback_the_pantry_thief_04 | Mossback's Gilded Earrings | 20 | 3–4 | max_hp | 30–49 | 88% | 49 | 3 | free | hearthmeadow_boss_01_mossback_the_pantry_thief |
-| EQ-T03-HM-BRAMBLEHORN-01 | gear_hearthmeadow_bramblehorn_01 | Bramblehorn Greaves | 22 | 3–4 | defence | 8–14 | 88% | 14 | 3 | free | hearthmeadow_boss_02_bramblehorn |
-| EQ-T03-HM-BRAMBLEHORN-02 | gear_hearthmeadow_bramblehorn_02 | Antlered Ring | 25 | 3–4 | max_hp | 24–39 | 88% | 39 | 3 | free | hearthmeadow_boss_02_bramblehorn |
-| EQ-T03-HM-BRAMBLEHORN-03 | gear_hearthmeadow_bramblehorn_03 | Heartbriar Charm | 25 | 3–4 | max_hp | 59–99 | 88% | 99 | 3 | free | hearthmeadow_boss_02_bramblehorn |
-| EQ-T02-IQ-N01-01 | gear_ironroot_quarry_normal_01_01 | Molehide Breeches | 3 | 2 | defence | 6–8 | 75% | 8 | 3 | free | ironroot_quarry_normal_01_mole |
-| EQ-T02-IQ-N02-01 | gear_ironroot_quarry_normal_02_01 | Harrier Wing Buckler | 3 | 2 | defence | 8–11 | 75% | 11 | 3 | free | ironroot_quarry_normal_02_harrier |
-| EQ-T02-IQ-N03-01 | gear_ironroot_quarry_normal_03_01 | Drillbit Gauntlets | 3 | 2 | defence | 3–4 | 75% | 4 | 3 | free | ironroot_quarry_normal_03_driller |
-| EQ-T02-IQ-N04-01 | gear_ironroot_quarry_normal_04_01 | Gnawer Tooth Helm | 3 | 2 | defence | 4–5 | 75% | 5 | 3 | free | ironroot_quarry_normal_04_gnawer |
-| EQ-T02-IQ-E01-01 | gear_ironroot_quarry_elite_01_01 | Wardenflame Staff | 3 | 2 | attack | 13–17 | 82% | 17 | 3 | free | ironroot_quarry_elite_01_forge_warden |
-| EQ-T02-IQ-E01-02 | gear_ironroot_quarry_elite_01_02 | Forgewarden Cuirass | 3 | 2 | defence | 9–12 | 82% | 12 | 3 | free | ironroot_quarry_elite_01_forge_warden |
-| EQ-T02-IQ-E02-01 | gear_ironroot_quarry_elite_02_01 | Siren's Echo Bow | 3 | 2 | attack | 13–17 | 82% | 17 | 3 | free | ironroot_quarry_elite_02_quarry_siren |
-| EQ-T02-IQ-E02-02 | gear_ironroot_quarry_elite_02_02 | Quarrysong Boots | 3 | 2 | defence | 4–5 | 82% | 5 | 3 | free | ironroot_quarry_elite_02_quarry_siren |
-| EQ-T02-IQ-E03-01 | gear_ironroot_quarry_elite_03_01 | Foreman's Razor | 3 | 2 | attack | 13–17 | 82% | 17 | 3 | free | ironroot_quarry_elite_03_razorwing_foreman |
-| EQ-T02-IQ-E03-02 | gear_ironroot_quarry_elite_03_02 | Razorwing Grips | 3 | 2 | defence | 3–4 | 82% | 4 | 3 | free | ironroot_quarry_elite_03_razorwing_foreman |
-| EQ-T02-IQ-E04-01 | gear_ironroot_quarry_elite_04_01 | Surveyor's Spike | 3 | 2 | attack | 12–16 | 82% | 16 | 3 | free | ironroot_quarry_elite_04_molten_surveyor |
-| EQ-T02-IQ-E04-02 | gear_ironroot_quarry_elite_04_02 | Slagplate Shield | 3 | 2 | defence | 8–11 | 82% | 11 | 3 | free | ironroot_quarry_elite_04_molten_surveyor |
-| EQ-T02-IQ-B01-01 | gear_ironroot_quarry_boss_01_01 | Kingsvein Blade | 3 | 2 | attack | 13–17 | 88% | 17 | 3 | free | ironroot_quarry_boss_01_the_quarry_king |
-| EQ-T02-IQ-B01-02 | gear_ironroot_quarry_boss_01_02 | Bedrock Hauberk | 3 | 2 | defence | 9–12 | 88% | 12 | 3 | free | ironroot_quarry_boss_01_the_quarry_king |
-| EQ-T02-IQ-B01-03 | gear_ironroot_quarry_boss_01_03 | Crown Core Amulet | 3 | 2 | max_hp | 45–60 | 88% | 60 | 3 | free | ironroot_quarry_boss_01_the_quarry_king |
-| EQ-T02-IQ-B01-04 | gear_ironroot_quarry_boss_01_04 | Kingsvein Earrings | 3 | 2 | max_hp | 22–30 | 88% | 30 | 3 | free | ironroot_quarry_boss_01_the_quarry_king |
-| EQ-T02-IQ-B02-01 | gear_ironroot_quarry_boss_02_01 | Mawsplitter Axe | 3 | 2 | attack | 15–20 | 88% | 20 | 3 | free | ironroot_quarry_boss_02_the_deep_maw |
-| EQ-T02-IQ-B02-02 | gear_ironroot_quarry_boss_02_02 | Deep Maw Greaves | 3 | 2 | defence | 6–8 | 88% | 8 | 3 | free | ironroot_quarry_boss_02_the_deep_maw |
-| EQ-T02-IQ-B02-03 | gear_ironroot_quarry_boss_02_03 | Deepfang Ring | 3 | 2 | max_hp | 18–24 | 88% | 24 | 3 | free | ironroot_quarry_boss_02_the_deep_maw |
-| EQ-T03-TC-N01-01 | gear_tideglass_coast_normal_01_01 | Crabshell Legguards | 6 | 3 | defence | 8–11 | 75% | 11 | 3 | free | tideglass_coast_normal_01_crab |
-| EQ-T03-TC-N02-01 | gear_tideglass_coast_normal_02_01 | Gullwing Targe | 6 | 3 | defence | 10–14 | 75% | 14 | 3 | free | tideglass_coast_normal_02_gull |
-| EQ-T03-TC-N03-01 | gear_tideglass_coast_normal_03_01 | Nymphweave Gloves | 6 | 3 | defence | 4–5 | 75% | 5 | 3 | free | tideglass_coast_normal_03_nymph |
-| EQ-T03-TC-N04-01 | gear_tideglass_coast_normal_04_01 | Kelpcrown Helm | 6 | 3 | defence | 5–7 | 75% | 7 | 3 | free | tideglass_coast_normal_04_stalker |
-| EQ-T04-TC-E01-01 | gear_tideglass_coast_elite_01_01 | Coralspire Staff | 9 | 4 | attack | 22–30 | 82% | 30 | 3 | free | tideglass_coast_elite_01_coral_bastion |
-| EQ-T04-TC-E01-02 | gear_tideglass_coast_elite_01_02 | Bastion Coralplate | 9 | 4 | defence | 16–21 | 82% | 21 | 3 | free | tideglass_coast_elite_01_coral_bastion |
-| EQ-T04-TC-E02-01 | gear_tideglass_coast_elite_02_01 | Stormwake Longbow | 9 | 4 | attack | 22–30 | 82% | 30 | 3 | free | tideglass_coast_elite_02_stormwake_siren |
-| EQ-T04-TC-E02-02 | gear_tideglass_coast_elite_02_02 | Wavestride Boots | 9 | 4 | defence | 8–10 | 82% | 10 | 3 | free | tideglass_coast_elite_02_stormwake_siren |
-| EQ-T04-TC-E03-01 | gear_tideglass_coast_elite_03_01 | Riptide Saber | 9 | 4 | attack | 22–30 | 82% | 30 | 3 | free | tideglass_coast_elite_03_riptide_stalker |
-| EQ-T04-TC-E03-02 | gear_tideglass_coast_elite_03_02 | Undertow Grips | 9 | 4 | defence | 5–7 | 82% | 7 | 3 | free | tideglass_coast_elite_03_riptide_stalker |
-| EQ-T04-TC-E04-01 | gear_tideglass_coast_elite_04_01 | Captain's Saltknife | 9 | 4 | attack | 20–27 | 82% | 27 | 3 | free | tideglass_coast_elite_04_saltforged_captain |
-| EQ-T04-TC-E04-02 | gear_tideglass_coast_elite_04_02 | Saltforged Bulwark | 9 | 4 | defence | 14–19 | 82% | 19 | 3 | free | tideglass_coast_elite_04_saltforged_captain |
-| EQ-T04-TC-B01-01 | gear_tideglass_coast_boss_01_01 | Leviathan Fang Blade | 9 | 4 | attack | 22–30 | 88% | 30 | 3 | free | tideglass_coast_boss_01_the_salt_leviathan |
-| EQ-T04-TC-B01-02 | gear_tideglass_coast_boss_01_02 | Saltscale Mail | 9 | 4 | defence | 16–21 | 88% | 21 | 3 | free | tideglass_coast_boss_01_the_salt_leviathan |
-| EQ-T04-TC-B01-03 | gear_tideglass_coast_boss_01_03 | Abyssal Pearl Amulet | 9 | 4 | max_hp | 74–99 | 88% | 99 | 3 | free | tideglass_coast_boss_01_the_salt_leviathan |
-| EQ-T04-TC-B01-04 | gear_tideglass_coast_boss_01_04 | Tidecaller Earrings | 9 | 4 | max_hp | 37–49 | 88% | 49 | 3 | free | tideglass_coast_boss_01_the_salt_leviathan |
-| EQ-T04-TC-B02-01 | gear_tideglass_coast_boss_02_01 | Glassreap Axe | 9 | 4 | attack | 26–35 | 88% | 35 | 3 | free | tideglass_coast_boss_02_the_glass_reaper |
-| EQ-T04-TC-B02-02 | gear_tideglass_coast_boss_02_02 | Shardwoven Greaves | 9 | 4 | defence | 10–14 | 88% | 14 | 3 | free | tideglass_coast_boss_02_the_glass_reaper |
-| EQ-T04-TC-B02-03 | gear_tideglass_coast_boss_02_03 | Reaper's Lens Ring | 9 | 4 | max_hp | 29–39 | 88% | 39 | 3 | free | tideglass_coast_boss_02_the_glass_reaper |
-| EQ-T05-TM-N01-01 | gear_thornwatch_marsh_normal_01_01 | Tortoiseshell Legguards | 12 | 5 | defence | 14–18 | 75% | 18 | 3 | free | thornwatch_marsh_normal_01_tortoise |
-| EQ-T05-TM-N02-01 | gear_thornwatch_marsh_normal_02_01 | Gnatwing Buckler | 12 | 5 | defence | 18–24 | 75% | 24 | 3 | free | thornwatch_marsh_normal_02_gnat |
-| EQ-T05-TM-N03-01 | gear_thornwatch_marsh_normal_03_01 | Hexwoven Gloves | 12 | 5 | defence | 7–9 | 75% | 9 | 3 | free | thornwatch_marsh_normal_03_hexer |
-| EQ-T05-TM-N04-01 | gear_thornwatch_marsh_normal_04_01 | Bile Toad Hood | 12 | 5 | defence | 9–12 | 75% | 12 | 3 | free | thornwatch_marsh_normal_04_toad |
-| EQ-T06-TM-E01-01 | gear_thornwatch_marsh_elite_01_01 | Rotfen Staff | 16 | 6 | attack | 34–45 | 82% | 45 | 3 | free | thornwatch_marsh_elite_01_rotfen_behemoth |
-| EQ-T06-TM-E01-02 | gear_thornwatch_marsh_elite_01_02 | Behemoth Hide Coat | 16 | 6 | defence | 26–34 | 82% | 34 | 3 | free | thornwatch_marsh_elite_01_rotfen_behemoth |
-| EQ-T06-TM-E02-01 | gear_thornwatch_marsh_elite_02_01 | Plagueglass Bow | 16 | 6 | attack | 34–45 | 82% | 45 | 3 | free | thornwatch_marsh_elite_02_plagueglass_witch |
-| EQ-T06-TM-E02-02 | gear_thornwatch_marsh_elite_02_02 | Witchwalk Boots | 16 | 6 | defence | 11–15 | 82% | 15 | 3 | free | thornwatch_marsh_elite_02_plagueglass_witch |
-| EQ-T06-TM-E03-01 | gear_thornwatch_marsh_elite_03_01 | Needlewing Blade | 16 | 6 | attack | 34–45 | 82% | 45 | 3 | free | thornwatch_marsh_elite_03_needlewing_broodmother |
-| EQ-T06-TM-E03-02 | gear_thornwatch_marsh_elite_03_02 | Broodsilk Gloves | 16 | 6 | defence | 8–11 | 82% | 11 | 3 | free | thornwatch_marsh_elite_03_needlewing_broodmother |
-| EQ-T06-TM-E04-01 | gear_thornwatch_marsh_elite_04_01 | Mirewatch Sickle | 16 | 6 | attack | 30–40 | 82% | 40 | 3 | free | thornwatch_marsh_elite_04_mirewatch_reaper |
-| EQ-T06-TM-E04-02 | gear_thornwatch_marsh_elite_04_02 | Reaper's Mire Shield | 16 | 6 | defence | 22–30 | 82% | 30 | 3 | free | thornwatch_marsh_elite_04_mirewatch_reaper |
-| EQ-T06-TM-B01-01 | gear_thornwatch_marsh_boss_01_01 | Hydrafang Sword | 16 | 6 | attack | 34–45 | 88% | 45 | 3 | free | thornwatch_marsh_boss_01_the_bog_hydra |
-| EQ-T06-TM-B01-02 | gear_thornwatch_marsh_boss_01_02 | Hydrascale Hauberk | 16 | 6 | defence | 26–34 | 88% | 34 | 3 | free | thornwatch_marsh_boss_01_the_bog_hydra |
-| EQ-T06-TM-B01-03 | gear_thornwatch_marsh_boss_01_03 | Hydra Eye Amulet | 16 | 6 | max_hp | 104–139 | 88% | 139 | 3 | free | thornwatch_marsh_boss_01_the_bog_hydra |
-| EQ-T06-TM-B01-04 | gear_thornwatch_marsh_boss_01_04 | Hydra Tooth Earrings | 16 | 6 | max_hp | 52–70 | 88% | 70 | 3 | free | thornwatch_marsh_boss_01_the_bog_hydra |
-| EQ-T06-TM-B02-01 | gear_thornwatch_marsh_boss_02_01 | Thorn King's Axe | 16 | 6 | attack | 39–52 | 88% | 52 | 3 | free | thornwatch_marsh_boss_02_the_thorn_king |
-| EQ-T06-TM-B02-02 | gear_thornwatch_marsh_boss_02_02 | Briarcrown Greaves | 16 | 6 | defence | 17–23 | 88% | 23 | 3 | free | thornwatch_marsh_boss_02_the_thorn_king |
-| EQ-T06-TM-B02-03 | gear_thornwatch_marsh_boss_02_03 | Thorn Signet Ring | 16 | 6 | max_hp | 42–56 | 88% | 56 | 3 | free | thornwatch_marsh_boss_02_the_thorn_king |
-| EQ-T07-SA-N01-01 | gear_sunken_archive_normal_01_01 | Stacksteel Greaves | 20 | 7 | defence | 21–28 | 75% | 28 | 4 | free | sunken_archive_normal_01_sentinel |
-| EQ-T07-SA-N02-01 | gear_sunken_archive_normal_02_01 | Origami Buckler | 20 | 7 | defence | 28–38 | 75% | 38 | 4 | free | sunken_archive_normal_02_familiar |
-| EQ-T07-SA-N03-01 | gear_sunken_archive_normal_03_01 | Curator's Gloves | 20 | 7 | defence | 10–14 | 75% | 14 | 4 | free | sunken_archive_normal_03_curator |
-| EQ-T07-SA-N04-01 | gear_sunken_archive_normal_04_01 | Vellum Helm | 20 | 7 | defence | 14–19 | 75% | 19 | 4 | free | sunken_archive_normal_04_gnawer |
-| EQ-T08-SA-E01-01 | gear_sunken_archive_elite_01_01 | Indexer's Rod | 24 | 8 | attack | 46–61 | 82% | 61 | 4 | free | sunken_archive_elite_01_grand_indexer |
-| EQ-T08-SA-E01-02 | gear_sunken_archive_elite_01_02 | Catalogue Cuirass | 24 | 8 | defence | 40–53 | 82% | 53 | 4 | free | sunken_archive_elite_01_grand_indexer |
-| EQ-T08-SA-E02-01 | gear_sunken_archive_elite_02_01 | Lecturer's Longbow | 24 | 8 | attack | 46–61 | 82% | 61 | 4 | free | sunken_archive_elite_02_abyssal_lecturer |
-| EQ-T08-SA-E02-02 | gear_sunken_archive_elite_02_02 | Abyssal Slippers | 24 | 8 | defence | 17–23 | 82% | 23 | 4 | free | sunken_archive_elite_02_abyssal_lecturer |
-| EQ-T08-SA-E03-01 | gear_sunken_archive_elite_03_01 | Marginalia Blade | 24 | 8 | attack | 46–61 | 82% | 61 | 4 | free | sunken_archive_elite_03_margin_stalker |
-| EQ-T08-SA-E03-02 | gear_sunken_archive_elite_03_02 | Inkstained Grips | 24 | 8 | defence | 14–18 | 82% | 18 | 4 | free | sunken_archive_elite_03_margin_stalker |
-| EQ-T08-SA-E04-01 | gear_sunken_archive_elite_04_01 | Archivist's Letter Knife | 24 | 8 | attack | 41–55 | 82% | 55 | 4 | free | sunken_archive_elite_04_flooded_archivist |
-| EQ-T08-SA-E04-02 | gear_sunken_archive_elite_04_02 | Waterlogged Tome Shield | 24 | 8 | defence | 35–47 | 82% | 47 | 4 | free | sunken_archive_elite_04_flooded_archivist |
-| EQ-T08-SA-B01-01 | gear_sunken_archive_boss_01_01 | Black Tome Blade | 24 | 8 | attack | 46–61 | 88% | 61 | 4 | free | sunken_archive_boss_01_the_black_tome |
-| EQ-T08-SA-B01-02 | gear_sunken_archive_boss_01_02 | Blackbinding Mail | 24 | 8 | defence | 40–53 | 88% | 53 | 4 | free | sunken_archive_boss_01_the_black_tome |
-| EQ-T08-SA-B01-03 | gear_sunken_archive_boss_01_03 | Ink-Heart Amulet | 24 | 8 | max_hp | 139–185 | 88% | 185 | 4 | free | sunken_archive_boss_01_the_black_tome |
-| EQ-T08-SA-B01-04 | gear_sunken_archive_boss_01_04 | Quill Earrings | 24 | 8 | max_hp | 69–92 | 88% | 92 | 4 | free | sunken_archive_boss_01_the_black_tome |
-| EQ-T08-SA-B02-01 | gear_sunken_archive_boss_02_01 | Librarian's Axe | 24 | 8 | attack | 53–71 | 88% | 71 | 4 | free | sunken_archive_boss_02_the_drowned_librarian |
-| EQ-T08-SA-B02-02 | gear_sunken_archive_boss_02_02 | Drowned Greaves | 24 | 8 | defence | 26–35 | 88% | 35 | 4 | free | sunken_archive_boss_02_the_drowned_librarian |
-| EQ-T08-SA-B02-03 | gear_sunken_archive_boss_02_03 | Seal of the Stacks | 24 | 8 | max_hp | 56–74 | 88% | 74 | 4 | free | sunken_archive_boss_02_the_drowned_librarian |
-| EQ-T09-SR-N01-01 | gear_stormpeak_range_normal_01_01 | Ramhorn Legguards | 28 | 9 | defence | 32–42 | 75% | 42 | 4 | free | stormpeak_range_normal_01_ram |
-| EQ-T09-SR-N02-01 | gear_stormpeak_range_normal_02_01 | Rocfeather Shield | 28 | 9 | defence | 42–56 | 75% | 56 | 4 | free | stormpeak_range_normal_02_roc |
-| EQ-T09-SR-N03-01 | gear_stormpeak_range_normal_03_01 | Static Gloves | 28 | 9 | defence | 16–21 | 75% | 21 | 4 | free | stormpeak_range_normal_03_wisp |
-| EQ-T09-SR-N04-01 | gear_stormpeak_range_normal_04_01 | Lynxfur Hood | 28 | 9 | defence | 21–28 | 75% | 28 | 4 | free | stormpeak_range_normal_04_lynx |
-| EQ-T10-SR-E01-01 | gear_stormpeak_range_elite_01_01 | Tempest Staff | 32 | 10 | attack | 61–81 | 82% | 81 | 4 | free | stormpeak_range_elite_01_tempest_titan |
-| EQ-T10-SR-E01-02 | gear_stormpeak_range_elite_01_02 | Titanplate Cuirass | 32 | 10 | defence | 56–75 | 82% | 75 | 4 | free | stormpeak_range_elite_01_tempest_titan |
-| EQ-T10-SR-E02-01 | gear_stormpeak_range_elite_02_01 | Froststorm Bow | 32 | 10 | attack | 61–81 | 82% | 81 | 4 | free | stormpeak_range_elite_02_froststorm_oracle |
-| EQ-T10-SR-E02-02 | gear_stormpeak_range_elite_02_02 | Oracle's Snowtreads | 32 | 10 | defence | 25–33 | 82% | 33 | 4 | free | stormpeak_range_elite_02_froststorm_oracle |
-| EQ-T10-SR-E03-01 | gear_stormpeak_range_elite_03_01 | Skyfang Sabre | 32 | 10 | attack | 61–81 | 82% | 81 | 4 | free | stormpeak_range_elite_03_skyfang_alpha |
-| EQ-T10-SR-E03-02 | gear_stormpeak_range_elite_03_02 | Alpha Pelt Grips | 32 | 10 | defence | 19–25 | 82% | 25 | 4 | free | stormpeak_range_elite_03_skyfang_alpha |
-| EQ-T10-SR-E04-01 | gear_stormpeak_range_elite_04_01 | Thunderclad Dirk | 32 | 10 | attack | 55–73 | 82% | 73 | 4 | free | stormpeak_range_elite_04_thunderclad_champion |
-| EQ-T10-SR-E04-02 | gear_stormpeak_range_elite_04_02 | Champion's Stormshield | 32 | 10 | defence | 50–67 | 82% | 67 | 4 | free | stormpeak_range_elite_04_thunderclad_champion |
-| EQ-T10-SR-B01-01 | gear_stormpeak_range_boss_01_01 | Stormcrown Blade | 32 | 10 | attack | 61–81 | 88% | 81 | 4 | free | stormpeak_range_boss_01_the_storm_crown |
-| EQ-T10-SR-B01-02 | gear_stormpeak_range_boss_01_02 | Squallscale Mail | 32 | 10 | defence | 56–75 | 88% | 75 | 4 | free | stormpeak_range_boss_01_the_storm_crown |
-| EQ-T10-SR-B01-03 | gear_stormpeak_range_boss_01_03 | Eye of the Storm Amulet | 32 | 10 | max_hp | 177–236 | 88% | 236 | 4 | free | stormpeak_range_boss_01_the_storm_crown |
-| EQ-T10-SR-B01-04 | gear_stormpeak_range_boss_01_04 | Thunderclap Earrings | 32 | 10 | max_hp | 88–118 | 88% | 118 | 4 | free | stormpeak_range_boss_01_the_storm_crown |
-| EQ-T10-SR-B02-01 | gear_stormpeak_range_boss_02_01 | Whiteout Axe | 32 | 10 | attack | 70–93 | 88% | 93 | 4 | free | stormpeak_range_boss_02_the_white_death |
-| EQ-T10-SR-B02-02 | gear_stormpeak_range_boss_02_02 | Avalanche Greaves | 32 | 10 | defence | 38–50 | 88% | 50 | 4 | free | stormpeak_range_boss_02_the_white_death |
-| EQ-T10-SR-B02-03 | gear_stormpeak_range_boss_02_03 | Frostbite Ring | 32 | 10 | max_hp | 70–94 | 88% | 94 | 4 | free | stormpeak_range_boss_02_the_white_death |
-| EQ-T11-OF-N01-01 | gear_obsidian_foundry_normal_01_01 | Houndplate Greaves | 37 | 11 | defence | 46–61 | 75% | 61 | 4 | free | obsidian_foundry_normal_01_hound |
-| EQ-T11-OF-N02-01 | gear_obsidian_foundry_normal_02_01 | Bellows Buckler | 37 | 11 | defence | 61–81 | 75% | 81 | 4 | free | obsidian_foundry_normal_02_drone |
-| EQ-T11-OF-N03-01 | gear_obsidian_foundry_normal_03_01 | Emberweave Gloves | 37 | 11 | defence | 22–30 | 75% | 30 | 4 | free | obsidian_foundry_normal_03_wisp |
-| EQ-T11-OF-N04-01 | gear_obsidian_foundry_normal_04_01 | Slagshell Helm | 37 | 11 | defence | 30–40 | 75% | 40 | 4 | free | obsidian_foundry_normal_04_skitterer |
-| EQ-T12-OF-E01-01 | gear_obsidian_foundry_elite_01_01 | Obsidian Staff | 42 | 12 | attack | 77–103 | 82% | 103 | 4 | free | obsidian_foundry_elite_01_obsidian_juggernaut |
-| EQ-T12-OF-E01-02 | gear_obsidian_foundry_elite_01_02 | Juggernaut Plate | 42 | 12 | defence | 82–109 | 82% | 109 | 4 | free | obsidian_foundry_elite_01_obsidian_juggernaut |
-| EQ-T12-OF-E02-01 | gear_obsidian_foundry_elite_02_01 | Crucible Bow | 42 | 12 | attack | 77–103 | 82% | 103 | 4 | free | obsidian_foundry_elite_02_crucible_seer |
-| EQ-T12-OF-E02-02 | gear_obsidian_foundry_elite_02_02 | Seer's Ashen Boots | 42 | 12 | defence | 36–48 | 82% | 48 | 4 | free | obsidian_foundry_elite_02_crucible_seer |
-| EQ-T12-OF-E03-01 | gear_obsidian_foundry_elite_03_01 | Executioner's Blade | 42 | 12 | attack | 77–103 | 82% | 103 | 4 | free | obsidian_foundry_elite_03_sootstep_executioner |
-| EQ-T12-OF-E03-02 | gear_obsidian_foundry_elite_03_02 | Sootstep Gauntlets | 42 | 12 | defence | 27–36 | 82% | 36 | 4 | free | obsidian_foundry_elite_03_sootstep_executioner |
-| EQ-T12-OF-E04-01 | gear_obsidian_foundry_elite_04_01 | Marshal's Rivet Dagger | 42 | 12 | attack | 70–93 | 82% | 93 | 4 | free | obsidian_foundry_elite_04_forgeheart_marshal |
-| EQ-T12-OF-E04-02 | gear_obsidian_foundry_elite_04_02 | Forgeheart Bulwark | 42 | 12 | defence | 73–97 | 82% | 97 | 4 | free | obsidian_foundry_elite_04_forgeheart_marshal |
-| EQ-T12-OF-B01-01 | gear_obsidian_foundry_boss_01_01 | Anvilborn Sword | 42 | 12 | attack | 77–103 | 88% | 103 | 4 | free | obsidian_foundry_boss_01_the_world_anvil |
-| EQ-T12-OF-B01-02 | gear_obsidian_foundry_boss_01_02 | Worldforge Cuirass | 42 | 12 | defence | 82–109 | 88% | 109 | 4 | free | obsidian_foundry_boss_01_the_world_anvil |
-| EQ-T12-OF-B01-03 | gear_obsidian_foundry_boss_01_03 | Anvil Heart Amulet | 42 | 12 | max_hp | 220–293 | 88% | 293 | 4 | free | obsidian_foundry_boss_01_the_world_anvil |
-| EQ-T12-OF-B01-04 | gear_obsidian_foundry_boss_01_04 | Hammerspark Earrings | 42 | 12 | max_hp | 110–147 | 88% | 147 | 4 | free | obsidian_foundry_boss_01_the_world_anvil |
-| EQ-T12-OF-B02-01 | gear_obsidian_foundry_boss_02_01 | Emperor's Cinder Axe | 42 | 12 | attack | 88–118 | 88% | 118 | 4 | free | obsidian_foundry_boss_02_the_cinder_emperor |
-| EQ-T12-OF-B02-02 | gear_obsidian_foundry_boss_02_02 | Cinderguard Greaves | 42 | 12 | defence | 55–73 | 88% | 73 | 4 | free | obsidian_foundry_boss_02_the_cinder_emperor |
-| EQ-T12-OF-B02-03 | gear_obsidian_foundry_boss_02_03 | Ember Crown Ring | 42 | 12 | max_hp | 88–117 | 88% | 117 | 4 | free | obsidian_foundry_boss_02_the_cinder_emperor |
-| EQ-T13-MN-N01-01 | gear_moonveil_necropolis_normal_01_01 | Gravebound Greaves | 47 | 13 | defence | 65–87 | 75% | 87 | 5 | free | moonveil_necropolis_normal_01_revenant |
-| EQ-T13-MN-N02-01 | gear_moonveil_necropolis_normal_02_01 | Moonbat Wing Shield | 47 | 13 | defence | 86–115 | 75% | 115 | 5 | free | moonveil_necropolis_normal_02_moonbat |
-| EQ-T13-MN-N03-01 | gear_moonveil_necropolis_normal_03_01 | Wailing Wraps | 47 | 13 | defence | 32–43 | 75% | 43 | 5 | free | moonveil_necropolis_normal_03_specter |
-| EQ-T13-MN-N04-01 | gear_moonveil_necropolis_normal_04_01 | Skulker's Cowl | 47 | 13 | defence | 44–58 | 75% | 58 | 5 | free | moonveil_necropolis_normal_04_skulker |
-| EQ-T14-MN-E01-01 | gear_moonveil_necropolis_elite_01_01 | Mausoleum Staff | 52 | 14 | attack | 97–129 | 82% | 129 | 5 | free | moonveil_necropolis_elite_01_mausoleum_guardian |
-| EQ-T14-MN-E01-02 | gear_moonveil_necropolis_elite_01_02 | Guardian's Tomb Plate | 52 | 14 | defence | 117–156 | 82% | 156 | 5 | free | moonveil_necropolis_elite_01_mausoleum_guardian |
-| EQ-T14-MN-E02-01 | gear_moonveil_necropolis_elite_02_01 | Necromancer's Bonebow | 52 | 14 | attack | 97–129 | 82% | 129 | 5 | free | moonveil_necropolis_elite_02_moonveil_necromancer |
-| EQ-T14-MN-E02-02 | gear_moonveil_necropolis_elite_02_02 | Moonveil Slippers | 52 | 14 | defence | 52–69 | 82% | 69 | 5 | free | moonveil_necropolis_elite_02_moonveil_necromancer |
-| EQ-T14-MN-E03-01 | gear_moonveil_necropolis_elite_03_01 | Gravewind Blade | 52 | 14 | attack | 97–129 | 82% | 129 | 5 | free | moonveil_necropolis_elite_03_gravewind_assassin |
-| EQ-T14-MN-E03-02 | gear_moonveil_necropolis_elite_03_02 | Assassin's Grave Gloves | 52 | 14 | defence | 39–52 | 82% | 52 | 5 | free | moonveil_necropolis_elite_03_gravewind_assassin |
-| EQ-T14-MN-E04-01 | gear_moonveil_necropolis_elite_04_01 | Crypt Lord's Stiletto | 52 | 14 | attack | 87–116 | 82% | 116 | 5 | free | moonveil_necropolis_elite_04_crypt_lord |
-| EQ-T14-MN-E04-02 | gear_moonveil_necropolis_elite_04_02 | Cryptstone Shield | 52 | 14 | defence | 104–138 | 82% | 138 | 5 | free | moonveil_necropolis_elite_04_crypt_lord |
-| EQ-T14-MN-B01-01 | gear_moonveil_necropolis_boss_01_01 | Regent's Pale Sword | 52 | 14 | attack | 97–129 | 88% | 129 | 5 | free | moonveil_necropolis_boss_01_the_pale_regent |
-| EQ-T14-MN-B01-02 | gear_moonveil_necropolis_boss_01_02 | Pale Court Mail | 52 | 14 | defence | 117–156 | 88% | 156 | 5 | free | moonveil_necropolis_boss_01_the_pale_regent |
-| EQ-T14-MN-B01-03 | gear_moonveil_necropolis_boss_01_03 | Regent's Locket | 52 | 14 | max_hp | 268–358 | 88% | 358 | 5 | free | moonveil_necropolis_boss_01_the_pale_regent |
-| EQ-T14-MN-B01-04 | gear_moonveil_necropolis_boss_01_04 | Moonpale Earrings | 52 | 14 | max_hp | 134–179 | 88% | 179 | 5 | free | moonveil_necropolis_boss_01_the_pale_regent |
+| EQ-T01-HM-THORNBACK-BOAR-01 | gear_hearthmeadow_thornback_boar_01 | Hearthmeadow Leggings | 1 | 1–2 | defence | 4–8 | 75% | 8 | 3 | free | hearthmeadow_normal_04_thornback_boar |
+| EQ-T01-HM-COPPER-BEETLE-01 | gear_hearthmeadow_copper_beetle_01 | Hearthmeadow Shield | 3 | 1–2 | defence | 6–11 | 75% | 11 | 3 | free | hearthmeadow_normal_05_copper_beetle |
+| EQ-T01-HM-WILLOW-ROOTLURKER-01 | gear_hearthmeadow_willow_rootlurker_01 | Hearthmeadow Gloves | 5 | 1–2 | defence | 2–4 | 75% | 4 | 3 | free | hearthmeadow_normal_07_willow_rootlurker |
+| EQ-T01-HM-YOUNG-DRAKELET-01 | gear_hearthmeadow_young_drakelet_01 | Hearthmeadow Helm | 8 | 1–2 | defence | 3–5 | 75% | 5 | 3 | free | hearthmeadow_normal_11_young_drakelet |
+| EQ-T02-HM-THORNROOT-TREANT-01 | gear_hearthmeadow_thornroot_treant_01 | Hearthmeadow Elite Staff | 12 | 2–3 | attack | 13–24 | 82% | 24 | 3 | free | hearthmeadow_elite_01_thornroot_treant |
+| EQ-T02-HM-THORNROOT-TREANT-02 | gear_hearthmeadow_thornroot_treant_02 | Hearthmeadow Elite Chestplate | 8 | 2–3 | defence | 9–16 | 82% | 16 | 3 | free | hearthmeadow_elite_01_thornroot_treant |
+| EQ-T02-HM-BRIARCLAW-MATRIARCH-01 | gear_hearthmeadow_briarclaw_matriarch_01 | Hearthmeadow Elite Bow | 12 | 2–3 | attack | 13–24 | 82% | 24 | 3 | free | hearthmeadow_elite_02_briarclaw_matriarch |
+| EQ-T02-HM-BRIARCLAW-MATRIARCH-02 | gear_hearthmeadow_briarclaw_matriarch_02 | Hearthmeadow Elite Boots | 10 | 2–3 | defence | 4–7 | 82% | 7 | 3 | free | hearthmeadow_elite_02_briarclaw_matriarch |
+| EQ-T02-HM-COPPERHORN-CHARGER-01 | gear_hearthmeadow_copperhorn_charger_01 | Hearthmeadow Elite Sword | 12 | 2–3 | attack | 13–24 | 82% | 24 | 3 | free | hearthmeadow_elite_03_copperhorn_charger |
+| EQ-T02-HM-COPPERHORN-CHARGER-02 | gear_hearthmeadow_copperhorn_charger_02 | Hearthmeadow Elite Gloves | 15 | 2–3 | defence | 3–5 | 82% | 5 | 3 | free | hearthmeadow_elite_03_copperhorn_charger |
+| EQ-T02-HM-OLD-WELL-WARDEN-01 | gear_hearthmeadow_old_well_warden_01 | Hearthmeadow Elite Shield | 18 | 2–3 | defence | 8–14 | 82% | 14 | 3 | free | hearthmeadow_elite_04_old_well_warden |
+| EQ-T02-HM-OLD-WELL-WARDEN-02 | gear_hearthmeadow_old_well_warden_02 | Hearthmeadow Warden Boots | 16 | 2–3 | defence | 4–7 | 82% | 7 | 3 | free | hearthmeadow_elite_04_old_well_warden |
+| EQ-T03-HM-MOSSBACK-THE-PANTRY-THIEF-01 | gear_hearthmeadow_mossback_the_pantry_thief_01 | Mossback Helm | 15 | 3–4 | defence | 5–10 | 88% | 10 | 3 | free | hearthmeadow_boss_01_mossback_the_pantry_thief |
+| EQ-T03-HM-MOSSBACK-THE-PANTRY-THIEF-02 | gear_hearthmeadow_mossback_the_pantry_thief_02 | Mossback Chestplate | 18 | 3–4 | defence | 12–21 | 88% | 21 | 3 | free | hearthmeadow_boss_01_mossback_the_pantry_thief |
+| EQ-T03-HM-MOSSBACK-THE-PANTRY-THIEF-03 | gear_hearthmeadow_mossback_the_pantry_thief_03 | Mossback Amulet | 20 | 3–4 | max_hp | 59–99 | 88% | 99 | 3 | free | hearthmeadow_boss_01_mossback_the_pantry_thief |
+| EQ-T03-HM-MOSSBACK-THE-PANTRY-THIEF-04 | gear_hearthmeadow_mossback_the_pantry_thief_04 | Mossback Earrings | 20 | 3–4 | max_hp | 30–49 | 88% | 49 | 3 | free | hearthmeadow_boss_01_mossback_the_pantry_thief |
+| EQ-T03-HM-BRAMBLEHORN-01 | gear_hearthmeadow_bramblehorn_01 | Bramblehorn Leggings | 22 | 3–4 | defence | 8–14 | 88% | 14 | 3 | free | hearthmeadow_boss_02_bramblehorn |
+| EQ-T03-HM-BRAMBLEHORN-02 | gear_hearthmeadow_bramblehorn_02 | Bramblehorn Ring | 25 | 3–4 | max_hp | 24–39 | 88% | 39 | 3 | free | hearthmeadow_boss_02_bramblehorn |
+| EQ-T03-HM-BRAMBLEHORN-03 | gear_hearthmeadow_bramblehorn_03 | Bramblehorn Amulet | 25 | 3–4 | max_hp | 59–99 | 88% | 99 | 3 | free | hearthmeadow_boss_02_bramblehorn |
+| EQ-T02-IQ-N01-01 | gear_ironroot_quarry_normal_01_01 | Ironroot Quarry Leggings | 3 | 2 | defence | 6–8 | 75% | 8 | 3 | free | ironroot_quarry_normal_01_mole |
+| EQ-T02-IQ-N02-01 | gear_ironroot_quarry_normal_02_01 | Ironroot Quarry Shield | 3 | 2 | defence | 8–11 | 75% | 11 | 3 | free | ironroot_quarry_normal_02_harrier |
+| EQ-T02-IQ-N03-01 | gear_ironroot_quarry_normal_03_01 | Ironroot Quarry Gloves | 3 | 2 | defence | 3–4 | 75% | 4 | 3 | free | ironroot_quarry_normal_03_driller |
+| EQ-T02-IQ-N04-01 | gear_ironroot_quarry_normal_04_01 | Ironroot Quarry Helm | 3 | 2 | defence | 4–5 | 75% | 5 | 3 | free | ironroot_quarry_normal_04_gnawer |
+| EQ-T02-IQ-E01-01 | gear_ironroot_quarry_elite_01_01 | Ironroot Quarry Elite Staff | 3 | 2 | attack | 13–17 | 82% | 17 | 3 | free | ironroot_quarry_elite_01_forge_warden |
+| EQ-T02-IQ-E01-02 | gear_ironroot_quarry_elite_01_02 | Ironroot Quarry Elite Chestplate | 3 | 2 | defence | 9–12 | 82% | 12 | 3 | free | ironroot_quarry_elite_01_forge_warden |
+| EQ-T02-IQ-E02-01 | gear_ironroot_quarry_elite_02_01 | Ironroot Quarry Elite Bow | 3 | 2 | attack | 13–17 | 82% | 17 | 3 | free | ironroot_quarry_elite_02_quarry_siren |
+| EQ-T02-IQ-E02-02 | gear_ironroot_quarry_elite_02_02 | Ironroot Quarry Elite Boots | 3 | 2 | defence | 4–5 | 82% | 5 | 3 | free | ironroot_quarry_elite_02_quarry_siren |
+| EQ-T02-IQ-E03-01 | gear_ironroot_quarry_elite_03_01 | Ironroot Quarry Elite Sword | 3 | 2 | attack | 13–17 | 82% | 17 | 3 | free | ironroot_quarry_elite_03_razorwing_foreman |
+| EQ-T02-IQ-E03-02 | gear_ironroot_quarry_elite_03_02 | Ironroot Quarry Elite Gloves | 3 | 2 | defence | 3–4 | 82% | 4 | 3 | free | ironroot_quarry_elite_03_razorwing_foreman |
+| EQ-T02-IQ-E04-01 | gear_ironroot_quarry_elite_04_01 | Ironroot Quarry Elite Dagger | 3 | 2 | attack | 12–16 | 82% | 16 | 3 | free | ironroot_quarry_elite_04_molten_surveyor |
+| EQ-T02-IQ-E04-02 | gear_ironroot_quarry_elite_04_02 | Ironroot Quarry Elite Shield | 3 | 2 | defence | 8–11 | 82% | 11 | 3 | free | ironroot_quarry_elite_04_molten_surveyor |
+| EQ-T02-IQ-B01-01 | gear_ironroot_quarry_boss_01_01 | Quarry King Sword | 3 | 2 | attack | 13–17 | 88% | 17 | 3 | free | ironroot_quarry_boss_01_the_quarry_king |
+| EQ-T02-IQ-B01-02 | gear_ironroot_quarry_boss_01_02 | Quarry King Chestplate | 3 | 2 | defence | 9–12 | 88% | 12 | 3 | free | ironroot_quarry_boss_01_the_quarry_king |
+| EQ-T02-IQ-B01-03 | gear_ironroot_quarry_boss_01_03 | Quarry King Amulet | 3 | 2 | max_hp | 45–60 | 88% | 60 | 3 | free | ironroot_quarry_boss_01_the_quarry_king |
+| EQ-T02-IQ-B01-04 | gear_ironroot_quarry_boss_01_04 | Quarry King Earrings | 3 | 2 | max_hp | 22–30 | 88% | 30 | 3 | free | ironroot_quarry_boss_01_the_quarry_king |
+| EQ-T02-IQ-B02-01 | gear_ironroot_quarry_boss_02_01 | Deep Maw Axe | 3 | 2 | attack | 15–20 | 88% | 20 | 3 | free | ironroot_quarry_boss_02_the_deep_maw |
+| EQ-T02-IQ-B02-02 | gear_ironroot_quarry_boss_02_02 | Deep Maw Leggings | 3 | 2 | defence | 6–8 | 88% | 8 | 3 | free | ironroot_quarry_boss_02_the_deep_maw |
+| EQ-T02-IQ-B02-03 | gear_ironroot_quarry_boss_02_03 | Deep Maw Ring | 3 | 2 | max_hp | 18–24 | 88% | 24 | 3 | free | ironroot_quarry_boss_02_the_deep_maw |
+| EQ-T03-TC-N01-01 | gear_tideglass_coast_normal_01_01 | Tideglass Coast Leggings | 6 | 3 | defence | 8–11 | 75% | 11 | 3 | free | tideglass_coast_normal_01_crab |
+| EQ-T03-TC-N02-01 | gear_tideglass_coast_normal_02_01 | Tideglass Coast Shield | 6 | 3 | defence | 10–14 | 75% | 14 | 3 | free | tideglass_coast_normal_02_gull |
+| EQ-T03-TC-N03-01 | gear_tideglass_coast_normal_03_01 | Tideglass Coast Gloves | 6 | 3 | defence | 4–5 | 75% | 5 | 3 | free | tideglass_coast_normal_03_nymph |
+| EQ-T03-TC-N04-01 | gear_tideglass_coast_normal_04_01 | Tideglass Coast Helm | 6 | 3 | defence | 5–7 | 75% | 7 | 3 | free | tideglass_coast_normal_04_stalker |
+| EQ-T04-TC-E01-01 | gear_tideglass_coast_elite_01_01 | Tideglass Coast Elite Staff | 9 | 4 | attack | 22–30 | 82% | 30 | 3 | free | tideglass_coast_elite_01_coral_bastion |
+| EQ-T04-TC-E01-02 | gear_tideglass_coast_elite_01_02 | Tideglass Coast Elite Chestplate | 9 | 4 | defence | 16–21 | 82% | 21 | 3 | free | tideglass_coast_elite_01_coral_bastion |
+| EQ-T04-TC-E02-01 | gear_tideglass_coast_elite_02_01 | Tideglass Coast Elite Bow | 9 | 4 | attack | 22–30 | 82% | 30 | 3 | free | tideglass_coast_elite_02_stormwake_siren |
+| EQ-T04-TC-E02-02 | gear_tideglass_coast_elite_02_02 | Tideglass Coast Elite Boots | 9 | 4 | defence | 8–10 | 82% | 10 | 3 | free | tideglass_coast_elite_02_stormwake_siren |
+| EQ-T04-TC-E03-01 | gear_tideglass_coast_elite_03_01 | Tideglass Coast Elite Sword | 9 | 4 | attack | 22–30 | 82% | 30 | 3 | free | tideglass_coast_elite_03_riptide_stalker |
+| EQ-T04-TC-E03-02 | gear_tideglass_coast_elite_03_02 | Tideglass Coast Elite Gloves | 9 | 4 | defence | 5–7 | 82% | 7 | 3 | free | tideglass_coast_elite_03_riptide_stalker |
+| EQ-T04-TC-E04-01 | gear_tideglass_coast_elite_04_01 | Tideglass Coast Elite Dagger | 9 | 4 | attack | 20–27 | 82% | 27 | 3 | free | tideglass_coast_elite_04_saltforged_captain |
+| EQ-T04-TC-E04-02 | gear_tideglass_coast_elite_04_02 | Tideglass Coast Elite Shield | 9 | 4 | defence | 14–19 | 82% | 19 | 3 | free | tideglass_coast_elite_04_saltforged_captain |
+| EQ-T04-TC-B01-01 | gear_tideglass_coast_boss_01_01 | Salt Leviathan Sword | 9 | 4 | attack | 22–30 | 88% | 30 | 3 | free | tideglass_coast_boss_01_the_salt_leviathan |
+| EQ-T04-TC-B01-02 | gear_tideglass_coast_boss_01_02 | Salt Leviathan Chestplate | 9 | 4 | defence | 16–21 | 88% | 21 | 3 | free | tideglass_coast_boss_01_the_salt_leviathan |
+| EQ-T04-TC-B01-03 | gear_tideglass_coast_boss_01_03 | Salt Leviathan Amulet | 9 | 4 | max_hp | 74–99 | 88% | 99 | 3 | free | tideglass_coast_boss_01_the_salt_leviathan |
+| EQ-T04-TC-B01-04 | gear_tideglass_coast_boss_01_04 | Salt Leviathan Earrings | 9 | 4 | max_hp | 37–49 | 88% | 49 | 3 | free | tideglass_coast_boss_01_the_salt_leviathan |
+| EQ-T04-TC-B02-01 | gear_tideglass_coast_boss_02_01 | Glass Reaper Axe | 9 | 4 | attack | 26–35 | 88% | 35 | 3 | free | tideglass_coast_boss_02_the_glass_reaper |
+| EQ-T04-TC-B02-02 | gear_tideglass_coast_boss_02_02 | Glass Reaper Leggings | 9 | 4 | defence | 10–14 | 88% | 14 | 3 | free | tideglass_coast_boss_02_the_glass_reaper |
+| EQ-T04-TC-B02-03 | gear_tideglass_coast_boss_02_03 | Glass Reaper Ring | 9 | 4 | max_hp | 29–39 | 88% | 39 | 3 | free | tideglass_coast_boss_02_the_glass_reaper |
+| EQ-T05-TM-N01-01 | gear_thornwatch_marsh_normal_01_01 | Thornwatch Marsh Leggings | 12 | 5 | defence | 14–18 | 75% | 18 | 3 | free | thornwatch_marsh_normal_01_tortoise |
+| EQ-T05-TM-N02-01 | gear_thornwatch_marsh_normal_02_01 | Thornwatch Marsh Shield | 12 | 5 | defence | 18–24 | 75% | 24 | 3 | free | thornwatch_marsh_normal_02_gnat |
+| EQ-T05-TM-N03-01 | gear_thornwatch_marsh_normal_03_01 | Thornwatch Marsh Gloves | 12 | 5 | defence | 7–9 | 75% | 9 | 3 | free | thornwatch_marsh_normal_03_hexer |
+| EQ-T05-TM-N04-01 | gear_thornwatch_marsh_normal_04_01 | Thornwatch Marsh Helm | 12 | 5 | defence | 9–12 | 75% | 12 | 3 | free | thornwatch_marsh_normal_04_toad |
+| EQ-T06-TM-E01-01 | gear_thornwatch_marsh_elite_01_01 | Thornwatch Marsh Elite Staff | 16 | 6 | attack | 34–45 | 82% | 45 | 3 | free | thornwatch_marsh_elite_01_rotfen_behemoth |
+| EQ-T06-TM-E01-02 | gear_thornwatch_marsh_elite_01_02 | Thornwatch Marsh Elite Chestplate | 16 | 6 | defence | 26–34 | 82% | 34 | 3 | free | thornwatch_marsh_elite_01_rotfen_behemoth |
+| EQ-T06-TM-E02-01 | gear_thornwatch_marsh_elite_02_01 | Thornwatch Marsh Elite Bow | 16 | 6 | attack | 34–45 | 82% | 45 | 3 | free | thornwatch_marsh_elite_02_plagueglass_witch |
+| EQ-T06-TM-E02-02 | gear_thornwatch_marsh_elite_02_02 | Thornwatch Marsh Elite Boots | 16 | 6 | defence | 11–15 | 82% | 15 | 3 | free | thornwatch_marsh_elite_02_plagueglass_witch |
+| EQ-T06-TM-E03-01 | gear_thornwatch_marsh_elite_03_01 | Thornwatch Marsh Elite Sword | 16 | 6 | attack | 34–45 | 82% | 45 | 3 | free | thornwatch_marsh_elite_03_needlewing_broodmother |
+| EQ-T06-TM-E03-02 | gear_thornwatch_marsh_elite_03_02 | Thornwatch Marsh Elite Gloves | 16 | 6 | defence | 8–11 | 82% | 11 | 3 | free | thornwatch_marsh_elite_03_needlewing_broodmother |
+| EQ-T06-TM-E04-01 | gear_thornwatch_marsh_elite_04_01 | Thornwatch Marsh Elite Dagger | 16 | 6 | attack | 30–40 | 82% | 40 | 3 | free | thornwatch_marsh_elite_04_mirewatch_reaper |
+| EQ-T06-TM-E04-02 | gear_thornwatch_marsh_elite_04_02 | Thornwatch Marsh Elite Shield | 16 | 6 | defence | 22–30 | 82% | 30 | 3 | free | thornwatch_marsh_elite_04_mirewatch_reaper |
+| EQ-T06-TM-B01-01 | gear_thornwatch_marsh_boss_01_01 | Bog Hydra Sword | 16 | 6 | attack | 34–45 | 88% | 45 | 3 | free | thornwatch_marsh_boss_01_the_bog_hydra |
+| EQ-T06-TM-B01-02 | gear_thornwatch_marsh_boss_01_02 | Bog Hydra Chestplate | 16 | 6 | defence | 26–34 | 88% | 34 | 3 | free | thornwatch_marsh_boss_01_the_bog_hydra |
+| EQ-T06-TM-B01-03 | gear_thornwatch_marsh_boss_01_03 | Bog Hydra Amulet | 16 | 6 | max_hp | 104–139 | 88% | 139 | 3 | free | thornwatch_marsh_boss_01_the_bog_hydra |
+| EQ-T06-TM-B01-04 | gear_thornwatch_marsh_boss_01_04 | Bog Hydra Earrings | 16 | 6 | max_hp | 52–70 | 88% | 70 | 3 | free | thornwatch_marsh_boss_01_the_bog_hydra |
+| EQ-T06-TM-B02-01 | gear_thornwatch_marsh_boss_02_01 | Thorn King Axe | 16 | 6 | attack | 39–52 | 88% | 52 | 3 | free | thornwatch_marsh_boss_02_the_thorn_king |
+| EQ-T06-TM-B02-02 | gear_thornwatch_marsh_boss_02_02 | Thorn King Leggings | 16 | 6 | defence | 17–23 | 88% | 23 | 3 | free | thornwatch_marsh_boss_02_the_thorn_king |
+| EQ-T06-TM-B02-03 | gear_thornwatch_marsh_boss_02_03 | Thorn King Ring | 16 | 6 | max_hp | 42–56 | 88% | 56 | 3 | free | thornwatch_marsh_boss_02_the_thorn_king |
+| EQ-T07-SA-N01-01 | gear_sunken_archive_normal_01_01 | Sunken Archive Leggings | 20 | 7 | defence | 21–28 | 75% | 28 | 4 | free | sunken_archive_normal_01_sentinel |
+| EQ-T07-SA-N02-01 | gear_sunken_archive_normal_02_01 | Sunken Archive Shield | 20 | 7 | defence | 28–38 | 75% | 38 | 4 | free | sunken_archive_normal_02_familiar |
+| EQ-T07-SA-N03-01 | gear_sunken_archive_normal_03_01 | Sunken Archive Gloves | 20 | 7 | defence | 10–14 | 75% | 14 | 4 | free | sunken_archive_normal_03_curator |
+| EQ-T07-SA-N04-01 | gear_sunken_archive_normal_04_01 | Sunken Archive Helm | 20 | 7 | defence | 14–19 | 75% | 19 | 4 | free | sunken_archive_normal_04_gnawer |
+| EQ-T08-SA-E01-01 | gear_sunken_archive_elite_01_01 | Sunken Archive Elite Staff | 24 | 8 | attack | 46–61 | 82% | 61 | 4 | free | sunken_archive_elite_01_grand_indexer |
+| EQ-T08-SA-E01-02 | gear_sunken_archive_elite_01_02 | Sunken Archive Elite Chestplate | 24 | 8 | defence | 40–53 | 82% | 53 | 4 | free | sunken_archive_elite_01_grand_indexer |
+| EQ-T08-SA-E02-01 | gear_sunken_archive_elite_02_01 | Sunken Archive Elite Bow | 24 | 8 | attack | 46–61 | 82% | 61 | 4 | free | sunken_archive_elite_02_abyssal_lecturer |
+| EQ-T08-SA-E02-02 | gear_sunken_archive_elite_02_02 | Sunken Archive Elite Boots | 24 | 8 | defence | 17–23 | 82% | 23 | 4 | free | sunken_archive_elite_02_abyssal_lecturer |
+| EQ-T08-SA-E03-01 | gear_sunken_archive_elite_03_01 | Sunken Archive Elite Sword | 24 | 8 | attack | 46–61 | 82% | 61 | 4 | free | sunken_archive_elite_03_margin_stalker |
+| EQ-T08-SA-E03-02 | gear_sunken_archive_elite_03_02 | Sunken Archive Elite Gloves | 24 | 8 | defence | 14–18 | 82% | 18 | 4 | free | sunken_archive_elite_03_margin_stalker |
+| EQ-T08-SA-E04-01 | gear_sunken_archive_elite_04_01 | Sunken Archive Elite Dagger | 24 | 8 | attack | 41–55 | 82% | 55 | 4 | free | sunken_archive_elite_04_flooded_archivist |
+| EQ-T08-SA-E04-02 | gear_sunken_archive_elite_04_02 | Sunken Archive Elite Shield | 24 | 8 | defence | 35–47 | 82% | 47 | 4 | free | sunken_archive_elite_04_flooded_archivist |
+| EQ-T08-SA-B01-01 | gear_sunken_archive_boss_01_01 | Black Tome Sword | 24 | 8 | attack | 46–61 | 88% | 61 | 4 | free | sunken_archive_boss_01_the_black_tome |
+| EQ-T08-SA-B01-02 | gear_sunken_archive_boss_01_02 | Black Tome Chestplate | 24 | 8 | defence | 40–53 | 88% | 53 | 4 | free | sunken_archive_boss_01_the_black_tome |
+| EQ-T08-SA-B01-03 | gear_sunken_archive_boss_01_03 | Black Tome Amulet | 24 | 8 | max_hp | 139–185 | 88% | 185 | 4 | free | sunken_archive_boss_01_the_black_tome |
+| EQ-T08-SA-B01-04 | gear_sunken_archive_boss_01_04 | Black Tome Earrings | 24 | 8 | max_hp | 69–92 | 88% | 92 | 4 | free | sunken_archive_boss_01_the_black_tome |
+| EQ-T08-SA-B02-01 | gear_sunken_archive_boss_02_01 | Drowned Librarian Axe | 24 | 8 | attack | 53–71 | 88% | 71 | 4 | free | sunken_archive_boss_02_the_drowned_librarian |
+| EQ-T08-SA-B02-02 | gear_sunken_archive_boss_02_02 | Drowned Librarian Leggings | 24 | 8 | defence | 26–35 | 88% | 35 | 4 | free | sunken_archive_boss_02_the_drowned_librarian |
+| EQ-T08-SA-B02-03 | gear_sunken_archive_boss_02_03 | Drowned Librarian Ring | 24 | 8 | max_hp | 56–74 | 88% | 74 | 4 | free | sunken_archive_boss_02_the_drowned_librarian |
+| EQ-T09-SR-N01-01 | gear_stormpeak_range_normal_01_01 | Stormpeak Range Leggings | 28 | 9 | defence | 32–42 | 75% | 42 | 4 | free | stormpeak_range_normal_01_ram |
+| EQ-T09-SR-N02-01 | gear_stormpeak_range_normal_02_01 | Stormpeak Range Shield | 28 | 9 | defence | 42–56 | 75% | 56 | 4 | free | stormpeak_range_normal_02_roc |
+| EQ-T09-SR-N03-01 | gear_stormpeak_range_normal_03_01 | Stormpeak Range Gloves | 28 | 9 | defence | 16–21 | 75% | 21 | 4 | free | stormpeak_range_normal_03_wisp |
+| EQ-T09-SR-N04-01 | gear_stormpeak_range_normal_04_01 | Stormpeak Range Helm | 28 | 9 | defence | 21–28 | 75% | 28 | 4 | free | stormpeak_range_normal_04_lynx |
+| EQ-T10-SR-E01-01 | gear_stormpeak_range_elite_01_01 | Stormpeak Range Elite Staff | 32 | 10 | attack | 61–81 | 82% | 81 | 4 | free | stormpeak_range_elite_01_tempest_titan |
+| EQ-T10-SR-E01-02 | gear_stormpeak_range_elite_01_02 | Stormpeak Range Elite Chestplate | 32 | 10 | defence | 56–75 | 82% | 75 | 4 | free | stormpeak_range_elite_01_tempest_titan |
+| EQ-T10-SR-E02-01 | gear_stormpeak_range_elite_02_01 | Stormpeak Range Elite Bow | 32 | 10 | attack | 61–81 | 82% | 81 | 4 | free | stormpeak_range_elite_02_froststorm_oracle |
+| EQ-T10-SR-E02-02 | gear_stormpeak_range_elite_02_02 | Stormpeak Range Elite Boots | 32 | 10 | defence | 25–33 | 82% | 33 | 4 | free | stormpeak_range_elite_02_froststorm_oracle |
+| EQ-T10-SR-E03-01 | gear_stormpeak_range_elite_03_01 | Stormpeak Range Elite Sword | 32 | 10 | attack | 61–81 | 82% | 81 | 4 | free | stormpeak_range_elite_03_skyfang_alpha |
+| EQ-T10-SR-E03-02 | gear_stormpeak_range_elite_03_02 | Stormpeak Range Elite Gloves | 32 | 10 | defence | 19–25 | 82% | 25 | 4 | free | stormpeak_range_elite_03_skyfang_alpha |
+| EQ-T10-SR-E04-01 | gear_stormpeak_range_elite_04_01 | Stormpeak Range Elite Dagger | 32 | 10 | attack | 55–73 | 82% | 73 | 4 | free | stormpeak_range_elite_04_thunderclad_champion |
+| EQ-T10-SR-E04-02 | gear_stormpeak_range_elite_04_02 | Stormpeak Range Elite Shield | 32 | 10 | defence | 50–67 | 82% | 67 | 4 | free | stormpeak_range_elite_04_thunderclad_champion |
+| EQ-T10-SR-B01-01 | gear_stormpeak_range_boss_01_01 | Storm Crown Sword | 32 | 10 | attack | 61–81 | 88% | 81 | 4 | free | stormpeak_range_boss_01_the_storm_crown |
+| EQ-T10-SR-B01-02 | gear_stormpeak_range_boss_01_02 | Storm Crown Chestplate | 32 | 10 | defence | 56–75 | 88% | 75 | 4 | free | stormpeak_range_boss_01_the_storm_crown |
+| EQ-T10-SR-B01-03 | gear_stormpeak_range_boss_01_03 | Storm Crown Amulet | 32 | 10 | max_hp | 177–236 | 88% | 236 | 4 | free | stormpeak_range_boss_01_the_storm_crown |
+| EQ-T10-SR-B01-04 | gear_stormpeak_range_boss_01_04 | Storm Crown Earrings | 32 | 10 | max_hp | 88–118 | 88% | 118 | 4 | free | stormpeak_range_boss_01_the_storm_crown |
+| EQ-T10-SR-B02-01 | gear_stormpeak_range_boss_02_01 | White Death Axe | 32 | 10 | attack | 70–93 | 88% | 93 | 4 | free | stormpeak_range_boss_02_the_white_death |
+| EQ-T10-SR-B02-02 | gear_stormpeak_range_boss_02_02 | White Death Leggings | 32 | 10 | defence | 38–50 | 88% | 50 | 4 | free | stormpeak_range_boss_02_the_white_death |
+| EQ-T10-SR-B02-03 | gear_stormpeak_range_boss_02_03 | White Death Ring | 32 | 10 | max_hp | 70–94 | 88% | 94 | 4 | free | stormpeak_range_boss_02_the_white_death |
+| EQ-T11-OF-N01-01 | gear_obsidian_foundry_normal_01_01 | Obsidian Foundry Leggings | 37 | 11 | defence | 46–61 | 75% | 61 | 4 | free | obsidian_foundry_normal_01_hound |
+| EQ-T11-OF-N02-01 | gear_obsidian_foundry_normal_02_01 | Obsidian Foundry Shield | 37 | 11 | defence | 61–81 | 75% | 81 | 4 | free | obsidian_foundry_normal_02_drone |
+| EQ-T11-OF-N03-01 | gear_obsidian_foundry_normal_03_01 | Obsidian Foundry Gloves | 37 | 11 | defence | 22–30 | 75% | 30 | 4 | free | obsidian_foundry_normal_03_wisp |
+| EQ-T11-OF-N04-01 | gear_obsidian_foundry_normal_04_01 | Obsidian Foundry Helm | 37 | 11 | defence | 30–40 | 75% | 40 | 4 | free | obsidian_foundry_normal_04_skitterer |
+| EQ-T12-OF-E01-01 | gear_obsidian_foundry_elite_01_01 | Obsidian Foundry Elite Staff | 42 | 12 | attack | 77–103 | 82% | 103 | 4 | free | obsidian_foundry_elite_01_obsidian_juggernaut |
+| EQ-T12-OF-E01-02 | gear_obsidian_foundry_elite_01_02 | Obsidian Foundry Elite Chestplate | 42 | 12 | defence | 82–109 | 82% | 109 | 4 | free | obsidian_foundry_elite_01_obsidian_juggernaut |
+| EQ-T12-OF-E02-01 | gear_obsidian_foundry_elite_02_01 | Obsidian Foundry Elite Bow | 42 | 12 | attack | 77–103 | 82% | 103 | 4 | free | obsidian_foundry_elite_02_crucible_seer |
+| EQ-T12-OF-E02-02 | gear_obsidian_foundry_elite_02_02 | Obsidian Foundry Elite Boots | 42 | 12 | defence | 36–48 | 82% | 48 | 4 | free | obsidian_foundry_elite_02_crucible_seer |
+| EQ-T12-OF-E03-01 | gear_obsidian_foundry_elite_03_01 | Obsidian Foundry Elite Sword | 42 | 12 | attack | 77–103 | 82% | 103 | 4 | free | obsidian_foundry_elite_03_sootstep_executioner |
+| EQ-T12-OF-E03-02 | gear_obsidian_foundry_elite_03_02 | Obsidian Foundry Elite Gloves | 42 | 12 | defence | 27–36 | 82% | 36 | 4 | free | obsidian_foundry_elite_03_sootstep_executioner |
+| EQ-T12-OF-E04-01 | gear_obsidian_foundry_elite_04_01 | Obsidian Foundry Elite Dagger | 42 | 12 | attack | 70–93 | 82% | 93 | 4 | free | obsidian_foundry_elite_04_forgeheart_marshal |
+| EQ-T12-OF-E04-02 | gear_obsidian_foundry_elite_04_02 | Obsidian Foundry Elite Shield | 42 | 12 | defence | 73–97 | 82% | 97 | 4 | free | obsidian_foundry_elite_04_forgeheart_marshal |
+| EQ-T12-OF-B01-01 | gear_obsidian_foundry_boss_01_01 | World Anvil Sword | 42 | 12 | attack | 77–103 | 88% | 103 | 4 | free | obsidian_foundry_boss_01_the_world_anvil |
+| EQ-T12-OF-B01-02 | gear_obsidian_foundry_boss_01_02 | World Anvil Chestplate | 42 | 12 | defence | 82–109 | 88% | 109 | 4 | free | obsidian_foundry_boss_01_the_world_anvil |
+| EQ-T12-OF-B01-03 | gear_obsidian_foundry_boss_01_03 | World Anvil Amulet | 42 | 12 | max_hp | 220–293 | 88% | 293 | 4 | free | obsidian_foundry_boss_01_the_world_anvil |
+| EQ-T12-OF-B01-04 | gear_obsidian_foundry_boss_01_04 | World Anvil Earrings | 42 | 12 | max_hp | 110–147 | 88% | 147 | 4 | free | obsidian_foundry_boss_01_the_world_anvil |
+| EQ-T12-OF-B02-01 | gear_obsidian_foundry_boss_02_01 | Cinder Emperor Axe | 42 | 12 | attack | 88–118 | 88% | 118 | 4 | free | obsidian_foundry_boss_02_the_cinder_emperor |
+| EQ-T12-OF-B02-02 | gear_obsidian_foundry_boss_02_02 | Cinder Emperor Leggings | 42 | 12 | defence | 55–73 | 88% | 73 | 4 | free | obsidian_foundry_boss_02_the_cinder_emperor |
+| EQ-T12-OF-B02-03 | gear_obsidian_foundry_boss_02_03 | Cinder Emperor Ring | 42 | 12 | max_hp | 88–117 | 88% | 117 | 4 | free | obsidian_foundry_boss_02_the_cinder_emperor |
+| EQ-T13-MN-N01-01 | gear_moonveil_necropolis_normal_01_01 | Moonveil Necropolis Leggings | 47 | 13 | defence | 65–87 | 75% | 87 | 5 | free | moonveil_necropolis_normal_01_revenant |
+| EQ-T13-MN-N02-01 | gear_moonveil_necropolis_normal_02_01 | Moonveil Necropolis Shield | 47 | 13 | defence | 86–115 | 75% | 115 | 5 | free | moonveil_necropolis_normal_02_moonbat |
+| EQ-T13-MN-N03-01 | gear_moonveil_necropolis_normal_03_01 | Moonveil Necropolis Gloves | 47 | 13 | defence | 32–43 | 75% | 43 | 5 | free | moonveil_necropolis_normal_03_specter |
+| EQ-T13-MN-N04-01 | gear_moonveil_necropolis_normal_04_01 | Moonveil Necropolis Helm | 47 | 13 | defence | 44–58 | 75% | 58 | 5 | free | moonveil_necropolis_normal_04_skulker |
+| EQ-T14-MN-E01-01 | gear_moonveil_necropolis_elite_01_01 | Moonveil Necropolis Elite Staff | 52 | 14 | attack | 97–129 | 82% | 129 | 5 | free | moonveil_necropolis_elite_01_mausoleum_guardian |
+| EQ-T14-MN-E01-02 | gear_moonveil_necropolis_elite_01_02 | Moonveil Necropolis Elite Chestplate | 52 | 14 | defence | 117–156 | 82% | 156 | 5 | free | moonveil_necropolis_elite_01_mausoleum_guardian |
+| EQ-T14-MN-E02-01 | gear_moonveil_necropolis_elite_02_01 | Moonveil Necropolis Elite Bow | 52 | 14 | attack | 97–129 | 82% | 129 | 5 | free | moonveil_necropolis_elite_02_moonveil_necromancer |
+| EQ-T14-MN-E02-02 | gear_moonveil_necropolis_elite_02_02 | Moonveil Necropolis Elite Boots | 52 | 14 | defence | 52–69 | 82% | 69 | 5 | free | moonveil_necropolis_elite_02_moonveil_necromancer |
+| EQ-T14-MN-E03-01 | gear_moonveil_necropolis_elite_03_01 | Moonveil Necropolis Elite Sword | 52 | 14 | attack | 97–129 | 82% | 129 | 5 | free | moonveil_necropolis_elite_03_gravewind_assassin |
+| EQ-T14-MN-E03-02 | gear_moonveil_necropolis_elite_03_02 | Moonveil Necropolis Elite Gloves | 52 | 14 | defence | 39–52 | 82% | 52 | 5 | free | moonveil_necropolis_elite_03_gravewind_assassin |
+| EQ-T14-MN-E04-01 | gear_moonveil_necropolis_elite_04_01 | Moonveil Necropolis Elite Dagger | 52 | 14 | attack | 87–116 | 82% | 116 | 5 | free | moonveil_necropolis_elite_04_crypt_lord |
+| EQ-T14-MN-E04-02 | gear_moonveil_necropolis_elite_04_02 | Moonveil Necropolis Elite Shield | 52 | 14 | defence | 104–138 | 82% | 138 | 5 | free | moonveil_necropolis_elite_04_crypt_lord |
+| EQ-T14-MN-B01-01 | gear_moonveil_necropolis_boss_01_01 | Pale Regent Sword | 52 | 14 | attack | 97–129 | 88% | 129 | 5 | free | moonveil_necropolis_boss_01_the_pale_regent |
+| EQ-T14-MN-B01-02 | gear_moonveil_necropolis_boss_01_02 | Pale Regent Chestplate | 52 | 14 | defence | 117–156 | 88% | 156 | 5 | free | moonveil_necropolis_boss_01_the_pale_regent |
+| EQ-T14-MN-B01-03 | gear_moonveil_necropolis_boss_01_03 | Pale Regent Amulet | 52 | 14 | max_hp | 268–358 | 88% | 358 | 5 | free | moonveil_necropolis_boss_01_the_pale_regent |
+| EQ-T14-MN-B01-04 | gear_moonveil_necropolis_boss_01_04 | Pale Regent Earrings | 52 | 14 | max_hp | 134–179 | 88% | 179 | 5 | free | moonveil_necropolis_boss_01_the_pale_regent |
 | EQ-T14-MN-B02-01 | gear_moonveil_necropolis_boss_02_01 | Moon Eater Axe | 52 | 14 | attack | 111–148 | 88% | 148 | 5 | free | moonveil_necropolis_boss_02_the_moon_eater |
-| EQ-T14-MN-B02-02 | gear_moonveil_necropolis_boss_02_02 | Eclipse Greaves | 52 | 14 | defence | 78–104 | 88% | 104 | 5 | free | moonveil_necropolis_boss_02_the_moon_eater |
-| EQ-T14-MN-B02-03 | gear_moonveil_necropolis_boss_02_03 | Devoured Moon Ring | 52 | 14 | max_hp | 107–143 | 88% | 143 | 5 | free | moonveil_necropolis_boss_02_the_moon_eater |
-| EQ-T15-VE-N01-01 | gear_verdant_expanse_normal_01_01 | Gorillahide Greaves | 58 | 15 | defence | 93–124 | 75% | 124 | 5 | seal_eligible_bound | verdant_expanse_normal_01_gorilla |
-| EQ-T15-VE-N02-01 | gear_verdant_expanse_normal_02_01 | Mantis Shell Shield | 58 | 15 | defence | 124–166 | 75% | 166 | 5 | seal_eligible_bound | verdant_expanse_normal_02_mantis |
-| EQ-T15-VE-N03-01 | gear_verdant_expanse_normal_03_01 | Bloomweave Gloves | 58 | 15 | defence | 46–62 | 75% | 62 | 5 | seal_eligible_bound | verdant_expanse_normal_03_oracle |
-| EQ-T15-VE-N04-01 | gear_verdant_expanse_normal_04_01 | Thorncat Hood | 58 | 15 | defence | 62–83 | 75% | 83 | 5 | seal_eligible_bound | verdant_expanse_normal_04_thorncat |
-| EQ-T16-VE-E01-01 | gear_verdant_expanse_elite_01_01 | Ironbark Staff | 64 | 16 | attack | 118–158 | 82% | 158 | 5 | seal_eligible_bound | verdant_expanse_elite_01_elder_ironbark |
-| EQ-T16-VE-E01-02 | gear_verdant_expanse_elite_01_02 | Elderbark Cuirass | 64 | 16 | defence | 166–222 | 82% | 222 | 5 | seal_eligible_bound | verdant_expanse_elite_01_elder_ironbark |
-| EQ-T16-VE-E02-01 | gear_verdant_expanse_elite_02_01 | Venombloom Bow | 64 | 16 | attack | 118–158 | 82% | 158 | 5 | seal_eligible_bound | verdant_expanse_elite_02_venom_bloom_seer |
-| EQ-T16-VE-E02-02 | gear_verdant_expanse_elite_02_02 | Seer's Petal Boots | 64 | 16 | defence | 74–99 | 82% | 99 | 5 | seal_eligible_bound | verdant_expanse_elite_02_venom_bloom_seer |
-| EQ-T16-VE-E03-01 | gear_verdant_expanse_elite_03_01 | Razorvine Blade | 64 | 16 | attack | 118–158 | 82% | 158 | 5 | seal_eligible_bound | verdant_expanse_elite_03_razorvine_panther |
-| EQ-T16-VE-E03-02 | gear_verdant_expanse_elite_03_02 | Panther Claw Grips | 64 | 16 | defence | 56–74 | 82% | 74 | 5 | seal_eligible_bound | verdant_expanse_elite_03_razorvine_panther |
-| EQ-T16-VE-E04-01 | gear_verdant_expanse_elite_04_01 | Warchief's Fang Dagger | 64 | 16 | attack | 106–142 | 82% | 142 | 5 | seal_eligible_bound | verdant_expanse_elite_04_primal_warchief |
-| EQ-T16-VE-E04-02 | gear_verdant_expanse_elite_04_02 | Primal Hide Shield | 64 | 16 | defence | 148–198 | 82% | 198 | 5 | seal_eligible_bound | verdant_expanse_elite_04_primal_warchief |
-| EQ-T16-VE-B01-01 | gear_verdant_expanse_boss_01_01 | Rootking Blade | 64 | 16 | attack | 118–158 | 88% | 158 | 5 | seal_eligible_bound | verdant_expanse_boss_01_the_root_king |
-| EQ-T16-VE-B01-02 | gear_verdant_expanse_boss_01_02 | Heartwood Mail | 64 | 16 | defence | 166–222 | 88% | 222 | 5 | seal_eligible_bound | verdant_expanse_boss_01_the_root_king |
-| EQ-T16-VE-B01-03 | gear_verdant_expanse_boss_01_03 | Seed of Ages Amulet | 64 | 16 | max_hp | 322–430 | 88% | 430 | 5 | seal_eligible_bound | verdant_expanse_boss_01_the_root_king |
-| EQ-T16-VE-B01-04 | gear_verdant_expanse_boss_01_04 | Rootcurl Earrings | 64 | 16 | max_hp | 161–215 | 88% | 215 | 5 | seal_eligible_bound | verdant_expanse_boss_01_the_root_king |
+| EQ-T14-MN-B02-02 | gear_moonveil_necropolis_boss_02_02 | Moon Eater Leggings | 52 | 14 | defence | 78–104 | 88% | 104 | 5 | free | moonveil_necropolis_boss_02_the_moon_eater |
+| EQ-T14-MN-B02-03 | gear_moonveil_necropolis_boss_02_03 | Moon Eater Ring | 52 | 14 | max_hp | 107–143 | 88% | 143 | 5 | free | moonveil_necropolis_boss_02_the_moon_eater |
+| EQ-T15-VE-N01-01 | gear_verdant_expanse_normal_01_01 | Verdant Expanse Leggings | 58 | 15 | defence | 93–124 | 75% | 124 | 5 | seal_eligible_bound | verdant_expanse_normal_01_gorilla |
+| EQ-T15-VE-N02-01 | gear_verdant_expanse_normal_02_01 | Verdant Expanse Shield | 58 | 15 | defence | 124–166 | 75% | 166 | 5 | seal_eligible_bound | verdant_expanse_normal_02_mantis |
+| EQ-T15-VE-N03-01 | gear_verdant_expanse_normal_03_01 | Verdant Expanse Gloves | 58 | 15 | defence | 46–62 | 75% | 62 | 5 | seal_eligible_bound | verdant_expanse_normal_03_oracle |
+| EQ-T15-VE-N04-01 | gear_verdant_expanse_normal_04_01 | Verdant Expanse Helm | 58 | 15 | defence | 62–83 | 75% | 83 | 5 | seal_eligible_bound | verdant_expanse_normal_04_thorncat |
+| EQ-T16-VE-E01-01 | gear_verdant_expanse_elite_01_01 | Verdant Expanse Elite Staff | 64 | 16 | attack | 118–158 | 82% | 158 | 5 | seal_eligible_bound | verdant_expanse_elite_01_elder_ironbark |
+| EQ-T16-VE-E01-02 | gear_verdant_expanse_elite_01_02 | Verdant Expanse Elite Chestplate | 64 | 16 | defence | 166–222 | 82% | 222 | 5 | seal_eligible_bound | verdant_expanse_elite_01_elder_ironbark |
+| EQ-T16-VE-E02-01 | gear_verdant_expanse_elite_02_01 | Verdant Expanse Elite Bow | 64 | 16 | attack | 118–158 | 82% | 158 | 5 | seal_eligible_bound | verdant_expanse_elite_02_venom_bloom_seer |
+| EQ-T16-VE-E02-02 | gear_verdant_expanse_elite_02_02 | Verdant Expanse Elite Boots | 64 | 16 | defence | 74–99 | 82% | 99 | 5 | seal_eligible_bound | verdant_expanse_elite_02_venom_bloom_seer |
+| EQ-T16-VE-E03-01 | gear_verdant_expanse_elite_03_01 | Verdant Expanse Elite Sword | 64 | 16 | attack | 118–158 | 82% | 158 | 5 | seal_eligible_bound | verdant_expanse_elite_03_razorvine_panther |
+| EQ-T16-VE-E03-02 | gear_verdant_expanse_elite_03_02 | Verdant Expanse Elite Gloves | 64 | 16 | defence | 56–74 | 82% | 74 | 5 | seal_eligible_bound | verdant_expanse_elite_03_razorvine_panther |
+| EQ-T16-VE-E04-01 | gear_verdant_expanse_elite_04_01 | Verdant Expanse Elite Dagger | 64 | 16 | attack | 106–142 | 82% | 142 | 5 | seal_eligible_bound | verdant_expanse_elite_04_primal_warchief |
+| EQ-T16-VE-E04-02 | gear_verdant_expanse_elite_04_02 | Verdant Expanse Elite Shield | 64 | 16 | defence | 148–198 | 82% | 198 | 5 | seal_eligible_bound | verdant_expanse_elite_04_primal_warchief |
+| EQ-T16-VE-B01-01 | gear_verdant_expanse_boss_01_01 | Root King Sword | 64 | 16 | attack | 118–158 | 88% | 158 | 5 | seal_eligible_bound | verdant_expanse_boss_01_the_root_king |
+| EQ-T16-VE-B01-02 | gear_verdant_expanse_boss_01_02 | Root King Chestplate | 64 | 16 | defence | 166–222 | 88% | 222 | 5 | seal_eligible_bound | verdant_expanse_boss_01_the_root_king |
+| EQ-T16-VE-B01-03 | gear_verdant_expanse_boss_01_03 | Root King Amulet | 64 | 16 | max_hp | 322–430 | 88% | 430 | 5 | seal_eligible_bound | verdant_expanse_boss_01_the_root_king |
+| EQ-T16-VE-B01-04 | gear_verdant_expanse_boss_01_04 | Root King Earrings | 64 | 16 | max_hp | 161–215 | 88% | 215 | 5 | seal_eligible_bound | verdant_expanse_boss_01_the_root_king |
 | EQ-T16-VE-B02-01 | gear_verdant_expanse_boss_02_01 | Verdant Maw Axe | 64 | 16 | attack | 136–182 | 88% | 182 | 5 | seal_eligible_bound | verdant_expanse_boss_02_the_verdant_maw |
-| EQ-T16-VE-B02-02 | gear_verdant_expanse_boss_02_02 | Mawvine Greaves | 64 | 16 | defence | 111–148 | 88% | 148 | 5 | seal_eligible_bound | verdant_expanse_boss_02_the_verdant_maw |
-| EQ-T16-VE-B02-03 | gear_verdant_expanse_boss_02_03 | Overgrowth Ring | 64 | 16 | max_hp | 129–172 | 88% | 172 | 5 | seal_eligible_bound | verdant_expanse_boss_02_the_verdant_maw |
-| EQ-T17-CR-N01-01 | gear_crystal_rift_normal_01_01 | Quartzplate Greaves | 71 | 17 | defence | 133–177 | 75% | 177 | 5 | seal_eligible_bound | crystal_rift_normal_01_golem |
-| EQ-T17-CR-N02-01 | gear_crystal_rift_normal_02_01 | Shardwing Shield | 71 | 17 | defence | 177–236 | 75% | 236 | 5 | seal_eligible_bound | crystal_rift_normal_02_shardwing |
-| EQ-T17-CR-N03-01 | gear_crystal_rift_normal_03_01 | Refraction Gloves | 71 | 17 | defence | 66–88 | 75% | 88 | 5 | seal_eligible_bound | crystal_rift_normal_03_wisp |
-| EQ-T17-CR-N04-01 | gear_crystal_rift_normal_04_01 | Glint Helm | 71 | 17 | defence | 88–118 | 75% | 118 | 5 | seal_eligible_bound | crystal_rift_normal_04_stalker |
-| EQ-T18-CR-E01-01 | gear_crystal_rift_elite_01_01 | Prismatic Staff | 78 | 18 | attack | 144–192 | 82% | 192 | 5 | seal_eligible_bound | crystal_rift_elite_01_prismatic_bulwark |
-| EQ-T18-CR-E01-02 | gear_crystal_rift_elite_01_02 | Bulwark Crystal Plate | 78 | 18 | defence | 237–316 | 82% | 316 | 5 | seal_eligible_bound | crystal_rift_elite_01_prismatic_bulwark |
-| EQ-T18-CR-E02-01 | gear_crystal_rift_elite_02_01 | Choirsong Bow | 78 | 18 | attack | 144–192 | 82% | 192 | 5 | seal_eligible_bound | crystal_rift_elite_02_choir_of_shards |
-| EQ-T18-CR-E02-02 | gear_crystal_rift_elite_02_02 | Shardstep Boots | 78 | 18 | defence | 106–141 | 82% | 141 | 5 | seal_eligible_bound | crystal_rift_elite_02_choir_of_shards |
-| EQ-T18-CR-E03-01 | gear_crystal_rift_elite_03_01 | Riftclaw Blade | 78 | 18 | attack | 144–192 | 82% | 192 | 5 | seal_eligible_bound | crystal_rift_elite_03_riftclaw_prowler |
-| EQ-T18-CR-E03-02 | gear_crystal_rift_elite_03_02 | Prowler Grips | 78 | 18 | defence | 79–105 | 82% | 105 | 5 | seal_eligible_bound | crystal_rift_elite_03_riftclaw_prowler |
-| EQ-T18-CR-E04-01 | gear_crystal_rift_elite_04_01 | Warden's Shard Dagger | 78 | 18 | attack | 130–173 | 82% | 173 | 5 | seal_eligible_bound | crystal_rift_elite_04_crystal_warden |
-| EQ-T18-CR-E04-02 | gear_crystal_rift_elite_04_02 | Crystal Warden Shield | 78 | 18 | defence | 211–281 | 82% | 281 | 5 | seal_eligible_bound | crystal_rift_elite_04_crystal_warden |
-| EQ-T18-CR-B01-01 | gear_crystal_rift_boss_01_01 | Crystal King's Sword | 78 | 18 | attack | 144–192 | 88% | 192 | 5 | seal_eligible_bound | crystal_rift_boss_01_the_crystal_king |
-| EQ-T18-CR-B01-02 | gear_crystal_rift_boss_01_02 | Faceted Royal Mail | 78 | 18 | defence | 237–316 | 88% | 316 | 5 | seal_eligible_bound | crystal_rift_boss_01_the_crystal_king |
-| EQ-T18-CR-B01-03 | gear_crystal_rift_boss_01_03 | Kingsprism Amulet | 78 | 18 | max_hp | 382–510 | 88% | 510 | 5 | seal_eligible_bound | crystal_rift_boss_01_the_crystal_king |
-| EQ-T18-CR-B01-04 | gear_crystal_rift_boss_01_04 | Facet Earrings | 78 | 18 | max_hp | 191–255 | 88% | 255 | 5 | seal_eligible_bound | crystal_rift_boss_01_the_crystal_king |
-| EQ-T18-CR-B02-01 | gear_crystal_rift_boss_02_01 | Riftsplitter Axe | 78 | 18 | attack | 166–221 | 88% | 221 | 5 | seal_eligible_bound | crystal_rift_boss_02_the_rift_sovereign |
-| EQ-T18-CR-B02-02 | gear_crystal_rift_boss_02_02 | Sovereign Greaves | 78 | 18 | defence | 158–211 | 88% | 211 | 5 | seal_eligible_bound | crystal_rift_boss_02_the_rift_sovereign |
-| EQ-T18-CR-B02-03 | gear_crystal_rift_boss_02_03 | Ring of the Rift | 78 | 18 | max_hp | 153–204 | 88% | 204 | 5 | seal_eligible_bound | crystal_rift_boss_02_the_rift_sovereign |
+| EQ-T16-VE-B02-02 | gear_verdant_expanse_boss_02_02 | Verdant Maw Leggings | 64 | 16 | defence | 111–148 | 88% | 148 | 5 | seal_eligible_bound | verdant_expanse_boss_02_the_verdant_maw |
+| EQ-T16-VE-B02-03 | gear_verdant_expanse_boss_02_03 | Verdant Maw Ring | 64 | 16 | max_hp | 129–172 | 88% | 172 | 5 | seal_eligible_bound | verdant_expanse_boss_02_the_verdant_maw |
+| EQ-T17-CR-N01-01 | gear_crystal_rift_normal_01_01 | Crystal Rift Leggings | 71 | 17 | defence | 133–177 | 75% | 177 | 5 | seal_eligible_bound | crystal_rift_normal_01_golem |
+| EQ-T17-CR-N02-01 | gear_crystal_rift_normal_02_01 | Crystal Rift Shield | 71 | 17 | defence | 177–236 | 75% | 236 | 5 | seal_eligible_bound | crystal_rift_normal_02_shardwing |
+| EQ-T17-CR-N03-01 | gear_crystal_rift_normal_03_01 | Crystal Rift Gloves | 71 | 17 | defence | 66–88 | 75% | 88 | 5 | seal_eligible_bound | crystal_rift_normal_03_wisp |
+| EQ-T17-CR-N04-01 | gear_crystal_rift_normal_04_01 | Crystal Rift Helm | 71 | 17 | defence | 88–118 | 75% | 118 | 5 | seal_eligible_bound | crystal_rift_normal_04_stalker |
+| EQ-T18-CR-E01-01 | gear_crystal_rift_elite_01_01 | Crystal Rift Elite Staff | 78 | 18 | attack | 144–192 | 82% | 192 | 5 | seal_eligible_bound | crystal_rift_elite_01_prismatic_bulwark |
+| EQ-T18-CR-E01-02 | gear_crystal_rift_elite_01_02 | Crystal Rift Elite Chestplate | 78 | 18 | defence | 237–316 | 82% | 316 | 5 | seal_eligible_bound | crystal_rift_elite_01_prismatic_bulwark |
+| EQ-T18-CR-E02-01 | gear_crystal_rift_elite_02_01 | Crystal Rift Elite Bow | 78 | 18 | attack | 144–192 | 82% | 192 | 5 | seal_eligible_bound | crystal_rift_elite_02_choir_of_shards |
+| EQ-T18-CR-E02-02 | gear_crystal_rift_elite_02_02 | Crystal Rift Elite Boots | 78 | 18 | defence | 106–141 | 82% | 141 | 5 | seal_eligible_bound | crystal_rift_elite_02_choir_of_shards |
+| EQ-T18-CR-E03-01 | gear_crystal_rift_elite_03_01 | Crystal Rift Elite Sword | 78 | 18 | attack | 144–192 | 82% | 192 | 5 | seal_eligible_bound | crystal_rift_elite_03_riftclaw_prowler |
+| EQ-T18-CR-E03-02 | gear_crystal_rift_elite_03_02 | Crystal Rift Elite Gloves | 78 | 18 | defence | 79–105 | 82% | 105 | 5 | seal_eligible_bound | crystal_rift_elite_03_riftclaw_prowler |
+| EQ-T18-CR-E04-01 | gear_crystal_rift_elite_04_01 | Crystal Rift Elite Dagger | 78 | 18 | attack | 130–173 | 82% | 173 | 5 | seal_eligible_bound | crystal_rift_elite_04_crystal_warden |
+| EQ-T18-CR-E04-02 | gear_crystal_rift_elite_04_02 | Crystal Rift Elite Shield | 78 | 18 | defence | 211–281 | 82% | 281 | 5 | seal_eligible_bound | crystal_rift_elite_04_crystal_warden |
+| EQ-T18-CR-B01-01 | gear_crystal_rift_boss_01_01 | Crystal King Sword | 78 | 18 | attack | 144–192 | 88% | 192 | 5 | seal_eligible_bound | crystal_rift_boss_01_the_crystal_king |
+| EQ-T18-CR-B01-02 | gear_crystal_rift_boss_01_02 | Crystal King Chestplate | 78 | 18 | defence | 237–316 | 88% | 316 | 5 | seal_eligible_bound | crystal_rift_boss_01_the_crystal_king |
+| EQ-T18-CR-B01-03 | gear_crystal_rift_boss_01_03 | Crystal King Amulet | 78 | 18 | max_hp | 382–510 | 88% | 510 | 5 | seal_eligible_bound | crystal_rift_boss_01_the_crystal_king |
+| EQ-T18-CR-B01-04 | gear_crystal_rift_boss_01_04 | Crystal King Earrings | 78 | 18 | max_hp | 191–255 | 88% | 255 | 5 | seal_eligible_bound | crystal_rift_boss_01_the_crystal_king |
+| EQ-T18-CR-B02-01 | gear_crystal_rift_boss_02_01 | Rift Sovereign Axe | 78 | 18 | attack | 166–221 | 88% | 221 | 5 | seal_eligible_bound | crystal_rift_boss_02_the_rift_sovereign |
+| EQ-T18-CR-B02-02 | gear_crystal_rift_boss_02_02 | Rift Sovereign Leggings | 78 | 18 | defence | 158–211 | 88% | 211 | 5 | seal_eligible_bound | crystal_rift_boss_02_the_rift_sovereign |
+| EQ-T18-CR-B02-03 | gear_crystal_rift_boss_02_03 | Rift Sovereign Ring | 78 | 18 | max_hp | 153–204 | 88% | 204 | 5 | seal_eligible_bound | crystal_rift_boss_02_the_rift_sovereign |
 | EQ-T19-VC-N01-01 | gear_voidborne_citadel_normal_01_01 | Voidplate Greaves | 86 | 19 | defence | 189–252 | 75% | 252 | 6 | seal_eligible_bound | voidborne_citadel_normal_01_sentinel |
 | EQ-T19-VC-N02-01 | gear_voidborne_citadel_normal_02_01 | Imp Horn Buckler | 86 | 19 | defence | 252–336 | 75% | 336 | 6 | seal_eligible_bound | voidborne_citadel_normal_02_imp |
 | EQ-T19-VC-N03-01 | gear_voidborne_citadel_normal_03_01 | Adept's Shadow Gloves | 86 | 19 | defence | 94–126 | 75% | 126 | 6 | seal_eligible_bound | voidborne_citadel_normal_03_adept |

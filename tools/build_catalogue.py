@@ -834,6 +834,8 @@ save('combat_balance', combat_balance)
 page('combat_balance', 'Combat equipment and monster balance anchors', 'Generated proposed validation anchors. Each row compares a zone\'s supplied monster averages with the highest equipment tier intended for that zone. It is not runtime activation or a player-facing power-score system.', ['Zone','Tier band','Equip level','Weapon base max','Full armour defense max','Normal HP / attack','Elite HP / attack','Boss HP / attack'], [(z['zone_id'], f"{z['tier_min']}–{z['tier_max']}", z['reference_player']['equip_level'], z['reference_player']['weapon_base_max'], z['reference_player']['armour_set_defense_max'], f"{z['monster_ranks']['normal']['average_hp']} / {z['monster_ranks']['normal']['average_outgoing_attack']}", f"{z['monster_ranks']['elite']['average_hp']} / {z['monster_ranks']['elite']['average_outgoing_attack']}", f"{z['monster_ranks']['boss']['average_hp']} / {z['monster_ranks']['boss']['average_outgoing_attack']}") for z in combat_balance_zones])
 
 save('resources',resources)
+from equipment_names import apply_names
+apply_names(equipment, MONSTER_CATALOG)
 save('equipment',equipment)
 save('recipes',recipes)
 save('bosses',bosses)

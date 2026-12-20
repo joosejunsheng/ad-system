@@ -1,5 +1,14 @@
 # Project progress
 
+### 2026-12-20 — Region-based monster equipment names
+
+Renamed 188 drops in regions 1–10. Normal and elite equipment uses the region name plus slot, with Elite or Warden where needed for uniqueness. Regional bosses use short boss names. Preserved crafted, hidden-boss and final-two-region names. The final two regions were selected as the endgame interpretation pending founder feedback.
+
+Updated canonical equipment names, generator naming policy, readable catalogue, artwork manifest and remaining-equipment preview. IDs, stats, sources and artwork are unchanged. Mapping is in docs/catalogue/EQUIPMENT_RENAMES.md. Backend resolves owned-equipment display names from templates, so names take effect after content reload/server restart.
+
+Verified naming idempotence, unique names and unchanged non-name fields. Full content validation is blocked by the existing resource-family count assertion; the directory-default older Python also cannot parse the current validator, so it was rerun with Python 3.14. No deployment or restart. Next step is review of the endgame boundary.
+
+
 ### 2026-12-20 — Remaining item and equipment raster artwork
 
 Completed all 124 remaining stack-item and 372 equipment SVG replacements. Built-in image generation produced 492 icons. With explicit user permission, Silver Dagger, Ash Bow, Amberwood Bow and Godglass Dagger were locally recolored after service rejections, preserving original dimensions and alpha. Existing PNG art was reused. Crafted tiers retain their base slot designs.

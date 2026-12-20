@@ -5408,7 +5408,7 @@
     {
       "index": 301,
       "id": "gear_hearthmeadow_thornback_boar_01",
-      "name": "Boarhide Leggings",
+      "name": "Hearthmeadow Leggings",
       "tier": 1,
       "slot": "legs",
       "art_status": "render_verified",
@@ -5426,7 +5426,7 @@
     {
       "index": 302,
       "id": "gear_hearthmeadow_copper_beetle_01",
-      "name": "Carapace Buckler",
+      "name": "Hearthmeadow Shield",
       "tier": 1,
       "slot": "shield",
       "art_status": "render_verified",
@@ -5444,7 +5444,7 @@
     {
       "index": 303,
       "id": "gear_hearthmeadow_willow_rootlurker_01",
-      "name": "Rootlurker Grips",
+      "name": "Hearthmeadow Gloves",
       "tier": 1,
       "slot": "gloves",
       "art_status": "render_verified",
@@ -5462,7 +5462,7 @@
     {
       "index": 304,
       "id": "gear_hearthmeadow_young_drakelet_01",
-      "name": "Drakelet Scale Cap",
+      "name": "Hearthmeadow Helm",
       "tier": 1,
       "slot": "helm",
       "art_status": "render_verified",
@@ -5480,7 +5480,7 @@
     {
       "index": 305,
       "id": "gear_hearthmeadow_thornroot_treant_01",
-      "name": "Thornroot Staff",
+      "name": "Hearthmeadow Elite Staff",
       "tier": 2,
       "slot": "staff",
       "art_status": "render_verified",
@@ -5498,7 +5498,7 @@
     {
       "index": 306,
       "id": "gear_hearthmeadow_thornroot_treant_02",
-      "name": "Treantbark Coat",
+      "name": "Hearthmeadow Elite Chestplate",
       "tier": 2,
       "slot": "chest",
       "art_status": "render_verified",
@@ -5516,7 +5516,7 @@
     {
       "index": 307,
       "id": "gear_hearthmeadow_briarclaw_matriarch_01",
-      "name": "Matriarch's Bow",
+      "name": "Hearthmeadow Elite Bow",
       "tier": 2,
       "slot": "bow",
       "art_status": "render_verified",
@@ -5534,7 +5534,7 @@
     {
       "index": 308,
       "id": "gear_hearthmeadow_briarclaw_matriarch_02",
-      "name": "Briarstep Shoes",
+      "name": "Hearthmeadow Elite Boots",
       "tier": 2,
       "slot": "boots",
       "art_status": "render_verified",
@@ -5552,7 +5552,7 @@
     {
       "index": 309,
       "id": "gear_hearthmeadow_copperhorn_charger_01",
-      "name": "Copperhorn Blade",
+      "name": "Hearthmeadow Elite Sword",
       "tier": 2,
       "slot": "sword",
       "art_status": "render_verified",
@@ -5570,7 +5570,7 @@
     {
       "index": 310,
       "id": "gear_hearthmeadow_copperhorn_charger_02",
-      "name": "Chargerhide Gauntlets",
+      "name": "Hearthmeadow Elite Gloves",
       "tier": 2,
       "slot": "gloves",
       "art_status": "render_verified",
@@ -5588,7 +5588,7 @@
     {
       "index": 311,
       "id": "gear_hearthmeadow_old_well_warden_01",
-      "name": "Wellwarden Bulwark",
+      "name": "Hearthmeadow Elite Shield",
       "tier": 2,
       "slot": "shield",
       "art_status": "render_verified",
@@ -5606,7 +5606,7 @@
     {
       "index": 312,
       "id": "gear_hearthmeadow_old_well_warden_02",
-      "name": "Deepwell Boots",
+      "name": "Hearthmeadow Warden Boots",
       "tier": 2,
       "slot": "boots",
       "art_status": "render_verified",
@@ -5624,7 +5624,7 @@
     {
       "index": 313,
       "id": "gear_hearthmeadow_mossback_the_pantry_thief_01",
-      "name": "Mossback Hood",
+      "name": "Mossback Helm",
       "tier": 3,
       "slot": "helm",
       "art_status": "render_verified",
@@ -5642,7 +5642,7 @@
     {
       "index": 314,
       "id": "gear_hearthmeadow_mossback_the_pantry_thief_02",
-      "name": "Stolen Apron",
+      "name": "Mossback Chestplate",
       "tier": 3,
       "slot": "chest",
       "art_status": "render_verified",
@@ -5660,7 +5660,7 @@
     {
       "index": 315,
       "id": "gear_hearthmeadow_mossback_the_pantry_thief_03",
-      "name": "Pantry Thief's Locket",
+      "name": "Mossback Amulet",
       "tier": 3,
       "slot": "amulet",
       "art_status": "render_verified",
@@ -5678,7 +5678,7 @@
     {
       "index": 316,
       "id": "gear_hearthmeadow_mossback_the_pantry_thief_04",
-      "name": "Mossback's Gilded Earrings",
+      "name": "Mossback Earrings",
       "tier": 3,
       "slot": "earring",
       "art_status": "render_verified",
@@ -5696,7 +5696,7 @@
     {
       "index": 317,
       "id": "gear_hearthmeadow_bramblehorn_01",
-      "name": "Bramblehorn Greaves",
+      "name": "Bramblehorn Leggings",
       "tier": 3,
       "slot": "legs",
       "art_status": "render_verified",
@@ -5714,7 +5714,7 @@
     {
       "index": 318,
       "id": "gear_hearthmeadow_bramblehorn_02",
-      "name": "Antlered Ring",
+      "name": "Bramblehorn Ring",
       "tier": 3,
       "slot": "ring",
       "art_status": "render_verified",
@@ -5732,7 +5732,7 @@
     {
       "index": 319,
       "id": "gear_hearthmeadow_bramblehorn_03",
-      "name": "Heartbriar Charm",
+      "name": "Bramblehorn Amulet",
       "tier": 3,
       "slot": "amulet",
       "art_status": "render_verified",
@@ -5750,7 +5750,7 @@
     {
       "index": 320,
       "id": "gear_ironroot_quarry_normal_01_01",
-      "name": "Tier 2 Legs Placeholder IQ Normal 1-1",
+      "name": "Ironroot Quarry Leggings",
       "tier": 2,
       "slot": "legs",
       "art_status": "render_verified",
@@ -5770,7 +5770,7 @@
     {
       "index": 321,
       "id": "gear_ironroot_quarry_normal_02_01",
-      "name": "Tier 2 Shield Placeholder IQ Normal 2-1",
+      "name": "Ironroot Quarry Shield",
       "tier": 2,
       "slot": "shield",
       "art_status": "render_verified",
@@ -5790,7 +5790,7 @@
     {
       "index": 322,
       "id": "gear_ironroot_quarry_normal_03_01",
-      "name": "Tier 2 Gloves Placeholder IQ Normal 3-1",
+      "name": "Ironroot Quarry Gloves",
       "tier": 2,
       "slot": "gloves",
       "art_status": "render_verified",
@@ -5810,7 +5810,7 @@
     {
       "index": 323,
       "id": "gear_ironroot_quarry_normal_04_01",
-      "name": "Tier 2 Helm Placeholder IQ Normal 4-1",
+      "name": "Ironroot Quarry Helm",
       "tier": 2,
       "slot": "helm",
       "art_status": "render_verified",
@@ -5830,7 +5830,7 @@
     {
       "index": 324,
       "id": "gear_ironroot_quarry_elite_01_01",
-      "name": "Tier 2 Staff Placeholder IQ Elite 1-1",
+      "name": "Ironroot Quarry Elite Staff",
       "tier": 2,
       "slot": "staff",
       "art_status": "render_verified",
@@ -5850,7 +5850,7 @@
     {
       "index": 325,
       "id": "gear_ironroot_quarry_elite_01_02",
-      "name": "Tier 2 Chest Placeholder IQ Elite 1-2",
+      "name": "Ironroot Quarry Elite Chestplate",
       "tier": 2,
       "slot": "chest",
       "art_status": "render_verified",
@@ -5870,7 +5870,7 @@
     {
       "index": 326,
       "id": "gear_ironroot_quarry_elite_02_01",
-      "name": "Tier 2 Bow Placeholder IQ Elite 2-1",
+      "name": "Ironroot Quarry Elite Bow",
       "tier": 2,
       "slot": "bow",
       "art_status": "render_verified",
@@ -5890,7 +5890,7 @@
     {
       "index": 327,
       "id": "gear_ironroot_quarry_elite_02_02",
-      "name": "Tier 2 Boots Placeholder IQ Elite 2-2",
+      "name": "Ironroot Quarry Elite Boots",
       "tier": 2,
       "slot": "boots",
       "art_status": "render_verified",
@@ -5910,7 +5910,7 @@
     {
       "index": 328,
       "id": "gear_ironroot_quarry_elite_03_01",
-      "name": "Tier 2 Sword Placeholder IQ Elite 3-1",
+      "name": "Ironroot Quarry Elite Sword",
       "tier": 2,
       "slot": "sword",
       "art_status": "render_verified",
@@ -5930,7 +5930,7 @@
     {
       "index": 329,
       "id": "gear_ironroot_quarry_elite_03_02",
-      "name": "Tier 2 Gloves Placeholder IQ Elite 3-2",
+      "name": "Ironroot Quarry Elite Gloves",
       "tier": 2,
       "slot": "gloves",
       "art_status": "render_verified",
@@ -5950,7 +5950,7 @@
     {
       "index": 330,
       "id": "gear_ironroot_quarry_elite_04_01",
-      "name": "Tier 2 Dagger Placeholder IQ Elite 4-1",
+      "name": "Ironroot Quarry Elite Dagger",
       "tier": 2,
       "slot": "dagger",
       "art_status": "render_verified",
@@ -5970,7 +5970,7 @@
     {
       "index": 331,
       "id": "gear_ironroot_quarry_elite_04_02",
-      "name": "Tier 2 Shield Placeholder IQ Elite 4-2",
+      "name": "Ironroot Quarry Elite Shield",
       "tier": 2,
       "slot": "shield",
       "art_status": "render_verified",
@@ -5989,7 +5989,7 @@
     {
       "index": 332,
       "id": "gear_ironroot_quarry_boss_01_01",
-      "name": "Tier 2 Sword Placeholder IQ Boss 1-1",
+      "name": "Quarry King Sword",
       "tier": 2,
       "slot": "sword",
       "art_status": "render_verified",
@@ -6008,7 +6008,7 @@
     {
       "index": 333,
       "id": "gear_ironroot_quarry_boss_01_02",
-      "name": "Tier 2 Chest Placeholder IQ Boss 1-2",
+      "name": "Quarry King Chestplate",
       "tier": 2,
       "slot": "chest",
       "art_status": "render_verified",
@@ -6027,7 +6027,7 @@
     {
       "index": 334,
       "id": "gear_ironroot_quarry_boss_01_03",
-      "name": "Tier 2 Amulet Placeholder IQ Boss 1-3",
+      "name": "Quarry King Amulet",
       "tier": 2,
       "slot": "amulet",
       "art_status": "render_verified",
@@ -6046,7 +6046,7 @@
     {
       "index": 335,
       "id": "gear_ironroot_quarry_boss_01_04",
-      "name": "Tier 2 Earring Placeholder IQ Boss 1-4",
+      "name": "Quarry King Earrings",
       "tier": 2,
       "slot": "earring",
       "art_status": "render_verified",
@@ -6065,7 +6065,7 @@
     {
       "index": 336,
       "id": "gear_ironroot_quarry_boss_02_01",
-      "name": "Tier 2 Axe Placeholder IQ Boss 2-1",
+      "name": "Deep Maw Axe",
       "tier": 2,
       "slot": "axe",
       "art_status": "render_verified",
@@ -6084,7 +6084,7 @@
     {
       "index": 337,
       "id": "gear_ironroot_quarry_boss_02_02",
-      "name": "Tier 2 Legs Placeholder IQ Boss 2-2",
+      "name": "Deep Maw Leggings",
       "tier": 2,
       "slot": "legs",
       "art_status": "render_verified",
@@ -6103,7 +6103,7 @@
     {
       "index": 338,
       "id": "gear_ironroot_quarry_boss_02_03",
-      "name": "Tier 2 Ring Placeholder IQ Boss 2-3",
+      "name": "Deep Maw Ring",
       "tier": 2,
       "slot": "ring",
       "art_status": "render_verified",
@@ -6122,7 +6122,7 @@
     {
       "index": 339,
       "id": "gear_tideglass_coast_normal_01_01",
-      "name": "Tier 3 Legs Placeholder TC Normal 1-1",
+      "name": "Tideglass Coast Leggings",
       "tier": 3,
       "slot": "legs",
       "art_status": "render_verified",
@@ -6141,7 +6141,7 @@
     {
       "index": 340,
       "id": "gear_tideglass_coast_normal_02_01",
-      "name": "Tier 3 Shield Placeholder TC Normal 2-1",
+      "name": "Tideglass Coast Shield",
       "tier": 3,
       "slot": "shield",
       "art_status": "render_verified",
@@ -6160,7 +6160,7 @@
     {
       "index": 341,
       "id": "gear_tideglass_coast_normal_03_01",
-      "name": "Tier 3 Gloves Placeholder TC Normal 3-1",
+      "name": "Tideglass Coast Gloves",
       "tier": 3,
       "slot": "gloves",
       "art_status": "render_verified",
@@ -6179,7 +6179,7 @@
     {
       "index": 342,
       "id": "gear_tideglass_coast_normal_04_01",
-      "name": "Tier 3 Helm Placeholder TC Normal 4-1",
+      "name": "Tideglass Coast Helm",
       "tier": 3,
       "slot": "helm",
       "art_status": "render_verified",
@@ -6198,7 +6198,7 @@
     {
       "index": 343,
       "id": "gear_tideglass_coast_elite_01_01",
-      "name": "Tier 4 Staff Placeholder TC Elite 1-1",
+      "name": "Tideglass Coast Elite Staff",
       "tier": 4,
       "slot": "staff",
       "art_status": "render_verified",
@@ -6217,7 +6217,7 @@
     {
       "index": 344,
       "id": "gear_tideglass_coast_elite_01_02",
-      "name": "Tier 4 Chest Placeholder TC Elite 1-2",
+      "name": "Tideglass Coast Elite Chestplate",
       "tier": 4,
       "slot": "chest",
       "art_status": "render_verified",
@@ -6236,7 +6236,7 @@
     {
       "index": 345,
       "id": "gear_tideglass_coast_elite_02_01",
-      "name": "Tier 4 Bow Placeholder TC Elite 2-1",
+      "name": "Tideglass Coast Elite Bow",
       "tier": 4,
       "slot": "bow",
       "art_status": "render_verified",
@@ -6255,7 +6255,7 @@
     {
       "index": 346,
       "id": "gear_tideglass_coast_elite_02_02",
-      "name": "Tier 4 Boots Placeholder TC Elite 2-2",
+      "name": "Tideglass Coast Elite Boots",
       "tier": 4,
       "slot": "boots",
       "art_status": "render_verified",
@@ -6274,7 +6274,7 @@
     {
       "index": 347,
       "id": "gear_tideglass_coast_elite_03_01",
-      "name": "Tier 4 Sword Placeholder TC Elite 3-1",
+      "name": "Tideglass Coast Elite Sword",
       "tier": 4,
       "slot": "sword",
       "art_status": "render_verified",
@@ -6293,7 +6293,7 @@
     {
       "index": 348,
       "id": "gear_tideglass_coast_elite_03_02",
-      "name": "Tier 4 Gloves Placeholder TC Elite 3-2",
+      "name": "Tideglass Coast Elite Gloves",
       "tier": 4,
       "slot": "gloves",
       "art_status": "render_verified",
@@ -6312,7 +6312,7 @@
     {
       "index": 349,
       "id": "gear_tideglass_coast_elite_04_01",
-      "name": "Tier 4 Dagger Placeholder TC Elite 4-1",
+      "name": "Tideglass Coast Elite Dagger",
       "tier": 4,
       "slot": "dagger",
       "art_status": "render_verified",
@@ -6331,7 +6331,7 @@
     {
       "index": 350,
       "id": "gear_tideglass_coast_elite_04_02",
-      "name": "Tier 4 Shield Placeholder TC Elite 4-2",
+      "name": "Tideglass Coast Elite Shield",
       "tier": 4,
       "slot": "shield",
       "art_status": "render_verified",
@@ -6350,7 +6350,7 @@
     {
       "index": 351,
       "id": "gear_tideglass_coast_boss_01_01",
-      "name": "Tier 4 Sword Placeholder TC Boss 1-1",
+      "name": "Salt Leviathan Sword",
       "tier": 4,
       "slot": "sword",
       "art_status": "render_verified",
@@ -6369,7 +6369,7 @@
     {
       "index": 352,
       "id": "gear_tideglass_coast_boss_01_02",
-      "name": "Tier 4 Chest Placeholder TC Boss 1-2",
+      "name": "Salt Leviathan Chestplate",
       "tier": 4,
       "slot": "chest",
       "art_status": "render_verified",
@@ -6388,7 +6388,7 @@
     {
       "index": 353,
       "id": "gear_tideglass_coast_boss_01_03",
-      "name": "Tier 4 Amulet Placeholder TC Boss 1-3",
+      "name": "Salt Leviathan Amulet",
       "tier": 4,
       "slot": "amulet",
       "art_status": "render_verified",
@@ -6407,7 +6407,7 @@
     {
       "index": 354,
       "id": "gear_tideglass_coast_boss_01_04",
-      "name": "Tier 4 Earring Placeholder TC Boss 1-4",
+      "name": "Salt Leviathan Earrings",
       "tier": 4,
       "slot": "earring",
       "art_status": "render_verified",
@@ -6426,7 +6426,7 @@
     {
       "index": 355,
       "id": "gear_tideglass_coast_boss_02_01",
-      "name": "Tier 4 Axe Placeholder TC Boss 2-1",
+      "name": "Glass Reaper Axe",
       "tier": 4,
       "slot": "axe",
       "art_status": "render_verified",
@@ -6445,7 +6445,7 @@
     {
       "index": 356,
       "id": "gear_tideglass_coast_boss_02_02",
-      "name": "Tier 4 Legs Placeholder TC Boss 2-2",
+      "name": "Glass Reaper Leggings",
       "tier": 4,
       "slot": "legs",
       "art_status": "render_verified",
@@ -6464,7 +6464,7 @@
     {
       "index": 357,
       "id": "gear_tideglass_coast_boss_02_03",
-      "name": "Tier 4 Ring Placeholder TC Boss 2-3",
+      "name": "Glass Reaper Ring",
       "tier": 4,
       "slot": "ring",
       "art_status": "render_verified",
@@ -6483,7 +6483,7 @@
     {
       "index": 358,
       "id": "gear_thornwatch_marsh_normal_01_01",
-      "name": "Tier 5 Legs Placeholder TM Normal 1-1",
+      "name": "Thornwatch Marsh Leggings",
       "tier": 5,
       "slot": "legs",
       "art_status": "render_verified",
@@ -6502,7 +6502,7 @@
     {
       "index": 359,
       "id": "gear_thornwatch_marsh_normal_02_01",
-      "name": "Tier 5 Shield Placeholder TM Normal 2-1",
+      "name": "Thornwatch Marsh Shield",
       "tier": 5,
       "slot": "shield",
       "art_status": "render_verified",
@@ -6521,7 +6521,7 @@
     {
       "index": 360,
       "id": "gear_thornwatch_marsh_normal_03_01",
-      "name": "Tier 5 Gloves Placeholder TM Normal 3-1",
+      "name": "Thornwatch Marsh Gloves",
       "tier": 5,
       "slot": "gloves",
       "art_status": "render_verified",
@@ -6540,7 +6540,7 @@
     {
       "index": 361,
       "id": "gear_thornwatch_marsh_normal_04_01",
-      "name": "Tier 5 Helm Placeholder TM Normal 4-1",
+      "name": "Thornwatch Marsh Helm",
       "tier": 5,
       "slot": "helm",
       "art_status": "render_verified",
@@ -6559,7 +6559,7 @@
     {
       "index": 362,
       "id": "gear_thornwatch_marsh_elite_01_01",
-      "name": "Tier 6 Staff Placeholder TM Elite 1-1",
+      "name": "Thornwatch Marsh Elite Staff",
       "tier": 6,
       "slot": "staff",
       "art_status": "render_verified",
@@ -6578,7 +6578,7 @@
     {
       "index": 363,
       "id": "gear_thornwatch_marsh_elite_01_02",
-      "name": "Tier 6 Chest Placeholder TM Elite 1-2",
+      "name": "Thornwatch Marsh Elite Chestplate",
       "tier": 6,
       "slot": "chest",
       "art_status": "render_verified",
@@ -6597,7 +6597,7 @@
     {
       "index": 364,
       "id": "gear_thornwatch_marsh_elite_02_01",
-      "name": "Tier 6 Bow Placeholder TM Elite 2-1",
+      "name": "Thornwatch Marsh Elite Bow",
       "tier": 6,
       "slot": "bow",
       "art_status": "render_verified",
@@ -6616,7 +6616,7 @@
     {
       "index": 365,
       "id": "gear_thornwatch_marsh_elite_02_02",
-      "name": "Tier 6 Boots Placeholder TM Elite 2-2",
+      "name": "Thornwatch Marsh Elite Boots",
       "tier": 6,
       "slot": "boots",
       "art_status": "render_verified",
@@ -6635,7 +6635,7 @@
     {
       "index": 366,
       "id": "gear_thornwatch_marsh_elite_03_01",
-      "name": "Tier 6 Sword Placeholder TM Elite 3-1",
+      "name": "Thornwatch Marsh Elite Sword",
       "tier": 6,
       "slot": "sword",
       "art_status": "render_verified",
@@ -6654,7 +6654,7 @@
     {
       "index": 367,
       "id": "gear_thornwatch_marsh_elite_03_02",
-      "name": "Tier 6 Gloves Placeholder TM Elite 3-2",
+      "name": "Thornwatch Marsh Elite Gloves",
       "tier": 6,
       "slot": "gloves",
       "art_status": "render_verified",
@@ -6673,7 +6673,7 @@
     {
       "index": 368,
       "id": "gear_thornwatch_marsh_elite_04_01",
-      "name": "Tier 6 Dagger Placeholder TM Elite 4-1",
+      "name": "Thornwatch Marsh Elite Dagger",
       "tier": 6,
       "slot": "dagger",
       "art_status": "render_verified",
@@ -6692,7 +6692,7 @@
     {
       "index": 369,
       "id": "gear_thornwatch_marsh_elite_04_02",
-      "name": "Tier 6 Shield Placeholder TM Elite 4-2",
+      "name": "Thornwatch Marsh Elite Shield",
       "tier": 6,
       "slot": "shield",
       "art_status": "render_verified",
@@ -6711,7 +6711,7 @@
     {
       "index": 370,
       "id": "gear_thornwatch_marsh_boss_01_01",
-      "name": "Tier 6 Sword Placeholder TM Boss 1-1",
+      "name": "Bog Hydra Sword",
       "tier": 6,
       "slot": "sword",
       "art_status": "render_verified",
@@ -6730,7 +6730,7 @@
     {
       "index": 371,
       "id": "gear_thornwatch_marsh_boss_01_02",
-      "name": "Tier 6 Chest Placeholder TM Boss 1-2",
+      "name": "Bog Hydra Chestplate",
       "tier": 6,
       "slot": "chest",
       "art_status": "render_verified",
@@ -6749,7 +6749,7 @@
     {
       "index": 372,
       "id": "gear_thornwatch_marsh_boss_01_03",
-      "name": "Tier 6 Amulet Placeholder TM Boss 1-3",
+      "name": "Bog Hydra Amulet",
       "tier": 6,
       "slot": "amulet",
       "art_status": "render_verified",
@@ -6768,7 +6768,7 @@
     {
       "index": 373,
       "id": "gear_thornwatch_marsh_boss_01_04",
-      "name": "Tier 6 Earring Placeholder TM Boss 1-4",
+      "name": "Bog Hydra Earrings",
       "tier": 6,
       "slot": "earring",
       "art_status": "render_verified",
@@ -6787,7 +6787,7 @@
     {
       "index": 374,
       "id": "gear_thornwatch_marsh_boss_02_01",
-      "name": "Tier 6 Axe Placeholder TM Boss 2-1",
+      "name": "Thorn King Axe",
       "tier": 6,
       "slot": "axe",
       "art_status": "render_verified",
@@ -6806,7 +6806,7 @@
     {
       "index": 375,
       "id": "gear_thornwatch_marsh_boss_02_02",
-      "name": "Tier 6 Legs Placeholder TM Boss 2-2",
+      "name": "Thorn King Leggings",
       "tier": 6,
       "slot": "legs",
       "art_status": "render_verified",
@@ -6825,7 +6825,7 @@
     {
       "index": 376,
       "id": "gear_thornwatch_marsh_boss_02_03",
-      "name": "Tier 6 Ring Placeholder TM Boss 2-3",
+      "name": "Thorn King Ring",
       "tier": 6,
       "slot": "ring",
       "art_status": "render_verified",
@@ -6844,7 +6844,7 @@
     {
       "index": 377,
       "id": "gear_sunken_archive_normal_01_01",
-      "name": "Tier 7 Legs Placeholder SA Normal 1-1",
+      "name": "Sunken Archive Leggings",
       "tier": 7,
       "slot": "legs",
       "art_status": "render_verified",
@@ -6863,7 +6863,7 @@
     {
       "index": 378,
       "id": "gear_sunken_archive_normal_02_01",
-      "name": "Tier 7 Shield Placeholder SA Normal 2-1",
+      "name": "Sunken Archive Shield",
       "tier": 7,
       "slot": "shield",
       "art_status": "render_verified",
@@ -6882,7 +6882,7 @@
     {
       "index": 379,
       "id": "gear_sunken_archive_normal_03_01",
-      "name": "Tier 7 Gloves Placeholder SA Normal 3-1",
+      "name": "Sunken Archive Gloves",
       "tier": 7,
       "slot": "gloves",
       "art_status": "render_verified",
@@ -6901,7 +6901,7 @@
     {
       "index": 380,
       "id": "gear_sunken_archive_normal_04_01",
-      "name": "Tier 7 Helm Placeholder SA Normal 4-1",
+      "name": "Sunken Archive Helm",
       "tier": 7,
       "slot": "helm",
       "art_status": "render_verified",
@@ -6920,7 +6920,7 @@
     {
       "index": 381,
       "id": "gear_sunken_archive_elite_01_01",
-      "name": "Tier 8 Staff Placeholder SA Elite 1-1",
+      "name": "Sunken Archive Elite Staff",
       "tier": 8,
       "slot": "staff",
       "art_status": "render_verified",
@@ -6939,7 +6939,7 @@
     {
       "index": 382,
       "id": "gear_sunken_archive_elite_01_02",
-      "name": "Tier 8 Chest Placeholder SA Elite 1-2",
+      "name": "Sunken Archive Elite Chestplate",
       "tier": 8,
       "slot": "chest",
       "art_status": "render_verified",
@@ -6958,7 +6958,7 @@
     {
       "index": 383,
       "id": "gear_sunken_archive_elite_02_01",
-      "name": "Tier 8 Bow Placeholder SA Elite 2-1",
+      "name": "Sunken Archive Elite Bow",
       "tier": 8,
       "slot": "bow",
       "art_status": "render_verified",
@@ -6977,7 +6977,7 @@
     {
       "index": 384,
       "id": "gear_sunken_archive_elite_02_02",
-      "name": "Tier 8 Boots Placeholder SA Elite 2-2",
+      "name": "Sunken Archive Elite Boots",
       "tier": 8,
       "slot": "boots",
       "art_status": "render_verified",
@@ -6996,7 +6996,7 @@
     {
       "index": 385,
       "id": "gear_sunken_archive_elite_03_01",
-      "name": "Tier 8 Sword Placeholder SA Elite 3-1",
+      "name": "Sunken Archive Elite Sword",
       "tier": 8,
       "slot": "sword",
       "art_status": "render_verified",
@@ -7015,7 +7015,7 @@
     {
       "index": 386,
       "id": "gear_sunken_archive_elite_03_02",
-      "name": "Tier 8 Gloves Placeholder SA Elite 3-2",
+      "name": "Sunken Archive Elite Gloves",
       "tier": 8,
       "slot": "gloves",
       "art_status": "render_verified",
@@ -7034,7 +7034,7 @@
     {
       "index": 387,
       "id": "gear_sunken_archive_elite_04_01",
-      "name": "Tier 8 Dagger Placeholder SA Elite 4-1",
+      "name": "Sunken Archive Elite Dagger",
       "tier": 8,
       "slot": "dagger",
       "art_status": "render_verified",
@@ -7053,7 +7053,7 @@
     {
       "index": 388,
       "id": "gear_sunken_archive_elite_04_02",
-      "name": "Tier 8 Shield Placeholder SA Elite 4-2",
+      "name": "Sunken Archive Elite Shield",
       "tier": 8,
       "slot": "shield",
       "art_status": "render_verified",
@@ -7072,7 +7072,7 @@
     {
       "index": 389,
       "id": "gear_sunken_archive_boss_01_01",
-      "name": "Tier 8 Sword Placeholder SA Boss 1-1",
+      "name": "Black Tome Sword",
       "tier": 8,
       "slot": "sword",
       "art_status": "render_verified",
@@ -7091,7 +7091,7 @@
     {
       "index": 390,
       "id": "gear_sunken_archive_boss_01_02",
-      "name": "Tier 8 Chest Placeholder SA Boss 1-2",
+      "name": "Black Tome Chestplate",
       "tier": 8,
       "slot": "chest",
       "art_status": "render_verified",
@@ -7110,7 +7110,7 @@
     {
       "index": 391,
       "id": "gear_sunken_archive_boss_01_03",
-      "name": "Tier 8 Amulet Placeholder SA Boss 1-3",
+      "name": "Black Tome Amulet",
       "tier": 8,
       "slot": "amulet",
       "art_status": "render_verified",
@@ -7129,7 +7129,7 @@
     {
       "index": 392,
       "id": "gear_sunken_archive_boss_01_04",
-      "name": "Tier 8 Earring Placeholder SA Boss 1-4",
+      "name": "Black Tome Earrings",
       "tier": 8,
       "slot": "earring",
       "art_status": "render_verified",
@@ -7148,7 +7148,7 @@
     {
       "index": 393,
       "id": "gear_sunken_archive_boss_02_01",
-      "name": "Tier 8 Axe Placeholder SA Boss 2-1",
+      "name": "Drowned Librarian Axe",
       "tier": 8,
       "slot": "axe",
       "art_status": "render_verified",
@@ -7167,7 +7167,7 @@
     {
       "index": 394,
       "id": "gear_sunken_archive_boss_02_02",
-      "name": "Tier 8 Legs Placeholder SA Boss 2-2",
+      "name": "Drowned Librarian Leggings",
       "tier": 8,
       "slot": "legs",
       "art_status": "render_verified",
@@ -7186,7 +7186,7 @@
     {
       "index": 395,
       "id": "gear_sunken_archive_boss_02_03",
-      "name": "Tier 8 Ring Placeholder SA Boss 2-3",
+      "name": "Drowned Librarian Ring",
       "tier": 8,
       "slot": "ring",
       "art_status": "render_verified",
@@ -7205,7 +7205,7 @@
     {
       "index": 396,
       "id": "gear_stormpeak_range_normal_01_01",
-      "name": "Tier 9 Legs Placeholder SR Normal 1-1",
+      "name": "Stormpeak Range Leggings",
       "tier": 9,
       "slot": "legs",
       "art_status": "render_verified",
@@ -7224,7 +7224,7 @@
     {
       "index": 397,
       "id": "gear_stormpeak_range_normal_02_01",
-      "name": "Tier 9 Shield Placeholder SR Normal 2-1",
+      "name": "Stormpeak Range Shield",
       "tier": 9,
       "slot": "shield",
       "art_status": "render_verified",
@@ -7243,7 +7243,7 @@
     {
       "index": 398,
       "id": "gear_stormpeak_range_normal_03_01",
-      "name": "Tier 9 Gloves Placeholder SR Normal 3-1",
+      "name": "Stormpeak Range Gloves",
       "tier": 9,
       "slot": "gloves",
       "art_status": "render_verified",
@@ -7262,7 +7262,7 @@
     {
       "index": 399,
       "id": "gear_stormpeak_range_normal_04_01",
-      "name": "Tier 9 Helm Placeholder SR Normal 4-1",
+      "name": "Stormpeak Range Helm",
       "tier": 9,
       "slot": "helm",
       "art_status": "render_verified",
@@ -7281,7 +7281,7 @@
     {
       "index": 400,
       "id": "gear_stormpeak_range_elite_01_01",
-      "name": "Tier 10 Staff Placeholder SR Elite 1-1",
+      "name": "Stormpeak Range Elite Staff",
       "tier": 10,
       "slot": "staff",
       "art_status": "render_verified",
@@ -7300,7 +7300,7 @@
     {
       "index": 401,
       "id": "gear_stormpeak_range_elite_01_02",
-      "name": "Tier 10 Chest Placeholder SR Elite 1-2",
+      "name": "Stormpeak Range Elite Chestplate",
       "tier": 10,
       "slot": "chest",
       "art_status": "render_verified",
@@ -7319,7 +7319,7 @@
     {
       "index": 402,
       "id": "gear_stormpeak_range_elite_02_01",
-      "name": "Tier 10 Bow Placeholder SR Elite 2-1",
+      "name": "Stormpeak Range Elite Bow",
       "tier": 10,
       "slot": "bow",
       "art_status": "render_verified",
@@ -7338,7 +7338,7 @@
     {
       "index": 403,
       "id": "gear_stormpeak_range_elite_02_02",
-      "name": "Tier 10 Boots Placeholder SR Elite 2-2",
+      "name": "Stormpeak Range Elite Boots",
       "tier": 10,
       "slot": "boots",
       "art_status": "render_verified",
@@ -7357,7 +7357,7 @@
     {
       "index": 404,
       "id": "gear_stormpeak_range_elite_03_01",
-      "name": "Tier 10 Sword Placeholder SR Elite 3-1",
+      "name": "Stormpeak Range Elite Sword",
       "tier": 10,
       "slot": "sword",
       "art_status": "render_verified",
@@ -7376,7 +7376,7 @@
     {
       "index": 405,
       "id": "gear_stormpeak_range_elite_03_02",
-      "name": "Tier 10 Gloves Placeholder SR Elite 3-2",
+      "name": "Stormpeak Range Elite Gloves",
       "tier": 10,
       "slot": "gloves",
       "art_status": "render_verified",
@@ -7395,7 +7395,7 @@
     {
       "index": 406,
       "id": "gear_stormpeak_range_elite_04_01",
-      "name": "Tier 10 Dagger Placeholder SR Elite 4-1",
+      "name": "Stormpeak Range Elite Dagger",
       "tier": 10,
       "slot": "dagger",
       "art_status": "render_verified",
@@ -7414,7 +7414,7 @@
     {
       "index": 407,
       "id": "gear_stormpeak_range_elite_04_02",
-      "name": "Tier 10 Shield Placeholder SR Elite 4-2",
+      "name": "Stormpeak Range Elite Shield",
       "tier": 10,
       "slot": "shield",
       "art_status": "render_verified",
@@ -7433,7 +7433,7 @@
     {
       "index": 408,
       "id": "gear_stormpeak_range_boss_01_01",
-      "name": "Tier 10 Sword Placeholder SR Boss 1-1",
+      "name": "Storm Crown Sword",
       "tier": 10,
       "slot": "sword",
       "art_status": "render_verified",
@@ -7452,7 +7452,7 @@
     {
       "index": 409,
       "id": "gear_stormpeak_range_boss_01_02",
-      "name": "Tier 10 Chest Placeholder SR Boss 1-2",
+      "name": "Storm Crown Chestplate",
       "tier": 10,
       "slot": "chest",
       "art_status": "render_verified",
@@ -7471,7 +7471,7 @@
     {
       "index": 410,
       "id": "gear_stormpeak_range_boss_01_03",
-      "name": "Tier 10 Amulet Placeholder SR Boss 1-3",
+      "name": "Storm Crown Amulet",
       "tier": 10,
       "slot": "amulet",
       "art_status": "render_verified",
@@ -7490,7 +7490,7 @@
     {
       "index": 411,
       "id": "gear_stormpeak_range_boss_01_04",
-      "name": "Tier 10 Earring Placeholder SR Boss 1-4",
+      "name": "Storm Crown Earrings",
       "tier": 10,
       "slot": "earring",
       "art_status": "render_verified",
@@ -7509,7 +7509,7 @@
     {
       "index": 412,
       "id": "gear_stormpeak_range_boss_02_01",
-      "name": "Tier 10 Axe Placeholder SR Boss 2-1",
+      "name": "White Death Axe",
       "tier": 10,
       "slot": "axe",
       "art_status": "render_verified",
@@ -7528,7 +7528,7 @@
     {
       "index": 413,
       "id": "gear_stormpeak_range_boss_02_02",
-      "name": "Tier 10 Legs Placeholder SR Boss 2-2",
+      "name": "White Death Leggings",
       "tier": 10,
       "slot": "legs",
       "art_status": "render_verified",
@@ -7547,7 +7547,7 @@
     {
       "index": 414,
       "id": "gear_stormpeak_range_boss_02_03",
-      "name": "Tier 10 Ring Placeholder SR Boss 2-3",
+      "name": "White Death Ring",
       "tier": 10,
       "slot": "ring",
       "art_status": "render_verified",
@@ -7566,7 +7566,7 @@
     {
       "index": 415,
       "id": "gear_obsidian_foundry_normal_01_01",
-      "name": "Tier 11 Legs Placeholder OF Normal 1-1",
+      "name": "Obsidian Foundry Leggings",
       "tier": 11,
       "slot": "legs",
       "art_status": "render_verified",
@@ -7585,7 +7585,7 @@
     {
       "index": 416,
       "id": "gear_obsidian_foundry_normal_02_01",
-      "name": "Tier 11 Shield Placeholder OF Normal 2-1",
+      "name": "Obsidian Foundry Shield",
       "tier": 11,
       "slot": "shield",
       "art_status": "render_verified",
@@ -7604,7 +7604,7 @@
     {
       "index": 417,
       "id": "gear_obsidian_foundry_normal_03_01",
-      "name": "Tier 11 Gloves Placeholder OF Normal 3-1",
+      "name": "Obsidian Foundry Gloves",
       "tier": 11,
       "slot": "gloves",
       "art_status": "render_verified",
@@ -7623,7 +7623,7 @@
     {
       "index": 418,
       "id": "gear_obsidian_foundry_normal_04_01",
-      "name": "Tier 11 Helm Placeholder OF Normal 4-1",
+      "name": "Obsidian Foundry Helm",
       "tier": 11,
       "slot": "helm",
       "art_status": "render_verified",
@@ -7642,7 +7642,7 @@
     {
       "index": 419,
       "id": "gear_obsidian_foundry_elite_01_01",
-      "name": "Tier 12 Staff Placeholder OF Elite 1-1",
+      "name": "Obsidian Foundry Elite Staff",
       "tier": 12,
       "slot": "staff",
       "art_status": "render_verified",
@@ -7661,7 +7661,7 @@
     {
       "index": 420,
       "id": "gear_obsidian_foundry_elite_01_02",
-      "name": "Tier 12 Chest Placeholder OF Elite 1-2",
+      "name": "Obsidian Foundry Elite Chestplate",
       "tier": 12,
       "slot": "chest",
       "art_status": "render_verified",
@@ -7680,7 +7680,7 @@
     {
       "index": 421,
       "id": "gear_obsidian_foundry_elite_02_01",
-      "name": "Tier 12 Bow Placeholder OF Elite 2-1",
+      "name": "Obsidian Foundry Elite Bow",
       "tier": 12,
       "slot": "bow",
       "art_status": "render_verified",
@@ -7699,7 +7699,7 @@
     {
       "index": 422,
       "id": "gear_obsidian_foundry_elite_02_02",
-      "name": "Tier 12 Boots Placeholder OF Elite 2-2",
+      "name": "Obsidian Foundry Elite Boots",
       "tier": 12,
       "slot": "boots",
       "art_status": "render_verified",
@@ -7718,7 +7718,7 @@
     {
       "index": 423,
       "id": "gear_obsidian_foundry_elite_03_01",
-      "name": "Tier 12 Sword Placeholder OF Elite 3-1",
+      "name": "Obsidian Foundry Elite Sword",
       "tier": 12,
       "slot": "sword",
       "art_status": "render_verified",
@@ -7737,7 +7737,7 @@
     {
       "index": 424,
       "id": "gear_obsidian_foundry_elite_03_02",
-      "name": "Tier 12 Gloves Placeholder OF Elite 3-2",
+      "name": "Obsidian Foundry Elite Gloves",
       "tier": 12,
       "slot": "gloves",
       "art_status": "render_verified",
@@ -7756,7 +7756,7 @@
     {
       "index": 425,
       "id": "gear_obsidian_foundry_elite_04_01",
-      "name": "Tier 12 Dagger Placeholder OF Elite 4-1",
+      "name": "Obsidian Foundry Elite Dagger",
       "tier": 12,
       "slot": "dagger",
       "art_status": "render_verified",
@@ -7775,7 +7775,7 @@
     {
       "index": 426,
       "id": "gear_obsidian_foundry_elite_04_02",
-      "name": "Tier 12 Shield Placeholder OF Elite 4-2",
+      "name": "Obsidian Foundry Elite Shield",
       "tier": 12,
       "slot": "shield",
       "art_status": "render_verified",
@@ -7794,7 +7794,7 @@
     {
       "index": 427,
       "id": "gear_obsidian_foundry_boss_01_01",
-      "name": "Tier 12 Sword Placeholder OF Boss 1-1",
+      "name": "World Anvil Sword",
       "tier": 12,
       "slot": "sword",
       "art_status": "render_verified",
@@ -7813,7 +7813,7 @@
     {
       "index": 428,
       "id": "gear_obsidian_foundry_boss_01_02",
-      "name": "Tier 12 Chest Placeholder OF Boss 1-2",
+      "name": "World Anvil Chestplate",
       "tier": 12,
       "slot": "chest",
       "art_status": "render_verified",
@@ -7832,7 +7832,7 @@
     {
       "index": 429,
       "id": "gear_obsidian_foundry_boss_01_03",
-      "name": "Tier 12 Amulet Placeholder OF Boss 1-3",
+      "name": "World Anvil Amulet",
       "tier": 12,
       "slot": "amulet",
       "art_status": "render_verified",
@@ -7851,7 +7851,7 @@
     {
       "index": 430,
       "id": "gear_obsidian_foundry_boss_01_04",
-      "name": "Tier 12 Earring Placeholder OF Boss 1-4",
+      "name": "World Anvil Earrings",
       "tier": 12,
       "slot": "earring",
       "art_status": "render_verified",
@@ -7870,7 +7870,7 @@
     {
       "index": 431,
       "id": "gear_obsidian_foundry_boss_02_01",
-      "name": "Tier 12 Axe Placeholder OF Boss 2-1",
+      "name": "Cinder Emperor Axe",
       "tier": 12,
       "slot": "axe",
       "art_status": "render_verified",
@@ -7889,7 +7889,7 @@
     {
       "index": 432,
       "id": "gear_obsidian_foundry_boss_02_02",
-      "name": "Tier 12 Legs Placeholder OF Boss 2-2",
+      "name": "Cinder Emperor Leggings",
       "tier": 12,
       "slot": "legs",
       "art_status": "render_verified",
@@ -7908,7 +7908,7 @@
     {
       "index": 433,
       "id": "gear_obsidian_foundry_boss_02_03",
-      "name": "Tier 12 Ring Placeholder OF Boss 2-3",
+      "name": "Cinder Emperor Ring",
       "tier": 12,
       "slot": "ring",
       "art_status": "render_verified",
@@ -7927,7 +7927,7 @@
     {
       "index": 434,
       "id": "gear_moonveil_necropolis_normal_01_01",
-      "name": "Tier 13 Legs Placeholder MN Normal 1-1",
+      "name": "Moonveil Necropolis Leggings",
       "tier": 13,
       "slot": "legs",
       "art_status": "render_verified",
@@ -7946,7 +7946,7 @@
     {
       "index": 435,
       "id": "gear_moonveil_necropolis_normal_02_01",
-      "name": "Tier 13 Shield Placeholder MN Normal 2-1",
+      "name": "Moonveil Necropolis Shield",
       "tier": 13,
       "slot": "shield",
       "art_status": "render_verified",
@@ -7965,7 +7965,7 @@
     {
       "index": 436,
       "id": "gear_moonveil_necropolis_normal_03_01",
-      "name": "Tier 13 Gloves Placeholder MN Normal 3-1",
+      "name": "Moonveil Necropolis Gloves",
       "tier": 13,
       "slot": "gloves",
       "art_status": "render_verified",
@@ -7984,7 +7984,7 @@
     {
       "index": 437,
       "id": "gear_moonveil_necropolis_normal_04_01",
-      "name": "Tier 13 Helm Placeholder MN Normal 4-1",
+      "name": "Moonveil Necropolis Helm",
       "tier": 13,
       "slot": "helm",
       "art_status": "render_verified",
@@ -8003,7 +8003,7 @@
     {
       "index": 438,
       "id": "gear_moonveil_necropolis_elite_01_01",
-      "name": "Tier 14 Staff Placeholder MN Elite 1-1",
+      "name": "Moonveil Necropolis Elite Staff",
       "tier": 14,
       "slot": "staff",
       "art_status": "render_verified",
@@ -8022,7 +8022,7 @@
     {
       "index": 439,
       "id": "gear_moonveil_necropolis_elite_01_02",
-      "name": "Tier 14 Chest Placeholder MN Elite 1-2",
+      "name": "Moonveil Necropolis Elite Chestplate",
       "tier": 14,
       "slot": "chest",
       "art_status": "render_verified",
@@ -8041,7 +8041,7 @@
     {
       "index": 440,
       "id": "gear_moonveil_necropolis_elite_02_01",
-      "name": "Tier 14 Bow Placeholder MN Elite 2-1",
+      "name": "Moonveil Necropolis Elite Bow",
       "tier": 14,
       "slot": "bow",
       "art_status": "render_verified",
@@ -8060,7 +8060,7 @@
     {
       "index": 441,
       "id": "gear_moonveil_necropolis_elite_02_02",
-      "name": "Tier 14 Boots Placeholder MN Elite 2-2",
+      "name": "Moonveil Necropolis Elite Boots",
       "tier": 14,
       "slot": "boots",
       "art_status": "render_verified",
@@ -8079,7 +8079,7 @@
     {
       "index": 442,
       "id": "gear_moonveil_necropolis_elite_03_01",
-      "name": "Tier 14 Sword Placeholder MN Elite 3-1",
+      "name": "Moonveil Necropolis Elite Sword",
       "tier": 14,
       "slot": "sword",
       "art_status": "render_verified",
@@ -8098,7 +8098,7 @@
     {
       "index": 443,
       "id": "gear_moonveil_necropolis_elite_03_02",
-      "name": "Tier 14 Gloves Placeholder MN Elite 3-2",
+      "name": "Moonveil Necropolis Elite Gloves",
       "tier": 14,
       "slot": "gloves",
       "art_status": "render_verified",
@@ -8117,7 +8117,7 @@
     {
       "index": 444,
       "id": "gear_moonveil_necropolis_elite_04_01",
-      "name": "Tier 14 Dagger Placeholder MN Elite 4-1",
+      "name": "Moonveil Necropolis Elite Dagger",
       "tier": 14,
       "slot": "dagger",
       "art_status": "render_verified",
@@ -8136,7 +8136,7 @@
     {
       "index": 445,
       "id": "gear_moonveil_necropolis_elite_04_02",
-      "name": "Tier 14 Shield Placeholder MN Elite 4-2",
+      "name": "Moonveil Necropolis Elite Shield",
       "tier": 14,
       "slot": "shield",
       "art_status": "render_verified",
@@ -8155,7 +8155,7 @@
     {
       "index": 446,
       "id": "gear_moonveil_necropolis_boss_01_01",
-      "name": "Tier 14 Sword Placeholder MN Boss 1-1",
+      "name": "Pale Regent Sword",
       "tier": 14,
       "slot": "sword",
       "art_status": "render_verified",
@@ -8174,7 +8174,7 @@
     {
       "index": 447,
       "id": "gear_moonveil_necropolis_boss_01_02",
-      "name": "Tier 14 Chest Placeholder MN Boss 1-2",
+      "name": "Pale Regent Chestplate",
       "tier": 14,
       "slot": "chest",
       "art_status": "render_verified",
@@ -8193,7 +8193,7 @@
     {
       "index": 448,
       "id": "gear_moonveil_necropolis_boss_01_03",
-      "name": "Tier 14 Amulet Placeholder MN Boss 1-3",
+      "name": "Pale Regent Amulet",
       "tier": 14,
       "slot": "amulet",
       "art_status": "render_verified",
@@ -8212,7 +8212,7 @@
     {
       "index": 449,
       "id": "gear_moonveil_necropolis_boss_01_04",
-      "name": "Tier 14 Earring Placeholder MN Boss 1-4",
+      "name": "Pale Regent Earrings",
       "tier": 14,
       "slot": "earring",
       "art_status": "render_verified",
@@ -8231,7 +8231,7 @@
     {
       "index": 450,
       "id": "gear_moonveil_necropolis_boss_02_01",
-      "name": "Tier 14 Axe Placeholder MN Boss 2-1",
+      "name": "Moon Eater Axe",
       "tier": 14,
       "slot": "axe",
       "art_status": "render_verified",
@@ -8250,7 +8250,7 @@
     {
       "index": 451,
       "id": "gear_moonveil_necropolis_boss_02_02",
-      "name": "Tier 14 Legs Placeholder MN Boss 2-2",
+      "name": "Moon Eater Leggings",
       "tier": 14,
       "slot": "legs",
       "art_status": "render_verified",
@@ -8269,7 +8269,7 @@
     {
       "index": 452,
       "id": "gear_moonveil_necropolis_boss_02_03",
-      "name": "Tier 14 Ring Placeholder MN Boss 2-3",
+      "name": "Moon Eater Ring",
       "tier": 14,
       "slot": "ring",
       "art_status": "render_verified",
@@ -8288,7 +8288,7 @@
     {
       "index": 453,
       "id": "gear_verdant_expanse_normal_01_01",
-      "name": "Tier 15 Legs Placeholder VE Normal 1-1",
+      "name": "Verdant Expanse Leggings",
       "tier": 15,
       "slot": "legs",
       "art_status": "render_verified",
@@ -8307,7 +8307,7 @@
     {
       "index": 454,
       "id": "gear_verdant_expanse_normal_02_01",
-      "name": "Tier 15 Shield Placeholder VE Normal 2-1",
+      "name": "Verdant Expanse Shield",
       "tier": 15,
       "slot": "shield",
       "art_status": "render_verified",
@@ -8326,7 +8326,7 @@
     {
       "index": 455,
       "id": "gear_verdant_expanse_normal_03_01",
-      "name": "Tier 15 Gloves Placeholder VE Normal 3-1",
+      "name": "Verdant Expanse Gloves",
       "tier": 15,
       "slot": "gloves",
       "art_status": "render_verified",
@@ -8345,7 +8345,7 @@
     {
       "index": 456,
       "id": "gear_verdant_expanse_normal_04_01",
-      "name": "Tier 15 Helm Placeholder VE Normal 4-1",
+      "name": "Verdant Expanse Helm",
       "tier": 15,
       "slot": "helm",
       "art_status": "render_verified",
@@ -8364,7 +8364,7 @@
     {
       "index": 457,
       "id": "gear_verdant_expanse_elite_01_01",
-      "name": "Tier 16 Staff Placeholder VE Elite 1-1",
+      "name": "Verdant Expanse Elite Staff",
       "tier": 16,
       "slot": "staff",
       "art_status": "render_verified",
@@ -8383,7 +8383,7 @@
     {
       "index": 458,
       "id": "gear_verdant_expanse_elite_01_02",
-      "name": "Tier 16 Chest Placeholder VE Elite 1-2",
+      "name": "Verdant Expanse Elite Chestplate",
       "tier": 16,
       "slot": "chest",
       "art_status": "render_verified",
@@ -8402,7 +8402,7 @@
     {
       "index": 459,
       "id": "gear_verdant_expanse_elite_02_01",
-      "name": "Tier 16 Bow Placeholder VE Elite 2-1",
+      "name": "Verdant Expanse Elite Bow",
       "tier": 16,
       "slot": "bow",
       "art_status": "render_verified",
@@ -8421,7 +8421,7 @@
     {
       "index": 460,
       "id": "gear_verdant_expanse_elite_02_02",
-      "name": "Tier 16 Boots Placeholder VE Elite 2-2",
+      "name": "Verdant Expanse Elite Boots",
       "tier": 16,
       "slot": "boots",
       "art_status": "render_verified",
@@ -8440,7 +8440,7 @@
     {
       "index": 461,
       "id": "gear_verdant_expanse_elite_03_01",
-      "name": "Tier 16 Sword Placeholder VE Elite 3-1",
+      "name": "Verdant Expanse Elite Sword",
       "tier": 16,
       "slot": "sword",
       "art_status": "render_verified",
@@ -8459,7 +8459,7 @@
     {
       "index": 462,
       "id": "gear_verdant_expanse_elite_03_02",
-      "name": "Tier 16 Gloves Placeholder VE Elite 3-2",
+      "name": "Verdant Expanse Elite Gloves",
       "tier": 16,
       "slot": "gloves",
       "art_status": "render_verified",
@@ -8478,7 +8478,7 @@
     {
       "index": 463,
       "id": "gear_verdant_expanse_elite_04_01",
-      "name": "Tier 16 Dagger Placeholder VE Elite 4-1",
+      "name": "Verdant Expanse Elite Dagger",
       "tier": 16,
       "slot": "dagger",
       "art_status": "render_verified",
@@ -8497,7 +8497,7 @@
     {
       "index": 464,
       "id": "gear_verdant_expanse_elite_04_02",
-      "name": "Tier 16 Shield Placeholder VE Elite 4-2",
+      "name": "Verdant Expanse Elite Shield",
       "tier": 16,
       "slot": "shield",
       "art_status": "render_verified",
@@ -8516,7 +8516,7 @@
     {
       "index": 465,
       "id": "gear_verdant_expanse_boss_01_01",
-      "name": "Tier 16 Sword Placeholder VE Boss 1-1",
+      "name": "Root King Sword",
       "tier": 16,
       "slot": "sword",
       "art_status": "render_verified",
@@ -8535,7 +8535,7 @@
     {
       "index": 466,
       "id": "gear_verdant_expanse_boss_01_02",
-      "name": "Tier 16 Chest Placeholder VE Boss 1-2",
+      "name": "Root King Chestplate",
       "tier": 16,
       "slot": "chest",
       "art_status": "render_verified",
@@ -8554,7 +8554,7 @@
     {
       "index": 467,
       "id": "gear_verdant_expanse_boss_01_03",
-      "name": "Tier 16 Amulet Placeholder VE Boss 1-3",
+      "name": "Root King Amulet",
       "tier": 16,
       "slot": "amulet",
       "art_status": "render_verified",
@@ -8573,7 +8573,7 @@
     {
       "index": 468,
       "id": "gear_verdant_expanse_boss_01_04",
-      "name": "Tier 16 Earring Placeholder VE Boss 1-4",
+      "name": "Root King Earrings",
       "tier": 16,
       "slot": "earring",
       "art_status": "render_verified",
@@ -8592,7 +8592,7 @@
     {
       "index": 469,
       "id": "gear_verdant_expanse_boss_02_01",
-      "name": "Tier 16 Axe Placeholder VE Boss 2-1",
+      "name": "Verdant Maw Axe",
       "tier": 16,
       "slot": "axe",
       "art_status": "render_verified",
@@ -8611,7 +8611,7 @@
     {
       "index": 470,
       "id": "gear_verdant_expanse_boss_02_02",
-      "name": "Tier 16 Legs Placeholder VE Boss 2-2",
+      "name": "Verdant Maw Leggings",
       "tier": 16,
       "slot": "legs",
       "art_status": "render_verified",
@@ -8630,7 +8630,7 @@
     {
       "index": 471,
       "id": "gear_verdant_expanse_boss_02_03",
-      "name": "Tier 16 Ring Placeholder VE Boss 2-3",
+      "name": "Verdant Maw Ring",
       "tier": 16,
       "slot": "ring",
       "art_status": "render_verified",
@@ -8649,7 +8649,7 @@
     {
       "index": 472,
       "id": "gear_crystal_rift_normal_01_01",
-      "name": "Tier 17 Legs Placeholder CR Normal 1-1",
+      "name": "Crystal Rift Leggings",
       "tier": 17,
       "slot": "legs",
       "art_status": "render_verified",
@@ -8668,7 +8668,7 @@
     {
       "index": 473,
       "id": "gear_crystal_rift_normal_02_01",
-      "name": "Tier 17 Shield Placeholder CR Normal 2-1",
+      "name": "Crystal Rift Shield",
       "tier": 17,
       "slot": "shield",
       "art_status": "render_verified",
@@ -8687,7 +8687,7 @@
     {
       "index": 474,
       "id": "gear_crystal_rift_normal_03_01",
-      "name": "Tier 17 Gloves Placeholder CR Normal 3-1",
+      "name": "Crystal Rift Gloves",
       "tier": 17,
       "slot": "gloves",
       "art_status": "render_verified",
@@ -8706,7 +8706,7 @@
     {
       "index": 475,
       "id": "gear_crystal_rift_normal_04_01",
-      "name": "Tier 17 Helm Placeholder CR Normal 4-1",
+      "name": "Crystal Rift Helm",
       "tier": 17,
       "slot": "helm",
       "art_status": "render_verified",
@@ -8725,7 +8725,7 @@
     {
       "index": 476,
       "id": "gear_crystal_rift_elite_01_01",
-      "name": "Tier 18 Staff Placeholder CR Elite 1-1",
+      "name": "Crystal Rift Elite Staff",
       "tier": 18,
       "slot": "staff",
       "art_status": "render_verified",
@@ -8744,7 +8744,7 @@
     {
       "index": 477,
       "id": "gear_crystal_rift_elite_01_02",
-      "name": "Tier 18 Chest Placeholder CR Elite 1-2",
+      "name": "Crystal Rift Elite Chestplate",
       "tier": 18,
       "slot": "chest",
       "art_status": "render_verified",
@@ -8763,7 +8763,7 @@
     {
       "index": 478,
       "id": "gear_crystal_rift_elite_02_01",
-      "name": "Tier 18 Bow Placeholder CR Elite 2-1",
+      "name": "Crystal Rift Elite Bow",
       "tier": 18,
       "slot": "bow",
       "art_status": "render_verified",
@@ -8782,7 +8782,7 @@
     {
       "index": 479,
       "id": "gear_crystal_rift_elite_02_02",
-      "name": "Tier 18 Boots Placeholder CR Elite 2-2",
+      "name": "Crystal Rift Elite Boots",
       "tier": 18,
       "slot": "boots",
       "art_status": "render_verified",
@@ -8801,7 +8801,7 @@
     {
       "index": 480,
       "id": "gear_crystal_rift_elite_03_01",
-      "name": "Tier 18 Sword Placeholder CR Elite 3-1",
+      "name": "Crystal Rift Elite Sword",
       "tier": 18,
       "slot": "sword",
       "art_status": "render_verified",
@@ -8820,7 +8820,7 @@
     {
       "index": 481,
       "id": "gear_crystal_rift_elite_03_02",
-      "name": "Tier 18 Gloves Placeholder CR Elite 3-2",
+      "name": "Crystal Rift Elite Gloves",
       "tier": 18,
       "slot": "gloves",
       "art_status": "render_verified",
@@ -8839,7 +8839,7 @@
     {
       "index": 482,
       "id": "gear_crystal_rift_elite_04_01",
-      "name": "Tier 18 Dagger Placeholder CR Elite 4-1",
+      "name": "Crystal Rift Elite Dagger",
       "tier": 18,
       "slot": "dagger",
       "art_status": "render_verified",
@@ -8858,7 +8858,7 @@
     {
       "index": 483,
       "id": "gear_crystal_rift_elite_04_02",
-      "name": "Tier 18 Shield Placeholder CR Elite 4-2",
+      "name": "Crystal Rift Elite Shield",
       "tier": 18,
       "slot": "shield",
       "art_status": "render_verified",
@@ -8877,7 +8877,7 @@
     {
       "index": 484,
       "id": "gear_crystal_rift_boss_01_01",
-      "name": "Tier 18 Sword Placeholder CR Boss 1-1",
+      "name": "Crystal King Sword",
       "tier": 18,
       "slot": "sword",
       "art_status": "render_verified",
@@ -8896,7 +8896,7 @@
     {
       "index": 485,
       "id": "gear_crystal_rift_boss_01_02",
-      "name": "Tier 18 Chest Placeholder CR Boss 1-2",
+      "name": "Crystal King Chestplate",
       "tier": 18,
       "slot": "chest",
       "art_status": "render_verified",
@@ -8915,7 +8915,7 @@
     {
       "index": 486,
       "id": "gear_crystal_rift_boss_01_03",
-      "name": "Tier 18 Amulet Placeholder CR Boss 1-3",
+      "name": "Crystal King Amulet",
       "tier": 18,
       "slot": "amulet",
       "art_status": "render_verified",
@@ -8934,7 +8934,7 @@
     {
       "index": 487,
       "id": "gear_crystal_rift_boss_01_04",
-      "name": "Tier 18 Earring Placeholder CR Boss 1-4",
+      "name": "Crystal King Earrings",
       "tier": 18,
       "slot": "earring",
       "art_status": "render_verified",
@@ -8953,7 +8953,7 @@
     {
       "index": 488,
       "id": "gear_crystal_rift_boss_02_01",
-      "name": "Tier 18 Axe Placeholder CR Boss 2-1",
+      "name": "Rift Sovereign Axe",
       "tier": 18,
       "slot": "axe",
       "art_status": "render_verified",
@@ -8972,7 +8972,7 @@
     {
       "index": 489,
       "id": "gear_crystal_rift_boss_02_02",
-      "name": "Tier 18 Legs Placeholder CR Boss 2-2",
+      "name": "Rift Sovereign Leggings",
       "tier": 18,
       "slot": "legs",
       "art_status": "render_verified",
@@ -8991,7 +8991,7 @@
     {
       "index": 490,
       "id": "gear_crystal_rift_boss_02_03",
-      "name": "Tier 18 Ring Placeholder CR Boss 2-3",
+      "name": "Rift Sovereign Ring",
       "tier": 18,
       "slot": "ring",
       "art_status": "render_verified",
@@ -9010,7 +9010,7 @@
     {
       "index": 491,
       "id": "gear_voidborne_citadel_normal_01_01",
-      "name": "Tier 19 Legs Placeholder VC Normal 1-1",
+      "name": "Voidplate Greaves",
       "tier": 19,
       "slot": "legs",
       "art_status": "render_verified",
@@ -9029,7 +9029,7 @@
     {
       "index": 492,
       "id": "gear_voidborne_citadel_normal_02_01",
-      "name": "Tier 19 Shield Placeholder VC Normal 2-1",
+      "name": "Imp Horn Buckler",
       "tier": 19,
       "slot": "shield",
       "art_status": "render_verified",
@@ -9048,7 +9048,7 @@
     {
       "index": 493,
       "id": "gear_voidborne_citadel_normal_03_01",
-      "name": "Tier 19 Gloves Placeholder VC Normal 3-1",
+      "name": "Adept's Shadow Gloves",
       "tier": 19,
       "slot": "gloves",
       "art_status": "render_verified",
@@ -9067,7 +9067,7 @@
     {
       "index": 494,
       "id": "gear_voidborne_citadel_normal_04_01",
-      "name": "Tier 19 Helm Placeholder VC Normal 4-1",
+      "name": "Houndskull Helm",
       "tier": 19,
       "slot": "helm",
       "art_status": "render_verified",
@@ -9086,7 +9086,7 @@
     {
       "index": 495,
       "id": "gear_voidborne_citadel_elite_01_01",
-      "name": "Tier 19 Staff Placeholder VC Elite 1-1",
+      "name": "Citadel Staff",
       "tier": 19,
       "slot": "staff",
       "art_status": "render_verified",
@@ -9105,7 +9105,7 @@
     {
       "index": 496,
       "id": "gear_voidborne_citadel_elite_01_02",
-      "name": "Tier 19 Chest Placeholder VC Elite 1-2",
+      "name": "Bulwark Voidmail",
       "tier": 19,
       "slot": "chest",
       "art_status": "render_verified",
@@ -9124,7 +9124,7 @@
     {
       "index": 497,
       "id": "gear_voidborne_citadel_elite_02_01",
-      "name": "Tier 19 Bow Placeholder VC Elite 2-1",
+      "name": "Cantor's Hymnbow",
       "tier": 19,
       "slot": "bow",
       "art_status": "render_verified",
@@ -9143,7 +9143,7 @@
     {
       "index": 498,
       "id": "gear_voidborne_citadel_elite_02_02",
-      "name": "Tier 19 Boots Placeholder VC Elite 2-2",
+      "name": "Void Cantor Boots",
       "tier": 19,
       "slot": "boots",
       "art_status": "render_verified",
@@ -9162,7 +9162,7 @@
     {
       "index": 499,
       "id": "gear_voidborne_citadel_elite_03_01",
-      "name": "Tier 19 Sword Placeholder VC Elite 3-1",
+      "name": "Nightrift Blade",
       "tier": 19,
       "slot": "sword",
       "art_status": "render_verified",
@@ -9181,7 +9181,7 @@
     {
       "index": 500,
       "id": "gear_voidborne_citadel_elite_03_02",
-      "name": "Tier 19 Gloves Placeholder VC Elite 3-2",
+      "name": "Riftstalker Grips",
       "tier": 19,
       "slot": "gloves",
       "art_status": "render_verified",
@@ -9200,7 +9200,7 @@
     {
       "index": 501,
       "id": "gear_voidborne_citadel_elite_04_01",
-      "name": "Tier 19 Dagger Placeholder VC Elite 4-1",
+      "name": "Dread Dagger",
       "tier": 19,
       "slot": "dagger",
       "art_status": "render_verified",
@@ -9219,7 +9219,7 @@
     {
       "index": 502,
       "id": "gear_voidborne_citadel_elite_04_02",
-      "name": "Tier 19 Shield Placeholder VC Elite 4-2",
+      "name": "Marshal's Dread Shield",
       "tier": 19,
       "slot": "shield",
       "art_status": "render_verified",
@@ -9238,7 +9238,7 @@
     {
       "index": 503,
       "id": "gear_voidborne_citadel_boss_01_01",
-      "name": "Tier 19 Sword Placeholder VC Boss 1-1",
+      "name": "Null Commander's Blade",
       "tier": 19,
       "slot": "sword",
       "art_status": "render_verified",
@@ -9257,7 +9257,7 @@
     {
       "index": 504,
       "id": "gear_voidborne_citadel_boss_01_02",
-      "name": "Tier 19 Chest Placeholder VC Boss 1-2",
+      "name": "Nullplate Cuirass",
       "tier": 19,
       "slot": "chest",
       "art_status": "render_verified",
@@ -9276,7 +9276,7 @@
     {
       "index": 505,
       "id": "gear_voidborne_citadel_boss_01_03",
-      "name": "Tier 19 Amulet Placeholder VC Boss 1-3",
+      "name": "Null Sigil Amulet",
       "tier": 19,
       "slot": "amulet",
       "art_status": "render_verified",
@@ -9295,7 +9295,7 @@
     {
       "index": 506,
       "id": "gear_voidborne_citadel_boss_01_04",
-      "name": "Tier 19 Earring Placeholder VC Boss 1-4",
+      "name": "Commander's Earrings",
       "tier": 19,
       "slot": "earring",
       "art_status": "render_verified",
@@ -9314,7 +9314,7 @@
     {
       "index": 507,
       "id": "gear_voidborne_citadel_boss_02_01",
-      "name": "Tier 19 Axe Placeholder VC Boss 2-1",
+      "name": "Herald's Void Axe",
       "tier": 19,
       "slot": "axe",
       "art_status": "render_verified",
@@ -9333,7 +9333,7 @@
     {
       "index": 508,
       "id": "gear_voidborne_citadel_boss_02_02",
-      "name": "Tier 19 Legs Placeholder VC Boss 2-2",
+      "name": "Voidwalk Greaves",
       "tier": 19,
       "slot": "legs",
       "art_status": "render_verified",
@@ -9352,7 +9352,7 @@
     {
       "index": 509,
       "id": "gear_voidborne_citadel_boss_02_03",
-      "name": "Tier 19 Ring Placeholder VC Boss 2-3",
+      "name": "Herald's Ring",
       "tier": 19,
       "slot": "ring",
       "art_status": "render_verified",
@@ -9371,7 +9371,7 @@
     {
       "index": 510,
       "id": "gear_astral_wastes_normal_01_01",
-      "name": "Tier 19 Legs Placeholder AW Normal 1-1",
+      "name": "Carapace Greaves",
       "tier": 19,
       "slot": "legs",
       "art_status": "render_verified",
@@ -9390,7 +9390,7 @@
     {
       "index": 511,
       "id": "gear_astral_wastes_normal_02_01",
-      "name": "Tier 19 Shield Placeholder AW Normal 2-1",
+      "name": "Wisplight Shield",
       "tier": 19,
       "slot": "shield",
       "art_status": "render_verified",
@@ -9409,7 +9409,7 @@
     {
       "index": 512,
       "id": "gear_astral_wastes_normal_03_01",
-      "name": "Tier 19 Gloves Placeholder AW Normal 3-1",
+      "name": "Acolyte's Starwraps",
       "tier": 19,
       "slot": "gloves",
       "art_status": "render_verified",
@@ -9428,7 +9428,7 @@
     {
       "index": 513,
       "id": "gear_astral_wastes_normal_04_01",
-      "name": "Tier 19 Helm Placeholder AW Normal 4-1",
+      "name": "Riftstalker Helm",
       "tier": 19,
       "slot": "helm",
       "art_status": "render_verified",
@@ -9447,7 +9447,7 @@
     {
       "index": 514,
       "id": "gear_astral_wastes_elite_01_01",
-      "name": "Tier 20 Staff Placeholder AW Elite 1-1",
+      "name": "Eclipse Staff",
       "tier": 20,
       "slot": "staff",
       "art_status": "render_verified",
@@ -9466,7 +9466,7 @@
     {
       "index": 515,
       "id": "gear_astral_wastes_elite_01_02",
-      "name": "Tier 20 Chest Placeholder AW Elite 1-2",
+      "name": "Arbiter's Eclipse Plate",
       "tier": 20,
       "slot": "chest",
       "art_status": "render_verified",
@@ -9485,7 +9485,7 @@
     {
       "index": 516,
       "id": "gear_astral_wastes_elite_02_01",
-      "name": "Tier 20 Bow Placeholder AW Elite 2-1",
+      "name": "Seer's Starbow",
       "tier": 20,
       "slot": "bow",
       "art_status": "render_verified",
@@ -9504,7 +9504,7 @@
     {
       "index": 517,
       "id": "gear_astral_wastes_elite_02_02",
-      "name": "Tier 20 Boots Placeholder AW Elite 2-2",
+      "name": "Astral Treads",
       "tier": 20,
       "slot": "boots",
       "art_status": "render_verified",
@@ -9523,7 +9523,7 @@
     {
       "index": 518,
       "id": "gear_astral_wastes_elite_03_01",
-      "name": "Tier 20 Sword Placeholder AW Elite 3-1",
+      "name": "Phaseclaw Blade",
       "tier": 20,
       "slot": "sword",
       "art_status": "render_verified",
@@ -9542,7 +9542,7 @@
     {
       "index": 519,
       "id": "gear_astral_wastes_elite_03_02",
-      "name": "Tier 20 Gloves Placeholder AW Elite 3-2",
+      "name": "Phase Grips",
       "tier": 20,
       "slot": "gloves",
       "art_status": "render_verified",
@@ -9561,7 +9561,7 @@
     {
       "index": 520,
       "id": "gear_astral_wastes_elite_04_01",
-      "name": "Tier 20 Dagger Placeholder AW Elite 4-1",
+      "name": "Starforged Dirk",
       "tier": 20,
       "slot": "dagger",
       "art_status": "render_verified",
@@ -9580,7 +9580,7 @@
     {
       "index": 521,
       "id": "gear_astral_wastes_elite_04_02",
-      "name": "Tier 20 Shield Placeholder AW Elite 4-2",
+      "name": "Executioner's Starshield",
       "tier": 20,
       "slot": "shield",
       "art_status": "render_verified",
@@ -9599,7 +9599,7 @@
     {
       "index": 522,
       "id": "gear_astral_wastes_boss_01_01",
-      "name": "Tier 20 Sword Placeholder AW Boss 1-1",
+      "name": "Devourer's Fang",
       "tier": 20,
       "slot": "sword",
       "art_status": "render_verified",
@@ -9618,7 +9618,7 @@
     {
       "index": 523,
       "id": "gear_astral_wastes_boss_01_02",
-      "name": "Tier 20 Chest Placeholder AW Boss 1-2",
+      "name": "Event Horizon Mail",
       "tier": 20,
       "slot": "chest",
       "art_status": "render_verified",
@@ -9637,7 +9637,7 @@
     {
       "index": 524,
       "id": "gear_astral_wastes_boss_01_03",
-      "name": "Tier 20 Amulet Placeholder AW Boss 1-3",
+      "name": "Singularity Amulet",
       "tier": 20,
       "slot": "amulet",
       "art_status": "render_verified",
@@ -9656,7 +9656,7 @@
     {
       "index": 525,
       "id": "gear_astral_wastes_boss_01_04",
-      "name": "Tier 20 Earring Placeholder AW Boss 1-4",
+      "name": "Starhunger Earrings",
       "tier": 20,
       "slot": "earring",
       "art_status": "render_verified",
@@ -9675,7 +9675,7 @@
     {
       "index": 526,
       "id": "gear_astral_wastes_boss_02_01",
-      "name": "Tier 20 Axe Placeholder AW Boss 2-1",
+      "name": "Last Light Axe",
       "tier": 20,
       "slot": "axe",
       "art_status": "render_verified",
@@ -9694,7 +9694,7 @@
     {
       "index": 527,
       "id": "gear_astral_wastes_boss_02_02",
-      "name": "Tier 20 Legs Placeholder AW Boss 2-2",
+      "name": "Dying Star Greaves",
       "tier": 20,
       "slot": "legs",
       "art_status": "render_verified",
@@ -9713,7 +9713,7 @@
     {
       "index": 528,
       "id": "gear_astral_wastes_boss_02_03",
-      "name": "Tier 20 Ring Placeholder AW Boss 2-3",
+      "name": "Ring of the Last Star",
       "tier": 20,
       "slot": "ring",
       "art_status": "render_verified",
